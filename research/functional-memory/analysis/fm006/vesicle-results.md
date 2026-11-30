@@ -45,3 +45,11 @@ Each difference is the mean of 96 wells on the selection plate minus the mean on
 | --- | ---: | ---: | ---: |
 | 1 | +0.0655 | +0.0124 | -0.0531 |
 | 2 | +0.1579 | +0.0805 | -0.0774 |
+
+## Founder wells represented after ten drift transfers
+
+| Independent run | Founders with surviving well descendants (of 96) |
+| --- | ---: |
+| FR1 | 17 |
+| FR2 | 15 |
+| FR3 | 13 |

@@ -111,6 +111,10 @@ Do not treat the variant catalogue as closure of the previous questions. FM-Q20 
 
 See [FM-006-PLAN.md](FM-006-PLAN.md) for the next source-led work order. FM-005 remains the last completed analytical iteration. No new question status or evidence grade is changed by recording this plan.
 
+## FM-006 preparatory cross-audit
+
+See [master cross-audit](reports/master-cross-audit-2026-11-30.md). Master Q-031 identifies a prospective field setting and a transition-specific denominator, not an origin observation. Preserve data-only scope and all open questions. Add near-threshold transient transmission and neutral genealogical pruning to controls for FM-Q05/Q08/Q19/Q21/Q22; use FM-Q15 measured opportunities. No status is closed and no new candidate life record is created. FM-006 is still planned. External raw tables and source supplements not retrieved here.
+
 ## FM-006 results
 
 [FM-Q05](questions/FM-Q05.md) is answered for the recovered Dryad archive. An optical difference already precedes feeding in the populations tested. Functional material turnover remains unidentified. [FM-Q20](questions/FM-Q20.md) now specifies the missing event records after the last archived reading. [FM-Q09](questions/FM-Q09.md) and [FM-Q16](questions/FM-Q16.md) record which supplements were recovered. The K02 audit advances [FM-Q10](questions/FM-Q10.md), [FM-Q13](questions/FM-Q13.md) and [FM-Q22](questions/FM-Q22.md). [Results and source ledger](FM-006-PL.md).

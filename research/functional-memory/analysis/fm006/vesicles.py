@@ -25,38 +25,41 @@ def read_source(filename, digest):
     return workbook(path)
 
 
-def transfer(data, code, g, arm):
-    """One family is a donor well and its two recipient wells in the next plate."""
-    well_rows = {data[f"A{r}"]: r for r in range(2, 98)}
-    if well_rows.keys() != WELLS:
-        raise ValueError("Plate does not identify all 96 wells")
-    donor_col, child_col = "ABCDEFGHIJ"[2*g:2*g+2]
-    if [code[c+"1"].upper() for c in (donor_col, child_col)] != [f"G{g}{arm}", f"G{g+1}{arm}"]:
+def families(code, g, arm, prefix=""):
+    donor_col, child_col = "ABCDEFGHIJKLMNOPQRST"[2*g:2*g+2]
+    if [code[c+"1"].upper() for c in (donor_col, child_col)] != [f"{prefix}G{g}{arm}", f"{prefix}G{g+1}{arm}"]:
         raise ValueError("Transfer map generation mismatch")
-    # Dryad specifies G0 onward in well-data columns B:G. Drift maps carry
-    # a trailing apostrophe on donor IDs in these workbooks.
-    before_col, after_col = "BCDEFG"[g:g+2]
-    donors, recipients = set(), set()
-    before, after = [], []
+    donors, recipients = {}, set()
     for r in range(2, 50):
         donor = code[f"{donor_col}{r}"].rstrip("'")
         children = literal_eval(code[f"{child_col}{r}"])
         if donor not in WELLS or donor in donors or len(children) != 2:
             raise ValueError("Invalid or duplicate donor family")
-        donors.add(donor)
+        donors[donor] = children
         for child in children:
             if child not in WELLS or child in recipients:
                 raise ValueError("Invalid or repeated recipient")
             recipients.add(child)
-        before.append(data[before_col + str(well_rows[donor])])
-        after.append(mean(data[after_col + str(well_rows[child])] for child in children))
     if recipients != WELLS:
         raise ValueError("Incomplete transfer map")
+    return donors
+
+
+def transfer(data, code, g, arm):
+    """One family is a donor well and its two recipient wells in the next plate."""
+    well_rows = {data[f"A{r}"]: r for r in range(2, 98)}
+    if well_rows.keys() != WELLS:
+        raise ValueError("Plate does not identify all 96 wells")
+    # Dryad specifies G0 onward in well-data columns B:G in the short experiments.
+    before_col, after_col = "BCDEFG"[g:g+2]
+    before, after = [], []
+    for donor, children in families(code, g, arm).items():
+        before.append(data[before_col + str(well_rows[donor])])
+        after.append(mean(data[after_col + str(well_rows[child])] for child in children))
     return linear_regression(before, after).slope, mean(after)
 
 
-def prefeed_contrasts(run, experiment, digest, last):
-    sheets = read_source(run + "_log.xlsx", digest)
+def prefeed_contrasts(run, experiment, sheets, last):
     means = {}
     for tab, arm in (("drdata", "D"), ("seldata", "S")):
         cells = sheets[tab]
@@ -98,8 +101,23 @@ def report():
             drift, d_mean = transfer(sheets["drdata"], sheets["drcode"], g, "D")
             selection, s_mean = transfer(sheets["seldata"], sheets["selcode"], g, "S")
             lines.append(f"| {run} | {g} → {g+1} | {drift:.3f} | {selection:.3f} | {s_mean-d_mean:+.4f} |")
-    lines.extend(prefeed_contrasts("FR2", "24", "fddf328c71d8b8f5afd3f4836c6923c6fcce3693ae2a6efeeb63cf8be870666b", 10))
-    lines.extend(prefeed_contrasts("FR3", "26", "8263937ca6f465b0e0d859316d2aa4be6cb7105b79ee38c24c44f2ab97e3599a", 2))
+    founders = []
+    for run, exp, digest, pm_generations in [
+        ("FR1", "21", "40abcad0cf41b02c7fa2ea1d0ba36a8666fb0e5942b7edd62abbc2e59d706610", 0),
+        ("FR2", "24", "fddf328c71d8b8f5afd3f4836c6923c6fcce3693ae2a6efeeb63cf8be870666b", 10),
+        ("FR3", "26", "8263937ca6f465b0e0d859316d2aa4be6cb7105b79ee38c24c44f2ab97e3599a", 2),
+    ]:
+        sheets = read_source(run + "_log.xlsx", digest)
+        if pm_generations:
+            lines.extend(prefeed_contrasts(run, exp, sheets, pm_generations))
+        ancestor = {well: well for well in WELLS}
+        for g in range(10):
+            ancestor = {child: ancestor[donor] for donor, children in
+                        families(sheets["drcode"], g, "D", exp).items() for child in children}
+        founders.append(f"| {run} | {len(set(ancestor.values()))} |")
+    lines.extend(["", "## Founder wells represented after ten drift transfers", "",
+                  "| Independent run | Founders with surviving well descendants (of 96) |",
+                  "| --- | ---: |", *founders])
     return "\n".join(lines) + "\n"
 
 
