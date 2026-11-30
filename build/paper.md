@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 4.4. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 4.5. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1486,7 +1486,7 @@ That pattern belongs in the paper rather than in a footnote. A hypothesis of thi
 
 | Analysis | Status | Where it stands |
 | --- | --- | --- |
-| The satellite comparison of 23.1 | **Reproduced from specification** | Rebuilt from the five public accessions and the stated alignment rule, with no reference to the lost package. Code, inputs and output are deposited in `analysis/`. Every reported figure came out identical |
+| The satellite comparison of 23.1 | **Reproduced from specification** | `analysis/satellite_comparison.py` applies the stated alignment rule to the five archived records. Every reported figure agrees with `analysis/results_satellite_comparison.txt` |
 | The retrozyme comparison of 23.2 | **Not reproducible as a number** | The matching method is implemented and self-tested in `analysis/`, so the logic is auditable. The 212 fragments, however, were contigs assembled from reads in an iteration whose assembly was not kept, and assembly is not deterministic across software or parameters: a re-assembly returns a different set of contigs, so the denominator is gone with it |
 
 **What the reproduction settles.** The specification was sufficient: global alignment minimising substitutions and single-nucleotide indels at unit cost, ties broken diagonal first, then gap in the reference, then gap in Ky. Identities of 96.43 and 96.23 percent against the satellite WL, 96.13 and 95.91 against D10037.1, 82.97 and 82.10 against D10038.1, 95.58 and 95.33 against Z75876.1 — all four pairs match the reported values to the second decimal place. The difference against the nearest record is 11 substitutions and one indel, which confirms the correction this paper made against its source: the source's text says ten, its own figure and the deposited sequences say eleven.
@@ -1812,9 +1812,9 @@ Figure 7 still carries a brief rather than a drawing, and Figures 2 and 3 carry 
 
 **Data.** The inputs to Section 3.3 are the published per-site mutation rates compiled by Sanjuan et al. (2010) and maintained by that author online, the viroid rate of Gago et al. (2009), and the bacterial and phage figures of Drake (1991). Genome lengths are those given in the same compilation. The derived quantity, errors per genome per copy, is the product of the two. The 50 rows themselves were not carried into this document set and must be regenerated from those tables, as Supplement B states.
 
-The inputs to Section 23 are public: GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1 for the satellite comparison, and a complete host-plant genome with a 212-sequence fragment set for the retrozyme comparison.
+The five public records used in Section 23.1 are archived in `analysis/data/` under their GenBank and ENA accession numbers DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1. Section 23.2 used a public host-plant genome and 212 fragments assembled from public reads. The original assembly was lost. Section 23.4 explains why repeating the assembly would give a new denominator.
 
-**Code.** The satellite comparison is deposited in `analysis/`, with the script, the five FASTA records as fetched, the output, and the checksums and interpreter version of the run. It requires nothing beyond a standard library and reproduces the figures in Section 23.1 from the accessions alone. The original packages behind both analyses were lost, and the retrozyme comparison has not yet been rebuilt; Section 23.4 states what that means for each figure.
+**Code.** `analysis/README.md` lists the Python scripts, their inputs and the commands for checking each calculation. `analysis/satellite_comparison.py` reproduces Section 23.1 from the five archived records. The output, input checksums and interpreter version are in `analysis/results_satellite_comparison.txt`. The matching method for Section 23.2 has been rebuilt and self-tested on constructed data. Reproducing its historical count would require the lost assembly.
 
 ### Revision history
 

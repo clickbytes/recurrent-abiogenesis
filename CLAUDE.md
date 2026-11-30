@@ -25,7 +25,8 @@ So, in order:
 
 ## How numbers are handled
 
-- **Verify by parsing, not by reading.** Every count the prose asserts — 81 clues, 9/43/29, sixteen natural records, seven of which flagged — is checkable from the tables that produce it, and has been checked that way. Two inconsistencies were found this way that four read-throughs had missed.
+- **Start with the [analysis guide](analysis/README.md).** It maps manuscript sections to Python scripts, inputs, commands and the results each run can verify. For a new or revised calculation, update its entry and cite the script from the section that uses the result. Record the input source or version, assumptions, units and denominator. Identify any missing input and label examples and self-tests explicitly.
+- **Verify record counts by parsing.** Use `python life.py stat` for an overview. The build checks the counts and phrases listed in [manuscript/EXPECT.json](manuscript/EXPECT.json). For a numerical analysis, also run its documented command and compare the output with the reported result at the stated precision.
 - A figure is quoted with its **denominator and its date**. "About 31 percent of clusters" became wrong when the archive grew; "4 percent of entries" and "41.6 percent of clusters" are two true statements about the same fact.
 - A citation carries its **reading level**: full text, abstract, search extract, or secondary. A number from a secondary source says so.
 - An **absence carries the queries used to look for it.** "Not found" without them is an assertion; with them it is checkable.
@@ -74,6 +75,9 @@ Each is here because its absence put a wrong claim into a tagged version.
 - **A number with a time in it names what the time was.** A rate was computed here by dividing a yield by a preincubation, from a figure legend quoted in the same pass. Campaign length is not observation time either.
 - **An acquisition is not an origin, and a result is credited to one hypothesis.** V10 and V12 are separate claims (D-0021).
 - **The record and the report of it are one step.** A question was announced as answered in a commit message while its file still said open. After any status change, `python life.py stat` and `python life.py diff <last tag>` are read before the message is written.
+- **A marker is a line, never a string.** Naming `<!-- novelty -->` inside backticks in a history row made the assembler render a table into the middle of Supplement H. All five markers are anchored to a line of their own, and so is the check for one left unrendered.
+- **Two parsers of one fact is the defect, not a convenience.** `life stat` and the compiler counted the same history rows and got 111 against 138. One implementation, both callers.
+- **Naming a file is not acting on it.** Whether an audit was integrated is recorded in `sources/audit/README.md` and read from there; two earlier versions of that test got it wrong in both directions.
 - **Scripts that edit this repository use neither heredocs nor format strings over prose.** This shell halves backslashes in heredocs, and a format string left a raw token in the manuscript for three versions. Write the script to a file; substitute by replacement.
 - **After touching `tools/check.py`, run `python tools/test_check.py`.** A negative test that depends on a fact about the data rather than on the rule stops testing when the data move.
 
@@ -96,7 +100,7 @@ They are in the repository rather than in a user configuration, because they are
 - The paper is written in **English**; working conversation is in **Polish**. Commit messages in English.
 - One substantive change per commit. The message says what was overturned, not only what was added.
 - A version bump plus a tag marks a closed pass. `git tag` lists them.
-- `python build.py` validates the sources and builds. `python build.py --check` validates everything including that the committed build is current, and is what to run before a commit.
-- Code lives in `analysis/`, runs on the standard library, and states which input it lacks when it cannot produce its result.
-- `python life.py` answers questions about the records; reach for it before writing a script. Eleven throwaway scripts in one session is what it was built to replace.
+- `python build.py` validates the sources and builds. Before a commit, run `python build.py --check` to validate the records and compare the assembled Markdown and open-question graph with their sources.
+- The research scripts in `analysis/` use Python 3 and the standard library. The build runs the figure generator. The analysis guide gives the separate commands for reproducing numerical results.
+- `python life.py` answers questions about the records; reach for it before writing a script. `python tools/compile.py` writes the whole state as one brief, and **nothing describing this project to an outside reader is written by hand** — three hand-written briefings each asserted something the records had withdrawn. Eleven throwaway scripts in one session is what it was built to replace.
 - No tool is installed to solve a problem a short script can solve. There is no pandoc, LaTeX or make on this machine and the build does not need them.

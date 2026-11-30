@@ -36,6 +36,16 @@ import atoms  # noqa: E402
 
 ROOT = atoms.ROOT
 CLAIMS_MARKER = re.compile(r"^<!-- claims: thread=(T-\d+) -->$", re.M)
+# A marker occupies a line of its own. Anything else that looks like one --
+# a mention of it in prose, inside backticks, in a history row -- is prose.
+# Version 4.4 learned this by rendering a table into the middle of Supplement
+# H, because four of the five markers were matched by plain string
+# replacement while the claims marker had always been anchored.
+def marker_re(name):
+    return re.compile(r"^<!-- %s -->$" % re.escape(name), re.M)
+
+
+ANY_MARKER = re.compile(r"^<!--.*-->$", re.M)
 STATUS_WORD = {"open": "open", "proposed": "proposed", "answered": "answered",
                "closed": "closed"}
 
@@ -172,13 +182,15 @@ def assemble(folder):
             return render_claims(m.group(1))
 
         text = CLAIMS_MARKER.sub(claims_sub, text)
-        for marker, key, fn in (("<!-- questions -->", "questions", render_questions),
-                                ("<!-- conjectures -->", "conjectures", render_conjectures),
-                                ("<!-- register -->", "register", render_register),
-                                ("<!-- novelty -->", "novelty", render_novelty)):
-            if marker in text:
-                counts[key] += text.count(marker)
-                text = text.replace(marker, fn())
+        for name, key, fn in (("questions", "questions", render_questions),
+                              ("conjectures", "conjectures", render_conjectures),
+                              ("register", "register", render_register),
+                              ("novelty", "novelty", render_novelty)):
+            pattern = marker_re(name)
+            hits = len(pattern.findall(text))
+            if hits:
+                counts[key] += hits
+                text = pattern.sub(lambda m, fn=fn: fn(), text)
         parts.append(text.rstrip())
     return "\n\n".join(parts) + "\n", counts
 
@@ -301,8 +313,10 @@ def main():
         have = len(atoms.load(folder))
         if rendered != have:
             problems.append("%d %s rows rendered from %d atoms" % (rendered, label, have))
-    if "<!--" in both:
-        problems.append("an unrendered marker remains in the output")
+    left = ANY_MARKER.search(both)
+    if left:
+        problems.append("an unrendered marker remains in the output: %s"
+                        % left.group(0))
     # The novelty table is a summary, so its rows are not counted by the
     # patterns above; its own total is checked against the records instead.
     for m in re.finditer(r"^\| \| \*\*(\d+)\*\* \| \|$", comp, re.M):

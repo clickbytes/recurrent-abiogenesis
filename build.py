@@ -21,6 +21,11 @@ STEPS = [
     ("bibliography",     ["tools/refs.py", "--render"]),
     ("figures",          ["analysis/make_figures.py"]),
     ("manuscript",       ["tools/assemble.py"]),
+    # Last, because it reads the assembled state and the revision history:
+    # the brief is how this project is described to anyone outside it, and
+    # every briefing written by hand instead asserted something the records
+    # had already withdrawn.
+    ("brief",            ["tools/compile.py"]),
 ]
 
 

@@ -1,39 +1,22 @@
 # Analyses
 
-Code and inputs for the computations reported in the manuscript. The point of this directory is that someone other than the authors can check a number without asking for anything.
+Run the commands below from the repository root with Python 3 and the standard library. The manuscript section gives the question and assumptions. The script and its inputs show how to check the number.
 
-## What is here
+## Which command checks which result
 
-| | |
-| --- | --- |
-| `satellite_comparison.py` | Reproduces Section 23.1: the satellite RNA Ky against four deposited records. **Runs and reproduces** |
-| `results_satellite_comparison.txt` | Its output, with run date, interpreter version and input checksums |
-| `data/*.fasta` | The five public records, as fetched. Committed so that a later run compares against the same bytes |
-| `retrozyme_matching.py` | Implements the staged matching of Section 23.2. **Self-test only**: the method is auditable, the inputs are missing |
-| `error_load.py` | Harness for Section 3.3 and Supplement B. **Schema and checks only**: the 50 rows were never carried into this document set |
-| `data/error_rates_template.csv` | One row, the viroid, as a worked example of the schema. Its product is 0.9975, which is the 1.00 the manuscript reports |
+| Manuscript | Implementation and command | Inputs and what can be verified |
+| --- | --- | --- |
+| [Section 23.1, satellite comparison](../manuscript/23-the-author-s-own-analyses-and-what-they-cost-the.md) | [satellite_comparison.py](satellite_comparison.py) · `python analysis/satellite_comparison.py` | Five archived [FASTA records](data/). Compare all four result rows with the [saved run](results_satellite_comparison.txt), which includes the date, interpreter version and input checksums. |
+| [Section 23.2, retrozyme comparison](../manuscript/23-the-author-s-own-analyses-and-what-they-cost-the.md) | [retrozyme_matching.py](retrozyme_matching.py) · `python analysis/retrozyme_matching.py` | Runs a self-test on constructed fragments. The original set of 212 assembled fragments is lost, so the historical count cannot be reproduced. |
+| [Section 3.3](../manuscript/03-the-privilege-of-evolution.md) and [Supplement B](../manuscript/supplements/B-the-error-load-calculation.md), error load | [error_load.py](error_load.py) · `python analysis/error_load.py` | The [one-row example](data/error_rates_template.csv) gives 0.9975. The full 50-row table is missing. With this checkout the command prints the schema and expected aggregates. |
+| [Section 9.1](../manuscript/09-line-6-we-would-not-see-it.md) and [companion §4.2](../manuscript/companion/04-what-would-measure-it.md), exposure | [exposure.py](exposure.py) · `python analysis/exposure.py` | Recomputes the survey table and the illustrative constant-volume, constant-detection-probability cases from the values in the script. The worked example gives 0.024 litre-hours at assumed detection probability 1. The empirical detection probability is unknown. |
+| [Figure 1](../manuscript/03-the-privilege-of-evolution.md) and [Figure 8](../manuscript/19-strength-of-the-case-limitations-and-conclusions.md) | [make_figures.py](make_figures.py) · `python analysis/make_figures.py` | Regenerates both [SVG files](../figures/). The positions in Figure 1 are the authors' schematic. The cells in Figure 8 count the [graded claims](../claims/). |
 
-Two of the three scripts cannot produce their result yet, and both say so when run rather than failing quietly. That is deliberate: a script that states precisely which input it lacks is a smaller obstacle than a sentence in a supplement saying the work is outstanding.
+For counts of records, use `python life.py stat`. The document build checks the counts and phrases declared in [EXPECT.json](../manuscript/EXPECT.json). Run the relevant analysis separately before quoting its output. For the theoretical factorisation of the origination rate and its unknown parameters, see [Section 25](../manuscript/25-a-model-of-the-rate.md). The separate functional-memory model and its saved output are indexed under [research branches](../README.md#research-branches).
 
 ## Re-running the satellite comparison
 
-```sh
-# fetch the records (only needed if data/ is empty)
-for acc in DQ975201.1 M30588.1 D10037.1 D10038.1 Z75876.1; do
-  curl -s -A "seqfetch/1.0" \
-    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=${acc}&rettype=fasta&retmode=text" \
-    -o "data/${acc}.fasta"
-  sleep 0.4
-done
-
-python satellite_comparison.py
-```
-
-No dependencies beyond the standard library.
-
-## What the reproduction established
-
-The comparison was first performed in an earlier iteration whose analysis package was lost (Section 23.4). It has now been rebuilt from the specification alone — global alignment minimising substitutions and single-nucleotide indels at unit cost, ties broken diagonal first, then gap in the reference, then gap in Ky — and every reported figure came out identical:
+The five inputs are committed so the comparison can be run offline against the same bytes. The comparison was first performed in an earlier iteration whose analysis package was lost (Section 23.4). It has now been rebuilt from the specification alone — global alignment minimising substitutions and single-nucleotide indels at unit cost, ties broken diagonal first, then gap in the reference, then gap in Ky — and every reported figure came out identical:
 
 | Record | Reported | Reproduced |
 | --- | --- | --- |
@@ -63,6 +46,6 @@ Two inputs are needed: the read accessions, which the dossier records as two RNA
 
 ## Supplement B's missing table
 
-`error_load.py` is the harness for it. Run with no table, it prints the column schema, the sources to fill it from, and every aggregate the filled table must reproduce — 50 estimates across 28 entities, the per-class medians, the six values above one error per genome that must all be per-infection rates, and the eleven per-copy measurements whose top two are 1.00 and 0.70.
+`error_load.py` is the harness for it. Run with no table, it prints the column schema, the sources to fill it from, and expected aggregates including 50 estimates across 28 entities, the per-class medians, the six values above one error per genome that must all be per-infection rates, and the eleven per-copy measurements whose top two are 1.00 and 0.70.
 
-Run against a table, it recomputes everything and reports each check as `ok` or `MISMATCH`, so the filled table either reproduces Section 3.3 or names the statement that fails. The `unit` column carries the most weight, because Supplement B records that the axis mixes per-copy, per-infection and per-generation rates; it should be filled row by row from the source and never inferred from the class.
+With a filled table, `python analysis/error_load.py path/to/table.csv` prints the class summaries and reports each implemented check as `ok` or `MISMATCH`. The `unit` column carries the most weight, because Supplement B records that the axis mixes per-copy, per-infection and per-generation rates; it should be filled row by row from the source and never inferred from the class.

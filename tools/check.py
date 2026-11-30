@@ -37,6 +37,8 @@ import re
 import subprocess
 import sys
 from collections import Counter
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import atoms  # noqa: E402
@@ -339,6 +341,33 @@ def main():
     for path in sorted(cited):
         if not os.path.exists(os.path.join(ROOT, path)):
             fail("paths", "the manuscript cites %s, which does not exist" % path)
+    # The guides link to generated files as well as sources. Check these
+    # links in the full validation, when the build outputs should exist.
+    guide_links = 0
+    if "--sources-only" not in sys.argv:
+        analysis_dir = Path(ROOT, "analysis")
+        for guide in ("README.md", "CLAUDE.md", "analysis/README.md"):
+            full = Path(ROOT, guide)
+            if not full.is_file():
+                fail("paths", "missing guide %s" % guide)
+                continue
+            linked = set()
+            for href in re.findall(r"\[[^\]\n]*\]\(([^()\s]+)\)", atoms.read_text(full)):
+                url = urlsplit(href)
+                if url.scheme or url.netloc or not url.path:
+                    continue
+                guide_links += 1
+                target = (full.parent / unquote(url.path)).resolve()
+                linked.add(target)
+                if not target.exists():
+                    fail("paths", "%s links to %s, which does not exist" % (guide, href))
+            if guide == "analysis/README.md":
+                entry_point = re.compile(r"""^if __name__\s*==\s*['"]__main__['"]\s*:""", re.M)
+                for script in sorted(analysis_dir.glob("*.py")):
+                    if script.resolve() not in linked and entry_point.search(atoms.read_text(script)):
+                        fail("paths", "%s has no link to analysis/%s" % (guide, script.name))
+            elif (analysis_dir / "README.md").resolve() not in linked:
+                fail("paths", "%s has no link to analysis/README.md" % guide)
     for folder, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if not (folder == ROOT and d in SCAN_SKIP)]
         for name in files:
@@ -353,12 +382,14 @@ def main():
                          % (os.path.relpath(os.path.join(folder, name), ROOT).replace(os.sep, "/"),
                             line, retired))
     if not failed("paths"):
-        ok("paths", "%d cited paths exist, and no retired file name appears" % len(cited))
+        ok("paths", "%d cited manuscript paths and %d local guide links checked, "
+                    "and no retired file name appears" % (len(cited), guide_links))
 
     # build
     generated = [os.path.join(ROOT, "build", "paper.md"),
                  os.path.join(ROOT, "build", "supplements.md"),
                  os.path.join(ROOT, "build", "companion.md"),
+                 os.path.join(ROOT, "build", "BRIEF.md"),
                  os.path.join(ROOT, "OPEN_QUESTIONS.md")]
     if os.path.exists(generated[0]) and "--sources-only" not in sys.argv:
         before = {p: atoms.read_text(p) for p in generated if os.path.exists(p)}

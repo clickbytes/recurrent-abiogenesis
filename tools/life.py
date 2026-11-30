@@ -126,21 +126,18 @@ def cmd_stat(args):
 
     # Supplement H marks every change with the direction it cut. The paper
     # tells a reader to weigh the authors' judgement by that ratio, so it is
-    # counted here rather than quoted from memory.
-    hist = os.path.join(ROOT, "manuscript", "supplements", "H-revision-history.md")
-    if os.path.exists(hist):
-        cuts = Counter()
-        for cell in re.findall(r"\|\s*([a-z ,]+?)\s*\|\s*$", atoms.read_text(hist), re.M):
-            if cell.startswith("against"):
-                cuts["against"] += 1
-            elif cell.startswith("for"):
-                cuts["for"] += 1
-            elif cell in ("neutral", "mixed"):
-                cuts[cell] += 1
-        if cuts:
-            head("History, by the direction each change cut")
-            print("  " + ", ".join("%s %d" % (k, cuts[k])
-                                   for k in ("against", "for", "neutral", "mixed") if cuts[k]))
+    # counted rather than quoted from memory -- by the parser in compile.py,
+    # because this command and that module once gave two different counts of
+    # the same rows.
+    import compile as brief
+    rows = brief.read_history_rows()
+    if rows:
+        cuts = Counter(d for _, _, d, _ in rows)
+        head("History, by the direction each change cut")
+        print("  %d recorded changes: %s"
+              % (len(rows), ", ".join("%s %d" % (k, cuts[k])
+                                      for k in ("against", "for", "neutral", "mixed")
+                                      if cuts[k])))
     return 0
 
 

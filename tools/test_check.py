@@ -138,6 +138,18 @@ CASES = [
          rel="manuscript/27-the-track-measuring-acquisition-of-competence.md",
          find="`analysis/exposure.py`", repl="`analysis/does-not-exist.py`",
          says="does-not-exist.py"),
+    dict(check="paths", sources_only=False,
+         rel="analysis/README.md",
+         find="](exposure.py)", repl="](missing-calculation.py)",
+         says="analysis/README.md links to missing-calculation.py"),
+    dict(check="paths", sources_only=False,
+         rel="analysis/README.md",
+         find="](exposure.py)", repl="](README.md)",
+         says="analysis/README.md has no link to analysis/exposure.py"),
+    dict(check="paths", sources_only=False,
+         rel="CLAUDE.md",
+         find="](analysis/README.md)", repl="](README.md)",
+         says="CLAUDE.md has no link to analysis/README.md"),
 ]
 
 BUILD_CASE = dict(
@@ -196,7 +208,7 @@ def main():
     width = max(len(c["check"]) for c in CASES + [BUILD_CASE])
     bad = 0
     for case in CASES:
-        passed, detail = run_case(case)
+        passed, detail = run_case(case, sources_only=case.get("sources_only", True))
         print("  %-7s %-*s %s" % ("seen" if passed else "NOT SEEN",
                                   width, case["check"], detail))
         bad += 0 if passed else 1

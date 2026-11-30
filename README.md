@@ -2,12 +2,13 @@
 
 **Is life still arising on Earth, and did it ever stop?** The question is posed as a bound on an origination rate rather than as a verdict. **Unpublished, not peer reviewed.**
 
-This is a research compendium, not a document. The manuscript is assembled from its parts, every number it asserts is computed from the record that produces it, and a validator fails the build when the prose and the record disagree.
+This research compendium assembles the manuscript from its source files. The build checks the counts quoted from the records against the expectations in [manuscript/EXPECT.json](manuscript/EXPECT.json). For scientific calculations, the [analysis guide](analysis/README.md) lists the commands, inputs and results that can be reproduced from this checkout.
 
 ```sh
 python build.py            # validate, then build everything into build/
-python build.py --check    # validate everything, including that the build is current
+python build.py --check    # validate the records and check the assembled Markdown
 python life.py stat        # what is here and what state it is in
+python tools/compile.py    # the whole state as one brief, for a reader or an agent
 ```
 
 Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make here and none is needed.
@@ -21,6 +22,8 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 | [`build/companion.md`](build/companion.md) | **the third-meaning claim, assembled from the same records** — what the material here does support, which is not what the title claims (D-0023) |
 | [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) | where the thinking forks, and what closing each fork unblocks |
 | [`TODO.md`](TODO.md) | outstanding work, marked for whether it needs work, a decision, or an answer from outside |
+| [`build/BRIEF.md`](build/BRIEF.md) | **the whole state of the project as one pasteable brief, generated** — what it holds, what it has already killed, and what it needs. Start here if you are auditing it |
+| [`build/BRIEF.md`](build/BRIEF.md) | **the whole state of the project as one pasteable brief, generated** — what it holds, what it has already killed, and what it needs. Start here if you are auditing it |
 
 Start with the abstract. It states the claim, then the results that run against it, which now outnumber what supports it: **no origin has been observed, no rate measured and no bound set**, and the abstract says so.
 
@@ -54,7 +57,7 @@ The records come in six kinds, and `git diff` shows text where the question is u
 | `life grep <pattern>` | search the records rather than the assembled text |
 | `life diff v3.2` | **what changed in meaning** since a tag: records added, fields changed, counts moved |
 
-`life diff` exists because the revision history was being written from memory. Its output is the row.
+`life diff` exists because the revision history was being written from memory. Its output is the row. `tools/compile.py` exists for the same reason one step out: a briefing for an outside reader had been written by hand three times, each time from memory, and one of those told an auditor that three laboratory systems record a watched origin — a version after the register had stopped supporting any. The brief is generated, and its own first run found three defects in the repository it describes.
 
 Its more uncomfortable facts came from these commands rather than from reading. `life orphans`: 28 of 81 claims underpin no conjecture, and 19 of 28 questions unblock nothing. `life levels`: three register records carried the paper's highest evidentiary level on sources read only as abstracts, for four versions, because records named no source in any field a tool could read — and once they did, **no record was left at that level**. `life provenance`: not one of the 81 clues rests on a source the repository can show was read in full. `life stat`: a question reported as answered in a commit message whose own record still said open.
 
@@ -83,15 +86,15 @@ The split is by **how durable a thing is**, because that is what went wrong befo
 | `decisions/` | the decisions that reformulated the hypothesis | **dated, numbered, never deleted**; a new one supersedes an old one |
 | `manuscript/companion/` | the companion document, same records, its own claim | assembled to `build/companion.md`; shares every check |
 | `manuscript/` | the narrative, one file per section | four tables are **markers**, rendered from the records at build time; `EXPECT.json` holds what the prose asserts about them |
-| `analysis/` | code and inputs for every computed number | runs on the standard library; says which input it lacks |
-| `figures/` | generated SVG | computed from `claims/`, so a regrading moves the chart |
+| [`analysis/`](analysis/README.md) | research scripts, available inputs and reproduction status | runs on the Python standard library |
+| `figures/` | generated SVG | Figure 1 is a schematic. Figure 8 reads the grade counts from `claims/` |
 | `sources/` | the author's dossiers and every external audit | kept whole, as received |
 | `tools/`, `build.py` | validate, assemble, generate | no dependencies |
 | `build/` | the assembled document | **tracked**, and the validator fails if it is stale |
 
 ## The checks
 
-`python build.py --check` verifies that every record has the fields its kind requires; that the grade distribution, the number of conjectures and the register's counts — computed from the records — are the ones the prose states, and that each sentence quoting them is still present; that every reference between records resolves, including each conjecture's clues; that every citation key exists in `references.bib` and every claim either cites or says why not; that no decision is active alongside one it supersedes; that each question's steps match its status; that register levels use the stated vocabulary and a record at the highest level names its source; that no text a reader is shown carries an unsubstituted token or a table split from its rows; that every repository path cited in the text exists and no retired file name appears anywhere; and that the committed build is what the sources produce now.
+`python build.py --check` validates record fields, grades and counts, the phrases listed in `manuscript/EXPECT.json`, references between records, citations, decision and question statuses, and the evidentiary levels in the register. It also checks manuscript formatting, cited repository paths and local file links in this README, `CLAUDE.md` and the analysis guide. Each runnable script at the top level of `analysis/` must have a link in the guide. The check regenerates the assembled Markdown and the open-question graph to detect stale copies. To check the numerical result of an analysis, run its command in the [analysis guide](analysis/README.md).
 
 Each check has been seen to fail on a deliberately broken input, and `python tools/test_check.py` repeats that for all twelve: it breaks one real file per check, asserts the right check fires with a message naming the file, and restores the file byte for byte. Between them they have caught, in this repository's own records: two counts in prose that disagreed with their tables, a decision recorded as superseding the one that superseded it, a conjecture citing a section as if it were a clue, a register record still carrying a signature the text beside it had withdrawn, and eight notes parsed into the bibliography as publications.
 
