@@ -6,9 +6,14 @@ Code and inputs for the computations reported in the manuscript. The point of th
 
 | | |
 | --- | --- |
-| `satellite_comparison.py` | Reproduces Section 23.1: the satellite RNA Ky against four deposited records |
+| `satellite_comparison.py` | Reproduces Section 23.1: the satellite RNA Ky against four deposited records. **Runs and reproduces** |
 | `results_satellite_comparison.txt` | Its output, with run date, interpreter version and input checksums |
 | `data/*.fasta` | The five public records, as fetched. Committed so that a later run compares against the same bytes |
+| `retrozyme_matching.py` | Implements the staged matching of Section 23.2. **Self-test only**: the method is auditable, the inputs are missing |
+| `error_load.py` | Harness for Section 3.3 and Supplement B. **Schema and checks only**: the 50 rows were never carried into this document set |
+| `data/error_rates_template.csv` | One row, the viroid, as a worked example of the schema. Its product is 0.9975, which is the 1.00 the manuscript reports |
+
+Two of the three scripts cannot produce their result yet, and both say so when run rather than failing quietly. That is deliberate: a script that states precisely which input it lacks is a smaller obstacle than a sentence in a supplement saying the work is outstanding.
 
 ## Re-running the satellite comparison
 
@@ -46,6 +51,18 @@ Two details worth recording because they test the specification rather than the 
 
 The denominators for D10038.1 and Z75876.1 exceed the Ky length because reference insertions inside the retained region are counted as columns, which the specification requires.
 
-## What is still missing
+## The retrozyme comparison, and why its number is in a different category
 
-The retrozyme comparison of Section 23.2 has no package and no code here. Its 212-sequence fragment set as used cannot be recovered; an equivalent can be rebuilt from the host genome and published supplementary data, and until that is done the figure of 202 of 212 stands as reported and unaudited.
+`retrozyme_matching.py` implements the staged matching described in the dossier — exact match, then one, two and three substitutions, then single-nucleotide indels within the same budget of three operations, whole fragments only, both strands — and its self-test fires each stage on constructed cases, so the logic can be checked today.
+
+What it cannot do is reproduce 202 of 212, and the reason is worth stating precisely because an earlier wording got it wrong. The 212 fragments were **contigs assembled from RNA-seq reads** in an iteration whose assembly was not kept. Assembly is not deterministic across software and parameters: a re-assembly from the same reads returns a different set of contigs, of different lengths, in a different number. So this is not a case of a lost file that could in principle be regenerated. The specific set is gone, and with it the denominator.
+
+What survives is the conclusion rather than the count. Assemble from the same public reads, run this script against the complete host genome, and report the proportion matched. A figure near 95 percent would support the published reading; a much lower one would not. Either way the result is a new measurement that happens to address the same question, not a reproduction.
+
+Two inputs are needed: the read accessions, which the dossier records as two RNA-seq datasets under one BioSample, and the host genome, which is public.
+
+## Supplement B's missing table
+
+`error_load.py` is the harness for it. Run with no table, it prints the column schema, the sources to fill it from, and every aggregate the filled table must reproduce — 50 estimates across 28 entities, the per-class medians, the six values above one error per genome that must all be per-infection rates, and the eleven per-copy measurements whose top two are 1.00 and 0.70.
+
+Run against a table, it recomputes everything and reports each check as `ok` or `MISMATCH`, so the filled table either reproduces Section 3.3 or names the statement that fails. The `unit` column carries the most weight, because Supplement B records that the axis mixes per-copy, per-infection and per-generation rates; it should be filled row by row from the source and never inferred from the class.

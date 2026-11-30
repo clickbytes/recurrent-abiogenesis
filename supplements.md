@@ -40,6 +40,8 @@ Section 3.3 and the Declarations both cite this supplement, and it was absent fr
 
 **What the restored supplement must contain, and does not yet.** One row per estimate, 50 in all, each carrying: entity; class; accession or strain where the compilation gives one; per-site rate with its units; genome length; the product; the unit of measurement, which is the critical column, because a rate measured per cell infection covers several rounds of copying and overstates the per-copy load; and the source row in the compilation. Until that table exists, the four aggregates below are the whole of the calculation available for checking.
 
+A harness for the table is deposited at `analysis/error_load.py`. Run without a table it prints the schema, the sources to fill each block of rows from, and every aggregate the filled table must reproduce; run against a table it recomputes the quantity and reports each of this section's claims as satisfied or contradicted. So the outstanding work is transcription rather than reconstruction, and whoever does it will know immediately whether the result still supports what Section 3.3 says. The one row available as a worked example, the viroid at 2.5 x 10^-3 per site over 399 nucleotides, gives 0.9975 — the 1.00 this section reports.
+
 | Class | Estimates | Median errors per genome per copy | Range |
 | --- | --- | --- | --- |
 | Viroid | 1 | 1.00 | 1.00 |
@@ -459,7 +461,8 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 | The 2026 mirror-life proposal cited through secondary reports | 2.3 |
 | The 83 percent cell-free RNA recovery figure in Section 20.2 has no reference | 2.0 |
 | ~~The package behind the satellite comparison of Section 23.1 is not in hand.~~ **Closed in version 2.4.** The comparison was rebuilt from the five public accessions and the stated alignment rule, reproduced every figure to the second decimal place, and its code, inputs and output are deposited in `analysis/` | raised and closed 2.4 |
-| **The package behind the retrozyme comparison of Section 23.2 is not in hand.** It exists only as a link to a conversation library and was never held with these documents. The 212-sequence fragment set as used cannot be recovered, though an equivalent can be rebuilt from public data | 2.4 |
+| **The retrozyme count of Section 23.2 is not reproducible.** The package exists only as a link to a conversation library, and the 212 fragments were assembled contigs: re-assembly from the same reads does not return the same set, so the denominator cannot be recovered by anyone. Reclassified in version 2.5 from *missing package* to *not reproducible*, which is a stronger statement against the paper. The matching rules are implemented in `analysis/retrozyme_matching.py`; what is outstanding is a fresh measurement, which needs the read accessions and an assembler | 2.4, reclassified 2.5 |
+| **The 50 rows of the error-load table.** A harness exists at `analysis/error_load.py` that checks a filled table against every aggregate Section 3.3 asserts, so the remaining work is transcription from the cited rate tables, with the `unit` column taken from the source row by row | 2.2, harness added 2.5 |
 | No independent second grading of the register, recommended since 1.7 | 1.7 |
 | The published structural clustering not applied to the register's sixteen records | 2.3 |
 
