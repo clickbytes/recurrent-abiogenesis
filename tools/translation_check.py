@@ -6,10 +6,12 @@ zakładana. To narzędzie niczego nie zmienia. Dla każdego pliku tekstowego,
 który istniał w tagu odniesienia, porównuje z nim stan bieżący w tym, co nie
 zależy od języka:
 
-    liczby          jako ciągi cyfr, bez separatorów: 96,462 i 96 462 dają te
-                    same ciągi 96 i 462, a 41.6 i 41,6 te same 41 i 6. Dzięki
-                    temu wynik nie zależy od zgadywania języka pliku, co
-                    zawiodło na pierwszym pliku mieszanym
+    liczby          jako ciągi cyfr po sklejeniu grup: kropka albo przecinek
+                    między cyframi znika, tak samo spacja przed grupą trzech
+                    cyfr. 1,108 i 1108 dają 1108; 96,462 i 96 462 dają 96462;
+                    41.6 i 41,6 dają 416. Wynik nie zależy od zgadywania
+                    języka pliku, co zawiodło na pierwszym pliku mieszanym.
+                    Cena: 41.6 i 416 są nieodróżnialne
     DOI i adresy    dosłownie
     identyfikatory  Q-029, D-0021, T-11, W-25, FM-Q07 i podobne
     kod             fragmenty w odwrotnych apostrofach, dosłownie
@@ -50,6 +52,11 @@ URL = re.compile(r"https?://[^\s|)\]}>\"']+")
 CODE = re.compile(r"`[^`\n]+`")
 IDENT = re.compile(r"(?<![\w-])(?:FM-)?(?:Q-?\d{2,3}|D-?\d{3,4}|T-\d{2}|W-?\d{1,2}|ENT-\d{3})\b")
 NUMBER = re.compile(r"\d+")
+# Separator między cyframi: kropka albo przecinek.
+INNER = re.compile(r"(?<=\d)[.,](?=\d)")
+# Spacja tysięcy: jedna do trzech cyfr, potem grupy po trzy. Znaki odstępu
+# podane numerami, żeby nie zależały od edytora.
+SPACED = re.compile(r"(?<![\d.,])\d{1,3}(?:[ %s%s]\d{3})+(?![\d])" % (chr(0xA0), chr(0x202F)))
 # Jedyna liczba, która ma prawo różnić się od odniesienia: bieżący numer
 # wersji pracy, podany raz, w jednym pliku. Każda zamknięta wersja go zmienia,
 # więc bez tego wyjątku narzędzie zgłaszałoby brak po każdym podbiciu wersji.
@@ -109,6 +116,8 @@ def invariants(text):
     prose = body
     for pattern in (URL, DOI, CODE, IDENT):
         prose = pattern.sub(" ", prose)
+    prose = SPACED.sub(lambda m: re.sub(r"\D", "", m.group(0)), prose)
+    prose = INNER.sub("", prose)
     inv["liczby"] = Counter(NUMBER.findall(prose))
     lines = body.split("\n")
     inv["budowa"] = Counter({
@@ -150,10 +159,10 @@ def describe(counter, limit=8):
 def self_test():
     """Przykłady sztuczne, nie dane: narzędzie musi zostać zobaczone, jak zawodzi."""
     en = ("---\nid: X1\nlevel: 3\ntitle: \"A thing\"\n---\n\n## Level\n\n"
-          "Of 96,462 clusters, 41.6 percent; see Q-029 and `life stat`. "
+          "1,108 bits. Of 96,462 clusters, 41.6 percent; see Q-029 and `life stat`. "
           "~~It was 4.~~ doi 10.1000/abc.1\n\n| a | b |\n| --- | --- |\n| 1 | 2 |\n")
     pl = ("---\nid: X1\nlevel: 3\ntitle: \"Rzecz\"\n---\n\n## Poziom\n\n"
-          "Z 96 462 klastrów 41,6 procent; zobacz Q-029 i `life stat`. "
+          "1108 bitów. Z 96 462 klastrów 41,6 procent; zobacz Q-029 i `life stat`. "
           "~~Było 4.~~ doi 10.1000/abc.1 ąęśćżźłó\n\n| a | b |\n| --- | --- |\n| 1 | 2 |\n")
     cases = [
         ("wierne tłumaczenie przechodzi", pl, False),
