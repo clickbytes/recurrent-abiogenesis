@@ -155,7 +155,7 @@ These block more than any item of work does.
 ## 5. Tooling
 
 - **[work] `life new` and `life set`.** Mutations valid by construction: `life set 11.3 certainty=C` would update the record, recompute `manuscript/EXPECT.json`, name the sentence to fix, and regenerate the figure — or refuse.
-- **[work] Tests for `tools/assemble.py`.** The validator has a negative test for each of its twelve checks (`tools/test_check.py`) and the commit gate has two test files; the assembler has none.
+- **[work] Tests for `tools/assemble.py`.** The validator has a negative test for each of its checks (`tools/test_check.py`) and the commit gate has two test files; the assembler has none.
 - **[work] A check between decisions and questions.** v3.6 left a question asserting what two decisions of the same version had withdrawn, and v3.9 reported a question answered whose record still said open. The second is now visible in `life stat`; the first has no check.
 - **[work] Prose citations as keys.** The records cite by key, the prose still cites by string.
 - **Rule for scripts that edit this repository:** no heredocs for anything containing a backslash, and no format strings over prose. Each has put a defect into a tagged version. The validator now refuses an unsubstituted token and a table split from its rows.

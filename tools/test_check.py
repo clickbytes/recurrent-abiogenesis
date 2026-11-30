@@ -156,6 +156,18 @@ CASES = [
          rel="manuscript/companion/01-the-claim.md",
          find="## 1. The claim", repl="## 1. The claim %d",
          says="01-the-claim.md"),
+    # The merged method directories, under the validator from v5.1.1. One
+    # case per rule: a local link that leads nowhere, and a reference to a
+    # record the main register does not hold.
+    dict(check="research",
+         rel="research/functional-memory/README.md",
+         find="](QUESTIONS.md)", repl="](NO-SUCH-FILE.md)",
+         says="NO-SUCH-FILE.md"),
+    dict(check="research",
+         rel="research/functional-memory/README.md",
+         find="# Functional memory before template replication",
+         repl="# Functional memory before template replication (see Q-999)",
+         says="Q-999"),
     dict(check="paths",
          rel="manuscript/27-the-track-measuring-acquisition-of-competence.md",
          find="`analysis/exposure.py`", repl="`analysis/does-not-exist.py`",

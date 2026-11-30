@@ -19,6 +19,8 @@ Checks:
   questions    status matches steps
   levels       register levels use the vocabulary; a level 4 record names a source
   text         no unsubstituted format token; no table split from its rows
+  research     local links and main-record references in the merged method
+               directories resolve
   paths        cited repository paths exist; retired file names do not appear
   build        the committed build is what the sources produce now
 
@@ -374,6 +376,47 @@ def main():
     if not failed("text"):
         ok("text", "%d files carry no unsubstituted token and no table split from its rows"
            % len(scan))
+
+    # research
+    # The method directories merged in v5.1 (D-0024): the functional-memory
+    # track and the README files of the archive. They are not evidence and
+    # carry no grades, so two things are checked and nothing else: that a
+    # local link leads somewhere, and that a reference to a record of the
+    # main register names a record that exists. The track numbers its own
+    # questions FM-Qnn and its own decisions FM-Dnnn; those are not matched,
+    # because the patterns below refuse an identifier preceded by a letter or
+    # a hyphen.
+    method_files = sorted(Path(ROOT, "research", "functional-memory").rglob("*.md"))
+    method_files += sorted(Path(ROOT, "analysis", "archive").rglob("README.md"))
+    known = set()
+    for group in groups:
+        known |= {fm["id"] for _, fm, _ in group if fm}
+    record_ref = re.compile(r"(?<![\w-])(Q-\d{3}|D-\d{4}|T-\d{2})\b")
+    n_links = n_refs = 0
+    for full in method_files:
+        rel = full.relative_to(ROOT).as_posix()
+        for number, line in enumerate(atoms.read_text(str(full)).split("\n"), 1):
+            for href in re.findall(r"\[[^\]\n]*\]\(([^()\s]+)\)", line):
+                url = urlsplit(href)
+                if url.scheme or url.netloc or not url.path:
+                    continue
+                target = (full.parent / unquote(url.path)).resolve()
+                # a link into build/ can only be checked once the build exists
+                if "--sources-only" in sys.argv and Path(ROOT, "build") in target.parents:
+                    continue
+                n_links += 1
+                if not target.exists():
+                    fail("research", "%s:%d links to %s, which does not exist"
+                         % (rel, number, href))
+            for ref in record_ref.findall(line):
+                n_refs += 1
+                if ref not in known:
+                    fail("research", "%s:%d refers to %s, and the main record has "
+                                     "no such entry" % (rel, number, ref))
+    if not failed("research"):
+        ok("research", "%d method files: %d local links resolve and %d references "
+                       "to the main record name existing entries"
+           % (len(method_files), n_links, n_refs))
 
     # paths
     cited = set(re.findall(
