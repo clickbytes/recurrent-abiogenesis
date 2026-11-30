@@ -45,3 +45,17 @@ From the attached 30 November report: no raw vesicle XLSX, full messy-chemistry 
 4. Return to the inherited vesicle, messy-chemistry and parent natural-lineage comparisons when their required source data are available. They are not closed by these new toy or computational models.
 
 The three detailed audit reports and four captured analysis outputs are checkpoints. Unexecuted original MATLAB/Rust simulations, unavailable supplements, unresolved metadata and unanalysed large datasets remain listed in the [FM-002 source ledger](SOURCES-FM002.md). The additional pruned microkinetic structural calculation was considered but is not part of the consolidated claim: deleting reverse initiation channels also removes leakage and changes the model boundary.
+
+## FM-003 planning update — 2026-11-30
+
+FM-A/FM-B and FM-Q02–Q08 retain their current statuses and work order. Add the complementary observation and classification audit track FM-C. The plan is documented in [FM-003-PL.md](FM-003-PL.md). Its new registers are provisional; no new empirical answer or natural-rate estimate is implied.
+
+| ID | Question and closure condition | Status |
+| --- | --- | --- |
+| FM-Q09 | For K01, what exactly was measured in Wu et al. 2016 and subsequent work? Complete source and supplement audit, source-data availability, reconstruction of cycles where possible, and ordinary null explanations including residual particles. | Open; first empirical archive target |
+| FM-Q10 | Which of E01–E12 have actually been tested for K01–K06 under relevant controls? Source-grounded evidence matrix including negative results and unidentifiable comparisons; systematic search log. | Open |
+| FM-Q11 | Can any archive identify a recurring, previously unresolved object class without selection on strangeness, and link it to independent sample metadata? Predefined blind pilot, controls, instrument limits, or documented infeasibility. | Open; D01 only after scale/access audit |
+| FM-Q12 | Do measured concentration or retention mechanisms (K06/D03) change establishment predictions of FM-A within compatible conditions? Reanalyse source data, state transfer/kinetic assumptions, separate passive retention and regeneration. | Open; linked to FM-Q04 and FM-Q07 |
+| FM-Q13 | Are observed precursor candidates compatible with S2 or S3, or ordinary products of existing lineages? Explicit provenance, initial-seeding bounds and detection controls, not a classification label. | Open; empirical, related to FM-Q06 |
+
+Do not count cases, infer heredity from morphology, or assert scientific novelty on the basis of missing search hits. If archival observations cannot identify a causal functional change, record that limitation and a prospective test. Keep FM-Q07 and FM-Q08 active in parallel; the catalogue is a means of choosing testable systems, not a substitute for mechanism. No generated master question status is altered.

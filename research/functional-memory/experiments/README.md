@@ -1,0 +1,43 @@
+# Rejestr eksperymentów E01–E12
+
+30 listopada 2026. **Wszystkie poniższe wpisy są proponowanymi pytaniami i porównaniami.** Nie jest to lista nowych doświadczeń, które na pewno nigdy nie były wykonane. Najpierw audyt publikacji i danych (w tym eksperymentów pod innymi nazwami), potem modelowanie, a badania laboratoryjne tylko tam, gdzie brakuje rozstrzygającej obserwacji.
+
+| ID | Pytanie prostym językiem | Co mierzyć / wynik wspierający | Kontrola lub wynik zawężający |
+| --- | --- | --- | --- |
+| E01 | Czy zalążek powstaje sam? | Pierwsze pojawienie się zdefiniowanego stanu przy ustalonym stanie początkowym i czasie. | Początkowy zasiew poniżej detekcji, skażenie, drobne cząstki przechodzące przez filtr, napływ. |
+| E02 | Czy struktura tylko rośnie, czy też się zmienia? | Przebieg składu, struktury i wcześniej określonej funkcji tego samego układu. | Kryształy, agregacja, dojrzewanie osadu, zmiana wielkości bez funkcji. |
+| E03 | Czy pamięta? | Różne historie, takie same późniejsze warunki, odmienny odczyt. | Bierne pozostałości, powolna relaksacja, adsorpcja, znane stany stabilne. |
+| E04 | Czy odnawia funkcję w nowym materiale? | Wymiana materiału mierzona niezależnie (np. znakowanie izotopowe); odtworzenie funkcji w nowych składnikach. | Stare rezerwuary, preferencyjna retencja, jedynie rozcieńczenie; bistabilność FM-001. |
+| E05 | Czy regeneruje działanie? | Powrót ustalonej funkcji po zaburzeniu i identyfikacja przyczynowego sprzężenia. | Ponowne utworzenie przez środowisko; sam kształt nie wystarcza. |
+| E06 | Czy nabywa nową zdolność? | Określona funkcja przed/po reorganizacji, w porównywalnym odczycie, z podanym progiem detekcji. | Gotowy katalizator lub funkcja dostarczona z zewnątrz; wzrost stężenia bez zmiany mechanizmu. |
+| E07 | Czy funkcja A otwiera drogę do funkcji B? | Wykazać przyczynowo, że produkt lub organizacja A umożliwia B; zaburzyć A, sprawdzić przywrócenie efektu. | Wspólne wymuszanie obu funkcji przez otoczenie, korelacja bez przyczynowości. |
+| E08 | Czy funkcje się kumulują? | Osobne pomiary A i B; po zmianie B pozostaje A, z uwzględnieniem kosztów i strat. | Funkcje zastępują się; jedna miara złożoności nie dowodzi progresu. |
+| E09 | Czy nowa funkcja pomaga utrzymać nosiciela? | Zmiana strumienia odnowy, strat lub szansy ustanowienia po przyczynowym zaburzeniu funkcji. | Korzyść rozproszona po środowisku, różna ekspozycja, retencja bez odnowy. |
+| E10 | Czy współdziałanie daje nową funkcję? | Porównać układy osobno i przy wymianie produktów; bilans, identyfikacja wspólnej funkcji. | Więcej materiału lub inne warunki po połączeniu, zwykłe sumowanie efektów. |
+| E11 | Czy nabywa samopowielanie? | Pierwszy stan propagujący się, dynamika po inicjacji, przetrwanie mimo strat. | Ukryty zalążek, aparatura narzucająca podział, skończony rozrost FM-002. |
+| E12 | Czy nabyta funkcja przechodzi dalej? | Co najmniej dwa odróżnialne warianty, transfer z udokumentowanym pochodzeniem, odtworzenie cechy, kontrole warunków. | Jedyny atraktor, bierne przenoszenie, wspólne środowisko; wcześniej założony mechanizm przekazu. |
+
+## Rejestr już istniejących doświadczeń — punkt wyjścia, nie audyt kompletności
+
+| Źródło / wcześniejsza praca | Pytania, których fragmenty dotyczy | Czego nie wnioskujemy |
+| --- | --- | --- |
+| Wu 2016 (K01) | E01/E02: powstawanie i zmiany cząstek w inkubacji; E04 tylko jako pytanie o przyszły test | Filtracja nie usuwa całego potencjalnego zasiewu; brak dowodu odnowy funkcji lub dziedziczenia. |
+| Chin 1998 (K02); Cosmidis 2016 (K03); McMahon 2019 (K04) | E01/E02 i kontrola morfologii | Nie jest to wykazanie kumulowania nowych funkcji. |
+| de Jong 2025, [DOI](https://doi.org/10.1002/anie.202504659) | E03: historia powierzchni i zatrzymany katalizator | Nie wykazano samoodnawianej pamięci. |
+| Matreux 2024 (K06) | E07/E09 jako mechanizm fizycznej koncentracji i reaktywności | Zewnętrzne wymuszanie nie jest funkcją samopodtrzymywaną. |
+| Jin 2024, [DOI](https://doi.org/10.1021/jacs.4c09114) | E06/E11: przełączanie stanów niereplikującego i replikującego | Nie wykazano przekazania wariantu foldameru; zaprojektowana chemia. |
+| Liu 2025, [DOI](https://doi.org/10.1038/s41929-025-01409-3) | E09: lokalny efekt katalizy w już istniejących replikatorach | Wzbogacenie składu nie jest szybkością powstawania życia. |
+| Sokolskyi i Baum 2026, [dane](https://doi.org/10.5061/dryad.fbg79cp99) | E12: nongenetyczny przekaz cechy populacji pęcherzyków w zadanym protokole | Nie wykazano nowych dziedzicznych wariantów; surowe XLSX pozostają nieprzeliczone w projekcie. |
+| FM-001 i FM-002 | E03–E05, E11, kontrole teoretyczne | Symulacje i kontrprzykłady nie są nowymi obserwacjami środowiskowymi. |
+
+Wpisy FM-002 są dziedziczone z jego raportu i rejestru, nie oznaczają nowej pełnej lektury. Zob. [źródła](../SOURCES-FM003.md).
+
+## Priorytety wykonania
+
+A. **Teoria i istniejące dane:** E03/E06/E07/E09 z FM-A, model inicjacji i strat, wrażliwość na rozmiar i retencję. K01: audyt dotychczasowych cykli i mierników; K06: rzeczywiste dane o zatężaniu. B. **Rozróżnienie mechanizmu:** E04/E05/E08, porównania z biernym przenoszeniem, odnową zwykłych atraktorów, zewnętrznym wymuszaniem. C. **Dziedziczenie:** E11/E12 z FM-B, dopiero po zdefiniowaniu jednostek, transmisji i niezależności. E10 jest badaniem wspomagającym, nie założeniem o obowiązkowej kolejności.
+
+Dla każdego konkretnego eksperymentu przed analizą: stan początkowy, jednostka niezależnej próby, funkcja, próg i okno obserwacji, model zerowy, źródła energii i materiału, straty, zasiew, wykrywalność, kryterium wyniku dodatniego i ujemnego. Nie wybierać funkcji po zobaczeniu efektu bez osobnego oznaczenia analizy eksploracyjnej.
+
+### Statusy do dalszego użycia
+
+proposed / prior-study-identified / data-available / data-unavailable / reanalysed / inconclusive / supported-in-specified-system / rejected-in-specified-system. Prowadzić rozdzielnie listę dawnych badań, projektów obliczeniowych, proponowanych testów laboratoryjnych i faktycznych wyników. Rejestrować również wyszukiwania bez trafień wraz z bazą, datą i zapytaniem. Na dziś **nie wykonano nowych eksperymentów ani nowych symulacji FM-003**.
