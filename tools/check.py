@@ -23,7 +23,10 @@ Checks:
 Exit status is non-zero if any check fails.
 
 Usage:
-    python tools/check.py [--quiet]
+    python tools/check.py [--quiet] [--sources-only]
+
+--sources-only skips the build comparison. build.py uses it before building,
+since sources that were just edited are by definition ahead of the build.
 """
 
 import json
@@ -267,7 +270,7 @@ def main():
     generated = [os.path.join(ROOT, "build", "paper.md"),
                  os.path.join(ROOT, "build", "supplements.md"),
                  os.path.join(ROOT, "OPEN_QUESTIONS.md")]
-    if os.path.exists(generated[0]):
+    if os.path.exists(generated[0]) and "--sources-only" not in sys.argv:
         before = {p: atoms.read_text(p) for p in generated if os.path.exists(p)}
         py = [sys.executable, "-I"]
         r1 = subprocess.run(py + [os.path.join(ROOT, "tools", "assemble.py"), "--no-html"],

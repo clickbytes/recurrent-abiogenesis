@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S3
 status: recorded
+introduced: v1.7-or-earlier
 cites: [belilla2019]
 sources:
   - "Belilla et al. 2019"

@@ -1,6 +1,6 @@
 # Recurrent Abiogenesis on Earth — Supplements
 
-Companion to `paper.md`. Section numbers cited here refer to that file.
+Companion to the manuscript assembled at `build/paper.md`. Section numbers cited here refer to it.
 
 ## Supplement A. Clues by kingdom
 
@@ -129,7 +129,7 @@ Two features of this table are the register's principal result.
 | L1 | RQ135 RNA, from an untemplated reaction | 135 nt | Origin observed; precursors identified and non-replicating | 4 | Evidence that a replicating precursor was present in the reaction |
 | L2 | Template derived from a transfer RNA of E. coli | not established | Origin observed; precursor identified and non-replicating | 4 | As L1. **The full text could not be obtained** after a search recorded in Supplement I, so the record still rests on the abstract, which attributes one sequenced clone to evolution from an *E. coli* tRNA. The abstract names neither the isoacceptor nor the clone's length, and the figure of 135 nucleotides sometimes attached to this record belongs to RQ135 from a different paper. Both the identification of the tRNA and the completeness of the controls remain open |
 | L3 | Replicons generated from DNA seeds by a transcription polymerase | various | Origin observed; precursor is DNA and does not self-replicate | 4 | As L1 |
-| G1 | Borgs, linear elements of Methanoperedens archaea | up to about 1 Mb | OR, NH, HU | 2 | Placement of the shared backbone genes in an established lineage of archaeal plasmids or viruses. **Partly met in version 2.6, against this record.** Joining the 40 single-copy marker families to the published structure-search sheets shows that **10 of the 40 have a hit above 200 bits with median pLDDT above 70 in at least one of seven genomes** — markers 1, 3, 6, 12, 15, 19, 21, 24, 25 and 32, with marker 1 reaching 1,108 bits against PDB 2P6R_A. The backbone cannot be described as lacking relatives, and the orphan signature OR is withdrawn from this record. Added in version 2.1. Mostly hypothetical proteins and a distinct evolutionary origin were reported in 2022; nanopore sequencing then gave 13 complete linear genomes sharing 40 backbone genes in two clades, with Borg cytochrome and surface-protein genes expressed above the host's own (Al-Shayeb et al., 2022; Schoelmerich et al., 2024). The host is inferred from sequence similarity, co-occurrence and CRISPR targeting, not demonstrated, which is why the record is at level 2 |
+| G1 | Borgs, linear elements of Methanoperedens archaea | up to about 1 Mb | NH, HU | 2 | Placement of the shared backbone genes in an established lineage of archaeal plasmids or viruses. **Partly met in version 2.6, against this record.** Joining the 40 single-copy marker families to the published structure-search sheets shows that **10 of the 40 have a hit above 200 bits with median pLDDT above 70 in at least one of seven genomes** — markers 1, 3, 6, 12, 15, 19, 21, 24, 25 and 32, with marker 1 reaching 1,108 bits against PDB 2P6R_A. The backbone cannot be described as lacking relatives, and the orphan signature OR is withdrawn from this record. Added in version 2.1. Mostly hypothetical proteins and a distinct evolutionary origin were reported in 2022; nanopore sequencing then gave 13 complete linear genomes sharing 40 backbone genes in two clades, with Borg cytochrome and surface-protein genes expressed above the host's own (Al-Shayeb et al., 2022; Schoelmerich et al., 2024). The host is inferred from sequence similarity, co-occurrence and CRISPR targeting, not demonstrated, which is why the record is at level 2 |
 
 Two records carry five signatures, R3 and P1, and they sit at opposite ends of the size range. Nothing between them carries more than three. The register's weight rests on two entries, one a population and one a group, and R3 is at evidentiary level 1.
 
@@ -390,6 +390,17 @@ Listed in the form in which they were read. None was read in full, and the notes
 Eight passes, 1.6 to 2.3. Each row is one substantive change, with the version that made it and the direction it cut: **for** the hypothesis, **against** it, or **neutral** where it altered method without favouring either side. This table replaces seven separate changelogs, which together ran to 140 lines and restated the same corrections in several places.
 
 The distribution is the point of keeping the record. Of 47 rows, 12 cut against the hypothesis and 6 cut for it. A reader deciding how much weight to give the paper's own judgement should use that ratio rather than any single section.
+
+### H.00 Changes in versions 3.0 and 3.1
+
+No claim changed in either. Both concern the form of the record, and are listed because the form is what failed before.
+
+| Ver | Change | Cut |
+| --- | --- | --- |
+| 3.0 | The single manuscript was split by durability: claims as one record each, the decisions that reformulated the hypothesis as dated records that supersede by reference, the open questions with their dependencies, and the narrative by section with its clue tables rendered from the claim records at build time. The extraction was verified at zero differences across all 81 rows | neutral |
+| 3.0 | A validator now fails the build when the grade distribution computed from the records differs from what the prose states. It refused two questions marked closed while they carried unfinished work, and the schema gained an *answered* status in consequence | neutral |
+| 3.1 | The restructure was audited against itself and nine places were found where the repository described a structure it did not have: paths to files that no longer existed, eight notes parsed into the bibliography as if they were publications, an evidence layer described and never built, and expectations fixed in code so that an honest regrading would have failed the build. Each is closed, and each new check was seen to fail on a deliberately broken input before it was trusted | neutral |
+| 3.1 | The what-if register, the register of entities and the open questions joined the claims as individual records, so the counts the prose quotes about them — twenty-three conjectures, sixteen natural records, seven without a demonstrated host — are computed and not asserted. Extraction was verified against the originals: every row identical except two cells, both corrections. Conjecture W21 had listed Section 14.1 among its clues, and no clue carries that number. Record G1 still showed the orphan signature in its signature cell after version 2.6 had withdrawn it in the text beside it | neutral |
 
 ### H.0 Changes in version 2.6
 

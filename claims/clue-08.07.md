@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: none
 status: recorded
+introduced: v1.7-or-earlier
 cites: [lukasik2018]
 sources:
   - "Lukasik et al. 2018"

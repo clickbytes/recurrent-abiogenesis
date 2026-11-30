@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S3
 status: recorded
+introduced: v1.7-or-earlier
 cites: [schuster1994, fontana1998]
 sources:
   - "Schuster et al. 1994"

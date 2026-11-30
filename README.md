@@ -28,23 +28,25 @@ The split is by **how durable a thing is**, because that is what went wrong befo
 
 | Directory | What it holds | How it changes |
 | --- | --- | --- |
-| `evidence/`, `references.bib` | sources and what was read of them | **append-only** — a misreading is corrected by a new entry, both stay |
+| `references.bib`, `sources/` | every source, with how far it was read and what was taken from it | **append-only** — a misreading is corrected by annotation, never by rewriting |
 | `claims/` | 81 graded clues, one file each | status and grade change; the statement does not |
 | `threads/` | the fourteen lines of argument | each has its own status and can die without taking the hypothesis with it |
-| `questions/` | open questions with dependencies | steps get checked; `OPEN_QUESTIONS.md` is generated from them |
+| `questions/` | open questions with dependencies | steps get checked; `OPEN_QUESTIONS.md` and Section 22 are both rendered from them |
+| `conjectures/` | the 23 what-ifs, each naming the clues it rests on | standing changes; the clue references are checked |
+| `register/` | 19 entities whose descent is undemonstrated | signatures and level change as searches are run |
 | `decisions/` | the twelve decisions that reformulated the hypothesis | **dated, numbered, never deleted**; a new one supersedes an old one |
-| `manuscript/` | the narrative, one file per section | clue tables are **markers**, rendered from `claims/` at build time |
+| `manuscript/` | the narrative, one file per section | four tables are **markers**, rendered from the records at build time; `EXPECT.json` holds what the prose asserts about them |
 | `analysis/` | code and inputs for every computed number | runs on the standard library; says which input it lacks |
 | `figures/` | generated SVG | computed from `claims/`, so a regrading moves the chart |
 | `sources/` | the author's dossiers and the external audit | kept whole, as received |
 | `tools/`, `build.py` | validate, assemble, generate | no dependencies |
 | `build/` | the assembled document | **tracked**, and the validator fails if it is stale |
 
-## The nine checks
+## The checks
 
-`python build.py --check` verifies: frontmatter completeness; that the grade distribution computed from the atoms is the one the prose states; that every thread, question, claim and decision reference resolves; that no decision is active alongside one it supersedes; that each question's steps match its status; that every claim names a source; that every repository path cited in the text exists; and that the committed build is what the sources produce now.
+`python build.py --check` verifies that every record has the fields its kind requires; that the grade distribution, the number of conjectures and the register's counts — computed from the records — are the ones the prose states, and that each sentence quoting them is still present; that every reference between records resolves, including each conjecture's clues; that every citation key exists in `references.bib` and every claim either cites or says why not; that no decision is active alongside one it supersedes; that each question's steps match its status; that every repository path cited in the text exists and no retired file name appears anywhere; and that the committed build is what the sources produce now.
 
-Two inconsistencies were found this way that four read-throughs had missed, and the schema itself was corrected once because the validator refused a question marked closed while it still carried unfinished work.
+Each check was seen to fail on a deliberately broken input before it was trusted. Between them they have caught, in this repository's own records: two counts in prose that disagreed with their tables, a decision recorded as superseding the one that superseded it, a conjecture citing a section as if it were a clue, a register record still carrying a signature the text beside it had withdrawn, and eight notes parsed into the bibliography as publications.
 
 ## What this paper is careful about
 
@@ -66,4 +68,4 @@ See [`questions/Q-001.md`](questions/Q-001.md).
 
 ## Citing
 
-[`CITATION.cff`](CITATION.cff). Cite the tag you read: `v2.6` is the manuscript as audited, `v3.0` is this structure. Nothing here is peer reviewed and the paper says so in its first line.
+[`CITATION.cff`](CITATION.cff). Cite the tag you read: `v2.6` is the manuscript as audited, `v3.0` the restructure, `v3.1` the restructure made consistent with itself. Nothing here is peer reviewed and the paper says so in its first line.

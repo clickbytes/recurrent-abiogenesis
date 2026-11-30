@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S1
 status: recorded
+introduced: v1.7-or-earlier
 cites: [halfmann2012, kelly2013, yuan2017]
 sources:
   - "Halfmann et al. 2012"

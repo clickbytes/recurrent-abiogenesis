@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S1
 status: recorded
+introduced: v1.7-or-earlier
 cites: [biebricher1986, biebricher1996]
 sources:
   - "Biebricher et al. 1986"

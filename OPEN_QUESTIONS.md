@@ -2,12 +2,12 @@
 
 **Generated from `questions/` by `tools/questions.py`. Do not edit by hand.**
 
-This is the branch point: where the thinking forks, what each fork would need to close, and what closing it would unblock. A question is `open` when work on it can start, `proposed` when it has been raised but not yet written into the manuscript, `answered` when the question as posed is settled and a residual task remains, and `closed` when nothing is left.
+This is the branch point: where the thinking forks, what each fork would need to close, and what closing it would unblock. The same records render Section 22 of the manuscript.
 
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 8 | work can start now |
-| `proposed` | 3 | raised, not yet in the manuscript |
+| `proposed` | 3 | raised, not yet argued in the manuscript |
 | `answered` | 2 | settled as posed, residual task remains |
 | `closed` | 2 | nothing left |
 
@@ -17,7 +17,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 ```
 Q-001  At what rate do replicon lineages appear and disappear in nature?
-  └─ unblocks Q-007  Is there any detector that does not presuppose the answer?
+  └─ unblocks Q-007  Is there any detector that does not assume the answer?
   └─ unblocks Q-010  Can a precursor and its product be captured in one series…
 Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
@@ -61,7 +61,7 @@ Closes when: A seeded-amplification screen on environmental samples with serial 
 
 Full entry: [`questions/Q-004.md`](questions/Q-004.md)
 
-### [ ] Q-005 · How many particles are active but yield no assignable reads?
+### [ ] Q-005 · How many particles are active but yield no reads?
 
 **open** · threads T-06
 
@@ -76,7 +76,7 @@ Closes when: A count of labelled particles against particles yielding assignable
 
 Full entry: [`questions/Q-005.md`](questions/Q-005.md)
 
-### [ ] Q-006 · Would a polymer of the other handedness be detectable at all?
+### [ ] Q-006 · Would a polymer of the other handedness be detectable at all, and at what abundance?
 
 **open** · threads T-06
 
@@ -92,7 +92,7 @@ Closes when: A spike-in of a defined mirror-image polymer into a real sample, re
 
 Full entry: [`questions/Q-006.md`](questions/Q-006.md)
 
-### [ ] Q-007 · Is there any detector that does not presuppose the answer?
+### [ ] Q-007 · Is there any detector that does not assume the answer?
 
 **open** · threads T-06, T-13 · blocked by Q-001
 
@@ -140,7 +140,7 @@ Closes when: A curve of origination and establishment against biological density
 
 Full entry: [`questions/Q-009.md`](questions/Q-009.md)
 
-### [ ] Q-010 · Can a precursor and its product be captured in one series outside a flask?
+### [ ] Q-010 · Can a precursor and its product be captured in one series of observations outside a flask?
 
 **open** · threads T-03, T-11 · blocked by Q-001
 
@@ -236,7 +236,7 @@ Closes when: The published clustering applied to this register's own records, wi
 
 Full entry: [`questions/Q-003.md`](questions/Q-003.md)
 
-### [x] Q-011 · Is the number of independent origins recoverable from sequence?
+### [x] Q-011 · For short replicators, is the number of origins recoverable from sequence at all?
 
 **closed** · threads T-11, T-12
 

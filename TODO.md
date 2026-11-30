@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v3.0**, after the restructure into a research compendium. Run `python build.py --check` before trusting any count in this file. The authoritative list of corrections and their history is Supplement H.6, in `manuscript/supplements/H-revision-history.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v3.1**, after the restructure was audited against itself and closed. Run `python build.py --check` before trusting any count in this file. The authoritative list of corrections and their history is Supplement H.6, in `manuscript/supplements/H-revision-history.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -48,17 +48,16 @@ Two limits are now known and must be built in from the start. **Presence-only da
 
 ---
 
-## 3a. The restructure — done, with what remains
+## 3a. The structure — closed at v3.1, with what remains
 
-Built in `v3.0`: `claims/` (81 atoms, extracted with zero differences against the original tables), `threads/`, `decisions/` (12), `questions/` (15), `manuscript/` split by section with clue tables rendered from atoms, `references.bib` (177 entries), `tools/` with a nine-check validator, `build.py`, `OPEN_QUESTIONS.md` generated, `CITATION.cff`.
+The restructure is finished and consistent with itself: 164 records in six kinds, four tables rendered from them, every claim linked to the bibliography by key, expectations held in data, and a validator each of whose checks has been seen to fail. What remains is transcription and decisions, not structure.
 
-What remains:
-
-- **[work] `evidence/` is scaffolded and empty.** The claim atoms carry source strings copied from the old tables, not citation keys. Linking the 81 claims to `references.bib` keys, and creating an evidence atom per source with its reading level, is the one piece of the migration still outstanding. Until it is done, `tools/refs.py --check` reports zero citation keys because the manuscript uses prose citations rather than keys.
-- **[work] Only 19 of 177 bibliography entries carry a DOI**, and 40 carry a reading level. Both are fields the old Markdown list never had, so filling them is transcription against the sources.
-- **[decide] A DOI for the repository.** `CITATION.cff` is in place and costs nothing. A Zenodo deposit means making unpublished work publicly citable, which is a decision rather than a step.
-- **[decide] Preregistration of the Q-001 analysis.** It is specified enough to register before running, which is the one defence against criteria that move after the result is seen.
-- **[work] A per-claim `introduced` field.** Every atom says `status: recorded`; none records which version introduced it, so the manuscript cannot yet be reconstructed as it stood at an earlier tag.
+- **[work] DOIs and reading levels in `references.bib`.** 23 of 172 entries carry a DOI and 46 a reading level; `python tools/refs.py --render` prints the current coverage. The older entries never had either field, so this is transcription against the sources. Three entries are known by DOI alone and carry no title or authors rather than invented ones: `hsvd2009`, `hdvwithinhost2016`, `chao1994`, the last with a year inferred from its PubMed record.
+- **[work] `introduced` is coarse.** Three clues are dated to v1.9 and the conjectures from W16 to v2.2, because the revision history says so; everything else reads `v1.7-or-earlier`. Refining it needs the earlier manuscript versions, which are in the dossier under `sources/`.
+- **[work] The three proposed questions are rendered, not argued.** Q-013 on species thresholds, Q-014 on deep-crust transport and Q-015 on architecture saturation now appear in Section 22 from their records. None has a section of its own, a conjecture, or a programme step, and each needs the literature pass the first twelve had.
+- **[work] What-if and programme cross-links.** Conjectures name their clues and that is checked; programme steps name the conjectures they serve only in prose, in Section 18.
+- **[decide] A DOI for the repository.** `CITATION.cff` is in place. A Zenodo deposit makes unpublished work publicly citable, which is a decision rather than a step.
+- **[decide] Preregistration of the Q-001 analysis.** Specified enough to register before running, which is the one defence against criteria that move after the result is seen.
 
 ## 4. Needs the author
 

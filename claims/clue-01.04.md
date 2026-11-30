@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: S3
 status: recorded
+introduced: v1.7-or-earlier
 cites: [meng2025]
 sources:
   - "Meng et al. 2025"

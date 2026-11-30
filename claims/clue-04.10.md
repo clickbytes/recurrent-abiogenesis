@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S1
 status: recorded
+introduced: v1.9
 cites: [krupovic2017]
 sources:
   - "Krupovic and Koonin 2017"

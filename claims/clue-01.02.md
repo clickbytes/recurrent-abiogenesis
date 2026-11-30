@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+introduced: v1.7-or-earlier
 cites: [sherwoodlollar2021]
 sources:
   - "Sherwood Lollar et al. 2021"

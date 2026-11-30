@@ -47,27 +47,7 @@ Two features of this table are the register's principal result.
 
 ### D.3 The records
 
-| ID | Entity | Size | Signatures | Level | Kill criterion |
-| --- | --- | --- | --- | --- | --- |
-| M1 | Hammerhead ribozyme | 50-60 nt | RC, MI, NC | 3 | Shared neutral-site history across the lineages carrying it |
-| M2 | HDV-like and CPEB3 ribozymes | 70-90 nt | RC, MI, NP | 3 | Sequence evidence that members across domains share neutral-site ancestry |
-| M3 | Twister, pistol, hatchet | 40-70 nt | RC, MI, HF | 3 | A single origin plus transfer, reconstructed from flanking sequence |
-| R1 | Viroids | about 250-400 nt | NC, NH, MI | 3 | Derivation of a family from a named retrozyme lineage |
-| R2 | Retrozymes, described in plants by Cervera et al. 2016, with *Jatropha curcas* among the host genomes carrying them | 150-700 bp | NC, MI | 3 | Proof the circles are transcription products, not autonomous. Downgraded to level 2-3 in version 2.0: the retrozyme long terminal repeat carries a promoter that directs transcription of the locus (Lezzhov et al., 2022; Lezzhov et al., 2025), so the observed RNA pool has two possible sources and RNA-to-RNA replication is inferred rather than separated from transcription |
-| R3 | Unassigned circular RNA set | median monomer 165 nt | NC, NH, MI, HF, HU | **1** | Per cluster, assignment to a known lineage or proof of cellular origin |
-| R4 | DmlaVdlRNA1, grapevine | 767 nt | NC, NH, MI | 2 | A DNA counterpart, or homology to a known lineage |
-| R5 | CCAV (contested) | small | HF, HU | **1** | Proof it is a host circular RNA, already the leading explanation |
-| P1 | Obelisks | 730-1340 nt | OR, NC, NH, NP, HF | 2-3 | Any detectable Oblin-1 homolog **outside the obelisk superfamily**, at sequence or fold level. Narrowed in version 2.6: a structural relative *within* the group now exists, since the globular domain of a hot-spring Oblin-1 superposes on the obelisk-alpha model at 3.817 A against 12.670 A for the best database hit, while the best external search score was E = 0.31. So the record stands on the absence of an ancestor outside the family, not on the absence of any relative |
-| P2 | Ambiviruses | about 1.5-5 kb | NC, MI, HU | 2-3 | Full placement of the polymerase in established lineages |
-| P3 | Zeta viruses | 324-999 nt | NC, MI, HU | 2-3 | Assignment of the reading frames to a known protein lineage. **Qualified in version 2.6:** the only structure work on these reading frames is prediction with pTM of 0.16 to 0.24, described as low-confidence by its own authors, and no external database search is reported. No orphan claim can rest on it in either direction |
-| P4 | Betaviroid-like RNAs | 286-685 nt | NC, MI, HU | 2-3 | As P3. **Qualified in version 2.6:** the only structure work on these reading frames is prediction with pTM of 0.16 to 0.24, described as low-confidence by its own authors, and no external database search is reported. No orphan claim can rest on it in either direction |
-| P5 | Deltaviruses | about 1,700 nt | NC, NH, MI | 3 | Identification of the cellular RNA the delta antigen derives from |
-| C1 | Parakaryon myojinensis | about 10 x 3 um | NP, HU | **N** | A second specimen yielding placeable sequence |
-| X1 | Yeast prion \[PSI+\] | no genome of its own | NC, NH | 3 | None available; what is contested is whether it bears on origins |
-| L1 | RQ135 RNA, from an untemplated reaction | 135 nt | Origin observed; precursors identified and non-replicating | 4 | Evidence that a replicating precursor was present in the reaction |
-| L2 | Template derived from a transfer RNA of E. coli | not established | Origin observed; precursor identified and non-replicating | 4 | As L1. **The full text could not be obtained** after a search recorded in Supplement I, so the record still rests on the abstract, which attributes one sequenced clone to evolution from an *E. coli* tRNA. The abstract names neither the isoacceptor nor the clone's length, and the figure of 135 nucleotides sometimes attached to this record belongs to RQ135 from a different paper. Both the identification of the tRNA and the completeness of the controls remain open |
-| L3 | Replicons generated from DNA seeds by a transcription polymerase | various | Origin observed; precursor is DNA and does not self-replicate | 4 | As L1 |
-| G1 | Borgs, linear elements of Methanoperedens archaea | up to about 1 Mb | OR, NH, HU | 2 | Placement of the shared backbone genes in an established lineage of archaeal plasmids or viruses. **Partly met in version 2.6, against this record.** Joining the 40 single-copy marker families to the published structure-search sheets shows that **10 of the 40 have a hit above 200 bits with median pLDDT above 70 in at least one of seven genomes** — markers 1, 3, 6, 12, 15, 19, 21, 24, 25 and 32, with marker 1 reaching 1,108 bits against PDB 2P6R_A. The backbone cannot be described as lacking relatives, and the orphan signature OR is withdrawn from this record. Added in version 2.1. Mostly hypothetical proteins and a distinct evolutionary origin were reported in 2022; nanopore sequencing then gave 13 complete linear genomes sharing 40 backbone genes in two clades, with Borg cytochrome and surface-protein genes expressed above the host's own (Al-Shayeb et al., 2022; Schoelmerich et al., 2024). The host is inferred from sequence similarity, co-occurrence and CRISPR targeting, not demonstrated, which is why the record is at level 2 |
+<!-- register -->
 
 Two records carry five signatures, R3 and P1, and they sit at opposite ends of the size range. Nothing between them carries more than three. The register's weight rests on two entries, one a population and one a group, and R3 is at evidentiary level 1.
 

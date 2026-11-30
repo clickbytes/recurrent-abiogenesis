@@ -47,10 +47,11 @@ So, in order:
 
 The repository was restructured in `v3.0` into a research compendium. The split is by **durability**, which is the distinction the paper violated for three revisions.
 
-- A source, once recorded, is not rewritten: `evidence/`, `references.bib`.
+- A source, once recorded, is not rewritten: `references.bib` and `sources/`. How far it was read is the `readinglevel` field; what was taken from it, and any later correction, is `annotation`. There is no separate evidence layer: at this size it would duplicate the bibliography.
 - A claim changes status and grade, not statement: `claims/`, one file per clue.
 - A reformulation of the hypothesis, a criterion or a falsifier is a **decision**: `decisions/`, dated, numbered, never deleted, superseding by reference.
 - A line of argument is a **thread**: `threads/`, with its own status, able to die without taking the hypothesis with it.
+- A conjecture and the clues it rests on: `conjectures/`. An entity whose descent is undemonstrated: `register/`. Both render their tables in the manuscript, and what the prose says about their counts is in `manuscript/EXPECT.json`.
 - A fork in the thinking is a **question**: `questions/`, with `blocks` and `blocked_by`; `OPEN_QUESTIONS.md` is generated and must not be hand-edited.
 - The narrative is `manuscript/`, one file per section, assembled in the order given by `ORDER.txt`. **Clue tables are markers**, rendered from `claims/` at build time, so a regrading changes the manuscript and the figures together.
 
@@ -58,12 +59,17 @@ The repository was restructured in `v3.0` into a research compendium. The split 
 
 **Never hand-edit a generated file.** `OPEN_QUESTIONS.md`, `build/`, `figures/*.svg` and `build/references.md` are output. Editing them is work that the next build discards.
 
+**A regrading is three edits, all in data.** The atom, `manuscript/EXPECT.json`, and the sentence that quotes the count. The validator says which of the three disagrees; none of them is code.
+
+**A check that has not been seen to fail is not a check.** When adding one, break an input on purpose, watch it fail with a message that names the file and the cause, then restore.
+
 **Never add a claim to the manuscript prose.** Add the atom; the table follows. The prose check exists because a count was changed in a table once without the sentence that quoted it.
 
 ## Practical
 
 - The paper is written in **English**; working conversation is in **Polish**. Commit messages in English.
 - One substantive change per commit. The message says what was overturned, not only what was added.
-- A version bump plus a tag marks a closed pass. Tags so far: `v2.4`, `v2.5`, `v2.6`.
+- A version bump plus a tag marks a closed pass. Tags so far: `v2.4`, `v2.5`, `v2.6`, `v3.0`, `v3.1`.
+- `python build.py` validates the sources and builds. `python build.py --check` validates everything including that the committed build is current, and is what to run before a commit.
 - Code lives in `analysis/`, runs on the standard library, and states which input it lacks when it cannot produce its result.
 - No tool is installed to solve a problem a short script can solve. There is no pandoc, LaTeX or make on this machine and the build does not need them.

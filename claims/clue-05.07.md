@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: S3
 status: recorded
+introduced: v1.9
 cites: [kipping2020, kipping2025]
 sources:
   - "Kipping 2020"

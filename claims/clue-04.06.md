@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S2
 status: recorded
+introduced: v1.7-or-earlier
 cites: [villanueva2021, koonin2005]
 sources:
   - "Villanueva et al. 2021"

@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+introduced: v1.7-or-earlier
 cites: [schopf1994, schopf2015]
 sources:
   - "Schopf 1994"

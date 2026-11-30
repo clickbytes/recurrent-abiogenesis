@@ -32,7 +32,11 @@ def run(label, args):
 
 def main():
     only_check = "--check" in sys.argv
-    steps = STEPS[:1] if only_check else STEPS
+    # --check verifies everything, including that the committed build is
+    # current. A normal run validates the sources, builds, and so has
+    # nothing stale left to find.
+    steps = STEPS[:1] if only_check else (
+        [("validate sources", ["tools/check.py", "--sources-only"])] + STEPS[1:])
     if "--quick" in sys.argv:
         steps = [(l, a + ["--no-html"] if a[0].endswith("assemble.py") else a)
                  for l, a in steps]
@@ -40,7 +44,7 @@ def main():
     for label, args in steps:
         if run(label, args) != 0:
             failed.append(label)
-            if label == "validate":
+            if label.startswith("validate"):
                 print("\nValidation failed; not building. Fix the sources first.")
                 return 1
     print()

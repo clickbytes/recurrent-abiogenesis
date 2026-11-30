@@ -6,6 +6,7 @@ certainty: C
 discriminates: 2
 strength: S3
 status: recorded
+introduced: v1.7-or-earlier
 cites: [yamaguchi2012]
 sources:
   - "Yamaguchi et al. 2012"

@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: S2
 status: recorded
+introduced: v1.7-or-earlier
 cites: [kretsch2025, ling2025]
 sources:
   - "Kretsch et al. 2025"

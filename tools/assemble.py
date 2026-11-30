@@ -2,120 +2,159 @@
 """Assemble the manuscript from its sections and atoms.
 
 There is no pandoc, LaTeX, quarto or make on this machine, and the build
-does not need them. This reads the section files in the order given by
-`manuscript/ORDER.txt`, renders every `<!-- claims: thread=T-NN -->`
-marker as a table generated from the claim atoms, and writes:
+does not need them. Sections are read in the order given by
+`manuscript/ORDER.txt`. Four markers are rendered from the atoms:
+
+    <!-- claims: thread=T-NN -->   the clue table of one thread
+    <!-- questions -->             the open questions, from questions/
+    <!-- conjectures -->           the what-if register, from conjectures/
+    <!-- register -->              the register of entities, from register/
+
+Output:
 
     build/paper.md          the assembled manuscript
     build/supplements.md    the assembled supplements
     build/paper.html        both, in one self-contained page
 
-The clue tables are **generated, not stored**. Editing a claim atom
-changes the manuscript on the next build, which is the point of the split:
-the grade distribution, the figures and the prose can no longer disagree
-with each other without a check failing.
+Tables are generated, not stored: editing an atom changes the manuscript
+on the next build, and tools/check.py fails when the two disagree.
 
 Usage:
-    python tools/assemble.py
-    python tools/assemble.py --no-html
+    python tools/assemble.py [--no-html]
 """
 
 import html
-import io
 import os
 import re
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MARKER = re.compile(r"^<!-- claims: thread=(T-\d+) -->$", re.M)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import atoms  # noqa: E402
 
-CERT = {"A": "undisputed", "B": "one study or specimen", "C": "disputed or our inference"}
-
-
-def frontmatter(path):
-    text = io.open(path, encoding="utf-8").read()
-    end = text.find("\n---\n", 4)
-    fm = {}
-    for line in text[4:end].split("\n"):
-        m = re.match(r"^([a-z_]+):\s*(.*)$", line)
-        if m:
-            fm[m.group(1)] = m.group(2).strip().strip('"')
-    return fm, text[end + 5:]
+ROOT = atoms.ROOT
+CLAIMS_MARKER = re.compile(r"^<!-- claims: thread=(T-\d+) -->$", re.M)
+STATUS_WORD = {"open": "open", "proposed": "proposed", "answered": "answered",
+               "closed": "closed"}
 
 
-def section(body, name):
+def natural(key):
+    return [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", key)]
+
+
+def raw_section(body, name):
+    """Section text with its line structure kept, for multi-paragraph prose."""
     m = re.search(r"^## %s\s*\n(.*?)(?=^## |\Z)" % re.escape(name), body, re.S | re.M)
-    return " ".join(m.group(1).split()) if m else ""
+    return m.group(1).strip() if m else ""
 
 
-def load_claims():
-    d = os.path.join(ROOT, "claims")
-    out = []
-    for name in sorted(os.listdir(d)):
-        if not name.endswith(".md"):
-            continue
-        fm, body = frontmatter(os.path.join(d, name))
-        sources = re.findall(r"^  - \"(.*)\"$",
-                             io.open(os.path.join(d, name), encoding="utf-8").read(), re.M)
-        out.append({
-            "id": fm["id"], "thread": fm["thread"],
-            "certainty": fm["certainty"], "discriminates": fm["discriminates"],
-            "strength": fm["strength"],
-            "observed": section(body, "What was observed"),
-            "reading": section(body, "How it reads under the hypothesis"),
-            "standard": section(body, "The standard explanation"),
-            "sources": sources,
-        })
-    return out
-
-
-def render_table(claims, thread):
-    rows = [c for c in claims if c["thread"] == thread]
-    rows.sort(key=lambda c: [int(x) for x in c["id"].split(".")])
+def render_claims(thread):
+    rows = [(fm, body) for _, fm, body in atoms.load("claims") if fm["thread"] == thread]
+    rows.sort(key=lambda r: natural(r[0]["id"]))
     if not rows:
         return "*No numbered clues in this thread.*"
     out = ["| No. | Clue | Reading under the hypothesis | Standard explanation | Grade | Tag | Source |",
            "| --- | --- | --- | --- | --- | --- | --- |"]
-    for c in rows:
+    for fm, body in rows:
         out.append("| %s | %s | %s | %s | %s%s | %s | %s |" % (
-            c["id"], c["observed"], c["reading"], c["standard"],
-            c["certainty"], c["discriminates"], c["strength"],
-            "; ".join(c["sources"])))
+            fm["id"], atoms.section(body, "What was observed"),
+            atoms.section(body, "How it reads under the hypothesis"),
+            atoms.section(body, "The standard explanation"),
+            fm["certainty"], fm["discriminates"], fm["strength"],
+            "; ".join(atoms.aslist(fm, "sources"))))
     return "\n".join(out)
 
 
+def render_conjectures():
+    rows = [(fm, body) for _, fm, body in atoms.load("conjectures")]
+    rows.sort(key=lambda r: natural(r[0]["id"]))
+    out = ["| ID | What if | Clues | Test | Standing today |",
+           "| --- | --- | --- | --- | --- |"]
+    for fm, body in rows:
+        out.append("| %s | %s | %s | %s | %s |" % (
+            fm["id"], atoms.section(body, "What if"), atoms.section(body, "Rests on"),
+            atoms.section(body, "Test"), atoms.section(body, "Standing today")))
+    return "\n".join(out)
+
+
+REGISTER_ORDER = "MRPCXLG"
+
+
+def render_register():
+    rows = [(fm, body) for _, fm, body in atoms.load("register")]
+    rows.sort(key=lambda r: (REGISTER_ORDER.index(r[0]["id"][0]), natural(r[0]["id"])))
+    out = ["| ID | Entity | Size | Signatures | Level | Kill criterion |",
+           "| --- | --- | --- | --- | --- | --- |"]
+    for fm, body in rows:
+        out.append("| %s | %s | %s | %s | %s | %s |" % (
+            fm["id"], atoms.section(body, "Entity"), atoms.section(body, "Size"),
+            atoms.section(body, "Signatures"), atoms.section(body, "Level"),
+            atoms.section(body, "Kill criterion")))
+    return "\n".join(out)
+
+
+def render_questions():
+    out = []
+    for _, fm, body in atoms.load("questions"):
+        label = fm["id"].replace("Q-0", "Q").replace("Q0", "Q")
+        number = int(fm["id"].split("-")[1])
+        head = "**Q%d. %s**" % (number, fm["title"])
+        discussion = raw_section(body, "Discussion")
+        if discussion:
+            out.append("%s %s" % (head, discussion))
+        else:
+            parts = ["%s *Status: %s.*" % (head, STATUS_WORD.get(fm["status"], fm["status"]))]
+            stands = atoms.section(body, "Where it stands")
+            closes = atoms.section(body, "What would close it")
+            caveat = atoms.section(body, "Caveat")
+            if stands:
+                parts.append(stands)
+            if closes:
+                parts.append("*What would close it:* " + closes)
+            if caveat:
+                parts.append("*Caveat:* " + caveat)
+            out.append(" ".join(parts))
+        out.append("")
+    return "\n".join(out).rstrip()
+
+
 def read_order(folder):
-    path = os.path.join(ROOT, folder, "ORDER.txt")
     names = []
-    for line in io.open(path, encoding="utf-8"):
+    for line in atoms.read_text(os.path.join(ROOT, folder, "ORDER.txt")).split("\n"):
         line = line.strip()
         if line and not line.startswith("#"):
             names.append(line)
     return names
 
 
-def assemble(folder, claims):
-    parts, rendered = [], 0
+def assemble(folder):
+    parts, counts = [], {"claims": 0, "questions": 0, "conjectures": 0, "register": 0}
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
-            print("  missing section: %s" % name)
-            continue
-        text = io.open(path, encoding="utf-8").read()
+            raise SystemExit("ORDER.txt names a section that does not exist: %s/%s"
+                             % (folder, name))
+        text = atoms.read_text(path)
 
-        def sub(m):
-            nonlocal rendered
-            rendered += 1
-            return render_table(claims, m.group(1))
+        def claims_sub(m):
+            counts["claims"] += 1
+            return render_claims(m.group(1))
 
-        parts.append(MARKER.sub(sub, text).rstrip())
-    return "\n\n".join(parts) + "\n", rendered
+        text = CLAIMS_MARKER.sub(claims_sub, text)
+        for marker, key, fn in (("<!-- questions -->", "questions", render_questions),
+                                ("<!-- conjectures -->", "conjectures", render_conjectures),
+                                ("<!-- register -->", "register", render_register)):
+            if marker in text:
+                counts[key] += text.count(marker)
+                text = text.replace(marker, fn())
+        parts.append(text.rstrip())
+    return "\n\n".join(parts) + "\n", counts
 
 
 def to_html(title, *docs):
     def inline(t):
         t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
         t = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", t)
+        t = re.sub(r"~~(.+?)~~", r"<s>\1</s>", t)
         t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
         t = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img alt="\1" src="../\2">', t)
         t = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', t)
@@ -196,30 +235,40 @@ def to_html(title, *docs):
 
 
 def main():
-    claims = load_claims()
     os.makedirs(os.path.join(ROOT, "build"), exist_ok=True)
+    paper, c1 = assemble("manuscript")
+    sups, c2 = assemble(os.path.join("manuscript", "supplements"))
+    atoms.write_text(os.path.join(ROOT, "build", "paper.md"), paper)
+    atoms.write_text(os.path.join(ROOT, "build", "supplements.md"), sups)
 
-    paper, n1 = assemble("manuscript", claims)
-    sups, n2 = assemble(os.path.join("manuscript", "supplements"), claims)
+    def describe(c):
+        return ", ".join("%d %s" % (v, k) for k, v in c.items() if v) or "no markers"
 
-    io.open(os.path.join(ROOT, "build", "paper.md"), "w",
-            encoding="utf-8", newline="\n").write(paper)
-    io.open(os.path.join(ROOT, "build", "supplements.md"), "w",
-            encoding="utf-8", newline="\n").write(sups)
-    print("build/paper.md        %6d lines, %2d clue tables generated from atoms"
-          % (paper.count("\n"), n1))
-    print("build/supplements.md  %6d lines, %2d clue tables" % (sups.count("\n"), n2))
+    print("build/paper.md        %6d lines; rendered: %s" % (paper.count("\n"), describe(c1)))
+    print("build/supplements.md  %6d lines; rendered: %s" % (sups.count("\n"), describe(c2)))
 
     if "--no-html" not in sys.argv:
         page = to_html("Recurrent Abiogenesis on Earth", paper, "\n---\n", sups)
-        io.open(os.path.join(ROOT, "build", "paper.html"), "w",
-                encoding="utf-8", newline="\n").write(page)
+        atoms.write_text(os.path.join(ROOT, "build", "paper.html"), page)
         print("build/paper.html      %6d bytes" % len(page))
 
-    rows = sum(1 for line in paper.split("\n") if re.match(r"^\| \d+\.\d+ \|", line))
-    print("\n%d claim rows rendered from %d atoms." % (rows, len(claims)))
-    if rows != len(claims):
-        print("MISMATCH: every claim should appear exactly once.")
+    both = paper + sups
+    problems = []
+    # claim and conjecture rows live in the manuscript, register rows in the
+    # supplements; the supplements also hold version tables whose first cell
+    # looks like a clue number, so each kind is counted where it belongs.
+    for label, pattern, folder, where in (
+            ("claim", r"^\| \d+\.\d+ \|", "claims", paper),
+            ("conjecture", r"^\| W\d+ \|", "conjectures", paper),
+            ("register record", r"^\| [MRPCXLG]\d \|", "register", sups)):
+        rendered = len(re.findall(pattern, where, re.M))
+        have = len(atoms.load(folder))
+        if rendered != have:
+            problems.append("%d %s rows rendered from %d atoms" % (rendered, label, have))
+    if "<!--" in both:
+        problems.append("an unrendered marker remains in the output")
+    if problems:
+        print("\nMISMATCH: " + "; ".join(problems))
         return 1
     return 0
 

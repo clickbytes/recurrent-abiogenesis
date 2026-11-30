@@ -23,7 +23,7 @@
 19-strength-of-the-case-limitations-and-conclusions.md
 20-the-decisive-experiment.md
 21-line-13-the-catalogue-is-an-instrument.md
-22-twelve-questions-and-what-has-already-been-asked.md
+22-open-questions-and-what-has-already-been-asked.md
 23-the-author-s-own-analyses-and-what-they-cost-the.md
 24-what-would-harden-this-hypothesis.md
 25-a-model-of-the-rate.md

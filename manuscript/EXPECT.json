@@ -2,13 +2,35 @@
   "_comment": "What the prose asserts about the records. tools/check.py computes each value from the atoms and compares it, and requires each phrase to occur in the manuscript. A regrading changes the atom, this file, and the sentence; the check says which of the three disagrees.",
   "claims": {
     "total": 81,
-    "by_power": {"2": 9, "1": 43, "0": 29},
-    "certainty_at_power_2": {"A": 7, "B": 1, "C": 1},
+    "by_power": {
+      "2": 9,
+      "1": 43,
+      "0": 29
+    },
+    "certainty_at_power_2": {
+      "A": 7,
+      "B": 1,
+      "C": 1
+    },
     "phrases": [
       "The register holds 81 clues",
       "2 for 9 of them, 1 for 43, and 0 for 29",
       "seven A2, one B2 and one C2",
       "29 of 81 clues have no discriminating power"
+    ]
+  },
+  "conjectures": {
+    "total": 23,
+    "phrases": [
+      "Twenty-three conjectures follow from the hypothesis"
+    ]
+  },
+  "register": {
+    "total": 19,
+    "natural": 16,
+    "host_unknown": 7,
+    "phrases": [
+      "Seven of the sixteen natural records carry the host-unknown flag HU"
     ]
   }
 }
