@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+cites: [ho2011, duchene2016]
 sources:
   - "Ho et al. 2011"
   - "Duchene et al. 2016"

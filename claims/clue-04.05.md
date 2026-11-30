@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+cites: [alshayeb2022, kiguchi2025]
 sources:
   - "Al-Shayeb et al. 2022"
   - "Kiguchi et al. 2025"

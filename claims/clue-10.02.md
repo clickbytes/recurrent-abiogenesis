@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S2
 status: recorded
+cites: [ochman1999, kuo2009]
 sources:
   - "Ochman, Elwyn and Moran 1999"
   - "Kuo and Ochman 2009"

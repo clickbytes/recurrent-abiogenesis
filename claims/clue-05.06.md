@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S3
 status: recorded
+cites: [vaitilingom2012]
 sources:
   - "Vaitilingom et al. 2012"
   - "this paper"

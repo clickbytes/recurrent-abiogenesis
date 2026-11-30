@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S3
 status: recorded
+cites: [glavin2025]
 sources:
   - "Glavin et al. 2025"
 ---

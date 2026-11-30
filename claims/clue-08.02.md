@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: none
 status: recorded
+cites: [sage2011, blount2018]
 sources:
   - "Sage et al. 2011"
   - "Blount, Lenski and Losos 2018"

@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S3
 status: recorded
+cites: [raup1983]
 sources:
   - "Raup and Valentine 1983"
 ---

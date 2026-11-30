@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: none
 status: recorded
+cites: [nowack2008, coale2024]
 sources:
   - "Nowack et al. 2008"
   - "Coale et al. 2024"

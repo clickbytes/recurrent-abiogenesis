@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: none
 status: recorded
+cites: [salehiashtiani2001]
 sources:
   - "Salehi-Ashtiani and Szostak 2001"
 ---

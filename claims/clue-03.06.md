@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+cites: [catalan2019, lee2022]
 sources:
   - "Catalan et al. 2019"
   - "Lee and Koonin 2022"

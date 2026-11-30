@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S2
 status: recorded
+cites: [randau2005, digiulio2009]
 sources:
   - "Randau et al. 2005"
   - "Di Giulio 2009"

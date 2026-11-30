@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S2
 status: recorded
+cites: [leipe1999]
 sources:
   - "Leipe, Aravind and Koonin 1999"
 ---

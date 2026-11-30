@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S3
 status: recorded
+cites: [moody2024]
 sources:
   - "Moody et al. 2024"
 ---

@@ -6,29 +6,35 @@ Reading level is recorded for every entry: how far this work read the source, no
 
 | Reading level | Entries |
 | --- | --- |
-| `full-text` | 8 |
-| `abstract` | 30 |
-| `secondary` | 2 |
-| `unstated` | 137 |
+| `full-text` | 12 |
+| `abstract` | 29 |
+| `search-extract` | 2 |
+| `secondary` | 3 |
+| `unstated` | 126 |
 
 ## Entries
 
+- **`gse63586`** — NCBI GEO series GSE63586: samples GSM1553177 and GSM1553178, runs SRX767062 and SRX767063
+- **`satelliterecords`** — GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1
+- **`hsvd2009`** —  `[full-text]`
+- **`hdvwithinhost2016`** —  `[full-text]`
+- **`nbt2t2024`** — Complete genome assembly of Nicotiana benthamiana, NbT2T, accession GWHFGPU00000000.1
+- **`obeliskocean2025`** — Viroid-like obelisk agents are widespread in the ocean and exceed the abundance of RNA viruses in the prokaryotic fraction `[search-extract]`
+- **`obeliskhotspring2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily `[full-text]`
+- **`btn2026`** — Bivalve Transmissible Neoplasia Group, University of Cambridge: group web page `[secondary]`
 - **`abrahao2018`** — Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere
 - **`abreu2007`** — Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment `[abstract]`
 - **`aguerayarcas2024`** — Computational life: how well-formed, self-replicating programs emerge from simple interaction
 - **`aiewsakun2016`** — Time-dependent rate phenomenon in viruses
-- **`alshayebetal2022nd`** — 
-- **`alshayeb2022`** — Borgs are giant genetic elements with potential to expand metabolic capacity
+- **`alshayeb2022`** — Al-Shayeb, B. et al. (2022). Borgs are giant genetic elements with potential to expand metabolic capacity. Nature 610, 731-736.
 - **`baezortega2019`** — Somatic evolution and global expansion of an ancient transmissible cancer lineage
 - **`barrick2023`** — Fitness in the long-term evolution experiment with Escherichia coli
 - **`becraft2021`** — Evolutionary stasis of a deep subsurface microbial lineage
 - **`belilla2019`** — Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area
 - **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase
-- **`biebricher1986`** — Template-free RNA synthesis by Q-beta replicase
-- **`biebricher1986a`** — Template-free RNA synthesis by Qbeta replicase `[abstract]`
+- **`biebricher1986`** — Biebricher, C. K., Eigen, M. and Luce, R. (1986). Template-free RNA synthesis by Q-beta replicase. Nature 321, 89-91. `[abstract]`
 - **`biebricher1993`** — Template-directed and template-free RNA synthesis by Qbeta replicase `[abstract]`
 - **`biller2014`** — Bacterial vesicles in marine ecosystems
-- **`bivalvetransmissibleneoplasind`** — 
 - **`blattner1997`** — The complete genome sequence of Escherichia coli K-12 `[abstract]`
 - **`blount2018`** — Contingency and determinism in evolution: replaying life's tape
 - **`borges2022`** — Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes
@@ -36,28 +42,26 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`caetanoanolles2023`** — A critical analysis of the current state of virus taxonomy `[abstract]`
 - **`catalan2019`** — Parsimonious scenario for the emergence of viroid-like replicons de novo
 - **`cervera2016`** — Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs `[abstract]`
+- **`chao1994`** —  `[abstract]`
 - **`chetverin1991`** — On the nature of spontaneous RNA synthesis by Qbeta replicase `[abstract]`
 - **`chetverin1997`** — Nonhomologous RNA recombination in a cell-free system: evidence for a transesterification mechanism guided by secondary structure `[secondary]`
 - **`cleland2007`** — Epistemological issues in the study of microbial life: alternative terran biospheres? Stud
 - **`coale2024`** — Nitrogen-fixing organelle in a marine alga
-- **`completegenomeassemblyofnico2024`** — , 1928-1943
-- **`completegenomeofnicotianabennd`** — 
 - **`darwin1871`** — Letter to J
 - **`davies2005`** — Finding a second sample of life on Earth
 - **`davies2009`** — Signatures of a shadow biosphere
-- **`dellanno2004`** — DOI 10
+- **`dellanno2004`** —  `[full-text]`
 - **`digiulio2009`** — Formal proof that the split genes of tRNAs of Nanoarchaeum equitans are an ancestral character
 - **`diener2016`** — Viroids: "living fossils" of primordial RNAs? Biol
 - **`drake1991`** — A constant rate of spontaneous mutation in DNA-based microbes
-- **`duchene2016`** — Genome-scale rates of evolutionary change in bacteria
-- **`duchene2016a`** — Genome-scale rates of evolutionary change in bacteria `[abstract]`
+- **`duchene2016`** — Duchene, S. et al. (2016). Genome-scale rates of evolutionary change in bacteria. Microb. Genom. 2, e000094. (dagger) `[abstract]`
 - **`dvorak2014`** — Synechococcus: 3 billion years of global dominance
 - **`eigen1971`** — Selforganization of matter and the evolution of biological macromolecules
+- **`elena2001`** —  `[full-text]`
 - **`endo2025`** — Cell-free RNA in seawater `[full-text]`
 - **`fontana1998`** — Continuity in evolution: on the nature of transitions
 - **`forgia2023`** — Hybrids of RNA viruses and viroid-like elements replicate in fungi
 - **`gago2009`** — Extremely high mutation rate of a hammerhead viroid
-- **`genbanknd`** — 
 - **`ghafari2021`** — A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses
 - **`gianni2026`** — A self-replicating ribozyme of 45 nucleotides
 - **`giovannoni2005`** — Genome streamlining in a cosmopolitan oceanic bacterium
@@ -67,25 +71,23 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`gutekunst2018`** — Clonal genome evolution and rapid invasive spread of the marbled crayfish
 - **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake
 - **`haba2025`** — The genomic origin of the London Underground mosquito
-- **`hajimoradetal2009nd`** — 
-- **`hajimorad2009`** — De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts
-- **`halfmann2012`** — Prions are a common mechanism for phenotypic inheritance in wild yeasts
-- **`halfmann2012a`** — Prions are a common mechanism for phenotypic inheritance in wild yeasts `[full-text]`
+- **`hajimorad2009`** — Hajimorad, M. R., Ghabrial, S. A. and Roossinck, M. J. (2009). De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts. Arch. Virol. 154, 137-140.
+- **`halfmann2012`** — Halfmann, R. et al. (2012). Prions are a common mechanism for phenotypic inheritance in wild yeasts. Nature 482, 363-368. (dagger) `[full-text]`
 - **`harada2026`** — Sukunaarchaeum mirabile and the limit of genome reduction
 - **`herron2019`** — De novo origins of multicellularity in response to predation
 - **`hess2021`** — Lightning strikes as a major facilitator of prebiotic phosphorus reduction on early Earth
 - **`heuer2020`** — Temperature limits to deep subseafloor life in the Nankai Trough subduction zone
 - **`hill1983`** — Does Qbeta replicase synthesize RNA in the absence of template? Nature 301, 350-352 `[abstract]`
 - **`ho2011`** — Time-dependent rates of molecular evolution
-- **`hopstuntviroidfifteenyearsernd`** —  `[full-text]`
 - **`hou2024`** — Artificial intelligence redefines RNA virus discovery
 - **`hume2019`** — Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll
 - **`ictv2026`** — Master Species List and ratified taxonomy proposals
 - **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons
-- **`jenkins2000`** — , PMID 10654264, and Elena, S `[abstract]`
+- **`jenkins2000`** —  `[abstract]`
 - **`jerome2022`** — Catalytic synthesis of polyribonucleic acid on prebiotic rock glasses
 - **`johnson2003`** — Fluxes of fluid and heat from the oceanic crustal reservoir
 - **`kachale2023`** — Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment
+- **`karl1989`** —  `[search-extract]`
 - **`katla2025`** — Self-reproducing polymer vesicles with heritable variation
 - **`kawakubo2025`** — Bayesian phylogenetic analysis suggests that cucumber mosaic virus and its satellite RNA did not coevolve `[abstract]`
 - **`kelly2013`** — Saccharomyces cerevisiae: a sexy yeast with a prion problem
@@ -111,8 +113,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`lenski2023`** — Revisiting the design of the long-term evolution experiment with Escherichia coli
 - **`lezzhov2022`** — In-plant persistence and systemic transport of Nicotiana benthamiana retrozyme RNA `[abstract]`
 - **`lezzhov2025`** — Expression of the Nicotiana benthamiana retrozyme 1 (NbRZ1) genomic locus `[abstract]`
-- **`lietal2010nd`** — 
-- **`li2010`** — Darwinian evolution of prions in cell culture
+- **`li2010`** — Li, J. et al. (2010). Darwinian evolution of prions in cell culture. Science 327, 869-872.
 - **`lin2011`** — Inter-allelic prion propagation reveals conformational relationships among a multitude of [PSI] strains `[full-text]`
 - **`ling2025`** — Large self-assembling RNA cages of bacteria and phages
 - **`liu2020`** — Spontaneous emergence of self-replicating molecules containing nucleobases and amino acids
@@ -124,15 +125,13 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`meng2025`** — Prebiotic synthesis of organic molecules by microlightning in water microdroplets
 - **`mercier2013`** — Excess membrane synthesis drives a primitive mode of cell proliferation
 - **`metzger2016`** — Widespread transmission of independent cancer lineages within multiple bivalve species
-- **`millar2008`** — Mutation and evolutionary rates in Adelie penguins from the Antarctic
-- **`millar2008a`** — , already listed
+- **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)
 - **`mizuuchi2022`** — Evolutionary transition from a single RNA replicator to a multiple replicator network
 - **`moody2024`** — The nature of the last universal common ancestor and its impact on the early Earth system
 - **`moody1994`** — Evolution of host-cell RNA into efficient template RNA by Qbeta replicase: the origin of RNA in untemplated reactions `[abstract]`
 - **`moors2023`** — Survey of ten water bodies of the Dallol complex `[abstract]`
 - **`morris2012`** — The Black Queen Hypothesis: evolution of dependencies through adaptive gene loss
 - **`munishkin1991`** — Efficient templates for Qbeta replicase are formed by recombination from heterologous sequences `[abstract]`
-- **`ncbigeoseriesgse63586nd`** — 
 - **`naturecommunications2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily
 - **`neuman2025`** — Giant RNA genomes: roles of host, translation elongation, genome architecture, and proteome in nidoviruses
 - **`nowack2008`** — Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes
@@ -168,9 +167,6 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`szathmary2006`** — The origin of replicators and reproducers
 - **`szathmary1997`** — From replicators to reproducers: the first major transitions leading to life
 - **`szollosi2013`** — Lateral gene transfer from the dead
-- **`theanalysispackageforthesatend`** — 
-- **`thehotspringobelisksurveycitnd`** —  `[abstract]`
-- **`theoceanobelisksurveycitedin2025`** — , wraf033 `[abstract]`
 - **`theobald2010`** — A formal test of the theory of universal common ancestry
 - **`vaitilingom2012`** — Long-term features of cloud microbiology at the Puy de Dome
 - **`vallejomarin2015`** — The recent origin of an allopolyploid plant

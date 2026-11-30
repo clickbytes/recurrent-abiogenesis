@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S3
 status: recorded
+cites: [vasas2010, vasas2015]
 sources:
   - "Vasas et al. 2010"
   - "Vasas et al. 2015"

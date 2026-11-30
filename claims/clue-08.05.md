@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S1
 status: recorded
+cites: [baezortega2019, metzger2016]
 sources:
   - "Baez-Ortega et al. 2019"
   - "Metzger et al. 2016"

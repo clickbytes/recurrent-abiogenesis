@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+cites: [moody2024]
 sources:
   - "Moody et al. 2024"
   - "our inference"

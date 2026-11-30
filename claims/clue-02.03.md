@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: S1
 status: recorded
+cites: [gianni2026]
 sources:
   - "Gianni et al. 2026"
 ---

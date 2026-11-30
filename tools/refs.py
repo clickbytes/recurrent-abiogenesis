@@ -47,6 +47,11 @@ def parse_entries(md):
         line = " ".join(raw.split())
         if not line or line.startswith("~~"):
             continue
+        # A bullet with no year is a note about another entry or about this
+        # repository, not a publication. Eight of those were once parsed as
+        # sources; they belong in an annotation field instead.
+        if not re.search(r"\((\d{4})[a-z]?\)", line):
+            continue
         year = None
         m = re.search(r"\((\d{4})[a-z]?\)", line)
         if m:
@@ -172,7 +177,10 @@ def render():
     path = os.path.join(ROOT, "build", "references.md")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     io.open(path, "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
-    print("wrote build/references.md: %d entries" % len(rows))
+    with_doi = sum(1 for _, r in rows if r.get("doi"))
+    with_level = sum(1 for _, r in rows if r.get("readinglevel"))
+    print("wrote build/references.md: %d entries, %d with a DOI, %d with a reading level"
+          % (len(rows), with_doi, with_level))
 
 
 def check():

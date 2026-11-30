@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: S1
 status: recorded
+cites: [katla2025]
 sources:
   - "Katla et al. 2025"
 ---

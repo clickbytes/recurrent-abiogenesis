@@ -6,6 +6,7 @@ certainty: C
 discriminates: 1
 strength: S1
 status: recorded
+cites: [lin2011]
 sources:
   - "Lin et al. 2011"
 ---

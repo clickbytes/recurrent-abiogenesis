@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+cites: [ictv2026]
 sources:
   - "ICTV 2026"
 ---

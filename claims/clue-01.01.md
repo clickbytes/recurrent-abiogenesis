@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+cites: [menez2018]
 sources:
   - "Menez et al. 2018"
 ---

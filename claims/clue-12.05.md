@@ -6,6 +6,7 @@ certainty: C
 discriminates: 1
 strength: S3
 status: recorded
+cites: [yarus2009, koonin2009]
 sources:
   - "Yarus et al. 2009"
   - "Koonin and Novozhilov 2009"

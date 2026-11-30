@@ -6,6 +6,8 @@ certainty: A
 discriminates: 2
 strength: S2
 status: recorded
+cites: []
+uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
 sources:
   - "Method property"
 ---

@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+cites: [johnson2003]
 sources:
   - "This paper"
   - "Johnson and Pruis 2003"

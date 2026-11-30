@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S1
 status: recorded
+cites: [raoult2008, martel2008]
 sources:
   - "Raoult et al. 2008"
   - "Martel and Young 2008"

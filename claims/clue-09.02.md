@@ -6,6 +6,8 @@ certainty: A
 discriminates: 1
 strength: none
 status: recorded
+cites: []
+uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
 sources:
   - "Sections 11.2 and 13"
 ---

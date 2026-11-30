@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: none
 status: recorded
+cites: [lenski2023, barrick2023]
 sources:
   - "Lenski 2023"
   - "Barrick et al. 2023"

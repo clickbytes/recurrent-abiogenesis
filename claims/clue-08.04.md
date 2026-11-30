@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: none
 status: recorded
+cites: [ratcliff2012, herron2019]
 sources:
   - "Ratcliff et al. 2012"
   - "Herron et al. 2019"

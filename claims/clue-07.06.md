@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S3
 status: recorded
+cites: [vetsigian2006]
 sources:
   - "Vetsigian, Woese and Goldenfeld 2006"
 ---

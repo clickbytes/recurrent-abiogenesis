@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+cites: [bos2014, sabin2020]
 sources:
   - "Bos et al. 2014"
   - "Sabin et al. 2020"

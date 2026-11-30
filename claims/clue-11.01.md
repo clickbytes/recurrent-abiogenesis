@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S1
 status: recorded
+cites: [szathmary2006, szathmary1997]
 sources:
   - "Szathmary 2006"
   - "Szathmary and Maynard Smith 1997"

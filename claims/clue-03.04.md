@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+cites: [sadiq2022]
 sources:
   - "Virus Evolution 2022"
 ---
