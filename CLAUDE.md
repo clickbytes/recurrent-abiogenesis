@@ -1,6 +1,6 @@
 # Working rhythm
 
-Conventions for this repository. They were not designed in advance; each one is here because something went wrong without it. The version that introduced each is in `supplements.md` H.
+Conventions for this repository. They were not designed in advance; each one is here because something went wrong without it. The version that introduced each is in the revision history, `manuscript/supplements/H-revision-history.md`.
 
 ## The rule that matters most
 
@@ -10,7 +10,7 @@ This repository has lost work twice by not doing that: a plan specified down to 
 
 So, in order:
 
-1. Before starting something new, record what is being left. `TODO.md` is the working list; `supplements.md` H.6 is the permanent record with the version that raised it.
+1. Before starting something new, record what is being left. `TODO.md` is the working list; section H.6 of the revision history is the permanent record with the version that raised it.
 2. Record it even when it looks trivially resumable. The hop-viroid plan looked trivially resumable.
 3. If what is being left is a *question* rather than a task, it belongs in the open-questions graph, with what would close it.
 4. Never let a new record, clue or section enter while a comparison already named in the programme stands undone. This rule is in the paper itself, at the end of Section 23.

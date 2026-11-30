@@ -1,0 +1,105 @@
+"""Shared reading of atom files. Standard library only.
+
+An atom is a Markdown file with a small frontmatter block: `key: value`
+lines between two `---` fences, lists written inline as `[a, b]` or as
+indented `- "item"` lines. That subset is all this repository uses, and
+parsing it here keeps the build free of any YAML dependency.
+"""
+
+import io
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def read_text(path):
+    return io.open(path, encoding="utf-8").read()
+
+
+def write_text(path, text):
+    io.open(path, "w", encoding="utf-8", newline="\n").write(text)
+
+
+def frontmatter(path):
+    """Return (fields, body). fields is None when the file has no frontmatter.
+
+    Scalar values come back as strings with surrounding quotes removed.
+    Inline lists `[a, b]` and block lists both come back as Python lists.
+    """
+    text = read_text(path)
+    if not text.startswith("---\n"):
+        return None, text
+    end = text.find("\n---\n", 4)
+    if end < 0:
+        return None, text
+    fields, current = {}, None
+    for line in text[4:end].split("\n"):
+        m = re.match(r"^([a-z_]+):\s*(.*)$", line)
+        if m:
+            key, raw = m.group(1), m.group(2).strip()
+            if raw.startswith("[") and raw.endswith("]"):
+                fields[key] = [x.strip().strip('"') for x in raw[1:-1].split(",") if x.strip()]
+                current = None
+            elif raw == "":
+                fields[key] = []
+                current = key
+            else:
+                fields[key] = raw.strip('"')
+                current = None
+            continue
+        m = re.match(r'^\s+-\s+"?(.*?)"?\s*$', line)
+        if m and current:
+            fields[current].append(m.group(1))
+    return fields, text[end + 5:]
+
+
+def aslist(fields, key):
+    value = fields.get(key, [])
+    if isinstance(value, list):
+        return value
+    return [value] if value else []
+
+
+def section(body, name):
+    """Text under a `## name` heading, whitespace collapsed."""
+    m = re.search(r"^## %s\s*\n(.*?)(?=^## |\Z)" % re.escape(name), body, re.S | re.M)
+    return " ".join(m.group(1).split()) if m else ""
+
+
+def load(folder):
+    """All atoms in a folder, as (relative_path, fields, body), sorted by name."""
+    d = os.path.join(ROOT, folder)
+    out = []
+    if not os.path.isdir(d):
+        return out
+    for name in sorted(os.listdir(d)):
+        if name.endswith(".md"):
+            fields, body = frontmatter(os.path.join(d, name))
+            out.append((folder + "/" + name, fields, body))
+    return out
+
+
+def one_line(text, limit=240):
+    text = " ".join(text.split())
+    if len(text) <= limit:
+        return text
+    return text[:limit - 1].rsplit(" ", 1)[0] + "…"
+
+
+def manuscript_text():
+    """Every section and supplement, concatenated."""
+    out = []
+    base = os.path.join(ROOT, "manuscript")
+    for folder, _, files in os.walk(base):
+        for name in sorted(files):
+            if name.endswith(".md"):
+                out.append(read_text(os.path.join(folder, name)))
+    return "\n".join(out)
+
+
+def bib_keys():
+    path = os.path.join(ROOT, "references.bib")
+    if not os.path.exists(path):
+        return set()
+    return set(re.findall(r"^@\w+\{([^,]+),", read_text(path), re.M))

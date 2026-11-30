@@ -5,6 +5,16 @@ Eight passes, 1.6 to 2.3. Each row is one substantive change, with the version t
 
 The distribution is the point of keeping the record. Of 47 rows, 12 cut against the hypothesis and 6 cut for it. A reader deciding how much weight to give the paper's own judgement should use that ratio rather than any single section.
 
+### H.00 Changes in versions 3.0 and 3.1
+
+No claim changed in either. Both concern the form of the record, and are listed because the form is what failed before.
+
+| Ver | Change | Cut |
+| --- | --- | --- |
+| 3.0 | The single manuscript was split by durability: claims as one record each, the decisions that reformulated the hypothesis as dated records that supersede by reference, the open questions with their dependencies, and the narrative by section with its clue tables rendered from the claim records at build time. The extraction was verified at zero differences across all 81 rows | neutral |
+| 3.0 | A validator now fails the build when the grade distribution computed from the records differs from what the prose states. It refused two questions marked closed while they carried unfinished work, and the schema gained an *answered* status in consequence | neutral |
+| 3.1 | The restructure was audited against itself and nine places were found where the repository described a structure it did not have: paths to files that no longer existed, eight notes parsed into the bibliography as if they were publications, an evidence layer described and never built, and expectations fixed in code so that an honest regrading would have failed the build. Each is closed, and each new check was seen to fail on a deliberately broken input before it was trusted | neutral |
+
 ### H.0 Changes in version 2.6
 
 The audit of Supplement I. Every row cut against the hypothesis except the last two.

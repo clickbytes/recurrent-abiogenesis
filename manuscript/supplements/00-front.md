@@ -1,3 +1,3 @@
 # Recurrent Abiogenesis on Earth — Supplements
 
-Companion to `paper.md`. Section numbers cited here refer to that file.
+Companion to the manuscript assembled at `build/paper.md`. Section numbers cited here refer to it.

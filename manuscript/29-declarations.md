@@ -47,4 +47,4 @@ The genome size of Escherichia coli used in Section 3.3 and the statements about
 
 ---
 
-Supplements A to H are in `supplements.md`; the reference list is in `references.md`.
+Supplements A to I are assembled into `build/supplements.md`; the reference list is `references.bib`, rendered to `build/references.md`.

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v3.0**, after the restructure into a research compendium. Run `python build.py --check` before trusting any count in this file. The authoritative list of corrections and their history is Supplement H.6 in `supplements.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to `paper.md`.
+State at **v3.0**, after the restructure into a research compendium. Run `python build.py --check` before trusting any count in this file. The authoritative list of corrections and their history is Supplement H.6, in `manuscript/supplements/H-revision-history.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -70,7 +70,7 @@ What remains:
 
 **[decide] The title.** Section 26.3 records the honest alternative: *Is life still arising? A hypothesis and its case file*. The current title asserts recurrence the paper states it has not shown.
 
-**[decide] Should v2 keep its memory of v1?** 43 version references remain in `paper.md`. Most are now load-bearing — the verdicts in Section 22, the outstanding items — but the question of whether the main text should carry any at all is open.
+**[decide] Should v2 keep its memory of v1?** About 43 version references remain in the sections under `manuscript/`. Most are now load-bearing — the verdicts in Section 22, the outstanding items — but the question of whether the main text should carry any at all is open.
 
 **[decide] An independent second grading of the register.** Recommended since version 1.7 and never done. Until it happens, Figure 8 and every count derived from it are self-assessment. This needs a second person, not more analysis.
 
