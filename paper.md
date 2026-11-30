@@ -1217,6 +1217,10 @@ It lowers it in one respect and raises it in another. Lower, because a paper tha
 
 Two analyses of public records were carried out between versions 2.1 and 2.2. Both are reported here in full, including the respect in which each runs against the paper.
 
+**A limitation that applies to both and is stated before the results, not after.** The packages holding the code, the input files, their checksums and the alignment coordinates are not in this document set and, as far as the authors can establish, are not in anyone's hands. One was shared separately in an earlier iteration and the dossier that reports its results states that its contents were not reproduced or re-verified at the time of compilation; the other exists only as a link to a conversation library. Section 23.4 records this as an outstanding item.
+
+What follows from it is narrower than it looks, and the distinction matters. The *numbers* below are not thereby in doubt: both analyses started from public records, and both can be recomputed from scratch by anyone, because the accessions are named and the method is specified. What is missing is the artefact that would let someone check *these* runs rather than perform their own. By the standard this paper applies to others in Supplement E.7, that is a defect, and it is this paper's own.
+
 ### 23.1 The 2009 satellite RNA, compared at last
 
 Step 2 of the programme has named this comparison as runnable without a laboratory since version 2.1, and the changelog recorded it as not done. It has now been done, on the deposited records, and the result closes the case further than version 2.1 left it.
@@ -1253,7 +1257,22 @@ So 202 of 212, about 95.3 percent, have a very close counterpart in host DNA. Wh
 
 Each took the paper's own best natural material and moved it towards descent. Neither produced a candidate. Both were cheap, both had been listed as outstanding for three versions, and both were done only after an external review asked why the paper's cheapest tests were the ones it had not run.
 
-That pattern is itself a finding, and it belongs in the paper rather than in a footnote. A hypothesis of this kind accumulates material faster than it tests it, because detection is cheap and adjudication is not, exactly as Supplement E.1 predicts. The discipline that follows is a rule for later versions: **no new record enters the register while a comparison already named in the programme stands undone.**
+That pattern belongs in the paper rather than in a footnote. A hypothesis of this kind accumulates material faster than it tests it, because detection is cheap and adjudication is not, exactly as Supplement E.1 predicts. The discipline that follows is a rule for later versions: **no new record enters the register while a comparison already named in the programme stands undone.**
+
+### 23.4 The analysis packages are missing, and this is the record of it
+
+Neither analysis above can be audited as run. The position, stated plainly so that a later reader does not have to reconstruct it:
+
+| Analysis | What was recorded | What is missing | Can it be redone from public material? |
+| --- | --- | --- | --- |
+| The satellite comparison of 23.1 | The five accessions, the alignment rule, the tie-breaking order, the identity figures and the positions of the differences | The package named in the dossier as holding the code, data sources, checksums, results and the figure. The dossier states its contents were not reproduced or re-verified when that text was compiled | **Yes, completely.** Five public records, one specified alignment procedure. A reimplementation is an afternoon's work and would either confirm 11 substitutions and one indel at 96.23 percent across the internal region, or not |
+| The retrozyme comparison of 23.2 | The staged counts, the threshold of three operations, the observation that 52 of 61 substitutions fall in the terminal five nucleotides, and the one fragment that stays unmatched | The package, which exists only as a link to a conversation library and was never held here. The 212-sequence fragment set and the coordinates of the matches are therefore not in hand | **In principle.** The host genome is public and the fragment set derives from published supplementary data, so the comparison can be rebuilt, but the specific fragment set as used cannot be recovered |
+
+Three consequences, and the paper commits to them.
+
+1. **The figures stand as reported and are labelled as unaudited.** They are not withdrawn, because the inputs are public and the methods are stated. They are not treated as checked, because nobody can check them as performed.
+2. **Reproduction, not recovery, is the way out.** Searching for a lost archive is the weaker option even if it succeeds, because a recovered package would still carry the dossier's own statement that its contents were not re-verified. Re-running both comparisons from the public records and depositing the code and inputs with this document set settles the matter outright, and for the satellite case it is the cheapest outstanding task in the paper.
+3. **The same requirement now applies to anything this paper does next.** Section 22.3 asks for a measured detection floor and Supplement E.2 asks for dated database versions, both from other people. An analysis of our own that cannot be re-run is the same failure in the first person.
 
 ## 24. What would harden this hypothesis
 
@@ -1436,7 +1455,9 @@ It does license one measurement, and version 2.2 adds it as question Q12. Take t
 
 **Figures.** Figures 1 to 8 are original schematics and charts specified for this manuscript. None has been drawn to the specifications in this file: Figures 1, 7 and 8 carry briefs that supersede the charts drawn for earlier passes, and Figures 2 and 3 carry cautions that the existing charts do not display. Figures 4, 5 and 6 stand as drawn. No image of an organism was generated. Photographs are not embedded for reasons of rights; the plate index of authentic image sources is Supplement E of version 1.3.
 
-**Data.** The inputs to Section 3.3 are the published per-site mutation rates compiled by Sanjuan et al. (2010) and maintained by that author online, the viroid rate of Gago et al. (2009), and the bacterial and phage figures of Drake (1991). Genome lengths are those given in the same compilation. The derived quantity, errors per genome per copy, is the product of the two.
+**Data.** The inputs to Section 3.3 are the published per-site mutation rates compiled by Sanjuan et al. (2010) and maintained by that author online, the viroid rate of Gago et al. (2009), and the bacterial and phage figures of Drake (1991). Genome lengths are those given in the same compilation. The derived quantity, errors per genome per copy, is the product of the two. The 50 rows themselves were not carried into this document set and must be regenerated from those tables, as Supplement B states.
+
+The inputs to Section 23 are public: GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1 for the satellite comparison, and a complete host-plant genome with a 212-sequence fragment set for the retrozyme comparison. **The packages holding the code, the input files, their checksums and the coordinates are not available**, for the reasons given in Section 23.4, so neither analysis can be audited as performed, and both can be recomputed from the public records. No code accompanies this document set. Correcting that is an outstanding item rather than an intention.
 
 ### Revision history
 
