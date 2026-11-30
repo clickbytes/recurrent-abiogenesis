@@ -59,3 +59,7 @@ With a filled table, `python analysis/error_load.py path/to/table.csv` prints th
 **What can be verified from it.** The September 2022 figures in Q-031's table; that the phosphate-to-chloride ratio rose about 2.03 times at LC2 and fell to 0.86 at LC4, which simple dilution would not do; and that the sensor sheet holds 2,942 readings from 13 series over nine days with every September reading from Goodenough.
 
 **What it does not do.** It does not assign any setting a probability of abiogenesis, and it says so. It concerns boundary formation, not heredity. The exposure illustration — 59 independent episodes at a recognition probability of 0.5 to bring the bound on *p* below 0.10 — holds for a defined class of visible transitions at fixed parameters and sets no bound for a class whose detectability is unknown.
+
+## Functional-memory K02 verification
+
+The [K02 report](../research/functional-memory/reports/k02-single-gel-renewal.md) compares relative sinking speed at the last hourly midpoint shared by nine particle trajectories. Run `python research/functional-memory/analysis/fm006/biogel_sinking.py <source-workbook.xlsx>` on the original Alcolombri Source Data 1 linked in that report. The script checks the input checksum. The [independent rerun](../research/functional-memory/analysis/fm006/biogel-sinking-verification.txt) records the source version, command, output and publisher-correction check. It verifies the descriptive comparison, not renewal of a gel's active material. The workbook is downloaded separately and is not modified by the script.

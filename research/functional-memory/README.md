@@ -78,6 +78,8 @@ python life.py work --fm
 
 - FM-006 results (2026-11-30). Incorporated the parent v4.8 question rules. Recovered original droplet and vesicle workbooks. In one vesicle run a selection contrast was present before feeding in every generation with an unambiguous pair of readings. The published droplet assays distinguish two optical thresholds. K02 supplies a measured control for objects leaving and returning to the detection window. The tested archives leave functional renewal and independent origin unresolved. [Report](FM-006-PL.md).
 
+- K02 verification (2026-11-30). Independently checked the reported attachment and fibre observations and reproduced all nine values in the Alcolombri comparison from the original workbook. Clarified that the repeated fibre response does not itself measure material age. The current publisher and PMC workbooks have identical checksums; the depth correction does not change this time-based comparison. The next archive must link the same organisation, function and old/new active material. FM-Q10 remains open. Direction: against the sufficiency of functional recovery as evidence of renewal; neutral on independent origins. [Verification](reports/k02-single-gel-renewal.md#independent-verification-and-next-comparison--2026-11-30).
+
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 
 Preserve the accepted definitions and records on master. Do not count precursor observations as originations or merge them into the main evidence register without a separate author-reviewed decision. Record negative outcomes and reading levels. Preserve the earlier programme's unfinished comparisons; they remain open, not superseded. The branch can fail independently of the original thesis.
