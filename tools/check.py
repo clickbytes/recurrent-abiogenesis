@@ -19,6 +19,8 @@ Checks:
   questions    status matches steps
   levels       register levels use the vocabulary; a level 4 record names a source
   text         no unsubstituted format token; no table split from its rows
+  identifiers  no identifier carried by two records; files named after their
+               identifier; no retired identifier in use (D-0027)
   entities     the index of objects: one entry per object, unique namespaced
                aliases, every register record and atlas case indexed (D-0028)
   research     local links and main-record references in the merged method
@@ -380,6 +382,35 @@ def main():
     if not failed("text"):
         ok("text", "%d files carry no unsubstituted token and no table split from its rows"
            % len(scan))
+
+    # identifiers
+    # An identifier means one thing, for good (D-0027). atoms.load_all() keys
+    # records by id, so a duplicate would silently replace its twin in every
+    # tool; and a withdrawn record's number would be handed to the next one
+    # written. Retired identifiers are listed here with what they named.
+    RETIRED_IDS = {
+        "D-0025": "the withdrawn decision on translation into Polish (Supplement H, 5.1.2 to 5.4)",
+    }
+    carried = {}
+    for group in (*groups, entities):
+        for path, fm, _ in group:
+            if not fm or "id" not in fm:
+                continue
+            rid = fm["id"]
+            if rid in carried:
+                fail("identifiers", "%s and %s both carry the identifier %s"
+                     % (carried[rid], path, rid))
+            carried[rid] = path
+            if rid in RETIRED_IDS:
+                fail("identifiers", "%s carries %s, which is retired: it named %s"
+                     % (path, rid, RETIRED_IDS[rid]))
+            if fm.get("kind") in ("decision", "question", "thread", "record", "entity") \
+                    and Path(path).stem != rid:
+                fail("identifiers", "%s carries the identifier %s; the file of a %s is "
+                                    "named after its identifier" % (path, rid, fm.get("kind")))
+    if not failed("identifiers"):
+        ok("identifiers", "%d identifiers, each carried by one record; %d retired and unused"
+           % (len(carried), len(RETIRED_IDS)))
 
     # entities
     # The index of objects (D-0028). Three collections number their objects

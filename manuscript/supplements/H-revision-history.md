@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.6
+
+| Change | Cut |
+| --- | --- |
+| **The integration begun in version 5.1 is complete under D-0024: all five of its end-state conditions hold.** The validator covers the merged directories (5.1.1); the two executions of FM-006 are compared and their differences settled against the workbook (5.4.4); one index of objects exists (5.5); and, in this version, the language and the rule on definitions are decided | neutral |
+| **D-0026: the repository is in English**, with two stated exceptions kept in Polish on purpose: the originals of the functional-memory track, each with an English version beside it, and `sources/`, kept as received. The decision also records the rule the last two versions paid for: list a directory before declaring that a file has no English version | neutral |
+| **D-0027: one definition per term, one meaning per identifier, no glossary.** An `identifiers` check refuses an identifier carried by two records, a file not named after its identifier, and the retired `D-0025`. Before it, a duplicate identifier would have silently replaced its twin in every tool. Two negative cases; 36 in all. The rule on definitions itself is a convention no tool can check, and the decision says so | neutral |
+| `CLAUDE.md` and the README describe `entities/` and the two rules | neutral |
+
 #### Version 5.5.1
 
 | Change | Cut |

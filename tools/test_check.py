@@ -159,6 +159,14 @@ CASES = [
     # The merged method directories, under the validator from v5.1.1. One
     # case per rule: a local link that leads nowhere, and a reference to a
     # record the main register does not hold.
+    # One meaning per identifier (D-0027): a second record under an existing
+    # identifier, and a record taking a retired one.
+    dict(check="identifiers", rel="questions/Q-002.md",
+         find="id: Q-002", repl="id: Q-001",
+         says="both carry the identifier Q-001"),
+    dict(check="identifiers", rel="decisions/D-0027.md",
+         find="id: D-0027", repl="id: D-0025",
+         says="D-0025, which is retired"),
     # The index of objects (D-0028): an alias claimed twice, a register id that
     # does not exist, a stage other than unassessed, and a register record
     # left out of the index.

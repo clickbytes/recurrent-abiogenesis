@@ -76,6 +76,7 @@ The repository was restructured in `v3.0` into a research compendium. The split 
 - A reformulation of the hypothesis, a criterion or a falsifier is a **decision**: `decisions/`, dated, numbered, never deleted, superseding by reference.
 - A line of argument is a **thread**: `threads/`, with its own status, able to die without taking the hypothesis with it.
 - A conjecture and the clues it rests on: `conjectures/`. An entity whose descent is undemonstrated: `register/`.
+- The index of objects: `entities/`, one entry per object named in the register, the atlas (`sources/atlas/`) or the track, with namespaced aliases (D-0028). It makes no claim, and every `stage` is `unassessed` until the axis of the hypothesis is decided.
 - A fork in the thinking is a **question**: `questions/`, with `blocks` and `blocked_by`; `OPEN_QUESTIONS.md` is generated.
 - The narrative is `manuscript/`, one file per section, in the order given by `ORDER.txt`. A second document, `manuscript/companion/`, states the claim the records actually support, from the same records and the same checks (D-0023): **the output is split and the record is not.** A branch is for a method, never for a claim — every finding of the last ten versions came from both claims sharing one register.
 - Code is `analysis/` and `tools/`; output is `build/`. All of it runs on the standard library.
@@ -117,7 +118,8 @@ Written as skills under `.claude/skills/`, so they are followed rather than reme
 
 ## Practical
 
-- The paper is written in **English**; working conversation is in **Polish**. Commit messages in English. A translation of the repository into Polish was started in versions 5.1.2 to 5.3.1 and reverted at the author's request in version 5.4; those tags keep it.
+- **The repository is in English** (D-0026); working conversation is in **Polish**. The Polish originals of the functional-memory track and everything under `sources/` stay Polish on purpose, each track original with an English version beside it. Before translating a Polish file, list its directory. A translation of the whole repository into Polish was started in versions 5.1.2 to 5.3.1 and reverted in 5.4; those tags keep it.
+- **An identifier is never reused** (D-0027), including one whose record was withdrawn; `D-0025` is retired. A term is defined once, where it is introduced, and there is no glossary.
 - **Commit, tag and push are joined by a condition, never by a semicolon.** Version 5.1.1 was tagged and pushed on an incomplete commit because the step before them failed and the commands after it ran anyway.
 - One substantive change per commit. The message says what was overturned, not only what was added.
 - A version bump plus a tag marks a closed pass. `git tag` lists them. Before a commit, `python build.py --check`.
