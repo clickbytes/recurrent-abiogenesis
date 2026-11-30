@@ -10,6 +10,36 @@ Three kinds of item, marked throughout:
 
 ---
 
+## Before integration: what each research branch leaves open
+
+Recorded on 30 November 2026 at the `premerge-*` tags, before any branch is merged, because the first rule of `CLAUDE.md` is to write down what is unresolved before a new thread opens. Collected from the branches themselves. Nothing in this section is repaired by the integration; each item is carried into `master` as it stands.
+
+**The integration plan was written against a different commit.** It names `f29b19b` as the tip of `research/functional-memory-before-template-replication`. The tip is `7b77924`: two merge commits made after the plan was written brought `research/fm-english-synthesis` (`121b18b`) into that branch. So the English branch is already contained in the functional-memory branch, the conflict resolution the plan specified for that merge was done by someone else under an unrecorded rule, and the plan's expected results from its trial merge are indicative only. The author chose to proceed with the current tips.
+
+**`research/functional-memory-before-template-replication` (`premerge-fm`, based on v4.8).**
+
+- **Sixteen live questions**, by the status field of each file: open FM-Q02, Q03, Q04, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q16, Q17, Q20, Q21; proposed FM-Q06, Q22. Six are answered: FM-Q01, Q05, Q14, Q15, Q18, Q19.
+- **`QUESTIONS.md` carries 41 rows beginning `| FM-Q` against 22 question files.** Whether those are repeated update tables or rows without a file has not been checked, and the validator on that branch requires a file for each row. To be read at the merge, not before.
+- The track's own ledger of inherited work: the vesicle-XLSX gap is not closed by the coacervate archive; original MATLAB and Rust simulations were never executed; some supplements were unavailable; some metadata are unresolved and some large datasets unanalysed (its FM-002 source ledger).
+- Seven branch-local decisions, FM-D001 to FM-D007, of which FM-D003 and FM-D007 call themselves provisional. They are not in `decisions/` and no decision of the main record refers to them.
+- **FM-006 exists as two executions of one plan**, `FM-006-PL.md` and `FM-006.md`, which are not translations of each other. They overlap on the droplet-turbidity thresholds and differ elsewhere. The overlapping numbers have not been compared.
+- FM-007 exists in Polish only, with its plan.
+- Two data files are stored twice under different paths: `analysis/fm006/sources/machatzke-source.xlsx` and `analysis/fm006/41467_2026_71024_MOESM7_ESM.xlsx` inside the track, and the track's `matreux-fig4.xlsx` against `analysis/archive/thermal-gradients/matreux-fig4.xlsx`. Neither duplicate is removed by the integration.
+
+**`research/fm-english-synthesis` (`premerge-fm-english`, based on v3.5).** Fully contained in the functional-memory branch as of `7b77924`. It stayed on v3.5 because it never merged `master` back into itself.
+
+**`research/marine-microgels` (`premerge-marine-microgels`).** Fully contained in the functional-memory branch. Nothing of its own left open.
+
+**`research/source-audits` (`premerge-source-audits`).** Adds `analysis/archive/`, 20.2 MB in 41 files including one 11 MB spreadsheet, with a `SHA256SUMS` file that has not been verified from this machine. It lacks v5.0.
+
+**On `master` itself (`premerge-master`, v5.0).**
+
+- `sources/audit/pamiec-chemiczna-prog-transferu-2026-11-30.md` is still marked not integrated in `sources/audit/README.md`, and Q-032 and Q-031 both rely on it.
+- The header of this file said "State at v4.1" from v4.1 to v5.0. It is stale by nine versions and is corrected in its own pass, not in this one.
+- **A change of language is decided and not yet made.** The author has decided that the whole repository is to be in Polish, with the English version kept only in tags, after the integration and not during it. Until that decision is recorded as its own decision, everything here stays in English and no file is translated as a side effect of a merge.
+
+---
+
 ## 0. Where the paper stands
 
 Read this before choosing anything below, because it decides what is worth doing.
