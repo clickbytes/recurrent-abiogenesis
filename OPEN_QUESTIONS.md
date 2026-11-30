@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 18 | work can start now |
+| `open` | 17 | work can start now |
 | `proposed` | 4 | raised, not yet argued in the manuscript |
-| `answered` | 3 | settled as posed, residual task remains |
+| `answered` | 4 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-26 of 95 steps complete across 28 questions.
+30 of 98 steps complete across 28 questions.
 
 ## The dependency graph
 
@@ -19,9 +19,6 @@ This is the branch point: where the thinking forks, what each fork would need to
 Q-001  At what rate do replicon lineages appear and disappear in nature?
   └─ unblocks Q-007  Is there any detector that does not assume the answer?
   └─ unblocks Q-010  Can a precursor and its product be captured in one series…
-Q-028  Are the three reports of RNA appearing without an added template one…
-  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
-  └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 Q-020  Which presences and absences in the public data can be trusted?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
@@ -36,6 +33,9 @@ Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+Q-028  Are the three reports of RNA appearing without an added template one…
+  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+  └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
 independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-025, Q-014, Q-027, Q-002, Q-003, Q-011, Q-012, Q-015
 ```
@@ -61,19 +61,6 @@ Closes when: A fitted appearance rate with an interval, against a measured detec
 > ⚠ **Added in version 3.2, and it is a constraint on the model rather than on the data.** Three sampling dates and a fixed similarity threshold do not by themselves identify the parameters of a two-state model, and the quantity being modelled must be fixed first: the presence of one unit is not the same quantity as the number of units, and the two are not interchangeable. Published work on occupancy models also shows…
 
 Full entry: [`questions/Q-001.md`](questions/Q-001.md)
-
-### [ ] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
-
-**open** · threads T-02, T-11 · unblocks Q-022, Q-023 · blocked by Q-021
-
-Closes when: - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the…
-
-- [ ] Read Galls 2025 for the cis/trans experiments specifically — the full text is open and in hand; its figure legend calls the separation an attempt
-- [ ] Obtain Gholamalipour 2018 full text
-- [ ] Obtain Wettich 2001 full text — see Q-021; not reachable from this machine
-- [ ] Tabulate and record the verdict against L4's level
-
-Full entry: [`questions/Q-028.md`](questions/Q-028.md)
 
 ### [ ] Q-020 · Which presences and absences in the public data can be trusted?
 
@@ -120,7 +107,7 @@ Where it stands: ~~This is the measurement that dissolves the influx problem rat
 
 Closes when: Events per unit of polymerase per unit of template pool per hour, with a cellular polymerase and a defined pool of non-replicating RNA — **against a measured process background**, without which a rate is not interpretable (D-0018).
 
-- [ ] Q-028 answered from the literature first: does any published system show copying in *trans* at all
+- [x] Q-028 answered from the literature first: copying in *trans* is shown for one variant of one system, and extension in *trans* for another (v3.9)
 - [ ] *Cis* and *trans* distinguished by a validated read-out, before any rate work
 - [ ] One event defined, and a minimum interesting rate stated — both marked `[decide]`, neither derivable from the records
 - [ ] Process background and detection delay calibrated across the whole preparation and read-out (D-0018)
@@ -135,7 +122,7 @@ Full entry: [`questions/Q-022.md`](questions/Q-022.md)
 
 **open** · threads T-11, T-12 · unblocks Q-024 · blocked by Q-022
 
-Where it stands: Raised by the audit of version 3.4, which observed that the five agree in shape: an ordinary molecule that was doing something else becomes a template in the presence of a polymerase already present for another reason. Anything they share is searchable in genomes, which is what makes this worth more than a sixth specimen.
+Where it stands: Raised by the audit of version 3.4, which observed that the five agree in shape: an ordinary molecule that was doing something else becomes a template in the presence of a polymerase already present for another reason. Anything they share is searchable in genomes, which is what makes this worth more than a sixth specimen. **As of version 4.1 the set is thinner and the use of any result is conditional.** The two…
 
 Closes when: A shared property across RQ135, the transfer-RNA-derived template, the two products of the 1973 and 2001 work, and the DNA-seeded replicons: length, structural class, end chemistry, or a motif.
 
@@ -143,7 +130,7 @@ Closes when: A shared property across RQ135, the transfer-RNA-derived template, 
 - [ ] Candidate shared properties tested against a matched background
 - [ ] Any signature stated in a form that can be searched
 
-> ⚠ Two of the five rest on papers not yet obtained (Q-021), so this cannot start before that. A shared property among five laboratory products may reflect the conditions of the laboratory rather than anything general — the null that must be excluded is the one Supplement E.3 already names, that sequence is set by the environment of origin.
+> ⚠ Two of the five rest on papers not yet obtained (Q-021), and those full texts are unreachable from this machine, so this is blocked on the author's access. A shared property among five laboratory products may reflect the conditions of the laboratory rather than anything general — the null that must be excluded is the one Supplement E.3 already names, that sequence is set by the environment of origin.
 
 Full entry: [`questions/Q-023.md`](questions/Q-023.md)
 
@@ -400,6 +387,22 @@ Closes when: A search of enzymology papers for reactions in which an RNA became 
 > ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
 
 Full entry: [`questions/Q-027.md`](questions/Q-027.md)
+
+### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
+
+**answered** · threads T-02, T-11 · unblocks Q-022, Q-023 · blocked by Q-021
+
+Closes when: - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the…
+
+- [x] Read Galls 2025 for the cis/trans experiments specifically
+- [x] Obtain Gholamalipour 2018 full text, with its supplement
+- [ ] Obtain Wettich 2001 full text — see Q-021; not reachable from this machine
+- [x] Tabulate and record the verdict against L4's level
+- [ ] Trace one named product of Fig. S20C from a particular DNA molecule to a first distinct complementary strand, and show that strand used as a template — the chain part 2 asks for, in one vessel, on public data
+- [ ] Finish the full-library check of SRR10059936 if a complete second-read file becomes available; the sampled result stands as its own measurement
+- [ ] A wider query, not closed: any case of copying in *trans* on material that had no prior replicon architecture
+
+Full entry: [`questions/Q-028.md`](questions/Q-028.md)
 
 ### [~] Q-002 · How much of the catalogue has never been tested by sequence?
 

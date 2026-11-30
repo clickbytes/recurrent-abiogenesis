@@ -65,6 +65,18 @@ The repository was restructured in `v3.0` into a research compendium. The split 
 
 **Never add a claim to the manuscript prose.** Add the atom; the table follows. The prose check exists because a count was changed in a table once without the sentence that quoted it.
 
+## Rules the audits of v3.5 to v4.0 added
+
+Each is here because its absence put a wrong claim into a tagged version.
+
+- **One experiment, not two.** A conclusion that needs two facts needs them from the same experiment. The last record at the paper's highest evidentiary level fell because its copying and its precursor were in different reactions of one publication; Section 4.3 had said so about two publications and nobody applied it to one.
+- **An abstract supports its own words and nothing more.** A record written from an abstract says so, takes the level an abstract can carry, and does not state a conclusion the abstract does not state. Read the sentence you are quoting: one record held its own refutation for two versions.
+- **A number with a time in it names what the time was.** A rate was computed here by dividing a yield by a preincubation, from a figure legend quoted in the same pass. Campaign length is not observation time either.
+- **An acquisition is not an origin, and a result is credited to one hypothesis.** V10 and V12 are separate claims (D-0021).
+- **The record and the report of it are one step.** A question was announced as answered in a commit message while its file still said open. After any status change, `python life.py stat` and `python life.py diff <last tag>` are read before the message is written.
+- **Scripts that edit this repository use neither heredocs nor format strings over prose.** This shell halves backslashes in heredocs, and a format string left a raw token in the manuscript for three versions. Write the script to a file; substitute by replacement.
+- **After touching `tools/check.py`, run `python tools/test_check.py`.** A negative test that depends on a fact about the data rather than on the rule stops testing when the data move.
+
 ## The conventions have a procedural form
 
 The rules below are also written as skills under `.claude/skills/`, so they are followed rather than remembered:
@@ -83,7 +95,7 @@ They are in the repository rather than in a user configuration, because they are
 
 - The paper is written in **English**; working conversation is in **Polish**. Commit messages in English.
 - One substantive change per commit. The message says what was overturned, not only what was added.
-- A version bump plus a tag marks a closed pass. Tags so far: `v2.4`, `v2.5`, `v2.6`, `v3.0`, `v3.1`.
+- A version bump plus a tag marks a closed pass. `git tag` lists them.
 - `python build.py` validates the sources and builds. `python build.py --check` validates everything including that the committed build is current, and is what to run before a commit.
 - Code lives in `analysis/`, runs on the standard library, and states which input it lacks when it cannot produce its result.
 - `python life.py` answers questions about the records; reach for it before writing a script. Eleven throwaway scripts in one session is what it was built to replace.

@@ -42,7 +42,7 @@ The protocol therefore has to separate them rather than assume they are separate
 
 ### 20.5 What a result would mean, in either direction
 
-A positive result is a replicating RNA recovered from a cell-free environmental fraction with no DNA counterpart and no assignable host. That would be the first level 4 natural candidate in this paper's terms, and the only observation that would move S2 from conjecture to finding.
+A positive result is a replicating RNA recovered from a cell-free environmental fraction with no DNA counterpart and no assignable host. That would be the first level 4 record of any kind in this paper's terms, and the only observation that would move S2 from conjecture to finding.
 
 A negative result across the environments listed would be the first substantive evidence against S2, as distinct from an absence of evidence for it. The paper commits to that reading in advance. If the search is run competently in settings of this kind and returns nothing, the conjecture that hereditary systems arise on biosphere debris should be treated as disfavoured rather than merely unproven, and this paper's second strength should be withdrawn.
 

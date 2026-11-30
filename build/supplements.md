@@ -253,7 +253,7 @@ Assessment requires two reference patterns, and most registers of unusual organi
 
 **The negative pattern** is what descent can achieve unaided. A derived entity retains the universal core even when almost everything else is gone, and its oddity lies in what is missing rather than in what is unrecognisable. Sukunaarchaeum keeps both ribosomal RNA subunits at 238 kb. Reduced endosymbionts reach sizes no prior expectation allowed, by loss alone.
 
-**The positive pattern** is what a newly originated replicator looks like, and it is available only from the in vitro systems: short, no protein needed at the outset, structure-defined rather than sequence-defined, replication dependent on a polymerase it did not bring with it, and sequence set by the environment of origin rather than inherited.
+**The positive pattern** is what a newly originated replicator looks like, and it is available only from the in vitro systems — **which, since version 3.9, this paper no longer holds to be observed origins**, so the pattern describes RNAs that emerge and propagate in polymerase reactions and not RNAs whose origin was watched: short, no protein needed at the outset, structure-defined rather than sequence-defined, replication dependent on a polymerase it did not bring with it, and sequence set by the environment of origin rather than inherited.
 
 The fifth property is the one worth having, because it is testable and has never been tested on any natural candidate. It predicts that genuine candidates from similar environments should resemble each other more than candidates from different environments, independently of any phylogeny.
 
@@ -296,27 +296,42 @@ Version 1.9 was preceded by an attempt to relax or replace the conditions of the
 | V1 | A second kind of life, of separate origin, lives beside us now | No record. All seven closed cases resolved the other way (D.5). |
 | V2 | The process still runs and its products are consumed | Cannot be tested where life is present. Testable in water without life (Section 20.6). |
 | V3 | Life began many times early, and the beginnings merged | W8 and W9. Hard to tell apart from one origin that diversified. |
-| V4 | Life began many times early, and one lineage survived | Supported as a probability (Section 2.5). Silent about the present. |
+| V4 | Life began many times early, and one lineage survived | Supported as a probability (Section 2.5), and quantified long before this paper: one surviving genealogy is a weak constraint on the number of starts (Section 1.4a). Silent about the present. |
 | V5 | Viruses are a separate genealogy of life | Weaker than version 1.8 stated. Multiple origins are accepted; independence from cells is not (W4, clue 4.10). |
 | V6 | New replicator lineages keep forming out of existing life | Demonstrated (clues 2.5, 3.6, 4.10, 8.5). This is S1. |
-| V7 | Heritable information keeps appearing without a template | Demonstrated for prion states and for replicons in polymerase reactions (Section 4). Claimed for genes, with the caution of E.2. |
+| V7 | Heritable information keeps appearing without a template | Demonstrated for prion states, at a measured rate. ~~Demonstrated for replicons in polymerase reactions~~ — for those it is claimed and has been disputed for fifty years (Section 4.4); narrowed in version 4.1. Claimed for genes, with the caution of E.2. |
 | V8 | Heredity on carriers other than nucleic acid keeps appearing | Demonstrated for prions (Line 3). Untested elsewhere (W5). |
 | V9 | The origin of life is a continuous process and not an event | A framing. It makes no prediction that the others do not. |
-| V10 | Beginnings are frequent, and almost all stall below the threshold of unlimited evolution | The hypothesis of this paper: H0a with H0b, and Line 11. |
+| V10 | Beginnings are frequent, and almost all stall below the threshold of unlimited evolution | The hypothesis of this paper: H0a with H0b, and Line 11. **Unsupported by any observation in it**: no beginning has been observed, no rate measured, no bound set (Sections 1.4a and 19.2). |
 | V11 | Origination happens deep in the crust and slow transport explains the geography | Q-014, proposed. Supplies a clock, and continental fracture water cannot be the venue. |
-| V12 | Replication competence is a state entered and left repeatedly, wherever a polymerase and a template pool coexist; the single tree records how rarely it is held, not how rarely it is reached | **The variant the paper would move to, and does not yet.** W25, Section 27, D-0016 and D-0017. It has a mechanism, absorbs S1 as that mechanism rather than apologising for it, and is falsifiable in both directions. It has no number, and a number is its entire advantage over V10. |
+| V12 | Replication competence is a state entered and left repeatedly, wherever a polymerase and a template pool coexist; the single tree records how rarely it is held, not how rarely it is reached | **A separate hypothesis, not a stronger form of V10** (D-0021). W25, Section 27, D-0016 and D-0017. It has a mechanism and a measurable quantity, and no number yet. A number would support V12 and say nothing about V10. |
 
-### F.2 Why the paper keeps V10
+### F.2 Why the paper keeps V10, and what V12 is to it
 
-**Why V10 is kept for now, and what would change it.** V12 is the better hypothesis if Q-021 or Q-022 yields a rate. Adopting it before then would mean adopting it on the same basis as V10 — an expectation rather than a measurement — and the one thing V12 claims over V10 is that it has a number. The paper therefore records V12 as its intended destination, keeps V10 as its position, and treats Stage 0 of Section 27 as the step that decides between them. If the archaeology holds, the central measurement of this project was published in 2001 as enzymology and the paper moves to V12 immediately.
+**V10 and V12 are two hypotheses, and no result is credited to both.** Version 3.4 recorded V12 as the variant the paper would move to once it had a number, as if it were V10 made measurable. Version 4.0 found that it is not. V12 counts acquisitions of the capacity to be copied; V10 counts independent beginnings. Competence can be reassembled from parts that had it before — the paper's own clearest laboratory case joins two fragments of an RNA that had replicated — so acquisitions can multiply while beginnings stay fixed. Each variant therefore carries its own burden:
 
-V1 fails on the record. V3, V4 and V5 concern the distant past and cannot support the word *now*. V9 cannot be tested. V6, V7 and V8 are demonstrated, and all three are V10 seen from the side of existing life: each describes a hereditary system that appeared recently and has a closed or narrowly bounded set of states. V2 is V10 seen from the side of chemistry, and it is the only variant that could supply the missing condition of Section 1.6.
+| | V10 | V12 |
+| --- | --- | --- |
+| What it counts | independent beginnings of heredity | entries into, and exits from, replication competence |
+| What would support it | one dated history linking a recognised non-replicating precursor, a first distinct copy and a further copy descended from it, in one setting, with prior presence or arrival of a competent lineage estimated; then a denominator for *often* | a rate of transition to productive copying against a measured background (Q-022), and one lineage seen to gain and lose competence (Q-025) |
+| What a result on the other tells it | nothing | nothing |
+| What the paper has | nothing | nothing measured; copying in trans shown for one laboratory variant |
 
-The cost of this choice should be stated. Everything demonstrated under V6, V7 and V8 arises from existing life. A reader may fairly say that this is the evolution of new replicators and not the origin of life. Our answer is the definition in Section 1.4 and the rule in Section 2.1: we count a beginning by the ancestry of the capacity to replicate (Section 4.3), not by the ancestry of the sequence and not by the source of the materials, and we mark every such case S1 so that it cannot be mistaken for more.
+The paper keeps V10 as its hypothesis because V10 is the claim in its title, and it keeps V12 as a programme because V12 is the one with a measurement in reach. Which of them the paper should be *about* is a question of scope and belongs to the author; it is marked for decision in `TODO.md` and is not settled here.
+
+~~**Why V10 is kept for now, and what would change it.** V12 is the better hypothesis if Q-021 or Q-022 yields a rate. Adopting it before then would mean adopting it on the same basis as V10 — an expectation rather than a measurement — and the one thing V12 claims over V10 is that it has a number. The paper therefore records V12 as its intended destination, keeps V10 as its position, and treats Stage 0 of Section 27 as the step that decides between them. If the archaeology holds, the central measurement of this project was published in 2001 as enzymology and the paper moves to V12 immediately.~~ **Withdrawn in versions 3.5 and 4.0.** The archaeology did not hold, and a rate would not make V12 a better version of V10, because they are answers to different questions.
+
+V1 fails on the record. V3, V4 and V5 concern the distant past and cannot support the word *now*. V9 cannot be tested. V6, V7 and V8 are demonstrated in the forms the table gives, and all three are V10 seen from the side of existing life: each describes a hereditary system that appeared recently and has a closed or narrowly bounded set of states. V2 is V10 seen from the side of chemistry, and it is the only variant that could supply the missing condition of Section 1.6.
+
+The cost of this choice should be stated. Everything demonstrated under V6, V7 and V8 arises from existing life. A reader may fairly say that this is the evolution of new replicators and not the origin of life. Our answer is the definition in Section 1.4 and the rule in Section 2.1: we count a beginning by the ancestry of the capacity to replicate (Section 4.3), not by the ancestry of the sequence and not by the source of the materials, and we mark every such case S1 so that it cannot be mistaken for more. Version 3.9 adds the price of that rule honestly applied: by it, no case in this paper yet counts.
 
 ### F.3 What would move the paper to a stronger variant
 
 One positive result from Section 20 would move it to V2 with evidence. One dated origin of a replicator clade younger than its host group, with no precursor under the rule of Section 2.1, would do the same for S2. Nothing in the present register does either.
+
+### F.4 Three words that are not one claim
+
+The strong form of V10 says that beginnings occur *still*, *often*, and *without interruption*. Those are three assertions with three kinds of evidence, set out in Section 1.4a: a single dated contemporary episode would establish the first and leave the other two untouched; the second needs a denominator and a threshold; the third concerns many epochs and cannot be had from any present-day observation. A reader weighing this paper should ask of each result which of the three it bears on. At present the answer is none.
 
 ## Supplement G. The search pass of version 2.3
 
@@ -405,6 +420,22 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 ### H.0 Changes by version, newest first
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
+
+#### Version 4.1
+
+No new finding. Versions 3.9 and 4.0 changed what the paper can claim, and most of the paper had not been told. This pass reads every section, record and document against those two versions and removes what they contradict. It was done with a stronger model at the author's request, as one pass rather than piecemeal.
+
+| Change | Cut |
+| --- | --- |
+| **The abstract rewritten to state the paper's standing.** It had kept three sentences its own body had withdrawn: that the bound for the present is weak, when there is none; that S2 and S3 are one quantity, which is the defect of the rate model and not a result; and that what the paper most needs is appearance rates in sample series, which cannot separate arrival from origination. It now says in its first paragraph that the proposal is not established by anything in the paper, and gathers the findings of the five later audits in one place | against |
+| **Q-028's answer was never in Q-028.** The version 3.9 history row and commit message both report the question answered; the script that should have written the answer into the record stopped on an earlier line and the file went on saying *open* for two versions. Found because `life stat` counted three answered questions where four were expected. Written in now, with the remaining steps | neutral |
+| **Section 27 restructured.** Four versions of corrections had left it asserting and retracting the same things in alternate paragraphs — including, still, that Stage 1 was a second measurement, and that one verified record remained. The text now states only what stands, and every withdrawn claim is kept, struck and dated, in one table (27.6). Nothing was deleted | neutral |
+| **Supplement F no longer presents V12 as V10 made measurable.** D-0021 separated them in version 4.0 and the supplement had not followed: it still named V12 the paper's intended destination and promised to move there if the 2001 archaeology held. The two now stand side by side with what each counts, what would support each, and the fact that a result on one says nothing to the other. Which of them the paper is about is marked for the author | against |
+| Section 4 and Section 19 brought into line: the three laboratory systems are described as what their authors concluded rather than what the paper can show; the sentence that the contamination dispute leaves them untouched is struck, since the one read in full has opposite-polarity cores in its input; the 1997 recombination result carries its two limits; and Section 19.2 gains the five things the paper does not show that versions 3.9 and 4.0 established. The closing paragraph of the conclusions, written for version 2.2, is qualified rather than rewritten | against |
+| Section 25's sentence that S2 and S3 are one formula is struck, being the defect D-0020 records. Line 14's claim that counting origins may be ill-posed gains the qualification recorded in version 3.6 and left in a bibliography note: relationality makes a count conditional, not impossible | against |
+| The register's count at evidentiary level 4 is now a checked expectation, with the sentence that states it — so the paper's evidential standing is bound to the records like any other count, and the abstract cannot drift from the register again without the build refusing | neutral |
+| **Two defects that reached tagged versions are now checked for**: an unsubstituted format token in published prose, and a paragraph inserted between a table's header and its rows. Both were found by hand in version 3.9, three versions after they were made. The validator has twelve checks and `tools/test_check.py` breaks a real file for each | neutral |
+| `TODO.md` rewritten from the state at version 3.6 to the present, with the author's decisions first because they now block more than any item of work. README and `CLAUDE.md` updated; the latter gains seven rules, each from a specific failure between versions 3.5 and 4.0. Two stray files from a failed download, committed by accident in version 3.5, are removed | neutral |
 
 #### Version 4.0
 

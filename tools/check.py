@@ -17,6 +17,8 @@ Checks:
   cites        every citation key exists; every claim cites or says why not
   decisions    none is active alongside one it supersedes
   questions    status matches steps
+  levels       register levels use the vocabulary; a level 4 record names a source
+  text         no unsubstituted format token; no table split from its rows
   paths        cited repository paths exist; retired file names do not appear
   build        the committed build is what the sources produce now
 
@@ -132,6 +134,9 @@ def main():
             natural = [fm for _, fm, _ in records if fm and fm.get("origin") != "laboratory"]
             hu = [fm for fm in natural if "HU" in atoms.aslist(fm, "signatures")]
             got = {"total": len(records), "natural": len(natural), "host_unknown": len(hu)}
+            if "at_level_4" in er:
+                got["at_level_4"] = sum(1 for _, fm, _ in records
+                                        if fm and str(fm.get("level")) == "4")
             for key, value in got.items():
                 if er.get(key) != value:
                     fail("counts", "register %s: atoms give %d, EXPECT.json says %s"
@@ -273,6 +278,43 @@ def main():
         ok("levels", "%d records use the level vocabulary; %d at level 4, each "
                      "naming its source; %d of %d name any source"
            % (len(records), at4, sourced, len(records)))
+
+    # text
+    # Two defects that reached a tagged version in v3.6 and stayed for three:
+    # a format token left unsubstituted in published prose, and a paragraph
+    # inserted between a table's header and its rows. Both are mechanical, so
+    # both are checked. The scan covers everything a reader is shown.
+    token = re.compile(r"%[sd](?![\w])|%\(\w+\)[sd]|\bVSN\b")
+    separator = re.compile(r"^\|(?:\s*:?-{3,}:?\s*\|)+\s*$")
+    scan = [os.path.join(ROOT, n) for n in ("README.md", "TODO.md")]
+    for sub in ("manuscript", os.path.join("manuscript", "supplements"), "claims",
+                "threads", "decisions", "questions", "conjectures", "register"):
+        d = os.path.join(ROOT, sub)
+        if os.path.isdir(d):
+            scan += [os.path.join(d, n) for n in sorted(os.listdir(d)) if n.endswith(".md")]
+    for full in scan:
+        if not os.path.exists(full):
+            continue
+        rel = os.path.relpath(full, ROOT).replace(os.sep, "/")
+        lines = atoms.read_text(full).split("\n")
+        for i, line in enumerate(lines):
+            m = token.search(line)
+            if m:
+                fail("text", "%s:%d carries the unsubstituted token %r"
+                     % (rel, i + 1, m.group(0)))
+            if separator.match(line.strip()):
+                before = lines[i - 1].strip() if i else ""
+                after = lines[i + 1].strip() if i + 1 < len(lines) else ""
+                if not before.startswith("|"):
+                    fail("text", "%s:%d is a table separator with no header row above it"
+                         % (rel, i + 1))
+                if not after.startswith("|"):
+                    fail("text", "%s:%d is a table header with no row beneath it; "
+                                 "something was inserted between a table and its rows"
+                         % (rel, i + 1))
+    if not failed("text"):
+        ok("text", "%d files carry no unsubstituted token and no table split from its rows"
+           % len(scan))
 
     # paths
     cited = set(re.findall(

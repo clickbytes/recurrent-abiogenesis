@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v3.6**, after the restructure was audited against itself and closed. Run `python build.py --check` before trusting any count in this file. The authoritative list of corrections and their history is Supplement H.6, in `manuscript/supplements/H-revision-history.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v4.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -10,103 +10,100 @@ Three kinds of item, marked throughout:
 
 ---
 
-## 1. Answered: the item that could have changed the method
+## 0. Where the paper stands
 
-**Q11 is settled (Supplement I), and the answer was not the one this file predicted.**
+Read this before choosing anything below, because it decides what is worth doing.
 
-The question split in two. The number of roots represented by RNA we can sample **is** recoverable in principle, because the two models differ at every finite branch length; what decays exponentially with branch length is the power of any fixed test, so there is no uniformly powerful test. Separately and more sharply, the **total historical number of origins is formally non-identifiable** whatever the data quality, because origins that left no sampled descendants change nothing in the observed distribution. And origin can be established retrospectively, which is how this paper's own level 4 records were made — so the claim that the question is decidable only prospectively was wrong.
+- **No origin has been observed, in nature or in the laboratory**, under the paper's own test (Section 4.3). No register record reaches evidentiary level 4.
+- **No rate has been measured, by anyone, and there is no bound.** The rate this paper computed in v3.6 was computed over a preincubation and is withdrawn. For published searches, the detection probability needed to bound one event per litre-year runs from 5.5 to 219, where 1 is the maximum.
+- **No test in the programme is proof against arrival** (Q-024, refuted in v4.0).
+- **V12 cannot support V10** (D-0021): an acquisition of competence is not an independent origin.
+- **Not one of the 81 clues rests on a source this repository can show was read in full** (Section 19.2a).
+- What does stand: RNA copied in trans for one laboratory variant; intermolecular extension by a cellular polymerase; amplifiable molecules forming from fragments that cannot amplify, at about 10⁻⁷ per molecule; one measured rate of a new heritable state, in yeast.
 
-**What this means for Supplement D: rebuild it, but not for the reason anticipated.** The register does not have to be abandoned as addressed to an unanswerable question. It has to be rebuilt because the audit found that **none of its sixteen natural records carries the dated double search its own criteria require**, and three records changed outright. The work is documentation, not demolition.
+The hypothesis is neither refuted nor supported. The work below is ordered by what could change that.
 
-**What is permanently closed:** counting. Register records, unannotated clusters and first detections estimate nothing about the number of origins, whatever the sampling effort. Any future argument of that shape fails for a structural reason rather than for want of data.
+## 1. Needs the author first
 
-## 2. The track, reordered by the verification audit of v3.6
+These block more than any item of work does.
 
-The object search has failed from six independent directions; the transition was thought to have worked five times. **It has one verified case.** L1 and L2 fell to level 3 and L4 to level 2 in v3.6, because the first two rest on abstracts that infer provenance from sequence and the third describes a mechanism that is not copying at all. Section 27 is kept as a programme and the order below is the audit's, not v3.4's: **settle the mechanism before measuring any rate.**
+**[decide] What is this paper about — V10 or V12?** They are two hypotheses, not two strengths of one (Supplement F.2, D-0021). V10 is the title claim and has nothing; V12 has a measurement in reach and cannot reach the title. Keeping both is the current state; choosing is a scope decision.
 
-**[work] Q-028 — is it one mechanism? The first move now, and it needs no laboratory.** Three papers on three enzymes describe elongation of a molecule's own folded-back 3' end on an intramolecular template: 2001 on *E. coli* holoenzyme, 2018 on T7, 2025 on *E. coli* polymerase and read in full. If all three are self-elongation then the paper's strongest cases for an observable transition are not transitions, and Section 4.4's fifty-year dispute resolves with the contested word wrong. The cheapest item in the register that can stop the programme. One of the three full texts is already in hand.
+**[decide] The two inputs Q-022 cannot be designed without.** **What counts as one event** — a first product capable of a second round, a first lineage persisting a stated time, or a first growth in the number of competent molecules — and **which rate would change a decision of this project**. Without the second, exposure cannot be planned and a zero bounds nothing anyone cares about. Also: whether recombination of supplied RNAs is an admissible mechanism; v3.6 said yes, and D-0021 shows what that admission costs.
 
-**[decide] The two inputs Q-022 cannot be designed without.** The audit asks for both and neither is mine to settle: **what counts as one event** (first product capable of a second round, first lineage persisting a defined time, or first growth in the number of competent molecules), and **which r\* would change a decision of this project**. Without the second, exposure cannot be planned and a zero bounds nothing anyone cares about. Also: is recombination of supplied RNAs an admissible mechanism? v3.6 says yes, and that is a scope decision.
+**[decide] Repairing the rate model.** Section 25 makes the biosphere-assisted rate a multiple of the biosphere-free one, so it forbids S2 wherever S3 fails (D-0020). The repair is an additive term, which is a reformulation: it needs its own decision, a falsifier, and a statement of what the new parameter is measured against.
 
-**[work] Q-022 — Stage 1, the rate.** ~~Dissolves the identifiability problem~~ — withdrawn in v3.6 (D-0018): a closed vessel converts influx into a **measurable background**, so calibrating recovery, background and detection delay comes first and the question is more expensive than v3.4 presented it. It does not measure *p* (D-0019); it measures the rate of a defined transition in a defined enzymatic setting. Its primary axis is *cis* against *trans*. Not the first such measurement either — Chetverin 1997 has one, computed in `analysis/exposure.py`.
+**[decide] An evidence layer.** `CLAUDE.md` records a decision against one. The case for revisiting it: reading levels are assertions nothing can check, and that defect has now cost every level 4 record. The first step is small and already proposed — make the tools read the `annotation` field, which more than fifty entries carry and nothing parses — and only then decide whether per-source extract files with verbatim passages are needed. Full texts of paywalled papers must not enter the repository either way.
 
-**[work] Q-023 — Stage 2, the signature.** Thinner than it looked: L2's product has no public sequence, L3 is a family rather than a sequence, and only RQ135 is both public and verified (X54509.1, measured in v3.6). A signature drawn from one sequence is not a signature. Blocked on Q-028 and on products being identified at all.
+**[blocked by the author] Four full texts.** Biebricher and Orgel 1973, Munishkin 1991, Moody 1994, Wettich and Biebricher 2001. Every route from this machine is exhausted and recorded in Q-021; they need a browser session or institutional access. What each would settle is listed there. L1, L2 and L4 cannot move without them.
 
-**[blocked] Q-021 — the two full texts.** Eight retrieval routes have failed from this machine; both need a browser session or institutional access, which is the author's part. What is wanted from the 2001 text has changed: first whether its reported autocatalytic amplification can be reconciled with the intramolecular elongation the same abstract reports, because they cannot both describe the whole reaction. The contamination bound is second now. The 1973 passage count is wanted still but **cannot settle what it was asked for** — a large dilution excludes survival of the original molecules, not their amplifying progeny.
+**[blocked by the author] The GEO metadata contradiction.** The series title describes a 2b-deletion mutant; its own detailed description says the virus carried no satellite RNA. Only the depositors can resolve it, and only you can write to them. Until then Section 18.4 has no control.
 
-**[work] Q-024 — the one prediction influx cannot imitate.** Signature density in a transcriptome predicting where replicons occur. Register the prediction before looking.
-
-**[work] Q-026 — the effective exposure of every search ever run**, now split. **Q-026a**, E for the searches already run, needs q and nobody reports it. **Q-026b**, what q would have to be for any published search to bound a rate worth caring about, is answerable now from the volumes and durations papers do report, and is the cheaper half. Without E there is no bound at all, in any setting, including from the searches this paper proposes.
-
-**[work] Q-020 — the controlled detection test**, still needed for anything observational, and Q-001 still blocked on it. Demoted below the track, because a calibrated detector for an object search is worth less than a rate.
-
-**[work] Q-025, Q-027.** Q-025 gained two partial precedents in v3.6 — HDV insertions removed with replication restored, and a PSTVd mutant regaining infectivity — both loss and restoration within a lineage that never left the competent world, which is weaker than the question asks. Q-027's sweep has begun: the audit found Baugh 2001, Gholamalipour 2018, Nagpal 2026, Krakow 1969, Altmann 1994, Lehmann 2007 and Wagner 2013, the last of which cuts against us, since Pol II extension of B2 RNA **destabilises** it. So copying and persistence need separate measurements.
-
-**[work] The reading level of almost every source is unrecorded, and that now includes all nine discriminating clues.** `life provenance`, added in v3.8, prints it: of 81 clues **none** has a source this repository can show was read in full, 73 cite sources with no reading level, and 45 of 50 A-certainty clues are in that state. 124 of 202 bibliography entries have no level. This is the same defect that cost the register three level 4 records in v3.6, sitting in the middle of the argument instead of the annex, and it is now recorded in Section 19.2a. Repairing it is reading, not transcription: it cannot be inferred from anything in the repository.
-
-**[work] Nine register records cite no source at all.** ~~Sixteen, and the papers are named in each record's prose, so this is transcription.~~ **Both halves were wrong and v3.8 corrects them.** For the natural records the paper was in no field, no prose and no rendered column: the register held unsourced records, which for a paper whose discipline is that a citation carries its reading level is the sharper version of the defect. Seven were assigned in v3.8 from entries whose titles name the entity, which is reading. The remaining nine — M2, M3, P3, P4, P5, R3, R4, R5, X1 — need whatever was read when the record was made, which is research. `life unsourced` lists them with candidates to verify.
-
-**[work] `jain2020` is the whole of the paper's level 4 standing and we have read its abstract.** v3.7 gives it a reading level for the first time. The audit read the full text and we have not, so every figure from it is secondhand, and the supplementary tables S1/S5 and figure S7 are unread by anyone involved. Q-028 asks this paper the cis/trans question first.
-
-**[work] The two full texts the audit read and we did not**, which is a new kind of debt: Biebricher and Luce 1996 and Miller 2013 are cited in v3.6 at reading level secondary for figures the audit took from the primary text. Every number from them is secondhand until obtained.
-
-**[work] Document the register's searches**, now as maintenance of an annex rather than of the centre of the argument.
-
-**[work] The retrozyme measurement and the two tests reclassified in 3.2** as not cheap — below everything above.
-
-## 3. Transcription and verification
-
-**[work] Supplement B's 50 rows.** The harness is at `analysis/error_load.py`: run with no table it prints the schema, the sources per block of rows, and every aggregate the filled table must reproduce. The work is transcription from the compilations cited in the Data declaration. The `unit` column carries the most weight and must come from the source row by row, never inferred from the class.
-
-**[work] Citation verification, ten items.** The prompt lists them. Three cannot stand as they are: the 2026 mirror-life proposal is cited through two secondary reports and needs its primary reference; the quoted 15 percent figure for described species with sequence data is a secondary citation whose origin was not identified; the 83 percent cell-free RNA recovery figure in Section 20.2 has no reference at all and should be dropped if none is found.
-
-**[work] Moody et al. 1994 full text.** Unread since version 1.9. Because it rests on an abstract, v3.6 lowered its record L2 from level 4 to level 3 — the record's own kill criterion had said so for four versions while its frontmatter claimed level 4. The paper now has one record at level 4, not three, and that one also rests on an abstract (`life levels`).
-
-**[work] The audit of about thirty primary de novo claims (Q12).** Tests Line 14 and can refute it. Code each paper for which of the four meanings of *new* it uses, whether it states a numerical detection floor when invoking or excluding contamination, and whether it separates the ancestry of the sequence from the ancestry of the capacity to replicate.
-
----
-
-## 3a. The structure — closed at v3.1, with what remains
-
-The restructure is finished and consistent with itself: 188 atoms in six kinds, four tables rendered from them, every claim linked to the bibliography by key, expectations held in data, and a validator each of whose checks has been seen to fail. What remains is transcription and decisions, not structure.
-
-- **[work] DOIs and reading levels in `references.bib`.** 23 of 172 entries carry a DOI and 46 a reading level; `python tools/refs.py --render` prints the current coverage. The older entries never had either field, so this is transcription against the sources. Three entries are known by DOI alone and carry no title or authors rather than invented ones: `hsvd2009`, `hdvwithinhost2016`, `chao1994`, the last with a year inferred from its PubMed record.
-- **[work] `introduced` is coarse.** Three clues are dated to v1.9 and the conjectures from W16 to v2.2, because the revision history says so; everything else reads `v1.7-or-earlier`. Refining it needs the earlier manuscript versions, which are in the dossier under `sources/`.
-- **[work] The three proposed questions are rendered, not argued.** Q-013 on species thresholds, Q-014 on deep-crust transport and Q-015 on architecture saturation now appear in Section 22 from their records. None has a section of its own, a conjecture, or a programme step, and each needs the literature pass the first twelve had.
-- **[work] What-if and programme cross-links.** Conjectures name their clues and that is checked; programme steps name the conjectures they serve only in prose, in Section 18.
-- **[decide] A DOI for the repository.** `CITATION.cff` is in place. A Zenodo deposit makes unpublished work publicly citable, which is a decision rather than a step.
-- **[decide] Preregistration of the Q-001 analysis.** Specified enough to register before running, which is the one defence against criteria that move after the result is seen.
-
-## 3b. Tooling — what is left after v3.3
-
-- **[work] `life new` and `life set`.** Mutations that are valid by construction, replacing the scratchpad scripts entirely: `life set 11.3 certainty=C` would update the record, recompute `EXPECT.json`, name the sentence in the prose to fix, and regenerate the figure — or refuse.
-- **[work] Tests for `check.py` and `assemble.py`.** The gate has two test files; the validator and the assembler have none, and were verified by breaking inputs by hand. One passing and one failing input per check would institutionalise the rule that a check unseen to fail is not a check.
-- **[work] Prose citations as keys.** The records cite by key, the prose still cites by string, so `references.bib` is the source of truth for the records and not for the narrative. Worth doing when the bibliography has more than 30 DOIs of 182.
-- **[decide] Whether `life orphans` findings are defects.** 28 of 81 claims underpin no conjecture and 19 of 28 questions unblock nothing. Either the arguments should reach more of the evidence, or the register holds observations that no longer serve an argument and should say so.
-
-## 4. Needs the author
+**[decide] The title.** Section 26.3 records the honest alternative: *Is life still arising? A hypothesis and its case file*. The current title asserts recurrence the paper states it has not shown, and after v4.0 that gap is wider than when this item was first written.
 
 **[decide] Does the Y-Sat line stay in scope?** Section 18.4 is specified down to the dataset and is a separate research project rather than part of the thesis.
 
-**[blocked by the author] The GEO metadata contradiction.** The series title describes a 2b-deletion mutant; its own detailed description says the virus carried no satellite RNA. These are different experiments and only one is the control the test needs. Only the depositors can resolve it, and only you can write to them. Until then Section 18.4 has no control.
-
 **[decide] Do the ladder and H0b stay at all?** Section 16 already allows a reader to reject the ordering, Section 26.3 lists *the ladder* among the words to drop, and Figure 1 no longer draws it. If they go, Section 3 halves.
 
-**[decide] The title.** Section 26.3 records the honest alternative: *Is life still arising? A hypothesis and its case file*. The current title asserts recurrence the paper states it has not shown.
+**[decide] Should the main text keep its memory of earlier versions?** Sections 4, 19 and the abstract now carry struck-through claims in place, by the rule that a wrong claim is never deleted. Section 27 was restructured in v4.1 so that its withdrawn claims sit in one dated table (27.6) and the text reads clean. Whether to do the same everywhere is a question of style with consequences for the rule.
 
-**[decide] Should v2 keep its memory of v1?** About 43 version references remain in the sections under `manuscript/`. Most are now load-bearing — the verdicts in Section 22, the outstanding items — but the question of whether the main text should carry any at all is open.
+**[decide] An independent second grading of the register.** Recommended since version 1.7 and never done. Until it happens, Figure 8 and every count derived from it are self-assessment. This needs a second person.
 
-**[decide] An independent second grading of the register.** Recommended since version 1.7 and never done. Until it happens, Figure 8 and every count derived from it are self-assessment. This needs a second person, not more analysis.
+**[decide] Whether `life orphans` findings are defects.** 28 of 81 claims underpin no conjecture and 19 of 28 questions unblock nothing.
 
----
+**[decide] A DOI for the repository, and preregistration of the Q-001 analysis.** `CITATION.cff` is in place; a Zenodo deposit makes unpublished work citable. Q-001 is specified enough to register before running.
 
-## 5. Smaller, bounded
+## 2. Work that could change where the paper stands
 
-- **[work] Figure 7.** Still a brief rather than a drawing. Sixteen steps, with those needing only public data marked, and step 11 rather than step 1 highlighted — dating a clade no longer decides how the others are weighted.
-- **[work] Figures 2 and 3.** The charts exist but do not display the cautions their captions now carry: mixed units and non-independent estimates for Figure 2, and for Figure 3 that it bounds nothing.
-- **[work] The ten unmatched retrozyme fragments** against raw read quality, including the one 265-nucleotide fragment that stays unmatched at every threshold tested.
-- **[work] The Jain et al. 2020 supplementary file.** Unread; the record L3 depends on it.
-- **[missing, probably unrecoverable] The two analysis packages.** Recorded in Section 23.4 and the reference list. The remedy is reproduction rather than recovery, and for the satellite case it is already done.
+**[work] Trace one product of Fig. S20C end to end.** The most valuable item that needs no laboratory. Follow one named product from a particular DNA molecule to a first distinct complementary strand, and show that strand used as a template. That is the chain Section 4.3's part 2 asks for, in one vessel, and the data are public (PRJNA563092; the library examined so far is SRR10059936). It is the only thing in reach that could restore a level 4 record. Q-028, remaining steps.
+
+**[work] Record how far the sources under the nine discriminating clues were read.** `python life.py provenance` lists them. This is reading, not transcription: it cannot be inferred from anything in the repository. Start with the open-access ones. Each paper read in full and recorded is one row out of the table in Section 19.2a.
+
+**[work] A wider query the last audit left open:** any published case of copying in trans on material with no prior replicon architecture. A positive answer must separate a previously incompetent precursor from an RNA already shaped as a template.
+
+**[work] Q-022 — the first measurement of a transition rate**, once the two decisions above are made. Order fixed by D-0018 and D-0019: a read-out that tells *cis* from *trans*, then process background and detection delay, then the rate. It measures V12's quantity only.
+
+**[work] Q-026 — the design side.** Q-026b is answered: the published effort is far too small. What remains useful is the inverse for a planned search: the volume and observed time needed for a null to bound a stated rate. `analysis/exposure.py` has the functions.
+
+**[work] Q-025 and Q-027.** Whether one lineage gains and loses competence, with copying rather than infectivity as the measured quantity; two partial precedents so far. And the sweep of enzymology for reactions whose authors called the product an artefact, begun in v3.6.
+
+**[work] Q-024, conditioned.** Signature density means nothing without differential persistence measured in the same hosts. If it is pursued, persistence comes first.
+
+**[work] Q-020 — the controlled detection test**, still needed for anything observational; Q-001 is blocked on it.
+
+**[work] Q-001 — appearance and loss in dated sample series.** Still worth having as an upper bound on appearance, with the limits now stated in Section 4.2: it cannot separate arrival from origination, and an appearance is not an independent beginning.
+
+## 3. Provenance debts
+
+**[work] Nine register records cite no source at all** — M2, M3, P3, P4, P5, R3, R4, R5, X1. `python life.py unsourced` lists them with candidates drawn from claims naming the same entity; the candidates are leads to verify, not citations to adopt.
+
+**[work] Reading levels and DOIs in `references.bib`.** 203 entries, 56 with a DOI, 79 with a reading level, as of v4.1; `python tools/refs.py --render` prints the current coverage. Three entries are known by DOI alone and carry no title or authors rather than invented ones: `hsvd2009`, `hdvwithinhost2016`, `chao1994`.
+
+**[work] Figures held secondhand.** Biebricher and Luce 1996, Miller 2013 and Raup and Valentine 1983 are cited for content that an audit read and we did not. Every number from them is at reading level secondary until obtained.
+
+**[work] Citation verification, the older ten items.** Three cannot stand as they are: the 2026 mirror-life proposal is cited through two secondary reports; the 15 percent figure for described species with sequence data is a secondary citation of unidentified origin; the 83 percent cell-free RNA recovery figure in Section 20.2 has no reference and should be dropped if none is found.
+
+**[work] The full-library check of SRR10059936**, if a complete second-read file can be obtained. The result from the first 100,000 pairs stands as its own measurement. The temporary files of that analysis were on another agent's machine and may not survive.
+
+**[work] `introduced` is coarse.** Three clues are dated to v1.9 and the conjectures from W16 to v2.2; everything else reads `v1.7-or-earlier`. Refining it needs the earlier manuscript versions in the dossier under `sources/`.
+
+## 4. Smaller, bounded
+
+- **[work] Supplement B's 50 rows.** The harness is `analysis/error_load.py`: run with no table it prints the schema, the sources per block and every aggregate the filled table must reproduce. The `unit` column must come from the source row by row.
+- **[work] The audit of about thirty primary de novo claims (Q12).** Tests Line 14 and can refute it.
+- **[work] Document the register's searches**, as maintenance of an annex.
+- **[work] The proposed questions are rendered, not argued**: Q-013, Q-014, Q-018 and Q-027.
+- **[work] The retrozyme measurement** and the ten unmatched fragments against raw read quality.
+- **[work] Figures 2, 3 and 7.** Figure 7 is still a brief; Figures 2 and 3 do not display the cautions their captions carry.
+- **[work] What-if and programme cross-links.** Programme steps name the conjectures they serve only in prose, in Section 18.
+
+## 5. Tooling
+
+- **[work] `life new` and `life set`.** Mutations valid by construction: `life set 11.3 certainty=C` would update the record, recompute `manuscript/EXPECT.json`, name the sentence to fix, and regenerate the figure — or refuse.
+- **[work] Tests for `tools/assemble.py`.** The validator has a negative test for each of its twelve checks (`tools/test_check.py`) and the commit gate has two test files; the assembler has none.
+- **[work] A check between decisions and questions.** v3.6 left a question asserting what two decisions of the same version had withdrawn, and v3.9 reported a question answered whose record still said open. The second is now visible in `life stat`; the first has no check.
+- **[work] Prose citations as keys.** The records cite by key, the prose still cites by string.
+- **Rule for scripts that edit this repository:** no heredocs for anything containing a backslash, and no format strings over prose. Each has put a defect into a tagged version. The validator now refuses an unsubstituted token and a table split from its rows.
 
 ---
 
@@ -121,5 +118,13 @@ Kept here so that this file is not read as the whole picture.
 | v2.4 | Two numeric inconsistencies found by parsing the tables: fifteen conjectures against twenty-three, and ten of sixteen records without a host against seven flagged |
 | v2.5 | The analysis package completed: three further scripts, two of which state the input they lack when run |
 | v2.5 | Figures 1 and 8 drawn, Figure 8 computed from the clue tables so it cannot drift from them |
-| v2.5 | The retrozyme count reclassified from unaudited to not reproducible, which is a stronger statement against the paper than the one it replaced |
-| v2.6 | Six questions put to a literature audit. It overturned four claims, corrected one calculation, supplied a rate the paper said was unmeasured, closed two citation items, named the datasets for Q1, and found that no primary paper in a set of thirty claims origination from never-living matter |
+| v2.5 | The retrozyme count reclassified from unaudited to not reproducible |
+| v2.6 | Six questions put to a literature audit: four claims overturned, one calculation corrected, one rate supplied that the paper said was unmeasured |
+| v3.0–v3.1 | The repository restructured into records by durability, and the restructure made consistent with itself |
+| v3.3 | A query tool, the conventions as skills, and a commit gate |
+| v3.4 | The word *replicator* retired as a noun; the register demoted to an annex; architecture saturation closed (Q-015) |
+| v3.5–v3.6 | Stage 0 of the track: the 2001 work is not a ready-made measurement; L1 and L2 lowered to level 3 and L4 to level 2; nine secondary citations verified at source |
+| v3.7–v3.8 | Register records given machine-readable sources; a negative test for every validator check; the reading-level gap under all 81 clues recorded |
+| v3.9 | Q-028 answered: the template-free reports are not one mechanism. L3 lowered; no record at level 4. Q-026b answered: required detection probability exceeds 1 for every published search checked. The supplement of Jain 2020 read |
+| v4.0 | The rate from the 1997 experiment withdrawn; Q-024 refuted; V12 separated from V10 (D-0021); the rate model's defect recorded (D-0020) |
+| v4.1 | Every section, atom and document brought into line with the above; Q-028's answer written into its own record; two checks added for defects that had reached tagged versions |

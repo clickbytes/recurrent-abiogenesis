@@ -5,7 +5,7 @@ CLAUDE.md: "A check that has not been seen to fail is not a check. When adding
 one, break an input on purpose, watch it fail with a message that names the
 file and the cause, then restore."
 
-Eleven checks existed and none of them had ever been watched failing in a way
+The checks existed and none of them had ever been watched failing in a way
 anyone could repeat. This file does it for each: it edits one real file in the
 repository, runs the validator as a subprocess, asserts that the expected check
 failed and that the message names the file, and then restores the file from the
@@ -100,6 +100,21 @@ CASES = [
          find="level: 3\nsignatures: []\ncites: [jain2020]",
          repl="level: 4\nsignatures: []",
          says="L3.md"),
+    # Two cases for the text check, one per defect it exists for. Both defects
+    # reached a tagged version in v3.6 and stayed for three.
+    dict(check="text",
+         rel="questions/Q-004.md",
+         find="# Q-004", repl="# Q-004 %s",
+         says="Q-004.md"),
+    dict(check="text",
+         rel="manuscript/supplements/F-variants-of-the-hypothesis-and-the-one-this-pape.md",
+         find="| --- | --- | --- |\n| V1 |",
+         repl="| --- | --- | --- |\n\nA paragraph that does not belong here.\n\n| V1 |",
+         says="F-variants"),
+    dict(check="counts",
+         rel="manuscript/EXPECT.json",
+         find='"at_level_4": 0', repl='"at_level_4": 1',
+         says="at_level_4"),
     dict(check="paths",
          rel="manuscript/27-the-track-measuring-acquisition-of-competence.md",
          find="`analysis/exposure.py`", repl="`analysis/does-not-exist.py`",
@@ -181,7 +196,7 @@ def main():
         print(out)
         return 2
 
-    print("\n%d of %d checks have now been seen to fail with a message that "
+    print("\n%d of %d cases, covering every check, have now been seen to fail with a message that "
           "names the file." % (len(CASES) + 1 - bad, len(CASES) + 1))
     if bad:
         print("%d case(s) did not demonstrate their check." % bad)

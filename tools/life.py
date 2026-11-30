@@ -123,6 +123,24 @@ def cmd_stat(args):
     sup = sum(1 for a in decisions if a["fields"].get("status") == "superseded")
     head("Decisions")
     print("  %d, of which %d superseded" % (len(decisions), sup))
+
+    # Supplement H marks every change with the direction it cut. The paper
+    # tells a reader to weigh the authors' judgement by that ratio, so it is
+    # counted here rather than quoted from memory.
+    hist = os.path.join(ROOT, "manuscript", "supplements", "H-revision-history.md")
+    if os.path.exists(hist):
+        cuts = Counter()
+        for cell in re.findall(r"\|\s*([a-z ,]+?)\s*\|\s*$", atoms.read_text(hist), re.M):
+            if cell.startswith("against"):
+                cuts["against"] += 1
+            elif cell.startswith("for"):
+                cuts["for"] += 1
+            elif cell in ("neutral", "mixed"):
+                cuts[cell] += 1
+        if cuts:
+            head("History, by the direction each change cut")
+            print("  " + ", ".join("%s %d" % (k, cuts[k])
+                                   for k in ("against", "for", "neutral", "mixed") if cuts[k]))
     return 0
 
 

@@ -27,7 +27,7 @@ The seven clues that carry most weight:
 
 **No clue is evidence.** Every one has a standard explanation that has not been excluded. By our own grading, 29 of 81 clues have no discriminating power at all, and only 9 have full discriminating power, of which one rests on a single specimen and one on our own inference.
 
-**Nothing has been seen to arise in nature.** H0a is supported by entities whose origin is unknown, not by an observed origin. The three measured birth rates in Section 4 are all S1: new heredity from the parts of old heredity.
+**Nothing has been seen to arise in nature, and by the paper's own test nothing has been seen to arise in the laboratory either.** No experiment in this paper links an identified non-replicating precursor to the propagation of its own product within one experiment, which is what Section 4.3 requires (versions 3.6 and 3.9). H0a is supported by entities whose origin is unknown, not by an observed origin. The three measured birth rates in Section 4 are all S1: new heredity from the parts of old heredity.
 
 **Nothing is dated.** The claim that anything arose recently rests on no measured age. Step 1 of the programme exists to change that.
 
@@ -45,13 +45,23 @@ The seven clues that carry most weight:
 
 **Some sources are disputed and are graded C.** RNA synthesis on basaltic glass, the sterility of Dallol, the ancestral status of split tRNA genes, the stereochemical origin of the code, and the single specimen of Parakaryon.
 
-**No natural candidate reaches the fourth evidentiary level.** Under the grading added in Section 1.4, an established origin has been demonstrated only for the in vitro systems of Section 4. The largest body of candidate material sits at level 1, detection. This is the single sentence a referee should take from the register, and version 1.8 moved it from a subsection to the front.
+**No candidate reaches the fourth evidentiary level, natural or laboratory.** ~~Under the grading added in Section 1.4, an established origin has been demonstrated only for the in vitro systems of Section 4.~~ Corrected in version 3.9: not for them either. The largest body of candidate material sits at level 1, detection. This is the single sentence a referee should take from the register, and version 1.8 moved it from a subsection to the front.
 
 **The base rate runs against the hypothesis.** Of seven candidates for independent or non-canonical origin examined historically, all seven have now reached a conclusion and none resolved in favour of independent origin: two closed as artefact, one as experimental error, four as descent. The seventh, the satellite RNA of cucumber mosaic virus, was closed in version 2.2 by the comparison reported in Section 23.1, which this paper had itself proposed and left undone for three versions. Three of the seven closed because wider sampling found the missing relatives, which is the most likely fate of the register's two strongest entries. The paper states this as a prior rather than leaving it for a critic to supply.
 
 **Two of the paper's own instruments were weakened by checking its sources.** The orphan signature now requires both a sequence and a structural search, dated to the databases used, because homology has been recovered below the sequence-detection floor and because orphan genes arise inside existing genomes. And the neutral-site test discriminates only where two candidates arose under conditions different enough to have driven different sequences, because in the de novo experiments the sequence is a function of the conditions. Both corrections reduce what the paper can claim.
 
 **The register's own classification failed once.** The boundary between non-coding and protein-coding replicons was drawn by size and had to be redrawn by coding capacity, because protein-coding replicons exist at 286 nucleotides. Supplement E generalises the lesson: a taxonomic rank records a decision about where to file something and is not evidence about ancestry.
+
+**No rate of acquisition has been measured, by anyone, and the paper has no bound either.** The one rate this paper computed was computed over a preincubation and was withdrawn in version 4.0. For the published searches whose volumes and durations are stated, the detection probability needed to bound even one event per litre-year runs from 5.5 to 219, where the largest possible value is 1 (Section 9.1).
+
+**No test in the programme is proof against arrival.** The one prediction believed to be — that the density of a competence signature in a host predicts where replicons are found — is imitated by arrivals that persist longer where the host suits them, with no local births at all (Section 27.4).
+
+**An acquisition of competence is not an independent origin.** Competence can be reassembled from parts that had it before, so the number of acquisitions can grow while the number of beginnings stays fixed. Evidence for the variant of the hypothesis built on acquisition is therefore not evidence for the variant this paper holds (D-0021, Supplement F).
+
+**The rate model cannot express the paper's central case.** It makes the biosphere-assisted rate a multiple of the biosphere-free one, so it forbids S2 wherever S3 fails. Recorded in version 4.0 and not yet repaired (D-0020).
+
+***Still*, *often* and *without interruption* are three burdens, and the paper meets none of them** (Section 1.4a).
 
 ### 19.2a How far the sources were read, which this paper could not say until version 3.8
 
@@ -82,3 +92,5 @@ Below that threshold, hereditary systems exist on several carriers, some have no
 Lamarck was wrong that simple organisms are young because they have not yet climbed. He may have been right that the simplest hereditary things are still being made.
 
 The next step costs little, and version 2.2 changes what it is. The age of the youngest replicator lineages and the error rate of obelisks can still be estimated from material that exists, but a young clade would no longer show that heredity is being born now: the calculation in Section 14.1 gives a sequence horizon short enough that one old origin produces young-looking clades on its own. What remains decisive is narrower and, for the first time in this paper, within reach of a download. In a series of samples taken from the same place at known times, a propagating unit either appears where it was absent or it does not, and either traces to a precursor that already replicated or it does not. That measurement has never been made. If appearances occur and some have no replicating precursor, the question moves from whether to how often. If a competent search across such series finds nothing, with a detection floor stated, then the rate of origination in the present is bounded for the first time, and this paper will have been useful for having said in advance which number would end it.
+
+**Version 4.1 qualifies the paragraph above, which was written for version 2.2 and promised more than the measurement can give.** An appearance in a sample series is an origination or an arrival, and nothing in the series tells them apart, so the measurement bounds origination from above and does not observe it. A null result bounds a rate only against a stated exposure, and the published effort is far below the scale at which that bound would constrain anything (Section 9.1). And an appearance with no replicating precursor would be an acquisition of competence, which is not thereby an independent beginning. What would end the question is narrower than the paragraph says: one dated history, in one setting, linking a recognised non-replicating precursor, a first distinct copy, and a further copy descended from it, with the prior presence or arrival of a competent lineage estimated. The paper has been useful so far mainly for showing, on its own best material, how good identification, real copying and credible detection can together leave ancestry undecided.
