@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.5.1
+
+| Change | Cut |
+| --- | --- |
+| Version 5.5 recorded that the atlas's original Polish edition was missing and that the index covered the English edition only. The author states the English edition is the same atlas in English. Struck through and dated in `sources/atlas/README.md` and D-0028 | neutral |
+
 #### Version 5.5
 
 | Change | Cut |
