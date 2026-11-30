@@ -112,6 +112,7 @@ KINDS = {
     "questions": "question",
     "conjectures": "conjecture",
     "register": "record",
+    "entities": "entity",
 }
 
 

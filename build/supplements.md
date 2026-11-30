@@ -435,6 +435,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.5
+
+| Change | Cut |
+| --- | --- |
+| **The research atlas is in the repository**, `sources/atlas/ATLAS.pdf`, English edition 0.2, received from the author on 1 December 2026 and kept as received. It names nineteen cases and three controls and says of itself that no case documents a confirmed independent origin. Nothing in it is entered as evidence | neutral |
+| **One index of objects** (D-0028): `entities/` has 52 entries with 58 namespaced aliases. Five objects are named in two collections and now have one entry: the atlas's cases 04, 05 and 08 are the register's P1, R2 and G1; its case 02 is the track's K02; its control K1 is the track's C01. A bare `K1`, which meant three different things, no longer names an object in the index | neutral |
+| The `entities` check verifies that each alias is claimed once and uses a known namespace, that every register record and every atlas case has an entry, and that every `stage` is `unassessed`, since the axis of the hypothesis is not decided. Four negative cases; 34 in all | neutral |
+| The integration plan's fields `register` and `track` are not used, because each would repeat a fact the aliases hold; D-0028 says so. Decision numbers D-0026 and D-0027 are left for the drafts on language and definitions put to the author | neutral |
+| Condition 2 of D-0024 is closed. Three of five hold; the remaining two need the author | neutral |
+
 #### Version 5.4.8
 
 | Change | Cut |

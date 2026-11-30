@@ -19,6 +19,8 @@ Checks:
   questions    status matches steps
   levels       register levels use the vocabulary; a level 4 record names a source
   text         no unsubstituted format token; no table split from its rows
+  entities     the index of objects: one entry per object, unique namespaced
+               aliases, every register record and atlas case indexed (D-0028)
   research     local links and main-record references in the merged method
                directories resolve
   paths        cited repository paths exist; retired file names do not appear
@@ -55,6 +57,7 @@ REQUIRED = {
     "question": ["id", "kind", "title", "status", "threads", "needs"],
     "conjecture": ["id", "kind", "clues"],
     "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty"],
+    "entity": ["id", "kind", "name", "aliases", "role", "stage", "introduced"],
 }
 RETIRED = ["paper.md", "supplements.md", "references.md"]
 SCAN_SKIP = ("build", "sources", ".git")
@@ -83,13 +86,14 @@ def main():
     records = atoms.load("register")
     groups = (claims, threads, decisions, questions, conjectures, records)
     fm_questions = atoms.load(atoms.FM_QUESTIONS)
+    entities = atoms.load("entities")
 
     expect_path = os.path.join(ROOT, "manuscript", "EXPECT.json")
     expect = json.loads(atoms.read_text(expect_path)) if os.path.exists(expect_path) else {}
     man = atoms.manuscript_text()
 
     # frontmatter
-    for group in (*groups, fm_questions):
+    for group in (*groups, fm_questions, entities):
         for path, fm, _ in group:
             if fm is None:
                 fail("frontmatter", "%s has no frontmatter" % path)
@@ -99,7 +103,7 @@ def main():
                     fail("frontmatter", "%s (%s) lacks %s" % (path, fm.get("kind"), field))
     if not failed("frontmatter"):
         ok("frontmatter", "%d atoms, all with the fields their kind requires"
-           % (sum(len(g) for g in groups) + len(fm_questions)))
+           % (sum(len(g) for g in groups) + len(fm_questions) + len(entities)))
 
     # grades
     power, cert_at_2 = Counter(), Counter()
@@ -376,6 +380,59 @@ def main():
     if not failed("text"):
         ok("text", "%d files carry no unsubstituted token and no table split from its rows"
            % len(scan))
+
+    # entities
+    # The index of objects (D-0028). Three collections number their objects
+    # independently, and K1 means three different things among them, so an
+    # outside identifier enters the index only with its namespace. The index
+    # makes no claim; what is checked is that it is one index: one entry per
+    # name, and nothing from the register or the atlas left out.
+    NAMESPACES = ("register", "atlas", "fm")
+    ROLES = ("candidate", "control", "context", "model")
+    # The atlas's own contents page: cases 01 to 19 and controls K1 to K3.
+    ATLAS_IDS = ["%02d" % n for n in range(1, 20)] + ["K1", "K2", "K3"]
+    seen_alias = {}
+    for path, fm, _ in entities:
+        if not fm:
+            continue
+        if not re.fullmatch(r"ENT-\d{3}", fm.get("id", "")) or Path(path).stem != fm.get("id"):
+            fail("entities", "%s needs an id of the form ENT-NNN matching its file name" % path)
+        if fm.get("role") not in ROLES:
+            fail("entities", "%s has role %r, which is not one of %s"
+                 % (path, fm.get("role"), ", ".join(ROLES)))
+        # The axis of the hypothesis is the author's decision and is not made.
+        if fm.get("stage") != "unassessed":
+            fail("entities", "%s has stage %r; no stage but unassessed is allowed until the "
+                             "axis of the hypothesis is decided (D-0028)" % (path, fm.get("stage")))
+        aliases = atoms.aslist(fm, "aliases")
+        if not aliases:
+            fail("entities", "%s has no aliases; an entry must say where its object is named" % path)
+        for alias in aliases:
+            ns, _, local = alias.partition(":")
+            if ns not in NAMESPACES or not local:
+                fail("entities", "%s has alias %r without a known namespace (%s)"
+                     % (path, alias, ", ".join(NAMESPACES)))
+            if alias in seen_alias:
+                fail("entities", "%s and %s both claim %s; one object, one entry"
+                     % (seen_alias[alias], path, alias))
+            seen_alias[alias] = path
+    register_ids = {fm["id"] for _, fm, _ in records if fm}
+    for alias in sorted(a for a in seen_alias if a.startswith("register:")):
+        if alias.split(":", 1)[1] not in register_ids:
+            fail("entities", "%s names %s, and the register has no such record"
+                 % (seen_alias[alias], alias))
+    for rid in sorted(register_ids):
+        if "register:" + rid not in seen_alias:
+            fail("entities", "register record %s has no entry in entities/" % rid)
+    for aid in ATLAS_IDS:
+        if "atlas:" + aid not in seen_alias:
+            fail("entities", "atlas case %s has no entry in entities/" % aid)
+    if entities and not failed("entities"):
+        ok("entities", "%d objects, %d aliases, each claimed once; all %d register records "
+                       "and all %d atlas cases indexed; every stage unassessed"
+           % (len(entities), len(seen_alias), len(register_ids), len(ATLAS_IDS)))
+    elif not entities:
+        fail("entities", "entities/ is empty; D-0028 requires the index")
 
     # research
     # The method directories merged in v5.1 (D-0024): the functional-memory

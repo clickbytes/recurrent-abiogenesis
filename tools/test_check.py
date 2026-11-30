@@ -159,6 +159,21 @@ CASES = [
     # The merged method directories, under the validator from v5.1.1. One
     # case per rule: a local link that leads nowhere, and a reference to a
     # record the main register does not hold.
+    # The index of objects (D-0028): an alias claimed twice, a register id that
+    # does not exist, a stage other than unassessed, and a register record
+    # left out of the index.
+    dict(check="entities", rel="entities/ENT-002.md",
+         find="aliases: [register:G1, atlas:08]", repl="aliases: [register:G1, atlas:04]",
+         says="atlas:04"),
+    dict(check="entities", rel="entities/ENT-001.md",
+         find="aliases: [register:C1]", repl="aliases: [register:C1, register:Z9]",
+         says="register:Z9"),
+    dict(check="entities", rel="entities/ENT-001.md",
+         find="stage: unassessed", repl="stage: formation",
+         says="ENT-001.md has stage"),
+    dict(check="entities", rel="entities/ENT-019.md",
+         find="aliases: [register:R4]", repl="aliases: [fm:Z99]",
+         says="register record R4 has no entry"),
     dict(check="research",
          rel="research/functional-memory/README.md",
          find="](QUESTIONS.md)", repl="](NO-SUCH-FILE.md)",

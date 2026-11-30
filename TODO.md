@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.4.3**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.5**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -56,7 +56,7 @@ D-0024 reports the integration as complete only when all five of its end-state c
 | # | Condition (D-0024, point 5) | State | What closes it, and where |
 | --- | --- | --- | --- |
 | 1 | The merged directories come under the validator | **closed in 5.1.1** | The `research` check in `tools/check.py`, with two negative cases in `tools/test_check.py` |
-| 2 | Every object named in the atlas, the register and the track has one entry in one index, with one canonical name | open | An `entities/` index and its decision. **[blocked]** on the atlas PDF, which only the author has, being placed under `sources/` |
+| 2 | Every object named in the atlas, the register and the track has one entry in one index, with one canonical name | **closed in 5.5** | `entities/`, 52 entries, under D-0028; the `entities` check in `tools/check.py` with four negative cases. Every `stage` is `unassessed` until the axis of the hypothesis is decided |
 | 3 | No term has two definitions and no identifier means two things | open | A decision on how definitions are held, and a validator check that an identifier is used for one thing. **[decide]** — a draft is put to the author before anything is written |
 | 4 | The two executions of FM-006 are compared number by number where they overlap | **closed in 5.4.4** | The workbook read cell by cell; both differences settled in the track's README. **Left open:** which times the unlabelled rows after row 42 correspond to (FM-Q20) |
 | 5 | The repository is in one language | in fact since 5.4.2; recorded nowhere as a rule | A decision stating the language and its deliberate exceptions. **[decide]** — a draft is put to the author |
