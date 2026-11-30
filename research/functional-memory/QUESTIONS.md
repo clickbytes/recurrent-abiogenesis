@@ -59,3 +59,14 @@ FM-A/FM-B and FM-Q02–Q08 retain their current statuses and work order. Add the
 | FM-Q13 | Are observed precursor candidates compatible with S2 or S3, or ordinary products of existing lineages? Explicit provenance, initial-seeding bounds and detection controls, not a classification label. | Open; empirical, related to FM-Q06 |
 
 Do not count cases, infer heredity from morphology, or assert scientific novelty on the basis of missing search hits. If archival observations cannot identify a causal functional change, record that limitation and a prospective test. Keep FM-Q07 and FM-Q08 active in parallel; the catalogue is a means of choosing testable systems, not a substitute for mechanism. No generated master question status is altered.
+
+## FM-004 plan — 2026-11-30
+
+See [FM-004-PLAN.md](FM-004-PLAN.md). Incoming audit and rare/conditional copying refinement. The model and the data audits below are work items, not completed by the planning commit.
+
+| ID | Closure condition | Status |
+| --- | --- | --- |
+| FM-Q14 | Define measurable endpoints and observation denominators distinguishing persistence, turnover, new units, transmission, competence and origin; record condition and detection limits. | Open |
+| FM-Q15 | Derive and check no-detection models for intermittent propagation of an existing unit versus delayed establishment of a new unit, including loss and shared environmental heterogeneity. | Open |
+| FM-Q16 | Audit source compatibility for olivine-produced DHA and mineral-history chemistry, quantified gap, required missing measurement and bounded inference. | Open; extends FM-Q04/Q07/Q12 |
+| FM-Q17 | Identify tests discriminating new competence from recovery/activation, passive retention and ordinary particle formation; predeclare scope of a negative conclusion. | Open; links FM-Q09/Q13 |

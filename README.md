@@ -29,7 +29,7 @@ The main manuscript and validated record remain on `master`. Separate research b
 
 | Branch | Scope | Status |
 | --- | --- | --- |
-| [Functional memory before template replication](research/functional-memory/README.md) | Theory-first study of history-dependent chemical organisation, material renewal and possible transitions to heredity. | FM-003: candidate and experiment registers, archive/classification research plan, building on FM-002 reanalysis and theory; no natural origin established. |
+| [Functional memory before template replication](research/functional-memory/README.md) | Theory-first study of history-dependent chemical organisation, material renewal and possible transitions to heredity. | FM-004 (plan): rare/conditional replication and measurement design, with mineral/K01 source audits; no natural origin established. |
 
 See the [main branch](https://github.com/clickbytes/recurrent-abiogenesis/tree/master) for the canonical compendium. This branch's provisional results are not merged into the manuscript; positive and negative outcomes are recorded equally.
 

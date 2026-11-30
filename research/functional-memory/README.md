@@ -1,6 +1,6 @@
 # Functional memory before template replication
 
-**Branch research programme, current planning iteration FM-003 — 2026-11-30. Unpublished; theoretical programme, prior data reanalysis and new research plan, not peer reviewed.**
+**Branch research programme, current planning iteration FM-004 — 2026-11-30. Unpublished; theoretical programme, prior data reanalysis and new research plan, not peer reviewed.**
 
 This programme develops the original question of [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis/tree/master): is life still arising, and did it ever stop? It moves the search upstream, to processes that may precede hereditary propagation. It does not redefine ordinary chemistry as life or replace H0a, H0b, S1–S3, or the main manuscript's origination-rate question.
 
@@ -14,9 +14,10 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
+| [FM-004-PLAN.md](FM-004-PLAN.md) | Incoming audit, rare/conditional propagation distinction, ordered next work. |
 | [FM-003-PL.md](FM-003-PL.md) | Polish research plan: overlooked precursors, experimental questions, archive and classification audits, and next work order. |
 | [candidates/README.md](candidates/README.md) | Six candidate classes, conventional explanations, controls and per-object assessment template. |
-| [experiments/README.md](experiments/README.md) | Twelve proposed experiment questions and partial prior-study crosswalk; not completed experiments. |
+| [experiments/README.md](experiments/README.md) | Proposed experiment questions E01–E20 and partial prior-study crosswalk; not completed experiments. |
 | [overlooked-evidence/README.md](overlooked-evidence/README.md) | Six source/archive leads, blind image-pilot design and provenance schema. |
 | [SOURCES-FM003.md](SOURCES-FM003.md) | Source identities, verified excerpts, reading limits and retrieval gaps. |
 | [FM-002.md](FM-002.md) | Completed technical synthesis: initiation, loss-limited establishment, empirical bridges and two next theoretical priorities. |
@@ -61,3 +62,7 @@ Prioritize two theoretical subtracks: **FM-A**, history-conditioned initiation a
 ## FM-D003 — Search functions, not unclassified life (2026-11-30; provisional branch-local choice)
 
 Retain FM-D001 and FM-D002. Extend candidate selection to nonliving structures, natural reaction environments and observations whose original research question was different. A correct nonbiological classification may coexist with a useful precursor mechanism. Unknown, unclassified and discarded observations do not constitute evidence of independent origin. Require ordinary chemical and biological alternatives, acquisition/renewal of a specified function and (for the main claim) a separately demonstrated hereditary origin. Register E01–E12 as proposed questions; audit prior experiments before claiming novelty. No change to master or its evidence grades.
+
+## FM-D004 — Distinguish non-observation, rarity, and acquisition (2026-11-30)
+
+The branch covers functional renewal with no observed copying, delayed first establishment, and rare or condition-dependent copying of established units. They require separate measures and controls. Adopt parent D-0021 as a boundary on inference; no competence count is promoted to an independent-origin count. FM-004 planning records incoming audit and ordered tasks; new results will be reported separately. Earlier questions remain open.

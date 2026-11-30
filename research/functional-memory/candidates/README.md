@@ -31,3 +31,7 @@ Używać dla określonej próbki/obiektu/serii, nie automatycznie dla całej kla
 - Status sprawy: nowy trop / zwykłe wyjaśnienie wystarcza / nierozstrzygnięta / mechanizm prekursorowy wykazany w określonym układzie / przekaz wykazany / niezależne pochodzenie wymaga osobnej oceny według głównego projektu.
 
 Zob. [FM-003](../FM-003-PL.md), [eksperymenty](../experiments/README.md), [źródła](../SOURCES-FM003.md).
+
+## FM-004 classification refinement
+
+In addition to K01–K06, record separate observations (not new species): non-propagating renewal candidate; propagation unobserved (unknown competence); measured rare propagation; condition-dependent propagation; acquisition or recovery/activation of competence (history required). These are not mutually exclusive across time or conditions. Known slowly dividing microorganisms, dormant forms and conditional RNA replicons are calibration controls, not evidence of independent origin. Record observation window, at-risk unit-time, opportunity windows, detection limit, direct distinct-copy evidence, and origin/history separately. A failure to detect copying never by itself establishes a non-replicating organism. Preserve known natural and synthetic controls. Do not add a candidate to the parent register without the parent criteria.

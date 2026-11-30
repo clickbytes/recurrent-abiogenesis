@@ -41,3 +41,18 @@ Dla każdego konkretnego eksperymentu przed analizą: stan początkowy, jednostk
 ### Statusy do dalszego użycia
 
 proposed / prior-study-identified / data-available / data-unavailable / reanalysed / inconclusive / supported-in-specified-system / rejected-in-specified-system. Prowadzić rozdzielnie listę dawnych badań, projektów obliczeniowych, proponowanych testów laboratoryjnych i faktycznych wyników. Rejestrować również wyszukiwania bez trafień wraz z bazą, datą i zapytaniem. Na dziś **nie wykonano nowych eksperymentów ani nowych symulacji FM-003**.
+
+## FM-004 additions — proposed, not executed
+
+| ID | Question | Discriminating comparison |
+| --- | --- | --- |
+| E13 | Does chemistry producing DHA supply the next history-dependent reaction? | Source-compatible concentration and other conditions; low-dose response; distinguish measured production from deliberately supplied concentration. |
+| E14 | Can spatial concentration bridge the gap? | Absolute enrichment of DHA, not separation ratio, with losses, volume and transfer; compare matched controls. |
+| E15 | More seed births or greater establishment? | Unseeded and counted-single-seed curves plus independent seed/loss observations; not just total product. |
+| E16 | Does a foldamer aid, feed or inhibit nucleation? | Matched later conditions, distinct first active fibre and subsequent growth readouts, initial nuclei bounded. |
+| E17 | New competence, recovery or activation? | Trace prior organisation and external dependencies; copying and independent origin are separate outcomes. |
+| E18 | Can one trajectory link precursor, first copy and further descendant? | Time-resolved identity, provenance, independent new material and transfer; pooled endpoint is insufficient. |
+| E19 | Is an existing unit copying rarely or only in favourable windows? | Prespecified conditions and total at-risk favourable unit-time, calibrated detection, compare no-event probability against a minimum rate. |
+| E20 | Does a candidate maintain function without observed copying? | Measure function and material renewal independently of new-unit counts, test passive retention and external recreation. |
+
+E13–E18 record previous conversation proposals; E19–E20 formalise the latest scope. All are open. See [FM-004 plan](../FM-004-PLAN.md).
