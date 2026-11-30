@@ -17,6 +17,8 @@ Checks:
   cites        every citation key exists; every claim cites or says why not
   decisions    none is active alongside one it supersedes
   questions    status matches steps
+  levels       register levels use the vocabulary; a level 4 record names a source
+  text         no unsubstituted format token; no table split from its rows
   paths        cited repository paths exist; retired file names do not appear
   build        the committed build is what the sources produce now
 
@@ -35,6 +37,8 @@ import re
 import subprocess
 import sys
 from collections import Counter
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import atoms  # noqa: E402
@@ -46,9 +50,9 @@ REQUIRED = {
     "clue": ["id", "kind", "thread", "certainty", "discriminates", "strength", "status"],
     "thread": ["id", "kind", "name", "line", "status"],
     "decision": ["id", "kind", "title", "status", "introduced"],
-    "question": ["id", "kind", "title", "status", "threads"],
+    "question": ["id", "kind", "title", "status", "threads", "needs"],
     "conjecture": ["id", "kind", "clues"],
-    "record": ["id", "kind", "entity", "origin", "level", "signatures"],
+    "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty"],
 }
 RETIRED = ["paper.md", "supplements.md", "references.md"]
 SCAN_SKIP = ("build", "sources", ".git")
@@ -132,6 +136,9 @@ def main():
             natural = [fm for _, fm, _ in records if fm and fm.get("origin") != "laboratory"]
             hu = [fm for fm in natural if "HU" in atoms.aslist(fm, "signatures")]
             got = {"total": len(records), "natural": len(natural), "host_unknown": len(hu)}
+            if "at_level_4" in er:
+                got["at_level_4"] = sum(1 for _, fm, _ in records
+                                        if fm and str(fm.get("level")) == "4")
             for key, value in got.items():
                 if er.get(key) != value:
                     fail("counts", "register %s: atoms give %d, EXPECT.json says %s"
@@ -194,6 +201,16 @@ def main():
 
     # cites
     keys = atoms.bib_keys()
+    # A duplicate key is two entries under one name, and whichever the parser
+    # reaches first decides what a claim cited. Version 4.7 appended an entry
+    # under a key that already existed and every check passed.
+    import re as _re
+    all_keys = _re.findall(r"^@\w+\{([^,]+),", atoms.read_text(
+        os.path.join(ROOT, "references.bib")), _re.M)
+    for key in sorted({k for k in all_keys if all_keys.count(k) > 1}):
+        fail("cites", "references.bib has %d entries under the key %s; whichever "
+                      "the parser reaches first decides what a claim cited"
+             % (all_keys.count(key), key))
     with_cites = [(p, fm) for p, fm, _ in claims if fm and "cites" in fm]
     if with_cites:
         for path, fm in with_cites:
@@ -228,9 +245,21 @@ def main():
            % len(decisions))
 
     # questions
+    # What a question needs before it can be worked on at all. `data` is the
+    # only value that means this project can do it unaided; the field exists
+    # to make the proportion computable rather than asserted.
+    NEEDS = ("data", "access", "laboratory", "field", "author", "person")
     for path, fm, body in questions:
         if not fm:
             continue
+        want = atoms.aslist(fm, "needs")
+        if not want:
+            fail("questions", "%s has an empty needs field; a question that needs "
+                              "nothing cannot be worked on" % path)
+        for word in want:
+            if word not in NEEDS:
+                fail("questions", "%s needs %r, which is not one of %s"
+                     % (path, word, ", ".join(NEEDS)))
         status, open_steps = fm["status"], body.count("- [ ]")
         if status not in ("open", "proposed", "answered", "closed"):
             fail("questions", "%s has unknown status %r" % (path, status))
@@ -240,8 +269,100 @@ def main():
             fail("questions", "%s is closed with %d unchecked steps; a question with "
                               "residual work is answered, not closed" % (path, open_steps))
     if not failed("questions"):
-        ok("questions", "%d questions, each with steps consistent with its status"
-           % len(questions))
+        from collections import Counter as _QC
+        live = [fm for _, fm, _ in questions
+                if fm and fm["status"] in ("open", "proposed")]
+        n = _QC()
+        for fm in live:
+            for word in atoms.aslist(fm, "needs"):
+                n[word] += 1
+        ok("questions", "%d questions, steps consistent with status; of %d live, "
+                        "%s" % (len(questions), len(live),
+                                ", ".join("%s %d" % kv for kv in sorted(n.items()))))
+
+    # levels
+    # The vocabulary the register uses, and nothing else. "2-3" is a record
+    # whose level is bounded but not settled; "N" is documented in Supplement
+    # D as no sequence ever obtained, listed but never ranked. A plain integer
+    # is the ordinary case. A typo here used to pass silently.
+    LEVELS = {"1": 1, "2": 2, "2-3": 3, "3": 3, "4": 4, "N": None}
+    # Section 1.4 names four meanings of "new" and says the evidence levels do
+    # not catch the difference between them. From v4.3 every record states
+    # which it reaches, so a level can no longer be read as a claim about
+    # origination. "undetermined" is the register's own reason for existing.
+    NOVELTY = ("science", "state", "unit", "strong", "undetermined")
+    for path, fm, _ in records:
+        if not fm:
+            continue
+        raw = str(fm.get("level", ""))
+        if raw not in LEVELS:
+            fail("levels", "%s has level %r, which is not one of %s"
+                 % (path, raw, ", ".join(sorted(LEVELS))))
+            continue
+        top = LEVELS[raw]
+        # Level 4 is a claim about a particular paper: that an identified,
+        # non-replicating precursor was observed in the same vessel. A record
+        # making it must name the paper. Three records carried it for four
+        # versions on sources read only as abstracts, and nothing could see it
+        # because records recorded no source at all.
+        if top == 4 and not atoms.aslist(fm, "cites"):
+            fail("levels", "%s claims evidentiary level 4 and names no source in "
+                           "its frontmatter" % path)
+        nov = str(fm.get("novelty", ""))
+        if nov not in NOVELTY:
+            fail("levels", "%s has novelty %r, which is not one of %s"
+                 % (path, nov, ", ".join(NOVELTY)))
+        elif nov == "strong":
+            fail("levels", "%s claims abiogenesis in the strong sense; no record "
+                           "in this paper may, and Section 1.4 says why" % path)
+    if not failed("levels"):
+        at4 = sum(1 for _, fm, _ in records
+                  if fm and LEVELS.get(str(fm.get("level"))) == 4)
+        sourced = sum(1 for _, fm, _ in records if fm and atoms.aslist(fm, "cites"))
+        from collections import Counter as _C
+        nov = _C(str(fm.get("novelty")) for _, fm, _ in records if fm)
+        ok("levels", "%d records use the level vocabulary; %d at level 4, each "
+                     "naming its source; %d of %d name any source; novelty %s"
+           % (len(records), at4, sourced, len(records),
+              ", ".join("%s=%d" % kv for kv in sorted(nov.items()))))
+
+    # text
+    # Two defects that reached a tagged version in v3.6 and stayed for three:
+    # a format token left unsubstituted in published prose, and a paragraph
+    # inserted between a table's header and its rows. Both are mechanical, so
+    # both are checked. The scan covers everything a reader is shown.
+    token = re.compile(r"%[sd](?![\w])|%\(\w+\)[sd]|\bVSN\b")
+    separator = re.compile(r"^\|(?:\s*:?-{3,}:?\s*\|)+\s*$")
+    scan = [os.path.join(ROOT, n) for n in ("README.md", "TODO.md")]
+    for sub in ("manuscript", os.path.join("manuscript", "supplements"),
+                os.path.join("manuscript", "companion"), "claims",
+                "threads", "decisions", "questions", "conjectures", "register"):
+        d = os.path.join(ROOT, sub)
+        if os.path.isdir(d):
+            scan += [os.path.join(d, n) for n in sorted(os.listdir(d)) if n.endswith(".md")]
+    for full in scan:
+        if not os.path.exists(full):
+            continue
+        rel = os.path.relpath(full, ROOT).replace(os.sep, "/")
+        lines = atoms.read_text(full).split("\n")
+        for i, line in enumerate(lines):
+            m = token.search(line)
+            if m:
+                fail("text", "%s:%d carries the unsubstituted token %r"
+                     % (rel, i + 1, m.group(0)))
+            if separator.match(line.strip()):
+                before = lines[i - 1].strip() if i else ""
+                after = lines[i + 1].strip() if i + 1 < len(lines) else ""
+                if not before.startswith("|"):
+                    fail("text", "%s:%d is a table separator with no header row above it"
+                         % (rel, i + 1))
+                if not after.startswith("|"):
+                    fail("text", "%s:%d is a table header with no row beneath it; "
+                                 "something was inserted between a table and its rows"
+                         % (rel, i + 1))
+    if not failed("text"):
+        ok("text", "%d files carry no unsubstituted token and no table split from its rows"
+           % len(scan))
 
     # paths
     cited = set(re.findall(
@@ -250,6 +371,33 @@ def main():
     for path in sorted(cited):
         if not os.path.exists(os.path.join(ROOT, path)):
             fail("paths", "the manuscript cites %s, which does not exist" % path)
+    # The guides link to generated files as well as sources. Check these
+    # links in the full validation, when the build outputs should exist.
+    guide_links = 0
+    if "--sources-only" not in sys.argv:
+        analysis_dir = Path(ROOT, "analysis")
+        for guide in ("README.md", "CLAUDE.md", "analysis/README.md"):
+            full = Path(ROOT, guide)
+            if not full.is_file():
+                fail("paths", "missing guide %s" % guide)
+                continue
+            linked = set()
+            for href in re.findall(r"\[[^\]\n]*\]\(([^()\s]+)\)", atoms.read_text(full)):
+                url = urlsplit(href)
+                if url.scheme or url.netloc or not url.path:
+                    continue
+                guide_links += 1
+                target = (full.parent / unquote(url.path)).resolve()
+                linked.add(target)
+                if not target.exists():
+                    fail("paths", "%s links to %s, which does not exist" % (guide, href))
+            if guide == "analysis/README.md":
+                entry_point = re.compile(r"""^if __name__\s*==\s*['"]__main__['"]\s*:""", re.M)
+                for script in sorted(analysis_dir.glob("*.py")):
+                    if script.resolve() not in linked and entry_point.search(atoms.read_text(script)):
+                        fail("paths", "%s has no link to analysis/%s" % (guide, script.name))
+            elif (analysis_dir / "README.md").resolve() not in linked:
+                fail("paths", "%s has no link to analysis/README.md" % guide)
     for folder, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if not (folder == ROOT and d in SCAN_SKIP)]
         for name in files:
@@ -264,11 +412,14 @@ def main():
                          % (os.path.relpath(os.path.join(folder, name), ROOT).replace(os.sep, "/"),
                             line, retired))
     if not failed("paths"):
-        ok("paths", "%d cited paths exist, and no retired file name appears" % len(cited))
+        ok("paths", "%d cited manuscript paths and %d local guide links checked, "
+                    "and no retired file name appears" % (len(cited), guide_links))
 
     # build
     generated = [os.path.join(ROOT, "build", "paper.md"),
                  os.path.join(ROOT, "build", "supplements.md"),
+                 os.path.join(ROOT, "build", "companion.md"),
+                 os.path.join(ROOT, "build", "BRIEF.md"),
                  os.path.join(ROOT, "OPEN_QUESTIONS.md")]
     if os.path.exists(generated[0]) and "--sources-only" not in sys.argv:
         before = {p: atoms.read_text(p) for p in generated if os.path.exists(p)}

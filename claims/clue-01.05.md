@@ -14,15 +14,17 @@ sources:
 
 ## What was observed
 
-Phosphate reaches 37 mM in a present-day soda lake.
+~~Phosphate reaches 37 mM in a present-day soda lake.~~
+
+**Corrected in version 4.7: the lake is named and the figure dated.** Dissolved phosphate reaches about 37 mM in **Last Chance Lake, British Columbia**, which is a maximum and not a standing value. At two sites in that lake in September 2022 the measured phosphate was about 20 mmol/l before heavy rain and 3 to 5 mmol/l after it, within a single day at one of them. The clue quoted the peak with no site, no date and no range, which is why a search of this repository for the lake's name returned nothing while the clue about it sat in the register.
 
 ## How it reads under the hypothesis
 
-Concentrations needed in the laboratory occur in nature.
+Concentrations needed in the laboratory occur in nature — **and version 4.7 adds that they do not stay.** The same water fell by a factor of four to six in a day. A chemistry designed around the maximum is designed around an annual peak; what the site offers is a **swing**, which is the point of interest rather than the peak (Q-031).
 
 ## The standard explanation
 
-The same brines hinder other steps.
+The same brines hinder other steps, and there is now a measured instance: vesicle formation from added compounds was inefficient in concentrated water from this lake. Vesicles formed first in a dilute model solution retained contents on later contact with it, so the **order** of the changes mattered rather than the concentration alone.
 
 ## Grade
 

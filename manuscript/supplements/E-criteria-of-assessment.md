@@ -49,7 +49,7 @@ Assessment requires two reference patterns, and most registers of unusual organi
 
 **The negative pattern** is what descent can achieve unaided. A derived entity retains the universal core even when almost everything else is gone, and its oddity lies in what is missing rather than in what is unrecognisable. Sukunaarchaeum keeps both ribosomal RNA subunits at 238 kb. Reduced endosymbionts reach sizes no prior expectation allowed, by loss alone.
 
-**The positive pattern** is what a newly originated replicator looks like, and it is available only from the in vitro systems: short, no protein needed at the outset, structure-defined rather than sequence-defined, replication dependent on a polymerase it did not bring with it, and sequence set by the environment of origin rather than inherited.
+**The positive pattern** is what a newly originated replicator looks like, and it is available only from the in vitro systems — **which, since version 3.9, this paper no longer holds to be observed origins**, so the pattern describes RNAs that emerge and propagate in polymerase reactions and not RNAs whose origin was watched: short, no protein needed at the outset, structure-defined rather than sequence-defined, replication dependent on a polymerase it did not bring with it, and sequence set by the environment of origin rather than inherited.
 
 The fifth property is the one worth having, because it is testable and has never been tested on any natural candidate. It predicts that genuine candidates from similar environments should resemble each other more than candidates from different environments, independently of any phylogeny.
 

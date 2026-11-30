@@ -1,0 +1,252 @@
+#!/usr/bin/env python3
+"""Negative tests for every check in tools/check.py.
+
+CLAUDE.md: "A check that has not been seen to fail is not a check. When adding
+one, break an input on purpose, watch it fail with a message that names the
+file and the cause, then restore."
+
+The checks existed and none of them had ever been watched failing in a way
+anyone could repeat. This file does it for each: it edits one real file in the
+repository, runs the validator as a subprocess, asserts that the expected check
+failed and that the message names the file, and then restores the file from the
+copy it holds in memory. Every mutation is undone in a finally block, and the
+run ends by asserting the validator is green again, so a crash mid-run cannot
+leave the repository in a state that looks like a real defect.
+
+    python tools/test_check.py
+
+The build check is exercised last, because it is the only one that rewrites
+build/ as a side effect; the run finishes by rebuilding so the tree is clean.
+"""
+
+import os
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+PY = sys.executable
+
+
+# Read and write bytes, not text. These tests edit real files in the
+# repository and restore them, so the restoration has to be byte-exact: going
+# through text mode would rewrite the line endings of any file that happens to
+# use CRLF, which would show up as a spurious change in the next commit.
+def read(rel):
+    with open(os.path.join(ROOT, rel), "rb") as fh:
+        return fh.read()
+
+
+def write(rel, data):
+    with open(os.path.join(ROOT, rel), "wb") as fh:
+        fh.write(data)
+
+
+def validator(sources_only=True):
+    """Run the validator and return (exit code, combined output)."""
+    cmd = [PY, "-I", os.path.join("tools", "check.py")]
+    if sources_only:
+        cmd.append("--sources-only")
+    p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    return p.returncode, (p.stdout or "") + (p.stderr or "")
+
+
+# Each case: a name, the file to break, a (find, replace) edit, the check that
+# must fail, and a fragment the message must contain. The fragment is checked
+# as well as the check name, because a check that fires with a message naming
+# no file is no better than a crash.
+CASES = [
+    dict(check="frontmatter",
+         rel="claims/clue-01.01.md",
+         find="certainty: A\n", repl="",
+         says="clue-01.01.md"),
+    dict(check="grades",
+         rel="claims/clue-01.01.md",
+         find="discriminates: 0", repl="discriminates: 2",
+         # the grades message reports the two distributions rather than naming
+         # the atom that moved; EXPECT.json is the file it points the reader to
+         says="EXPECT.json"),
+    dict(check="counts",
+         rel="manuscript/EXPECT.json",
+         find='"total": 21,', repl='"total": 20,',
+         says="21"),
+    dict(check="prose",
+         rel="manuscript/17-register-of-what-ifs.md",
+         find="Twenty-five conjectures follow from the hypothesis",
+         repl="Some conjectures follow from the hypothesis",
+         says="Twenty-five conjectures"),
+    dict(check="refs",
+         rel="decisions/D-0017.md",
+         find="status: accepted", repl="status: accepted\nsupersedes: [D-9999]",
+         says="D-9999"),
+    dict(check="cites",
+         rel="claims/clue-01.01.md",
+         find="cites: [menez2018]", repl="cites: [nosuchkey2099]",
+         says="nosuchkey2099"),
+    # A duplicate bibliography key passed every check in v4.7 until it was
+    # found by an entry count that came out one short.
+    dict(check="cites",
+         rel="references.bib",
+         find="@article{tutolo2024,", repl="@article{haas2024,",
+         says="entries under the key"),
+    dict(check="decisions",
+         rel="decisions/D-0009.md",
+         find="status: superseded", repl="status: accepted",
+         says="D-0008"),
+    dict(check="questions",
+         rel="questions/Q-004.md",
+         find="status: open", repl="status: closed",
+         says="Q-004.md"),
+    # The levels cases have broken twice, both times because the edit depended
+    # on the shape of the lines around it: once when v3.9 left the paper with
+    # no record at level 4, and again when v4.3 inserted a field between the
+    # two lines being matched. Every case below changes ONE token and depends
+    # on nothing else in the file. M2 is a record with no source, so raising
+    # its level is enough to fire the rule.
+    dict(check="questions",
+         rel="questions/Q-004.md",
+         find="needs: [laboratory]", repl="needs: [bench]",
+         says="not one of"),
+    dict(check="questions",
+         rel="questions/Q-004.md",
+         find="needs: [laboratory]", repl="needs: []",
+         says="empty needs field"),
+    dict(check="levels",
+         rel="register/M2.md",
+         find="level: 3", repl="level: 4",
+         says="M2.md"),
+    dict(check="levels",
+         rel="register/M2.md",
+         find="level: 3", repl="level: four",
+         says="not one of"),
+    dict(check="levels",
+         rel="register/M2.md",
+         find="novelty: undetermined", repl="novelty: strong",
+         says="strong sense"),
+    dict(check="levels",
+         rel="register/M2.md",
+         find="novelty: undetermined", repl="novelty: brand-new",
+         says="brand-new"),
+    # Two cases for the text check, one per defect it exists for. Both defects
+    # reached a tagged version in v3.6 and stayed for three.
+    dict(check="text",
+         rel="questions/Q-004.md",
+         find="# Q-004", repl="# Q-004 %s",
+         says="Q-004.md"),
+    dict(check="text",
+         rel="manuscript/supplements/F-variants-of-the-hypothesis-and-the-one-this-pape.md",
+         find="| --- | --- | --- |\n| V1 |",
+         repl="| --- | --- | --- |\n\nA paragraph that does not belong here.\n\n| V1 |",
+         says="F-variants"),
+    dict(check="counts",
+         rel="manuscript/EXPECT.json",
+         find='"at_level_4": 0', repl='"at_level_4": 1',
+         says="at_level_4"),
+    # The companion is assembled from the same records, so a defect in its
+    # prose must fail the build too. Added with the companion in v4.4.
+    dict(check="text",
+         rel="manuscript/companion/01-the-claim.md",
+         find="## 1. The claim", repl="## 1. The claim %d",
+         says="01-the-claim.md"),
+    dict(check="paths",
+         rel="manuscript/27-the-track-measuring-acquisition-of-competence.md",
+         find="`analysis/exposure.py`", repl="`analysis/does-not-exist.py`",
+         says="does-not-exist.py"),
+    dict(check="paths", sources_only=False,
+         rel="analysis/README.md",
+         find="](exposure.py)", repl="](missing-calculation.py)",
+         says="analysis/README.md links to missing-calculation.py"),
+    dict(check="paths", sources_only=False,
+         rel="analysis/README.md",
+         find="](exposure.py)", repl="](README.md)",
+         says="analysis/README.md has no link to analysis/exposure.py"),
+    dict(check="paths", sources_only=False,
+         rel="CLAUDE.md",
+         find="](analysis/README.md)", repl="](README.md)",
+         says="CLAUDE.md has no link to analysis/README.md"),
+]
+
+BUILD_CASE = dict(
+    check="build",
+    rel="manuscript/02-the-null-model.md",
+    find="## 2. The null model",
+    repl="## 2. The null model (deliberately altered by tools/test_check.py)",
+    says="build",
+)
+
+
+def failed_checks(output):
+    """The set of check names that reported a failure."""
+    names = set()
+    for line in output.splitlines():
+        if "FAIL" in line:
+            parts = line.split("FAIL", 1)[1].split()
+            if parts:
+                names.add(parts[0])
+    return names
+
+
+def run_case(case, sources_only=True):
+    rel = case["rel"]
+    find, repl = case["find"].encode("utf-8"), case["repl"].encode("utf-8")
+    original = read(rel)
+    if find not in original:
+        return False, ("%s: the text to break is not in %s any more, so this "
+                       "case tests nothing" % (case["check"], rel))
+    try:
+        write(rel, original.replace(find, repl, 1))
+        code, out = validator(sources_only=sources_only)
+        fired = failed_checks(out)
+        if code == 0:
+            return False, "%s: the validator passed with %s broken" % (case["check"], rel)
+        if case["check"] not in fired:
+            return False, ("%s: expected that check to fail; what failed was %s"
+                           % (case["check"], ", ".join(sorted(fired)) or "nothing"))
+        line = next((l for l in out.splitlines()
+                     if "FAIL" in l and case["check"] in l), "")
+        if case["says"] not in line:
+            return False, ("%s: message does not mention %r\n      %s"
+                           % (case["check"], case["says"], line.strip()))
+        return True, line.strip()
+    finally:
+        write(rel, original)
+
+
+def main():
+    code, _ = validator()
+    if code != 0:
+        print("The validator is already failing; fix the repository before "
+              "running these tests.")
+        return 2
+
+    width = max(len(c["check"]) for c in CASES + [BUILD_CASE])
+    bad = 0
+    for case in CASES:
+        passed, detail = run_case(case, sources_only=case.get("sources_only", True))
+        print("  %-7s %-*s %s" % ("seen" if passed else "NOT SEEN",
+                                  width, case["check"], detail))
+        bad += 0 if passed else 1
+
+    # The build check compares the committed build against the sources, so it
+    # cannot run under --sources-only, and it rewrites build/ when it fires.
+    passed, detail = run_case(BUILD_CASE, sources_only=False)
+    print("  %-7s %-*s %s" % ("seen" if passed else "NOT SEEN",
+                              width, "build", detail))
+    bad += 0 if passed else 1
+    subprocess.run([PY, "-I", "build.py"], cwd=ROOT, capture_output=True)
+
+    code, out = validator(sources_only=False)
+    if code != 0:
+        print("\nThe repository did not come back clean. Failures:")
+        print(out)
+        return 2
+
+    print("\n%d of %d cases, covering every check, have now been seen to fail with a message that "
+          "names the file." % (len(CASES) + 1 - bad, len(CASES) + 1))
+    if bad:
+        print("%d case(s) did not demonstrate their check." % bad)
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -44,9 +44,25 @@ BOLD, DIM, OFF = "\033[1m", "\033[2m", "\033[0m"
 if os.environ.get("NO_COLOR") or not sys.stdout.isatty():
     BOLD = DIM = OFF = ""
 
-TRACKED_FIELDS = ["status", "certainty", "discriminates", "strength", "level",
-                  "origin", "signatures", "thread", "clues", "blocks",
-                  "blocked_by", "introduced", "cites", "supersedes"]
+# Every field that is a statement about a record, so that changing one shows
+# up in a version diff. Derived from what the atoms carry rather than listed,
+# because `novelty` (v4.3) and `needs` (v4.8) were both added to the schema
+# and neither appeared in any diff: the revision-history row would have been
+# written without them.
+NOT_STATEMENTS = frozenset((
+    "id", "kind", "title", "name", "entity", "line", "sources",
+    "uncited_because", "threads", "claims",
+))
+
+
+def tracked_fields():
+    seen = set()
+    for a in atoms.load_all().values():
+        seen |= set(a["fields"])
+    return sorted(seen - NOT_STATEMENTS)
+
+
+TRACKED_FIELDS = tracked_fields()
 
 
 def head(text):
@@ -123,6 +139,21 @@ def cmd_stat(args):
     sup = sum(1 for a in decisions if a["fields"].get("status") == "superseded")
     head("Decisions")
     print("  %d, of which %d superseded" % (len(decisions), sup))
+
+    # Supplement H marks every change with the direction it cut. The paper
+    # tells a reader to weigh the authors' judgement by that ratio, so it is
+    # counted rather than quoted from memory -- by the parser in compile.py,
+    # because this command and that module once gave two different counts of
+    # the same rows.
+    import compile as brief
+    rows = brief.read_history_rows()
+    if rows:
+        cuts = Counter(d for _, _, d, _ in rows)
+        head("History, by the direction each change cut")
+        print("  %d recorded changes: %s"
+              % (len(rows), ", ".join("%s %d" % (k, cuts[k])
+                                      for k in ("against", "for", "neutral", "mixed")
+                                      if cuts[k])))
     return 0
 
 
@@ -475,10 +506,192 @@ def cmd_diff(args):
     return 0
 
 
+def cmd_levels(args):
+    """Each register record's evidentiary level against how far its sources were
+    read. The two drifted apart for four versions and nothing could see it,
+    because records carried no machine-readable source at all."""
+    import refs
+    bib = refs.load_bib()
+    index = atoms.load_all()
+    LEVELS = {"1": 1, "2": 2, "2-3": 3, "3": 3, "4": 4, "N": None}
+    # a record is only as good as its BEST source: one full reading establishes
+    # a fact, and a second partial reading does not weaken it
+    RANK = {"full text": 3, "abstract": 2, "search extract": 1, "secondary": 0}
+
+    def sort_key(a):
+        top = LEVELS.get(str(a["fields"].get("level")))
+        return (0 if top is None else 1, -(top or 0), a["id"])
+
+    recs = sorted((a for a in index.values() if a["kind"] == "record"), key=sort_key)
+    head("%d register records, by evidentiary level" % len(recs))
+    print("  %-5s %-6s %-18s %s" % ("id", "level", "best source read", "sources"))
+    gaps = []
+    for a in recs:
+        fm = a["fields"]
+        keys = atoms.aslist(fm, "cites")
+        raw = str(fm.get("level", "?"))
+        top = LEVELS.get(raw)
+        best, label = -2, DIM + "no source" + OFF
+        for k in keys:
+            lvl = (bib.get(k) or {}).get("readinglevel") or "unstated"
+            if RANK.get(lvl, -1) > best:
+                best, label = RANK.get(lvl, -1), lvl
+        if not keys:
+            gaps.append(a["id"])
+        flag = ""
+        if keys and top == 4 and best < 3:
+            flag = "  <-- level 4 on a source not read in full"
+        elif keys and top is not None and top >= 3 and best < 2:
+            flag = "  <-- level 3 on a secondary source"
+        print("  %-5s %-6s %-18s %s%s"
+              % (a["id"], raw, label, ", ".join(keys) or "-", flag))
+    if gaps:
+        print()
+        print("  " + DIM + "%d records cite no source (%s). For these the paper is"
+              "\n  in no field, no prose and no rendered column. See life unsourced."
+              % (len(gaps), ", ".join(gaps)) + OFF)
+    return 0
+
+
+def cmd_unsourced(args):
+    """Register records that cite no source, with candidates to check.
+
+    Sixteen of twenty-one records name no paper in frontmatter, prose or the
+    rendered table. The entities are not in doubt -- viroids and obelisks are
+    not contested objects -- but a paper whose discipline is that a citation
+    carries its reading level cannot hold a register of unsourced records.
+
+    Assigning them is research, not transcription: for these records the paper
+    is in no field, no prose and no rendered column, so it means going back to
+    whatever was read when the record was made. What this command can do is
+    narrow the search honestly, by listing the bibliography keys cited by
+    CLAIMS whose text names the same entity. Those are candidates to verify,
+    never citations to adopt."""
+    index = atoms.load_all()
+    recs = [a for a in index.values()
+            if a["kind"] == "record" and not atoms.aslist(a["fields"], "cites")]
+    claims = [a for a in index.values() if a["kind"] == "clue"]
+    head("%d register records cite no source" % len(recs))
+    for a in sorted(recs, key=lambda a: a["id"]):
+        entity = (a["fields"].get("entity") or "").strip()
+        # match on the entity's distinctive words, not the whole string, and
+        # ignore words too common to mean anything
+        words = [w.lower().strip("[]()*\\,.") for w in entity.split()]
+        words = [w for w in words
+                 if len(w) > 4 and w not in ("viruses", "virus", "unassigned",
+                                             "contested", "circular", "ribozymes",
+                                             "ribozyme", "yeast", "prion")]
+        keys = set()
+        for c in claims:
+            text = (c["body"] + " " + str(c["fields"].get("statement", ""))).lower()
+            if any(w in text for w in words):
+                keys |= set(atoms.aslist(c["fields"], "cites"))
+        print("  %-4s %-30s %s" % (a["id"], atoms.one_line(entity, 30),
+                                   DIM + "no candidate found" + OFF if not keys
+                                   else ", ".join(sorted(keys)[:6])
+                                   + ("" if len(keys) <= 6 else " (+%d)" % (len(keys) - 6))))
+    print()
+    print("  " + DIM + "Candidates are keys cited by claims naming the same entity."
+          "\n  They are leads to verify against the record, not citations to adopt."
+          + OFF)
+    return 0
+
+
+def cmd_provenance(args):
+    """How far the sources under each claim were actually read.
+
+    The register lost three level 4 records in v3.6 because they rested on
+    abstracts and nothing could compute that. This is the same question asked
+    of the claims, where it matters more: the nine power-2 clues are the only
+    ones that discriminate the hypothesis from the standard view.
+    """
+    import refs
+    bib = refs.load_bib()
+    RANK = {"full text": 3, "abstract": 2, "search extract": 1, "secondary": 0}
+    NAME = {3: "read in full", 2: "abstract only", 1: "search extract",
+            0: "secondary", -1: "no reading level recorded", -2: "no source cited"}
+    rows = []
+    for _, fm, body in atoms.load("claims"):
+        if not fm:
+            continue
+        keys = atoms.aslist(fm, "cites")
+        best = -2
+        for k in keys:
+            lvl = (bib.get(k) or {}).get("readinglevel")
+            best = max(best, RANK.get(lvl, -1) if lvl else -1)
+        rows.append((fm["id"], str(fm.get("certainty")), str(fm.get("discriminates")),
+                     keys, best))
+
+    head("%d clues by how far their best source was read" % len(rows))
+    tally = {}
+    for _, _, _, _, best in rows:
+        tally[best] = tally.get(best, 0) + 1
+    for lvl in sorted(tally, reverse=True):
+        print("  %-28s %d" % (NAME[lvl], tally[lvl]))
+
+    disc = [r for r in rows if r[2] == "2"]
+    print()
+    head("the %d clues that discriminate, in full" % len(disc))
+    for cid, cert, power, keys, best in sorted(disc):
+        flag = "" if best >= 2 else "  <--"
+        print("  %-6s %s%s  %-28s %s%s"
+              % (cid, cert, power, NAME[best], ", ".join(keys) or "-", flag))
+    weak = sum(1 for r in disc if r[4] < 2)
+    if weak:
+        print()
+        print("  " + DIM + "%d of the %d discriminating clues rest on sources whose"
+              "\n  reading level is unrecorded or absent. That is the defect that"
+              "\n  cost the register three level 4 records in v3.6, in the place"
+              "\n  where it carries the argument." % (weak, len(disc)) + OFF)
+    return 0
+
+
+def cmd_work(args):
+    """The programme partitioned by what each question needs before it can start.
+
+    The division of labour was in CLAUDE.md and in no record, so it could not
+    be computed and the questions read as though this project were going to do
+    all of them. `data` is the only value that means we can do it unaided.
+    """
+    index = atoms.load_all()
+    live = [a for a in index.values()
+            if a["kind"] == "question"
+            and a["fields"]["status"] in ("open", "proposed")]
+    GLOSS = [
+        ("data", "public data, published literature, or this repository itself"),
+        ("access", "a full text, dataset or credential not open from here"),
+        ("laboratory", "bench work: enzymes, read-outs, controls"),
+        ("field", "travel and a season"),
+        ("author", "a decision about scope, or contact with other people"),
+        ("person", "a second assessor; self-assessment cannot close it"),
+    ]
+    head("%d live questions, by what each needs first" % len(live))
+    for key, gloss in GLOSS:
+        group = sorted((a for a in live if key in atoms.aslist(a["fields"], "needs")),
+                       key=lambda a: a["id"])
+        if not group:
+            continue
+        print()
+        print("  %s — %s" % (key.upper(), gloss))
+        for a in group:
+            others = [w for w in atoms.aslist(a["fields"], "needs") if w != key]
+            tail = DIM + "  (also %s)" % ", ".join(others) + OFF if others else ""
+            print("    %-6s %s%s"
+                  % (a["id"], atoms.one_line(a["fields"]["title"].strip('"'), 76), tail))
+
+    unaided = [a for a in live
+               if atoms.aslist(a["fields"], "needs") == ["data"]]
+    print()
+    print("  " + DIM + "%d of %d live questions need data alone, so %d cannot be "
+          "started\n  without a laboratory, a season, access, or a decision that is "
+          "not mine." % (len(unaided), len(live), len(live) - len(unaided)) + OFF)
+    return 0
+
+
 COMMANDS = {
     "stat": cmd_stat, "show": cmd_show, "thread": cmd_thread,
     "cites": cmd_cites, "uncited": cmd_uncited, "orphans": cmd_orphans,
-    "blocked": cmd_blocked, "grep": cmd_grep, "diff": cmd_diff,
+    "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
 }
 
 
