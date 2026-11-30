@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v4.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.4.3**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -23,7 +23,7 @@ Recorded on 30 November 2026 at the `premerge-*` tags, before any branch is merg
 - The track's own ledger of inherited work: the vesicle-XLSX gap is not closed by the coacervate archive; original MATLAB and Rust simulations were never executed; some supplements were unavailable; some metadata are unresolved and some large datasets unanalysed (its FM-002 source ledger).
 - Seven branch-local decisions, FM-D001 to FM-D007, of which FM-D003 and FM-D007 call themselves provisional. They are not in `decisions/` and no decision of the main record refers to them.
 - **FM-006 exists as two executions of one plan**, `FM-006-PL.md` and `FM-006.md`, which are not translations of each other. They overlap on the droplet-turbidity thresholds and differ elsewhere. The overlapping numbers have not been compared.
-- FM-007 exists in Polish only, with its plan.
+- ~~FM-007 exists in Polish only, with its plan.~~ **Overtaken in version 5.4.1:** `FM-007.md` is its English version.
 - Two data files are stored twice under different paths: `analysis/fm006/sources/machatzke-source.xlsx` and `analysis/fm006/41467_2026_71024_MOESM7_ESM.xlsx` inside the track, and the track's `matreux-fig4.xlsx` against `analysis/archive/thermal-gradients/matreux-fig4.xlsx`. Neither duplicate is removed by the integration.
 
 **`research/fm-english-synthesis` (`premerge-fm-english`, based on v3.5).** Fully contained in the functional-memory branch as of `7b77924`. It stayed on v3.5 because it never merged `master` back into itself.
@@ -44,8 +44,24 @@ Recorded on 30 November 2026 at the `premerge-*` tags, before any branch is merg
 **On `master` itself (`premerge-master`, v5.0).**
 
 - `sources/audit/pamiec-chemiczna-prog-transferu-2026-11-30.md` is still marked not integrated in `sources/audit/README.md`, and Q-032 and Q-031 both rely on it.
-- The header of this file said "State at v4.1" from v4.1 to v5.0. It is stale by nine versions and is corrected in its own pass, not in this one.
-- **A change of language is decided and not yet made.** The author has decided that the whole repository is to be in Polish, with the English version kept only in tags, after the integration and not during it. Until that decision is recorded as its own decision, everything here stays in English and no file is translated as a side effect of a merge.
+- ~~The header of this file said "State at v4.1" from v4.1 to v5.0. It is stale by nine versions and is corrected in its own pass, not in this one.~~ **Corrected in version 5.4.3.**
+- ~~**A change of language is decided and not yet made.** The author has decided that the whole repository is to be in Polish, with the English version kept only in tags, after the integration and not during it. Until that decision is recorded as its own decision, everything here stays in English and no file is translated as a side effect of a merge.~~ **Overtaken in version 5.4:** the translation was made in 5.1.2 to 5.3.1 and reverted at the author's request. The repository is in English; see condition 5 below.
+
+---
+
+## The five conditions of D-0024, and which are still open
+
+D-0024 reports the integration as complete only when all five of its end-state conditions hold. This is the one place they are tracked. Recorded in version 5.4.3; each is closed in a pass of its own.
+
+| # | Condition (D-0024, point 5) | State | What closes it, and where |
+| --- | --- | --- | --- |
+| 1 | The merged directories come under the validator | **closed in 5.1.1** | The `research` check in `tools/check.py`, with two negative cases in `tools/test_check.py` |
+| 2 | Every object named in the atlas, the register and the track has one entry in one index, with one canonical name | open | An `entities/` index and its decision. **[blocked]** on the atlas PDF, which only the author has, being placed under `sources/` |
+| 3 | No term has two definitions and no identifier means two things | open | A decision on how definitions are held, and a validator check that an identifier is used for one thing. **[decide]** — a draft is put to the author before anything is written |
+| 4 | The two executions of FM-006 are compared number by number where they overlap | compared in 5.1; two differences unresolved | Reading the workbook itself and recording which execution each difference favours, in the track's README |
+| 5 | The repository is in one language | in fact since 5.4.2; recorded nowhere as a rule | A decision stating the language and its deliberate exceptions. **[decide]** — a draft is put to the author |
+
+**Identifiers already spent.** D-0025 names the withdrawn decision on translation into Polish, recorded in Supplement H; the file is not in the tree. The next free decision number is **D-0026**, and reusing D-0025 would make one identifier mean two things, which condition 3 forbids.
 
 ---
 

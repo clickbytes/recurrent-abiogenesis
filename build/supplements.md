@@ -435,6 +435,13 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.4.3
+
+| Change | Cut |
+| --- | --- |
+| The five end-state conditions of D-0024 are tracked in one table in `TODO.md`, with the state of each and what closes it. Only the first had a record of being closed; the other four were tracked nowhere. One is closed, two need the author, one is blocked on the atlas, one is partly done | neutral |
+| The header of `TODO.md` said "State at v4.1" at version 5.4.2, and two of its lines described states since overtaken: a language change that was made and reverted, and FM-007 as Polish-only. Struck through and dated | neutral |
+
 #### Version 5.4.2
 
 | Change | Cut |
