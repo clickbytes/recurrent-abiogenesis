@@ -8,6 +8,19 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.3
+
+Drugi przebieg tłumaczenia: trzy najkrótsze rodzaje rekordów. Sześćdziesiąt rekordów zmieniło język i nic poza nim.
+
+| Change | Cut |
+| --- | --- |
+| **Czternaście wątków, dwadzieścia jeden wpisów rejestru i dwadzieścia pięć przypuszczeń jest po polsku.** Dla wszystkich sześćdziesięciu plików ścisłe porównanie z `en-final` nie znajduje ani braku, ani przybytku w liczbach, identyfikatorach, DOI, kodzie, polach rekordu, przekreśleniach i wierszach tabel, a `life diff en-final` nie pokazuje zmiany w żadnym śledzonym polu. Poziomy, sygnatury, znaczenia słowa „nowy” i źródła są te same | neutral |
+| **Narzędzie porównujące znalazło błąd w mojej własnej wcześniejszej edycji.** Przekreślając w wersji 5.1.2 wpis w `TODO.md`, uciąłem jego drugie zdanie, zamiast przekreślić całość, wbrew regule, że twierdzenie przekreśla się i datuje, a nie usuwa. Zdanie wróciło, wewnątrz przekreślenia | against |
+| Sposób porównywania liczb zmienił się drugi raz, wymuszony przez pierwszy prawdziwy przekład: polski zapis czterocyfrowej liczby bez separatora dawał inne ciągi cyfr niż angielski z przecinkiem. Grupy cyfr są teraz sklejane przed porównaniem. Cena, zapisana w narzędziu: liczba z separatorem dziesiętnym i ta sama sekwencja cyfr bez niego są nieodróżnialne | neutral |
+| Jedna zmiana w rejestrze nie jest czystym przekładem i jest zapisana jako taka: pole `entity` wpisu L3 było po angielsku ucięte w połowie słowa, a po polsku nosi pełną nazwę, tę samą co w sekcji „Obiekt” | neutral |
+| `life unsourced` szukał kandydatów na źródła po angielskich słowach z nazw obiektów i po tej zmianie niczego nie znajduje. To narzędzie do tropów, a nie sprawdzenie; jego przepisanie jest zapisane w `TODO.md` i nie zostało zrobione tutaj | against |
+| Tabela rejestru w Suplemencie D i tabela przypuszczeń w Sekcji 17 renderują się w całości po polsku. Tabele przesłanek mają polskie nagłówki i angielskie wiersze do czasu przetłumaczenia przesłanek | neutral |
+
 #### Version 5.2
 
 Pierwszy przebieg tłumaczenia: narzędzia. Żaden rekord i żadna sekcja manuskryptu nie zmieniły się; zmienił się język, w którym narzędzia mówią, i powstało sprawdzenie, którym będzie mierzone tłumaczenie treści.

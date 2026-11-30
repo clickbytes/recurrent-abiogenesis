@@ -1,6 +1,6 @@
 # Brief: stan tego projektu, wygenerowany
 
-**Wygenerowane przez `python tools/compile.py` z rekordów wersji 5.2. Nie edytować; edytować rekordy.** Każda liczba poniżej jest obliczona w chwili generowania. Streszczenia tego projektu pisane z pamięci podawały twierdzenia, które projekt już wycofał, i dlatego ten plik istnieje.
+**Wygenerowane przez `python tools/compile.py` z rekordów wersji 5.3. Nie edytować; edytować rekordy.** Każda liczba poniżej jest obliczona w chwili generowania. Streszczenia tego projektu pisane z pamięci podawały twierdzenia, które projekt już wycofał, i dlatego ten plik istnieje.
 
 Projekt pyta, czy życie nadal powstaje na Ziemi, i stawia to jako granicę tempa powstawania, a nie jako werdykt. **Nic w nim nie jest ustalone.** Dalej jest to, co projekt utrzymuje, co obalił i czego potrzebuje.
 
@@ -8,7 +8,16 @@ Projekt pyta, czy życie nadal powstaje na Ziemi, i stawia to jako granicę temp
 
 Najdroższe, co może zrobić czytelnik z zewnątrz, to zaproponować coś, co ten projekt już obalił. Jeden wiersz na zmianę, od najnowszej wersji, z kierunkiem zmiany.
 
-W całej historii: **neutral 83, against 72, for 7, mixed 2** z 164 zapisanych zmian. Praca każe czytelnikowi ważyć osąd autorów tą proporcją.
+W całej historii: **neutral 87, against 74, for 7, mixed 2** z 170 zapisanych zmian. Praca każe czytelnikowi ważyć osąd autorów tą proporcją.
+
+### Wersja 5.3
+
+- *(neutral)* Czternaście wątków, dwadzieścia jeden wpisów rejestru i dwadzieścia pięć przypuszczeń jest po polsku
+- *(against)* Narzędzie porównujące znalazło błąd w mojej własnej wcześniejszej edycji
+- *(neutral)* Sposób porównywania liczb zmienił się drugi raz, wymuszony przez pierwszy prawdziwy przekład: polski zapis czterocyfrowej liczby bez separatora dawał inne ciągi cyfr
+- *(neutral)* Jedna zmiana w rejestrze nie jest czystym przekładem i jest zapisana jako taka: pole `entity` wpisu L3 było po angielsku ucięte w połowie słowa, a po polsku nosi
+- *(against)* `life unsourced` szukał kandydatów na źródła po angielskich słowach z nazw obiektów i po tej zmianie niczego nie znajduje
+- *(neutral)* Tabela rejestru w Suplemencie D i tabela przypuszczeń w Sekcji 17 renderują się w całości po polsku
 
 ### Wersja 5.2
 
@@ -69,16 +78,6 @@ W całej historii: **neutral 83, against 72, for 7, mixed 2** z 164 zapisanych z
 - *(against)* The one number the bench work could produce is not the number in the title, and Supplement J says so before anything is funded
 - *(against)* Two fields added to the schema in the last five versions were invisible to the command that writes these rows
 - *(neutral)* `life work` added
-
-### Wersja 4.7
-
-- *(against)* This project's own clue 1.5 is about the site the analysis recommends, and did not name it
-- *(neutral)* The standard explanation of clue 1.5 gains a measured instance, and it cuts both ways
-- *(neutral)* Q-031: on a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
-- *(against)* The first prospective exposure in this project, and it is discouraging
-- *(neutral)* The moment of change is not in the public archive
-- *(against)* A duplicate bibliography key passed every check
-- *(neutral)* Section 18.2 gains the one setting in its table chosen for **when it can be watched** rather than for what it contains, with what it is not stated beside it
 
 ## 2. Stan w liczbach, które są obliczane
 
