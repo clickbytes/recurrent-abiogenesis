@@ -969,9 +969,9 @@ This supplement exists so that the physical work can be handed over, and so that
 | Laboratorium | **Q-010** Can a precursor and its product be captured in one series of observations outside a flask? | field |
 | Laboratorium | **Q-016** What distinguishes an RNA that yields a single product from one that sustains successive generations? | -- |
 | Laboratorium | **Q-020** Which presences and absences in the public data can be trusted? | data |
-| Laboratorium | **Q-022** In a closed vessel, what is the rate at which a product becomes a template for a second round? | author |
-| Teren | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
-| Dostęp | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
+| Laboratorium | **Q-022** Jakie jest w naczyniu zamkniętym tempo, w którym produkt staje się matrycą dla drugiej rundy? | author |
+| Teren | **Q-031** Czy na brzegu jeziora sodowego obserwowanym przez jedno ponowne zalanie granica tworzy się wokół materii, która już tam była? | author |
+| Dostęp | **Q-021** Co naprawdę ustalili Biebricher i Orgel (1973) oraz Wettich i Biebricher (2001)? | -- |
 
 Z 25 żywych pytań samych danych potrzebuje 12. Wymienione powyżej (10) potrzebują przyrządu, sezonu albo dostępu. Dalsze 3 czeka na decyzję albo na inną osobę i jest w J.4.
 

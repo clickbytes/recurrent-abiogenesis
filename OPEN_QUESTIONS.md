@@ -19,36 +19,36 @@ Wykonanych kroków: 35 z 128, w 33 pytaniach.
 Q-001  At what rate do replicon lineages appear and disappear in nature?
   └─ odblokowuje Q-007  Is there any detector that does not assume the answer?
   └─ odblokowuje Q-010  Can a precursor and its product be captured in one series…
-Q-029  Does conditional replication make this paper's category of an origin…
+Q-029  Czy replikacja warunkowa czyni kategorię zdarzenia początku w tej…
   └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
-  └─ odblokowuje Q-022  In a closed vessel, what is the rate at which a product…
-Q-030  Should what was never done be a kind of record, and what else is the…
+  └─ odblokowuje Q-022  Jakie jest w naczyniu zamkniętym tempo, w którym produkt…
+Q-030  Czy to, czego nigdy nie zrobiono, powinno być rodzajem rekordu, i…
   └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
-  └─ odblokowuje Q-022  In a closed vessel, what is the rate at which a product…
-Q-033  Is Line 11's mechanism incapacity or removal: do beginnings stall,…
-  └─ odblokowuje Q-026  What is the effective exposure of every search ever run?
+  └─ odblokowuje Q-022  Jakie jest w naczyniu zamkniętym tempo, w którym produkt…
+Q-033  Czy mechanizmem Linii 11 jest niezdolność, czy usunięcie: czy…
+  └─ odblokowuje Q-026  Jaka jest efektywna ekspozycja każdego kiedykolwiek…
   └─ odblokowuje Q-009  Does the biosphere raise or lower the rate, and can the…
 Q-020  Which presences and absences in the public data can be trusted?
   └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
-Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
-  └─ odblokowuje Q-022  In a closed vessel, what is the rate at which a product…
-Q-022  In a closed vessel, what is the rate at which a product becomes a…
-  └─ odblokowuje Q-023  Do the laboratory products share a recognisable property?
-Q-023  Do the laboratory products share a recognisable property?
-  └─ odblokowuje Q-024  Does the density of a competence signature predict where…
-Q-026  What is the effective exposure of every search ever run?
+Q-021  Co naprawdę ustalili Biebricher i Orgel (1973) oraz Wettich i…
+  └─ odblokowuje Q-022  Jakie jest w naczyniu zamkniętym tempo, w którym produkt…
+Q-022  Jakie jest w naczyniu zamkniętym tempo, w którym produkt staje się…
+  └─ odblokowuje Q-023  Czy produkty laboratoryjne mają wspólną, rozpoznawalną…
+Q-023  Czy produkty laboratoryjne mają wspólną, rozpoznawalną właściwość?
+  └─ odblokowuje Q-024  Czy gęstość sygnatury kompetencji przewiduje, gdzie…
+Q-026  Jaka jest efektywna ekspozycja każdego kiedykolwiek przeprowadzonego…
   └─ odblokowuje Q-020  Which presences and absences in the public data can be…
 Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
   └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
-Q-031  On a soda lake shore watched through one re-flooding, does a…
-  └─ odblokowuje Q-026  What is the effective exposure of every search ever run?
-Q-032  Has any single particle or microgel been watched keeping an activity…
-  └─ odblokowuje Q-029  Does conditional replication make this paper's category of…
-Q-028  Are the three reports of RNA appearing without an added template one…
-  └─ odblokowuje Q-022  In a closed vessel, what is the rate at which a product…
-  └─ odblokowuje Q-023  Do the laboratory products share a recognisable property?
+Q-031  Czy na brzegu jeziora sodowego obserwowanym przez jedno ponowne…
+  └─ odblokowuje Q-026  Jaka jest efektywna ekspozycja każdego kiedykolwiek…
+Q-032  Czy kiedykolwiek obserwowano pojedynczą cząstkę albo pojedynczy…
+  └─ odblokowuje Q-029  Czy replikacja warunkowa czyni kategorię zdarzenia…
+Q-028  Czy trzy doniesienia o RNA pojawiającym się bez dodanej matrycy to…
+  └─ odblokowuje Q-022  Jakie jest w naczyniu zamkniętym tempo, w którym produkt…
+  └─ odblokowuje Q-023  Czy produkty laboratoryjne mają wspólną, rozpoznawalną…
 
 niezależne: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-027, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
@@ -75,54 +75,54 @@ Zamyka się, gdy: A fitted appearance rate with an interval, against a measured 
 
 Pełny rekord: [`questions/Q-001.md`](questions/Q-001.md)
 
-### [ ] Q-029 · Does conditional replication make this paper's category of an origin event incoherent?
+### [ ] Q-029 · Czy replikacja warunkowa czyni kategorię zdarzenia początku w tej pracy niespójną?
 
 **open** · wątki T-11, T-13 · odblokowuje Q-001, Q-022
 
-Zamyka się, gdy: - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part…
+Zamyka się, gdy: - Stwierdzenie, co odróżnia nabycie kompetencji będące początkiem od takiego, które jest dopuszczeniem istniejącej zdolności, w postaci kryterium, które można zastosować do rekordu, a nie definicji w prozie. To jest przeformułowanie, a zatem decyzja. - Albo czwarta część dodana do testu z Sekcji…
 
-- [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
-- [x] The test of Section 4.3 gains a fourth part (D-0022)
-- [x] Record, per register record, which of the four meanings of *new* it reaches (D-0022)
-- [ ] Record, per register record, what its replication is conditional on
-- [ ] Establish whether any measured rate of appearance of conditionally competent replicons exists, in units with a denominator
-- [ ] State the consequence for V12 in Supplement F, as a decision if it changes the variant's standing
-- [ ] [decide] Third meaning or fourth: see the table above
-- [ ] Obtain Miller, Ingmer and Cohen 1995 in full
-- [ ] Record what each record's replication is conditional on
-- [ ] Build the negative control set: things that pass parts 1 to 3 and are known not to be beginnings
+- [ ] Uzyskać Miller, Ingmer i Cohen 1995 w całości i zapisać, co wynik dla 310 bp pokazuje, a czego nie pokazuje
+- [x] Test z Sekcji 4.3 zyskuje czwartą część (D-0022)
+- [x] Zapisać dla każdego wpisu rejestru, którego z czterech znaczeń słowa *nowy* on sięga (D-0022)
+- [ ] Zapisać dla każdego wpisu rejestru, od czego jego replikacja jest warunkowo zależna
+- [ ] Ustalić, czy istnieje jakiekolwiek zmierzone tempo pojawiania się warunkowo kompetentnych replikonów, w jednostkach z mianownikiem
+- [ ] Podać konsekwencję dla V12 w Suplemencie F, jako decyzję, jeśli zmienia ona pozycję wariantu
+- [ ] [decide] Trzecie znaczenie czy czwarte: zob. tabelę powyżej
+- [ ] Uzyskać Miller, Ingmer i Cohen 1995 w całości
+- [ ] Zapisać, od czego replikacja każdego wpisu jest warunkowo zależna
+- [ ] Zbudować zestaw kontroli negatywnych: rzeczy, które przechodzą części od 1 do 3 i o których wiadomo, że nie są początkami
 
 Pełny rekord: [`questions/Q-029.md`](questions/Q-029.md)
 
-### [ ] Q-030 · Should what was never done be a kind of record, and what else is the structure failing to hold?
+### [ ] Q-030 · Czy to, czego nigdy nie zrobiono, powinno być rodzajem rekordu, i czego jeszcze struktura nie utrzymuje?
 
 **open** · wątki T-13 · odblokowuje Q-001, Q-022
 
-Zamyka się, gdy: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a…
+Zamyka się, gdy: Decyzja, ponieważ nowy rodzaj jest przeformułowaniem struktury, a nie kawałkiem pracy. Trzy możliwości, z kosztami: | | Nie robić nic | Pola w istniejących rodzajach | Nowy rodzaj `attempts/` | | --- | --- | --- | --- | | Koszt | żaden | mały: sekcja falsyfikatora w przesłankach, treść w wątkach |…
 
-- [ ] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it
-- [ ] A falsifier for each of the 81 clues, or a stated reason why a clue needs none
-- [ ] A falsifier and a status rationale for each of the 14 threads; they already record what they argue
-- [ ] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose
-- [ ] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt
+- [ ] [decide] Która z trzech, a jeśli trzecia, to czy `attempts/` jest dla niej właściwą nazwą
+- [ ] Falsyfikator dla każdej z 81 przesłanek albo podany powód, dla którego przesłanka go nie potrzebuje
+- [ ] Falsyfikator i uzasadnienie statusu dla każdego z 14 wątków; zapisują już, czego dowodzą
+- [ ] Jeśli rodzaj zostanie dodany: uzupełnienie wstecz, zaczynając od tuzina pozycji, które już dają się rozpoznać w prozie
+- [ ] Jeśli rodzaj zostanie dodany: sprawdzenie, które odrzuca przesłankę o wysokiej pewności opartą na nieukończonej próbie
 
-> ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions, nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
+> ⚠ Luka jest rzeczywista, a środek zaradczy nie jest w oczywisty sposób wart swojego kosztu. Powierzchnia tego projektu rosła szybciej niż jego dowody przez dziesięć wersji: dwadzieścia trzy decyzje, trzydzieści pytań, nic ustalonego. Siódmy rodzaj dodaje powierzchni. Argumentem za nim jest to, że obie straty, którym by zapobiegł, już się zdarzyły i że żadnej nie znaleźliśmy sami.
 
 Pełny rekord: [`questions/Q-030.md`](questions/Q-030.md)
 
-### [ ] Q-033 · Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?
+### [ ] Q-033 · Czy mechanizmem Linii 11 jest niezdolność, czy usunięcie: czy początki grzęzną, czy są zjadane, zanim ich zdolność zostanie sprawdzona?
 
 **open** · wątki T-11, T-08 · odblokowuje Q-026, Q-009
 
-Zamyka się, gdy: - A loss rate for an unmaintained nucleic acid in a setting where a beginning is proposed — sediment above all, where the project has recorded that no figure exists. - A test that separates the two readings. The most promising: under incapacity, simple hereditary systems should be **abundant and…
+Zamyka się, gdy: - Tempo strat dla niepodtrzymywanego kwasu nukleinowego w środowisku, w którym proponuje się początek, przede wszystkim w osadzie, dla którego projekt zapisał, że żadna liczba nie istnieje. - Test, który rozdziela dwa odczytania. Najbardziej obiecujący: przy niezdolności proste układy dziedziczne…
 
-- [ ] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
-- [ ] The three half-lives obtained at full-text level; they are currently held from an audit
-- [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
-- [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
-- [ ] The *q* ceiling written into Q-026's statement of what a search can bound
+- [ ] Przegląd literatury pod kątem temp strat wolnych kwasów nukleinowych w osadzie i w biologicznie aktywnej wodzie, z zapisanymi zapytaniami
+- [ ] Trzy okresy półtrwania uzyskane na poziomie pełnego tekstu; obecnie pochodzą z audytu
+- [ ] Liczebność najprostszych replikonów sprawdzona względem lokalnego tempa strat i względem ich własnego obciążenia błędami, jako konkurujących predyktorów
+- [ ] [decide] Które odczytanie Linia 11 głosi i do czego służy Sekcja 3, jeśli drugie
+- [ ] Pułap *q* wpisany do sformułowania Q-026 o tym, co poszukiwanie może ograniczyć
 
-> ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
+> ⚠ Oba odczytania są prawdopodobnie po części prawdziwe, a wynik, który mówi tylko tyle, jest niewiele wart. Coś warta byłaby ich względna wielkość w jednym nazwanym środowisku, i dlatego pierwszym krokiem jest tempo strat, a nie argument. Ponadto pułap *q* jest wyliczony z trzech okresów półtrwania dla **rybosomalnego** RNA, które nie jest cząsteczką, o którą chodzi, i znajduje się wewnątrz biologicznie aktywnej…
 
 Pełny rekord: [`questions/Q-033.md`](questions/Q-033.md)
 
@@ -144,73 +144,73 @@ Zamyka się, gdy: A map of the conditions under which a known presence becomes a
 
 Pełny rekord: [`questions/Q-020.md`](questions/Q-020.md)
 
-### [ ] Q-021 · What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish?
+### [ ] Q-021 · Co naprawdę ustalili Biebricher i Orgel (1973) oraz Wettich i Biebricher (2001)?
 
 **open** · wątki T-02, T-03 · odblokowuje Q-022
 
-Stan: **Stage 0 was begun in version 3.5 and it cost the review that raised it its central claim.** Both abstracts were obtained; **neither full text is reachable from this machine.** The open-access route fails because the 1973 article is in PMC but outside the machine-readable subset, Europe PMC returns an error for its full text, the scanned PDF is behind a bot check, and the 2001 paper is behind a publisher paywall.…
+Stan: **Etap 0 rozpoczęto w wersji 3.5 i kosztował on recenzję, która go zgłosiła, jej główne twierdzenie.** Uzyskano oba abstrakty; **żaden pełny tekst nie jest osiągalny z tej maszyny.** Droga otwartego dostępu zawodzi, bo artykuł z 1973 roku jest w PMC, ale poza podzbiorem czytelnym maszynowo, Europe PMC zwraca błąd dla jego pełnego tekstu, zeskanowany PDF jest za kontrolą antybotową, a praca z 2001 roku jest za…
 
-Zamyka się, gdy: Full texts of both, read for: how many molecular generations were demonstrated, what contamination controls were run, and what the history of the starting material was.
+Zamyka się, gdy: Pełne teksty obu prac, przeczytane pod kątem tego, ile pokoleń cząsteczkowych wykazano, jakie kontrole zanieczyszczenia przeprowadzono i jaka była historia materiału wyjściowego.
 
-- [x] Both abstracts obtained verbatim (v3.5)
-- [ ] Both full texts obtained — **not reachable from this machine**; needs a browser session or institutional access
-- [x] Starting material and reaction conditions recorded for each, from the abstracts (v3.5)
-- [ ] Molecular generations, serial-transfer count and total dilution recorded
-- [ ] Any quantitative bound on residual template in the enzyme preparation recorded
-- [x] Verdict: **it must make the measurement itself.** One product is a genuine template-free result on a cellular enzyme (L4); two are selections from supplied libraries under non-cellular conditions (K1)
+- [x] Oba abstrakty uzyskane dosłownie (v3.5)
+- [ ] Oba pełne teksty uzyskane: **nieosiągalne z tej maszyny**; wymaga sesji przeglądarki albo dostępu instytucjonalnego
+- [x] Materiał wyjściowy i warunki reakcji zapisane dla każdej pracy, z abstraktów (v3.5)
+- [ ] Pokolenia cząsteczkowe, liczba seryjnych pasaży i całkowite rozcieńczenie zapisane
+- [ ] Każde ilościowe ograniczenie resztkowej matrycy w preparacie enzymu zapisane
+- [x] Werdykt: **projekt musi wykonać ten pomiar sam.** Jeden produkt jest rzeczywistym wynikiem bez matrycy na enzymie komórkowym (L4); dwa są selekcjami z dostarczonych bibliotek w warunkach niekomórkowych (K1)
 
-> ⚠ An afternoon of reading with no material cost, and the stake is that the project either inherits a model and skips three stages, or learns precisely what is missing. Either outcome moves it; no other cheap result can.
+> ⚠ Jedno popołudnie czytania bez kosztu materialnego, a stawką jest to, że projekt albo dziedziczy model i pomija trzy etapy, albo dowiaduje się dokładnie, czego brakuje. Każdy z tych wyników go przesuwa; żaden inny tani wynik tego nie potrafi.
 
 Pełny rekord: [`questions/Q-021.md`](questions/Q-021.md)
 
-### [ ] Q-022 · In a closed vessel, what is the rate at which a product becomes a template for a second round?
+### [ ] Q-022 · Jakie jest w naczyniu zamkniętym tempo, w którym produkt staje się matrycą dla drugiej rundy?
 
 **open** · wątki T-02, T-11 · odblokowuje Q-023 · zablokowane przez Q-021
 
-Stan: ~~This is the measurement that dissolves the influx problem rather than working around it. In a closed vessel λ influx is zero by definition. It would also be the first value this paper has ever had for *p*.~~ **All three claims withdrawn in version 3.6; this entry was left contradicting the decisions taken in the same version and is corrected in 3.7.** What stands instead: - Closure removes influx **from the…
+Stan: ~~To jest pomiar, który rozwiązuje problem napływu, zamiast go obchodzić. W naczyniu zamkniętym λ napływu jest z definicji zerowe. Byłaby to też pierwsza wartość *p*, jaką ta praca kiedykolwiek miała.~~ **Wszystkie trzy twierdzenia wycofane w wersji 3.6; ten wpis pozostał w sprzeczności z decyzjami podjętymi w tej samej wersji i został poprawiony w 3.7.** Co obowiązuje zamiast tego: - Zamknięcie usuwa napływ **od…
 
-Zamyka się, gdy: Events per unit of polymerase per unit of template pool per hour, with a cellular polymerase and a defined pool of non-replicating RNA — **against a measured process background**, without which a rate is not interpretable (D-0018).
+Zamyka się, gdy: Zdarzenia na jednostkę polimerazy na jednostkę puli matryc na godzinę, z polimerazą komórkową i określoną pulą niereplikującego się RNA, **względem zmierzonego tła procesu**, bez którego tempa nie da się zinterpretować (D-0018).
 
-- [x] Q-028 answered from the literature first: copying in *trans* is shown for one variant of one system, and extension in *trans* for another (v3.9)
-- [ ] *Cis* and *trans* distinguished by a validated read-out, before any rate work
-- [ ] One event defined, and a minimum interesting rate stated — both marked `[decide]`, neither derivable from the records
-- [ ] Process background and detection delay calibrated across the whole preparation and read-out (D-0018)
-- [ ] Vessel, polymerase and template pool specified
-- [ ] A rate with an interval, or a measured zero with a stated floor **and a stated background**
+- [x] Na Q-028 odpowiedziano najpierw z literatury: kopiowanie w *trans* jest pokazane dla jednego wariantu jednego układu, a wydłużanie w *trans* dla innego (v3.9)
+- [ ] *Cis* i *trans* rozróżnione zwalidowanym odczytem, przed jakąkolwiek pracą nad tempem
+- [ ] Jedno zdarzenie zdefiniowane i podane minimalne interesujące tempo: oba oznaczone `[decide]`, żadnego nie da się wyprowadzić z rekordów
+- [ ] Tło procesu i opóźnienie wykrycia skalibrowane dla całego przygotowania i odczytu (D-0018)
+- [ ] Naczynie, polimeraza i pula matryc określone
+- [ ] Tempo z przedziałem albo zmierzone zero z podanym progiem **i podanym tłem**
 
-> ⚠ Zero events with modern enzymes is a real negative result and must be reported as one. The rate obtained is for the enzymes and conditions used and does not transfer to a natural setting without the exposure term of Q-026.
+> ⚠ Zero zdarzeń przy współczesnych enzymach jest rzeczywistym wynikiem negatywnym i musi być podane jako taki. Uzyskane tempo dotyczy użytych enzymów i warunków i nie przenosi się na środowisko naturalne bez członu ekspozycji z Q-026.
 
 Pełny rekord: [`questions/Q-022.md`](questions/Q-022.md)
 
-### [ ] Q-023 · Do the laboratory products share a recognisable property?
+### [ ] Q-023 · Czy produkty laboratoryjne mają wspólną, rozpoznawalną właściwość?
 
 **open** · wątki T-11, T-12 · odblokowuje Q-024 · zablokowane przez Q-022
 
-Stan: Raised by the audit of version 3.4, which observed that the five agree in shape: an ordinary molecule that was doing something else becomes a template in the presence of a polymerase already present for another reason. Anything they share is searchable in genomes, which is what makes this worth more than a sixth specimen. **As of version 4.1 the set is thinner and the use of any result is conditional.** The two…
+Stan: Zgłoszone przez audyt wersji 3.4, który zauważył, że tych pięć zgadza się co do kształtu: zwykła cząsteczka, która robiła coś innego, staje się matrycą w obecności polimerazy obecnej już z innego powodu. Wszystko, co je łączy, da się wyszukać w genomach, i to sprawia, że jest to warte więcej niż szósty okaz. **Od wersji 4.1 zbiór jest uboższy, a użycie jakiegokolwiek wyniku jest warunkowe.** Dwa produkty prac…
 
-Zamyka się, gdy: A shared property across RQ135, the transfer-RNA-derived template, the two products of the 1973 and 2001 work, and the DNA-seeded replicons: length, structural class, end chemistry, or a motif.
+Zamyka się, gdy: Wspólna właściwość RQ135, matrycy pochodzącej z transferowego RNA, dwóch produktów prac z 1973 i 2001 roku oraz replikonów wytworzonych z zarodków DNA: długość, klasa strukturalna, chemia końców albo motyw.
 
-- [ ] The five products assembled with their sequences and context
-- [ ] Candidate shared properties tested against a matched background
-- [ ] Any signature stated in a form that can be searched
+- [ ] Pięć produktów zebranych z ich sekwencjami i kontekstem
+- [ ] Kandydujące wspólne właściwości przetestowane względem dopasowanego tła
+- [ ] Każda sygnatura podana w postaci, którą da się wyszukiwać
 
-> ⚠ Two of the five rest on papers not yet obtained (Q-021), and those full texts are unreachable from this machine, so this is blocked on the author's access. A shared property among five laboratory products may reflect the conditions of the laboratory rather than anything general — the null that must be excluded is the one Supplement E.3 already names, that sequence is set by the environment of origin.
+> ⚠ Dwa z pięciu opierają się na pracach jeszcze nieuzyskanych (Q-021), a te pełne teksty są nieosiągalne z tej maszyny, więc jest to zablokowane na dostępie autora. Wspólna właściwość pięciu produktów laboratoryjnych może odzwierciedlać warunki laboratorium, a nie cokolwiek ogólnego: hipotezą zerową, którą trzeba wykluczyć, jest ta, którą Suplement E.3 już nazywa, czyli że sekwencję wyznacza środowisko początku.
 
 Pełny rekord: [`questions/Q-023.md`](questions/Q-023.md)
 
-### [ ] Q-026 · What is the effective exposure of every search ever run?
+### [ ] Q-026 · Jaka jest efektywna ekspozycja każdego kiedykolwiek przeprowadzonego poszukiwania?
 
 **open** · wątki T-06 · odblokowuje Q-020
 
-Stan: **Without this the paper has no upper bound on the rate of origination in any setting at all** — not a weak bound, none. Section 9.1 gives the Poisson value 2.996/E for zero detections, and E has never been reported by anyone, this paper included. Raised in version 3.4, and it is the item that makes Stage 3 of the track different from Section 20: a search with an unknown expected yield cannot bound anything,…
+Stan: **Bez tego praca nie ma górnej granicy tempa powstawania w żadnym środowisku**: nie słabą granicę, lecz żadną. Sekcja 9.1 podaje wartość Poissona 2,996/E dla zera wykryć, a E nigdy nie zostało przez nikogo podane, tej pracy nie wyłączając. Zgłoszone w wersji 3.4, i jest to pozycja, która odróżnia Etap 3 toru od Sekcji 20: poszukiwanie o nieznanej oczekiwanej wydajności nie może niczego ograniczyć, jakkolwiek się…
 
-Zamyka się, gdy: E in litre-years, or an equivalent unit, for each published search for unplaceable replicating material, including every search this paper proposes.
+Zamyka się, gdy: E w litrolatach albo w równoważnej jednostce dla każdego opublikowanego poszukiwania replikującego się materiału, którego nie da się umiejscowić, w tym dla każdego poszukiwania, które proponuje ta praca.
 
-- [ ] Exposure computed for the published surveys of unassigned material
-- [ ] Exposure computed for the searches this paper proposes, before they are run
-- [ ] The resulting bound stated, or its absence stated as such
+- [ ] Ekspozycja obliczona dla opublikowanych przeglądów materiału nieprzypisanego
+- [ ] Ekspozycja obliczona dla poszukiwań, które proponuje ta praca, zanim zostaną przeprowadzone
+- [ ] Wynikająca stąd granica podana albo jej brak podany jako taki
 
-> ⚠ Exposure is not volume: it needs the suitable fraction and the detection floor, and both are the subject of other questions (Q-020, Section 25.1). An exposure computed from volume alone would reproduce the error of the scale argument, which Section 8.1 already concedes.
+> ⚠ Ekspozycja nie jest objętością: wymaga odpowiedniej frakcji i progu wykrycia, a obie są przedmiotem innych pytań (Q-020, Sekcja 25.1). Ekspozycja obliczona z samej objętości powtórzyłaby błąd argumentu ze skali, który Sekcja 8.1 już przyznaje.
 
 Pełny rekord: [`questions/Q-026.md`](questions/Q-026.md)
 
@@ -404,32 +404,32 @@ Zamyka się, gdy: The same series analysed under several defensible clustering r
 
 Pełny rekord: [`questions/Q-018.md`](questions/Q-018.md)
 
-### [ ] Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
+### [ ] Q-031 · Czy na brzegu jeziora sodowego obserwowanym przez jedno ponowne zalanie granica tworzy się wokół materii, która już tam była?
 
 **proposed** · wątki T-01, T-02 · odblokowuje Q-026
 
-- [ ] [decide] Whether a field observation is in this project's scope at all; it needs travel, equipment and a season
-- [ ] The blinded calibration set assembled, and the sensitivity of each read-out attributed to the phenomenon it detects
-- [ ] Local boundary-forming compounds and their concentration on the observed surface measured — **both quantities together**, before the site is credited with any particular capacity
-- [ ] One re-flooding episode recorded from before it began
-- [ ] The held-out episode, with the simple-process models fitted on independent data
+- [ ] [decide] Czy obserwacja terenowa w ogóle mieści się w zakresie tego projektu; wymaga podróży, sprzętu i sezonu
+- [ ] Zaślepiony zestaw kalibracyjny zestawiony, a czułość każdego odczytu przypisana zjawisku, które on wykrywa
+- [ ] Lokalne związki tworzące granice i ich stężenie na obserwowanej powierzchni zmierzone, **obie wielkości razem**, zanim stanowisku przypisze się jakąkolwiek szczególną zdolność
+- [ ] Jeden epizod ponownego zalania nagrany od chwili sprzed jego rozpoczęcia
+- [ ] Odłożony epizod, z modelami prostych procesów dopasowanymi na niezależnych danych
 
-> ⚠ This question concerns **boundaries, not heredity.** A boundary forming around dispersed matter is not a hereditary system, and the ladder above says so at every rung: only the transmission of a difference between separate units makes a candidate, and even then where the capacity to transmit came from is a further question. Under the four meanings of *new* in Section 1.4, nothing in this question reaches the fourth…
+> ⚠ To pytanie dotyczy **granic, a nie dziedziczenia.** Granica tworząca się wokół rozproszonej materii nie jest układem dziedzicznym i powyższa drabina mówi to na każdym szczeblu: dopiero przekazanie różnicy między oddzielnymi jednostkami czyni kandydata, a nawet wtedy to, skąd pochodzi zdolność przekazywania, jest dalszym pytaniem. Przy czterech znaczeniach słowa *nowy* z Sekcji 1.4 nic w tym pytaniu nie sięga…
 
 Pełny rekord: [`questions/Q-031.md`](questions/Q-031.md)
 
-### [ ] Q-032 · Has any single particle or microgel been watched keeping an activity while its active material was replaced?
+### [ ] Q-032 · Czy kiedykolwiek obserwowano pojedynczą cząstkę albo pojedynczy mikrożel zachowujące aktywność, podczas gdy ich aktywny materiał był wymieniany?
 
 **proposed** · wątki T-02, T-11 · odblokowuje Q-029
 
-Zamyka się, gdy: - A published single-object time series with activity and composition measured together, and the exchange of material demonstrated rather than assumed. - Or the recorded absence of one, with the queries used to look for it. Either answer bears on Q-029, which asks what distinguishes a beginning…
+Zamyka się, gdy: - Opublikowany szereg czasowy dla pojedynczego obiektu, z aktywnością i składem mierzonymi razem i z wymianą materiału wykazaną, a nie założoną. - Albo zapisany brak takiego szeregu, z zapytaniami użytymi do jego szukania. Każda z tych odpowiedzi ma znaczenie dla Q-029, które pyta, co odróżnia…
 
-- [ ] A literature pass for single-particle and single-microgel activity tracked across material exchange, with the queries recorded
-- [ ] The cobalt-catalyst result obtained in full and its claim stated in the authors' words rather than at second hand
-- [ ] For any candidate: whether the earlier history predicts later activity under equalised conditions, or only under the conditions that produced it
-- [ ] The outcome written into Q-029's criterion, or the absence recorded with its queries
+- [ ] Przegląd literatury pod kątem aktywności pojedynczej cząstki i pojedynczego mikrożelu śledzonej przez wymianę materiału, z zapisanymi zapytaniami
+- [ ] Wynik dla katalizatora kobaltowego uzyskany w całości, a jego twierdzenie podane słowami autorów, a nie z drugiej ręki
+- [ ] Dla każdego kandydata: czy wcześniejsza historia przewiduje późniejszą aktywność w warunkach wyrównanych, czy tylko w warunkach, które ją wytworzyły
+- [ ] Wynik wpisany do kryterium Q-029 albo brak zapisany wraz z zapytaniami
 
-> ⚠ Both findings quoted above are **at second hand**: the cobalt result from another agent's report, and the model from a branch audit that this repository has still not integrated. Nothing in this question has been read in full here, and the first step is to fix that rather than to build on it. And an object that keeps an activity through material exchange is a long way from the paper's claim. Adsorption, slow…
+> ⚠ Oba przytoczone wyżej ustalenia są **z drugiej ręki**: wynik dla kobaltu z raportu innego agenta, a model z audytu gałęzi, którego to repozytorium nadal nie zintegrowało. Niczego w tym pytaniu nie przeczytano tu w całości, a pierwszym krokiem jest to naprawić, a nie na tym budować. Ponadto obiekt, który zachowuje aktywność przez wymianę materiału, jest daleko od twierdzenia pracy. Adsorpcja, powolne uwalnianie,…
 
 Pełny rekord: [`questions/Q-032.md`](questions/Q-032.md)
 
@@ -449,36 +449,36 @@ Zamyka się, gdy: A depth gradient in unplaceable sequence, and a biogeography t
 
 Pełny rekord: [`questions/Q-014.md`](questions/Q-014.md)
 
-### [ ] Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
+### [ ] Q-027 · Ile nierozpoznanych zdarzeń tego rodzaju leży w literaturze enzymologicznej?
 
 **proposed** · wątki T-02, T-13
 
-Stan: Cheap, and it tests the second of the audit's three challenges: that the boundary between origins research and molecular biology is a faculty boundary rather than a natural one. If a cellular polymerase can make RNA that propagates, those events were happening on laboratory benches before prebiotic chemistry settled its vocabulary, and were filed in another drawer. The two papers of Q-021 were found this way, by an…
+Stan: Tanie, i sprawdza drugie z trzech wyzwań audytu: że granica między badaniami nad początkami a biologią molekularną jest granicą wydziałów, a nie granicą naturalną. Jeśli polimeraza komórkowa może wytworzyć RNA, które się propaguje, to takie zdarzenia zachodziły na stołach laboratoryjnych, zanim chemia prebiotyczna ustaliła swoje słownictwo, i zostały odłożone do innej szuflady. Dwie prace z Q-021 znaleziono w ten…
 
-Zamyka się, gdy: A search of enzymology papers for reactions in which an RNA became a template and the authors described it as an artefact, a contaminant, or an unexplained product.
+Zamyka się, gdy: Przeszukanie prac enzymologicznych pod kątem reakcji, w których RNA stało się matrycą, a autorzy opisali to jako artefakt, zanieczyszczenie albo niewyjaśniony produkt.
 
-- [ ] Search terms designed around the words enzymologists would have used
-- [ ] Candidate reports collected with what their authors concluded
-- [ ] Count reported, including zero
+- [ ] Terminy wyszukiwania zaprojektowane wokół słów, których użyliby enzymolodzy
+- [ ] Kandydujące doniesienia zebrane wraz z tym, co wywnioskowali ich autorzy
+- [ ] Liczba podana, także zero
 
-> ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
+> ⚠ Reakcja opisana jako artefakt zwykle jest artefaktem i to wyszukiwanie zwróci głównie takie. Jego wartość leży w tym, czy jakikolwiek przypadek ma kontrole pozwalające odczytać go inaczej, a garść takich przypadków zamieniłaby drugie wyzwanie ze spekulacji w ustalenie.
 
 Pełny rekord: [`questions/Q-027.md`](questions/Q-027.md)
 
-### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
+### [~] Q-028 · Czy trzy doniesienia o RNA pojawiającym się bez dodanej matrycy to jeden mechanizm, mianowicie wydłużanie zagiętego wstecz końca 3' na matrycy wewnątrzcząsteczkowej?
 
 **answered** · wątki T-02, T-11 · odblokowuje Q-022, Q-023 · zablokowane przez Q-021
 
-Zamyka się, gdy: - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the…
+Zamyka się, gdy: - Każda z trzech przeczytana w pełnym tekście, z dowodami na *cis* i na *trans* zestawionymi osobno dla każdej. - Konkretnie dla 2001: czy autokatalityczna amplifikacja, o której donosi abstrakt, daje się pogodzić z mechanizmem wewnątrzcząsteczkowym, o którym donosi ten sam abstrakt. Jedno i…
 
-- [x] Read Galls 2025 for the cis/trans experiments specifically
-- [x] Obtain Gholamalipour 2018 full text, with its supplement
-- [ ] Obtain Wettich 2001 full text — see Q-021; not reachable from this machine
-- [x] Tabulate and record the verdict against L4's level
-- [x] Check whether the published samples can trace the third product in Fig. S20C. S5 entry 4 denotes different RNA references on days 1 and 5. Both libraries are identified, but the records leave their physical vessel relationship unresolved and supply no individual template-to-product link. [Source tables and accessions](https://github.com/clickbytes/recurrent-abiogenesis/blob/master/analysis/jain-s20c-provenance.md)
-- [ ] Reopen the trace for this product if new evidence connects an individual precursor, its first separate complementary strand and that strand's subsequent use as a template in one reaction.
-- [ ] Finish the full-library check of SRR10059936 if a complete second-read file becomes available; the sampled result stands as its own measurement
-- [ ] A wider query, not closed: any case of copying in *trans* on material that had no prior replicon architecture
+- [x] Przeczytać Galls 2025 konkretnie pod kątem doświadczeń cis/trans
+- [x] Uzyskać pełny tekst Gholamalipour 2018, wraz z suplementem
+- [ ] Uzyskać pełny tekst Wettich 2001; zob. Q-021; nieosiągalny z tej maszyny
+- [x] Zestawić w tabeli i zapisać werdykt względem poziomu L4
+- [x] Sprawdzić, czy opublikowane próbki pozwalają prześledzić trzeci produkt z Fig. S20C. Pozycja 4 w S5 oznacza różne odniesienia RNA w dniach 1 i 5. Obie biblioteki są zidentyfikowane, ale zapisy zostawiają nierozstrzygnięty fizyczny związek ich naczyń i nie dostarczają żadnego powiązania pojedynczej matrycy z produktem. [Tabele źródłowe i akcesje](https://github.com/clickbytes/recurrent-abiogenesis/blob/master/analysis/jain-s20c-provenance.md)
+- [ ] Wznowić śledzenie tego produktu, jeśli nowe dowody powiążą w jednej reakcji pojedynczy prekursor, jego pierwszą osobną nić komplementarną i późniejsze użycie tej nici jako matrycy.
+- [ ] Dokończyć sprawdzenie pełnej biblioteki SRR10059936, jeśli dostępny stanie się kompletny plik drugich odczytów; wynik z próby pozostaje osobnym pomiarem
+- [ ] Szersze zapytanie, niezamknięte: jakikolwiek przypadek kopiowania w *trans* na materiale, który nie miał wcześniej architektury replikonu
 
 Pełny rekord: [`questions/Q-028.md`](questions/Q-028.md)
 
@@ -514,35 +514,35 @@ Zamyka się, gdy: The published clustering applied to this register's own record
 
 Pełny rekord: [`questions/Q-003.md`](questions/Q-003.md)
 
-### [~] Q-024 · Does the density of a competence signature predict where replicons are found?
+### [~] Q-024 · Czy gęstość sygnatury kompetencji przewiduje, gdzie znajduje się replikony?
 
 **answered** · wątki T-06, T-11 · zablokowane przez Q-023
 
-Stan: **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all.
+Stan: **Jedyny test w programie, którego napływ nie może naśladować**, i dlatego ma on większe znaczenie, niż sugeruje jego miejsce w kolejce. Przybycie z zewnątrz nie wie nic o składzie sekwencji gospodarza. Jeśli gęstość sygnatur przewiduje, gdzie występują replikony, jest to różnica między hipotezami, a nie kolejny kandydat. Zaproponowane w wersji 3.4 i zależne od tego, czy Q-023 w ogóle da sygnaturę.
 
-Zamyka się, gdy: A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome.
+Zamyka się, gdy: Test prospektywny: gęstość sygnatur zmierzona w transkryptomach gospodarzy, użyta do przewidzenia, którzy gospodarze niosą replikony, i oceniona względem wyniku.
 
-- [ ] A signature available from Q-023
-- [ ] Prediction registered before the outcome is examined
-- [ ] Scored against hosts with and without known replicons
+- [ ] Sygnatura dostępna z Q-023
+- [ ] Przewidywanie zarejestrowane przed obejrzeniem wyniku
+- [ ] Ocenione względem gospodarzy ze znanymi replikonami i bez nich
 
-> ⚠ The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
+> ⚠ Przewidywanie musi zostać zapisane przed spojrzeniem, bo inaczej staje się szukaniem wzorców po fakcie, na którym ten projekt już wcześniej sam się przyłapał. Zakres gospodarzy jest zakłócony przez głębokość próbkowania, więc porównanie wymaga gospodarzy dopasowanych pod względem tego, jak dobrze zostali zsekwencjonowani.
 
 Pełny rekord: [`questions/Q-024.md`](questions/Q-024.md)
 
-### [~] Q-025 · Is competence gained and lost within one lineage?
+### [~] Q-025 · Czy kompetencja jest zyskiwana i tracona w obrębie jednej linii?
 
 **answered** · wątki T-11, T-13
 
-Stan: **The question that decides whether the register is the wrong instrument for a deep reason or a shallow one.** If competence is a state a lineage enters and leaves, then independent origin is not a property of an entity, the register groups things by something none of them has on its own, and D-0016 follows for the whole project rather than for a word. Raised in version 3.4.
+Stan: **Pytanie, które rozstrzyga, czy rejestr jest niewłaściwym narzędziem z powodu głębokiego czy płytkiego.** Jeśli kompetencja jest stanem, w który linia wchodzi i z którego wychodzi, to niezależny początek nie jest właściwością obiektu, rejestr grupuje rzeczy według czegoś, czego żadna z nich nie ma sama z siebie, a D-0016 wynika dla całego projektu, a nie dla jednego słowa. Zgłoszone w wersji 3.4.
 
-Zamyka się, gdy: One lineage observed to acquire replication competence and later to lose it, or the reverse, with the lineage identity independent of the competence.
+Zamyka się, gdy: Jedna linia, u której zaobserwowano nabycie kompetencji replikacyjnej, a później jej utratę, albo odwrotnie, przy tożsamości linii niezależnej od kompetencji.
 
-- [x] A candidate lineage with competence varying across conditions or time
-- [x] Lineage identity established independently of competence
-- [ ] Gain and loss distinguished from the appearance and disappearance of the molecule
+- [x] Kandydująca linia z kompetencją zmienną w zależności od warunków albo czasu
+- [x] Tożsamość linii ustalona niezależnie od kompetencji
+- [ ] Zysk i utrata odróżnione od pojawienia się i zniknięcia cząsteczki
 
-> ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
+> ⚠ Utrata kompetencji i utrata cząsteczki wyglądają w danych sekwencyjnych identycznie, i jest to to samo zlanie, które Q-017 podnosi dla gospodarzy. Kompetencja warunkowa wykazana in vitro jest słabszym dowodem niż taka, której zmienność zaobserwowano w linii, która trwa.
 
 Pełny rekord: [`questions/Q-025.md`](questions/Q-025.md)
 

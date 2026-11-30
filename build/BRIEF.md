@@ -186,21 +186,21 @@ Znaczenia: **science** nowy tylko dla nauki; **state** nowy stan dziedziczny, kt
 - **Q-016** (open) What distinguishes an RNA that yields a single product from one that sustains successive generations?
 - **Q-019** (open) Can the pipeline discover the object, or only recover it when given its sequence?
 - **Q-020** (open) Which presences and absences in the public data can be trusted?, odblokowuje Q-001
-- **Q-021** (open) What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish?, odblokowuje Q-022
-- **Q-026** (open) What is the effective exposure of every search ever run?, odblokowuje Q-020
-- **Q-027** (proposed) How many unrecognised events of this kind lie in the enzymology literature?
-- **Q-029** (open) Does conditional replication make this paper's category of an origin event incoherent?, odblokowuje Q-001, Q-022
-- **Q-030** (open) Should what was never done be a kind of record, and what else is the structure failing to hold?, odblokowuje Q-001, Q-022
-- **Q-031** (proposed) On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?, odblokowuje Q-026
-- **Q-032** (proposed) Has any single particle or microgel been watched keeping an activity while its active material was replaced?, odblokowuje Q-029
-- **Q-033** (open) Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?, odblokowuje Q-026, Q-009
+- **Q-021** (open) Co naprawdę ustalili Biebricher i Orgel (1973) oraz Wettich i Biebricher (2001)?, odblokowuje Q-022
+- **Q-026** (open) Jaka jest efektywna ekspozycja każdego kiedykolwiek przeprowadzonego poszukiwania?, odblokowuje Q-020
+- **Q-027** (proposed) Ile nierozpoznanych zdarzeń tego rodzaju leży w literaturze enzymologicznej?
+- **Q-029** (open) Czy replikacja warunkowa czyni kategorię zdarzenia początku w tej pracy niespójną?, odblokowuje Q-001, Q-022
+- **Q-030** (open) Czy to, czego nigdy nie zrobiono, powinno być rodzajem rekordu, i czego jeszcze struktura nie utrzymuje?, odblokowuje Q-001, Q-022
+- **Q-031** (proposed) Czy na brzegu jeziora sodowego obserwowanym przez jedno ponowne zalanie granica tworzy się wokół materii, która już tam była?, odblokowuje Q-026
+- **Q-032** (proposed) Czy kiedykolwiek obserwowano pojedynczą cząstkę albo pojedynczy mikrożel zachowujące aktywność, podczas gdy ich aktywny materiał był wymieniany?, odblokowuje Q-029
+- **Q-033** (open) Czy mechanizmem Linii 11 jest niezdolność, czy usunięcie: czy początki grzęzną, czy są zjadane, zanim ich zdolność zostanie sprawdzona?, odblokowuje Q-026, Q-009
 
 **Fala 2.**
 - **Q-018** (proposed) Which appearance events survive a change in the definition of a lineage?, odblokowuje Q-001
-- **Q-022** (open) In a closed vessel, what is the rate at which a product becomes a template for a second round?, odblokowuje Q-023
+- **Q-022** (open) Jakie jest w naczyniu zamkniętym tempo, w którym produkt staje się matrycą dla drugiej rundy?, odblokowuje Q-023
 
 **Fala 3.**
-- **Q-023** (open) Do the laboratory products share a recognisable property?, odblokowuje Q-024
+- **Q-023** (open) Czy produkty laboratoryjne mają wspólną, rozpoznawalną właściwość?, odblokowuje Q-024
 
 **Fala 4.**
 - **Q-001** (open) At what rate do replicon lineages appear and disappear in nature?, odblokowuje Q-007, Q-010
