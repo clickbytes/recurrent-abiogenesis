@@ -103,3 +103,54 @@ def bib_keys():
     if not os.path.exists(path):
         return set()
     return set(re.findall(r"^@\w+\{([^,]+),", read_text(path), re.M))
+
+
+KINDS = {
+    "claims": "clue",
+    "threads": "thread",
+    "decisions": "decision",
+    "questions": "question",
+    "conjectures": "conjecture",
+    "register": "record",
+}
+
+
+def load_all():
+    """Every atom of every kind, as a dict keyed by id.
+
+    Each value is {"id", "kind", "folder", "path", "fields", "body"}. Every
+    tool that needs more than one kind at once assembled this itself; it is
+    one function now.
+    """
+    out = {}
+    for folder in KINDS:
+        for path, fields, body in load(folder):
+            if not fields:
+                continue
+            out[fields["id"]] = {
+                "id": fields["id"], "kind": fields.get("kind", KINDS[folder]),
+                "folder": folder, "path": path, "fields": fields, "body": body,
+            }
+    return out
+
+
+def back_references(index=None):
+    """For each atom id, which other atoms point at it.
+
+    Returns {id: [(referring_id, field_name), ...]}. The reference fields are
+    the ones tools/check.py validates, so the two cannot drift apart.
+    """
+    index = index or load_all()
+    refs = {}
+    fields_by_kind = {
+        "clue": ["thread"],
+        "thread": ["claims"],
+        "question": ["threads", "blocks", "blocked_by"],
+        "decision": ["supersedes", "superseded_by"],
+        "conjecture": ["clues"],
+    }
+    for atom in index.values():
+        for field in fields_by_kind.get(atom["kind"], []):
+            for target in aslist(atom["fields"], field):
+                refs.setdefault(target, []).append((atom["id"], field))
+    return refs

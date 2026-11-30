@@ -1,0 +1,4 @@
+#!/bin/sh
+# Git pre-commit hook: refuse a commit whose build does not match its sources.
+# Install with:  cp tools/hooks/pre-commit .git/hooks/pre-commit
+exec python -I "$(git rev-parse --show-toplevel)/tools/hooks/pre_commit_check.py" < /dev/null

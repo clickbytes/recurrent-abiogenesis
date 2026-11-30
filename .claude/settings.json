@@ -1,0 +1,16 @@
+{
+  "_comment": "Project settings. The pre-commit gate exists because build/ is tracked and a stale build was committed twice before it. Merged with the user's own settings; nothing here overrides them.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I \"$CLAUDE_PROJECT_DIR/tools/hooks/pre_commit_check.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

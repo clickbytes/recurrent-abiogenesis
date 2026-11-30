@@ -65,6 +65,20 @@ The repository was restructured in `v3.0` into a research compendium. The split 
 
 **Never add a claim to the manuscript prose.** Add the atom; the table follows. The prose check exists because a count was changed in a table once without the sentence that quoted it.
 
+## The conventions have a procedural form
+
+The rules below are also written as skills under `.claude/skills/`, so they are followed rather than remembered:
+
+| Skill | For |
+| --- | --- |
+| `audit-integrate` | a pasted audit or outside review — **corrections first, additions second** |
+| `record` | adding a claim, question, conjecture, register record or decision |
+| `regrade` | a grade change, which is three edits, all in data |
+| `close-question` | answering, closing or reopening a question |
+| `version-bump` | closing a pass: `life diff`, the history row, the tag |
+
+They are in the repository rather than in a user configuration, because they are part of this work and should travel with a clone.
+
 ## Practical
 
 - The paper is written in **English**; working conversation is in **Polish**. Commit messages in English.
@@ -72,4 +86,5 @@ The repository was restructured in `v3.0` into a research compendium. The split 
 - A version bump plus a tag marks a closed pass. Tags so far: `v2.4`, `v2.5`, `v2.6`, `v3.0`, `v3.1`.
 - `python build.py` validates the sources and builds. `python build.py --check` validates everything including that the committed build is current, and is what to run before a commit.
 - Code lives in `analysis/`, runs on the standard library, and states which input it lacks when it cannot produce its result.
+- `python life.py` answers questions about the records; reach for it before writing a script. Eleven throwaway scripts in one session is what it was built to replace.
 - No tool is installed to solve a problem a short script can solve. There is no pandoc, LaTeX or make on this machine and the build does not need them.

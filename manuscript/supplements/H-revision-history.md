@@ -4,6 +4,17 @@
 Eight passes, 1.6 to 2.3. Each row is one substantive change, with the version that made it and the direction it cut: **for** the hypothesis, **against** it, or **neutral** where it altered method without favouring either side. This table replaces seven separate changelogs, which together ran to 140 lines and restated the same corrections in several places.
 
 The distribution is the point of keeping the record. Of 47 rows, 12 cut against the hypothesis and 6 cut for it. A reader deciding how much weight to give the paper's own judgement should use that ratio rather than any single section.
+### H.0000 Changes in version 3.3
+
+Tooling only. **No claim, grade, record or count changed**, and `life diff v3.2` reports no change in any tracked field, which is how that was established rather than asserted.
+
+| Change | Cut |
+| --- | --- |
+| A query tool, `life`, so the repository can be asked about itself: a record with its references resolved both ways, a thread's claims and conjectures, the questions in work order, what cites a source, and what changed in **meaning** since a tag. Eleven throwaway scripts in one session was the reason | neutral |
+| `life orphans` surfaced two facts that had been invisible: 28 of 81 claims underpin no conjecture, and 16 of 20 questions unblock nothing. Neither is a defect on its own; both are now visible and recorded in `TODO.md` as a decision for the author | neutral |
+| The conventions of `CLAUDE.md` restated as five skills in the repository, so they are followed rather than remembered. The one worth most, `audit-integrate`, fixes the order that had to be recalled three times: what an audit overturns is written up before what it proposes | neutral |
+| A gate that refuses a commit when the checks fail, and also when they pass while a regenerated file is unstaged — because the checker repairs a stale build as it compares it, so a refused commit followed by a retry would otherwise record the staleness after all. Eight paths tested, and the test found a wrong expectation of mine before it found anything else | neutral |
+
 
 ### H.00 Changes in versions 3.0 and 3.1
 

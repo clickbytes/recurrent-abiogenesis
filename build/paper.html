@@ -29,7 +29,7 @@
 <h1>Recurrent Abiogenesis on Earth</h1>
 <p>Nov 29, 2026 · @KeaneV</p>
 <p><strong>What if life is still arising? A hypothesis, its case file, its null model and what would refute it</strong></p>
-<p>Version 3.2. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.</p>
+<p>Version 3.3. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.</p>
 <h2>Abstract</h2>
 <p>We propose that life is still arising on Earth, and that the reason we see a single tree of life is that only one beginning ever gained the capacity to evolve without limit. In short: life arises often; life able to evolve without limit arose once.</p>
 <p>The question is posed as a rate rather than a verdict. Let <em>r(t)</em> be the rate at which hereditary systems originate per litre-year of suitable setting. The dispute is usually framed as <em>once</em> against <em>now</em>, which forces a claim about the present out of evidence about the past; framed as a rate it becomes a question about the upper bound on <em>r</em> in each epoch, and it admits the possibility that <em>r</em> fell to zero and recovered. No epoch has a bound low enough to exclude origination, and the bound for the present is the weakest of all. That is the paper&#x27;s claim, and it is weaker than its title.</p>
@@ -1147,6 +1147,14 @@
 <h2>Supplement H. Revision history</h2>
 <p>Eight passes, 1.6 to 2.3. Each row is one substantive change, with the version that made it and the direction it cut: <strong>for</strong> the hypothesis, <strong>against</strong> it, or <strong>neutral</strong> where it altered method without favouring either side. This table replaces seven separate changelogs, which together ran to 140 lines and restated the same corrections in several places.</p>
 <p>The distribution is the point of keeping the record. Of 47 rows, 12 cut against the hypothesis and 6 cut for it. A reader deciding how much weight to give the paper&#x27;s own judgement should use that ratio rather than any single section.</p>
+<h3>H.0000 Changes in version 3.3</h3>
+<p>Tooling only. <strong>No claim, grade, record or count changed</strong>, and <code>life diff v3.2</code> reports no change in any tracked field, which is how that was established rather than asserted.</p>
+<table><thead><tr><th>Change</th><th>Cut</th></tr></thead><tbody>
+<tr><td>A query tool, <code>life</code>, so the repository can be asked about itself: a record with its references resolved both ways, a thread&#x27;s claims and conjectures, the questions in work order, what cites a source, and what changed in <strong>meaning</strong> since a tag. Eleven throwaway scripts in one session was the reason</td><td>neutral</td></tr>
+<tr><td><code>life orphans</code> surfaced two facts that had been invisible: 28 of 81 claims underpin no conjecture, and 16 of 20 questions unblock nothing. Neither is a defect on its own; both are now visible and recorded in <code>TODO.md</code> as a decision for the author</td><td>neutral</td></tr>
+<tr><td>The conventions of <code>CLAUDE.md</code> restated as five skills in the repository, so they are followed rather than remembered. The one worth most, <code>audit-integrate</code>, fixes the order that had to be recalled three times: what an audit overturns is written up before what it proposes</td><td>neutral</td></tr>
+<tr><td>A gate that refuses a commit when the checks fail, and also when they pass while a regenerated file is unstaged — because the checker repairs a stale build as it compares it, so a refused commit followed by a retry would otherwise record the staleness after all. Eight paths tested, and the test found a wrong expectation of mine before it found anything else</td><td>neutral</td></tr>
+</tbody></table>
 <h3>H.00 Changes in versions 3.0 and 3.1</h3>
 <p>No claim changed in either. Both concern the form of the record, and are listed because the form is what failed before.</p>
 <table><thead><tr><th>Ver</th><th>Change</th><th>Cut</th></tr></thead><tbody>

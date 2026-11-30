@@ -6,7 +6,8 @@ This is a research compendium, not a document. The manuscript is assembled from 
 
 ```sh
 python build.py            # validate, then build everything into build/
-python build.py --check    # validate only
+python build.py --check    # validate everything, including that the build is current
+python life.py stat        # what is here and what state it is in
 ```
 
 Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make here and none is needed.
@@ -21,6 +22,35 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 | [`TODO.md`](TODO.md) | outstanding work, marked for whether it needs work, a decision, or an answer from outside |
 
 Start with the abstract. It states the claim, then the six results that run against it.
+
+## Asking the repository about itself
+
+173 records across six kinds, and `git diff` shows text where the question is usually about meaning. `python life.py` answers that:
+
+| | |
+| --- | --- |
+| `life stat` | records by kind, grade distribution, question statuses, bibliography coverage |
+| `life show 3.3` | one record with its references resolved in both directions |
+| `life thread T-11` | a thread's claims, questions and the conjectures resting on it |
+| `life orphans` | claims no conjecture rests on, threads with no question, questions that unblock nothing |
+| `life blocked` | the questions in work order, after everything that blocks them |
+| `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |
+| `life grep <pattern>` | search the records rather than the assembled text |
+| `life diff v3.2` | **what changed in meaning** since a tag: records added, fields changed, counts moved |
+
+`life diff` exists because the revision history was being written from memory. Its output is the row.
+
+Two of this repository's more uncomfortable facts came from `life orphans`: 28 of 81 claims underpin no conjecture, and 16 of 20 questions unblock nothing.
+
+## Guarding the build
+
+`build/` is tracked, so a stale build can be committed silently — which happened twice. `tools/hooks/pre_commit_check.py` refuses a commit when the checks fail, and also when the checks pass but a regenerated file is not staged, since the checker repairs a stale build as it compares it. It runs automatically under Claude Code via `.claude/settings.json`. For work outside it, install the git hook once:
+
+```sh
+cp tools/hooks/pre-commit .git/hooks/pre-commit
+```
+
+Both paths and all eight of their outcomes are tested: `python tools/hooks/test_gate_end_to_end.py` and `test_pre_commit_check.py`.
 
 ## Structure
 
