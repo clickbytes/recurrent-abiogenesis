@@ -76,10 +76,27 @@ python life.py work --fm
 | --- | --- |
 | All eighteen threshold times (three G8N14G8, three G10A20, three N30, at both thresholds) | **identical** in both executions, including the three right-censored values at 0.12 and the one at 0.20 |
 
-**Two differences, recorded as findings and not reconciled here.**
+**Two differences, recorded at integration (v5.1) and settled by reading the workbook in v5.4.4, 30 November 2026.**
 
-1. **"Final OD600" names two different readings.** The Polish execution gives 0.1759, 0.1628 and 0.2404 for the three G8N14G8 traces, read at the end of the labelled 20-minute window. The English one gives 0.1588, 0.1542 and 0.2357 "at a nominal 30 min", obtained by extending the half-minute cadence over twenty further readings that carry no time labels. Each is labelled where it stands; set side by side they look like a disagreement and are not one, but only one document says which reading it means.
-2. **The two disagree about what the workbook holds beyond 20 minutes.** The Polish execution states that panel 6A ends at 20 minutes and that recovering the instrument export to 30 minutes would settle how the summary panel codes its times. The English execution reports that the same traces have twenty further unlabelled readings in the workbook and uses them. Both cannot be a complete description of one file. Which is right is checkable against the workbook, whose hash both executions verify, and has not been checked in this pass.
+The file is `analysis/fm006/41467_2026_71024_MOESM7_ESM.xlsx`, the same blob as `analysis/fm006/sources/machatzke-source.xlsx` (SHA-256 `687ee61ff9eac7f01d006924074d2ebd89df19fe5c320b7b03950f9825939f07`), sheet `Figure 6 ` with a trailing space. Read directly, cell by cell:
+
+| What the sheet holds | Cells |
+| --- | --- |
+| A time axis, 0 to 20 min in half-minute steps: 41 labelled readings | `B2:B42`; `B43` and below are empty |
+| Every one of the nine traces has a value in all 41 labelled rows | `C2:E42`, `H2:J42`, `M2:O42` |
+| Further readings with no time label: 20 in each of `C`, `D`, `E`, `H`, `I`, `J`, `N`; 8 in `M` (N30_1); 22 in `O` (N30_3) | rows 43 to 62, 50 and 64 |
+| G8N14G8 at the last labelled row (20 min) | `C42:E42` = 0.1759, 0.1628, 0.2404 |
+| G8N14G8 at the last unlabelled row | `C62:E62` = 0.1588, 0.1542, 0.2357 |
+| Panel 6B: G8N14G8 is 30 in each replicate and its error cell is empty; N30 and G10A20 carry replicate values and an error | `Q1:T6` |
+
+What follows from it:
+
+1. ~~The Polish execution states that panel 6A ends at 20 minutes.~~ **It does not.** The English execution is right that further readings exist. This corrects a claim of this track.
+2. **"A nominal 30 min" is an assumption, not a reading.** The sheet carries no time for any row after 42. The unequal numbers of further rows across traces, 8, 20 and 22, show they do not follow one common half-minute clock. For the three G8N14G8 traces, twenty further readings at the methods' cadence would end at 30 min, which matches panel 6B, but the file does not say so. **Still open:** which times the unlabelled rows correspond to.
+3. **"Final OD600" was not a disagreement about data.** Both sets of numbers are in the sheet, in different rows: row 42 is the last labelled reading, row 62 the last reading of all. Each execution reported a different row under the same name. The defect is the name.
+4. **Panel 6B reads as a code for right-censoring, not as a measurement.** Three values of 30 with an empty error, beside groups that carry replicate values and an error, are what a recorded end of observation looks like. This is a reading of the workbook. The file does not say what the instrument exported, so it is not a finding about the instrument.
+
+The condition of D-0024 that the two executions be compared where they overlap is closed by this. Point 2 stays open, in `TODO.md` and in [FM-Q20](questions/FM-Q20.md).
 
 ## Iteration log
 

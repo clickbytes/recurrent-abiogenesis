@@ -58,7 +58,7 @@ D-0024 reports the integration as complete only when all five of its end-state c
 | 1 | The merged directories come under the validator | **closed in 5.1.1** | The `research` check in `tools/check.py`, with two negative cases in `tools/test_check.py` |
 | 2 | Every object named in the atlas, the register and the track has one entry in one index, with one canonical name | open | An `entities/` index and its decision. **[blocked]** on the atlas PDF, which only the author has, being placed under `sources/` |
 | 3 | No term has two definitions and no identifier means two things | open | A decision on how definitions are held, and a validator check that an identifier is used for one thing. **[decide]** — a draft is put to the author before anything is written |
-| 4 | The two executions of FM-006 are compared number by number where they overlap | compared in 5.1; two differences unresolved | Reading the workbook itself and recording which execution each difference favours, in the track's README |
+| 4 | The two executions of FM-006 are compared number by number where they overlap | **closed in 5.4.4** | The workbook read cell by cell; both differences settled in the track's README. **Left open:** which times the unlabelled rows after row 42 correspond to (FM-Q20) |
 | 5 | The repository is in one language | in fact since 5.4.2; recorded nowhere as a rule | A decision stating the language and its deliberate exceptions. **[decide]** — a draft is put to the author |
 
 **Identifiers already spent.** D-0025 names the withdrawn decision on translation into Polish, recorded in Supplement H; the file is not in the tree. The next free decision number is **D-0026**, and reusing D-0025 would make one identifier mean two things, which condition 3 forbids.

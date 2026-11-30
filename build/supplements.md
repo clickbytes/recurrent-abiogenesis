@@ -435,6 +435,15 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.4.4
+
+| Change | Cut |
+| --- | --- |
+| **The Polish execution of FM-006 said panel 6A ends at 20 minutes, and it does not.** Read cell by cell, sheet `Figure 6 ` of the Machatzke workbook has 41 time-labelled readings to 20 min and then further readings with no time label: 20 in most columns, 8 in N30_1, 22 in N30_3. The sentence is struck through and dated in `FM-006-PL.md` and its English version. A correction of this project's own claim | against |
+| **The English execution's "nominal 30 min" is an assumption.** The sheet holds no time after row 42, and the unequal row counts show the further readings do not follow one common clock. Struck through and dated in `FM-006.md`. Which times those rows correspond to stays open (FM-Q20) | against |
+| The two "final OD600" values were never a disagreement about data: both are in the sheet, row 42 and row 62, reported under one name. Panel 6B, three values of 30 with an empty error beside groups with replicate values and an error, reads as a code for right-censoring; recorded as a reading of the workbook, not as a finding about the instrument | neutral |
+| Condition 4 of D-0024 is closed. Two of five now hold | neutral |
+
 #### Version 5.4.3
 
 | Change | Cut |
