@@ -108,3 +108,15 @@ Do not treat the variant catalogue as closure of the previous questions. FM-Q20 
 ## FM-006 planning note
 
 See [FM-006-PLAN.md](FM-006-PLAN.md) for the next source-led work order. FM-005 remains the last completed analytical iteration. No new question status or evidence grade is changed by recording this plan.
+
+## FM-006 results — 2026-11-30
+
+| Question | What the archival work resolved | Still open |
+| --- | --- | --- |
+| FM-Q20 | Recovered the Machatzke source workbook, SI, versioned code and run metadata. Recalculated two OD600 thresholds on the preparation traces and identified censoring and an inconsistent replicate summary. | Direct replacement of the functional carrier and whether two causally linked functions persist after its replacement. |
+| FM-Q09 | Read Wu's supplementary tables S1/S2 and screened the eight titles in the Europe PMC citation snapshot. Bound material and water chemistry are documented. | Raw DLS and calibration, seed retention, causal functional readout and broader follow-up evidence. |
+| FM-Q12/Q16 | Verified olivine DHA measurements and the recipient's standard dose, volume and temperature directly in the two supplements. Recalculated the source volume required under full recovery. | Measured DHA enrichment/recovery, low-dose recipient response, compatible histories and separation of retained catalyst from functional renewal. |
+| FM-Q18/Q19/Q21 | Compared source readouts with the existing renewal and partition criteria. The OD time series does not assign descendants. | Empirical renewal, repeated functional propagation and calibrated event exposure. Earlier conditional model results stand. |
+| FM-Q22 | Applied the catalogue and six endpoints to C09, K02, K06 and the K01 control. | Mechanisms and unmeasured endpoints listed per case. Other candidates have not been classified in this iteration. |
+
+FM-Q07/Q08/Q13 remain open. No examined case establishes independent origin or transmissible functional alternatives. [FM-006 report](FM-006.md) · [Reading ledger](SOURCES-FM006.md)

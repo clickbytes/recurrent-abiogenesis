@@ -1,0 +1,85 @@
+[
+  {
+    "source_name": "source.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13031873.1/41467_2026_71024_MOESM7_ESM.xlsx",
+    "bytes": 2546125,
+    "sha256": "687ee61ff9eac7f01d006924074d2ebd89df19fe5c320b7b03950f9825939f07",
+    "local": "sources/machatzke-source.xlsx"
+  },
+  {
+    "source_name": "ena.tsv",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1424544&result=read_run&fields=run_accession,experiment_accession,sample_accession,sample_alias,experiment_title,library_name,library_layout,read_count,base_count,fastq_bytes,fastq_md5,fastq_ftp&format=tsv",
+    "bytes": 1261,
+    "sha256": "6cd1c5ba40b71b97574d0d0f128af74a877a0111980578147e23693b444121b3",
+    "local": "sources/ena-PRJNA1424544.tsv"
+  },
+  {
+    "source_name": "zenodo.json",
+    "url": "https://zenodo.org/api/records/18597397",
+    "bytes": 4362,
+    "sha256": "dba011be61be9bb763cb01bf95d58bd42850643191a071c982245d1adc5e7cf7"
+  },
+  {
+    "source_name": "machatzke-code.zip",
+    "url": "https://zenodo.org/api/records/18597397/files/hmutschler/Droplet-Sequencing-Analysis-v1.0.0.zip/content",
+    "bytes": 354379,
+    "sha256": "1b4396670c69d453b56b5615ffd8b2f7547c1df033b8f952f9feafe7e834e687",
+    "local": "sources/machatzke-code-v1.0.0.zip"
+  },
+  {
+    "source_name": "vinogradoff.pdf",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0012821X23005691-mmc1.pdf",
+    "bytes": 558128,
+    "sha256": "b1c03ab32f7e4432289f7376ed3cccd4aaf1791964cd4377687c57ba1793fc45"
+  },
+  {
+    "source_name": "dejong.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12124346.1/ANIE-64-e202504659-s001.pdf",
+    "bytes": 6311840,
+    "sha256": "11f68e3af25e00c29b3cdd4b3a422a47a8e8602309927dcba85d49664e494dfa"
+  },
+  {
+    "source_name": "wu.doc",
+    "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fsrep28817/MediaObjects/41598_2016_BFsrep28817_MOESM60_ESM.doc",
+    "bytes": 329216,
+    "sha256": "f6d7a093e9f446e411b3c284c841dd71b10956c0832a00382b724290397ab78e"
+  },
+  {
+    "source_name": "baltar.pdf",
+    "url": "https://fhl.uw.edu/wp-content/uploads/sites/17/2016/06/Baltar-et-al-PP16-MarChem-003.pdf",
+    "bytes": 1352326,
+    "sha256": "8f5e4b2a125b808d069b3bccfcf3fcd077105b6f08d0b9c508978becc62fa611"
+  },
+  {
+    "source_name": "matreux-si.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10990939.1/41586_2024_7193_MOESM1_ESM.pdf",
+    "bytes": 16237028,
+    "sha256": "91c0b43e9cd2c0c2358b0bbad438d85cd9ef77d8303da2c6b6bf9d7b5f991f60"
+  },
+  {
+    "source_name": "matreux-fig2.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10990939.1/41586_2024_7193_MOESM4_ESM.xlsx",
+    "bytes": 12404,
+    "sha256": "6758cb2aa5230c5cb11e05bc478b0f123fe76a4ae5d8c4b4e4e9cc935fadc8e5"
+  },
+  {
+    "source_name": "matreux-fig4.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10990939.1/41586_2024_7193_MOESM6_ESM.xlsx",
+    "bytes": 199722,
+    "sha256": "d64be45f7283d58c5d94e9c6fadb3aee3892f6f53d3c99de4a83d06ff086a16a",
+    "local": "sources/matreux-fig4.xlsx"
+  },
+  {
+    "source_name": "wu-citations.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/27350595/citations?page=1&pageSize=100&format=json",
+    "bytes": 2982,
+    "sha256": "f0f07eedcf130c4a83381d353bf7e612c08161183f04904e76cd99c34796ae9d",
+    "local": "sources/wu-citations.json"
+  },
+  {
+    "source_name": "machatzke-si.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13031873.1/41467_2026_71024_MOESM1_ESM.pdf",
+    "bytes": 17219349,
+    "sha256": "2b1511d55654c981fab9439837f82a1b49aa92a3d5c6faebbf736d0b5796feb6"
+  }
+]

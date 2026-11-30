@@ -1,0 +1,383 @@
+{
+  "figure6": {
+    "explicit_time_axis": {
+      "G8N14G8": [
+        {
+          "0.12": {
+            "right_censored_at_min": 20.0
+          },
+          "0.2": {
+            "interval_min": [
+              16.0,
+              16.5
+            ]
+          }
+        },
+        {
+          "0.12": {
+            "right_censored_at_min": 20.0
+          },
+          "0.2": {
+            "interval_min": [
+              13.5,
+              14.0
+            ]
+          }
+        },
+        {
+          "0.12": {
+            "right_censored_at_min": 20.0
+          },
+          "0.2": {
+            "right_censored_at_min": 20.0
+          }
+        }
+      ],
+      "G10A20": [
+        {
+          "0.12": {
+            "interval_min": [
+              11.5,
+              12.0
+            ]
+          },
+          "0.2": {
+            "interval_min": [
+              10.0,
+              10.5
+            ]
+          }
+        },
+        {
+          "0.12": {
+            "interval_min": [
+              13.0,
+              13.5
+            ]
+          },
+          "0.2": {
+            "interval_min": [
+              11.0,
+              11.5
+            ]
+          }
+        },
+        {
+          "0.12": {
+            "interval_min": [
+              10.5,
+              11.0
+            ]
+          },
+          "0.2": {
+            "interval_min": [
+              8.5,
+              9.0
+            ]
+          }
+        }
+      ],
+      "N30": [
+        {
+          "0.12": {
+            "interval_min": [
+              12.5,
+              13.0
+            ]
+          },
+          "0.2": {
+            "interval_min": [
+              11.5,
+              12.0
+            ]
+          }
+        },
+        {
+          "0.12": {
+            "interval_min": [
+              11.5,
+              12.0
+            ]
+          },
+          "0.2": {
+            "interval_min": [
+              10.0,
+              10.5
+            ]
+          }
+        },
+        {
+          "0.12": {
+            "interval_min": [
+              12.0,
+              12.5
+            ]
+          },
+          "0.2": {
+            "interval_min": [
+              10.5,
+              11.0
+            ]
+          }
+        }
+      ]
+    },
+    "cadence_sensitivity": {
+      "G8N14G8_1": {
+        "final_OD600": 0.1588,
+        "0.12": {
+          "right_censored_at_min": 30.0
+        },
+        "0.2": {
+          "interval_min": [
+            16.0,
+            16.5
+          ]
+        }
+      },
+      "G8N14G8_2": {
+        "final_OD600": 0.1542,
+        "0.12": {
+          "right_censored_at_min": 30.0
+        },
+        "0.2": {
+          "interval_min": [
+            13.5,
+            14.0
+          ]
+        }
+      },
+      "G8N14G8_3": {
+        "final_OD600": 0.2357,
+        "0.12": {
+          "right_censored_at_min": 30.0
+        },
+        "0.2": {
+          "right_censored_at_min": 30.0
+        }
+      }
+    }
+  },
+  "figure5": {
+    "edge": {
+      "first_below": {
+        "0.12": {
+          "first_below_min": [
+            9.5,
+            10.0,
+            9.5
+          ],
+          "mean_min": 9.666666666666666,
+          "sample_SD_min": 0.28867513459481287
+        },
+        "0.2": {
+          "first_below_min": [
+            9.0,
+            9.5,
+            9.0
+          ],
+          "mean_min": 9.166666666666666,
+          "sample_SD_min": 0.28867513459481287
+        }
+      },
+      "listed_replicates_min": [
+        9.5,
+        9.5,
+        10.0
+      ],
+      "listed_mean_min": 9.666666666666666,
+      "cached_mean_min": 9.666666666666666
+    },
+    "centre": {
+      "first_below": {
+        "0.12": {
+          "first_below_min": [
+            12.5,
+            11.5,
+            12.5
+          ],
+          "mean_min": 12.166666666666666,
+          "sample_SD_min": 0.5773502691896257
+        },
+        "0.2": {
+          "first_below_min": [
+            11.5,
+            10.0,
+            11.5
+          ],
+          "mean_min": 11.0,
+          "sample_SD_min": 0.8660254037844386
+        }
+      },
+      "listed_replicates_min": [
+        12.0,
+        11.0,
+        12.5
+      ],
+      "listed_mean_min": 11.833333333333334,
+      "cached_mean_min": 12.166666666666666
+    }
+  },
+  "K02": {
+    "station_visits": [
+      {
+        "panel": "A",
+        "station": 1,
+        "in_situ_pct": 15.05703422053232,
+        "reduced_pH_pct": 31.25475285171103,
+        "increase_pp": 16.19771863117871
+      },
+      {
+        "panel": "A",
+        "station": 2,
+        "in_situ_pct": 24.182509505703422,
+        "reduced_pH_pct": 31.93916349809886,
+        "increase_pp": 7.756653992395439
+      },
+      {
+        "panel": "A",
+        "station": 4,
+        "in_situ_pct": 12.091254752851711,
+        "reduced_pH_pct": 29.88593155893536,
+        "increase_pp": 17.79467680608365
+      },
+      {
+        "panel": "A",
+        "station": 5,
+        "in_situ_pct": 9.35361216730038,
+        "reduced_pH_pct": 24.182509505703422,
+        "increase_pp": 14.828897338403042
+      },
+      {
+        "panel": "A",
+        "station": 6,
+        "in_situ_pct": 10.26615969581749,
+        "reduced_pH_pct": 33.30798479087453,
+        "increase_pp": 23.041825095057035
+      },
+      {
+        "panel": "A",
+        "station": 8,
+        "in_situ_pct": 28.28897338403042,
+        "reduced_pH_pct": 44.942965779467684,
+        "increase_pp": 16.653992395437264
+      },
+      {
+        "panel": "C",
+        "station": 1,
+        "in_situ_pct": 10.522388059701493,
+        "reduced_pH_pct": 19.029850746268657,
+        "increase_pp": 8.507462686567164
+      },
+      {
+        "panel": "C",
+        "station": 2,
+        "in_situ_pct": 13.656716417910449,
+        "reduced_pH_pct": 22.388059701492537,
+        "increase_pp": 8.731343283582088
+      },
+      {
+        "panel": "C",
+        "station": 3,
+        "in_situ_pct": 9.850746268656717,
+        "reduced_pH_pct": 22.388059701492537,
+        "increase_pp": 12.53731343283582
+      },
+      {
+        "panel": "C",
+        "station": 4,
+        "in_situ_pct": 14.328358208955224,
+        "reduced_pH_pct": 26.417910447761194,
+        "increase_pp": 12.08955223880597
+      },
+      {
+        "panel": "C",
+        "station": 5,
+        "in_situ_pct": 13.880597014925373,
+        "reduced_pH_pct": 23.059701492537314,
+        "increase_pp": 9.179104477611942
+      },
+      {
+        "panel": "C",
+        "station": 6,
+        "in_situ_pct": 14.55223880597015,
+        "reduced_pH_pct": 24.402985074626866,
+        "increase_pp": 9.850746268656716
+      },
+      {
+        "panel": "C",
+        "station": 7,
+        "in_situ_pct": 13.656716417910449,
+        "reduced_pH_pct": 23.059701492537314,
+        "increase_pp": 9.402985074626866
+      },
+      {
+        "panel": "C",
+        "station": 8,
+        "in_situ_pct": 12.761194029850747,
+        "reduced_pH_pct": 24.850746268656717,
+        "increase_pp": 12.08955223880597
+      }
+    ],
+    "surface_panels": {
+      "A": {
+        "station_visits": 6,
+        "mean_increase_pp": 16.045627376425855,
+        "between_station_SD_pp": 4.95149892291793,
+        "range_pp": [
+          7.756653992395439,
+          23.041825095057035
+        ]
+      },
+      "C": {
+        "station_visits": 8,
+        "mean_increase_pp": 10.298507462686567,
+        "between_station_SD_pp": 1.6624978360384253,
+        "range_pp": [
+          8.507462686567164,
+          12.53731343283582
+        ]
+      }
+    }
+  },
+  "K06": [
+    {
+      "column": "FO2",
+      "day": 2,
+      "DHA_uM": 90.0,
+      "analytical_SD_uM": 77.0,
+      "standard_to_source_ratio": 388.8888888888889,
+      "source_mL_for_21_umol_at_full_recovery": 233.33333333333334
+    },
+    {
+      "column": "FO7",
+      "day": 7,
+      "DHA_uM": 12.8,
+      "analytical_SD_uM": 7.3,
+      "standard_to_source_ratio": 2734.375,
+      "source_mL_for_21_umol_at_full_recovery": 1640.625
+    },
+    {
+      "column": "FO45",
+      "day": 45,
+      "DHA_uM": 25.6,
+      "analytical_SD_uM": 5.7,
+      "standard_to_source_ratio": 1367.1875,
+      "source_mL_for_21_umol_at_full_recovery": 820.3125
+    }
+  ],
+  "Matreux_Fig4b": {
+    "I_over_N": {
+      "max_ratio": 4.210127548239398,
+      "sheet_row": 25,
+      "I_relative": 5.40673,
+      "N_relative": 1.28422
+    },
+    "N_over_I": {
+      "max_ratio": 23.93213768577807,
+      "sheet_row": 14,
+      "I_relative": 0.0305943,
+      "N_relative": 0.732187
+    }
+  }
+}
