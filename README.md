@@ -88,7 +88,7 @@ The split is by **how durable a thing is**, because that is what went wrong befo
 | `questions/` | open questions with dependencies | steps get checked; `OPEN_QUESTIONS.md` and Section 22 are both rendered from them |
 | `conjectures/` | the what-ifs, each naming the clues it rests on | standing changes; the clue references are checked |
 | `register/` | entities whose descent is undemonstrated, each naming its source where one is known | signatures and level change as searches are run |
-| `entities/` | the index of objects: one entry per object named in the register, the atlas or the functional-memory track | names and aliases only; it makes no claim (D-0028) |
+| `entities/` | the index of objects: one entry per object named in the register, the atlas or the functional-memory track | names, aliases and a step on the axis where a source states one; no claim about origin (D-0028, D-0030) |
 | `decisions/` | the decisions that reformulated the hypothesis | **dated, numbered, never deleted**; a new one supersedes an old one |
 | `manuscript/companion/` | the companion document, same records, its own claim | assembled to `build/companion.md`; shares every check |
 | `manuscript/` | the narrative, one file per section | four tables are **markers**, rendered from the records at build time; `EXPECT.json` holds what the prose asserts about them |

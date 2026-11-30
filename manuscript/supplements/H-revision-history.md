@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.7
+
+| Change | Cut |
+| --- | --- |
+| **The axis of the hypothesis is set at four steps: formation, maintenance, heredity, lineage** (D-0030), the sequence the atlas states and the integration plan recommended. Taken under the author's general approval, not chosen by him from the plan's options, and recorded as such | neutral |
+| **Twenty-three of the 52 indexed objects are placed on a step, each on a quoted statement of its source, and four are marked not applicable**; the result cuts against the hypothesis. Twelve are at lineage, every one a known organism, a known replicator or a fossil of one; eight are at formation; two at maintenance; one at heredity, a heritable state of an existing cell. The only candidates beyond formation are that state and two fossils of extinct organisms, and nothing is documented crossing from one step to the next | against |
+| Twenty-five objects stay unassessed: eighteen known only from the register, whose levels are deliberately not mapped onto the axis, and seven whose source calls the matter disputed. Each entry says why | neutral |
+| The validator accepts only the six stage values and refuses a stage that has no basis written in the entry. The brief gains a generated table of objects by step. The manuscript's narrative is not rewritten around the axis: that restates the paper's claim, which is Q-029 and the author's | neutral |
+
 #### Version 5.6.4
 
 | Change | Cut |

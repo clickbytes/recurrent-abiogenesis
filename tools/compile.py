@@ -330,8 +330,27 @@ def main(argv):
                 state = "integrated in " + where.replace("**", "")
             L.append("- `%s` (%d KB) — %s" % (name, size, state))
 
+    # ── the index of objects on the axis ─────────────────────────────
+    ents = [a for a in index.values() if a["kind"] == "entity"]
+    if ents:
+        L += head("9. The objects, by how far along the axis each is documented (D-0030)")
+        L.append("Formation, maintenance, heredity, lineage: the furthest step the "
+                 "collection naming an object says it has reached. **A step is not a "
+                 "claim about origin**; nearly everything at `lineage` is a known "
+                 "organism kept as a control.")
+        L += ["", "| Step | Objects | Of which candidates | Which |", "| --- | --- | --- | --- |"]
+        for step in ("formation", "maintenance", "heredity", "lineage",
+                     "unassessed", "not-applicable"):
+            here = sorted((a for a in ents if a["fields"].get("stage") == step),
+                          key=lambda a: a["id"])
+            cands = [a for a in here if a["fields"].get("role") == "candidate"]
+            names = "; ".join(a["fields"]["name"].strip('"') for a in here[:6])
+            if len(here) > 6:
+                names += "; and %d more" % (len(here) - 6)
+            L.append("| %s | %d | %d | %s |" % (step, len(here), len(cands), names))
+
     # ── how to answer ────────────────────────────────────────────────
-    L += head("9. If you are being asked to audit this")
+    L += head("10. If you are being asked to audit this")
     L += [
         "The conventions below are not politeness; results that ignore them "
         "cannot be entered in the records and are wasted.",

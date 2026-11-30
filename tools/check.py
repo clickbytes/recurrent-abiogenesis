@@ -22,7 +22,8 @@ Checks:
   identifiers  no identifier carried by two records; files named after their
                identifier; no retired identifier in use (D-0027)
   entities     the index of objects: one entry per object, unique namespaced
-               aliases, every register record and atlas case indexed (D-0028)
+               aliases, every register record and atlas case indexed (D-0028);
+               a stage from the axis, with its basis in the entry (D-0030)
   research     local links and main-record references in the merged method
                directories resolve
   paths        cited repository paths exist; retired file names do not appear
@@ -420,10 +421,11 @@ def main():
     # name, and nothing from the register or the atlas left out.
     NAMESPACES = ("register", "atlas", "fm")
     ROLES = ("candidate", "control", "context", "model")
+    STAGES = ("formation", "maintenance", "heredity", "lineage", "unassessed", "not-applicable")
     # The atlas's own contents page: cases 01 to 19 and controls K1 to K3.
     ATLAS_IDS = ["%02d" % n for n in range(1, 20)] + ["K1", "K2", "K3"]
     seen_alias = {}
-    for path, fm, _ in entities:
+    for path, fm, _body in entities:
         if not fm:
             continue
         if not re.fullmatch(r"ENT-\d{3}", fm.get("id", "")) or Path(path).stem != fm.get("id"):
@@ -431,10 +433,14 @@ def main():
         if fm.get("role") not in ROLES:
             fail("entities", "%s has role %r, which is not one of %s"
                  % (path, fm.get("role"), ", ".join(ROLES)))
-        # The axis of the hypothesis is the author's decision and is not made.
-        if fm.get("stage") != "unassessed":
-            fail("entities", "%s has stage %r; no stage but unassessed is allowed until the "
-                             "axis of the hypothesis is decided (D-0028)" % (path, fm.get("stage")))
+        # The axis and its vocabulary are D-0030. A stage other than unassessed
+        # must come with its basis written in the entry.
+        if fm.get("stage") not in STAGES:
+            fail("entities", "%s has stage %r, which is not one of %s (D-0030)"
+                 % (path, fm.get("stage"), ", ".join(STAGES)))
+        elif "**Stage: %s**" % fm.get("stage") not in _body:
+            fail("entities", "%s states stage %s in its fields and gives no matching basis "
+                             "in its text (D-0030, point 3)" % (path, fm.get("stage")))
         aliases = atoms.aslist(fm, "aliases")
         if not aliases:
             fail("entities", "%s has no aliases; an entry must say where its object is named" % path)
@@ -460,8 +466,10 @@ def main():
             fail("entities", "atlas case %s has no entry in entities/" % aid)
     if entities and not failed("entities"):
         ok("entities", "%d objects, %d aliases, each claimed once; all %d register records "
-                       "and all %d atlas cases indexed; every stage unassessed"
-           % (len(entities), len(seen_alias), len(register_ids), len(ATLAS_IDS)))
+                       "and all %d atlas cases indexed; %d placed on the axis with a stated basis"
+           % (len(entities), len(seen_alias), len(register_ids), len(ATLAS_IDS),
+              sum(1 for _, fm, _ in entities
+                  if fm and fm.get("stage") not in ("unassessed", "not-applicable"))))
     elif not entities:
         fail("entities", "entities/ is empty; D-0028 requires the index")
 

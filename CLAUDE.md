@@ -76,7 +76,7 @@ The repository was restructured in `v3.0` into a research compendium. The split 
 - A reformulation of the hypothesis, a criterion or a falsifier is a **decision**: `decisions/`, dated, numbered, never deleted, superseding by reference.
 - A line of argument is a **thread**: `threads/`, with its own status, able to die without taking the hypothesis with it.
 - A conjecture and the clues it rests on: `conjectures/`. An entity whose descent is undemonstrated: `register/`.
-- The index of objects: `entities/`, one entry per object named in the register, the atlas (`sources/atlas/`) or the track, with namespaced aliases (D-0028). It makes no claim, and every `stage` is `unassessed` until the axis of the hypothesis is decided.
+- The index of objects: `entities/`, one entry per object named in the register, the atlas (`sources/atlas/`) or the track, with namespaced aliases (D-0028). It makes no claim about origin. `stage` places an object on the four-step axis of D-0030 (formation, maintenance, heredity, lineage) only on a statement of its source written in the entry; a register-only entry stays `unassessed`.
 - A fork in the thinking is a **question**: `questions/`, with `blocks` and `blocked_by`; `OPEN_QUESTIONS.md` is generated.
 - The narrative is `manuscript/`, one file per section, in the order given by `ORDER.txt`. A second document, `manuscript/companion/`, states the claim the records actually support, from the same records and the same checks (D-0023): **the output is split and the record is not.** A branch is for a method, never for a claim — every finding of the last ten versions came from both claims sharing one register.
 - Code is `analysis/` and `tools/`; output is `build/`. All of it runs on the standard library.

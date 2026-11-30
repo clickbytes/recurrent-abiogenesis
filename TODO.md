@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.6.4**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.7**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -56,12 +56,12 @@ D-0024 reports the integration as complete only when all five of its end-state c
 | # | Condition (D-0024, point 5) | State | What closes it, and where |
 | --- | --- | --- | --- |
 | 1 | The merged directories come under the validator | **closed in 5.1.1** | The `research` check in `tools/check.py`, with two negative cases in `tools/test_check.py` |
-| 2 | Every object named in the atlas, the register and the track has one entry in one index, with one canonical name | **closed in 5.5** | `entities/`, 52 entries, under D-0028; the `entities` check in `tools/check.py` with four negative cases. Every `stage` is `unassessed` until the axis of the hypothesis is decided |
+| 2 | Every object named in the atlas, the register and the track has one entry in one index, with one canonical name | **closed in 5.5** | `entities/`, 52 entries, under D-0028; the `entities` check in `tools/check.py` with four negative cases. The axis was set in 5.7 (D-0030): 23 entries on a step, 4 not applicable, 25 unassessed |
 | 3 | No term has two definitions and no identifier means two things | **closed in 5.6** | D-0027, approved by the author; the `identifiers` check with two negative cases. One definition per term is a convention no tool can check; the first review against it has not been made |
 | 4 | The two executions of FM-006 are compared number by number where they overlap | **closed in 5.4.4** | The workbook read cell by cell; both differences settled in the track's README. **Left open:** which times the unlabelled rows after row 42 correspond to (FM-Q20) |
 | 5 | The repository is in one language | **closed in 5.6** | D-0026, approved by the author: English, with the track's Polish originals and `sources/` as stated exceptions |
 
-**All five conditions hold as of version 5.6, so the integration begun in v5.1 is complete under D-0024.** D-0025 is retired and the validator refuses it (D-0027). The next free decision number is D-0030.
+**All five conditions hold as of version 5.6, so the integration begun in v5.1 is complete under D-0024.** D-0025 is retired and the validator refuses it (D-0027). The next free decision number is D-0031.
 
 ---
 
@@ -237,3 +237,10 @@ Each of the nine now rests on at least one source with a recorded reading level.
 - **9.1**: "collected from a worm at 1,240 m depth".
 
 Two are supported in nearly the clue's own words: 4.3 (Leipe et al. 1999) and 7.1 (Moody et al. 2024). For 4.3 a later review calls the paper's argument contested, which bears on a certainty of A.
+
+## The axis, after version 5.7
+
+D-0030 sets the axis at four steps and places 23 of 52 objects on a step, each on a quoted statement of the atlas or the track; 4 are not applicable. **It was taken under the author's general approval and on the integration plan's recommendation, not chosen by the author from the plan's three options**; it stands until he says otherwise.
+
+- **[decide] Whether the manuscript's narrative is rewritten around the axis.** Not done. It would restate the paper's claim, and which claim the paper makes is Q-029. Options: leave the fourteen lines as the spine and cite the axis only in the brief (no cost, and the axis stays outside the argument); or rewrite the abstract and "the case in fourteen lines" by step (the paper then leads with the finding that no candidate is documented beyond formation, which is a weaker paper and a more accurate one).
+- **[work] The 25 unassessed entries.** Eighteen are known only from the register, and mapping evidentiary levels onto the axis needs its own decision. Seven are unassessed because their source says the matter is disputed or unresolved; each entry says which.
