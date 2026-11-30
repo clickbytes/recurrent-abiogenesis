@@ -18,10 +18,13 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 | --- | --- |
 | [`build/paper.html`](build/paper.html) | the whole thing, assembled, one page |
 | [`build/paper.md`](build/paper.md) | the manuscript |
+| [`build/companion.md`](build/companion.md) | **the third-meaning claim, assembled from the same records** — what the material here does support, which is not what the title claims (D-0023) |
 | [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) | where the thinking forks, and what closing each fork unblocks |
 | [`TODO.md`](TODO.md) | outstanding work, marked for whether it needs work, a decision, or an answer from outside |
 
 Start with the abstract. It states the claim, then the results that run against it, which now outnumber what supports it: **no origin has been observed, no rate measured and no bound set**, and the abstract says so.
+
+Then read [`build/companion.md`](build/companion.md), which is four pages. The register was joined to the paper's own taxonomy of novelty in v4.3, and **no record reaches the meaning of *new* that the title claims** while six reach weaker ones. The companion states the claim those six do support, from the same records, so the two can be judged separately. Which of them is the paper is an open decision, with its costs in `questions/Q-029.md`.
 
 ## Research branches
 
@@ -78,6 +81,7 @@ The split is by **how durable a thing is**, because that is what went wrong befo
 | `conjectures/` | the what-ifs, each naming the clues it rests on | standing changes; the clue references are checked |
 | `register/` | entities whose descent is undemonstrated, each naming its source where one is known | signatures and level change as searches are run |
 | `decisions/` | the decisions that reformulated the hypothesis | **dated, numbered, never deleted**; a new one supersedes an old one |
+| `manuscript/companion/` | the companion document, same records, its own claim | assembled to `build/companion.md`; shares every check |
 | `manuscript/` | the narrative, one file per section | four tables are **markers**, rendered from the records at build time; `EXPECT.json` holds what the prose asserts about them |
 | `analysis/` | code and inputs for every computed number | runs on the standard library; says which input it lacks |
 | `figures/` | generated SVG | computed from `claims/`, so a regrading moves the chart |

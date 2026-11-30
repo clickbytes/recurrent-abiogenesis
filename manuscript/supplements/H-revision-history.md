@@ -8,6 +8,19 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 4.4
+
+The output is split and the record is not. After D-0021 and D-0022 there were two claims in this repository with one title between them, and the one the title makes has no record supporting it. A branch per hypothesis was considered and rejected; a second document was built instead.
+
+| Change | Cut |
+| --- | --- |
+| **`build/companion.md`: the third-meaning claim, stated on its own from the same records.** Four pages. What it claims, what supports it, what it does not reach, what would measure it, and what adopting it would cost — including that it risks being **true and empty**, since if the commonest way into replication competence is for a helper to arrive then the claim describes ordinary molecular biology in unfamiliar words. Stated in the document rather than left to a critic | neutral |
+| **A branch per hypothesis was rejected, and the reason is on the record** (D-0023). Every substantive finding of the last ten versions came from both claims being forced through one register and one criterion. Two records with two standards of evidence is the failure the first paragraph of `CLAUDE.md` describes, with a faster engine. Git branches remain right for a **method**, as the functional-memory track is — that track's model refuted Q-024 | neutral |
+| A fifth marker, `<!-- novelty -->`, renders the register by which meaning of *new* each record reaches, and the assembler verifies its total against the number of records. **The companion's central table cannot drift from the main paper's material**, because both are the same material. Its failure path was broken on purpose and watched | neutral |
+| The companion's prose is covered by the twelve checks like any section, and `build/companion.md` by the staleness check, so it cannot be committed stale. Eighteen negative cases now cover twelve checks | neutral |
+| The decision between the two claims is **deferred rather than hidden**, and reduced to something answerable: read both, pick one, or keep both and say which is which. Keeping both is the present state. Q-029 and companion Section 5 hold the costs | neutral |
+| The negative control set moves up `TODO.md` and changes purpose: with part 4 of the test now existing, a set of entries into competence that are known to be *conferred* **tests** that part rather than illustrating a gap. The composite literature the author raised is that control set, and Margulis, Dyson and Cairns-Smith are still absent from the bibliography | neutral |
+
 #### Version 4.3
 
 The author said they had no idea how to answer the question version 4.2 had put to them. They were right not to: it should never have been put. **The criterion Q-029 asked for was already written in Section 1.4 and had been wired to nothing**, for longer than any other defect this project has found in itself.

@@ -9,12 +9,15 @@ does not need them. Sections are read in the order given by
     <!-- questions -->             the open questions, from questions/
     <!-- conjectures -->           the what-if register, from conjectures/
     <!-- register -->              the register of entities, from register/
+    <!-- novelty -->               the register by which meaning of new it
+                                   reaches, from the novelty field
 
 Output:
 
     build/paper.md          the assembled manuscript
     build/supplements.md    the assembled supplements
-    build/paper.html        both, in one self-contained page
+    build/companion.md      the third-meaning claim, from the same records
+    build/paper.html        the paper and supplements, in one page
 
 Tables are generated, not stored: editing an atom changes the manuscript
 on the next build, and tools/check.py fails when the two disagree.
@@ -95,6 +98,31 @@ def render_register():
     return "\n".join(out)
 
 
+def render_novelty():
+    """The register by which of Section 1.4's four meanings of *new* it reaches.
+
+    This is a summary, one row per meaning rather than per record, so it does
+    not collide with the row count that verifies the register table. The
+    counts are computed, so the sentence that quotes them cannot drift from
+    the records. `strong` is listed even at zero, because zero is the point.
+    """
+    rows = [fm for _, fm, _ in atoms.load("register") if fm]
+    labels = [
+        ("science", "New to science", "previously undescribed; says nothing about origin"),
+        ("state", "A new heritable state", "Section 1.4: not the beginning of a living system"),
+        ("unit", "A new unit of propagation", "pre-existing material transmitting its variants a different way, or partners forming one reproducing organisation"),
+        ("strong", "Abiogenesis in the strong sense", "a hereditary system from non-living chemistry, inheriting from no existing lineage"),
+        ("undetermined", "Undetermined", "what this register exists to hold"),
+    ]
+    out = ["| Meaning of *new* | Records | What it asserts |",
+           "| --- | --- | --- |"]
+    for key, name, gloss in labels:
+        n = sum(1 for fm in rows if str(fm.get("novelty")) == key)
+        out.append("| %s | **%d** | %s |" % (name, n, gloss))
+    out.append("| | **%d** | |" % len(rows))
+    return "\n".join(out)
+
+
 def render_questions():
     out = []
     for _, fm, body in atoms.load("questions"):
@@ -130,7 +158,8 @@ def read_order(folder):
 
 
 def assemble(folder):
-    parts, counts = [], {"claims": 0, "questions": 0, "conjectures": 0, "register": 0}
+    parts, counts = [], {"claims": 0, "questions": 0, "conjectures": 0,
+                         "register": 0, "novelty": 0}
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
@@ -145,7 +174,8 @@ def assemble(folder):
         text = CLAIMS_MARKER.sub(claims_sub, text)
         for marker, key, fn in (("<!-- questions -->", "questions", render_questions),
                                 ("<!-- conjectures -->", "conjectures", render_conjectures),
-                                ("<!-- register -->", "register", render_register)):
+                                ("<!-- register -->", "register", render_register),
+                                ("<!-- novelty -->", "novelty", render_novelty)):
             if marker in text:
                 counts[key] += text.count(marker)
                 text = text.replace(marker, fn())
@@ -241,21 +271,24 @@ def main():
     os.makedirs(os.path.join(ROOT, "build"), exist_ok=True)
     paper, c1 = assemble("manuscript")
     sups, c2 = assemble(os.path.join("manuscript", "supplements"))
+    comp, c3 = assemble(os.path.join("manuscript", "companion"))
     atoms.write_text(os.path.join(ROOT, "build", "paper.md"), paper)
     atoms.write_text(os.path.join(ROOT, "build", "supplements.md"), sups)
+    atoms.write_text(os.path.join(ROOT, "build", "companion.md"), comp)
 
     def describe(c):
         return ", ".join("%d %s" % (v, k) for k, v in c.items() if v) or "no markers"
 
     print("build/paper.md        %6d lines; rendered: %s" % (paper.count("\n"), describe(c1)))
     print("build/supplements.md  %6d lines; rendered: %s" % (sups.count("\n"), describe(c2)))
+    print("build/companion.md    %6d lines; rendered: %s" % (comp.count("\n"), describe(c3)))
 
     if "--no-html" not in sys.argv:
         page = to_html("Recurrent Abiogenesis on Earth", paper, "\n---\n", sups)
         atoms.write_text(os.path.join(ROOT, "build", "paper.html"), page)
         print("build/paper.html      %6d bytes" % len(page))
 
-    both = paper + sups
+    both = paper + sups + comp
     problems = []
     # claim and conjecture rows live in the manuscript, register rows in the
     # supplements; the supplements also hold version tables whose first cell
@@ -270,6 +303,12 @@ def main():
             problems.append("%d %s rows rendered from %d atoms" % (rendered, label, have))
     if "<!--" in both:
         problems.append("an unrendered marker remains in the output")
+    # The novelty table is a summary, so its rows are not counted by the
+    # patterns above; its own total is checked against the records instead.
+    for m in re.finditer(r"^\| \| \*\*(\d+)\*\* \| \|$", comp, re.M):
+        if int(m.group(1)) != len(atoms.load("register")):
+            problems.append("the novelty table totals %s against %d records"
+                            % (m.group(1), len(atoms.load("register"))))
     if problems:
         print("\nMISMATCH: " + "; ".join(problems))
         return 1

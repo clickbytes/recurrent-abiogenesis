@@ -302,7 +302,8 @@ def main():
     token = re.compile(r"%[sd](?![\w])|%\(\w+\)[sd]|\bVSN\b")
     separator = re.compile(r"^\|(?:\s*:?-{3,}:?\s*\|)+\s*$")
     scan = [os.path.join(ROOT, n) for n in ("README.md", "TODO.md")]
-    for sub in ("manuscript", os.path.join("manuscript", "supplements"), "claims",
+    for sub in ("manuscript", os.path.join("manuscript", "supplements"),
+                os.path.join("manuscript", "companion"), "claims",
                 "threads", "decisions", "questions", "conjectures", "register"):
         d = os.path.join(ROOT, sub)
         if os.path.isdir(d):
@@ -357,6 +358,7 @@ def main():
     # build
     generated = [os.path.join(ROOT, "build", "paper.md"),
                  os.path.join(ROOT, "build", "supplements.md"),
+                 os.path.join(ROOT, "build", "companion.md"),
                  os.path.join(ROOT, "OPEN_QUESTIONS.md")]
     if os.path.exists(generated[0]) and "--sources-only" not in sys.argv:
         before = {p: atoms.read_text(p) for p in generated if os.path.exists(p)}

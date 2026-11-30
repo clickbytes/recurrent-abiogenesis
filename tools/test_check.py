@@ -128,6 +128,12 @@ CASES = [
          rel="manuscript/EXPECT.json",
          find='"at_level_4": 0', repl='"at_level_4": 1',
          says="at_level_4"),
+    # The companion is assembled from the same records, so a defect in its
+    # prose must fail the build too. Added with the companion in v4.4.
+    dict(check="text",
+         rel="manuscript/companion/01-the-claim.md",
+         find="## 1. The claim", repl="## 1. The claim %d",
+         says="01-the-claim.md"),
     dict(check="paths",
          rel="manuscript/27-the-track-measuring-acquisition-of-competence.md",
          find="`analysis/exposure.py`", repl="`analysis/does-not-exist.py`",

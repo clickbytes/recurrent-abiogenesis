@@ -53,7 +53,7 @@ The repository was restructured in `v3.0` into a research compendium. The split 
 - A line of argument is a **thread**: `threads/`, with its own status, able to die without taking the hypothesis with it.
 - A conjecture and the clues it rests on: `conjectures/`. An entity whose descent is undemonstrated: `register/`. Both render their tables in the manuscript, and what the prose says about their counts is in `manuscript/EXPECT.json`.
 - A fork in the thinking is a **question**: `questions/`, with `blocks` and `blocked_by`; `OPEN_QUESTIONS.md` is generated and must not be hand-edited.
-- The narrative is `manuscript/`, one file per section, assembled in the order given by `ORDER.txt`. **Clue tables are markers**, rendered from `claims/` at build time, so a regrading changes the manuscript and the figures together.
+- The narrative is `manuscript/`, one file per section, assembled in the order given by `ORDER.txt`. A second document, `manuscript/companion/`, states the claim the records actually support, from the same records and the same checks (D-0023); the output is split and the record is not. **Clue tables are markers**, rendered from `claims/` at build time, so a regrading changes the manuscript and the figures together.
 
 `python build.py` validates and then builds. Validate before building: a build from invalid sources produces a document that looks finished and is not.
 
