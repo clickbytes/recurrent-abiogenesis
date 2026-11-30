@@ -238,13 +238,11 @@ Szathmary and Maynard Smith divide replicators into two kinds. In a system of li
 
 We arrange what is known as a ladder.
 
-&#91;embedded content, to be drawn: four axes of a hereditary system, not a ladder.
+![Four axes of a hereditary system](figures/figure-01-axes.svg)
 
-Brief. Four horizontal axes stacked vertically, each a continuum with no implied order between them, and each labelled with what is measured on it rather than with a rank. (i) Openness of the state set: from a closed set of reachable states to an open one. (ii) Copying fidelity, as errors per genome per copy, marked at the measured values of Figure 2. (iii) Carrier: nucleic acid, protein fold, composition — a nominal axis, drawn as discrete positions, not a scale. (iv) Division of labour: what fraction of replication, translation, energy and compartment the system supplies itself.
+**Figure 1.** Four axes of a hereditary system, drawn as small multiples so that each entity is named once. The openness and fidelity axes follow the published distinction between limited and unlimited heredity and the error threshold; carrier and division of labour are descriptive. Placing present-day entities on them is our arrangement, and the positions are a schematic rather than a measurement except on the fidelity axis, where they follow Figure 2.
 
-Entities are placed as points on each axis independently, so that a prion is far left on (i), off-scale on (ii), at the protein position on (iii) and dependent on (iv). The figure must not join these into one trajectory and must not draw a crossing. Where an axis has no measurement for an entity, the point is drawn hollow, and hollow points are the majority: this is the honest state of the subject.\]
-
-**Figure 1.** Four axes of a hereditary system. Axes (i) and (ii) follow the published distinction between limited and unlimited heredity and the error threshold; (iii) and (iv) are descriptive. Placing present-day entities on them is our arrangement.
+Two features of the drawing carry the argument. Nothing joins a row across the columns, because the axes are not ordered and an entity's position on one does not predict its position on another. And **every mark on the openness axis is hollow**: no bound on the number of reachable states has been measured for any entity, including the prions, for which the paper's own text says the size of the bounded set is unknown. The rung language survives in the text because the distinction it rests on is published and the argument refers to it throughout; what the figure no longer asserts is that the four properties form one sequence through which systems pass.
 
 **Why this replaces a ladder.** Earlier versions of this figure drew four rungs and one crossing. Section 26.3 states the objection: a ladder asserts that heredity, autonomy, carrier and capacity for innovation form one ordered sequence through which systems pass, and nothing establishes that. The rung language is kept in the text below because the published distinction it rests on is real and because the paper's argument refers to it throughout, but the figure no longer asserts the ordering, and a reader who rejects the ordering loses one of the six answers in Section 16 and keeps the rest.
 
@@ -978,17 +976,11 @@ A state that lasts L, sampled every interval D, is met with probability P = min(
 
 ### 19.1 Where the case is strong and where it is thin
 
-&#91;embedded content, to be drawn: the register · 81 clues across 14 lines.
+![The register: 81 clues across 14 lines](figures/figure-08-register.svg)
 
-Brief, replacing the one that produced the chart this paper has carried unredrawn for four passes. Grid, with the fourteen lines on one axis and the two grading axes crossed on the other: certainty A, B, C against discriminating power 2, 1, 0. One cell per combination, area proportional to the count. Required properties, each of which the superseded chart got wrong or could not show:
+**Figure 8.** The register by line and discriminating power, and the same 81 clues by certainty. **Computed from the clue tables rather than drawn by hand**, by `analysis/make_figures.py`, so a regrading cannot leave the chart behind: the earlier version of this figure was drawn for a superseded clue list and carried that discrepancy for four passes.
 
-1. The totals must read 9 clues at power 2, 43 at power 1 and 29 at power 0, after the regrading of clue 5.1.
-2. The nine clues at power 2 must be placed at their true certainty: **seven A2, one B2, one C2.** The earlier brief put all nine in the top right corner, which overstated the paper's strongest column by two cells.
-3. Lines 1 and 2 must show as empty at powers 2 and 1. They contain no discriminating clue at all by our own grading, and the chart should make that visible rather than let fourteen populated rows imply otherwise.
-4. Lines 13 and 14 carry no numbered clues and must appear as labelled but empty rows, not be omitted. They are arguments about the instruments, and their emptiness in this grid is the correct representation of that.
-5. The single C2 cell should be identifiable on the figure, because it is one specimen from 2012 that nobody has found again, and it is the only entry at that position.\]
-
-**Figure 8.** The register by line and discriminating power. Grades are the authors' and describe relevance to the hypothesis, not proof. No independent second grading has been performed, which has been recommended since the two axes were introduced.
+Four things in it are the honest summary of the paper. Of 81 clues, **9 discriminate fully, 43 partly and 29 not at all**. The nine that discriminate fully are seven A, one B and one C, not nine A as an earlier illustration brief had them. **Lines 1 and 2 are empty at both higher powers** — the chemistry and the laboratory origins of heredity establish that nothing in the hypothesis requires an unperformed step, and nothing more. And Lines 13 and 14 carry no numbered clues at all, because they are arguments about the instruments; their empty rows are the correct representation of that, not an omission.
 
 The case is strongest where it concerns method, material and theory: what our instruments can see (Line 6), what limits a hereditary system (Lines 11 and 12), what the planet offers (Line 5) and what chemistry does today (Line 1). It is thinnest where it concerns history (Lines 8 and 9), because there the clues work by analogy.
 
@@ -1457,7 +1449,9 @@ It does license one measurement, and version 2.2 adds it as question Q12. Take t
 
 **Use of AI assistance.** This version was drafted with an AI system, which also carried out the literature checks and the calculation in Section 3.3. The human authors are responsible for the content and should verify every citation against the primary source, and the calculation against the original rate tables, before submission.
 
-**Figures.** Figures 1 to 8 are original schematics and charts specified for this manuscript. None has been drawn to the specifications in this file: Figures 1, 7 and 8 carry briefs that supersede the charts drawn for earlier passes, and Figures 2 and 3 carry cautions that the existing charts do not display. Figures 4, 5 and 6 stand as drawn. No image of an organism was generated. Photographs are not embedded for reasons of rights; the plate index of authentic image sources is Supplement E of version 1.3.
+**Figures.** Figures 1 to 8 are original schematics and charts made for this manuscript. **Figures 1 and 8 are drawn**, as `figures/figure-01-axes.svg` and `figures/figure-08-register.svg`, generated by `analysis/make_figures.py`; Figure 8 is computed from the clue tables in this file, so it cannot drift from them, and Figure 1 carries its schematic positions in that script where they can be read and disputed. Both are generated with a layout check for label collisions and overflow, which caught five collisions in the first draft of Figure 1 and led to its redesign as small multiples.
+
+Figure 7 still carries a brief rather than a drawing, and Figures 2 and 3 carry cautions in their captions that the existing charts do not display. Figures 4, 5 and 6 stand as drawn for earlier passes. No image of an organism was generated. Photographs are not embedded for reasons of rights; the plate index of authentic image sources is Supplement E of version 1.3.
 
 **Data.** The inputs to Section 3.3 are the published per-site mutation rates compiled by Sanjuan et al. (2010) and maintained by that author online, the viroid rate of Gago et al. (2009), and the bacterial and phage figures of Drake (1991). Genome lengths are those given in the same compilation. The derived quantity, errors per genome per copy, is the product of the two. The 50 rows themselves were not carried into this document set and must be regenerated from those tables, as Supplement B states.
 

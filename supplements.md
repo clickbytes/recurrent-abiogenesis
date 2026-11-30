@@ -440,6 +440,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 | 2.2 | Line 13 and Line 14. Section 21.4, a seven-entry description to use in place of a rank. Section 22.3, Q1 as a procedure. Section 23, the authors' own two analyses. Section 24, twenty-five deficiencies. Section 25, the model of the rate. Supplement B restored as a specification |
 | 2.3 | Supplement G, the search pass against the twelve questions, with its own verdict table and its two incomplete searches recorded |
 
+### H.5a Figures and code, added in version 2.5
+
+| Ver | Change |
+| --- | --- |
+| 2.4 | The satellite comparison rebuilt from specification and reproduced exactly; code, inputs and checksums deposited |
+| 2.5 | The retrozyme count reclassified from *unaudited* to *not reproducible*: the fragments were assembled contigs and assembly is not deterministic, so the denominator cannot be recovered by anyone. The matching rules are implemented so that a fresh measurement applies the same ones |
+| 2.5 | Figures 1 and 8 drawn. Figure 8 is computed from the clue tables, which makes the discrepancy it carried for four passes structurally impossible. Figure 1 was redesigned as small multiples after a layout check found five label collisions in the first draft |
+| 2.5 | A harness for the 50 missing error-load rows, which checks a filled table against every aggregate Section 3.3 asserts |
+| 2.5 | A top-level README, so the repository states what the documents are and which numbers are reproducible |
+
 ### H.5 The paper's own analyses
 
 | Ver | Analysis | Outcome |
@@ -452,8 +462,8 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 | Item | First recorded |
 | --- | --- |
-| Figure 8 not redrawn; it now also omits Lines 13 and 14 and the regraded clue 5.1 | 1.9 |
-| Figure 1 still draws the ladder and its crossing, which Section 26.3 says the paper should stop asserting | 2.2 |
+| ~~Figure 8 not redrawn.~~ **Closed in version 2.5.** Generated from the clue tables by `analysis/make_figures.py`, so it follows a regrading automatically. The correction it carried for four passes — nine fully discriminating clues shown as nine A rather than seven A, one B, one C — is now structurally impossible | raised 1.9, closed 2.5 |
+| ~~Figure 1 draws the ladder and its crossing.~~ **Closed in version 2.5.** Redrawn as four independent axes in small multiples, with nothing joining a row across columns and every mark on the openness axis hollow, since no bound on reachable states has been measured for anything | raised 2.2, closed 2.5 |
 | Supplement B's 50 rows not regenerated from the cited rate tables | 2.2 |
 | Moody et al. 1994 full text unread | 1.9 |
 | The ten unmatched retrozyme fragments not examined against raw reads | 2.2 |

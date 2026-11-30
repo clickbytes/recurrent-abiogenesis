@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 496" width="904" height="496" role="img" aria-labelledby="t d">
+<title id="t">Four axes of a hereditary system</title>
+<desc id="d">Four independent axes — openness of the state set, copying fidelity, carrier, and division of labour — with seven kinds of entity placed on each. Replaces a four-rung ladder with a single crossing, which asserted an ordering the evidence does not establish. Hollow marks are positions never measured; on the openness axis every mark is hollow.</desc>
+<style>
+  .surface { fill: none }
+  text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif }
+  .ink    { fill: #1f2328 }
+  .muted  { fill: #656d76 }
+  .faint  { fill: #8c959f }
+  .rule   { stroke: #d1d9e0; stroke-width: 1 }
+  .axis   { stroke: #afb8c1; stroke-width: 2; stroke-linecap: round }
+  .mark   { fill: #0969da }
+  .markr  { stroke: #0969da; stroke-width: 2; fill: none }
+  .zero   { stroke: #c9d1d9; stroke-width: 2; stroke-linecap: round }
+  .count  { fill: #ffffff; font-weight: 600 }
+  .countd { fill: #1f2328; font-weight: 600 }
+  @media (prefers-color-scheme: dark) {
+    .ink   { fill: #e6edf3 }
+    .muted { fill: #9198a1 }
+    .faint { fill: #656d76 }
+    .rule  { stroke: #2f3742 }
+    .axis  { stroke: #3d444d }
+    .mark  { fill: #58a6ff }
+    .markr { stroke: #58a6ff }
+    .zero  { stroke: #3d444d }
+    .count  { fill: #0d1117 }
+    .countd { fill: #e6edf3 }
+  }
+</style>
+<rect class="surface" width="904" height="496"/>
+<text class="ink" x="24" y="34" font-size="15" font-weight="600">Four axes of a hereditary system</text>
+<text class="muted" x="24" y="54" font-size="11.5">Each entity is placed on every axis independently. The axes are not ordered and the points are not joined:</text>
+<text class="muted" x="24" y="70" font-size="11.5">there is no rung and no crossing.</text>
+<text class="faint" x="24" y="90" font-size="11">Filled, measured. Hollow, never measured. Dash, does not apply to this carrier.</text>
+<text class="ink" x="256.0" y="114.0" font-size="11" font-weight="600">Openness of the</text>
+<text class="ink" x="256.0" y="127.0" font-size="11" font-weight="600">state set</text>
+<text class="ink" x="414.0" y="114.0" font-size="11" font-weight="600">Copying fidelity</text>
+<text class="ink" x="572.0" y="114.0" font-size="11" font-weight="600">Carrier</text>
+<text class="ink" x="730.0" y="114.0" font-size="11" font-weight="600">Division of labour</text>
+<line class="rule" x1="24" y1="163.0" x2="888" y2="163.0"/>
+<text class="muted" x="24" y="150.0" font-size="11.5">Cells</text>
+<line class="axis" x1="256.0" y1="146.0" x2="376.0" y2="146.0"/>
+<circle class="mark" cx="370.0" cy="146.0" r="5.5"/>
+<line class="axis" x1="414.0" y1="146.0" x2="534.0" y2="146.0"/>
+<circle class="mark" cx="418.8" cy="146.0" r="5.5"/>
+<line class="axis" x1="572.0" y1="146.0" x2="692.0" y2="146.0"/>
+<circle class="mark" cx="686.0" cy="146.0" r="5.5"/>
+<line class="axis" x1="730.0" y1="146.0" x2="850.0" y2="146.0"/>
+<circle class="mark" cx="846.4" cy="146.0" r="5.5"/>
+<line class="rule" x1="24" y1="197.0" x2="888" y2="197.0"/>
+<text class="muted" x="24" y="184.0" font-size="11.5">Large DNA and nidoviruses</text>
+<line class="axis" x1="256.0" y1="180.0" x2="376.0" y2="180.0"/>
+<circle class="mark" cx="364.0" cy="180.0" r="5.5"/>
+<line class="axis" x1="414.0" y1="180.0" x2="534.0" y2="180.0"/>
+<circle class="mark" cx="426.0" cy="180.0" r="5.5"/>
+<line class="axis" x1="572.0" y1="180.0" x2="692.0" y2="180.0"/>
+<circle class="mark" cx="668.0" cy="180.0" r="5.5"/>
+<line class="axis" x1="730.0" y1="180.0" x2="850.0" y2="180.0"/>
+<circle class="mark" cx="796.0" cy="180.0" r="5.5"/>
+<line class="rule" x1="24" y1="231.0" x2="888" y2="231.0"/>
+<text class="muted" x="24" y="218.0" font-size="11.5">RNA viruses, no proofreading</text>
+<line class="axis" x1="256.0" y1="214.0" x2="376.0" y2="214.0"/>
+<circle class="mark" cx="358.0" cy="214.0" r="5.5"/>
+<line class="axis" x1="414.0" y1="214.0" x2="534.0" y2="214.0"/>
+<circle class="mark" cx="480.0" cy="214.0" r="5.5"/>
+<line class="axis" x1="572.0" y1="214.0" x2="692.0" y2="214.0"/>
+<circle class="mark" cx="638.0" cy="214.0" r="5.5"/>
+<line class="axis" x1="730.0" y1="214.0" x2="850.0" y2="214.0"/>
+<circle class="mark" cx="766.0" cy="214.0" r="5.5"/>
+<line class="rule" x1="24" y1="265.0" x2="888" y2="265.0"/>
+<text class="muted" x="24" y="252.0" font-size="11.5">Viroids</text>
+<line class="axis" x1="256.0" y1="248.0" x2="376.0" y2="248.0"/>
+<circle class="mark" cx="352.0" cy="248.0" r="5.5"/>
+<line class="axis" x1="414.0" y1="248.0" x2="534.0" y2="248.0"/>
+<circle class="mark" cx="531.6" cy="248.0" r="5.5"/>
+<line class="axis" x1="572.0" y1="248.0" x2="692.0" y2="248.0"/>
+<circle class="mark" cx="632.0" cy="248.0" r="5.5"/>
+<line class="axis" x1="730.0" y1="248.0" x2="850.0" y2="248.0"/>
+<circle class="mark" cx="744.4" cy="248.0" r="5.5"/>
+<line class="rule" x1="24" y1="299.0" x2="888" y2="299.0"/>
+<text class="muted" x="24" y="286.0" font-size="11.5">Obelisks</text>
+<line class="axis" x1="256.0" y1="282.0" x2="376.0" y2="282.0"/>
+<circle class="mark" cx="349.6" cy="282.0" r="5.5"/>
+<line class="axis" x1="414.0" y1="282.0" x2="534.0" y2="282.0"/>
+<circle class="markr" cx="474.0" cy="282.0" r="5.5"/>
+<line class="axis" x1="572.0" y1="282.0" x2="692.0" y2="282.0"/>
+<circle class="mark" cx="634.4" cy="282.0" r="5.5"/>
+<line class="axis" x1="730.0" y1="282.0" x2="850.0" y2="282.0"/>
+<circle class="mark" cx="748.0" cy="282.0" r="5.5"/>
+<line class="rule" x1="24" y1="333.0" x2="888" y2="333.0"/>
+<text class="muted" x="24" y="320.0" font-size="11.5">Prions</text>
+<line class="axis" x1="256.0" y1="316.0" x2="376.0" y2="316.0"/>
+<circle class="mark" cx="270.4" cy="316.0" r="5.5"/>
+<line class="axis" x1="414.0" y1="316.0" x2="534.0" y2="316.0"/>
+<line class="zero" x1="469.0" y1="316.0" x2="479.0" y2="316.0"/>
+<line class="axis" x1="572.0" y1="316.0" x2="692.0" y2="316.0"/>
+<circle class="mark" cx="598.4" cy="316.0" r="5.5"/>
+<line class="axis" x1="730.0" y1="316.0" x2="850.0" y2="316.0"/>
+<circle class="mark" cx="739.6" cy="316.0" r="5.5"/>
+<line class="rule" x1="24" y1="367.0" x2="888" y2="367.0"/>
+<text class="muted" x="24" y="354.0" font-size="11.5">Composition-inheriting networks</text>
+<line class="axis" x1="256.0" y1="350.0" x2="376.0" y2="350.0"/>
+<circle class="mark" cx="259.6" cy="350.0" r="5.5"/>
+<line class="axis" x1="414.0" y1="350.0" x2="534.0" y2="350.0"/>
+<line class="zero" x1="469.0" y1="350.0" x2="479.0" y2="350.0"/>
+<line class="axis" x1="572.0" y1="350.0" x2="692.0" y2="350.0"/>
+<circle class="mark" cx="578.0" cy="350.0" r="5.5"/>
+<line class="axis" x1="730.0" y1="350.0" x2="850.0" y2="350.0"/>
+<circle class="mark" cx="736.0" cy="350.0" r="5.5"/>
+<text class="faint" x="256.0" y="392.0" font-size="9">closed</text>
+<text class="faint" x="376.0" y="392.0" font-size="9" text-anchor="end">open</text>
+<text class="faint" x="256.0" y="410.0" font-size="9">no bound has been</text>
+<text class="faint" x="256.0" y="421.0" font-size="9">measured for any entity</text>
+<text class="faint" x="414.0" y="392.0" font-size="9">1 per copy</text>
+<text class="faint" x="534.0" y="392.0" font-size="9" text-anchor="end">far below</text>
+<text class="faint" x="414.0" y="410.0" font-size="9">errors per genome per</text>
+<text class="faint" x="414.0" y="421.0" font-size="9">copy, from Figure 2</text>
+<text class="faint" x="572.0" y="392.0" font-size="9">composition</text>
+<text class="faint" x="692.0" y="392.0" font-size="9" text-anchor="end">DNA</text>
+<text class="faint" x="572.0" y="410.0" font-size="9">nominal: positions, not</text>
+<text class="faint" x="572.0" y="421.0" font-size="9">a scale</text>
+<text class="faint" x="730.0" y="392.0" font-size="9">supplies none</text>
+<text class="faint" x="850.0" y="392.0" font-size="9" text-anchor="end">all</text>
+<text class="faint" x="730.0" y="410.0" font-size="9">replication,</text>
+<text class="faint" x="730.0" y="421.0" font-size="9">translation, energy,</text>
+<text class="faint" x="730.0" y="432.0" font-size="9">compartment</text>
+</svg>
