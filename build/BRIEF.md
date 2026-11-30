@@ -1,6 +1,6 @@
 # Brief: stan tego projektu, wygenerowany
 
-**Wygenerowane przez `python tools/compile.py` z rekordów wersji 5.3. Nie edytować; edytować rekordy.** Każda liczba poniżej jest obliczona w chwili generowania. Streszczenia tego projektu pisane z pamięci podawały twierdzenia, które projekt już wycofał, i dlatego ten plik istnieje.
+**Wygenerowane przez `python tools/compile.py` z rekordów wersji 5.3.1. Nie edytować; edytować rekordy.** Każda liczba poniżej jest obliczona w chwili generowania. Streszczenia tego projektu pisane z pamięci podawały twierdzenia, które projekt już wycofał, i dlatego ten plik istnieje.
 
 Projekt pyta, czy życie nadal powstaje na Ziemi, i stawia to jako granicę tempa powstawania, a nie jako werdykt. **Nic w nim nie jest ustalone.** Dalej jest to, co projekt utrzymuje, co obalił i czego potrzebuje.
 
@@ -8,7 +8,11 @@ Projekt pyta, czy życie nadal powstaje na Ziemi, i stawia to jako granicę temp
 
 Najdroższe, co może zrobić czytelnik z zewnątrz, to zaproponować coś, co ten projekt już obalił. Jeden wiersz na zmianę, od najnowszej wersji, z kierunkiem zmiany.
 
-W całej historii: **neutral 87, against 74, for 7, mixed 2** z 170 zapisanych zmian. Praca każe czytelnikowi ważyć osąd autorów tą proporcją.
+W całej historii: **neutral 88, against 74, for 7, mixed 2** z 171 zapisanych zmian. Praca każe czytelnikowi ważyć osąd autorów tą proporcją.
+
+### Wersja 5.3.1
+
+- *(neutral)* Słownik terminów został usunięty na polecenie autora
 
 ### Wersja 5.3
 
@@ -70,14 +74,6 @@ W całej historii: **neutral 87, against 74, for 7, mixed 2** z 170 zapisanych z
 - *(neutral)* The case is **closed rather than paused**: more reads could refine the abundance estimate and any result would be compatible with several histories of which strand
 - *(neutral)* Q-032, the direction out of it, and it is a change of level rather than of subject
 - *(neutral)* A sentence of mine in Supplement J had been softened to "the bench and field work proposed here is outstanding"
-
-### Wersja 4.8
-
-- *(neutral)* A `needs` field on every question
-- *(neutral)* Supplement J, the handover
-- *(against)* The one number the bench work could produce is not the number in the title, and Supplement J says so before anything is funded
-- *(against)* Two fields added to the schema in the last five versions were invisible to the command that writes these rows
-- *(neutral)* `life work` added
 
 ## 2. Stan w liczbach, które są obliczane
 

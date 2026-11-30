@@ -73,7 +73,7 @@ def aslist(fields, key):
 
 
 # Nagłówki sekcji w rekordach: nazwa angielska, pod którą narzędzia o sekcję
-# pytają, i jej polski odpowiednik według SLOWNIK.md (decyzja D-0025). Jedna
+# pytają, i jej polski odpowiednik (decyzja D-0025). Jedna
 # mapa dla wszystkich narzędzi. Dopóki trwa tłumaczenie, rekord może mieć
 # nagłówek w jednym albo drugim języku i jest czytany tak samo.
 HEADINGS = {

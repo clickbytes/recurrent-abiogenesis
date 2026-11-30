@@ -435,6 +435,12 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.3.1
+
+| Change | Cut |
+| --- | --- |
+| **Słownik terminów został usunięty na polecenie autora.** Plik powstał w wersji 5.1.2 i ustalał jeden polski odpowiednik na termin angielski. Zasada z D-0025, punkt 5, zostaje, a zdanie wskazujące plik jest w decyzji przekreślone i datowane. Koszt: nic nie ustala już odpowiedników poza mapą nagłówków sekcji w narzędziach, więc spójność terminów w dalszym tłumaczeniu opiera się na rekordach już przetłumaczonych i nie jest sprawdzana | neutral |
+
 #### Version 5.3
 
 Drugi przebieg tłumaczenia: trzy najkrótsze rodzaje rekordów. Sześćdziesiąt rekordów zmieniło język i nic poza nim.
