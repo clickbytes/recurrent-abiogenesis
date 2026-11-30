@@ -14,25 +14,25 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
-| [FM-006-PLAN.md](FM-006-PLAN.md) | Next planned iteration: source-led candidate search and functional renewal tests; not executed. |
-| [VARIANTS-PL.md](VARIANTS-PL.md) | Polish taxonomy of precursor pathways, alternative explanations, rare/conditional propagation and testable scenarios. |
-| [FM-005-PL.md](FM-005-PL.md) | Polish synthesis: renewal, rare division, finite pools and functional noncopying carriers. |
+| [English](FM-006-PLAN-EN.md) · [Original](FM-006-PLAN.md) | Next planned iteration: source-led candidate search and functional renewal tests; not executed. |
+| [English](VARIANTS.md) · [Original](VARIANTS-PL.md) | Taxonomy of precursor pathways, alternative explanations, rare/conditional propagation and testable scenarios. |
+| [English](FM-005.md) · [Original](FM-005-PL.md) | Synthesis: renewal, rare division, finite pools and functional noncopying carriers. |
 | [analysis/fm005/README.md](analysis/fm005/README.md) | Reproducible finite-state model, 10,000 stochastic paths, partition sensitivity and exact sequence motif arithmetic. |
 | [reports/maintenance_sources_fm005.md](reports/maintenance_sources_fm005.md) | Prior theory and source controls, nonreplicating carrier evidence, retrieval gaps. |
-| [FM-004-PL.md](FM-004-PL.md) | Prior Polish results: rare events, shared opportunities, endpoint definitions and mineral/K01 audits. |
+| [English](FM-004.md) · [Original](FM-004-PL.md) | Prior results: rare events, shared opportunities, endpoint definitions and mineral/K01 audits. |
 | [measurement-and-falsifiers.md](measurement-and-falsifiers.md) | Measurement contract, denominators, controls and prospective falsifiers. |
 | [analysis/fm004/README.md](analysis/fm004/README.md) | Rare and conditional event models, exact results and 50,000-history check. |
 | [reports/mineral_bridge_fm004.md](reports/mineral_bridge_fm004.md) | DHA compatibility, conditional mass balance and missing measurements. |
 | [reports/k01_audit_fm004.md](reports/k01_audit_fm004.md) | Main-text K01 audit; ordinary-chemistry control, unresolved supplements and source data. |
 | [SOURCES-FM004.md](SOURCES-FM004.md) | Verified scope, inherited audit values and access failures. |
 | [FM-004-PLAN.md](FM-004-PLAN.md) | Incoming audit, rare/conditional propagation distinction, ordered next work. |
-| [FM-003-PL.md](FM-003-PL.md) | Polish research plan: overlooked precursors, experimental questions, archive and classification audits, and next work order. |
-| [candidates/README.md](candidates/README.md) | Six candidate classes, reference controls, conventional explanations, controls and per-object assessment template. |
-| [experiments/README.md](experiments/README.md) | Proposed experiment questions E01–E25 and partial prior-study crosswalk; not completed experiments. |
-| [overlooked-evidence/README.md](overlooked-evidence/README.md) | Six source/archive leads, blind image-pilot design and provenance schema. |
+| [English](FM-003.md) · [Original](FM-003-PL.md) | Research plan: overlooked precursors, experimental questions, archive and classification audits, and next work order. |
+| [English](candidates/README-EN.md) · [Original](candidates/README.md) | Six candidate classes, reference controls, conventional explanations, controls and per-object assessment template. |
+| [English](experiments/README-EN.md) · [Original](experiments/README.md) | Proposed experiment questions E01–E25 and partial prior-study crosswalk; not completed experiments. |
+| [English](overlooked-evidence/README-EN.md) · [Original](overlooked-evidence/README.md) | Six source/archive leads, blind image-pilot design and provenance schema. |
 | [SOURCES-FM003.md](SOURCES-FM003.md) | Source identities, verified excerpts, reading limits and retrieval gaps. |
 | [FM-002.md](FM-002.md) | Completed technical synthesis: initiation, loss-limited establishment, empirical bridges and two next theoretical priorities. |
-| [FM-002-PL.md](FM-002-PL.md) | Complete Polish synthesis from the research conversation, preserving findings, interpretation, limitations and next priorities with durable source links. |
+| [English](FM-002-SYNTHESIS.md) · [Original](FM-002-PL.md) | Complete synthesis from the research conversation, preserving findings, interpretation, limitations and next priorities with durable source links. |
 | [SOURCES-FM002.md](SOURCES-FM002.md) | New primary-source reading ledger, pinned data, execution limits and gaps. |
 | [analysis/fm002/README.md](analysis/fm002/README.md) | Four reproducible analyses, source tables and captured results. |
 | [reports/](reports/) | Detailed autocatalytic-network, Liu–Sumpter and empirical audits. |
