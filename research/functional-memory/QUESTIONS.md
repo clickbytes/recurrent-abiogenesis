@@ -83,3 +83,16 @@ See [FM-004-PLAN.md](FM-004-PLAN.md). Incoming audit and rare/conditional copyin
 | FM-Q07/Q08/Q12/Q13 | No chemically calibrated establishment, transmitted variant, measured DHA enrichment or independent origin. | Open, unchanged |
 
 Next: recover the missing SI/raw tables and choose one compatible mineral module; define functional output and minimum effect before modelling or proposing experiments. Keep all inherited tasks and parent constraints. No generated parent question statuses changed.
+
+## FM-005 update — 2026-11-30
+
+| ID | Outcome / closure condition | Status |
+| --- | --- | --- |
+| FM-Q18 | Can renewal maintain a finite functional pool during an interval without compartment propagation, and can a matched passive mechanism mimic persistence? Explicit finite-state model, labelled constituent bound and numerical check. | Answered for stated toy models; no calibrated chemistry |
+| FM-Q19 | Can periodic partition support repeated propagation after a finite first bloom? Mean offspring matrix and sensitivity across off-times, capacity, threshold, splitting probability. | Answered conditionally; division and fuel supplied; physical transition remains open |
+| FM-Q20 | Can supplied nonreplicating functional carriers improve recovery without renewal of the carrier? Machatzke et al. 2026 primary-text audit and exact motif arithmetic. | Empirical precedent for phenotype; raw source data and renewal/transmission test open |
+| FM-Q21 | Distinguish genuine new functional descendants from terminal fragmentation or environmentally recreated droplets. Track parent, daughters, function and next cycle; use C08 negative control. | Open |
+| FM-Q09/Q16 | K01 and DHA source retrieval and compatible empirical rates not attempted anew this pass. | Open, unchanged |
+| FM-Q07/Q08/Q12/Q13 | No chemically grounded initiation/partition mechanism, inherited variants, measured DHA enrichment or independent origin established. | Open, unchanged |
+
+Next concrete archive task: acquire Machatzke source XLSX, SI and code, evaluate censoring and independent preparations; do not treat static partition or OD as lineage. Compare with K02 natural microgels only after a source-grounded property audit. Preserve FM-A/B/C, K01 and mineral tasks; no main evidence regrade.

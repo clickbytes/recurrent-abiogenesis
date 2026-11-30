@@ -1,0 +1,674 @@
+{
+  "model": {
+    "parameters": {
+      "N": 24,
+      "m": 4,
+      "d": 0.1,
+      "aOn": 0.6,
+      "ton": 2,
+      "pSplit": 0.5,
+      "n0": 12
+    },
+    "core": {
+      "a": 0.3,
+      "t": 100,
+      "d": 0.1,
+      "N": 24,
+      "n": 12,
+      "meanActive": 15.403068992496026,
+      "anyActive": 0.9992666362777495,
+      "functionalAtEnd": 0.998749555180607,
+      "functionalThroughout": 0.9849185716304177,
+      "meanOld": 0.0005447991571498182,
+      "probFunctionalAndNoOldLower": 0.9982047560234573,
+      "oldFractionOfExpectedActive": 0.00003536952002326485
+    },
+    "passive": {
+      "a": 0,
+      "t": 100,
+      "d": 0.1,
+      "N": 24,
+      "n": 12,
+      "meanActive": 0.0005447991571498221,
+      "anyActive": 0.0005446631415954089,
+      "functionalAtEnd": 2.102324409321367e-15,
+      "functionalThroughout": 2.102324409321367e-15,
+      "meanOld": 0.0005447991571498182,
+      "probFunctionalAndNoOldLower": 0,
+      "oldFractionOfExpectedActive": 0.9999999999999928
+    },
+    "matched": {
+      "a": 0,
+      "t": 100,
+      "d": 0.003407760779118839,
+      "N": 24,
+      "n": 12,
+      "meanActive": 8.534617773958534,
+      "anyActive": 0.9999996636133355,
+      "functionalAtEnd": 0.9987495551806069,
+      "functionalThroughout": 0.9987495551806069,
+      "meanOld": 8.534617773958537,
+      "probFunctionalAndNoOldLower": 0,
+      "oldFractionOfExpectedActive": 1.0000000000000004
+    },
+    "wait": [
+      [
+        {
+          "a": 0,
+          "t": 10,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 4.414553294057307,
+          "anyActive": 0.995929957122802,
+          "functionalAtEnd": 0.7000267334009616,
+          "functionalThroughout": 0.7000267334009616,
+          "meanOld": 4.414553294057308,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 1.0000000000000002
+        },
+        {
+          "a": 0.05,
+          "t": 10,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 6.025181111319169,
+          "anyActive": 0.9983902724129423,
+          "functionalAtEnd": 0.8712844109930271,
+          "functionalThroughout": 0.8566357621882986,
+          "meanOld": 4.414553294057308,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 0.7326839164658362
+        },
+        {
+          "a": 0.1,
+          "t": 10,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 7.841997371572111,
+          "anyActive": 0.9993881230583964,
+          "functionalAtEnd": 0.9502587572975649,
+          "functionalThroughout": 0.9376499870631863,
+          "meanOld": 4.414553294057308,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 0.562937359563576
+        },
+        {
+          "a": 0.2,
+          "t": 10,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 11.601859504987878,
+          "anyActive": 0.9999187488360392,
+          "functionalAtEnd": 0.9941368216733434,
+          "functionalThroughout": 0.990265856448234,
+          "meanOld": 4.414553294057308,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 0.38050394354106776
+        },
+        {
+          "a": 0.3,
+          "t": 10,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 14.81211482765287,
+          "anyActive": 0.9999898181108481,
+          "functionalAtEnd": 0.9994489468943187,
+          "functionalThroughout": 0.9986672483032809,
+          "meanOld": 4.414553294057308,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 0.29803666427266273
+        }
+      ],
+      [
+        {
+          "a": 0,
+          "t": 30,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 0.5974448204143675,
+          "anyActive": 0.45818473293435935,
+          "functionalAtEnd": 0.002201632199051885,
+          "functionalThroughout": 0.002201632199051885,
+          "meanOld": 0.5974448204143673,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 0.9999999999999997
+        },
+        {
+          "a": 0.05,
+          "t": 30,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 1.815256534529568,
+          "anyActive": 0.7238885018408391,
+          "functionalAtEnd": 0.16303431218633774,
+          "functionalThroughout": 0.09038565797080081,
+          "meanOld": 0.5974448204143673,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 0.32912418110049546
+        },
+        {
+          "a": 0.1,
+          "t": 30,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 4.258929838878339,
+          "anyActive": 0.8990737772871024,
+          "functionalAtEnd": 0.5536958992295736,
+          "functionalThroughout": 0.3980047704122719,
+          "meanOld": 0.5974448204143673,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 0.14028050308800447
+        },
+        {
+          "a": 0.2,
+          "t": 30,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 10.946440830519322,
+          "anyActive": 0.9941396338406436,
+          "functionalAtEnd": 0.9675918516523963,
+          "functionalThroughout": 0.9162458924707146,
+          "meanOld": 0.5974448204143673,
+          "probFunctionalAndNoOldLower": 0.37014703123802895,
+          "oldFractionOfExpectedActive": 0.05457891105103825
+        },
+        {
+          "a": 0.3,
+          "t": 30,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 15.384674727584606,
+          "anyActive": 0.9998122587650069,
+          "functionalAtEnd": 0.9992187327285873,
+          "functionalThroughout": 0.9948853173378739,
+          "meanOld": 0.5974448204143673,
+          "probFunctionalAndNoOldLower": 0.40177391231422,
+          "oldFractionOfExpectedActive": 0.03883376353372966
+        }
+      ],
+      [
+        {
+          "a": 0,
+          "t": 100,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 0.0005447991571498221,
+          "anyActive": 0.0005446631415954089,
+          "functionalAtEnd": 2.102324409321367e-15,
+          "functionalThroughout": 2.102324409321367e-15,
+          "meanOld": 0.0005447991571498182,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 0.9999999999999928
+        },
+        {
+          "a": 0.05,
+          "t": 100,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 0.037095921648456105,
+          "anyActive": 0.02090556601907783,
+          "functionalAtEnd": 0.0016759803153349902,
+          "functionalThroughout": 0.0000037823525756102784,
+          "meanOld": 0.0005447991571498182,
+          "probFunctionalAndNoOldLower": 0.001131181158185172,
+          "oldFractionOfExpectedActive": 0.014686227836921589
+        },
+        {
+          "a": 0.1,
+          "t": 100,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 0.8497060470665179,
+          "anyActive": 0.23377902910431816,
+          "functionalAtEnd": 0.10145563955052189,
+          "functionalThroughout": 0.008169851209476048,
+          "meanOld": 0.0005447991571498182,
+          "probFunctionalAndNoOldLower": 0.10091084039337207,
+          "oldFractionOfExpectedActive": 0.0006411619159715943
+        },
+        {
+          "a": 0.2,
+          "t": 100,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 10.194443877792462,
+          "anyActive": 0.9451212803755383,
+          "functionalAtEnd": 0.9116608023723339,
+          "functionalThroughout": 0.6745821391844548,
+          "meanOld": 0.0005447991571498182,
+          "probFunctionalAndNoOldLower": 0.9111160032151842,
+          "oldFractionOfExpectedActive": 0.00005344079222767675
+        },
+        {
+          "a": 0.3,
+          "t": 100,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 15.403068992496026,
+          "anyActive": 0.9992666362777495,
+          "functionalAtEnd": 0.998749555180607,
+          "functionalThroughout": 0.9849185716304177,
+          "meanOld": 0.0005447991571498182,
+          "probFunctionalAndNoOldLower": 0.9982047560234573,
+          "oldFractionOfExpectedActive": 0.00003536952002326485
+        }
+      ],
+      [
+        {
+          "a": 0,
+          "t": 200,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 2.4733843469263004e-8,
+          "anyActive": 2.4733843188871626e-8,
+          "functionalAtEnd": 8.934014251982885e-33,
+          "functionalThroughout": 8.934014251982885e-33,
+          "meanOld": 2.4733843469262693e-8,
+          "probFunctionalAndNoOldLower": 0,
+          "oldFractionOfExpectedActive": 0.9999999999999875
+        },
+        {
+          "a": 0.05,
+          "t": 200,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 0.00014959514499243392,
+          "anyActive": 0.00008452870440702983,
+          "functionalAtEnd": 0.000006704757319204533,
+          "functionalThroughout": 1.9593748351794505e-12,
+          "meanOld": 2.4733843469262693e-8,
+          "probFunctionalAndNoOldLower": 0.00000668002347573527,
+          "oldFractionOfExpectedActive": 0.00016533854404508688
+        },
+        {
+          "a": 0.1,
+          "t": 200,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 0.09489590254009551,
+          "anyActive": 0.026236288850666478,
+          "functionalAtEnd": 0.011305346696927747,
+          "functionalThroughout": 0.00003053295311271498,
+          "meanOld": 2.4733843469262693e-8,
+          "probFunctionalAndNoOldLower": 0.011305321963084277,
+          "oldFractionOfExpectedActive": 2.606418486700427e-7
+        },
+        {
+          "a": 0.2,
+          "t": 200,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 9.429433079291389,
+          "anyActive": 0.8743752615567536,
+          "functionalAtEnd": 0.843344958552574,
+          "functionalThroughout": 0.43509168471353454,
+          "meanOld": 2.4733843469262693e-8,
+          "probFunctionalAndNoOldLower": 0.8433449338187305,
+          "oldFractionOfExpectedActive": 2.62304671566972e-9
+        },
+        {
+          "a": 0.3,
+          "t": 200,
+          "d": 0.1,
+          "N": 24,
+          "n": 12,
+          "meanActive": 15.391392995330866,
+          "anyActive": 0.9985090569286018,
+          "functionalAtEnd": 0.9979923779048624,
+          "functionalThroughout": 0.97092482005154,
+          "meanOld": 2.4733843469262693e-8,
+          "probFunctionalAndNoOldLower": 0.997992353171019,
+          "oldFractionOfExpectedActive": 1.6069918737547636e-9
+        }
+      ]
+    ],
+    "cycles": [
+      {
+        "aOff": 0.05,
+        "tOff": 10,
+        "rho": 0.8401726026935512,
+        "lower": 0.8401726026759606,
+        "upper": 0.8401726027111417,
+        "iterations": 18,
+        "expectedViableDescendantsInitial12": 1.1993802069043136,
+        "probBothViableDaughtersFirstCycle": 0.28160833837347
+      },
+      {
+        "aOff": 0.05,
+        "tOff": 30,
+        "rho": 0.2447105038838164,
+        "lower": 0.24471050383964865,
+        "upper": 0.24471050392798416,
+        "iterations": 9,
+        "expectedViableDescendantsInitial12": 0.4275395458313508,
+        "probBothViableDaughtersFirstCycle": 0.0543701142128182
+      },
+      {
+        "aOff": 0.05,
+        "tOff": 100,
+        "rho": 0.004812441949267937,
+        "lower": 0.004812441948783158,
+        "upper": 0.0048124419497527155,
+        "iterations": 4,
+        "expectedViableDescendantsInitial12": 0.00846602666516812,
+        "probBothViableDaughtersFirstCycle": 0.0007739615601874248
+      },
+      {
+        "aOff": 0.05,
+        "tOff": 200,
+        "rho": 0.000019400600162528128,
+        "lower": 0.0000194005928314657,
+        "upper": 0.000019400607493590555,
+        "iterations": 2,
+        "expectedViableDescendantsInitial12": 0.00003412518126065187,
+        "probBothViableDaughtersFirstCycle": 0.000003109910025466409
+      },
+      {
+        "aOff": 0.1,
+        "tOff": 10,
+        "rho": 1.086700706571941,
+        "lower": 1.0867007065509504,
+        "upper": 1.0867007065929317,
+        "iterations": 17,
+        "expectedViableDescendantsInitial12": 1.323515773561024,
+        "probBothViableDaughtersFirstCycle": 0.3595410928361091
+      },
+      {
+        "aOff": 0.1,
+        "tOff": 30,
+        "rho": 0.6679433247220434,
+        "lower": 0.6679433247130432,
+        "upper": 0.6679433247310437,
+        "iterations": 10,
+        "expectedViableDescendantsInitial12": 0.8735900080271394,
+        "probBothViableDaughtersFirstCycle": 0.1808922211410716
+      },
+      {
+        "aOff": 0.1,
+        "tOff": 100,
+        "rho": 0.14022806922560827,
+        "lower": 0.14022806922546896,
+        "upper": 0.14022806922574757,
+        "iterations": 5,
+        "expectedViableDescendantsInitial12": 0.18481725418985084,
+        "probBothViableDaughtersFirstCycle": 0.03268041584189649
+      },
+      {
+        "aOff": 0.1,
+        "tOff": 200,
+        "rho": 0.015675774968186618,
+        "lower": 0.015675774968076754,
+        "upper": 0.01567577496829648,
+        "iterations": 3,
+        "expectedViableDescendantsInitial12": 0.02066045959522218,
+        "probBothViableDaughtersFirstCycle": 0.003641610011734944
+      },
+      {
+        "aOff": 0.2,
+        "tOff": 10,
+        "rho": 1.3767389103482799,
+        "lower": 1.3767389103111185,
+        "upper": 1.376738910385441,
+        "iterations": 14,
+        "expectedViableDescendantsInitial12": 1.4455054228700643,
+        "probBothViableDaughtersFirstCycle": 0.4508681330016429
+      },
+      {
+        "aOff": 0.2,
+        "tOff": 30,
+        "rho": 1.3656865373851028,
+        "lower": 1.3656865373566722,
+        "upper": 1.3656865374135332,
+        "iterations": 8,
+        "expectedViableDescendantsInitial12": 1.4051846639794012,
+        "probBothViableDaughtersFirstCycle": 0.4288498031295101
+      },
+      {
+        "aOff": 0.2,
+        "tOff": 100,
+        "rho": 1.2965116125703717,
+        "lower": 1.2965116125651925,
+        "upper": 1.296511612575551,
+        "iterations": 4,
+        "expectedViableDescendantsInitial12": 1.324441328236419,
+        "probBothViableDaughtersFirstCycle": 0.4012360665338934
+      },
+      {
+        "aOff": 0.2,
+        "tOff": 200,
+        "rho": 1.1994455585312214,
+        "lower": 1.1994455585312,
+        "upper": 1.1994455585312427,
+        "iterations": 3,
+        "expectedViableDescendantsInitial12": 1.2251981657657314,
+        "probBothViableDaughtersFirstCycle": 0.3711436554822406
+      },
+      {
+        "aOff": 0.3,
+        "tOff": 10,
+        "rho": 1.468487844404451,
+        "lower": 1.4684878443789728,
+        "upper": 1.4684878444299287,
+        "iterations": 11,
+        "expectedViableDescendantsInitial12": 1.482537366501702,
+        "probBothViableDaughtersFirstCycle": 0.4831528186934896
+      },
+      {
+        "aOff": 0.3,
+        "tOff": 30,
+        "rho": 1.4828442984852883,
+        "lower": 1.4828442984196415,
+        "upper": 1.4828442985509351,
+        "iterations": 5,
+        "expectedViableDescendantsInitial12": 1.4853783001686076,
+        "probBothViableDaughtersFirstCycle": 0.48609858027144737
+      },
+      {
+        "aOff": 0.3,
+        "tOff": 100,
+        "rho": 1.4829455494055614,
+        "lower": 1.4829455494055561,
+        "upper": 1.4829455494055668,
+        "iterations": 3,
+        "expectedViableDescendantsInitial12": 1.484844827662582,
+        "probBothViableDaughtersFirstCycle": 0.48605784691030235
+      },
+      {
+        "aOff": 0.3,
+        "tOff": 200,
+        "rho": 1.4818213490454761,
+        "lower": 1.481821349045465,
+        "upper": 1.4818213490454875,
+        "iterations": 2,
+        "expectedViableDescendantsInitial12": 1.4837191382422414,
+        "probBothViableDaughtersFirstCycle": 0.4856893666979579
+      }
+    ],
+    "sensitivity": [
+      {
+        "N": 8,
+        "m": 2,
+        "rho": 0.8437589302998774,
+        "lower": 0.843758930299877,
+        "upper": 0.8437589302998777,
+        "iterations": 3
+      },
+      {
+        "N": 8,
+        "m": 4,
+        "rho": 0.5059252986991181,
+        "lower": 0.505925298699118,
+        "upper": 0.5059252986991181,
+        "iterations": 3
+      },
+      {
+        "N": 12,
+        "m": 2,
+        "rho": 1.2887681328195326,
+        "lower": 1.2887681328194283,
+        "upper": 1.288768132819637,
+        "iterations": 3
+      },
+      {
+        "N": 12,
+        "m": 4,
+        "rho": 1.0417396823283176,
+        "lower": 1.0417396823283156,
+        "upper": 1.0417396823283196,
+        "iterations": 3
+      },
+      {
+        "N": 12,
+        "m": 6,
+        "rho": 0.6434552778253662,
+        "lower": 0.643455277825366,
+        "upper": 0.6434552778253664,
+        "iterations": 3
+      },
+      {
+        "N": 24,
+        "m": 2,
+        "rho": 1.4951117736620416,
+        "lower": 1.495111773661972,
+        "upper": 1.4951117736621111,
+        "iterations": 3
+      },
+      {
+        "N": 24,
+        "m": 4,
+        "rho": 1.4829455494055614,
+        "lower": 1.4829455494055561,
+        "upper": 1.4829455494055668,
+        "iterations": 3
+      },
+      {
+        "N": 24,
+        "m": 6,
+        "rho": 1.4081086065235002,
+        "lower": 1.4081086065234996,
+        "upper": 1.4081086065235007,
+        "iterations": 3
+      },
+      {
+        "N": 48,
+        "m": 2,
+        "rho": 1.4999945976903621,
+        "lower": 1.4999945976903613,
+        "upper": 1.4999945976903633,
+        "iterations": 3
+      },
+      {
+        "N": 48,
+        "m": 4,
+        "rho": 1.4999912348061548,
+        "lower": 1.4999912347545195,
+        "upper": 1.4999912348577902,
+        "iterations": 2
+      },
+      {
+        "N": 48,
+        "m": 6,
+        "rho": 1.4999173874808385,
+        "lower": 1.4999173874750744,
+        "upper": 1.4999173874866025,
+        "iterations": 2
+      }
+    ],
+    "pSweep": [
+      {
+        "pSplit": 0,
+        "rho": 0.9991790358138894,
+        "lower": 0.9991790358138889,
+        "upper": 0.99917903581389,
+        "iterations": 3
+      },
+      {
+        "pSplit": 0.05,
+        "rho": 1.0475556932452599,
+        "lower": 1.047555693245259,
+        "upper": 1.047555693245261,
+        "iterations": 3
+      },
+      {
+        "pSplit": 0.1,
+        "rho": 1.095932348850738,
+        "lower": 1.0959323488507366,
+        "upper": 1.0959323488507395,
+        "iterations": 3
+      },
+      {
+        "pSplit": 0.25,
+        "rho": 1.241062306847017,
+        "lower": 1.2410623068470144,
+        "upper": 1.24106230684702,
+        "iterations": 3
+      },
+      {
+        "pSplit": 0.5,
+        "rho": 1.4829455494055614,
+        "lower": 1.4829455494055561,
+        "upper": 1.4829455494055668,
+        "iterations": 3
+      },
+      {
+        "pSplit": 1,
+        "rho": 1.9667119911234856,
+        "lower": 1.9667119911234732,
+        "upper": 1.966711991123498,
+        "iterations": 3
+      }
+    ],
+    "frequencyComparison": {
+      "shortCycleP": 0.06696700846319259,
+      "shortRho": 1.0592273470501143,
+      "tenCycleGrowth": 1.7778366226017055,
+      "longRho": 1.4829455494055614
+    },
+    "monteCarlo": {
+      "reps": 10000,
+      "seed": 20261130,
+      "functional": 0.9988,
+      "throughout": 0.9854,
+      "functionalNoOld": 0.9981,
+      "meanOld": 0.0007,
+      "meanActive": 15.409
+    },
+    "checks": "11 analytic and stochastic consistency checks passed; uniformization Poisson tail checked per chunk; Perron interval recorded"
+  },
+  "motif": [
+    {
+      "p": 0.25,
+      "end": 0.00021361163817346096,
+      "long": 7.73070496506989e-12,
+      "both": 3.183280028462576e-12,
+      "union": 0.0002136116427208859
+    },
+    {
+      "p": 0.76,
+      "end": 0.3302221154908584,
+      "long": 0.014052408387483426,
+      "both": 0.009859697869553503,
+      "union": 0.3344148260087883
+    }
+  ],
+  "motifNote": "Exact probability under iid base synthesis model specified in Machatzke et al.; not sequencing data or probability of functional phenotype."
+}

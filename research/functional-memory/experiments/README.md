@@ -60,3 +60,15 @@ E13–E18 record previous conversation proposals; E19–E20 formalise the latest
 ## FM-004 execution status
 
 E15/E19 modelled theoretically, with explicit limitations (see [model](../analysis/fm004/README.md)); no rate estimated from empirical data. E13/E14 source comparison and conditional mass balance completed, chemistry compatibility not established. K01 main-text audit informs E01/E02 controls, does not identify F/N/P/H. E16–E18/E20 remain proposed. [Measurement contract and predeclared falsifiers](../measurement-and-falsifiers.md) governs further tests. No new laboratory work performed.
+
+## FM-005 — E21–E25
+
+| ID | Question | Discriminating comparison |
+| --- | --- | --- |
+| E21 | Can function survive while its actual active constituents are replaced? | Matched persistence-only control, measured label of functional carrier, continuous vs endpoint function. FM-Q18 theoretically modelled, empirical open. |
+| E22 | Can rare split events yield two functioning units and a later further copy? | Absolute daughter counts, threshold and lost daughters; no-split and terminal-fragmentation controls. FM-Q19 theoretical with imposed split, empirical open. |
+| E23 | Can a noncopying molecule change a unit's recovery and does the function persist when that molecule is replaced? | Matched chemistry and carrier identity, fresh vs retained mediator, separate loss, activity and recovery; Machatzke precedent. |
+| E24 | Does a division-like event actually create a functional descendant? | Time-resolved parent/daughter history, continued activity and renewal after separation, next cycle; compare dying fragments from C08. |
+| E25 | Does pulse timing change persistence vs first formation and subsequent reproduction? | Fixed documented total inputs, measured gate timing and independent histories; compare passive storage and external forcing. |
+
+All are prospective laboratory/data tests except the explicit synthetic model components. No new experiment executed. See [FM-005 sources](../reports/maintenance_sources_fm005.md).
