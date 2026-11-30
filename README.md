@@ -44,13 +44,14 @@ Each track preserves its assumptions, negative results, provenance and unresolve
 | `life thread T-11` | a thread's claims, questions and the conjectures resting on it |
 | `life orphans` | claims no conjecture rests on, threads with no question, questions that unblock nothing |
 | `life blocked` | the questions in work order, after everything that blocks them |
+| `life levels` | each register record's evidentiary level against how far its sources were actually read |
 | `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |
 | `life grep <pattern>` | search the records rather than the assembled text |
 | `life diff v3.2` | **what changed in meaning** since a tag: records added, fields changed, counts moved |
 
 `life diff` exists because the revision history was being written from memory. Its output is the row.
 
-Two of this repository's more uncomfortable facts came from `life orphans`: 28 of 81 claims underpin no conjecture, and 16 of 20 questions unblock nothing.
+Two of this repository's more uncomfortable facts came from `life orphans`: 28 of 81 claims underpin no conjecture, and 16 of 20 questions unblock nothing. A third came from `life levels`, added in v3.7: **the paper's only remaining record at evidentiary level 4 rests on a source we have read only the abstract of**, and 16 of 21 records name no source in their frontmatter at all. That last gap is why three records could carry level 4 on abstracts for four versions without anything noticing — the papers were in the prose, so nothing was hidden, but nothing was computable either.
 
 ## Guarding the build
 

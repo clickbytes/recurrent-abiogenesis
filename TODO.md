@@ -42,6 +42,10 @@ The object search has failed from six independent directions; the transition was
 
 **[work] Q-025, Q-027.** Q-025 gained two partial precedents in v3.6 — HDV insertions removed with replication restored, and a PSTVd mutant regaining infectivity — both loss and restoration within a lineage that never left the competent world, which is weaker than the question asks. Q-027's sweep has begun: the audit found Baugh 2001, Gholamalipour 2018, Nagpal 2026, Krakow 1969, Altmann 1994, Lehmann 2007 and Wagner 2013, the last of which cuts against us, since Pol II extension of B2 RNA **destabilises** it. So copying and persistence need separate measurements.
 
+**[work] Sixteen of twenty-one register records name no source in their frontmatter.** `life levels`, added in v3.7, lists them. The papers are named in each record's prose, so this is transcription rather than research, and it is what let three records carry evidentiary level 4 on abstracts for four versions with nothing able to see it. The validator now refuses a level 4 record with no source; the other levels are unprotected until the field is filled.
+
+**[work] `jain2020` is the whole of the paper's level 4 standing and we have read its abstract.** v3.7 gives it a reading level for the first time. The audit read the full text and we have not, so every figure from it is secondhand, and the supplementary tables S1/S5 and figure S7 are unread by anyone involved. Q-028 asks this paper the cis/trans question first.
+
 **[work] The two full texts the audit read and we did not**, which is a new kind of debt: Biebricher and Luce 1996 and Miller 2013 are cited in v3.6 at reading level secondary for figures the audit took from the primary text. Every number from them is secondhand until obtained.
 
 **[work] Document the register's searches**, now as maintenance of an annex rather than of the centre of the argument.

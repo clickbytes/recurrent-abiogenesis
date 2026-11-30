@@ -243,6 +243,37 @@ def main():
         ok("questions", "%d questions, each with steps consistent with its status"
            % len(questions))
 
+    # levels
+    # The vocabulary the register uses, and nothing else. "2-3" is a record
+    # whose level is bounded but not settled; "N" is documented in Supplement
+    # D as no sequence ever obtained, listed but never ranked. A plain integer
+    # is the ordinary case. A typo here used to pass silently.
+    LEVELS = {"1": 1, "2": 2, "2-3": 3, "3": 3, "4": 4, "N": None}
+    for path, fm, _ in records:
+        if not fm:
+            continue
+        raw = str(fm.get("level", ""))
+        if raw not in LEVELS:
+            fail("levels", "%s has level %r, which is not one of %s"
+                 % (path, raw, ", ".join(sorted(LEVELS))))
+            continue
+        top = LEVELS[raw]
+        # Level 4 is a claim about a particular paper: that an identified,
+        # non-replicating precursor was observed in the same vessel. A record
+        # making it must name the paper. Three records carried it for four
+        # versions on sources read only as abstracts, and nothing could see it
+        # because records recorded no source at all.
+        if top == 4 and not atoms.aslist(fm, "cites"):
+            fail("levels", "%s claims evidentiary level 4 and names no source in "
+                           "its frontmatter" % path)
+    if not failed("levels"):
+        at4 = sum(1 for _, fm, _ in records
+                  if fm and LEVELS.get(str(fm.get("level"))) == 4)
+        sourced = sum(1 for _, fm, _ in records if fm and atoms.aslist(fm, "cites"))
+        ok("levels", "%d records use the level vocabulary; %d at level 4, each "
+                     "naming its source; %d of %d name any source"
+           % (len(records), at4, sourced, len(records)))
+
     # paths
     cited = set(re.findall(
         r"`((?:analysis|figures|sources|tools|claims|threads|decisions|questions|"

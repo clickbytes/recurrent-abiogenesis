@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 2 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-26 of 92 steps complete across 28 questions.
+26 of 95 steps complete across 28 questions.
 
 ## The dependency graph
 
@@ -21,14 +21,14 @@ Q-001  At what rate do replicon lineages appear and disappear in nature?
   └─ unblocks Q-010  Can a precursor and its product be captured in one series…
 Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
-  └─ unblocks Q-023  Do the five level 4 products share a recognisable property?
+  └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 Q-020  Which presences and absences in the public data can be trusted?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
 Q-022  In a closed vessel, what is the rate at which a product becomes a…
-  └─ unblocks Q-023  Do the five level 4 products share a recognisable property?
-Q-023  Do the five level 4 products share a recognisable property?
+  └─ unblocks Q-023  Do the laboratory products share a recognisable property?
+Q-023  Do the laboratory products share a recognisable property?
   └─ unblocks Q-024  Does the density of a competence signature predict where…
 Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-020  Which presences and absences in the public data can be…
@@ -116,19 +116,22 @@ Full entry: [`questions/Q-021.md`](questions/Q-021.md)
 
 **open** · threads T-02, T-11 · unblocks Q-023 · blocked by Q-021
 
-Where it stands: **This is the measurement that dissolves the influx problem rather than working around it.** The non-identifiability defeating every time series — that an appearance may be an arrival — is a property of open systems. In a closed vessel λ influx is zero by definition, so this yields exactly the quantity no series can give. It would also be the first value this paper has ever had for *p* in Section 25, whose table…
+Where it stands: ~~This is the measurement that dissolves the influx problem rather than working around it. In a closed vessel λ influx is zero by definition. It would also be the first value this paper has ever had for *p*.~~ **All three claims withdrawn in version 3.6; this entry was left contradicting the decisions taken in the same version and is corrected in 3.7.** What stands instead: - Closure removes influx **from the…
 
-Closes when: Events per unit of polymerase per unit of template pool per hour, with a cellular polymerase and a defined pool of non-replicating RNA.
+Closes when: Events per unit of polymerase per unit of template pool per hour, with a cellular polymerase and a defined pool of non-replicating RNA — **against a measured process background**, without which a rate is not interpretable (D-0018).
 
+- [ ] Q-028 answered from the literature first: does any published system show copying in *trans* at all
+- [ ] *Cis* and *trans* distinguished by a validated read-out, before any rate work
+- [ ] One event defined, and a minimum interesting rate stated — both marked `[decide]`, neither derivable from the records
+- [ ] Process background and detection delay calibrated across the whole preparation and read-out (D-0018)
 - [ ] Vessel, polymerase and template pool specified
-- [ ] Second-round templating distinguished from continued first-round synthesis
-- [ ] A rate with an interval, or a measured zero with a stated floor
+- [ ] A rate with an interval, or a measured zero with a stated floor **and a stated background**
 
 > ⚠ Zero events with modern enzymes is a real negative result and must be reported as one. The rate obtained is for the enzymes and conditions used and does not transfer to a natural setting without the exposure term of Q-026.
 
 Full entry: [`questions/Q-022.md`](questions/Q-022.md)
 
-### [ ] Q-023 · Do the five level 4 products share a recognisable property?
+### [ ] Q-023 · Do the laboratory products share a recognisable property?
 
 **open** · threads T-11, T-12 · unblocks Q-024 · blocked by Q-022
 

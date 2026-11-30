@@ -475,10 +475,57 @@ def cmd_diff(args):
     return 0
 
 
+def cmd_levels(args):
+    """Each register record's evidentiary level against how far its sources were
+    read. The two drifted apart for four versions and nothing could see it,
+    because records carried no machine-readable source at all."""
+    import refs
+    bib = refs.load_bib()
+    index = atoms.load_all()
+    LEVELS = {"1": 1, "2": 2, "2-3": 3, "3": 3, "4": 4, "N": None}
+    # a record is only as good as its BEST source: one full reading establishes
+    # a fact, and a second partial reading does not weaken it
+    RANK = {"full text": 3, "abstract": 2, "search extract": 1, "secondary": 0}
+
+    def sort_key(a):
+        top = LEVELS.get(str(a["fields"].get("level")))
+        return (0 if top is None else 1, -(top or 0), a["id"])
+
+    recs = sorted((a for a in index.values() if a["kind"] == "record"), key=sort_key)
+    head("%d register records, by evidentiary level" % len(recs))
+    print("  %-5s %-6s %-18s %s" % ("id", "level", "best source read", "sources"))
+    gaps = []
+    for a in recs:
+        fm = a["fields"]
+        keys = atoms.aslist(fm, "cites")
+        raw = str(fm.get("level", "?"))
+        top = LEVELS.get(raw)
+        best, label = -1, DIM + "none recorded" + OFF
+        for k in keys:
+            lvl = (bib.get(k) or {}).get("readinglevel") or "unstated"
+            if RANK.get(lvl, -1) > best:
+                best, label = RANK.get(lvl, -1), lvl
+        if not keys:
+            gaps.append(a["id"])
+        flag = ""
+        if keys and top == 4 and best < 3:
+            flag = "  <-- level 4 on a source not read in full"
+        elif keys and top is not None and top >= 3 and best < 2:
+            flag = "  <-- level 3 on a secondary source"
+        print("  %-5s %-6s %-18s %s%s"
+              % (a["id"], raw, label, ", ".join(keys) or "-", flag))
+    if gaps:
+        print()
+        print("  " + DIM + "%d records name no source in frontmatter (%s)."
+              "\n  The paper is in their prose; it is not computable. Open work."
+              % (len(gaps), ", ".join(gaps)) + OFF)
+    return 0
+
+
 COMMANDS = {
     "stat": cmd_stat, "show": cmd_show, "thread": cmd_thread,
     "cites": cmd_cites, "uncited": cmd_uncited, "orphans": cmd_orphans,
-    "blocked": cmd_blocked, "grep": cmd_grep, "diff": cmd_diff,
+    "blocked": cmd_blocked, "levels": cmd_levels, "grep": cmd_grep, "diff": cmd_diff,
 }
 
 
