@@ -70,3 +70,16 @@ See [FM-004-PLAN.md](FM-004-PLAN.md). Incoming audit and rare/conditional copyin
 | FM-Q15 | Derive and check no-detection models for intermittent propagation of an existing unit versus delayed establishment of a new unit, including loss and shared environmental heterogeneity. | Open |
 | FM-Q16 | Audit source compatibility for olivine-produced DHA and mineral-history chemistry, quantified gap, required missing measurement and bounded inference. | Open; extends FM-Q04/Q07/Q12 |
 | FM-Q17 | Identify tests discriminating new competence from recovery/activation, passive retention and ordinary particle formation; predeclare scope of a negative conclusion. | Open; links FM-Q09/Q13 |
+
+## FM-004 results update — 2026-11-30
+
+| ID | Outcome and remaining work | Status |
+| --- | --- | --- |
+| FM-Q14 | Measurement contract defines F/N/P/H/A/O, denominators, conditions and detection calibration. | Answered operationally; case-specific calibration open |
+| FM-Q15 | Known gates, shared and independent Markov gates, first-event arrival and loss-aware copying models implemented, 11 checks + Monte Carlo. | Answered for specified theoretical models; empirical rates open |
+| FM-Q16 | Common DHA and mismatched conditions; mass-balance conditional calculations. Missing source SI and dose-response remain. | Open, advanced |
+| FM-Q09 | Main article text, methods and figure captions audited. Nine cycles not genealogical; K01 ordinary-chemistry control. SI/raw files and citation sweep pending. | Open, advanced |
+| FM-Q17 | Prospective tests and negative readings specified in measurement contract; no empirical intervention. | Design complete, empirical tests open |
+| FM-Q07/Q08/Q12/Q13 | No chemically calibrated establishment, transmitted variant, measured DHA enrichment or independent origin. | Open, unchanged |
+
+Next: recover the missing SI/raw tables and choose one compatible mineral module; define functional output and minimum effect before modelling or proposing experiments. Keep all inherited tasks and parent constraints. No generated parent question statuses changed.

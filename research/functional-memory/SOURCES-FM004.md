@@ -1,0 +1,17 @@
+# FM-004 source ledger
+
+2026-11-30. Distinguish new computations, current primary text reading, and incoming conversation-derived values. No source raw-data files retrieved.
+
+| Item | Read in this iteration | Not verified |
+| --- | --- | --- |
+| Parent v4.2 [abstract](https://github.com/clickbytes/recurrent-abiogenesis/blob/d9fcd8284b9112abfb2a8893e0287c6c70eb9fa2/manuscript/00a-abstract.md) and [D-0021](https://github.com/clickbytes/recurrent-abiogenesis/blob/d9fcd8284b9112abfb2a8893e0287c6c70eb9fa2/decisions/D-0021.md) | Read in immediately preceding discussion; parent snapshot confirmed before plan commit; distinguish origin and competence | Not a rerun of main programme |
+| Vinogradoff 2024 [primary PDF](https://ddd.uab.cat/pub/artpub/2024/308831/eric_mates_article.pdf), DOI 10.1016/j.epsl.2023.118558 | Main text methods, Table 1, §§3.1–3.3 excerpts including time/catalyst reversal. PDF screenshot attempts returned cache miss. | [SI](https://ars.els-cdn.com/content/image/1-s2.0-S0012821X23005691-mmc1.pdf) both query/no-query variants inaccessible; exact S1 DHA and sum values from incoming audit, not independent extraction. Computation dataset DOI 10.19061/iochem-bd-6-243 is identified in main text, not downloaded. |
+| de Jong 2025 DOI 10.1002/anie.202504659; [German edition same study](https://doi.org/10.1002/ange.202504659) | Indexed primary abstract, standardized mixture, repeated-batch explanation, readout and mineral list; publisher direct 403, PMC browser gate | [SI](https://pmc-oa-opendata.s3.amazonaws.com/PMC12124346.1/ANIE-64-e202504659-s001.pdf) cache miss and alternate publisher suppinfo inaccessible; exact history protocol, temperature/dose-response not independently verified |
+| Matreux 2024 [primary HTML](https://doi.org/10.1038/s41586-024-07193-7) | Indexed methods, Fig 4 caption and conclusion on relative concentration/absolute enrichment | No raw tables; no verified DHA-specific result |
+| Wu 2016 [primary HTML](https://www.nature.com/articles/srep28817), [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4923871/) | Abstract, all seven figures' text/captions, methods incl. DLS, TEM, XRD, proteomics/statistics and discussion. Primary text audit completed within this boundary. | Supplement DOC cache miss; PMC file variants inaccessible; source data and figures not digitized; PDF screenshots of Nature and VLIZ mirrors failed. Complete citation network not retrieved. |
+| Jin, Liu, vesicle selection, prior model checks | Inherited from FM-001/002 and incoming agent; not new full-text read | Open gaps remain in prior ledgers |
+| [FM-004 calculations](analysis/fm004/README.md) | Actual execution in V8, analytic assertions and 50,000 MC histories | No measured rates, empirical fit, new natural or laboratory observations; no FM-002 rerun or main build |
+ 
+Access log: local container requests for Vinogradoff SI, de Jong SI, Wu DOC and Europe PMC XML returned DNS resolution failure. Web searches on exact K01 title/DOI and terms follow up/citations/supplement mostly returned source article/metadata; no comprehensive citation graph established. No author contact or external data access request made.
+
+Source values in the incoming audit and any arithmetic using them are labelled as such. Negative results from the source papers and alternative interpretations preserved. Do not confuse an inaccessible file with nonexistent data, and do not claim novelty or absence of a published experiment from this bounded search.

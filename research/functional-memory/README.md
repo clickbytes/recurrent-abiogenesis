@@ -1,6 +1,6 @@
 # Functional memory before template replication
 
-**Branch research programme, current planning iteration FM-004 — 2026-11-30. Unpublished; theoretical programme, prior data reanalysis and new research plan, not peer reviewed.**
+**Branch research programme, current iteration FM-004 — 2026-11-30. Unpublished; theoretical results and bounded source audits, not peer reviewed.**
 
 This programme develops the original question of [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis/tree/master): is life still arising, and did it ever stop? It moves the search upstream, to processes that may precede hereditary propagation. It does not redefine ordinary chemistry as life or replace H0a, H0b, S1–S3, or the main manuscript's origination-rate question.
 
@@ -14,6 +14,12 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
+| [FM-004-PL.md](FM-004-PL.md) | Current Polish results: rare events, shared opportunities, endpoint definitions and mineral/K01 audits. |
+| [measurement-and-falsifiers.md](measurement-and-falsifiers.md) | Measurement contract, denominators, controls and prospective falsifiers. |
+| [analysis/fm004/README.md](analysis/fm004/README.md) | Rare and conditional event models, exact results and 50,000-history check. |
+| [reports/mineral_bridge_fm004.md](reports/mineral_bridge_fm004.md) | DHA compatibility, conditional mass balance and missing measurements. |
+| [reports/k01_audit_fm004.md](reports/k01_audit_fm004.md) | Main-text K01 audit; ordinary-chemistry control, unresolved supplements and source data. |
+| [SOURCES-FM004.md](SOURCES-FM004.md) | Verified scope, inherited audit values and access failures. |
 | [FM-004-PLAN.md](FM-004-PLAN.md) | Incoming audit, rare/conditional propagation distinction, ordered next work. |
 | [FM-003-PL.md](FM-003-PL.md) | Polish research plan: overlooked precursors, experimental questions, archive and classification audits, and next work order. |
 | [candidates/README.md](candidates/README.md) | Six candidate classes, conventional explanations, controls and per-object assessment template. |
@@ -36,6 +42,7 @@ From the repository root:
 ```sh
 python research/functional-memory/analysis/model.py
 python research/functional-memory/analysis/fm002/run_all.py
+node research/functional-memory/analysis/fm004/model.js
 ```
 
 ## Iteration log
@@ -46,6 +53,8 @@ python research/functional-memory/analysis/fm002/run_all.py
 - FM-002 documentation (2026-11-30): archived the complete Polish synthesis as `FM-002-PL.md`, alongside the previously committed technical report, audit reports, code and analysed source data. Documentation only; no new calculation or change in evidentiary standing.
 
 - FM-003 planning (2026-11-30): documented the proposed observation/classification track alongside FM-A/FM-B. Added six object classes, twelve experimental questions, source/archive leads, assessment template and work order. No new empirical discovery or calculation; first priority is the K01 source audit, with K06/FM-A in parallel.
+
+- FM-004 results (2026-11-30): defined measurement endpoints, derived known/intermittent opportunity and loss-aware first-event models, ran 50,000 gate-history checks, compared mineral protocols and completed bounded K01 main-text audit. K01 retained as ordinary-chemistry control. SI and raw-data gaps remain open; no change to independent-origin evidence.
 
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 
@@ -66,3 +75,7 @@ Retain FM-D001 and FM-D002. Extend candidate selection to nonliving structures, 
 ## FM-D004 — Distinguish non-observation, rarity, and acquisition (2026-11-30)
 
 The branch covers functional renewal with no observed copying, delayed first establishment, and rare or condition-dependent copying of established units. They require separate measures and controls. Adopt parent D-0021 as a boundary on inference; no competence count is promoted to an independent-origin count. FM-004 planning records incoming audit and ordered tasks; new results will be reported separately. Earlier questions remain open.
+
+## FM-D005 — Use measured opportunities and independent settings (2026-11-30)
+
+Do not infer absence from observation time alone, count particle units as descendants, or treat a common environmental gate as independent per object. Distinguish origin, establishment, activation and copying. Retain K01 as a negative morphological control, with unmeasured functions open. Source audits must record inaccessible SI rather than closing an empirical question by assertion. See FM-004 results and measurement contract.

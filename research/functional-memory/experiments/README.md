@@ -56,3 +56,7 @@ proposed / prior-study-identified / data-available / data-unavailable / reanalys
 | E20 | Does a candidate maintain function without observed copying? | Measure function and material renewal independently of new-unit counts, test passive retention and external recreation. |
 
 E13–E18 record previous conversation proposals; E19–E20 formalise the latest scope. All are open. See [FM-004 plan](../FM-004-PLAN.md).
+
+## FM-004 execution status
+
+E15/E19 modelled theoretically, with explicit limitations (see [model](../analysis/fm004/README.md)); no rate estimated from empirical data. E13/E14 source comparison and conditional mass balance completed, chemistry compatibility not established. K01 main-text audit informs E01/E02 controls, does not identify F/N/P/H. E16–E18/E20 remain proposed. [Measurement contract and predeclared falsifiers](../measurement-and-falsifiers.md) governs further tests. No new laboratory work performed.
