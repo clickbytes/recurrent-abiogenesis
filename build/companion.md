@@ -48,13 +48,13 @@ Not the relation. Two things that follow from it and are not, as far as this pro
 
 Computed from the records, not asserted. The field was added in version 4.3, when the main paper's taxonomy of novelty was finally joined to its instruments.
 
-| Meaning of *new* | Records | What it asserts |
+| Znaczenie słowa „nowy” | Wpisy | Co stwierdza |
 | --- | --- | --- |
-| New to science | **1** | previously undescribed; says nothing about origin |
-| A new heritable state | **1** | Section 1.4: not the beginning of a living system |
-| A new unit of propagation | **5** | pre-existing material transmitting its variants a different way, or partners forming one reproducing organisation |
-| Abiogenesis in the strong sense | **0** | a hereditary system from non-living chemistry, inheriting from no existing lineage |
-| Undetermined | **14** | what this register exists to hold |
+| Nowy dla nauki | **1** | wcześniej nieopisany; nie mówi nic o początku |
+| Nowy stan dziedziczny | **1** | Sekcja 1.4: nie początek układu żywego |
+| Nowa jednostka propagacji | **5** | istniejący wcześniej materiał przekazujący swoje warianty w inny sposób albo partnerzy tworzący jedną rozmnażającą się organizację |
+| Abiogeneza w sensie mocnym | **0** | układ dziedziczny z chemii nieożywionej, niedziedziczący po żadnej istniejącej linii |
+| Nierozstrzygnięte | **14** | to, co ten rejestr ma przechowywać |
 | | **21** | |
 
 **Read the fourth row first: it is zero, and it is what the main paper's title claims.** The five records at the third meaning are the laboratory systems; the one at the second is the yeast prion state; the fourteen undetermined are what the register exists to hold, and their status is exactly what has not been established about them.

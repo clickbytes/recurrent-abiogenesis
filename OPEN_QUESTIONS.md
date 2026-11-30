@@ -1,67 +1,67 @@
-# Open questions
+# Otwarte pytania
 
-**Generated from `questions/` by `tools/questions.py`. Do not edit by hand.**
+**Generowane z `questions/` przez `tools/questions.py`. Nie edytować ręcznie.**
 
-This is the branch point: where the thinking forks, what each fork would need to close, and what closing it would unblock. The same records render Section 22 of the manuscript.
+To jest punkt rozgałęzienia: gdzie myślenie się rozwidla, czego każde rozwidlenie potrzebuje, żeby się zamknąć, i co jego zamknięcie odblokuje. Te same rekordy renderują Sekcję 22 manuskryptu.
 
-| Status | Count | Meaning |
+| Status | Liczba | Znaczenie |
 | --- | --- | --- |
-| `open` | 19 | work can start now |
-| `proposed` | 6 | raised, not yet argued in the manuscript |
-| `answered` | 5 | settled as posed, residual task remains |
-| `closed` | 3 | nothing left |
+| `open` | 19 | pracę można zacząć teraz |
+| `proposed` | 6 | postawione, jeszcze nieomówione w manuskrypcie |
+| `answered` | 5 | rozstrzygnięte w postawionej formie, zostało zadanie |
+| `closed` | 3 | nic nie zostało |
 
-35 of 128 steps complete across 33 questions.
+Wykonanych kroków: 35 z 128, w 33 pytaniach.
 
-## The dependency graph
+## Graf zależności
 
 ```
 Q-001  At what rate do replicon lineages appear and disappear in nature?
-  └─ unblocks Q-007  Is there any detector that does not assume the answer?
-  └─ unblocks Q-010  Can a precursor and its product be captured in one series…
+  └─ odblokowuje Q-007  Is there any detector that does not assume the answer?
+  └─ odblokowuje Q-010  Can a precursor and its product be captured in one series…
 Q-029  Does conditional replication make this paper's category of an origin…
-  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
-  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+  └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
+  └─ odblokowuje Q-022  In a closed vessel, what is the rate at which a product…
 Q-030  Should what was never done be a kind of record, and what else is the…
-  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
-  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+  └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
+  └─ odblokowuje Q-022  In a closed vessel, what is the rate at which a product…
 Q-033  Is Line 11's mechanism incapacity or removal: do beginnings stall,…
-  └─ unblocks Q-026  What is the effective exposure of every search ever run?
-  └─ unblocks Q-009  Does the biosphere raise or lower the rate, and can the…
+  └─ odblokowuje Q-026  What is the effective exposure of every search ever run?
+  └─ odblokowuje Q-009  Does the biosphere raise or lower the rate, and can the…
 Q-020  Which presences and absences in the public data can be trusted?
-  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+  └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
 Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
-  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+  └─ odblokowuje Q-022  In a closed vessel, what is the rate at which a product…
 Q-022  In a closed vessel, what is the rate at which a product becomes a…
-  └─ unblocks Q-023  Do the laboratory products share a recognisable property?
+  └─ odblokowuje Q-023  Do the laboratory products share a recognisable property?
 Q-023  Do the laboratory products share a recognisable property?
-  └─ unblocks Q-024  Does the density of a competence signature predict where…
+  └─ odblokowuje Q-024  Does the density of a competence signature predict where…
 Q-026  What is the effective exposure of every search ever run?
-  └─ unblocks Q-020  Which presences and absences in the public data can be…
+  └─ odblokowuje Q-020  Which presences and absences in the public data can be…
 Q-013  Are species boundaries in the simplest organisms set by data or by a…
-  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+  └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
-  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+  └─ odblokowuje Q-001  At what rate do replicon lineages appear and disappear in…
 Q-031  On a soda lake shore watched through one re-flooding, does a…
-  └─ unblocks Q-026  What is the effective exposure of every search ever run?
+  └─ odblokowuje Q-026  What is the effective exposure of every search ever run?
 Q-032  Has any single particle or microgel been watched keeping an activity…
-  └─ unblocks Q-029  Does conditional replication make this paper's category of…
+  └─ odblokowuje Q-029  Does conditional replication make this paper's category of…
 Q-028  Are the three reports of RNA appearing without an added template one…
-  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
-  └─ unblocks Q-023  Do the laboratory products share a recognisable property?
+  └─ odblokowuje Q-022  In a closed vessel, what is the rate at which a product…
+  └─ odblokowuje Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-027, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+niezależne: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-027, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
-## The questions
+## Pytania
 
 ### [ ] Q-001 · At what rate do replicon lineages appear and disappear in nature?
 
-**open** · threads T-03, T-11 · unblocks Q-007, Q-010 · blocked by Q-017, Q-020
+**open** · wątki T-03, T-11 · odblokowuje Q-007, Q-010 · zablokowane przez Q-017, Q-020
 
-Where it stands: The design is standard in virome work and the adjacent rates are published. The quantity itself has never been reported — including in the cohort where obelisk-alpha was first found, where persistence was measured and acquisition was not. Datasets: PRJNA398089 (762 runs, 104 donors, 98 with 3 or more dates), PRJEB90671 and PRJEB90631 (33 dates, one station, polyA-selected), PRJEB12234, ERP000118.
+Stan: The design is standard in virome work and the adjacent rates are published. The quantity itself has never been reported — including in the cohort where obelisk-alpha was first found, where persistence was measured and acquisition was not. Datasets: PRJNA398089 (762 runs, 104 donors, 98 with 3 or more dates), PRJEB90671 and PRJEB90631 (33 dates, one station, polyA-selected), PRJEB12234, ERP000118.
 
-Closes when: A fitted appearance rate with an interval, against a measured detection floor — including a rate indistinguishable from zero, which would be the first real upper bound on origination in the present.
+Zamyka się, gdy: A fitted appearance rate with an interval, against a measured detection floor — including a rate indistinguishable from zero, which would be the first real upper bound on origination in the present.
 
 - [ ] **The event defined before anything is counted**: first detection, colonisation of a host, activation of material already present, appearance of a variant, or acquisition of a propagation route. These are different events and the model must say which
 - [ ] Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
@@ -73,13 +73,13 @@ Closes when: A fitted appearance rate with an interval, against a measured detec
 
 > ⚠ **Added in version 3.2, and it is a constraint on the model rather than on the data.** Three sampling dates and a fixed similarity threshold do not by themselves identify the parameters of a two-state model, and the quantity being modelled must be fixed first: the presence of one unit is not the same quantity as the number of units, and the two are not interchangeable. Published work on occupancy models also shows…
 
-Full entry: [`questions/Q-001.md`](questions/Q-001.md)
+Pełny rekord: [`questions/Q-001.md`](questions/Q-001.md)
 
 ### [ ] Q-029 · Does conditional replication make this paper's category of an origin event incoherent?
 
-**open** · threads T-11, T-13 · unblocks Q-001, Q-022
+**open** · wątki T-11, T-13 · odblokowuje Q-001, Q-022
 
-Closes when: - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part…
+Zamyka się, gdy: - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part…
 
 - [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
 - [x] The test of Section 4.3 gains a fourth part (D-0022)
@@ -92,13 +92,13 @@ Closes when: - A statement of what distinguishes an acquisition of competence th
 - [ ] Record what each record's replication is conditional on
 - [ ] Build the negative control set: things that pass parts 1 to 3 and are known not to be beginnings
 
-Full entry: [`questions/Q-029.md`](questions/Q-029.md)
+Pełny rekord: [`questions/Q-029.md`](questions/Q-029.md)
 
 ### [ ] Q-030 · Should what was never done be a kind of record, and what else is the structure failing to hold?
 
-**open** · threads T-13 · unblocks Q-001, Q-022
+**open** · wątki T-13 · odblokowuje Q-001, Q-022
 
-Closes when: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a…
+Zamyka się, gdy: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a…
 
 - [ ] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it
 - [ ] A falsifier for each of the 81 clues, or a stated reason why a clue needs none
@@ -108,13 +108,13 @@ Closes when: A decision, because a new kind is a reformulation of the structure 
 
 > ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions, nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
 
-Full entry: [`questions/Q-030.md`](questions/Q-030.md)
+Pełny rekord: [`questions/Q-030.md`](questions/Q-030.md)
 
 ### [ ] Q-033 · Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?
 
-**open** · threads T-11, T-08 · unblocks Q-026, Q-009
+**open** · wątki T-11, T-08 · odblokowuje Q-026, Q-009
 
-Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a beginning is proposed — sediment above all, where the project has recorded that no figure exists. - A test that separates the two readings. The most promising: under incapacity, simple hereditary systems should be **abundant and…
+Zamyka się, gdy: - A loss rate for an unmaintained nucleic acid in a setting where a beginning is proposed — sediment above all, where the project has recorded that no figure exists. - A test that separates the two readings. The most promising: under incapacity, simple hereditary systems should be **abundant and…
 
 - [ ] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
 - [ ] The three half-lives obtained at full-text level; they are currently held from an audit
@@ -124,15 +124,15 @@ Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a
 
 > ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
 
-Full entry: [`questions/Q-033.md`](questions/Q-033.md)
+Pełny rekord: [`questions/Q-033.md`](questions/Q-033.md)
 
 ### [ ] Q-020 · Which presences and absences in the public data can be trusted?
 
-**open** · threads T-06 · unblocks Q-001
+**open** · wątki T-06 · odblokowuje Q-001
 
-Where it stands: **The first task in the programme as of version 3.2 (D-0015).** One deposit is suitable: 41 sequencing runs — 27 RNA-seq, 8 whole-genome and 6 amplicon — covering derivatives of a known obelisk host that the original authors describe as positive and negative, together with medium controls. Nine total-RNA libraries, three of each kind, are enough to begin. Metadata have been checked; no raw reads have been analysed.…
+Stan: **The first task in the programme as of version 3.2 (D-0015).** One deposit is suitable: 41 sequencing runs — 27 RNA-seq, 8 whole-genome and 6 amplicon — covering derivatives of a known obelisk host that the original authors describe as positive and negative, together with medium controls. Nine total-RNA libraries, three of each kind, are enough to begin. Metadata have been checked; no raw reads have been analysed.…
 
-Closes when: A map of the conditions under which a known presence becomes a negative result, and under which a negative control produces an apparent positive, reported per pipeline stage. A finding that every pipeline tested is stable across a stated range is equally useful, since it is what later dynamics…
+Zamyka się, gdy: A map of the conditions under which a known presence becomes a negative result, and under which a negative control produces an apparent positive, reported per pipeline stage. A finding that every pipeline tested is stable across a stated range is equally useful, since it is what later dynamics…
 
 - [x] Deposit identified and its metadata checked (v3.2)
 - [ ] Nine total-RNA libraries analysed through each candidate pipeline
@@ -142,15 +142,15 @@ Closes when: A map of the conditions under which a known presence becomes a nega
 
 > ⚠ The derivatives and the preparation variants are not independent instances of an obelisk arising, and the preparation variants differ in working day and fragmentation, so comparing them evaluates whole procedures rather than single factors. Six of the long-read sets are sequenced RT-PCR products rather than native long RNA. Read-level dilution locates a computational failure point; it does not reproduce extraction…
 
-Full entry: [`questions/Q-020.md`](questions/Q-020.md)
+Pełny rekord: [`questions/Q-020.md`](questions/Q-020.md)
 
 ### [ ] Q-021 · What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish?
 
-**open** · threads T-02, T-03 · unblocks Q-022
+**open** · wątki T-02, T-03 · odblokowuje Q-022
 
-Where it stands: **Stage 0 was begun in version 3.5 and it cost the review that raised it its central claim.** Both abstracts were obtained; **neither full text is reachable from this machine.** The open-access route fails because the 1973 article is in PMC but outside the machine-readable subset, Europe PMC returns an error for its full text, the scanned PDF is behind a bot check, and the 2001 paper is behind a publisher paywall.…
+Stan: **Stage 0 was begun in version 3.5 and it cost the review that raised it its central claim.** Both abstracts were obtained; **neither full text is reachable from this machine.** The open-access route fails because the 1973 article is in PMC but outside the machine-readable subset, Europe PMC returns an error for its full text, the scanned PDF is behind a bot check, and the 2001 paper is behind a publisher paywall.…
 
-Closes when: Full texts of both, read for: how many molecular generations were demonstrated, what contamination controls were run, and what the history of the starting material was.
+Zamyka się, gdy: Full texts of both, read for: how many molecular generations were demonstrated, what contamination controls were run, and what the history of the starting material was.
 
 - [x] Both abstracts obtained verbatim (v3.5)
 - [ ] Both full texts obtained — **not reachable from this machine**; needs a browser session or institutional access
@@ -161,15 +161,15 @@ Closes when: Full texts of both, read for: how many molecular generations were d
 
 > ⚠ An afternoon of reading with no material cost, and the stake is that the project either inherits a model and skips three stages, or learns precisely what is missing. Either outcome moves it; no other cheap result can.
 
-Full entry: [`questions/Q-021.md`](questions/Q-021.md)
+Pełny rekord: [`questions/Q-021.md`](questions/Q-021.md)
 
 ### [ ] Q-022 · In a closed vessel, what is the rate at which a product becomes a template for a second round?
 
-**open** · threads T-02, T-11 · unblocks Q-023 · blocked by Q-021
+**open** · wątki T-02, T-11 · odblokowuje Q-023 · zablokowane przez Q-021
 
-Where it stands: ~~This is the measurement that dissolves the influx problem rather than working around it. In a closed vessel λ influx is zero by definition. It would also be the first value this paper has ever had for *p*.~~ **All three claims withdrawn in version 3.6; this entry was left contradicting the decisions taken in the same version and is corrected in 3.7.** What stands instead: - Closure removes influx **from the…
+Stan: ~~This is the measurement that dissolves the influx problem rather than working around it. In a closed vessel λ influx is zero by definition. It would also be the first value this paper has ever had for *p*.~~ **All three claims withdrawn in version 3.6; this entry was left contradicting the decisions taken in the same version and is corrected in 3.7.** What stands instead: - Closure removes influx **from the…
 
-Closes when: Events per unit of polymerase per unit of template pool per hour, with a cellular polymerase and a defined pool of non-replicating RNA — **against a measured process background**, without which a rate is not interpretable (D-0018).
+Zamyka się, gdy: Events per unit of polymerase per unit of template pool per hour, with a cellular polymerase and a defined pool of non-replicating RNA — **against a measured process background**, without which a rate is not interpretable (D-0018).
 
 - [x] Q-028 answered from the literature first: copying in *trans* is shown for one variant of one system, and extension in *trans* for another (v3.9)
 - [ ] *Cis* and *trans* distinguished by a validated read-out, before any rate work
@@ -180,15 +180,15 @@ Closes when: Events per unit of polymerase per unit of template pool per hour, w
 
 > ⚠ Zero events with modern enzymes is a real negative result and must be reported as one. The rate obtained is for the enzymes and conditions used and does not transfer to a natural setting without the exposure term of Q-026.
 
-Full entry: [`questions/Q-022.md`](questions/Q-022.md)
+Pełny rekord: [`questions/Q-022.md`](questions/Q-022.md)
 
 ### [ ] Q-023 · Do the laboratory products share a recognisable property?
 
-**open** · threads T-11, T-12 · unblocks Q-024 · blocked by Q-022
+**open** · wątki T-11, T-12 · odblokowuje Q-024 · zablokowane przez Q-022
 
-Where it stands: Raised by the audit of version 3.4, which observed that the five agree in shape: an ordinary molecule that was doing something else becomes a template in the presence of a polymerase already present for another reason. Anything they share is searchable in genomes, which is what makes this worth more than a sixth specimen. **As of version 4.1 the set is thinner and the use of any result is conditional.** The two…
+Stan: Raised by the audit of version 3.4, which observed that the five agree in shape: an ordinary molecule that was doing something else becomes a template in the presence of a polymerase already present for another reason. Anything they share is searchable in genomes, which is what makes this worth more than a sixth specimen. **As of version 4.1 the set is thinner and the use of any result is conditional.** The two…
 
-Closes when: A shared property across RQ135, the transfer-RNA-derived template, the two products of the 1973 and 2001 work, and the DNA-seeded replicons: length, structural class, end chemistry, or a motif.
+Zamyka się, gdy: A shared property across RQ135, the transfer-RNA-derived template, the two products of the 1973 and 2001 work, and the DNA-seeded replicons: length, structural class, end chemistry, or a motif.
 
 - [ ] The five products assembled with their sequences and context
 - [ ] Candidate shared properties tested against a matched background
@@ -196,15 +196,15 @@ Closes when: A shared property across RQ135, the transfer-RNA-derived template, 
 
 > ⚠ Two of the five rest on papers not yet obtained (Q-021), and those full texts are unreachable from this machine, so this is blocked on the author's access. A shared property among five laboratory products may reflect the conditions of the laboratory rather than anything general — the null that must be excluded is the one Supplement E.3 already names, that sequence is set by the environment of origin.
 
-Full entry: [`questions/Q-023.md`](questions/Q-023.md)
+Pełny rekord: [`questions/Q-023.md`](questions/Q-023.md)
 
 ### [ ] Q-026 · What is the effective exposure of every search ever run?
 
-**open** · threads T-06 · unblocks Q-020
+**open** · wątki T-06 · odblokowuje Q-020
 
-Where it stands: **Without this the paper has no upper bound on the rate of origination in any setting at all** — not a weak bound, none. Section 9.1 gives the Poisson value 2.996/E for zero detections, and E has never been reported by anyone, this paper included. Raised in version 3.4, and it is the item that makes Stage 3 of the track different from Section 20: a search with an unknown expected yield cannot bound anything,…
+Stan: **Without this the paper has no upper bound on the rate of origination in any setting at all** — not a weak bound, none. Section 9.1 gives the Poisson value 2.996/E for zero detections, and E has never been reported by anyone, this paper included. Raised in version 3.4, and it is the item that makes Stage 3 of the track different from Section 20: a search with an unknown expected yield cannot bound anything,…
 
-Closes when: E in litre-years, or an equivalent unit, for each published search for unplaceable replicating material, including every search this paper proposes.
+Zamyka się, gdy: E in litre-years, or an equivalent unit, for each published search for unplaceable replicating material, including every search this paper proposes.
 
 - [ ] Exposure computed for the published surveys of unassigned material
 - [ ] Exposure computed for the searches this paper proposes, before they are run
@@ -212,15 +212,15 @@ Closes when: E in litre-years, or an equivalent unit, for each published search 
 
 > ⚠ Exposure is not volume: it needs the suitable fraction and the detection floor, and both are the subject of other questions (Q-020, Section 25.1). An exposure computed from volume alone would reproduce the error of the scale argument, which Section 8.1 already concedes.
 
-Full entry: [`questions/Q-026.md`](questions/Q-026.md)
+Pełny rekord: [`questions/Q-026.md`](questions/Q-026.md)
 
 ### [ ] Q-004 · Does protein-state heredity occur outside cells?
 
-**open** · threads T-03
+**open** · wątki T-03
 
-Where it stands: The assay is established for one known agent; the novelty is its use as a discovery screen for unknown self-templating states. This remains the paper's strongest unexplored line.
+Stan: The assay is established for one known agent; the novelty is its use as a discovery screen for unknown self-templating states. This remains the paper's strongest unexplored line.
 
-Closes when: A seeded-amplification screen on environmental samples with serial transfer, against a floor established per matrix.
+Zamyka się, gdy: A seeded-amplification screen on environmental samples with serial transfer, against a floor established per matrix.
 
 - [x] Method confirmed mature and already applied to soil and water (v2.3)
 - [ ] Floor established per matrix
@@ -228,30 +228,30 @@ Closes when: A seeded-amplification screen on environmental samples with serial 
 
 > ⚠ Soil matrices inhibit these assays and performance depends on clay and silt content, so the threshold must be recalibrated per texture. Cheaper in water and pore fluid than in sediment.
 
-Full entry: [`questions/Q-004.md`](questions/Q-004.md)
+Pełny rekord: [`questions/Q-004.md`](questions/Q-004.md)
 
 ### [ ] Q-005 · How many particles are active but yield no reads?
 
-**open** · threads T-06
+**open** · wątki T-06
 
-Where it stands: The method is mature: activity labelling with sorting and sequencing raised the estimate of the translationally active soil fraction to 25 to 70 percent against earlier figures of 0.1 to 2 percent.
+Stan: The method is mature: activity labelling with sorting and sequencing raised the estimate of the translationally active soil fraction to 25 to 70 percent against earlier figures of 0.1 to 2 percent.
 
-Closes when: A count of labelled particles against particles yielding assignable sequence, from data already collected.
+Zamyka się, gdy: A count of labelled particles against particles yielding assignable sequence, from data already collected.
 
 - [x] Method located; the paper's standing complaint that none existed withdrawn (v2.3)
 - [ ] Re-analysis for labelled particles yielding no assignable reads
 
 > ⚠ Published studies compare activity with read abundance within known taxa. The quantity this line needs is the count that yields no assignable reads at all.
 
-Full entry: [`questions/Q-005.md`](questions/Q-005.md)
+Pełny rekord: [`questions/Q-005.md`](questions/Q-005.md)
 
 ### [ ] Q-006 · Would a polymer of the other handedness be detectable at all, and at what abundance?
 
-**open** · threads T-06
+**open** · wątki T-06
 
-Where it stands: Open as a measurement, closed as an idea. Cite the proposal and drop any implication of novelty.
+Stan: Open as a measurement, closed as an idea. Cite the proposal and drop any implication of novelty.
 
-Closes when: A spike-in of a defined mirror-image polymer into a real sample, recording the pipeline stage at which it disappears.
+Zamyka się, gdy: A spike-in of a defined mirror-image polymer into a real sample, recording the pipeline stage at which it disappears.
 
 - [x] Primary reference for the chiral-detection proposal identified (v2.6)
 - [ ] Spike-in through a standard pipeline
@@ -259,30 +259,30 @@ Closes when: A spike-in of a defined mirror-image polymer into a real sample, re
 
 > ⚠ The chiral half of this question duplicates a published proposal, which reports no detection and no validated field threshold. The spike-in half appears unreported.
 
-Full entry: [`questions/Q-006.md`](questions/Q-006.md)
+Pełny rekord: [`questions/Q-006.md`](questions/Q-006.md)
 
 ### [ ] Q-007 · Is there any detector that does not assume the answer?
 
-**open** · threads T-06, T-13 · blocked by Q-001
+**open** · wątki T-06, T-13 · zablokowane przez Q-001
 
-Where it stands: Answered as a statistic and standing as a warning. Annotation rates run from about 2 to 16 percent depending on method and definition.
+Stan: Answered as a statistic and standing as a warning. Annotation rates run from about 2 to 16 percent depending on method and definition.
 
-Closes when: A detector keyed on a physical property rather than on similarity, with its recall for known entities measured.
+Zamyka się, gdy: A detector keyed on a physical property rather than on similarity, with its recall for known entities measured.
 
 - [x] Two classes identified: physical-property detectors and untargeted chemistry (v2.3)
 - [ ] Recurring unassigned features in untargeted archives screened for polymer-consistent mass and isotope pattern
 
 > ⚠ **The unassigned fraction of any archive is a reservoir of artefacts before it is a reservoir of unknowns.** One re-analysis raised annotation of a data set from 9 percent to over 50 percent by assigning dark signals to reactions occurring during the measurement itself. This is the nanobacteria lesson in a second discipline.
 
-Full entry: [`questions/Q-007.md`](questions/Q-007.md)
+Pełny rekord: [`questions/Q-007.md`](questions/Q-007.md)
 
 ### [ ] Q-008 · Has the rate ever been zero?
 
-**open** · threads T-05
+**open** · wątki T-05
 
-Where it stands: A borrowed frame, not a novelty, for the deep past. Untouched for the present.
+Stan: A borrowed frame, not a novelty, for the deep past. Untouched for the present.
 
-Closes when: An upper bound on *r* per epoch, and whether any proposed sterilisation interval leaves a detectable signature.
+Zamyka się, gdy: An upper bound on *r* per epoch, and whether any proposed sterilisation interval leaves a detectable signature.
 
 - [x] Established as a live debate in the Hadean-impact literature (v2.3)
 - [ ] Bounds per epoch for the occupied Earth
@@ -290,15 +290,15 @@ Closes when: An upper bound on *r* per epoch, and whether any proposed sterilisa
 
 > ⚠ One analysis finds no plausible situation in which the early Earth's habitable zone was fully sterilised, and subsurface habitability is modelled as growing continuously. This removes the cleanest mechanism for a gap.
 
-Full entry: [`questions/Q-008.md`](questions/Q-008.md)
+Pełny rekord: [`questions/Q-008.md`](questions/Q-008.md)
 
 ### [ ] Q-009 · Does the biosphere raise or lower the rate, and can the two effects be separated?
 
-**open** · threads T-05, T-11
+**open** · wątki T-05, T-11
 
-Where it stands: Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in natural, diluted and artificial water.
+Stan: Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in natural, diluted and artificial water.
 
-Closes when: A curve of origination and establishment against biological density, measured with one detector across a graded series of settings.
+Zamyka się, gdy: A curve of origination and establishment against biological density, measured with one detector across a graded series of settings.
 
 - [x] Supply and loss values located in the primary literature (v2.6)
 - [x] One measured gradient of loss against microbial density found (v2.6)
@@ -307,30 +307,30 @@ Closes when: A curve of origination and establishment against biological density
 
 > ⚠ **The two factors are not separable from their product**: every supply value has a loss value consistent with the same measurement. And if the rate in a lifeless setting is identically zero, no finite supply term describes a route that exists only because the biosphere does — which is the paper's own central claim. The multiplicative form cannot represent it.
 
-Full entry: [`questions/Q-009.md`](questions/Q-009.md)
+Pełny rekord: [`questions/Q-009.md`](questions/Q-009.md)
 
 ### [ ] Q-010 · Can a precursor and its product be captured in one series of observations outside a flask?
 
-**open** · threads T-03, T-11 · blocked by Q-001
+**open** · wątki T-03, T-11 · zablokowane przez Q-001
 
-Where it stands: Open. Archived series are the only place it could be met retrospectively.
+Stan: Open. Archived series are the only place it could be met retrospectively.
 
-Closes when: An appearance in a dated series whose precursor is identified in the same material and shown not to have replicated.
+Zamyka się, gdy: An appearance in a dated series whose precursor is identified in the same material and shown not to have replicated.
 
 - [x] Established as part 2 of the three-part test, met by no natural record (v2.1)
 - [ ] Archived series searched for the pairing
 
 > ⚠ This is the same work as Q-001 done twice over, once for rates and once for lineage. It is the only part of the three-part test that no natural record meets.
 
-Full entry: [`questions/Q-010.md`](questions/Q-010.md)
+Pełny rekord: [`questions/Q-010.md`](questions/Q-010.md)
 
 ### [ ] Q-016 · What distinguishes an RNA that yields a single product from one that sustains successive generations?
 
-**open** · threads T-03, T-11
+**open** · wątki T-03, T-11
 
-Where it stands: **The central mechanistic question, and the one this paper would now put first.** Two results point at the host apparatus rather than at the RNA: a bacterial polymerase extends RNA on an RNA template, reportedly without visible inhibition by promoter-bearing DNA; and a plant polymerase is reported to reorganise while copying a viroid, with a host factor mediating the RNA contact, the structural part resting on…
+Stan: **The central mechanistic question, and the one this paper would now put first.** Two results point at the host apparatus rather than at the RNA: a bacterial polymerase extends RNA on an RNA template, reportedly without visible inhibition by promoter-bearing DNA; and a plant polymerase is reported to reorganise while copying a viroid, with a host factor mediating the RNA contact, the structural part resting on…
 
-Closes when: A demonstration, for one specified RNA in one specified setting, that products of a first copying become productive templates for a second — distinguished from a continued supply of transcripts from DNA. A negative result that names the stage at which the cycle stops is equally decisive.
+Zamyka się, gdy: A demonstration, for one specified RNA in one specified setting, that products of a first copying become productive templates for a second — distinguished from a continued supply of transcripts from DNA. A negative result that names the stage at which the cycle stops is equally decisive.
 
 - [ ] The stage at which the cycle stops identified for one RNA: template recognition, completion, separation of products, end processing, or re-use
 - [ ] Products shown to act as templates, with continued transcription from DNA excluded
@@ -338,15 +338,15 @@ Closes when: A demonstration, for one specified RNA in one specified setting, th
 
 > ⚠ An increase in the amount of an RNA has several possible causes, and the quantity alone does not separate them. This question replaces a general one — are such beginnings possible — with a specific one that a negative answer also settles: which step forbids them.
 
-Full entry: [`questions/Q-016.md`](questions/Q-016.md)
+Pełny rekord: [`questions/Q-016.md`](questions/Q-016.md)
 
 ### [ ] Q-017 · Is an RNA appearing, or is its host?
 
-**open** · threads T-03, T-06 · blocked by Q-001
+**open** · wątki T-03, T-06 · zablokowane przez Q-001
 
-Where it stands: Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be…
+Stan: Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be…
 
-Closes when: Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them.
+Zamyka się, gdy: Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them.
 
 - [ ] Candidate RNA and host abundance tracked together where paired data exist
 - [ ] The three situations distinguished for at least one event
@@ -354,15 +354,15 @@ Closes when: Paired dynamics of a candidate RNA and its potential host across th
 
 > ⚠ Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation.
 
-Full entry: [`questions/Q-017.md`](questions/Q-017.md)
+Pełny rekord: [`questions/Q-017.md`](questions/Q-017.md)
 
 ### [ ] Q-019 · Can the pipeline discover the object, or only recover it when given its sequence?
 
-**open** · threads T-06, T-13
+**open** · wątki T-06, T-13
 
-Where it stands: A method can recover an RNA reliably when handed its exact reference and still fail to flag the same object as a novel candidate. The two abilities are routinely reported as one. This question also carries the stage-by-stage loss record: for each candidate, where it is lost — library preparation, reads, assembly, filtering, interpretation, or comparison across time. A general statement that methods carry biases is…
+Stan: A method can recover an RNA reliably when handed its exact reference and still fail to flag the same object as a novel candidate. The two abilities are routinely reported as one. This question also carries the stage-by-stage loss record: for each candidate, where it is lost — library preparation, reads, assembly, filtering, interpretation, or comparison across time. A general statement that methods carry biases is…
 
-Closes when: Two separate tests on the same material: recovery of a known target given its reference, and detection of the same object as an unknown candidate with its sequence and family hidden until the result is scored.
+Zamyka się, gdy: Two separate tests on the same material: recovery of a known target given its reference, and detection of the same object as an unknown candidate with its sequence and family hidden until the result is scored.
 
 - [ ] Recovery test with the reference supplied
 - [ ] Discovery test with the reference withheld until scoring
@@ -370,15 +370,15 @@ Closes when: Two separate tests on the same material: recovery of a known target
 
 > ⚠ High diagnostic sensitivity is not the same as the ability to discover a new class of object, and this paper's claims about the blind spot of Line 6 need the second, not the first.
 
-Full entry: [`questions/Q-019.md`](questions/Q-019.md)
+Pełny rekord: [`questions/Q-019.md`](questions/Q-019.md)
 
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
-**proposed** · threads T-13 · unblocks Q-001
+**proposed** · wątki T-13 · odblokowuje Q-001
 
-Where it stands: Proposed in conversation, not yet written into the manuscript. The 90 percent threshold the paper leans on comes from the taxonomy of viroids and was never calibrated for detecting ancestry.
+Stan: Proposed in conversation, not yet written into the manuscript. The 90 percent threshold the paper leans on comes from the taxonomy of viroids and was never calibrated for detecting ancestry.
 
-Closes when: A threshold sweep: recompute the cluster counts this paper relies on at several identity cutoffs, and report which conclusions survive. Separately, whether a discontinuity exists in the pairwise identity distribution at all.
+Zamyka się, gdy: A threshold sweep: recompute the cluster counts this paper relies on at several identity cutoffs, and report which conclusions survive. Separately, whether a discontinuity exists in the pairwise identity distribution at all.
 
 - [ ] Threshold sweep over the viroid-like cluster set
 - [ ] Gap-or-continuum test for selected groups
@@ -386,15 +386,15 @@ Closes when: A threshold sweep: recompute the cluster counts this paper relies o
 
 > ⚠ This cuts both ways and must be reported as such. Morphology under-splits, which strengthens the detectability line but **undermines this paper's own clues that the same forms recur**. Thresholds over-split, which undermines the cluster scatter. Neither direction favours the hypothesis.
 
-Full entry: [`questions/Q-013.md`](questions/Q-013.md)
+Pełny rekord: [`questions/Q-013.md`](questions/Q-013.md)
 
 ### [ ] Q-018 · Which appearance events survive a change in the definition of a lineage?
 
-**proposed** · threads T-11, T-13 · unblocks Q-001 · blocked by Q-013
+**proposed** · wątki T-11, T-13 · odblokowuje Q-001 · zablokowane przez Q-013
 
-Where it stands: Raised in version 3.2 as the sharper, event-level form of Q-013. Sequences counted as one lineage at one identity threshold are separate lineages at another, and a change in the length of the assembled region can move the assignment too. If an apparent birth disappears under a small change in the grouping rule, that is information about the stability of the unit of measurement rather than about biology.
+Stan: Raised in version 3.2 as the sharper, event-level form of Q-013. Sequences counted as one lineage at one identity threshold are separate lineages at another, and a change in the length of the assembled region can move the assignment too. If an apparent birth disappears under a small change in the grouping rule, that is information about the stability of the unit of measurement rather than about biology.
 
-Closes when: The same series analysed under several defensible clustering rules, reporting which appearance and loss events persist under all of them.
+Zamyka się, gdy: The same series analysed under several defensible clustering rules, reporting which appearance and loss events persist under all of them.
 
 - [ ] Several defensible lineage definitions specified in advance
 - [ ] Appearance and loss events recomputed under each
@@ -402,11 +402,11 @@ Closes when: The same series analysed under several defensible clustering rules,
 
 > ⚠ This may matter more than increasing the number of samples analysed, and it is cheaper. It is listed as proposed because it has had no literature pass.
 
-Full entry: [`questions/Q-018.md`](questions/Q-018.md)
+Pełny rekord: [`questions/Q-018.md`](questions/Q-018.md)
 
 ### [ ] Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
 
-**proposed** · threads T-01, T-02 · unblocks Q-026
+**proposed** · wątki T-01, T-02 · odblokowuje Q-026
 
 - [ ] [decide] Whether a field observation is in this project's scope at all; it needs travel, equipment and a season
 - [ ] The blinded calibration set assembled, and the sensitivity of each read-out attributed to the phenomenon it detects
@@ -416,13 +416,13 @@ Full entry: [`questions/Q-018.md`](questions/Q-018.md)
 
 > ⚠ This question concerns **boundaries, not heredity.** A boundary forming around dispersed matter is not a hereditary system, and the ladder above says so at every rung: only the transmission of a difference between separate units makes a candidate, and even then where the capacity to transmit came from is a further question. Under the four meanings of *new* in Section 1.4, nothing in this question reaches the fourth…
 
-Full entry: [`questions/Q-031.md`](questions/Q-031.md)
+Pełny rekord: [`questions/Q-031.md`](questions/Q-031.md)
 
 ### [ ] Q-032 · Has any single particle or microgel been watched keeping an activity while its active material was replaced?
 
-**proposed** · threads T-02, T-11 · unblocks Q-029
+**proposed** · wątki T-02, T-11 · odblokowuje Q-029
 
-Closes when: - A published single-object time series with activity and composition measured together, and the exchange of material demonstrated rather than assumed. - Or the recorded absence of one, with the queries used to look for it. Either answer bears on Q-029, which asks what distinguishes a beginning…
+Zamyka się, gdy: - A published single-object time series with activity and composition measured together, and the exchange of material demonstrated rather than assumed. - Or the recorded absence of one, with the queries used to look for it. Either answer bears on Q-029, which asks what distinguishes a beginning…
 
 - [ ] A literature pass for single-particle and single-microgel activity tracked across material exchange, with the queries recorded
 - [ ] The cobalt-catalyst result obtained in full and its claim stated in the authors' words rather than at second hand
@@ -431,15 +431,15 @@ Closes when: - A published single-object time series with activity and compositi
 
 > ⚠ Both findings quoted above are **at second hand**: the cobalt result from another agent's report, and the model from a branch audit that this repository has still not integrated. Nothing in this question has been read in full here, and the first step is to fix that rather than to build on it. And an object that keeps an activity through material exchange is a long way from the paper's claim. Adsorption, slow…
 
-Full entry: [`questions/Q-032.md`](questions/Q-032.md)
+Pełny rekord: [`questions/Q-032.md`](questions/Q-032.md)
 
 ### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 
-**proposed** · threads T-05, T-07
+**proposed** · wątki T-05, T-07
 
-Where it stands: Proposed in conversation. Its distinguishing feature is that it supplies a clock: transit time bounds the age of a lineage independently of molecular clocks. It also competes with the designed experiment of Section 20, which looks in biosphere debris rather than in the deep crust, and that fork should be stated rather than hidden.
+Stan: Proposed in conversation. Its distinguishing feature is that it supplies a clock: transit time bounds the age of a lineage independently of molecular clocks. It also competes with the designed experiment of Section 20, which looks in biosphere debris rather than in the deep crust, and that fork should be stated rather than hidden.
 
-Closes when: A depth gradient in unplaceable sequence, and a biogeography that follows flow paths rather than chance.
+Zamyka się, gdy: A depth gradient in unplaceable sequence, and a biogeography that follows flow paths rather than chance.
 
 - [ ] Depth gradient tested on existing drilling data
 - [ ] Flow-path biogeography tested: the same lineage in sites sharing a path, absent from sites that do not share one
@@ -447,15 +447,15 @@ Closes when: A depth gradient in unplaceable sequence, and a biogeography that f
 
 > ⚠ **Continental deep fracture water cannot be the venue**: water isolated for hundreds of millions of years transports nothing, so that part of the deep biosphere is compartmentalised rather than a conveyor. Oceanic crust with ridge-flank circulation is the candidate. The paper's clue about a bacterium identical across three continents is continental and therefore does **not** support this mechanism.
 
-Full entry: [`questions/Q-014.md`](questions/Q-014.md)
+Pełny rekord: [`questions/Q-014.md`](questions/Q-014.md)
 
 ### [ ] Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
 
-**proposed** · threads T-02, T-13
+**proposed** · wątki T-02, T-13
 
-Where it stands: Cheap, and it tests the second of the audit's three challenges: that the boundary between origins research and molecular biology is a faculty boundary rather than a natural one. If a cellular polymerase can make RNA that propagates, those events were happening on laboratory benches before prebiotic chemistry settled its vocabulary, and were filed in another drawer. The two papers of Q-021 were found this way, by an…
+Stan: Cheap, and it tests the second of the audit's three challenges: that the boundary between origins research and molecular biology is a faculty boundary rather than a natural one. If a cellular polymerase can make RNA that propagates, those events were happening on laboratory benches before prebiotic chemistry settled its vocabulary, and were filed in another drawer. The two papers of Q-021 were found this way, by an…
 
-Closes when: A search of enzymology papers for reactions in which an RNA became a template and the authors described it as an artefact, a contaminant, or an unexplained product.
+Zamyka się, gdy: A search of enzymology papers for reactions in which an RNA became a template and the authors described it as an artefact, a contaminant, or an unexplained product.
 
 - [ ] Search terms designed around the words enzymologists would have used
 - [ ] Candidate reports collected with what their authors concluded
@@ -463,13 +463,13 @@ Closes when: A search of enzymology papers for reactions in which an RNA became 
 
 > ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
 
-Full entry: [`questions/Q-027.md`](questions/Q-027.md)
+Pełny rekord: [`questions/Q-027.md`](questions/Q-027.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 
-**answered** · threads T-02, T-11 · unblocks Q-022, Q-023 · blocked by Q-021
+**answered** · wątki T-02, T-11 · odblokowuje Q-022, Q-023 · zablokowane przez Q-021
 
-Closes when: - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the…
+Zamyka się, gdy: - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the…
 
 - [x] Read Galls 2025 for the cis/trans experiments specifically
 - [x] Obtain Gholamalipour 2018 full text, with its supplement
@@ -480,15 +480,15 @@ Closes when: - Each of the three read in full text, with the *cis* and *trans* e
 - [ ] Finish the full-library check of SRR10059936 if a complete second-read file becomes available; the sampled result stands as its own measurement
 - [ ] A wider query, not closed: any case of copying in *trans* on material that had no prior replicon architecture
 
-Full entry: [`questions/Q-028.md`](questions/Q-028.md)
+Pełny rekord: [`questions/Q-028.md`](questions/Q-028.md)
 
 ### [~] Q-002 · How much of the catalogue has never been tested by sequence?
 
-**answered** · threads T-13
+**answered** · wątki T-13
 
-Where it stands: Not a new question. This is the dark-taxa subfield's own question and the paper cites it rather than proposing it. The residual is narrow: the rate at which placements are reopened.
+Stan: Not a new question. This is the dark-taxa subfield's own question and the paper cites it rather than proposing it. The residual is narrow: the rate at which placements are reopened.
 
-Closes when: A count by kingdom and year of description, which the dark-taxa literature already provides.
+Zamyka się, gdy: A count by kingdom and year of description, which the dark-taxa literature already provides.
 
 - [x] Literature located (v2.3)
 - [x] Novelty claim withdrawn (v2.3)
@@ -496,15 +496,15 @@ Closes when: A count by kingdom and year of description, which the dark-taxa lit
 
 > ⚠ The most quoted global figure, about 15 percent, traces to one marker at one historical database state and must not be extended to all data types or to the present.
 
-Full entry: [`questions/Q-002.md`](questions/Q-002.md)
+Pełny rekord: [`questions/Q-002.md`](questions/Q-002.md)
 
 ### [~] Q-003 · How many predicted protein folds have no sequence-detectable relative?
 
-**answered** · threads T-06, T-13
+**answered** · wątki T-06, T-13
 
-Where it stands: Substantially answered elsewhere: 1,080,862 of 2,597,930 clusters unannotated, or 41.60 percent, against 4.01 percent counted over all entries. Withdrawn as a proposal; the figures become a control.
+Stan: Substantially answered elsewhere: 1,080,862 of 2,597,930 clusters unannotated, or 41.60 percent, against 4.01 percent counted over all entries. Withdrawn as a proposal; the figures become a control.
 
-Closes when: The published clustering applied to this register's own records, with database version and date per record.
+Zamyka się, gdy: The published clustering applied to this register's own records, with database version and date per record.
 
 - [x] Published clustering located; figures updated to the current release (v2.6)
 - [x] Register audited against published searches (v2.6)
@@ -512,15 +512,15 @@ Closes when: The published clustering applied to this register's own records, wi
 
 > ⚠ Structural darkness is concentrated in small clusters of short representatives, which is what divergence beyond recognition predicts and not what a separate genealogy at appreciable abundance predicts.
 
-Full entry: [`questions/Q-003.md`](questions/Q-003.md)
+Pełny rekord: [`questions/Q-003.md`](questions/Q-003.md)
 
 ### [~] Q-024 · Does the density of a competence signature predict where replicons are found?
 
-**answered** · threads T-06, T-11 · blocked by Q-023
+**answered** · wątki T-06, T-11 · zablokowane przez Q-023
 
-Where it stands: **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all.
+Stan: **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all.
 
-Closes when: A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome.
+Zamyka się, gdy: A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome.
 
 - [ ] A signature available from Q-023
 - [ ] Prediction registered before the outcome is examined
@@ -528,15 +528,15 @@ Closes when: A prospective test: signature density measured in host transcriptom
 
 > ⚠ The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
 
-Full entry: [`questions/Q-024.md`](questions/Q-024.md)
+Pełny rekord: [`questions/Q-024.md`](questions/Q-024.md)
 
 ### [~] Q-025 · Is competence gained and lost within one lineage?
 
-**answered** · threads T-11, T-13
+**answered** · wątki T-11, T-13
 
-Where it stands: **The question that decides whether the register is the wrong instrument for a deep reason or a shallow one.** If competence is a state a lineage enters and leaves, then independent origin is not a property of an entity, the register groups things by something none of them has on its own, and D-0016 follows for the whole project rather than for a word. Raised in version 3.4.
+Stan: **The question that decides whether the register is the wrong instrument for a deep reason or a shallow one.** If competence is a state a lineage enters and leaves, then independent origin is not a property of an entity, the register groups things by something none of them has on its own, and D-0016 follows for the whole project rather than for a word. Raised in version 3.4.
 
-Closes when: One lineage observed to acquire replication competence and later to lose it, or the reverse, with the lineage identity independent of the competence.
+Zamyka się, gdy: One lineage observed to acquire replication competence and later to lose it, or the reverse, with the lineage identity independent of the competence.
 
 - [x] A candidate lineage with competence varying across conditions or time
 - [x] Lineage identity established independently of competence
@@ -544,15 +544,15 @@ Closes when: One lineage observed to acquire replication competence and later to
 
 > ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
 
-Full entry: [`questions/Q-025.md`](questions/Q-025.md)
+Pełny rekord: [`questions/Q-025.md`](questions/Q-025.md)
 
 ### [x] Q-011 · For short replicators, is the number of origins recoverable from sequence at all?
 
-**closed** · threads T-11, T-12
+**closed** · wątki T-11, T-12
 
-Where it stands: **Answered, and it split in two.** The number of roots represented by sampled RNA is recoverable in principle, because the two models differ at every finite branch length, but no test has uniformly high power. The total historical number is formally non-identifiable whatever the data. And origin is establishable retrospectively, so the earlier claim that the question is decidable only prospectively was wrong.
+Stan: **Answered, and it split in two.** The number of roots represented by sampled RNA is recoverable in principle, because the two models differ at every finite branch length, but no test has uniformly high power. The total historical number is formally non-identifiable whatever the data. And origin is establishable retrospectively, so the earlier claim that the question is decidable only prospectively was wrong.
 
-Closes when: Settled by the audit of version 2.6; see D-0008.
+Zamyka się, gdy: Settled by the audit of version 2.6; see D-0008.
 
 - [x] Identifiability of the two models established (v2.6)
 - [x] Non-identifiability of the historical total established (v2.6)
@@ -560,30 +560,30 @@ Closes when: Settled by the audit of version 2.6; see D-0008.
 
 > ⚠ The ban on counting survives and is permanent: no count of records, clusters or first detections estimates the number of origins, whatever the sampling effort.
 
-Full entry: [`questions/Q-011.md`](questions/Q-011.md)
+Pełny rekord: [`questions/Q-011.md`](questions/Q-011.md)
 
 ### [x] Q-012 · How precise is the primary literature about what it claims?
 
-**closed** · threads T-14
+**closed** · wątki T-14
 
-Where it stands: **Answered against the paper.** Fifteen of thirty separate material from capacity, and the earliest paper in the dispute gave a numerical contamination control. Imprecision does not explain a half-century dispute.
+Stan: **Answered against the paper.** Fifteen of thirty separate material from capacity, and the earliest paper in the dispute gave a numerical contamination control. Imprecision does not explain a half-century dispute.
 
-Closes when: Thirty primary papers coded on three dimensions.
+Zamyka się, gdy: Thirty primary papers coded on three dimensions.
 
 - [x] Thirty papers coded (v2.6)
 - [x] Strong form of Line 14 withdrawn (v2.6)
 
 > ⚠ Across the thirty, **none** claims origination from matter that was never alive, and seventeen claim a propagation unit formed from pre-existing material. That is the clearest available statement of where the boldest strength stands, and it comes from the literature rather than from us.
 
-Full entry: [`questions/Q-012.md`](questions/Q-012.md)
+Pełny rekord: [`questions/Q-012.md`](questions/Q-012.md)
 
 ### [x] Q-015 · Does the number of distinct architectures saturate while sequence families keep growing?
 
-**closed** · threads T-12
+**closed** · wątki T-12
 
-Where it stands: **Closed against the proposal in version 3.4, by the audit that raised it.** The prediction was that frequent beginnings in a small set of attractors make the number of architectures saturate while sequence families keep growing, and that a single old origin makes both grow together. It does not discriminate: **structural conservation under sequence divergence produces the same curve.** One origin whose descendants…
+Stan: **Closed against the proposal in version 3.4, by the audit that raised it.** The prediction was that frequent beginnings in a small set of attractors make the number of architectures saturate while sequence families keep growing, and that a single old origin makes both grow together. It does not discriminate: **structural conservation under sequence divergence produces the same curve.** One origin whose descendants…
 
-Closes when: Accumulation curves for architecture against sequence family, over increasing metatranscriptome sampling.
+Zamyka się, gdy: Accumulation curves for architecture against sequence family, over increasing metatranscriptome sampling.
 
 - [x] Architecture classes defined independently of sequence — the premise, and it is where the prediction fails
 - [x] Accumulation curves plotted for both — withdrawn: the two hypotheses predict the same curve
@@ -592,4 +592,4 @@ Closes when: Accumulation curves for architecture against sequence family, over 
 
 > ⚠ Convergence is demonstrated only at the scale of tens of nucleotides. An obelisk is about a thousand, thirty times above the demonstrated range, so the claim that whole architectures recur needs a threshold nobody has measured.
 
-Full entry: [`questions/Q-015.md`](questions/Q-015.md)
+Pełny rekord: [`questions/Q-015.md`](questions/Q-015.md)

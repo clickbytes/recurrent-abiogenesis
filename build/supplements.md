@@ -109,7 +109,7 @@ Two features of this table are the register's principal result.
 
 ### D.3 The records
 
-| ID | Entity | Size | Signatures | Level | Kill criterion |
+| ID | Obiekt | Wielkość | Sygnatury | Poziom | Kryterium odrzucenia |
 | --- | --- | --- | --- | --- | --- |
 | M1 | Hammerhead ribozyme | 50-60 nt | RC, MI, NC | 3 | Shared neutral-site history across the lineages carrying it |
 | M2 | HDV-like and CPEB3 ribozymes | 70-90 nt | RC, MI, NP | 3 | Sequence evidence that members across domains share neutral-site ancestry |
@@ -927,20 +927,20 @@ This supplement exists so that the physical work can be handed over, and so that
 
 ### J.1 What cannot be answered out of data alone
 
-| Needs | Question | Also needs |
+| Potrzebuje | Pytanie | Potrzebuje także |
 | --- | --- | --- |
-| Bench | **Q-004** Does protein-state heredity occur outside cells? | -- |
-| Bench | **Q-005** How many particles are active but yield no reads? | -- |
-| Bench | **Q-006** Would a polymer of the other handedness be detectable at all, and at what abundance? | -- |
-| Bench | **Q-007** Is there any detector that does not assume the answer? | data |
-| Bench | **Q-010** Can a precursor and its product be captured in one series of observations outside a flask? | field |
-| Bench | **Q-016** What distinguishes an RNA that yields a single product from one that sustains successive generations? | -- |
-| Bench | **Q-020** Which presences and absences in the public data can be trusted? | data |
-| Bench | **Q-022** In a closed vessel, what is the rate at which a product becomes a template for a second round? | author |
-| Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
-| Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
+| Laboratorium | **Q-004** Does protein-state heredity occur outside cells? | -- |
+| Laboratorium | **Q-005** How many particles are active but yield no reads? | -- |
+| Laboratorium | **Q-006** Would a polymer of the other handedness be detectable at all, and at what abundance? | -- |
+| Laboratorium | **Q-007** Is there any detector that does not assume the answer? | data |
+| Laboratorium | **Q-010** Can a precursor and its product be captured in one series of observations outside a flask? | field |
+| Laboratorium | **Q-016** What distinguishes an RNA that yields a single product from one that sustains successive generations? | -- |
+| Laboratorium | **Q-020** Which presences and absences in the public data can be trusted? | data |
+| Laboratorium | **Q-022** In a closed vessel, what is the rate at which a product becomes a template for a second round? | author |
+| Teren | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
+| Dostęp | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-12 of the 25 live questions need data alone. The 10 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+Z 25 żywych pytań samych danych potrzebuje 12. Wymienione powyżej (10) potrzebują przyrządu, sezonu albo dostępu. Dalsze 3 czeka na decyzję albo na inną osobę i jest w J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 

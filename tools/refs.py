@@ -151,23 +151,30 @@ def load_bib():
     return out
 
 
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError):
+        pass
+
+
 def render():
     bib = load_bib()
     rows = sorted(bib.items(), key=lambda kv: (kv[1].get("author", ""), kv[1].get("year", "")))
-    out = ["# References", "",
-           "**Generated from `references.bib` by `tools/refs.py --render`. "
-           "Do not edit by hand.**", "",
-           "Reading level is recorded for every entry: how far this work read the "
-           "source, not a property of the publication.", ""]
+    out = ["# Bibliografia", "",
+           "**Generowane z `references.bib` przez `tools/refs.py --render`. "
+           "Nie edytować ręcznie.**", "",
+           "Przy każdym wpisie zapisany jest poziom odczytu: jak daleko ta praca "
+           "przeczytała źródło, a nie własność publikacji.", ""]
     by_level = {}
     for key, rec in rows:
         by_level.setdefault(rec.get("readinglevel", "unstated"), []).append((key, rec))
-    out.append("| Reading level | Entries |")
+    out.append("| Poziom odczytu | Wpisy |")
     out.append("| --- | --- |")
     for level in ("full-text", "abstract", "search-extract", "secondary", "unstated"):
         if level in by_level:
             out.append("| `%s` | %d |" % (level, len(by_level[level])))
-    out += ["", "## Entries", ""]
+    out += ["", "## Wpisy", ""]
     for key, rec in rows:
         bits = [rec.get("note") or rec.get("title", "")]
         line = "- **`%s`** — %s" % (key, bits[0])
@@ -179,7 +186,7 @@ def render():
     io.open(path, "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
     with_doi = sum(1 for _, r in rows if r.get("doi"))
     with_level = sum(1 for _, r in rows if r.get("readinglevel"))
-    print("wrote build/references.md: %d entries, %d with a DOI, %d with a reading level"
+    print("zapisano build/references.md: wpisów %d, z DOI %d, z poziomem odczytu %d"
           % (len(rows), with_doi, with_level))
 
 
@@ -193,10 +200,10 @@ def check():
                 man += io.open(os.path.join(d, name), encoding="utf-8").read()
     keys = set(re.findall(r"\[@([A-Za-z0-9]+)\]", man))
     missing = sorted(k for k in keys if k not in bib)
-    print("%d citation keys used, %d in the bibliography, %d missing"
+    print("użytych kluczy cytowań %d, w bibliografii %d, brakujących %d"
           % (len(keys), len(keys) - len(missing), len(missing)))
     for k in missing:
-        print("  missing:", k)
+        print("  brakuje:", k)
     return 1 if missing else 0
 
 

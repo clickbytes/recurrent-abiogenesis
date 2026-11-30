@@ -21,10 +21,10 @@ import atoms  # noqa: E402
 
 ORDER = {"open": 0, "proposed": 1, "answered": 2, "closed": 3}
 MARK = {"open": "[ ]", "proposed": "[ ]", "answered": "[~]", "closed": "[x]"}
-MEANING = (("open", "work can start now"),
-           ("proposed", "raised, not yet argued in the manuscript"),
-           ("answered", "settled as posed, residual task remains"),
-           ("closed", "nothing left"))
+MEANING = (("open", "pracę można zacząć teraz"),
+           ("proposed", "postawione, jeszcze nieomówione w manuskrypcie"),
+           ("answered", "rozstrzygnięte w postawionej formie, zostało zadanie"),
+           ("closed", "nic nie zostało"))
 
 
 def load():
@@ -49,65 +49,65 @@ def main():
     by_id = {q["id"]: q for q in qs}
     qs.sort(key=lambda q: (ORDER[q["status"]], -len(q["blocks"]), q["id"]))
 
-    out = ["# Open questions", "",
-           "**Generated from `questions/` by `tools/questions.py`. Do not edit by hand.**",
+    out = ["# Otwarte pytania", "",
+           "**Generowane z `questions/` przez `tools/questions.py`. Nie edytować ręcznie.**",
            "",
-           "This is the branch point: where the thinking forks, what each fork would "
-           "need to close, and what closing it would unblock. The same records render "
-           "Section 22 of the manuscript.", ""]
+           "To jest punkt rozgałęzienia: gdzie myślenie się rozwidla, czego każde "
+           "rozwidlenie potrzebuje, żeby się zamknąć, i co jego zamknięcie odblokuje. "
+           "Te same rekordy renderują Sekcję 22 manuskryptu.", ""]
 
     counts = {}
     for q in qs:
         counts[q["status"]] = counts.get(q["status"], 0) + 1
-    out += ["| Status | Count | Meaning |", "| --- | --- | --- |"]
+    out += ["| Status | Liczba | Znaczenie |", "| --- | --- | --- |"]
     for status, meaning in MEANING:
         if counts.get(status):
             out.append("| `%s` | %d | %s |" % (status, counts[status], meaning))
     total = sum(len(q["steps"]) for q in qs)
     done = sum(1 for q in qs for d, _ in q["steps"] if d)
-    out += ["", "%d of %d steps complete across %d questions." % (done, total, len(qs)), ""]
+    out += ["", "Wykonanych kroków: %d z %d, w %d pytaniach." % (done, total, len(qs)), ""]
 
-    out += ["## The dependency graph", "", "```"]
+    out += ["## Graf zależności", "", "```"]
     for q in qs:
         if q["blocks"]:
             out.append("%s  %s" % (q["id"], atoms.one_line(q["title"], 70)))
             for b in q["blocks"]:
                 child = by_id.get(b)
-                out.append("  └─ unblocks %s  %s"
+                out.append("  └─ odblokowuje %s  %s"
                            % (b, atoms.one_line(child["title"], 60) if child else "?"))
     free = [q["id"] for q in qs if not q["blocks"] and not q["blocked_by"]]
     if free:
-        out += ["", "independent: " + ", ".join(free)]
-    out += ["```", "", "## The questions", ""]
+        out += ["", "niezależne: " + ", ".join(free)]
+    out += ["```", "", "## Pytania", ""]
 
     for q in qs:
         out += ["### %s %s · %s" % (MARK[q["status"]], q["id"], q["title"]), ""]
         meta = ["**%s**" % q["status"]]
         if q["threads"]:
-            meta.append("threads " + ", ".join(q["threads"]))
+            meta.append("wątki " + ", ".join(q["threads"]))
         if q["blocks"]:
-            meta.append("unblocks " + ", ".join(q["blocks"]))
+            meta.append("odblokowuje " + ", ".join(q["blocks"]))
         if q["blocked_by"]:
-            meta.append("blocked by " + ", ".join(q["blocked_by"]))
+            meta.append("zablokowane przez " + ", ".join(q["blocked_by"]))
         out += [" · ".join(meta), ""]
         if q["stands"]:
-            out += ["Where it stands: " + atoms.one_line(q["stands"], 420), ""]
+            out += ["Stan: " + atoms.one_line(q["stands"], 420), ""]
         if q["closes"]:
-            out += ["Closes when: " + atoms.one_line(q["closes"], 300), ""]
+            out += ["Zamyka się, gdy: " + atoms.one_line(q["closes"], 300), ""]
         for d, t in q["steps"]:
             out.append("- [%s] %s" % ("x" if d else " ", t))
         if q["steps"]:
             out.append("")
         if q["caveat"]:
             out += ["> ⚠ " + atoms.one_line(q["caveat"], 420), ""]
-        out += ["Full entry: [`questions/%s.md`](questions/%s.md)" % (q["id"], q["id"]), ""]
+        out += ["Pełny rekord: [`questions/%s.md`](questions/%s.md)" % (q["id"], q["id"]), ""]
 
     text = "\n".join(out).rstrip() + "\n"
     if "--stdout" in sys.argv:
         sys.stdout.write(text)
     else:
         atoms.write_text(os.path.join(atoms.ROOT, "OPEN_QUESTIONS.md"), text)
-        print("wrote OPEN_QUESTIONS.md: %d questions, %d of %d steps complete"
+        print("zapisano OPEN_QUESTIONS.md: pytań %d, wykonanych kroków %d z %d"
               % (len(qs), done, total))
 
 
