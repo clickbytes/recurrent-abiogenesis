@@ -3,7 +3,7 @@
 
 This supplement exists so that the physical work can be handed over, and so that it stops being read as work this project is going to do. The division of labour has been stated in the conventions since version 3.0 and recorded nowhere, so every question read alike. From version 4.8 each question carries a `needs` field and the table below is rendered from it.
 
-**Nothing here has been done.** No measurement in this supplement has been attempted, and the paper's standing does not depend on any of it being attempted: Section 19.2 states what the paper has, and the answer is nothing at the meaning its title claims.
+**The bench and field work proposed here is outstanding.** The paper's assessment in Section 19.2 rests on the available evidence. None of its records establishes the meaning of origin claimed by the title.
 
 ### J.1 What cannot be answered out of data alone
 
@@ -42,6 +42,6 @@ The older field-and-bench item, capturing a precursor and its product in one ser
 
 ### J.5 What this project does itself
 
-Everything else, and it is the larger part: of the live questions, most need nothing but public data, published literature or this repository. The one with the most at stake is the remaining step of Q-028 — following one named product from a particular DNA molecule to a first distinct complementary strand and showing that strand used as a template, on data that are already public. It is the only thing in reach that could restore a record at the paper's highest evidentiary level.
+Questions marked `data` alone can be pursued using public data, literature or this repository. In Q-028 the project checked the day-1 and day-5 bulk libraries for the third RNA in Jain et al., Fig. S20C. Both libraries can be identified. The published observations leave open which DNA molecule gave rise to the first separate strand and whether that strand served as a template. A higher grade for L3 requires evidence of that link. The source tables and accessions are recorded in `analysis/jain-s20c-provenance.md`.
 
 `python life.py work` prints the partition, and the table in J.1 is rendered from the same field, so a handover list cannot drift from the questions it hands over.

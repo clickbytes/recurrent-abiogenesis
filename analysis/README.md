@@ -14,6 +14,8 @@ Run the commands below from the repository root with Python 3 and the standard l
 
 For counts of records, use `python life.py stat`. The document build checks the counts and phrases declared in [EXPECT.json](../manuscript/EXPECT.json). Run the relevant analysis separately before quoting its output. For the theoretical factorisation of the origination rate and its unknown parameters, see [Section 25](../manuscript/25-a-model-of-the-rate.md). The separate functional-memory model and its saved output are indexed under [research branches](../README.md#research-branches).
 
+For the sample behind the third example in Jain et al., Fig. S20C, the [Q-028 provenance check](jain-s20c-provenance.md) gives the original spreadsheet cells, two ENA accessions, file hashes and the limits of the comparison.
+
 ## Re-running the satellite comparison
 
 The five inputs are committed so the comparison can be run offline against the same bytes. The comparison was first performed in an earlier iteration whose analysis package was lost (Section 23.4). It has now been rebuilt from the specification alone — global alignment minimising substitutions and single-nucleotide indels at unit cost, ties broken diagonal first, then gap in the reference, then gap in Ky — and every reported figure came out identical:

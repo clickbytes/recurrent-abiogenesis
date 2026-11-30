@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-34 of 118 steps complete across 31 questions.
+35 of 119 steps complete across 31 questions.
 
 ## The dependency graph
 
@@ -439,7 +439,8 @@ Closes when: - Each of the three read in full text, with the *cis* and *trans* e
 - [x] Obtain Gholamalipour 2018 full text, with its supplement
 - [ ] Obtain Wettich 2001 full text — see Q-021; not reachable from this machine
 - [x] Tabulate and record the verdict against L4's level
-- [ ] Trace one named product of Fig. S20C from a particular DNA molecule to a first distinct complementary strand, and show that strand used as a template — the chain part 2 asks for, in one vessel, on public data
+- [x] Check whether the published samples can trace the third product in Fig. S20C. S5 entry 4 denotes different RNA references on days 1 and 5. Both libraries are identified, but the records leave their physical vessel relationship unresolved and supply no individual template-to-product link. [Source tables and accessions](https://github.com/clickbytes/recurrent-abiogenesis/blob/master/analysis/jain-s20c-provenance.md)
+- [ ] Reopen the trace for this product if new evidence connects an individual precursor, its first separate complementary strand and that strand's subsequent use as a template in one reaction.
 - [ ] Finish the full-library check of SRR10059936 if a complete second-read file becomes available; the sampled result stands as its own measurement
 - [ ] A wider query, not closed: any case of copying in *trans* on material that had no prior replicon architecture
 

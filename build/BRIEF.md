@@ -228,6 +228,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - *(decide)* Whether `life orphans` findings are defects.
 - *(decide)* A DOI for the repository, and preregistration of the Q-001 analysis.
 - *(decide)* Is this paper about new units of propagation, or about abiogenesis in the strong sense?
+- *(blocked)* Individual ancestry of the third product in Fig. S20C.
 - *(decide)* Is a field observation in this project's scope at all?
 - *(decide)* Should what was never done be a kind of record?
 
