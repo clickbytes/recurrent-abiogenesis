@@ -7,10 +7,10 @@ Reading level is recorded for every entry: how far this work read the source, no
 | Reading level | Entries |
 | --- | --- |
 | `full-text` | 12 |
-| `abstract` | 29 |
+| `abstract` | 31 |
 | `search-extract` | 5 |
 | `secondary` | 11 |
-| `unstated` | 128 |
+| `unstated` | 126 |
 
 ## Entries
 
@@ -43,7 +43,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`becraft2021`** — Evolutionary stasis of a deep subsurface microbial lineage
 - **`belilla2019`** — Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area
 - **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase
-- **`biebricher1973`** — 
+- **`biebricher1973`** — An RNA that multiplies indefinitely with DNA-dependent RNA polymerase: selection from a random copolymer `[abstract]`
 - **`biebricher1986`** — Biebricher, C. K., Eigen, M. and Luce, R. (1986). Template-free RNA synthesis by Q-beta replicase. Nature 321, 89-91. `[abstract]`
 - **`biebricher1993`** — Template-directed and template-free RNA synthesis by Qbeta replicase `[abstract]`
 - **`biller2014`** — Bacterial vesicles in marine ecosystems
@@ -187,7 +187,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`vetsigian2006`** — Collective evolution and the genetic code
 - **`villanueva2021`** — Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids
 - **`weisman2020`** — Many, but not all, lineage-specific genes can be explained by homology detection failure
-- **`wettich2001`** — 
+- **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
 - **`woese2002`** — On the evolution of cells
 - **`yamaguchi2012`** — Prokaryote or eukaryote? A unique microorganism from the deep sea
 - **`yarus2009`** — RNA-amino acid binding: a stereochemical era for the genetic code

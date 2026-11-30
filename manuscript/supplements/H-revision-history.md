@@ -8,6 +8,18 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 3.5
+
+The first stage of Q-021: the archaeology the review of 3.4 called an afternoon of reading. Both abstracts obtained, **neither full text reachable from this machine**, and the abstracts alone overturn the claim that prompted the question.
+
+| Change | Cut |
+| --- | --- |
+| **The project's central measurement was not made in 2001.** The review read five level 4 records as one shape — an ordinary molecule that was doing something else becoming a template on a polymerase already present. Three of the five hold. The 1973 product was *selected from a mixture of random polynucleotides* and needs **Mn²⁺ and ITP**; EcorpI was selected from a random poly(A,U,I,C) library, also with ITP. Neither has a prior function to have been exapted, and neither shows a cell's polymerase under a cell's conditions, since inosine triphosphate is not a cellular substrate and manganese for magnesium is a known way of loosening specificity. Both become register control K1 | against the review |
+| **One of the two survived, and at a lower level than offered.** EcorpG arose from *template-free incubation of holo RNA polymerase* with the standard four substrates and amplified autocatalytically. Recorded as L4 at **level 3, not 4**: template-free means no identified precursor, so nothing shows the capacity arising from something that lacked it. It extends the forty-year dispute of Section 4.4 to a cellular enzyme, and the authors give the reason it cannot settle it — a few strands sufficed to trigger an avalanche | for, narrowly |
+| Section 27 corrected from five records to three, with the reason in place. Stage 0 of the track now reports what it found rather than what it hoped for, and what the full texts can still deliver: a bound on residual template, and the serial-transfer count behind the word *indefinitely* in a 1973 title | against |
+| Two bibliography entries move from NOT OBTAINED to abstract level, with the facts quoted and the full texts still marked unread | neutral |
+| The register renderer counted rows with a hand-written character class that did not include the new class letter, so one record rendered without being counted and the build refused. The class is now derived from the ordering constant | neutral |
+
 #### Version 3.4
 
 A review observed that the object search has failed from six independent directions while one measurement has succeeded five times, and read that as the signature of the wrong instrument. **Every factual claim it made about the state of this repository was checked and all six held** — the first audit of which that is true. Its proposals are accepted; what it overturns is written up first.

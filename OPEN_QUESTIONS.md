@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 2 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-23 of 85 steps complete across 27 questions.
+26 of 88 steps complete across 27 questions.
 
 ## The dependency graph
 
@@ -81,13 +81,16 @@ Full entry: [`questions/Q-020.md`](questions/Q-020.md)
 
 **open** · threads T-02, T-03 · unblocks Q-022
 
-Where it stands: **The first move of the track, and the cheapest consequential item in the project.** Neither paper appears anywhere in this repository — verified by searching every file for the authors and for the product names — so this is a real gap and not a formality. One of them reports RNA arising in a reaction with no template deliberately added, on a **bacterial** polymerase rather than a phage replicase or T7. If that…
+Where it stands: **Stage 0 was begun in version 3.5 and it cost the review that raised it its central claim.** Both abstracts were obtained; **neither full text is reachable from this machine.** The open-access route fails because the 1973 article is in PMC but outside the machine-readable subset, Europe PMC returns an error for its full text, the scanned PDF is behind a bot check, and the 2001 paper is behind a publisher paywall.…
 
 Closes when: Full texts of both, read for: how many molecular generations were demonstrated, what contamination controls were run, and what the history of the starting material was.
 
-- [ ] Both full texts obtained
-- [ ] Molecular generations, controls and starting material recorded for each
-- [ ] Verdict: does the project already have its mechanistic model, or must it make the measurement itself
+- [x] Both abstracts obtained verbatim (v3.5)
+- [ ] Both full texts obtained — **not reachable from this machine**; needs a browser session or institutional access
+- [x] Starting material and reaction conditions recorded for each, from the abstracts (v3.5)
+- [ ] Molecular generations, serial-transfer count and total dilution recorded
+- [ ] Any quantitative bound on residual template in the enzyme preparation recorded
+- [x] Verdict: **it must make the measurement itself.** One product is a genuine template-free result on a cellular enzyme (L4); two are selections from supplied libraries under non-cellular conditions (K1)
 
 > ⚠ An afternoon of reading with no material cost, and the stake is that the project either inherits a model and skips three stages, or learns precisely what is missing. Either outcome moves it; no other cheap result can.
 

@@ -76,7 +76,10 @@ def render_conjectures():
     return "\n".join(out)
 
 
-REGISTER_ORDER = "MRPCXLG"
+# M motif, R non-coding replicon, P protein-coding replicon, C cell-like,
+# X non-nucleic carrier, G giant element, L laboratory origin, K laboratory
+# control. Any id whose first letter is missing here would raise on sort.
+REGISTER_ORDER = "MRPCXGLK"
 
 
 def render_register():
@@ -260,7 +263,7 @@ def main():
     for label, pattern, folder, where in (
             ("claim", r"^\| \d+\.\d+ \|", "claims", paper),
             ("conjecture", r"^\| W\d+ \|", "conjectures", paper),
-            ("register record", r"^\| [MRPCXLG]\d \|", "register", sups)):
+            ("register record", r"^\| [%s]\d \|" % REGISTER_ORDER, "register", sups)):
         rendered = len(re.findall(pattern, where, re.M))
         have = len(atoms.load(folder))
         if rendered != have:
