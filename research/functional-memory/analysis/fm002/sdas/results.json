@@ -1,0 +1,3737 @@
+{
+  "source_date": "2026-11-30",
+  "reaction_count": 717,
+  "species_count": 277,
+  "s1_columns": [
+    "Serial",
+    "Reaction_Category",
+    "Reaction_ID",
+    "Reactant_name",
+    "Reactant_stoi",
+    "Product_name",
+    "Product_stoi",
+    "Note"
+  ],
+  "dummy_rate_values": {
+    "0.01": 717
+  },
+  "s1_s027_stoichiometric_match": true,
+  "network_closures": {
+    "food_only": {
+      "species": 5,
+      "reactions": 0
+    },
+    "food_plus_OH": {
+      "species": 96,
+      "new_species": 91,
+      "reactions": 220
+    },
+    "lower_plus_glycolaldehyde": {
+      "species": 110,
+      "new_species": 14,
+      "new_reactions": 35
+    },
+    "food_plus_UV": {
+      "species": 162,
+      "reactions": 428,
+      "contains_published_tier1": true,
+      "contains_published_tier2": false
+    }
+  },
+  "published_supported_seed_lists_with_verified_closures": [
+    [
+      "HO2",
+      "OH",
+      "O",
+      "H2O2",
+      "NO2",
+      "HNO2",
+      "HNO3",
+      "NCO",
+      "HOONO2",
+      "O2NOO(-)",
+      "Fe(3+)HO2(-)",
+      "Fe(3+)HO2(-)Fe(2+)"
+    ],
+    [
+      "C3H6O3",
+      "C3H6O3keto",
+      "C4H8O4",
+      "C4H8O4keto",
+      "C5H10O5",
+      "C5H10O5keto",
+      "C6H12O6",
+      "C6H12O6keto",
+      "C7H14O7",
+      "C7H14O7keto",
+      "C8H16O8",
+      "C8H16O8keto",
+      "C2H4O2"
+    ]
+  ],
+  "all_40_published_motif_flux_vectors_verified": true,
+  "minimality_not_recomputed": true,
+  "published_motifs_common_reaction_ids": [
+    "Rn009",
+    "Rn060",
+    "Rn089",
+    "Rn387",
+    "Rn514",
+    "Rn621"
+  ],
+  "s5a_mass_checks": {
+    "Rn009": {},
+    "Rn032": {},
+    "Rn049": {},
+    "Rn060": {},
+    "Rn089": {},
+    "Rn115": {},
+    "Rn164": {},
+    "Rn387": {},
+    "Rn514": {},
+    "Rn621": {}
+  },
+  "tier1_dilute_mass_action_certificate": {
+    "first_order_channel_count": 36,
+    "nonlinear_channel_count": 184,
+    "basal_channel_ids": [],
+    "scc_count": 88,
+    "nontrivial_sccs": [
+      [
+        "H",
+        "HNO"
+      ],
+      [
+        "HNO2",
+        "OH"
+      ],
+      [
+        "NO2",
+        "O"
+      ]
+    ],
+    "amplifying_within_scc_channels": [],
+    "certificate_no_positive_linear_growth_without_loss": true,
+    "certificate_negative_linear_growth_with_positive_loss": true,
+    "first_order_channels": [
+      {
+        "id": "Rn007",
+        "reactant": "O",
+        "products": {
+          "H": 1,
+          "OH": 1
+        }
+      },
+      {
+        "id": "Rn008",
+        "reactant": "OH",
+        "products": {
+          "H": 1,
+          "H2O": 1
+        }
+      },
+      {
+        "id": "Rn035",
+        "reactant": "H2O2",
+        "products": {
+          "OH": 2,
+          "vIR": 1
+        }
+      },
+      {
+        "id": "Rn051",
+        "reactant": "HCO",
+        "products": {
+          "CO": 1,
+          "H": 1,
+          "vIR": 1
+        }
+      },
+      {
+        "id": "Rn077",
+        "reactant": "H",
+        "products": {
+          "HNO": 1
+        }
+      },
+      {
+        "id": "Rn078",
+        "reactant": "O",
+        "products": {
+          "NO2": 1
+        }
+      },
+      {
+        "id": "Rn079",
+        "reactant": "OH",
+        "products": {
+          "HNO2": 1
+        }
+      },
+      {
+        "id": "Rn080",
+        "reactant": "HO2",
+        "products": {
+          "NO2": 1,
+          "OH": 1
+        }
+      },
+      {
+        "id": "Rn081",
+        "reactant": "HCO",
+        "products": {
+          "CO": 1,
+          "HNO": 1
+        }
+      },
+      {
+        "id": "Rn082",
+        "reactant": "HNO",
+        "products": {
+          "H": 1,
+          "vIR": 1
+        }
+      },
+      {
+        "id": "Rn089",
+        "reactant": "NO2",
+        "products": {
+          "O": 1,
+          "vIR": 1
+        }
+      },
+      {
+        "id": "Rn097",
+        "reactant": "HNO2",
+        "products": {
+          "OH": 1,
+          "vIR": 1
+        }
+      },
+      {
+        "id": "Rn101",
+        "reactant": "HNO3",
+        "products": {
+          "NO2": 1,
+          "OH": 1,
+          "vIR": 1
+        }
+      },
+      {
+        "id": "Rn115",
+        "reactant": "O",
+        "products": {
+          "CH3": 1,
+          "OH": 1
+        }
+      },
+      {
+        "id": "Rn116",
+        "reactant": "OH",
+        "products": {
+          "CH3": 1,
+          "H2O": 1
+        }
+      },
+      {
+        "id": "Rn164",
+        "reactant": "CH3",
+        "products": {
+          "HCONH2": 1
+        }
+      },
+      {
+        "id": "Rn168",
+        "reactant": "CH3CO",
+        "products": {
+          "CO": 1,
+          "HCONH2": 1
+        }
+      },
+      {
+        "id": "Rn275",
+        "reactant": "NCO",
+        "products": {
+          "H": 1,
+          "HNCO": 1
+        }
+      },
+      {
+        "id": "Rn276",
+        "reactant": "NCO",
+        "products": {
+          "CH3": 1,
+          "HNCO": 1
+        }
+      },
+      {
+        "id": "Rn425",
+        "reactant": "COOH",
+        "products": {
+          "COO(-)": 1,
+          "H(+)": 1
+        }
+      },
+      {
+        "id": "Rn448",
+        "reactant": "HO2",
+        "products": {
+          "H(+)": 1,
+          "O2(-)": 1
+        }
+      },
+      {
+        "id": "Rn462",
+        "reactant": "HOONO2",
+        "products": {
+          "HO2": 1,
+          "NO2": 1
+        }
+      },
+      {
+        "id": "Rn467",
+        "reactant": "O2NOO(-)",
+        "products": {
+          "NO2": 1,
+          "O2(-)": 1
+        }
+      },
+      {
+        "id": "Rn490",
+        "reactant": "HO2(-)",
+        "products": {
+          "H": 1,
+          "O2(-)": 1
+        }
+      },
+      {
+        "id": "Rn494",
+        "reactant": "Fe(3+)HO2(-)Fe(2+)",
+        "products": {
+          "Fe(2+)": 1,
+          "Fe(3+)HO2(-)": 1
+        }
+      },
+      {
+        "id": "Rn495",
+        "reactant": "Fe(3+)HO2(-)",
+        "products": {
+          "Fe(3+)": 1,
+          "HO2(-)": 1
+        }
+      },
+      {
+        "id": "Rn496",
+        "reactant": "Fe(3+)HO2(-)Fe(2+)",
+        "products": {
+          "Fe(2+)HO2(-)": 1,
+          "Fe(3+)": 1
+        }
+      },
+      {
+        "id": "Rn508",
+        "reactant": "FeSO4",
+        "products": {
+          "Fe(2+)": 1,
+          "SO4(2-)": 1
+        }
+      },
+      {
+        "id": "Rn510",
+        "reactant": "Fe(OH)2",
+        "products": {
+          "Fe(2+)": 1,
+          "OH(-)": 2
+        }
+      },
+      {
+        "id": "Rn514",
+        "reactant": "HCONH2",
+        "products": {
+          "CO": 1,
+          "NH3": 1
+        }
+      },
+      {
+        "id": "Rn516",
+        "reactant": "HCOONH4",
+        "products": {
+          "H2O": 1,
+          "HCONH2": 1
+        }
+      },
+      {
+        "id": "Rn522",
+        "reactant": "CNH2O",
+        "products": {
+          "OCNH2": 1
+        }
+      },
+      {
+        "id": "Rn569",
+        "reactant": "HCOOH",
+        "products": {
+          "H(+)": 1,
+          "HCOO(-)": 1
+        }
+      },
+      {
+        "id": "Rn623",
+        "reactant": "NC-CH2-NH2",
+        "products": {
+          "H2CNH": 1,
+          "HCN": 1
+        }
+      },
+      {
+        "id": "Rn625",
+        "reactant": "NC-CH2-OH",
+        "products": {
+          "H2CO": 1,
+          "HCN": 1
+        }
+      },
+      {
+        "id": "Update005_revRn634",
+        "reactant": "H2NCONH2",
+        "products": {
+          "HOCN": 1,
+          "NH3": 1
+        }
+      }
+    ],
+    "block_column_sum_certificates": [
+      {
+        "species": [
+          "(4S)N"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "(NH4)2SO4"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "C2H4"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "C2H4OH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "C2H5"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "C2H6"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "C2O4(2-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "C3H8"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "C4H10"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CH2CHO"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CH2CO"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CH2NH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CH3"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn164",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "CH3CH2CHO"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CH3CHO"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CH3CO"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn168",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "CH3COCOCH3"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CH3COCOOH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CH3O2"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CH3OH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CHOCHO"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CNH2O"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn522",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "CO"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CO2"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CO3(-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CO3(2-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "CO4(2-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "COO(-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "COOH"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn425",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "Fe(2+)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "Fe(2+)HO2(-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "Fe(3+)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "Fe(3+)HO2(-)"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn495",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "Fe(3+)HO2(-)Fe(2+)"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn494",
+            "column_sum_coefficient": -1
+          },
+          {
+            "id": "Rn496",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "Fe(OH)2"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn510",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "Fe(OH)3"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "FeSO4"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn508",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "H",
+          "HNO"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn077",
+            "column_sum_coefficient": 0
+          },
+          {
+            "id": "Rn082",
+            "column_sum_coefficient": 0
+          }
+        ]
+      },
+      {
+        "species": [
+          "H(+)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "H2CN"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "H2CNH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "H2CO"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "H2CO3"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "H2NCONH2"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Update005_revRn634",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "H2NCOOH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "H2O"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "H2O2"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn035",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "HC(OH)N"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HCN"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HCNOH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HCO"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn051",
+            "column_sum_coefficient": -1
+          },
+          {
+            "id": "Rn081",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "HCO3(-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HCOCOCH3"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HCONH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HCONH2"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn514",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "HCOO(-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HCOOCH3"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HCOOH"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn569",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "HCOONH4"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn516",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "HNCO"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HNO2",
+          "OH"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn008",
+            "column_sum_coefficient": -1
+          },
+          {
+            "id": "Rn079",
+            "column_sum_coefficient": 0
+          },
+          {
+            "id": "Rn097",
+            "column_sum_coefficient": 0
+          },
+          {
+            "id": "Rn116",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "HNO3"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn101",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "HO2"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn080",
+            "column_sum_coefficient": -1
+          },
+          {
+            "id": "Rn448",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "HO2(-)"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn490",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "HOCN"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HOCOO(2-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "HOONO2"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn462",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "N2"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "N2H4"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "NC-CH2-NH2"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn623",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "NC-CH2-OH"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn625",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "NCO"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn275",
+            "column_sum_coefficient": -1
+          },
+          {
+            "id": "Rn276",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "NH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "NH2"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "NH2O(-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "NH2O2"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "NH2OH"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "NH3"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "NO2",
+          "O"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn007",
+            "column_sum_coefficient": -1
+          },
+          {
+            "id": "Rn078",
+            "column_sum_coefficient": 0
+          },
+          {
+            "id": "Rn089",
+            "column_sum_coefficient": 0
+          },
+          {
+            "id": "Rn115",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "O(3P)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "O2"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "O2(-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "O2NOO(-)"
+        ],
+        "column_sum_coefficients": [
+          {
+            "id": "Rn467",
+            "column_sum_coefficient": -1
+          }
+        ]
+      },
+      {
+        "species": [
+          "O3"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "OCNH2"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "OH(-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "SO4(2-)"
+        ],
+        "column_sum_coefficients": []
+      },
+      {
+        "species": [
+          "vIR"
+        ],
+        "column_sum_coefficients": []
+      }
+    ]
+  },
+  "water_chemostat_sensitivity": {
+    "baseline_species": [
+      "CH4",
+      "FeS2",
+      "H2",
+      "H2O",
+      "NO",
+      "vVIS"
+    ],
+    "baseline_reactions": [],
+    "seeded_total_species": 96,
+    "seeded_internal_species": 90,
+    "seeded_reactions": 220,
+    "certificate": {
+      "first_order_channel_count": 45,
+      "nonlinear_channel_count": 175,
+      "basal_channel_ids": [],
+      "scc_count": 85,
+      "nontrivial_sccs": [
+        [
+          "COO(-)",
+          "COOH"
+        ],
+        [
+          "H",
+          "HNO",
+          "HNO2",
+          "OH"
+        ],
+        [
+          "NO2",
+          "O"
+        ]
+      ],
+      "amplifying_within_scc_channels": [],
+      "certificate_no_positive_linear_growth_without_loss": true,
+      "certificate_negative_linear_growth_with_positive_loss": true,
+      "first_order_channels": [
+        {
+          "id": "Rn007",
+          "reactant": "O",
+          "products": {
+            "H": 1,
+            "OH": 1
+          }
+        },
+        {
+          "id": "Rn008",
+          "reactant": "OH",
+          "products": {
+            "H": 1
+          }
+        },
+        {
+          "id": "Rn035",
+          "reactant": "H2O2",
+          "products": {
+            "OH": 2,
+            "vIR": 1
+          }
+        },
+        {
+          "id": "Rn051",
+          "reactant": "HCO",
+          "products": {
+            "CO": 1,
+            "H": 1,
+            "vIR": 1
+          }
+        },
+        {
+          "id": "Rn077",
+          "reactant": "H",
+          "products": {
+            "HNO": 1
+          }
+        },
+        {
+          "id": "Rn078",
+          "reactant": "O",
+          "products": {
+            "NO2": 1
+          }
+        },
+        {
+          "id": "Rn079",
+          "reactant": "OH",
+          "products": {
+            "HNO2": 1
+          }
+        },
+        {
+          "id": "Rn080",
+          "reactant": "HO2",
+          "products": {
+            "NO2": 1,
+            "OH": 1
+          }
+        },
+        {
+          "id": "Rn081",
+          "reactant": "HCO",
+          "products": {
+            "CO": 1,
+            "HNO": 1
+          }
+        },
+        {
+          "id": "Rn082",
+          "reactant": "HNO",
+          "products": {
+            "H": 1,
+            "vIR": 1
+          }
+        },
+        {
+          "id": "Rn089",
+          "reactant": "NO2",
+          "products": {
+            "O": 1,
+            "vIR": 1
+          }
+        },
+        {
+          "id": "Rn097",
+          "reactant": "HNO2",
+          "products": {
+            "OH": 1,
+            "vIR": 1
+          }
+        },
+        {
+          "id": "Rn101",
+          "reactant": "HNO3",
+          "products": {
+            "NO2": 1,
+            "OH": 1,
+            "vIR": 1
+          }
+        },
+        {
+          "id": "Rn115",
+          "reactant": "O",
+          "products": {
+            "CH3": 1,
+            "OH": 1
+          }
+        },
+        {
+          "id": "Rn116",
+          "reactant": "OH",
+          "products": {
+            "CH3": 1
+          }
+        },
+        {
+          "id": "Rn164",
+          "reactant": "CH3",
+          "products": {
+            "HCONH2": 1
+          }
+        },
+        {
+          "id": "Rn168",
+          "reactant": "CH3CO",
+          "products": {
+            "CO": 1,
+            "HCONH2": 1
+          }
+        },
+        {
+          "id": "Rn275",
+          "reactant": "NCO",
+          "products": {
+            "H": 1,
+            "HNCO": 1
+          }
+        },
+        {
+          "id": "Rn276",
+          "reactant": "NCO",
+          "products": {
+            "CH3": 1,
+            "HNCO": 1
+          }
+        },
+        {
+          "id": "Rn387",
+          "reactant": "O2",
+          "products": {
+            "NO2": 2
+          }
+        },
+        {
+          "id": "Rn425",
+          "reactant": "COOH",
+          "products": {
+            "COO(-)": 1,
+            "H(+)": 1
+          }
+        },
+        {
+          "id": "Rn429",
+          "reactant": "CO4(2-)",
+          "products": {
+            "CO2": 1,
+            "HO2(-)": 1,
+            "OH(-)": 1
+          }
+        },
+        {
+          "id": "Rn448",
+          "reactant": "HO2",
+          "products": {
+            "H(+)": 1,
+            "O2(-)": 1
+          }
+        },
+        {
+          "id": "Rn462",
+          "reactant": "HOONO2",
+          "products": {
+            "HO2": 1,
+            "NO2": 1
+          }
+        },
+        {
+          "id": "Rn467",
+          "reactant": "O2NOO(-)",
+          "products": {
+            "NO2": 1,
+            "O2(-)": 1
+          }
+        },
+        {
+          "id": "Rn472",
+          "reactant": "COO(-)",
+          "products": {
+            "COOH": 1,
+            "OH(-)": 1
+          }
+        },
+        {
+          "id": "Rn482",
+          "reactant": "Fe(3+)",
+          "products": {
+            "Fe(OH)3": 1,
+            "H(+)": 3
+          }
+        },
+        {
+          "id": "Rn490",
+          "reactant": "HO2(-)",
+          "products": {
+            "H": 1,
+            "O2(-)": 1
+          }
+        },
+        {
+          "id": "Rn494",
+          "reactant": "Fe(3+)HO2(-)Fe(2+)",
+          "products": {
+            "Fe(2+)": 1,
+            "Fe(3+)HO2(-)": 1
+          }
+        },
+        {
+          "id": "Rn495",
+          "reactant": "Fe(3+)HO2(-)",
+          "products": {
+            "Fe(3+)": 1,
+            "HO2(-)": 1
+          }
+        },
+        {
+          "id": "Rn496",
+          "reactant": "Fe(3+)HO2(-)Fe(2+)",
+          "products": {
+            "Fe(2+)HO2(-)": 1,
+            "Fe(3+)": 1
+          }
+        },
+        {
+          "id": "Rn508",
+          "reactant": "FeSO4",
+          "products": {
+            "Fe(2+)": 1,
+            "SO4(2-)": 1
+          }
+        },
+        {
+          "id": "Rn510",
+          "reactant": "Fe(OH)2",
+          "products": {
+            "Fe(2+)": 1,
+            "OH(-)": 2
+          }
+        },
+        {
+          "id": "Rn514",
+          "reactant": "HCONH2",
+          "products": {
+            "CO": 1,
+            "NH3": 1
+          }
+        },
+        {
+          "id": "Rn516",
+          "reactant": "HCOONH4",
+          "products": {
+            "HCONH2": 1
+          }
+        },
+        {
+          "id": "Rn522",
+          "reactant": "CNH2O",
+          "products": {
+            "OCNH2": 1
+          }
+        },
+        {
+          "id": "Rn543",
+          "reactant": "CO2",
+          "products": {
+            "H(+)": 1,
+            "HCO3(-)": 1
+          }
+        },
+        {
+          "id": "Rn544",
+          "reactant": "CO3(2-)",
+          "products": {
+            "HCO3(-)": 1,
+            "OH(-)": 1
+          }
+        },
+        {
+          "id": "Rn558",
+          "reactant": "COO(-)",
+          "products": {
+            "H(+)": 1,
+            "HOCOO(2-)": 1
+          }
+        },
+        {
+          "id": "Rn569",
+          "reactant": "HCOOH",
+          "products": {
+            "H(+)": 1,
+            "HCOO(-)": 1
+          }
+        },
+        {
+          "id": "Rn623",
+          "reactant": "NC-CH2-NH2",
+          "products": {
+            "H2CNH": 1,
+            "HCN": 1
+          }
+        },
+        {
+          "id": "Rn625",
+          "reactant": "NC-CH2-OH",
+          "products": {
+            "H2CO": 1,
+            "HCN": 1
+          }
+        },
+        {
+          "id": "Rn633",
+          "reactant": "HOCN",
+          "products": {
+            "H2NCOOH": 1
+          }
+        },
+        {
+          "id": "Rn678",
+          "reactant": "H",
+          "products": {
+            "OH": 1
+          }
+        },
+        {
+          "id": "Update005_revRn634",
+          "reactant": "H2NCONH2",
+          "products": {
+            "HOCN": 1,
+            "NH3": 1
+          }
+        }
+      ],
+      "block_column_sum_certificates": [
+        {
+          "species": [
+            "(4S)N"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "(NH4)2SO4"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "C2H4"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "C2H4OH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "C2H5"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "C2H6"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "C2O4(2-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "C3H8"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "C4H10"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CH2CHO"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CH2CO"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CH2NH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CH3"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn164",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "CH3CH2CHO"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CH3CHO"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CH3CO"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn168",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "CH3COCOCH3"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CH3COCOOH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CH3O2"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CH3OH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CHOCHO"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CNH2O"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn522",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "CO"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CO2"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn543",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "CO3(-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "CO3(2-)"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn544",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "CO4(2-)"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn429",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "COO(-)",
+            "COOH"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn425",
+              "column_sum_coefficient": 0
+            },
+            {
+              "id": "Rn472",
+              "column_sum_coefficient": 0
+            },
+            {
+              "id": "Rn558",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "Fe(2+)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "Fe(2+)HO2(-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "Fe(3+)"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn482",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "Fe(3+)HO2(-)"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn495",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "Fe(3+)HO2(-)Fe(2+)"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn494",
+              "column_sum_coefficient": -1
+            },
+            {
+              "id": "Rn496",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "Fe(OH)2"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn510",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "Fe(OH)3"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "FeSO4"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn508",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "H",
+            "HNO",
+            "HNO2",
+            "OH"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn008",
+              "column_sum_coefficient": 0
+            },
+            {
+              "id": "Rn077",
+              "column_sum_coefficient": 0
+            },
+            {
+              "id": "Rn079",
+              "column_sum_coefficient": 0
+            },
+            {
+              "id": "Rn082",
+              "column_sum_coefficient": 0
+            },
+            {
+              "id": "Rn097",
+              "column_sum_coefficient": 0
+            },
+            {
+              "id": "Rn116",
+              "column_sum_coefficient": -1
+            },
+            {
+              "id": "Rn678",
+              "column_sum_coefficient": 0
+            }
+          ]
+        },
+        {
+          "species": [
+            "H(+)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "H2CN"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "H2CNH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "H2CO"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "H2CO3"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "H2NCONH2"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Update005_revRn634",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "H2NCOOH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "H2O2"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn035",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "HC(OH)N"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HCN"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HCNOH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HCO"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn051",
+              "column_sum_coefficient": -1
+            },
+            {
+              "id": "Rn081",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "HCO3(-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HCOCOCH3"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HCONH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HCONH2"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn514",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "HCOO(-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HCOOCH3"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HCOOH"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn569",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "HCOONH4"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn516",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "HNCO"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HNO3"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn101",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "HO2"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn080",
+              "column_sum_coefficient": -1
+            },
+            {
+              "id": "Rn448",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "HO2(-)"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn490",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "HOCN"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn633",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "HOCOO(2-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "HOONO2"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn462",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "N2"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "N2H4"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "NC-CH2-NH2"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn623",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "NC-CH2-OH"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn625",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "NCO"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn275",
+              "column_sum_coefficient": -1
+            },
+            {
+              "id": "Rn276",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "NH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "NH2"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "NH2O(-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "NH2O2"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "NH2OH"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "NH3"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "NO2",
+            "O"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn007",
+              "column_sum_coefficient": -1
+            },
+            {
+              "id": "Rn078",
+              "column_sum_coefficient": 0
+            },
+            {
+              "id": "Rn089",
+              "column_sum_coefficient": 0
+            },
+            {
+              "id": "Rn115",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "O(3P)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "O2"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn387",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "O2(-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "O2NOO(-)"
+          ],
+          "column_sum_coefficients": [
+            {
+              "id": "Rn467",
+              "column_sum_coefficient": -1
+            }
+          ]
+        },
+        {
+          "species": [
+            "O3"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "OCNH2"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "OH(-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "SO4(2-)"
+          ],
+          "column_sum_coefficients": []
+        },
+        {
+          "species": [
+            "vIR"
+          ],
+          "column_sum_coefficients": []
+        }
+      ]
+    }
+  },
+  "simple_formula_screen": {
+    "fully_parsed_reactions": 436,
+    "omitted_reactions": 281,
+    "nonzero_atom_residuals": {},
+    "warning": "Flags require checking source chemical naming and original reaction; no charge check, isotope/nuclear syntax excluded."
+  },
+  "sensitivity_added_dimerization": {
+    "reaction": {
+      "reactants": {
+        "H2CO": 2
+      },
+      "products": {
+        "C2H4O2": 1
+      },
+      "category": "SENSITIVITY",
+      "note": "Absent in published network"
+    },
+    "new_species": 14,
+    "new_reactions_including_added": 36,
+    "exactly_recovers_published_tier2_species": true,
+    "tier2_exogenous_seed_requirement_disappears_in_graph": true,
+    "physical_rate_not_assumed": "No rate, feasibility, timescale or viable concentration inferred."
+  },
+  "personal_communication_updates": [
+    "Update001",
+    "Update002",
+    "Update003",
+    "Update004_revRn543",
+    "Update005_revRn634",
+    "Update006",
+    "Update007",
+    "Update008"
+  ],
+  "witnesses": [
+    {
+      "motif": "AC#1",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 14,
+        "Rn060": 7,
+        "Rn089": 25,
+        "Rn387": 13,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 11,
+        "Rn164": 10,
+        "Rn049": 15,
+        "Rn032": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 5,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -11,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 25,
+        "vVIS": -25
+      }
+    },
+    {
+      "motif": "AC#2",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 14,
+        "Rn060": 7,
+        "Rn089": 25,
+        "Rn387": 13,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 10,
+        "Rn164": 10,
+        "Rn049": 15,
+        "Rn116": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 5,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -11,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 25,
+        "vVIS": -25
+      }
+    },
+    {
+      "motif": "AC#3",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 16,
+        "Rn060": 8,
+        "Rn089": 29,
+        "Rn387": 15,
+        "Rn514": 10,
+        "Rn621": 7,
+        "Rn115": 12,
+        "Rn164": 11,
+        "Rn049": 17,
+        "Rn334": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -12,
+        "CO": 1,
+        "H": 6,
+        "H2CNH": 7,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -12,
+        "NO2": 1,
+        "O": 1,
+        "O(3P)": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 29,
+        "vVIS": -29
+      }
+    },
+    {
+      "motif": "AC#4",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 15,
+        "Rn060": 7,
+        "Rn089": 27,
+        "Rn387": 14,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 11,
+        "Rn164": 10,
+        "Rn049": 15,
+        "Rn456": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 6,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH2": 1,
+        "NH3": 2,
+        "NO": -11,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 27,
+        "vVIS": -27
+      }
+    },
+    {
+      "motif": "AC#5",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 15,
+        "Rn060": 7,
+        "Rn089": 27,
+        "Rn387": 14,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 11,
+        "Rn164": 10,
+        "Rn049": 15,
+        "Rn008": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 7,
+        "H2": -1,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -11,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 27,
+        "vVIS": -27
+      }
+    },
+    {
+      "motif": "AC#6",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 16,
+        "Rn060": 7,
+        "Rn089": 29,
+        "Rn387": 15,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 12,
+        "Rn164": 11,
+        "Rn049": 15,
+        "Rn446": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -12,
+        "CO": 1,
+        "H": 7,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -12,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OCNH2": 1,
+        "OH": 1,
+        "vIR": 29,
+        "vVIS": -29
+      }
+    },
+    {
+      "motif": "AC#7",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 15,
+        "Rn060": 7,
+        "Rn089": 27,
+        "Rn387": 14,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 11,
+        "Rn164": 10,
+        "Rn049": 16,
+        "Rn058": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 5,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -11,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 27,
+        "vVIS": -27
+      }
+    },
+    {
+      "motif": "AC#8",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 15,
+        "Rn060": 8,
+        "Rn089": 27,
+        "Rn387": 14,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 11,
+        "Rn164": 10,
+        "Rn049": 16,
+        "Rn069": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 5,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -11,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 27,
+        "vVIS": -27
+      }
+    },
+    {
+      "motif": "AC#9",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 15,
+        "Rn060": 7,
+        "Rn089": 27,
+        "Rn387": 14,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 11,
+        "Rn164": 10,
+        "Rn049": 15,
+        "Rn668": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 5,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -11,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 28,
+        "vVIS": -27
+      }
+    },
+    {
+      "motif": "AC#10",
+      "reaction_count": 10,
+      "weights": {
+        "Rn009": 16,
+        "Rn060": 7,
+        "Rn089": 29,
+        "Rn387": 15,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 12,
+        "Rn164": 11,
+        "Rn049": 15,
+        "Rn447": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -12,
+        "CO": 1,
+        "H": 7,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -12,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 29,
+        "vVIS": -29
+      }
+    },
+    {
+      "motif": "AC#11",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 19,
+        "Rn060": 7,
+        "Rn089": 35,
+        "Rn387": 18,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn161": 39,
+        "Rn163": 15,
+        "Rn168": 23,
+        "Rn116": 40,
+        "Rn678": 39
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 1,
+        "H2": 39,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 35,
+        "vVIS": -35
+      }
+    },
+    {
+      "motif": "AC#12",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 12,
+        "Rn060": 7,
+        "Rn089": 21,
+        "Rn387": 11,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn164": 10,
+        "Rn049": 15,
+        "Rn116": 11,
+        "Rn678": 10,
+        "Rn007": 8
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 1,
+        "H2": 2,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 3,
+        "NO": -11,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 21,
+        "vVIS": -21
+      }
+    },
+    {
+      "motif": "AC#13",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 58,
+        "Rn060": 7,
+        "Rn089": 113,
+        "Rn387": 57,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 39,
+        "Rn161": 39,
+        "Rn163": 15,
+        "Rn168": 23,
+        "Rn116": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 79,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 113,
+        "vVIS": -113
+      }
+    },
+    {
+      "motif": "AC#14",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 19,
+        "Rn060": 11,
+        "Rn089": 35,
+        "Rn387": 18,
+        "Rn514": 13,
+        "Rn621": 10,
+        "Rn115": 15,
+        "Rn164": 14,
+        "Rn049": 23,
+        "Rn033": 2,
+        "Rn040": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -15,
+        "CO": 1,
+        "H": 6,
+        "H2CNH": 10,
+        "H2CO": 1,
+        "H2O": 1,
+        "H2O2": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "HO2": 1,
+        "NH3": 3,
+        "NO": -15,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 35,
+        "vVIS": -35
+      }
+    },
+    {
+      "motif": "AC#15",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 18,
+        "Rn060": 7,
+        "Rn089": 33,
+        "Rn387": 17,
+        "Rn514": 21,
+        "Rn621": 20,
+        "Rn164": 22,
+        "Rn049": 15,
+        "Rn116": 37,
+        "Rn678": 36,
+        "Rn152": 14
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -37,
+        "CO": 13,
+        "H": 1,
+        "H2": 36,
+        "H2CNH": 20,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -23,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 33,
+        "vVIS": -33
+      }
+    },
+    {
+      "motif": "AC#16",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 19,
+        "Rn060": 7,
+        "Rn089": 35,
+        "Rn387": 18,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn164": 23,
+        "Rn161": 16,
+        "Rn163": 15,
+        "Rn116": 40,
+        "Rn678": 39
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 1,
+        "H2": 39,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 35,
+        "vVIS": -35
+      }
+    },
+    {
+      "motif": "AC#17",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 16,
+        "Rn060": 7,
+        "Rn089": 29,
+        "Rn387": 15,
+        "Rn514": 10,
+        "Rn621": 6,
+        "Rn115": 13,
+        "Rn049": 15,
+        "Rn161": 12,
+        "Rn168": 11,
+        "Rn032": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -13,
+        "CO": 1,
+        "H": 7,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 4,
+        "NO": -12,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 29,
+        "vVIS": -29
+      }
+    },
+    {
+      "motif": "AC#18",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 58,
+        "Rn060": 7,
+        "Rn089": 113,
+        "Rn387": 57,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 40,
+        "Rn164": 23,
+        "Rn161": 16,
+        "Rn163": 15,
+        "Rn032": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 79,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 113,
+        "vVIS": -113
+      }
+    },
+    {
+      "motif": "AC#19",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 58,
+        "Rn060": 7,
+        "Rn089": 113,
+        "Rn387": 57,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 39,
+        "Rn164": 23,
+        "Rn161": 16,
+        "Rn163": 15,
+        "Rn116": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 79,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 113,
+        "vVIS": -113
+      }
+    },
+    {
+      "motif": "AC#20",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 20,
+        "Rn060": 9,
+        "Rn089": 33,
+        "Rn387": 17,
+        "Rn514": 11,
+        "Rn621": 8,
+        "Rn115": 13,
+        "Rn164": 12,
+        "Rn049": 19,
+        "Rn001": 2,
+        "Rn004": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -13,
+        "CO": 1,
+        "H": 6,
+        "H2CNH": 8,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "HO2": 1,
+        "NH3": 3,
+        "NO": -13,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 33,
+        "vVIS": -33
+      }
+    },
+    {
+      "motif": "AC#21",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 62,
+        "Rn060": 7,
+        "Rn089": 121,
+        "Rn387": 61,
+        "Rn514": 23,
+        "Rn621": 22,
+        "Rn115": 42,
+        "Rn161": 41,
+        "Rn163": 16,
+        "Rn168": 24,
+        "Rn058": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -42,
+        "CO": 14,
+        "H": 84,
+        "H2CNH": 22,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -25,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 121,
+        "vVIS": -121
+      }
+    },
+    {
+      "motif": "AC#22",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 60,
+        "Rn060": 7,
+        "Rn089": 117,
+        "Rn387": 59,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 41,
+        "Rn161": 40,
+        "Rn163": 15,
+        "Rn168": 24,
+        "Rn447": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -41,
+        "CO": 13,
+        "H": 81,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -25,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 117,
+        "vVIS": -117
+      }
+    },
+    {
+      "motif": "AC#23",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 58,
+        "Rn060": 7,
+        "Rn089": 113,
+        "Rn387": 57,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 40,
+        "Rn161": 39,
+        "Rn163": 15,
+        "Rn168": 23,
+        "Rn032": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 79,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 113,
+        "vVIS": -113
+      }
+    },
+    {
+      "motif": "AC#24",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 20,
+        "Rn060": 9,
+        "Rn089": 33,
+        "Rn387": 17,
+        "Rn514": 11,
+        "Rn621": 8,
+        "Rn115": 13,
+        "Rn164": 12,
+        "Rn049": 21,
+        "Rn004": 1,
+        "Rn059": 2
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -13,
+        "CO": 1,
+        "H": 6,
+        "H2CNH": 8,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "HO2": 1,
+        "NH3": 3,
+        "NO": -13,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 33,
+        "vVIS": -33
+      }
+    },
+    {
+      "motif": "AC#25",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 16,
+        "Rn060": 7,
+        "Rn089": 29,
+        "Rn387": 15,
+        "Rn514": 10,
+        "Rn621": 6,
+        "Rn115": 12,
+        "Rn049": 15,
+        "Rn161": 12,
+        "Rn168": 11,
+        "Rn116": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -13,
+        "CO": 1,
+        "H": 7,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 4,
+        "NO": -12,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 29,
+        "vVIS": -29
+      }
+    },
+    {
+      "motif": "AC#26",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 17,
+        "Rn060": 9,
+        "Rn089": 30,
+        "Rn387": 16,
+        "Rn514": 11,
+        "Rn621": 8,
+        "Rn115": 13,
+        "Rn164": 12,
+        "Rn049": 19,
+        "Rn095": 2,
+        "Rn105": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -13,
+        "CO": 1,
+        "H": 6,
+        "H2CNH": 8,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "HNO3": 1,
+        "NH3": 3,
+        "NO": -14,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 30,
+        "vVIS": -30
+      }
+    },
+    {
+      "motif": "AC#27",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 19,
+        "Rn060": 9,
+        "Rn089": 33,
+        "Rn387": 17,
+        "Rn514": 11,
+        "Rn621": 8,
+        "Rn115": 13,
+        "Rn164": 12,
+        "Rn049": 21,
+        "Rn006": 1,
+        "Rn059": 2
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -13,
+        "CO": 1,
+        "H": 6,
+        "H2CNH": 8,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "HO2": 1,
+        "NH3": 3,
+        "NO": -13,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 33,
+        "vVIS": -33
+      }
+    },
+    {
+      "motif": "AC#28",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 66,
+        "Rn060": 8,
+        "Rn089": 129,
+        "Rn387": 65,
+        "Rn514": 25,
+        "Rn621": 24,
+        "Rn115": 45,
+        "Rn161": 44,
+        "Rn163": 17,
+        "Rn168": 26,
+        "Rn334": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -45,
+        "CO": 15,
+        "H": 90,
+        "H2CNH": 24,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -27,
+        "NO2": 1,
+        "O": 1,
+        "O(3P)": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 129,
+        "vVIS": -129
+      }
+    },
+    {
+      "motif": "AC#29",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 18,
+        "Rn060": 8,
+        "Rn089": 33,
+        "Rn387": 17,
+        "Rn514": 11,
+        "Rn621": 7,
+        "Rn115": 14,
+        "Rn049": 17,
+        "Rn161": 13,
+        "Rn168": 12,
+        "Rn334": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -14,
+        "CO": 1,
+        "H": 8,
+        "H2CNH": 7,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 4,
+        "NO": -13,
+        "NO2": 1,
+        "O": 1,
+        "O(3P)": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 33,
+        "vVIS": -33
+      }
+    },
+    {
+      "motif": "AC#30",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 18,
+        "Rn060": 7,
+        "Rn089": 33,
+        "Rn387": 17,
+        "Rn514": 10,
+        "Rn621": 6,
+        "Rn115": 14,
+        "Rn049": 15,
+        "Rn161": 13,
+        "Rn168": 12,
+        "Rn446": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -14,
+        "CO": 1,
+        "H": 9,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 4,
+        "NO": -13,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OCNH2": 1,
+        "OH": 1,
+        "vIR": 33,
+        "vVIS": -33
+      }
+    },
+    {
+      "motif": "AC#31",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 19,
+        "Rn060": 9,
+        "Rn089": 33,
+        "Rn387": 17,
+        "Rn514": 11,
+        "Rn621": 8,
+        "Rn115": 13,
+        "Rn164": 12,
+        "Rn049": 19,
+        "Rn001": 2,
+        "Rn006": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -13,
+        "CO": 1,
+        "H": 6,
+        "H2CNH": 8,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "HO2": 1,
+        "NH3": 3,
+        "NO": -13,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 33,
+        "vVIS": -33
+      }
+    },
+    {
+      "motif": "AC#32",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 59,
+        "Rn060": 7,
+        "Rn089": 115,
+        "Rn387": 58,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 40,
+        "Rn164": 23,
+        "Rn161": 16,
+        "Rn163": 15,
+        "Rn008": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 81,
+        "H2": -1,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 115,
+        "vVIS": -115
+      }
+    },
+    {
+      "motif": "AC#33",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 60,
+        "Rn060": 7,
+        "Rn089": 117,
+        "Rn387": 59,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 41,
+        "Rn161": 40,
+        "Rn163": 15,
+        "Rn168": 24,
+        "Rn446": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -41,
+        "CO": 13,
+        "H": 81,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -25,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OCNH2": 1,
+        "OH": 1,
+        "vIR": 117,
+        "vVIS": -117
+      }
+    },
+    {
+      "motif": "AC#34",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 15,
+        "Rn060": 8,
+        "Rn089": 28,
+        "Rn387": 14,
+        "Rn514": 10,
+        "Rn621": 7,
+        "Rn115": 12,
+        "Rn164": 11,
+        "Rn049": 17,
+        "Rn079": 2,
+        "Rn096": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -12,
+        "CO": 1,
+        "H": 5,
+        "H2CNH": 7,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "HNO2": 1,
+        "NH3": 3,
+        "NO": -13,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 28,
+        "vVIS": -28
+      }
+    },
+    {
+      "motif": "AC#35",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 15,
+        "Rn060": 7,
+        "Rn089": 27,
+        "Rn387": 14,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 11,
+        "Rn164": 10,
+        "Rn049": 17,
+        "Rn088": 1,
+        "Rn081": 2
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 4,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "HNO": 1,
+        "NH3": 3,
+        "NO": -12,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 27,
+        "vVIS": -27
+      }
+    },
+    {
+      "motif": "AC#36",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 59,
+        "Rn060": 7,
+        "Rn089": 115,
+        "Rn387": 58,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 40,
+        "Rn164": 23,
+        "Rn161": 16,
+        "Rn163": 15,
+        "Rn668": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 79,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 116,
+        "vVIS": -115
+      }
+    },
+    {
+      "motif": "AC#37",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 59,
+        "Rn060": 7,
+        "Rn089": 115,
+        "Rn387": 58,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 40,
+        "Rn161": 39,
+        "Rn163": 15,
+        "Rn168": 23,
+        "Rn008": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 81,
+        "H2": -1,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 115,
+        "vVIS": -115
+      }
+    },
+    {
+      "motif": "AC#38",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 66,
+        "Rn060": 8,
+        "Rn089": 129,
+        "Rn387": 65,
+        "Rn514": 25,
+        "Rn621": 24,
+        "Rn115": 45,
+        "Rn164": 26,
+        "Rn161": 18,
+        "Rn163": 17,
+        "Rn334": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -45,
+        "CO": 15,
+        "H": 90,
+        "H2CNH": 24,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -27,
+        "NO2": 1,
+        "O": 1,
+        "O(3P)": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 129,
+        "vVIS": -129
+      }
+    },
+    {
+      "motif": "AC#39",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 15,
+        "Rn060": 7,
+        "Rn089": 27,
+        "Rn387": 14,
+        "Rn514": 9,
+        "Rn621": 6,
+        "Rn115": 11,
+        "Rn164": 10,
+        "Rn049": 15,
+        "Rn088": 1,
+        "Rn077": 2
+      },
+      "net": {
+        "CH3": 1,
+        "CH4": -11,
+        "CO": 1,
+        "H": 4,
+        "H2CNH": 6,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "HNO": 1,
+        "NH3": 3,
+        "NO": -12,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 27,
+        "vVIS": -27
+      }
+    },
+    {
+      "motif": "AC#40",
+      "reaction_count": 11,
+      "weights": {
+        "Rn009": 59,
+        "Rn060": 7,
+        "Rn089": 115,
+        "Rn387": 58,
+        "Rn514": 22,
+        "Rn621": 21,
+        "Rn115": 40,
+        "Rn161": 39,
+        "Rn163": 15,
+        "Rn168": 23,
+        "Rn668": 1
+      },
+      "net": {
+        "CH3": 1,
+        "CH3CO": 1,
+        "CH4": -40,
+        "CO": 13,
+        "H": 79,
+        "H2CNH": 21,
+        "H2CO": 1,
+        "H2O": 1,
+        "HCO": 1,
+        "HCONH2": 1,
+        "NH3": 1,
+        "NO": -24,
+        "NO2": 1,
+        "O": 1,
+        "O2": 1,
+        "OH": 1,
+        "vIR": 116,
+        "vVIS": -115
+      }
+    }
+  ]
+}

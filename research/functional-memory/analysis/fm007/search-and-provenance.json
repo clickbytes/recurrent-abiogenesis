@@ -1,0 +1,443 @@
+{
+  "date": "2026-11-30",
+  "scope": "Targeted FM-007 linked identity, active-material age and function search; not systematic or exhaustive",
+  "plan_commit": "15afdd0168b8ab5d3f4d8adff648585888eedf64",
+  "starting_results_commit": "76a5052265b8d7f8908e4f96bd8d4d6c4635e3a4",
+  "engine": "system1; direct primary-source retrieval and archive inspection followed discovery",
+  "tracks": {
+    "natural": {
+      "queries": [
+        "marine microgel polymer exchange fluorescence recovery photobleaching",
+        "transparent exopolymer particles pulse chase polymer turnover single particle",
+        "diatom adhesive extracellular polymer turnover fluorescence pulse chase adhesion",
+        "Vibrio cholerae matrix RbmA pulse chase turnover adhesion",
+        "\"marine\" \"gels\" \"exchange\" \"polymers\" fluorescence",
+        "\"microgel\" \"pulse-chase\"",
+        "\"extracellular\" \"matrix\" \"pulse-chase\" \"adhesion\" Vibrio",
+        "\"transparent exopolymer\" \"isotope\" \"turnover\"",
+        "diatom extracellular polymer secretion metabolic labeling adhesion turnover",
+        "marine gel protein enzyme fluorescence labeling turnover individual particles",
+        "biofilm matrix \"pulse\" \"chase\" \"Vibrio\"",
+        "\"marine\" \"gels\" \"photobleaching\"",
+        "\"mbio.03935-24\" \"Data\"",
+        "\"Non-disruptive matrix turnover\" \"label\"",
+        "\"Non-disruptive matrix turnover\" \"CdrA\" \"functional\"",
+        "\"Non-disruptive matrix turnover\" \"staining\" \"control\"",
+        "\"marine gel\" \"13C\"",
+        "\"microgel\" \"polymer exchange\" marine",
+        "\"diatom\" \"adhesion\" \"pulse-chase\"",
+        "\"transparent exopolymer\" \"single\" \"labelled\"",
+        "\"On the role of cell surface associated\" \"mucin-like\"",
+        "\"Bellinger\" \"pulse-chase\" diatom polysaccharides",
+        "\"Seasonal changes in the biochemical fate\" data",
+        "\"Isolation and Staining Reveal\" \"DNA\" gel particles DNase",
+        "\"Diatom fucan polysaccharide\" \"Data availability\"",
+        "\"Non-disruptive matrix turnover\" \"data availability\"",
+        "\"Significance of diatom-derived polymers\" data repository",
+        "freshwater mucilage gel extracellular polymer \"pulse chase\"",
+        "freshwater biofilm matrix polysaccharide \"photobleaching\"",
+        "diatom mucilage \"turnover\" \"labeling\"",
+        "\"microgel\" \"polymer\" \"exchange\" \"natural\" marine fluorescence"
+      ],
+      "metadata": {
+        "audit_date": "2026-11-30",
+        "scope": "bounded natural aquatic gel search; biological comparisons explicitly separated",
+        "report": "../../SOURCES-FM007.md#natural-gels-and-biological-comparisons",
+        "records": [
+          {
+            "id": "NG-01",
+            "author": "Reichhardt et al.",
+            "year": 2025,
+            "doi": "10.1128/mbio.03935-24",
+            "reading_level": "full primary text including relevant figures/captions/methods; supplement listing only",
+            "identity": "yes for selected imaging panels",
+            "material_age": "partial; sequential affinity stains, old-signal decay ambiguous",
+            "function_after_replacement": "not established; maintenance and fragments tested in separate experiments",
+            "cell_origin": "living bacterial matrix producers",
+            "data": "public figures and supplementary PDF; no raw microscopy archive identified",
+            "joint_pass": false
+          },
+          {
+            "id": "NG-02",
+            "author": "Al-Wahaibi et al.",
+            "year": 2023,
+            "doi": "10.3390/gels9030251",
+            "reading_level": "full primary text; full three-page supplement; pages 1-2 visually inspected",
+            "identity": "partial; individual images and reported time lapse; no demonstrated renewal lineage",
+            "material_age": "no; composition stains",
+            "function_after_replacement": "no; perturbation/distribution changes without renewal",
+            "cell_origin": "natural colonized particles and a separate bacterial EPS model",
+            "data": "supplement ZIP downloaded; contains one three-page PDF and no raw time-lapse files",
+            "joint_pass": false
+          },
+          {
+            "id": "NG-03",
+            "author": "Bellinger et al.",
+            "year": 2009,
+            "doi": "10.3354/ame01287",
+            "reading_level": "primary PDF abstract, sampling/fractionation/isotope methods and relevant results, especially pp171-174",
+            "identity": "no; independent destructive cores",
+            "material_age": "partial; isotope within extracted carbon pools",
+            "function_after_replacement": "no paired gel function",
+            "cell_origin": "known diatom-bacteria biofilm",
+            "data": "published figures/tables; no separate raw archive identified",
+            "joint_pass": false
+          },
+          {
+            "id": "NG-04",
+            "author": "Vidal-Melgosa et al.",
+            "year": 2021,
+            "doi": "10.1038/s41467-021-21009-6",
+            "reading_level": "relevant full-text results, methods/data availability; PANGAEA record descriptions/schema",
+            "identity": "no; natural fractions across dates",
+            "material_age": "no; epitope identity/relative abundance",
+            "function_after_replacement": "no paired gel function",
+            "cell_origin": "diatom polysaccharide secretion, environmental microbes",
+            "data": [
+              "10.1594/PANGAEA.924287",
+              "10.1594/PANGAEA.924264",
+              "PRJEB28156",
+              "PXD019294"
+            ],
+            "joint_pass": false
+          },
+          {
+            "id": "NG-A1",
+            "author": "Sichert et al.",
+            "year": 2026,
+            "doi": "10.1038/s41586-026-10980-z",
+            "reading_level": "primary results, selected methods/data availability, Zenodo metadata; no raw rerun",
+            "identity": "no tracked natural gel",
+            "material_age": "substrate degradation, not functional matrix replacement",
+            "function_after_replacement": "not a gel renewal assay",
+            "cell_origin": "marine bacterial degraders, brown-algal substrate preparations",
+            "data": [
+              "10.6069/r2z3-7b10",
+              "10.5281/zenodo.19591477",
+              "https://github.com/EnvSysMicroLAB/Sichert2025_Fucoidan"
+            ],
+            "joint_pass": false
+          }
+        ],
+        "local_sources": [
+          {
+            "file": "al-wahaibi-2023-s1.zip",
+            "bytes": 822042,
+            "sha256": "b8e7c4f65f542150da6ec832539f9a223754649e589d8fed687cc4be9ec7646e"
+          },
+          {
+            "file": "al-wahaibi-2023.txt",
+            "bytes": 32390,
+            "sha256": "7959f2106f74fde2961f9cb00e0d6f13fde441940e71418affda603a8b01fdad"
+          },
+          {
+            "file": "al-wahaibi-2023.xml",
+            "bytes": 149689,
+            "sha256": "643a2a1a30f59b13ca8a8e6d830eab33a13cae10743c762cc0a86b0ae71e6731"
+          },
+          {
+            "file": "bellinger-2009.pdf",
+            "bytes": 537378,
+            "sha256": "a91b8ba57392adacdf7d3b69e2a40e5b410e47e82e7f9e838a7a3982a1fe291e"
+          },
+          {
+            "file": "bellinger-2009.pdf.txt",
+            "bytes": 90138,
+            "sha256": "549e4155acaac67e1dfa9cec189d6626a894eaa0c4cc6d9fbf7ebd645f6bc356"
+          },
+          {
+            "file": "gels-2268280-supplementary.pdf",
+            "bytes": 998526,
+            "sha256": "29a7508e283302e7540ed3192fd4420cb135b46c5143597a80b2e33ee3edc3a2"
+          },
+          {
+            "file": "gels-2268280-supplementary.pdf.txt",
+            "bytes": 1693,
+            "sha256": "a95b88a8b2cddc4c555e1c475f4fc2c5af7dabaa1cf441ee2a9cb901ec916a3a"
+          },
+          {
+            "file": "mgg-s1-1.png",
+            "bytes": 239611,
+            "sha256": "3651594a5fe7cb92f54372643299cce0ad52de6c3d5074de6ae9414b6b7ba911"
+          },
+          {
+            "file": "mgg-s1-2.png",
+            "bytes": 122598,
+            "sha256": "46f57817029d056790257f4dbcd5f12b5b8f372195e08a5198bf0d8acac24844"
+          },
+          {
+            "file": "reichhardt-2025.txt",
+            "bytes": 50814,
+            "sha256": "5fb190066e1d09a4e6e402b1339f83f71b1fb73e8e66bfbb3251c7e6e4f18130"
+          },
+          {
+            "file": "reichhardt-2025.xml",
+            "bytes": 160744,
+            "sha256": "b3b949c9a51f59382210812048bc8665ad24522ece2ace0558ef85b7eeb74c93"
+          },
+          {
+            "file": "vidal-melgosa-2021.xml",
+            "bytes": 173589,
+            "sha256": "ed1e3e546bc1f59e33040c46f4f78a272d1c0c65c529aee6139eebf147af3979"
+          }
+        ],
+        "numerical_reanalysis": null,
+        "reason_no_reanalysis": "the missing information is a joint same-object material-age/function measurement; no suitable raw trajectory identified"
+      }
+    },
+    "synthetic": {
+      "queries": [
+        "coacervate droplets turnover building blocks isotope exchange enzymatic activity pulse chase",
+        "supramolecular hydrogel monomer exchange catalytic function isotope labelled turnover",
+        "active droplets replacement building blocks FRAP catalytic activity maintained chemical fuel",
+        "\"hydrogel\" \"monomer exchange\" \"rheology\" fuel",
+        "\"dissipative\" \"gel\" \"turnover\" \"label\"",
+        "\"coacervate\" \"pulse-chase\"",
+        "\"functional\" \"supramolecular\" \"exchange\" \"single fibre\"",
+        "Walther 2019 dynamic covalent DNA polymers dissipative steady state self repair stress relaxation",
+        "\"hydrogel\" \"pulse-chase\" polymer exchange function",
+        "\"coacervate\" \"enzyme exchange\" catalysis",
+        "\"supramolecular\" \"exchange\" \"catalytic activity\" fluorescent fibers",
+        "\"10.1002/adma.202405868\"",
+        "\"Using a Supramolecular Monomer Formulation\" \"RGD\"",
+        "\"Strain-Stiffening in Dynamic Supramolecular Fiber Networks\" exchange",
+        "\"Active coacervate droplets are protocells\" \"FRAP\"",
+        "\"catalytic\" \"supramolecular\" \"monomer exchange\" fluorescence",
+        "\"coacervate\" \"pulse chase\" enzyme",
+        "\"hydrogel\" \"polymer exchange\" \"function\"",
+        "\"10.1039/D5NH00519A\" \"data availability\"",
+        "\"10.1038/s41467-021-24111-x\" \"Nakashima\"",
+        "\"10.1021/jacs.8b09289\" \"exchange\" \"day\"",
+        "site:pubs.rsc.org/en/content/articlehtml/2025/nh/d5nh00519a \"92%\"",
+        "site:pubs.rsc.org/en/content/articlehtml/2025/nh/d5nh00519a \"FRAP\" \"hemin\"",
+        "\"d5nh00519a\" \"suppdata\"",
+        "site:rsc.org/suppdata/d5/nh/d5nh00519a/d5nh00519a1.pdf \"FRAP\"",
+        "site:rsc.org/suppdata/d5/nh/d5nh00519a/d5nh00519a1.pdf \"hemin\" \"cycle\""
+      ],
+      "downloads": [
+        {
+          "file": "rovers-si.docx",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11636168.1/ADMA-36-2405868-s002.docx",
+          "bytes": 8052787,
+          "type": "binary/octet-stream"
+        },
+        {
+          "file": "romera.html",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6302312/",
+          "bytes": 5581,
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "file": "active-droplets.html",
+          "url": "https://www.nature.com/articles/s41467-021-24111-x",
+          "bytes": 412982,
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "file": "rovers.html",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636168/",
+          "bytes": 5581,
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "file": "active-droplets-si.pdf",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-021-24111-x/MediaObjects/41467_2021_24111_MOESM1_ESM.pdf",
+          "bytes": 4110650,
+          "type": "application/pdf"
+        },
+        {
+          "file": "romera.xml",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6302312/fullTextXML",
+          "bytes": 96825,
+          "type": "application/xml"
+        },
+        {
+          "file": "dna-catalytic.html",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2025/nh/d5nh00519a",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.rsc.org/suppdata/d5/nh/d5nh00519a/d5nh00519a1.pdf",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "file": "active-droplets-extra.docx",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-021-24111-x/MediaObjects/41467_2021_24111_MOESM2_ESM.docx",
+          "bytes": 11975,
+          "status": "downloaded; text inspected"
+        },
+        {
+          "file": "active-droplets-data.zip",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-021-24111-x/MediaObjects/41467_2021_24111_MOESM3_ESM.zip",
+          "status": "retrieval interrupted after prolonged transfer; no archive saved; contents NOT audited"
+        }
+      ],
+      "cache_checksums": [
+        {
+          "file": "rovers-si.docx",
+          "bytes": 8052787,
+          "sha256": "be859294ca1ad31d339e0cc7171fdbe9d3c75d183cc9d83c1ecef073e6f08db8"
+        },
+        {
+          "file": "active-droplets-si.pdf",
+          "bytes": 4110650,
+          "sha256": "2d96e2609eec904f13f2686a5fe80863603a97aaf9583d5a098f4e3ce3c39324"
+        },
+        {
+          "file": "active-droplets-extra.docx",
+          "bytes": 11975,
+          "sha256": "ed8a38f3e30308465a18c6794baa7d6d64814be165ccca96e1b2c5c626909019"
+        },
+        {
+          "file": "romera.xml",
+          "bytes": 96825,
+          "sha256": "badec1b39d49379801533034af53d1048d77707f023b6b6a1d5a7bff449065d0"
+        },
+        {
+          "file": "downloads.json",
+          "bytes": 1905,
+          "sha256": "3e6d7387939aef36ce5f0ecf615f13ffa091a3d460ba58a33188a14125787e8c"
+        }
+      ],
+      "reading_levels": {
+        "10.1002/adma.202405868": "Full primary text, methods and public SI DOCX; no private data",
+        "10.1038/s41467-021-24111-x": "Full text and SI; S4 visually checked; source ZIP transfer interrupted, NOT audited",
+        "10.1021/jacs.8b09289": "Full primary XML/text, relevant figures and methods; SI not audited",
+        "10.1039/D5NH00519A": "Indexed primary text and SI fragments; direct full SI 404, no full SI audit"
+      }
+    },
+    "catalyst": {
+      "date": "2026-11-30",
+      "scope": "inorganic functioning catalysts with external labelled active-element input; methodological controls for FM-007",
+      "exhaustive": false,
+      "queries": [
+        "\"dynamic\" \"57Fe\" catalyst oxygen evolution exchange",
+        "\"Dynamic stability of active sites\" hydr oxy oxides",
+        "\"isotope\" \"self-healing\" \"catalyst\" cobalt iron exchange",
+        "\"s41560-020-0576-y\" pdf",
+        "\"dynamic stability\" \"57Fe\" \"chronoamperometry\"",
+        "\"nanoholes\" \"57Fe\" \"oxygen\"",
+        "\"A self-healing catalyst for electrocatalytic and photoelectrochemical oxygen evolution\"",
+        "\"nanoholes\" \"isotope\" \"Fe\" \"Xue\" oxygen evolution",
+        "\"s41560-020-0638-1\"",
+        "\"s41560-020-0576-y\" \"isotope\" \"thoroughly\"",
+        "\"s41467-021-26281-0\" \"isotope\"",
+        "\"jacs.3c03481\" \"soaking\"",
+        "\"57Fe\" \"replacement\" \"active sites\" catalyst oxygen",
+        "\"57Fe\" \"exchange\" \"operando\" nickel catalyst",
+        "\"isotopic\" \"self-healing\" \"cobalt\" \"fresh\"",
+        "\"Dynamic stability of active sites\" \"Supplementary\" \"xlsx\"",
+        "\"s41467-021-26281-0\" \"recovery\" \"Fe\"",
+        "\"self-healing\" \"self-repair\" \"cobalt\" \"Smith\"",
+        "\"isotope\" \"catalyst\" \"continuous\" \"exchange\" \"57Fe\"",
+        "\"Dissolved Fe species enable a cooperative solid–molecular mechanism\" isotope",
+        "\"acscatal.0c01944\" XRF catalyst self repair",
+        "\"jacs.3c03481\" \"57Fe\"",
+        "site:pubs.acs.org/doi/10.1021/jacs.3c03481 \"0.023\" \"0.103\"",
+        "site:pubs.acs.org/doi/10.1021/jacs.3c03481 \"0.1 M HNO3\"",
+        "site:nature.com/articles/s41560-020-0638-1 \"molar\"",
+        "\"Facet Engineering\" \"0.112\"",
+        "\"jacs.3c03481\" \"10, 20\" \"30\"",
+        "\"jacs.3c03481\" \"HNO3\""
+      ],
+      "retained": [
+        {
+          "doi": "10.1038/s41560-020-0576-y",
+          "read": "accepted full text; publisher SI; source data Fig2 XLSX; official figure visual inspection",
+          "role": "quantitative positive methodological control"
+        },
+        {
+          "doi": "10.1038/s41560-020-0638-1",
+          "read": "full publisher correction",
+          "role": "check correction scope"
+        },
+        {
+          "doi": "10.1021/jacs.3c03481",
+          "read": "indexed primary main-text methods and Fig6; no SI numeric audit",
+          "role": "independent isotope protocol"
+        },
+        {
+          "doi": "10.1021/acscatal.0c01944",
+          "read": "primary abstract and SI listing only",
+          "role": "material versus function negative control"
+        },
+        {
+          "doi": "10.1038/s41929-025-01342-5",
+          "read": "primary abstract and data availability only",
+          "role": "solution contribution/system boundary control"
+        }
+      ],
+      "screened_not_promoted": [
+        {
+          "doi": "10.1038/s41467-021-26281-0",
+          "reason": "long duration or total replenishment without confirmed age-resolved material test in accessed portions"
+        },
+        {
+          "doi": "10.1038/s41557-025-01993-8",
+          "reason": "57Fe spectroscopy of oxidation state is not itself old/new-material pulse-chase"
+        },
+        {
+          "doi": "10.48328/tudatalib-1129",
+          "reason": "57Fe Moessbauer spectroscopy dataset does not by itself trace old/new atoms"
+        }
+      ],
+      "access_notes": [
+        "Some Nature/ACS direct web opens failed (disabled fetch, 403), while indexed publisher text was returned. No access restriction was bypassed.",
+        "Chung accepted manuscript, SI, original XLSX and official figure were successfully downloaded from public OSTI/Springer sources.",
+        "No private or author-request-only data were obtained; no authors were contacted."
+      ],
+      "corrections_during_audit": [
+        "Initial panel-number discrepancy inferred from snippets was withdrawn after inspecting official figure image: actual panels a/b activity, c Fe-free inventory, d isotopes, e/f current, matching workbook.",
+        "Fig2 isotope y-axis is normalized Fe inventory (%), not nanograms. Absolute mass and atom fractions are not reconstructed."
+      ]
+    },
+    "coordinator": {
+      "queries": [
+        "actin network turnover pulse chase fluorescent motility bead reconstituted",
+        "\"actin\" \"old\" \"new\" \"gel\" \"turnover\"",
+        "\"contractile\" \"actin\" \"turnover\" \"photobleaching\" reconstituted network",
+        "\"dissipative\" \"microgel\" \"turnover\" function",
+        "\"coacervate\" \"pulse-chase\" activity",
+        "\"chemical fuel\" \"isotope\" \"turnover\" gel",
+        "\"s41560-020-0638-1\" correction activity stability",
+        "\"PMC11636168\" \"exchange\" \"assume\"",
+        "\"PMC11898600\" \"dissociation\"",
+        "\"10.1038/s41586-026-10980-z\"",
+        "\"Non-disruptive matrix turnover\" \"photobleaching\"",
+        "\"Non-disruptive matrix turnover\" \"lectin dissociation\""
+      ],
+      "additional_lookup_scope": "Exact-DOI lookups and direct opens/finds of shortlisted primary sources; search-age labels were not used as publication dates",
+      "reading_levels": {
+        "10.15252/embj.2022112717": "Full primary results, relevant methods, FigEV1 and data availability; no outside raw data deposit identified",
+        "10.1002/anie.202014417": "Introduction and relevant primary results; no full SI/data audit",
+        "10.1002/adma.202405868": "Independently checked primary full-text section2.5 and SI S6 text",
+        "10.1128/mbio.03935-24": "Independently checked primary result/method passages and figure captions on label loss, identity and timing",
+        "10.3390/gels9030251": "Independently checked complete extracted SI text; visual inspection by natural-gel track",
+        "10.1038/s41560-020-0576-y": "Independently checked primary methods, isotope results and Fig3 discussion; reran numerical source calculation",
+        "10.1038/s41560-020-0638-1": "Publisher correction retrieved in indexed primary search after direct-open redirect failure",
+        "10.1038/s41586-026-10980-z": "Independently checked primary abstract and publication metadata; no reanalysis"
+      }
+    }
+  },
+  "catalyst_downloads": [
+    {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41560-020-0576-y/MediaObjects/41560_2020_576_MOESM1_ESM.pdf",
+      "name": "41560_2020_576_MOESM1_ESM.pdf",
+      "bytes": 3379652,
+      "sha256": "2e4e8f7fec4ddbbf965feb33ad316110aee848e069c283a2c05b4f55f23c8cdf"
+    },
+    {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41560-020-0576-y/MediaObjects/41560_2020_576_MOESM4_ESM.xlsx",
+      "name": "41560_2020_576_MOESM4_ESM.xlsx",
+      "bytes": 13107,
+      "sha256": "f38cb53f53418fd2a1f49d69aef9b813ecce246018ac2952d35b60da8acfd767"
+    }
+  ],
+  "cache_policy": "Local reading caches are not committed; checksums identify retrieved intermediates, not necessarily scientific data. Only Chung Fig2 XLSX and its extraction are archived as numerical input.",
+  "access_notes": [
+    "Some local PMC HTML downloads are browser-check pages, not full articles; indexed primary text or public XML supplied the actual reading.",
+    "No access barrier was bypassed; no author was contacted and no private source data were obtained.",
+    "Freshwater coverage was more limited than marine coverage.",
+    "No dataset is assumed to contain all three observations solely because it is listed here."
+  ]
+}

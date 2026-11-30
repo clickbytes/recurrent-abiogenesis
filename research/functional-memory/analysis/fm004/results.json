@@ -1,0 +1,200 @@
+{
+  "note": "Synthetic illustrative model; no empirical parameter fit. Units days except incoming example dimensionless. DHA ratios are arithmetic on supplied audit values, not independent source extraction.",
+  "inputs": {
+    "N": 100,
+    "T": 30,
+    "q": 0.8,
+    "r": 0.01
+  },
+  "knownWindows": [
+    {
+      "fraction": 1,
+      "effectiveUnitDays": 2400,
+      "p0": 3.775134544279098e-11,
+      "upper95PerFavourableUnitDay": 0.0012482217806474962,
+      "daysFor95": 3.7446653419424885
+    },
+    {
+      "fraction": 0.1,
+      "effectiveUnitDays": 240,
+      "p0": 0.09071795328941251,
+      "upper95PerFavourableUnitDay": 0.012482217806474962,
+      "daysFor95": 37.44665341942488
+    },
+    {
+      "fraction": 0.01,
+      "effectiveUnitDays": 24,
+      "p0": 0.7866278610665535,
+      "upper95PerFavourableUnitDay": 0.12482217806474961,
+      "daysFor95": 374.4665341942488
+    },
+    {
+      "fraction": 0,
+      "effectiveUnitDays": 0,
+      "p0": 1,
+      "upper95PerFavourableUnitDay": null,
+      "daysFor95": null
+    }
+  ],
+  "randomGateFixed": {
+    "shared": 0.9000000000037751,
+    "independent": 0.11569309724596916,
+    "deterministic": 0.09071795328941251
+  },
+  "markovGate": [
+    {
+      "switchRateSumPerDay": 0.001,
+      "shared": 0.8975310620000762,
+      "independent": 0.11542324264188829
+    },
+    {
+      "switchRateSumPerDay": 0.01,
+      "shared": 0.8758447202141483,
+      "independent": 0.11318768403914914
+    },
+    {
+      "switchRateSumPerDay": 0.1,
+      "shared": 0.7023664212518593,
+      "independent": 0.10163073268073586
+    },
+    {
+      "switchRateSumPerDay": 1,
+      "shared": 0.24949274151033285,
+      "independent": 0.09223656203666313
+    },
+    {
+      "switchRateSumPerDay": 100,
+      "shared": 0.09228850606352697,
+      "independent": 0.09073362447725743
+    }
+  ],
+  "windowOrder": [
+    {
+      "label": "early",
+      "arrival": {
+        "liveSeeds": 1.5196018773042221,
+        "meanFirstEvents": 0.1391818030778106,
+        "meanDetected": 0.11134544246224849,
+        "p0": 0.8946296524746332,
+        "positive": 0.10537034752536677
+      },
+      "seededIncrement": 0.5876000664576334,
+      "trackedParent": {
+        "positive": 0.022028014116078423,
+        "p0": 0.9779719858839215,
+        "noEventAlive": 0.21783878676890578,
+        "lostBeforeDetection": 0.7601331991150158
+      },
+      "immortalParentP0": 0.9762857097579093
+    },
+    {
+      "label": "late",
+      "arrival": {
+        "liveSeeds": 0.43142569712018863,
+        "meanFirstEvents": 1.227357983261844,
+        "meanDetected": 0.9818863866094752,
+        "p0": 0.374603784364173,
+        "positive": 0.6253962156358269
+      },
+      "seededIncrement": 0.15232959438402005,
+      "trackedParent": {
+        "positive": 0.005710548120963548,
+        "p0": 0.9942894518790365,
+        "noEventAlive": 0.21783878676890578,
+        "lostBeforeDetection": 0.7764506651101307
+      },
+      "immortalParentP0": 0.9762857097579093
+    }
+  ],
+  "incomingExamples": [
+    {
+      "lambda": 1,
+      "k": 1,
+      "d": 2,
+      "pUnseeded": 0.20367996403472194,
+      "F": 0.3167376438773787,
+      "pSeeded": 0.45590449599871363
+    },
+    {
+      "lambda": 0.5,
+      "k": 2,
+      "d": 1,
+      "pUnseeded": 0.20367996403472194,
+      "F": 0.6334752877547574,
+      "pSeeded": 0.7081290279627053
+    }
+  ],
+  "independentLoss": {
+    "positive": 0.11372132405282802,
+    "p0": 0.886278675947172,
+    "noEventAlive": 0.17552040061699686,
+    "lostBeforeDetection": 0.7107582753301751
+  },
+  "monteCarlo": {
+    "reps": 50000,
+    "seed": 20261130,
+    "count": 35244,
+    "estimate": 0.70488,
+    "exact": 0.7023664212518594,
+    "se": 0.0020447387683991077
+  },
+  "dha": [
+    {
+      "dha_uM": 90,
+      "ratio": 388.8888888888889,
+      "maxOutputVolume_uL_from1mL": 2.5714285714285716
+    },
+    {
+      "dha_uM": 12.8,
+      "ratio": 2734.375,
+      "maxOutputVolume_uL_from1mL": 0.3657142857142857
+    },
+    {
+      "dha_uM": 25.6,
+      "ratio": 1367.1875,
+      "maxOutputVolume_uL_from1mL": 0.7314285714285714
+    }
+  ],
+  "thresholds": [
+    {
+      "splitStepRatio": 1,
+      "thresholds": [
+        {
+          "m": 2,
+          "dOverA": 0.2599210498948731
+        },
+        {
+          "m": 12,
+          "dOverA": 0.054766076481646775
+        }
+      ]
+    },
+    {
+      "splitStepRatio": 10,
+      "thresholds": [
+        {
+          "m": 2,
+          "dOverA": 0.3875793279059847
+        },
+        {
+          "m": 12,
+          "dOverA": 0.05894433791187226
+        }
+      ]
+    },
+    {
+      "splitStepRatio": 1001.001,
+      "thresholds": [
+        {
+          "m": 2,
+          "dOverA": 0.4139212591791027
+        },
+        {
+          "m": 12,
+          "dOverA": 0.05945785032761941
+        }
+      ]
+    }
+  ],
+  "checks": "11 analytic checks and one Monte Carlo agreement check passed"
+}

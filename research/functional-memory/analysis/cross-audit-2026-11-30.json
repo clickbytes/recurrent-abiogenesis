@@ -1,0 +1,92 @@
+{
+  "scope": "Recalculations from pinned master report and model assumptions, not source XLSX or lab data.",
+  "threshold": {
+    "y": 0.59411048701496,
+    "m": 0.30705524350748004,
+    "T": 20.03838727094235,
+    "condition": -4.466912950640278e-17
+  },
+  "neutral": {
+    "mean": 13.616183384125824,
+    "forwardMean": 13.616183384125744,
+    "quantiles": [
+      10,
+      17
+    ],
+    "maxNormalizationError": 1.9984014443252818e-15
+  },
+  "field": [
+    {
+      "site": "LC4",
+      "sal": [
+        321.54,
+        163.23
+      ],
+      "p": [
+        21.11,
+        5.11
+      ],
+      "cl": [
+        879.69,
+        249.06
+      ],
+      "ratio": 0.8549846903276263,
+      "salinityFactor": 0.5076506810972196,
+      "phosphateFactor": 0.24206537186167695,
+      "chlorideFactor": 0.2831224635951301
+    },
+    {
+      "site": "LC2",
+      "sal": [
+        458.88,
+        97.87
+      ],
+      "p": [
+        20.16,
+        3.16
+      ],
+      "cl": [
+        1747.14,
+        134.95
+      ],
+      "ratio": 2.0293239118544792,
+      "salinityFactor": 0.21328016039051606,
+      "phosphateFactor": 0.15674603174603174,
+      "chlorideFactor": 0.07724051879070938
+    }
+  ],
+  "bounds": [
+    {
+      "n": 1,
+      "upper": 1,
+      "pzeroAt10Pct": 0.95
+    },
+    {
+      "n": 10,
+      "upper": 0.5177311017861046,
+      "pzeroAt10Pct": 0.5987369392383787
+    },
+    {
+      "n": 30,
+      "upper": 0.19006770571060827,
+      "pzeroAt10Pct": 0.21463876394293727
+    },
+    {
+      "n": 58,
+      "upper": 0.10067867666084024,
+      "pzeroAt10Pct": 0.051046868683603266
+    },
+    {
+      "n": 59,
+      "upper": 0.09901521977645389,
+      "pzeroAt10Pct": 0.048494525249423104
+    },
+    {
+      "n": 60,
+      "upper": 0.09740582662019501,
+      "pzeroAt10Pct": 0.046069798986951946
+    }
+  ],
+  "minimumEpisodes": 59,
+  "checks": "Stationary condition, numerical threshold, probability mass, backward/forward mean, quantiles and exposure boundary verified."
+}

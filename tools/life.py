@@ -17,7 +17,8 @@ Reads through tools/atoms.py. No second parser, no dependencies.
     life orphans              records nothing points at
     life blocked              the question dependency graph, in work order
     life grep <pattern>       search the records, not the assembled text
-    life diff <ref>           what changed in MEANING since a tag or commit
+    life diff <ref> [--fm]    what changed in meaning since a tag or commit
+    life work [--fm]          group live questions by their first requirement
 """
 
 import os
@@ -53,16 +54,6 @@ NOT_STATEMENTS = frozenset((
     "id", "kind", "title", "name", "entity", "line", "sources",
     "uncited_because", "threads", "claims",
 ))
-
-
-def tracked_fields():
-    seen = set()
-    for a in atoms.load_all().values():
-        seen |= set(a["fields"])
-    return sorted(seen - NOT_STATEMENTS)
-
-
-TRACKED_FIELDS = tracked_fields()
 
 
 def head(text):
@@ -432,21 +423,22 @@ def parse_frontmatter_text(text):
 
 
 def cmd_diff(args):
-    if not args:
-        print("life diff <tag-or-commit>")
+    if len(args) not in (1, 2) or (len(args) == 2 and args[1] != "--fm"):
+        print("life diff <tag-or-commit> [--fm]")
         return 2
     ref = args[0]
     if git_show(ref, "README.md") is None and git_show(ref, "build.py") is None:
         print("Cannot read %r from git." % ref)
         return 1
-    index = atoms.load_all()
+    fm = args[1:] == ["--fm"]
+    kinds = atoms.FM_KINDS if fm else atoms.KINDS
+    index = atoms.load_all(kinds)
 
     r = subprocess.run(["git", "-c", "safe.directory=" + ROOT.replace(os.sep, "/"),
                         "ls-tree", "-r", "--name-only", ref],
                        capture_output=True, cwd=ROOT)
     old_paths = {p for p in r.stdout.decode("utf-8", "replace").split("\n")
-                 if p.split("/")[0] in atoms.KINDS and p.endswith(".md")}
-    new_paths = {a["path"] for a in index.values()}
+                 if p.rpartition("/")[0] in kinds and p.endswith(".md")}
 
     old_by_id, changed = {}, []
     for path in sorted(old_paths):
@@ -462,7 +454,7 @@ def cmd_diff(args):
 
     for aid in sorted(set(index) & set(old_by_id)):
         new, (old, old_body, _) = index[aid]["fields"], old_by_id[aid]
-        for field in TRACKED_FIELDS:
+        for field in sorted((old.keys() | new.keys()) - NOT_STATEMENTS):
             a, b = old.get(field), new.get(field)
             if isinstance(a, list) or isinstance(b, list):
                 a = ",".join(a or []) if isinstance(a, list) else (a or "")
@@ -470,7 +462,7 @@ def cmd_diff(args):
             if (a or "") != (b or ""):
                 changed.append((aid, field, a or "-", b or "-"))
 
-    head("Meaning changed since %s" % ref)
+    head(("Functional-memory records since %s" if fm else "Meaning changed since %s") % ref)
     if added:
         print("\n  %sAdded (%d)%s" % (BOLD, len(added), OFF))
         for aid in added:
@@ -489,7 +481,7 @@ def cmd_diff(args):
 
     old_expect = git_show(ref, "manuscript/EXPECT.json")
     new_expect = atoms.read_text(os.path.join(ROOT, "manuscript", "EXPECT.json"))
-    if old_expect is not None and old_expect != new_expect:
+    if not fm and old_expect is not None and old_expect != new_expect:
         import json
         o, n = json.loads(old_expect), json.loads(new_expect)
         print("\n  %sEXPECT.json%s" % (BOLD, OFF))
@@ -501,7 +493,7 @@ def cmd_diff(args):
 
     if not (added or removed or changed):
         print("  " + DIM + "nothing: no record changed in any tracked field" + OFF)
-    else:
+    elif not fm:
         print("\n  " + DIM + "Paste-ready for a row in the revision history, Supplement H." + OFF)
     return 0
 
@@ -653,7 +645,10 @@ def cmd_work(args):
     be computed and the questions read as though this project were going to do
     all of them. `data` is the only value that means we can do it unaided.
     """
-    index = atoms.load_all()
+    if args not in ([], ["--fm"]):
+        print("life work [--fm]")
+        return 2
+    index = atoms.load_all(atoms.FM_KINDS if args else atoms.KINDS)
     live = [a for a in index.values()
             if a["kind"] == "question"
             and a["fields"]["status"] in ("open", "proposed")]
@@ -665,7 +660,8 @@ def cmd_work(args):
         ("author", "a decision about scope, or contact with other people"),
         ("person", "a second assessor; self-assessment cannot close it"),
     ]
-    head("%d live questions, by what each needs first" % len(live))
+    scope = "functional-memory " if args else ""
+    head("%d live %squestions, by what each needs first" % (len(live), scope))
     for key, gloss in GLOSS:
         group = sorted((a for a in live if key in atoms.aslist(a["fields"], "needs")),
                        key=lambda a: a["id"])

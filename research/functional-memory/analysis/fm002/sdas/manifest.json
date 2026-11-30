@@ -1,0 +1,508 @@
+[
+  {
+    "url": "https://journals.plos.org/ploscompbiol/article/file?type=supplementary&id=10.1371/journal.pcbi.1010498.s006",
+    "path": "raw/pcbi.1010498.s006.xlsx",
+    "bytes": 44849,
+    "sha256": "ffa6f52f9326754a0025c826a80e59e449bd23d95e86135b73b0f0149b785ac3",
+    "sheets": {
+      "Sheet1": {
+        "rows": 718,
+        "preview": [
+          {
+            "A1": "Serial",
+            "B1": "Reaction_Category",
+            "C1": "Reaction_ID",
+            "D1": "Reactant_name",
+            "E1": "Reactant_stoi",
+            "F1": "Product_name",
+            "G1": "Product_stoi",
+            "H1": "Note"
+          },
+          {
+            "A2": "1",
+            "B2": "FormoseReaction",
+            "C2": "FRa_C3iso",
+            "D2": "C3H6O3",
+            "E2": "1",
+            "F2": "C3H6O3keto",
+            "G2": "1"
+          },
+          {
+            "A3": "2",
+            "B3": "FormoseReaction",
+            "C3": "FRa_C4iso",
+            "D3": "C4H8O4",
+            "E3": "1",
+            "F3": "C4H8O4keto",
+            "G3": "1"
+          },
+          {
+            "A4": "3",
+            "B4": "FormoseReaction",
+            "C4": "FRa_C5iso",
+            "D4": "C5H10O5",
+            "E4": "1",
+            "F4": "C5H10O5keto",
+            "G4": "1"
+          },
+          {
+            "A5": "4",
+            "B5": "FormoseReaction",
+            "C5": "FRa_C6iso",
+            "D5": "C6H12O6",
+            "E5": "1",
+            "F5": "C6H12O6keto",
+            "G5": "1"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "url": "https://journals.plos.org/ploscompbiol/article/file?type=supplementary&id=10.1371/journal.pcbi.1010498.s008",
+    "path": "raw/pcbi.1010498.s008.xlsx",
+    "bytes": 20906,
+    "sha256": "cc8e3ebbe6ec63c04f55042015843fcbfd56aae07535cf866c51237c8b626124",
+    "sheets": {
+      "Sheet1": {
+        "rows": 273,
+        "preview": [
+          {
+            "A1": "Serial",
+            "B1": "Seed_Choice",
+            "C1": "Func",
+            "D1": "Status",
+            "E1": "Message",
+            "F1": "Nit",
+            "G1": "Success",
+            "H1": "Warning",
+            "I1": "Supported"
+          },
+          {
+            "A2": "17",
+            "B2": "HO2",
+            "C2": "None",
+            "D2": "3",
+            "E2": "The problem is unbounded.",
+            "F2": "145",
+            "G2": "0",
+            "H2": "N/A",
+            "I2": "Yes"
+          },
+          {
+            "A3": "18",
+            "B3": "OH",
+            "C3": "None",
+            "D3": "3",
+            "E3": "The problem is unbounded.",
+            "F3": "137",
+            "G3": "0",
+            "H3": "N/A",
+            "I3": "Yes"
+          },
+          {
+            "A4": "20",
+            "B4": "O",
+            "C4": "None",
+            "D4": "3",
+            "E4": "The problem is unbounded.",
+            "F4": "141",
+            "G4": "0",
+            "H4": "N/A",
+            "I4": "Yes"
+          },
+          {
+            "A5": "29",
+            "B5": "H2O2",
+            "C5": "None",
+            "D5": "3",
+            "E5": "The problem is unbounded.",
+            "F5": "142",
+            "G5": "0",
+            "H5": "N/A",
+            "I5": "Yes"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "url": "https://journals.plos.org/ploscompbiol/article/file?type=supplementary&id=10.1371/journal.pcbi.1010498.s010",
+    "path": "raw/pcbi.1010498.s010.xlsx",
+    "bytes": 14544,
+    "sha256": "802b7a6a6e6c0eec657f10f983229c4f244e73ea9bf30497967d17598080acc3",
+    "sheets": {
+      "TableS5A": {
+        "rows": 12,
+        "preview": [
+          {
+            "A1": "Table S5A. Example of an abiotic 10-reaction tier-1 autocatalytic motif, corresponding to Fig. 3"
+          },
+          {
+            "A2": "x_AC#1",
+            "B2": "Reaction_ID",
+            "C2": "Reactant_name",
+            "D2": "Reactant_stoi.",
+            "E2": "Product_name",
+            "F2": "Product_stoi."
+          },
+          {
+            "A3": "14",
+            "B3": "Rn009",
+            "C3": "O,OH",
+            "D3": "1,1",
+            "E3": "H,O2",
+            "F3": "1,1"
+          },
+          {
+            "A4": "1",
+            "B4": "Rn032",
+            "C4": "OH",
+            "D4": "2",
+            "E4": "H2O,O",
+            "F4": "1,1"
+          },
+          {
+            "A5": "15",
+            "B5": "Rn049",
+            "C5": "CO,H",
+            "D5": "1,1",
+            "E5": "HCO",
+            "F5": "1",
+            "H5": ""
+          }
+        ]
+      },
+      "TableS5B": {
+        "rows": 41,
+        "preview": [
+          {
+            "A1": "Table S5B. Examples of alternative abiotic tier-1 autocatalytic motifs"
+          },
+          {
+            "A2": "",
+            "B2": "Reactions_in_the_autocatalytic_motif",
+            "C2": "10",
+            "D2": "10",
+            "E2": "10",
+            "F2": "10",
+            "G2": "10",
+            "H2": "10",
+            "I2": "10",
+            "J2": "10",
+            "K2": "10",
+            "L2": "10",
+            "M2": "11",
+            "N2": "11",
+            "O2": "11",
+            "P2": "11",
+            "Q2": "11",
+            "R2": "11",
+            "S2": "11",
+            "T2": "11",
+            "U2": "11",
+            "V2": "11",
+            "W2": "11",
+            "X2": "11",
+            "Y2": "11",
+            "Z2": "11",
+            "AA2": "11",
+            "AB2": "11",
+            "AC2": "11",
+            "AD2": "11",
+            "AE2": "11",
+            "AF2": "11",
+            "AG2": "11",
+            "AH2": "11",
+            "AI2": "11",
+            "AJ2": "11",
+            "AK2": "11",
+            "AL2": "11",
+            "AM2": "11",
+            "AN2": "11",
+            "AO2": "11",
+            "AP2": "11"
+          },
+          {
+            "A3": "Shared_by_all?",
+            "B3": "Reaction_ID",
+            "C3": "AC#1",
+            "D3": "AC#2",
+            "E3": "AC#3",
+            "F3": "AC#4",
+            "G3": "AC#5",
+            "H3": "AC#6",
+            "I3": "AC#7",
+            "J3": "AC#8",
+            "K3": "AC#9",
+            "L3": "AC#10",
+            "M3": "AC#11",
+            "N3": "AC#12",
+            "O3": "AC#13",
+            "P3": "AC#14",
+            "Q3": "AC#15",
+            "R3": "AC#16",
+            "S3": "AC#17",
+            "T3": "AC#18",
+            "U3": "AC#19",
+            "V3": "AC#20",
+            "W3": "AC#21",
+            "X3": "AC#22",
+            "Y3": "AC#23",
+            "Z3": "AC#24",
+            "AA3": "AC#25",
+            "AB3": "AC#26",
+            "AC3": "AC#27",
+            "AD3": "AC#28",
+            "AE3": "AC#29",
+            "AF3": "AC#30",
+            "AG3": "AC#31",
+            "AH3": "AC#32",
+            "AI3": "AC#33",
+            "AJ3": "AC#34",
+            "AK3": "AC#35",
+            "AL3": "AC#36",
+            "AM3": "AC#37",
+            "AN3": "AC#38",
+            "AO3": "AC#39",
+            "AP3": "AC#40"
+          },
+          {
+            "A4": "Yes",
+            "B4": "Rn009",
+            "C4": "14",
+            "D4": "14",
+            "E4": "16",
+            "F4": "15",
+            "G4": "15",
+            "H4": "16",
+            "I4": "15",
+            "J4": "15",
+            "K4": "15",
+            "L4": "16",
+            "M4": "19",
+            "N4": "12",
+            "O4": "58",
+            "P4": "19",
+            "Q4": "18",
+            "R4": "19",
+            "S4": "16",
+            "T4": "58",
+            "U4": "58",
+            "V4": "20",
+            "W4": "62",
+            "X4": "60",
+            "Y4": "58",
+            "Z4": "20",
+            "AA4": "16",
+            "AB4": "17",
+            "AC4": "19",
+            "AD4": "66",
+            "AE4": "18",
+            "AF4": "18",
+            "AG4": "19",
+            "AH4": "59",
+            "AI4": "60",
+            "AJ4": "15",
+            "AK4": "15",
+            "AL4": "59",
+            "AM4": "59",
+            "AN4": "66",
+            "AO4": "15",
+            "AP4": "59"
+          },
+          {
+            "A5": "Yes",
+            "B5": "Rn060",
+            "C5": "7",
+            "D5": "7",
+            "E5": "8",
+            "F5": "7",
+            "G5": "7",
+            "H5": "7",
+            "I5": "7",
+            "J5": "8",
+            "K5": "7",
+            "L5": "7",
+            "M5": "7",
+            "N5": "7",
+            "O5": "7",
+            "P5": "11",
+            "Q5": "7",
+            "R5": "7",
+            "S5": "7",
+            "T5": "7",
+            "U5": "7",
+            "V5": "9",
+            "W5": "7",
+            "X5": "7",
+            "Y5": "7",
+            "Z5": "9",
+            "AA5": "7",
+            "AB5": "9",
+            "AC5": "9",
+            "AD5": "8",
+            "AE5": "8",
+            "AF5": "7",
+            "AG5": "9",
+            "AH5": "7",
+            "AI5": "7",
+            "AJ5": "8",
+            "AK5": "7",
+            "AL5": "7",
+            "AM5": "7",
+            "AN5": "8",
+            "AO5": "7",
+            "AP5": "7"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "url": "https://journals.plos.org/ploscompbiol/article/file?type=supplementary&id=10.1371/journal.pcbi.1010498.s013",
+    "path": "raw/pcbi.1010498.s013.xlsx",
+    "bytes": 17039,
+    "sha256": "f0691aa18771ffdd293d7bcd664d8140b165ca0416d89fd85099090eb2590938",
+    "sheets": {
+      "Sheet1": {
+        "rows": 182,
+        "preview": [
+          {
+            "A1": "Serial",
+            "B1": "Seed_Choice",
+            "C1": "Func",
+            "D1": "Status",
+            "E1": "Message",
+            "F1": "Nit",
+            "G1": "Success",
+            "H1": "Warning",
+            "I1": "Supported"
+          },
+          {
+            "A2": "1",
+            "B2": "C3H6O3",
+            "C2": "None",
+            "D2": "3",
+            "E2": "The problem is unbounded.",
+            "F2": "32",
+            "G2": "0",
+            "H2": "N/A",
+            "I2": "Yes"
+          },
+          {
+            "A3": "2",
+            "B3": "C3H6O3keto",
+            "C3": "None",
+            "D3": "3",
+            "E3": "The problem is unbounded.",
+            "F3": "25",
+            "G3": "0",
+            "H3": "N/A",
+            "I3": "Yes"
+          },
+          {
+            "A4": "3",
+            "B4": "C4H8O4",
+            "C4": "None",
+            "D4": "3",
+            "E4": "The problem is unbounded.",
+            "F4": "35",
+            "G4": "0",
+            "H4": "N/A",
+            "I4": "Yes"
+          },
+          {
+            "A5": "4",
+            "B5": "C4H8O4keto",
+            "C5": "None",
+            "D5": "3",
+            "E5": "The problem is unbounded.",
+            "F5": "23",
+            "G5": "0",
+            "H5": "N/A",
+            "I5": "Yes"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "url": "https://journals.plos.org/ploscompbiol/article/file?type=supplementary&id=10.1371/journal.pcbi.1010498.s014",
+    "path": "raw/pcbi.1010498.s014.xlsx",
+    "bytes": 9675,
+    "sha256": "24ab5a5bd64fd079926fa7d4696eb89a917dfb8f297c8ec78695d702e62908c2",
+    "sheets": {
+      "Sheet1": {
+        "rows": 36,
+        "preview": [
+          {
+            "A1": "Seed_Choice",
+            "C1": "Rxn",
+            "D1": "Reactant",
+            "E1": "Reactant_stoi",
+            "F1": "Product",
+            "G1": "Product_stoi"
+          },
+          {
+            "A2": "C2H4O2",
+            "C2": "FRa_1A2A_3A",
+            "D2": "C2H4O2,H2CO",
+            "E2": "1,1",
+            "F2": "C3H6O3",
+            "G2": "1"
+          },
+          {
+            "C3": "FRa_2A2A_4A",
+            "D3": "C2H4O2",
+            "E3": "2",
+            "F3": "C4H8O4",
+            "G3": "1"
+          },
+          {
+            "C4": "Rn629",
+            "D4": "C2H4O2,HCN",
+            "E4": "1,1",
+            "F4": "NC-CH2O-CH2-OH",
+            "G4": "1"
+          },
+          {
+            "C5": "FRa_C3iso",
+            "D5": "C3H6O3",
+            "E5": "1",
+            "F5": "C3H6O3keto",
+            "G5": "1"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "url": "https://journals.plos.org/ploscompbiol/article/file?type=supplementary&id=10.1371/journal.pcbi.1010498.s027",
+    "path": "raw/pcbi.1010498.s027.zip",
+    "bytes": 75892,
+    "sha256": "e3c8b2c5a5202dff45bcfa252150fa7172cf7f61cc73632a3279bd509de9e493",
+    "members": [
+      "Abiotic_AdamFormose.txt",
+      "Biotic_KEGG_withR06974.txt",
+      "Expansion_Abiotic.py",
+      "Expansion_Biotic.py",
+      "README.txt"
+    ]
+  },
+  {
+    "url": "https://journals.plos.org/ploscompbiol/article/file?type=supplementary&id=10.1371/journal.pcbi.1010498.s028",
+    "path": "raw/pcbi.1010498.s028.zip",
+    "bytes": 85645,
+    "sha256": "cd91dcd2e61da1a44c555bcf4cb6476b30e8f50b2109ad3d27459e003b208763",
+    "members": [
+      "Abiotic_AdamFormose.txt",
+      "Biotic_KEGG_withR06974.txt",
+      "FromSelectedFoodSet_to_LinProg_Adam.py",
+      "FromSelectedFoodSet_to_LinProg_Adam_ManualCurationHelper.py",
+      "FromSelectedFoodSet_to_LinProg_KEGG.py",
+      "FromSelectedFoodSet_to_LinProg_KEGG_ManualCurationHelper.py",
+      "README.txt"
+    ]
+  }
+]

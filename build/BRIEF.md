@@ -236,8 +236,8 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 Whether an audit was acted on is recorded in `sources/audit/README.md`, which is the authority; this listing reads it. A file the index does not list has just arrived and nothing has been done with it.
 
 - `cis-trans-2026-11-30.md` (20 KB) — integrated in v3.9
-- `pamiec-chemiczna-prog-transferu-2026-11-30.md` (9 KB) — **NOT INTEGRATED**
-- `results_1.md` (94 KB) — integrated in v2.6, Supplement I
+- `pamiec-chemiczna-prog-transferu-2026-11-30.md` (8 KB) — **NOT INTEGRATED**
+- `results_1.md` (93 KB) — integrated in v2.6, Supplement I
 - `review-2026-11-30-pattern.md` (9 KB) — integrated in v3.4
 - `synteza-hipotezy-2026-11-30.md` (19 KB) — integrated in v4.0
 - `verification-2026-11-30.md` (55 KB) — integrated in v3.6

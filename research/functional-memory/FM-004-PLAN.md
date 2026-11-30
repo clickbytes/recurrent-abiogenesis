@@ -1,0 +1,30 @@
+# FM-004 — Plan: non-observed, rare and condition-dependent replication
+
+2026-11-30. Author-requested work order following FM-003 and the additional agent's audit supplied in the conversation. Planning record before new analyses. Does not close any question or assert empirical novelty.
+
+## Scope
+
+Retain the original rate of independent origination of hereditary systems as the parent target. The parent at [master snapshot d9fcd82](https://github.com/clickbytes/recurrent-abiogenesis/blob/d9fcd8284b9112abfb2a8893e0287c6c70eb9fa2/manuscript/00a-abstract.md) includes v4.2 corrections. [D-0021](https://github.com/clickbytes/recurrent-abiogenesis/blob/d9fcd8284b9112abfb2a8893e0287c6c70eb9fa2/decisions/D-0021.md) separates competence acquisition from independent origin. The branch remains a theory-first study of precursors and transitions, not an alternative definition of life.
+
+Distinguish a system renewing its own material without producing new units; a system with rare or condition-dependent propagation; a system acquiring a new propagation competence; and an already existing lineage recovering or activating a previously available competence. Non-observation is not evidence that copying is impossible. A sterile individual of an existing lineage is not a new abiogenesis case. Do not equate any of these categories with independent origination.
+
+## Incoming audit (conversation, not an independently extracted data table)
+
+The supplied audit identifies DHA (dihydroxyacetone) as a product of the olivine experiment ([Vinogradoff et al.](https://doi.org/10.1016/j.epsl.2023.118558), SI S1) and an input of the mineral-history experiment ([de Jong et al.](https://doi.org/10.1002/anie.202504659), SI). Reported DHA concentrations are 90 ± 77 µM at day 2, 12.8 ± 7.3 µM at day 7, and 25.6 ± 5.7 µM at day 45; uncertainties refer to analytical repetition, not between-independent-reactor variation. De Jong uses 35 mM DHA (35000/90 = 388.89); minimal effective dose is unknown. Matreux et al. ([DOI](https://doi.org/10.1038/s41586-024-07193-7)) supply a possible concentration mechanism, not a measured DHA enrichment that closes this gap. Relative separation and absolute enrichment differ.
+
+Reported sums of detected sugars and sugar alcohols excluding glycerol: no added glycolaldehyde at day 2, olivine 1532 µM vs calcium hydroxide 13.7 µM; with glycolaldehyde at day 2, 1982 vs 5194 µM; without at day 7, 252 vs 2250 µM. Ratios rechecked in prior conversation (111.82, 2.62, 8.93 respectively). These are concentration sums in separately prepared samples, not independent initiation counts, rates or a tracked lineage. Exact SI values require primary-source verification.
+
+Jin et al. ([DOI](https://doi.org/10.1021/jacs.4c09114)): dominant foldamer precedes dominant self-replicating fibres; small amounts of cyclic hexamer are present and seeding tests add preformed hexamer. The foldamer could facilitate nucleation, feed growth after nucleation, or inhibit initiation. Temporal order is not causation. Liu et al. 2025 local catalytic benefit involves existing replicators. The FM-002 loss thresholds 0.414 and 0.0595 depend on split/step rate ratio b/a ≈ 1001; when b/a=1 the thresholds are about 0.260 and 0.0548.
+
+The incoming audit's model: seeds arrive at Poisson rate lambda, establish at rate k or disappear at rate d. For an empty initial setting the mean of completed first events by T is lambda*k/(k+d)*[T-(1-exp(-(k+d)*T))/(k+d)]. Zero-event fraction is exp(-mean) under independent Poisson arrivals. Only lambda*k and k+d are identified by an ideal unseeded curve (nondegenerate parameters). In a comparable single-seed intervention F=1-S1/S0 under independence and equal conditions; F is the probability of success of that added seed, not overall seeded positivity. Previous arithmetic verified 20.37% unseeded positives in both example settings, 45.59% vs 70.81% seeded positives. Extend this model to rare copying of an already present unit and intermittent opportunities.
+
+Parent cis/trans audit: one of five assessed points shows full RNA-core copying in trans; another shows intermolecular primer extension, not full copying. See [audit](https://github.com/clickbytes/recurrent-abiogenesis/blob/d9fcd8284b9112abfb2a8893e0287c6c70eb9fa2/sources/audit/cis-trans-2026-11-30.md). Parent register has 21 entries, none meets the full precursor-to-propagation chain in the abstract. A new copy alone does not demonstrate independence.
+
+## Ordered tasks
+
+1. Define measurement units and outcomes separately: functional persistence, measured turnover, new distinct unit, transmission of variants. Record time, environmental conditions, detection probability and uncertainty. Distinguish initiation, establishment, ongoing propagation and recovery/activation.
+2. Extend the mathematical model: known favourable windows, unknown or shared intermittent environments, finite persistence, observation and detection. Compare time to first acquisition with rare copying of an already competent unit. Produce reproducible numbers, assumptions and no-detection limits rather than a verdict of absence.
+3. Audit the primary mineral papers and SI for DHA compatibility, including pH, temperature, phase, reagent and catalyst availability, time, assay and independent replicates. Complete a bounded full-text/methods/figures/supplement audit of K01 (Wu et al. 2016, DOI 10.1038/srep28817), document data access and follow-up search, do not claim new raw-data estimates from unavailable data.
+4. Predefine evidence that narrows or rejects each specified mechanism. Ordinary precipitation, passive retention, environmental recreation, activation, and previously competent lineage are serious alternatives, not dismissible anomalies. Record negative and unidentifiable results; preserve FM-A/B/C and all outstanding questions.
+
+No laboratory experiment is requested for this turn. Conceptual tests may be proposed. No claim of independent origin or change to master. The follow-on result should be stored separately from this plan.

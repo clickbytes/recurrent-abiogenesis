@@ -35,10 +35,10 @@ The main manuscript and validated record remain on `master`. Separate research b
 
 | Branch | Scope | Status |
 | --- | --- | --- |
-| [Functional memory before template replication](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/functional-memory-before-template-replication/research/functional-memory) | History-dependent chemical organisation, material renewal and transmission. | Ongoing models, source audits and empirical comparisons. |
-| [Source audits](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/source-audits/analysis/archive) | Inputs, working files and provenance for the source checks. | Permanent supporting archive. |
-| [English functional-memory synthesis](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/fm-english-synthesis/research/functional-memory) | English reports, comparison with living systems and the FM-006 reanalysis. | Saved independent line of work. |
-| [Marine microgels](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/marine-microgels/research/functional-memory/reports/k02-single-gel-renewal.md) | Single-gel function and material renewal, with a sinking-particle analysis. | Saved K02 follow-up. |
+| [Functional memory before template replication](research/functional-memory/README.md) | History-dependent chemical organisation, material renewal and transmission. | Integrated in v5.1 as a method directory (D-0024). The remote branch `research/functional-memory-before-template-replication` remains and is where the track continues. |
+| [Source audits](analysis/archive/README.md) | Inputs, working files and provenance for the source checks. | Integrated in v5.1. The remote branch `research/source-audits` remains. |
+| [English functional-memory synthesis](research/functional-memory/FM-002-SYNTHESIS.md) | English reports, comparison with living systems and the FM-006 reanalysis. | Integrated in v5.1 through the functional-memory branch, which already contained it. The remote branch `research/fm-english-synthesis` remains. |
+| [Marine microgels](research/functional-memory/reports/k02-single-gel-renewal.md) | Single-gel function and material renewal, with a sinking-particle analysis. | Integrated in v5.1 through the functional-memory branch, which already contained it. The remote branch `research/marine-microgels` remains. |
 
 Each track preserves its assumptions, negative results, provenance and unresolved questions. Results return to the main record only after review against the original hypothesis and its evidentiary criteria. Opening a track does not close any outstanding main-programme work.
 
@@ -57,6 +57,7 @@ The records come in six kinds, and `git diff` shows text where the question is u
 | `life unsourced` | records citing nothing, with candidates to verify drawn from claims naming the same entity |
 | `life provenance` | how far the sources under each clue were read, with the nine discriminating clues in full |
 | `life work` | the live questions partitioned by what each needs first: data, access, a bench, a season, a decision, or a second person |
+| `life work --fm`, `life diff <ref> --fm` | the corresponding work partition and field history for questions on this research branch |
 | `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |
 | `life grep <pattern>` | search the records rather than the assembled text |
 | `life diff v3.2` | **what changed in meaning** since a tag: records added, fields changed, counts moved |

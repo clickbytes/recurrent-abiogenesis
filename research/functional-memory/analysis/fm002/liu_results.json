@@ -1,0 +1,2744 @@
+{
+  "branching_analysis": {
+    "MonteCarlo_checks": [
+      {
+        "branch_events_sampled": 759964,
+        "completion_probability": 0.8263637272553002,
+        "elongations": 2,
+        "exact_hit_probability": 0.7898791209998791,
+        "exact_infinite_bath_survival_probability": 0.789879120999879,
+        "frontier_threshold": 64,
+        "hit_minus_survival_probability": 1.1102230246251565e-16,
+        "hits": 7910,
+        "interpretation": "MonteCarlo checks finite frontier hitting; eventual survival is obtained separately from the exact offspring equation.",
+        "loss_divided_by_a": 0.1,
+        "observed_hit_probability": 0.791,
+        "random_seed": 20271130,
+        "replicates": 10000,
+        "wilson95_for_hit_probability": [
+          0.782919899475513,
+          0.7988566134727532
+        ]
+      },
+      {
+        "branch_events_sampled": 998352,
+        "completion_probability": 0.5915386921851358,
+        "elongations": 2,
+        "exact_hit_probability": 0.3094935070152474,
+        "exact_infinite_bath_survival_probability": 0.3094935069994935,
+        "frontier_threshold": 64,
+        "hit_minus_survival_probability": 1.5753898185977278e-11,
+        "hits": 3026,
+        "interpretation": "MonteCarlo checks finite frontier hitting; eventual survival is obtained separately from the exact offspring equation.",
+        "loss_divided_by_a": 0.3,
+        "observed_hit_probability": 0.3026,
+        "random_seed": 20271131,
+        "replicates": 10000,
+        "wilson95_for_hit_probability": [
+          0.29367345901913666,
+          0.31167814353760637
+        ]
+      },
+      {
+        "branch_events_sampled": 838964,
+        "completion_probability": 0.5100002855183562,
+        "elongations": 2,
+        "exact_hit_probability": 0.042500946984413326,
+        "exact_infinite_bath_survival_probability": 0.03921678399921702,
+        "frontier_threshold": 64,
+        "hit_minus_survival_probability": 0.0032841629851963067,
+        "hits": 404,
+        "interpretation": "MonteCarlo checks finite frontier hitting; eventual survival is obtained separately from the exact offspring equation.",
+        "loss_divided_by_a": 0.4,
+        "observed_hit_probability": 0.0404,
+        "random_seed": 20271132,
+        "replicates": 10000,
+        "wilson95_for_hit_probability": [
+          0.03671411143577194,
+          0.04443885986655398
+        ]
+      },
+      {
+        "branch_events_sampled": 644724,
+        "completion_probability": 0.49999999999999983,
+        "elongations": 2,
+        "exact_hit_probability": 0.015625,
+        "exact_infinite_bath_survival_probability": 0.0,
+        "frontier_threshold": 64,
+        "hit_minus_survival_probability": 0.015625,
+        "hits": 149,
+        "interpretation": "MonteCarlo checks finite frontier hitting; eventual survival is obtained separately from the exact offspring equation.",
+        "loss_divided_by_a": 0.4139212591791027,
+        "observed_hit_probability": 0.0149,
+        "random_seed": 20271133,
+        "replicates": 10000,
+        "wilson95_for_hit_probability": [
+          0.012704886505102705,
+          0.017467668714127728
+        ]
+      },
+      {
+        "branch_events_sampled": 89434,
+        "completion_probability": 0.44422255527786125,
+        "elongations": 2,
+        "exact_hit_probability": 1.4882240203867268e-07,
+        "exact_infinite_bath_survival_probability": 0.0,
+        "frontier_threshold": 64,
+        "hit_minus_survival_probability": 1.4882240203867268e-07,
+        "hits": 0,
+        "interpretation": "MonteCarlo checks finite frontier hitting; eventual survival is obtained separately from the exact offspring equation.",
+        "loss_divided_by_a": 0.5,
+        "observed_hit_probability": 0.0,
+        "random_seed": 20271134,
+        "replicates": 10000,
+        "wilson95_for_hit_probability": [
+          0,
+          0.00038399837067659573
+        ]
+      },
+      {
+        "branch_events_sampled": 791410,
+        "completion_probability": 0.7884774218027526,
+        "elongations": 12,
+        "exact_hit_probability": 0.7317328659663733,
+        "exact_infinite_bath_survival_probability": 0.7317328659663733,
+        "frontier_threshold": 64,
+        "hit_minus_survival_probability": 0.0,
+        "hits": 7297,
+        "interpretation": "MonteCarlo checks finite frontier hitting; eventual survival is obtained separately from the exact offspring equation.",
+        "loss_divided_by_a": 0.02,
+        "observed_hit_probability": 0.7297,
+        "random_seed": 20271135,
+        "replicates": 10000,
+        "wilson95_for_hit_probability": [
+          0.720908530893897,
+          0.7383150602546142
+        ]
+      },
+      {
+        "branch_events_sampled": 1054630,
+        "completion_probability": 0.5568096055377347,
+        "elongations": 12,
+        "exact_hit_probability": 0.2040540634873613,
+        "exact_infinite_bath_survival_probability": 0.20405397095429523,
+        "frontier_threshold": 64,
+        "hit_minus_survival_probability": 9.253306607059919e-08,
+        "hits": 2037,
+        "interpretation": "MonteCarlo checks finite frontier hitting; eventual survival is obtained separately from the exact offspring equation.",
+        "loss_divided_by_a": 0.05,
+        "observed_hit_probability": 0.2037,
+        "random_seed": 20271136,
+        "replicates": 10000,
+        "wilson95_for_hit_probability": [
+          0.19592074987210759,
+          0.21170680756235535
+        ]
+      },
+      {
+        "branch_events_sampled": 649092,
+        "completion_probability": 0.4999999999999994,
+        "elongations": 12,
+        "exact_hit_probability": 0.015625,
+        "exact_infinite_bath_survival_probability": 0.0,
+        "frontier_threshold": 64,
+        "hit_minus_survival_probability": 0.015625,
+        "hits": 162,
+        "interpretation": "MonteCarlo checks finite frontier hitting; eventual survival is obtained separately from the exact offspring equation.",
+        "loss_divided_by_a": 0.05945785032761941,
+        "observed_hit_probability": 0.0162,
+        "random_seed": 20271137,
+        "replicates": 10000,
+        "wilson95_for_hit_probability": [
+          0.01390494978185447,
+          0.0188666070416122
+        ]
+      },
+      {
+        "branch_events_sampled": 26866,
+        "completion_probability": 0.31859898967125666,
+        "elongations": 12,
+        "exact_hit_probability": 8.438962403010435e-22,
+        "exact_infinite_bath_survival_probability": 0.0,
+        "frontier_threshold": 64,
+        "hit_minus_survival_probability": 8.438962403010435e-22,
+        "hits": 0,
+        "interpretation": "MonteCarlo checks finite frontier hitting; eventual survival is obtained separately from the exact offspring equation.",
+        "loss_divided_by_a": 0.1,
+        "observed_hit_probability": 0.0,
+        "random_seed": 20271138,
+        "replicates": 10000,
+        "wilson95_for_hit_probability": [
+          0,
+          0.00038399837067659573
+        ]
+      }
+    ],
+    "assumptions": [
+      "constant effective addition concentration/ratea",
+      "m sequential additions followed by cleavage atb",
+      "independent lossdat every stage",
+      "2 daughters of original chemical species after completedcycle",
+      "no resource limitation or lineage interaction",
+      "no sequence variants or mutation"
+    ],
+    "derivation": "p=[a/(a+d)]^m*b/(b+d); offspring distribution0with1-p,2withp; q=1-p+p*q^2; Pest=max(0,2-1/p). Growth threshold2p>1. With optional leakson firststage, replace firstfactor by a/(a+d+s).",
+    "initial_stage_leak_sweep": [
+      {
+        "completion_probability": 1.0,
+        "eigenvalue_divided_by_a": 0.4139212591791027,
+        "establishment_probability": 1.0,
+        "initial_stage_leak_divided_by_a": 0
+      },
+      {
+        "completion_probability": 0.8,
+        "eigenvalue_divided_by_a": 0.29451989149233915,
+        "establishment_probability": 0.75,
+        "initial_stage_leak_divided_by_a": 0.25
+      },
+      {
+        "completion_probability": 0.6666666666666666,
+        "eigenvalue_divided_by_a": 0.18601128773278586,
+        "establishment_probability": 0.5,
+        "initial_stage_leak_divided_by_a": 0.5
+      },
+      {
+        "completion_probability": 0.5714285714285714,
+        "eigenvalue_divided_by_a": 0.08802738755799966,
+        "establishment_probability": 0.25,
+        "initial_stage_leak_divided_by_a": 0.75
+      },
+      {
+        "completion_probability": 0.5,
+        "eigenvalue_divided_by_a": -5.551115123125783e-17,
+        "establishment_probability": 0.0,
+        "initial_stage_leak_divided_by_a": 1
+      },
+      {
+        "completion_probability": 0.4444444444444444,
+        "eigenvalue_divided_by_a": -0.07878448339562599,
+        "establishment_probability": 0.0,
+        "initial_stage_leak_divided_by_a": 1.25
+      },
+      {
+        "completion_probability": 0.3333333333333333,
+        "eigenvalue_divided_by_a": -0.267794701257024,
+        "establishment_probability": 0.0,
+        "initial_stage_leak_divided_by_a": 2
+      }
+    ],
+    "key_caveat": "Finite frontier hitting is not eventual survival. Exact survival belongs to the infinite-bath branching approximation, not the full accumulating-population reactor.",
+    "loss_sweep": [
+      {
+        "completion_probability_p": 1.0,
+        "elongations": 2,
+        "exact_establishment_probability": 1.0,
+        "fast_cleavage_establishment_probability": 1,
+        "loss_divided_by_a": 0,
+        "mean_offspring_2p": 2.0
+      },
+      {
+        "completion_probability_p": 0.9611495774694083,
+        "elongations": 2,
+        "exact_establishment_probability": 0.9595792128079792,
+        "fast_cleavage_establishment_probability": 0.9596,
+        "loss_divided_by_a": 0.02,
+        "mean_offspring_2p": 1.9222991549388166
+      },
+      {
+        "completion_probability_p": 0.9069841745984834,
+        "elongations": 2,
+        "exact_establishment_probability": 0.897444930124945,
+        "fast_cleavage_establishment_probability": 0.8975,
+        "loss_divided_by_a": 0.05,
+        "mean_offspring_2p": 1.8139683491969667
+      },
+      {
+        "completion_probability_p": 0.8263637272553002,
+        "elongations": 2,
+        "exact_establishment_probability": 0.789879120999879,
+        "fast_cleavage_establishment_probability": 0.7899999999999998,
+        "loss_divided_by_a": 0.1,
+        "mean_offspring_2p": 1.6527274545106003
+      },
+      {
+        "completion_probability_p": 0.6943057221610179,
+        "elongations": 2,
+        "exact_establishment_probability": 0.5597122879997123,
+        "fast_cleavage_establishment_probability": 0.56,
+        "loss_divided_by_a": 0.2,
+        "mean_offspring_2p": 1.3886114443220359
+      },
+      {
+        "completion_probability_p": 0.5915386921851358,
+        "elongations": 2,
+        "exact_establishment_probability": 0.3094935069994935,
+        "fast_cleavage_establishment_probability": 0.30999999999999983,
+        "loss_divided_by_a": 0.3,
+        "mean_offspring_2p": 1.1830773843702715
+      },
+      {
+        "completion_probability_p": 0.5100002855183562,
+        "elongations": 2,
+        "exact_establishment_probability": 0.03921678399921702,
+        "fast_cleavage_establishment_probability": 0.04000000000000026,
+        "loss_divided_by_a": 0.4,
+        "mean_offspring_2p": 1.0200005710367124
+      },
+      {
+        "completion_probability_p": 0.4754105360304125,
+        "elongations": 2,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 0.45,
+        "mean_offspring_2p": 0.950821072060825
+      },
+      {
+        "completion_probability_p": 0.44422255527786125,
+        "elongations": 2,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 0.5,
+        "mean_offspring_2p": 0.8884451105557225
+      },
+      {
+        "completion_probability_p": 0.24975049925099876,
+        "elongations": 2,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 1,
+        "mean_offspring_2p": 0.49950099850199753
+      },
+      {
+        "completion_probability_p": 1.0,
+        "elongations": 12,
+        "exact_establishment_probability": 1.0,
+        "fast_cleavage_establishment_probability": 1,
+        "loss_divided_by_a": 0,
+        "mean_offspring_2p": 2.0
+      },
+      {
+        "completion_probability_p": 0.7884774218027526,
+        "elongations": 12,
+        "exact_establishment_probability": 0.7317328659663733,
+        "fast_cleavage_establishment_probability": 0.7317582054374545,
+        "loss_divided_by_a": 0.02,
+        "mean_offspring_2p": 1.5769548436055052
+      },
+      {
+        "completion_probability_p": 0.5568096055377347,
+        "elongations": 12,
+        "exact_establishment_probability": 0.20405397095429523,
+        "fast_cleavage_establishment_probability": 0.20414367397786992,
+        "loss_divided_by_a": 0.05,
+        "mean_offspring_2p": 1.1136192110754695
+      },
+      {
+        "completion_probability_p": 0.31859898967125666,
+        "elongations": 12,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 0.1,
+        "mean_offspring_2p": 0.6371979793425133
+      },
+      {
+        "completion_probability_p": 0.11213425036137051,
+        "elongations": 12,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 0.2,
+        "mean_offspring_2p": 0.22426850072274102
+      },
+      {
+        "completion_probability_p": 0.042909122553949235,
+        "elongations": 12,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 0.3,
+        "mean_offspring_2p": 0.08581824510789847
+      },
+      {
+        "completion_probability_p": 0.017631532517970092,
+        "elongations": 12,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 0.4,
+        "mean_offspring_2p": 0.035263065035940185
+      },
+      {
+        "completion_probability_p": 0.01157147656046517,
+        "elongations": 12,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 0.45,
+        "mean_offspring_2p": 0.02314295312093034
+      },
+      {
+        "completion_probability_p": 0.007703498731638633,
+        "elongations": 12,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 0.5,
+        "mean_offspring_2p": 0.015406997463277266
+      },
+      {
+        "completion_probability_p": 0.00024389697192480348,
+        "elongations": 12,
+        "exact_establishment_probability": 0.0,
+        "fast_cleavage_establishment_probability": 0,
+        "loss_divided_by_a": 1,
+        "mean_offspring_2p": 0.00048779394384960696
+      }
+    ],
+    "thresholds": [
+      {
+        "cleavage_divided_by_a": 1001.0010000000001,
+        "critical_loss_divided_by_a": 0.4139212591791027,
+        "elongations": 2,
+        "fast_cleavage_limit": 0.41421356237309515
+      },
+      {
+        "cleavage_divided_by_a": 1001.0010000000001,
+        "critical_loss_divided_by_a": 0.05945785032761941,
+        "elongations": 12,
+        "fast_cleavage_limit": 0.05946309435929531
+      }
+    ]
+  },
+  "composition_analysis": {
+    "Perron_composition": [
+      0.5854940740044011,
+      0.4140924186572655,
+      0.00041350733833343096
+    ],
+    "Perron_eigenvalue_divided_by_a": 0.4139212591791027,
+    "interpretation": "This core admits one asymptotic positive composition under fixed conditions. Different initial molecular stages converge; this model supplies no distinct heritable compositional variants.",
+    "model": "constant-concentration linearization; not full growing-volume SSA",
+    "rows": [
+      {
+        "compositions": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "dimensionless_time_a_t": 0,
+        "initial_states": [
+          "one2",
+          "one3",
+          "one4"
+        ],
+        "largest_TV_distance_from_Perron_composition": 0.9995864926616665
+      },
+      {
+        "compositions": [
+          [
+            0.5871851363810573,
+            0.41240304734468036,
+            0.00041181627426231795
+          ],
+          [
+            0.5837985873618301,
+            0.415786209811495,
+            0.000415202826674891
+          ],
+          [
+            0.5871899257305617,
+            0.4123982627845303,
+            0.0004118114849080146
+          ]
+        ],
+        "dimensionless_time_a_t": 2,
+        "initial_states": [
+          "one2",
+          "one3",
+          "one4"
+        ],
+        "largest_TV_distance_from_Perron_composition": 0.0016958517261606053
+      },
+      {
+        "compositions": [
+          [
+            0.5854944219103485,
+            0.4140920710992243,
+            0.0004135069904271348
+          ],
+          [
+            0.5854937256057591,
+            0.4140927667075086,
+            0.00041350768673242204
+          ],
+          [
+            0.5854944228962632,
+            0.41409207011429566,
+            0.0004135069894412192
+          ]
+        ],
+        "dimensionless_time_a_t": 5,
+        "initial_states": [
+          "one2",
+          "one3",
+          "one4"
+        ],
+        "largest_TV_distance_from_Perron_composition": 3.488918620492233e-07
+      },
+      {
+        "compositions": [
+          [
+            0.5854940740046501,
+            0.4140924186570166,
+            0.00041350733833318175
+          ],
+          [
+            0.5854940740041514,
+            0.4140924186575149,
+            0.00041350733833368043
+          ],
+          [
+            0.5854940740046509,
+            0.4140924186570159,
+            0.00041350733833318105
+          ]
+        ],
+        "dimensionless_time_a_t": 10,
+        "initial_states": [
+          "one2",
+          "one3",
+          "one4"
+        ],
+        "largest_TV_distance_from_Perron_composition": 2.4981411253857666e-13
+      },
+      {
+        "compositions": [
+          [
+            0.585494074004401,
+            0.4140924186572656,
+            0.00041350733833343096
+          ],
+          [
+            0.585494074004401,
+            0.41409241865726554,
+            0.00041350733833343096
+          ],
+          [
+            0.585494074004401,
+            0.4140924186572656,
+            0.0004135073383334309
+          ]
+        ],
+        "dimensionless_time_a_t": 20,
+        "initial_states": [
+          "one2",
+          "one3",
+          "one4"
+        ],
+        "largest_TV_distance_from_Perron_composition": 1.110494075168278e-16
+      }
+    ],
+    "semigroup_absolute_error_at_time5": 0.0
+  },
+  "constants": {
+    "Avogadro": 6.022140857e+23,
+    "Planck_J_s": 6.62607004e-34,
+    "beta_per_second": 6212435889007.654,
+    "cleavage_over_addition_ratio": 1001.0010000000001,
+    "food_count": 1000,
+    "gas_constant_J_per_mol_K": 8.3144598,
+    "initial_addition_rate_a_per_second": 109875942.02093223,
+    "omega_low_barrier_per_second": 109985927838.89519,
+    "paper_Fig2_G_kJ_mol": {
+      "1": 220.0,
+      "2": -760.0,
+      "3": -970.0,
+      "4": -1160.0
+    },
+    "solvent_count": 1000000,
+    "temperature_K": 298.15
+  },
+  "date": "2026-11-30",
+  "doi": "10.1074/jbc.RA118.003795",
+  "full_four_species_SSA": {
+    "claim": "Seeded amplification is reproduced qualitatively. No digitized-figure goodness-of-fit or exact archived MATLAB trajectory reproduction was attempted.",
+    "end_time_s": 2e-07,
+    "final_N2_p10_p90": [
+      1432.5,
+      6897.900000000001
+    ],
+    "implementation": "independent Python reimplementation of paper framework with documented corrections, not original MATLAB execution",
+    "initial_N2": 1,
+    "intentionally_broken_mass_conservation_check_failed": true,
+    "mass_balance_checks": "Every elementary event conserves integer mass; after food clamping, reactor mass equals starting mass plus net monomer import.",
+    "mean_final_N2": 3701.625,
+    "median_final_N2": 2725.5,
+    "replicates": 32,
+    "scope": "all8 directed mass-conserving reactions through mass4, finite-number identical-pair correction, recomputation of every propensity and exact food clamp",
+    "seeds": "20261130 through20261161",
+    "standard_error_mean_final_N2": 453.77026914206056,
+    "total_reaction_events": 693295,
+    "trace_summary": [
+      {
+        "mean_N2": 1.0,
+        "median_N2": 1.0,
+        "time_s": 0.0
+      },
+      {
+        "mean_N2": 1.59375,
+        "median_N2": 1.5,
+        "time_s": 2.5e-08
+      },
+      {
+        "mean_N2": 3.78125,
+        "median_N2": 3.0,
+        "time_s": 5e-08
+      },
+      {
+        "mean_N2": 39.21875,
+        "median_N2": 30.0,
+        "time_s": 1e-07
+      },
+      {
+        "mean_N2": 389.96875,
+        "median_N2": 279.0,
+        "time_s": 1.5e-07
+      },
+      {
+        "mean_N2": 3701.625,
+        "median_N2": 2725.5,
+        "time_s": 2e-07
+      }
+    ],
+    "trajectories": [
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 9436,
+        "final": {
+          "N2": 1573,
+          "N3": 1180,
+          "N4": 0
+        },
+        "first_hits_s": {
+          "10": 9.157040746746094e-08,
+          "100": 1.3562335947727017e-07,
+          "1000": 1.8911787871130528e-07
+        },
+        "net_food_monomers_imported": 6684,
+        "seed": 20261130,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 1,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 2,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 16,
+            "N3": 12,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 198,
+            "N3": 107,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 1573,
+            "N3": 1180,
+            "N4": 0,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 15347,
+        "final": {
+          "N2": 2594,
+          "N3": 1887,
+          "N4": 4
+        },
+        "first_hits_s": {
+          "10": 6.892739651604097e-08,
+          "100": 1.2826030199983848e-07,
+          "1000": 1.7912194364087184e-07
+        },
+        "net_food_monomers_imported": 10863,
+        "seed": 20261131,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 1,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 3,
+            "N3": 2,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 30,
+            "N3": 16,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 260,
+            "N3": 199,
+            "N4": 1,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 2594,
+            "N3": 1887,
+            "N4": 4,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 15301,
+        "final": {
+          "N2": 2598,
+          "N3": 1875,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 6.733310894219933e-08,
+          "100": 1.2752963215607254e-07,
+          "1000": 1.7909175524089232e-07
+        },
+        "net_food_monomers_imported": 10827,
+        "seed": 20261132,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 0,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 22,
+            "N3": 20,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 282,
+            "N3": 185,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 2598,
+            "N3": 1875,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 15516,
+        "final": {
+          "N2": 2625,
+          "N3": 1911,
+          "N4": 0
+        },
+        "first_hits_s": {
+          "10": 6.769749005647618e-08,
+          "100": 1.2438039625444956e-07,
+          "1000": 1.778807460140721e-07
+        },
+        "net_food_monomers_imported": 10981,
+        "seed": 20261133,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 3,
+            "N3": 2,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 29,
+            "N3": 19,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 271,
+            "N3": 207,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 2625,
+            "N3": 1911,
+            "N4": 0,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 40630,
+        "final": {
+          "N2": 6940,
+          "N3": 4947,
+          "N4": 5
+        },
+        "first_hits_s": {
+          "10": 5.742056353718886e-08,
+          "100": 1.0397503181580531e-07,
+          "1000": 1.5736643309652561e-07
+        },
+        "net_food_monomers_imported": 28739,
+        "seed": 20261134,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 4,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 4,
+            "N3": 7,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 74,
+            "N3": 48,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 717,
+            "N3": 488,
+            "N4": 1,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 6940,
+            "N3": 4947,
+            "N4": 5,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 12779,
+        "final": {
+          "N2": 2147,
+          "N3": 1584,
+          "N4": 1
+        },
+        "first_hits_s": {
+          "10": 8.272481393368043e-08,
+          "100": 1.2889257719703788e-07,
+          "1000": 1.8239948259017314e-07
+        },
+        "net_food_monomers_imported": 9048,
+        "seed": 20261135,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 0,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 20,
+            "N3": 19,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 208,
+            "N3": 165,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 2147,
+            "N3": 1584,
+            "N4": 1,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 8016,
+        "final": {
+          "N2": 1429,
+          "N3": 933,
+          "N4": 0
+        },
+        "first_hits_s": {
+          "10": 9.262365947917119e-08,
+          "100": 1.3954985358919935e-07,
+          "1000": 1.9268279345605442e-07
+        },
+        "net_food_monomers_imported": 5655,
+        "seed": 20261136,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 0,
+            "N3": 2,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 16,
+            "N3": 7,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 118,
+            "N3": 108,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 1429,
+            "N3": 933,
+            "N4": 0,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 27985,
+        "final": {
+          "N2": 4772,
+          "N3": 3413,
+          "N4": 4
+        },
+        "first_hits_s": {
+          "10": 6.664628942307303e-08,
+          "100": 1.1771332414604704e-07,
+          "1000": 1.6452868591757367e-07
+        },
+        "net_food_monomers_imported": 19797,
+        "seed": 20261137,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 0,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 6,
+            "N3": 4,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 41,
+            "N3": 42,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 471,
+            "N3": 342,
+            "N4": 1,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 4772,
+            "N3": 3413,
+            "N4": 4,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 6887,
+        "final": {
+          "N2": 1163,
+          "N3": 849,
+          "N4": 1
+        },
+        "first_hits_s": {
+          "10": 8.556535378495664e-08,
+          "100": 1.4391959809461668e-07,
+          "1000": 1.9724017717381094e-07
+        },
+        "net_food_monomers_imported": 4875,
+        "seed": 20261138,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 0,
+            "N3": 2,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 3,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 13,
+            "N3": 11,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 125,
+            "N3": 82,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 1163,
+            "N3": 849,
+            "N4": 1,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 2750,
+        "final": {
+          "N2": 483,
+          "N3": 326,
+          "N4": 0
+        },
+        "first_hits_s": {
+          "10": 1.1035997382040044e-07,
+          "100": 1.680275623544367e-07,
+          "1000": null
+        },
+        "net_food_monomers_imported": 1942,
+        "seed": 20261139,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 5,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 47,
+            "N3": 29,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 483,
+            "N3": 326,
+            "N4": 0,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 27687,
+        "final": {
+          "N2": 4660,
+          "N3": 3425,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 6.41523781560637e-08,
+          "100": 1.1485086145696562e-07,
+          "1000": 1.6505931214719584e-07
+        },
+        "net_food_monomers_imported": 19601,
+        "seed": 20261140,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 3,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 8,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 39,
+            "N3": 40,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 495,
+            "N3": 334,
+            "N4": 3,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 4660,
+            "N3": 3425,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 46726,
+        "final": {
+          "N2": 7963,
+          "N3": 5700,
+          "N4": 8
+        },
+        "first_hits_s": {
+          "10": 4.4218288165908064e-08,
+          "100": 1.0468648621354551e-07,
+          "1000": 1.5351576976032676e-07
+        },
+        "net_food_monomers_imported": 33056,
+        "seed": 20261141,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 4,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 9,
+            "N3": 6,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 89,
+            "N3": 53,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 831,
+            "N3": 593,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 7963,
+            "N3": 5700,
+            "N4": 8,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 15678,
+        "final": {
+          "N2": 2704,
+          "N3": 1891,
+          "N4": 1
+        },
+        "first_hits_s": {
+          "10": 6.424306383696848e-08,
+          "100": 1.272526342459691e-07,
+          "1000": 1.7793442868926846e-07
+        },
+        "net_food_monomers_imported": 11083,
+        "seed": 20261142,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 3,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 3,
+            "N3": 2,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 35,
+            "N3": 16,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 275,
+            "N3": 201,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 2704,
+            "N3": 1891,
+            "N4": 1,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 2809,
+        "final": {
+          "N2": 444,
+          "N3": 370,
+          "N4": 0
+        },
+        "first_hits_s": {
+          "10": 1.0868868396630427e-07,
+          "100": 1.6443305313474678e-07,
+          "1000": null
+        },
+        "net_food_monomers_imported": 1996,
+        "seed": 20261143,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 0,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 6,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 51,
+            "N3": 35,
+            "N4": 1,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 444,
+            "N3": 370,
+            "N4": 0,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 26060,
+        "final": {
+          "N2": 4555,
+          "N3": 3097,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 6.267052167333548e-08,
+          "100": 1.14602100127054e-07,
+          "1000": 1.6580586345597298e-07
+        },
+        "net_food_monomers_imported": 18407,
+        "seed": 20261144,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 1,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 45,
+            "N3": 33,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 467,
+            "N3": 321,
+            "N4": 1,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 4555,
+            "N3": 3097,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 25931,
+        "final": {
+          "N2": 4437,
+          "N3": 3152,
+          "N4": 3
+        },
+        "first_hits_s": {
+          "10": 5.8888482508957566e-08,
+          "100": 1.1430140616727518e-07,
+          "1000": 1.66854562716842e-07
+        },
+        "net_food_monomers_imported": 18340,
+        "seed": 20261145,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 1,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 5,
+            "N3": 4,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 52,
+            "N3": 33,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 469,
+            "N3": 324,
+            "N4": 1,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 4437,
+            "N3": 3152,
+            "N4": 3,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 31393,
+        "final": {
+          "N2": 5325,
+          "N3": 3854,
+          "N4": 1
+        },
+        "first_hits_s": {
+          "10": 5.313453431468087e-08,
+          "100": 1.1368830602902687e-07,
+          "1000": 1.624648471849204e-07
+        },
+        "net_food_monomers_imported": 22214,
+        "seed": 20261146,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 1,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 7,
+            "N3": 5,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 57,
+            "N3": 36,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 590,
+            "N3": 393,
+            "N4": 1,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 5325,
+            "N3": 3854,
+            "N4": 1,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 8675,
+        "final": {
+          "N2": 1464,
+          "N3": 1069,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 8.816194326991272e-08,
+          "100": 1.409385413914684e-07,
+          "1000": 1.9088332126091212e-07
+        },
+        "net_food_monomers_imported": 6141,
+        "seed": 20261147,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 4,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 18,
+            "N3": 9,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 147,
+            "N3": 111,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 1464,
+            "N3": 1069,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 21399,
+        "final": {
+          "N2": 3640,
+          "N3": 2618,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 5.8305290268044944e-08,
+          "100": 1.2191925810651466e-07,
+          "1000": 1.713643525923936e-07
+        },
+        "net_food_monomers_imported": 15140,
+        "seed": 20261148,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 4,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 4,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 30,
+            "N3": 22,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 409,
+            "N3": 251,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 3640,
+            "N3": 2618,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 63053,
+        "final": {
+          "N2": 10726,
+          "N3": 7717,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 4.3624928476202167e-08,
+          "100": 9.257752370254363e-08,
+          "1000": 1.4728436645246657e-07
+        },
+        "net_food_monomers_imported": 44609,
+        "seed": 20261149,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 4,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 9,
+            "N3": 7,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 123,
+            "N3": 80,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 1098,
+            "N3": 825,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 10726,
+            "N3": 7717,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 60574,
+        "final": {
+          "N2": 10400,
+          "N3": 7338,
+          "N4": 5
+        },
+        "first_hits_s": {
+          "10": 4.687285634341416e-08,
+          "100": 9.879823607943284e-08,
+          "1000": 1.4648225969337925e-07
+        },
+        "net_food_monomers_imported": 42832,
+        "seed": 20261150,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 1,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 10,
+            "N3": 7,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 107,
+            "N3": 83,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 1137,
+            "N3": 764,
+            "N4": 2,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 10400,
+            "N3": 7338,
+            "N4": 5,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 21478,
+        "final": {
+          "N2": 3700,
+          "N3": 2594,
+          "N4": 1
+        },
+        "first_hits_s": {
+          "10": 6.216275115777353e-08,
+          "100": 1.1846735354680614e-07,
+          "1000": 1.7100874695099322e-07
+        },
+        "net_food_monomers_imported": 15184,
+        "seed": 20261151,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 3,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 40,
+            "N3": 29,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 419,
+            "N3": 261,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 3700,
+            "N3": 2594,
+            "N4": 1,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 23704,
+        "final": {
+          "N2": 4038,
+          "N3": 2892,
+          "N4": 5
+        },
+        "first_hits_s": {
+          "10": 5.3407785003027705e-08,
+          "100": 1.1587675098118088e-07,
+          "1000": 1.6923935260211292e-07
+        },
+        "net_food_monomers_imported": 16770,
+        "seed": 20261152,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 4,
+            "N3": 5,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 44,
+            "N3": 35,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 445,
+            "N3": 278,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 4038,
+            "N3": 2892,
+            "N4": 5,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 26381,
+        "final": {
+          "N2": 4628,
+          "N3": 3120,
+          "N4": 4
+        },
+        "first_hits_s": {
+          "10": 5.354298633634771e-08,
+          "100": 1.1383486532945194e-07,
+          "1000": 1.6634296784076766e-07
+        },
+        "net_food_monomers_imported": 18630,
+        "seed": 20261153,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 6,
+            "N3": 2,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 59,
+            "N3": 31,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 467,
+            "N3": 334,
+            "N4": 1,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 4628,
+            "N3": 3120,
+            "N4": 4,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 10394,
+        "final": {
+          "N2": 1810,
+          "N3": 1238,
+          "N4": 3
+        },
+        "first_hits_s": {
+          "10": 7.139881174913757e-08,
+          "100": 1.3595056860319487e-07,
+          "1000": 1.882353236444292e-07
+        },
+        "net_food_monomers_imported": 7344,
+        "seed": 20261154,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 0,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 1,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 17,
+            "N3": 18,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 194,
+            "N3": 126,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 1810,
+            "N3": 1238,
+            "N4": 3,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 38114,
+        "final": {
+          "N2": 6519,
+          "N3": 4630,
+          "N4": 8
+        },
+        "first_hits_s": {
+          "10": 6.236276882992045e-08,
+          "100": 1.068526269558361e-07,
+          "1000": 1.5845362756890906e-07
+        },
+        "net_food_monomers_imported": 26958,
+        "seed": 20261155,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 5,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 66,
+            "N3": 52,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 717,
+            "N3": 477,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 6519,
+            "N3": 4630,
+            "N4": 8,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 8940,
+        "final": {
+          "N2": 1533,
+          "N3": 1086,
+          "N4": 0
+        },
+        "first_hits_s": {
+          "10": 8.417706332866602e-08,
+          "100": 1.418608131726978e-07,
+          "1000": 1.90727340541474e-07
+        },
+        "net_food_monomers_imported": 6322,
+        "seed": 20261156,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 0,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 19,
+            "N3": 9,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 175,
+            "N3": 101,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 1533,
+            "N3": 1086,
+            "N4": 0,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 11021,
+        "final": {
+          "N2": 1850,
+          "N3": 1366,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 6.847712333537542e-08,
+          "100": 1.2770541839030688e-07,
+          "1000": 1.8671705797710723e-07
+        },
+        "net_food_monomers_imported": 7804,
+        "seed": 20261157,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 1,
+            "N3": 4,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 23,
+            "N3": 17,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 180,
+            "N3": 150,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 1850,
+            "N3": 1366,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 14584,
+        "final": {
+          "N2": 2419,
+          "N3": 1830,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 6.920292921818216e-08,
+          "100": 1.2771372855256424e-07,
+          "1000": 1.796966928793455e-07
+        },
+        "net_food_monomers_imported": 10334,
+        "seed": 20261158,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 4,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 25,
+            "N3": 20,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 269,
+            "N3": 177,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 2419,
+            "N3": 1830,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 25646,
+        "final": {
+          "N2": 4460,
+          "N3": 3066,
+          "N4": 1
+        },
+        "first_hits_s": {
+          "10": 5.946282353261387e-08,
+          "100": 1.1372181615451339e-07,
+          "1000": 1.6738930511337254e-07
+        },
+        "net_food_monomers_imported": 18120,
+        "seed": 20261159,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 1,
+            "N3": 2,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 5,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 50,
+            "N3": 34,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 436,
+            "N3": 334,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 4460,
+            "N3": 3066,
+            "N4": 1,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 12113,
+        "final": {
+          "N2": 2106,
+          "N3": 1447,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 7.030993856603698e-08,
+          "100": 1.3404412954336194e-07,
+          "1000": 1.841339072551869e-07
+        },
+        "net_food_monomers_imported": 8559,
+        "seed": 20261160,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 3,
+            "N3": 3,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 20,
+            "N3": 16,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 235,
+            "N3": 154,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 2106,
+            "N3": 1447,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      },
+      {
+        "end_s": 2e-07,
+        "event_cap_reached": false,
+        "events": 16288,
+        "final": {
+          "N2": 2747,
+          "N3": 2010,
+          "N4": 2
+        },
+        "first_hits_s": {
+          "10": 7.08499710273672e-08,
+          "100": 1.2690277150850837e-07,
+          "1000": 1.7676864221561066e-07
+        },
+        "net_food_monomers_imported": 11530,
+        "seed": 20261161,
+        "trace": [
+          {
+            "N2": 1,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 0.0
+          },
+          {
+            "N2": 2,
+            "N3": 0,
+            "N4": 0,
+            "time_s": 2.5e-08
+          },
+          {
+            "N2": 2,
+            "N3": 1,
+            "N4": 0,
+            "time_s": 5e-08
+          },
+          {
+            "N2": 25,
+            "N3": 24,
+            "N4": 0,
+            "time_s": 1e-07
+          },
+          {
+            "N2": 276,
+            "N3": 201,
+            "N4": 0,
+            "time_s": 1.5e-07
+          },
+          {
+            "N2": 2747,
+            "N3": 2010,
+            "N4": 2,
+            "time_s": 2e-07
+          }
+        ]
+      }
+    ],
+    "zero_state_when_initiation_disabled": {
+      "end_s": 0.0,
+      "event_cap_reached": false,
+      "events": 0,
+      "final": {
+        "N2": 0,
+        "N3": 0,
+        "N4": 0
+      },
+      "first_hits_s": {
+        "10": null,
+        "100": null,
+        "1000": null
+      },
+      "net_food_monomers_imported": 0,
+      "seed": 20261130,
+      "trace": [
+        {
+          "N2": 0,
+          "N3": 0,
+          "N4": 0,
+          "time_s": 0.0
+        },
+        {
+          "N2": 0,
+          "N3": 0,
+          "N4": 0,
+          "time_s": 2.5e-08
+        },
+        {
+          "N2": 0,
+          "N3": 0,
+          "N4": 0,
+          "time_s": 5e-08
+        },
+        {
+          "N2": 0,
+          "N3": 0,
+          "N4": 0,
+          "time_s": 1e-07
+        },
+        {
+          "N2": 0,
+          "N3": 0,
+          "N4": 0,
+          "time_s": 1.5e-07
+        },
+        {
+          "N2": 0,
+          "N3": 0,
+          "N4": 0,
+          "time_s": 2e-07
+        }
+      ]
+    }
+  },
+  "initiation_analysis": {
+    "100kJ_probability_in_24_hours": 0.8022076555064706,
+    "100kJ_probability_in_Fig2_window_2e_minus7_s": 3.751244360666158e-12,
+    "all_rows": [
+      {
+        "Eq1_hazard_per_second": 0.05990036459579515,
+        "Eq1_mean_wait_hours": 0.004637330334334511,
+        "Eq1_mean_wait_s": 16.69438920360424,
+        "barrier_kJ_mol": 80,
+        "factorial_mean_wait_s": 16.711100303908143,
+        "factorial_same_macro_normalization_hazard": 0.059840464231199354,
+        "k_per_second": 0.05996026496039095
+      },
+      {
+        "Eq1_hazard_per_second": 0.0010604853387081027,
+        "Eq1_mean_wait_hours": 0.26193457621599026,
+        "Eq1_mean_wait_s": 942.964474377565,
+        "barrier_kJ_mol": 90,
+        "factorial_mean_wait_s": 943.9083827603253,
+        "factorial_same_macro_normalization_hazard": 0.0010594248533693947,
+        "k_per_second": 0.0010615458240468107
+      },
+      {
+        "Eq1_hazard_per_second": 1.877499680016614e-05,
+        "Eq1_mean_wait_hours": 14.795090552309425,
+        "Eq1_mean_wait_s": 53262.32598831393,
+        "barrier_kJ_mol": 100,
+        "factorial_mean_wait_s": 53315.641629943886,
+        "factorial_same_macro_normalization_hazard": 1.8756221803365972e-05,
+        "k_per_second": 1.8793771796966307e-05
+      },
+      {
+        "Eq1_hazard_per_second": 3.32395453270167e-07,
+        "Eq1_mean_wait_hours": 835.6846492482055,
+        "Eq1_mean_wait_s": 3008464.7372935396,
+        "barrier_kJ_mol": 110,
+        "factorial_mean_wait_s": 3011476.2135070474,
+        "factorial_same_macro_normalization_hazard": 3.320630578168968e-07,
+        "k_per_second": 3.3272784872343715e-07
+      },
+      {
+        "Eq1_hazard_per_second": 5.884780622370218e-09,
+        "Eq1_mean_wait_hours": 47202.74137694143,
+        "Eq1_mean_wait_s": 169929868.95698914,
+        "barrier_kJ_mol": 120,
+        "factorial_mean_wait_s": 170099968.92591506,
+        "factorial_same_macro_normalization_hazard": 5.878895841747847e-09,
+        "k_per_second": 5.890665402992588e-09
+      }
+    ],
+    "context": "One stipulated ideal-gas model reactor withQ1000 andS1000000; arbitrary barrier values, not measured chemical waiting times.",
+    "low_to_high_rate_constant_ratio_10_vs_100_kJ": 5852254088593829.0,
+    "pair_rate_convention": "Ni(Ni-1) keeps the published large-number mass-action coefficient. Ni(Ni-1)/2 with the SAME numeric coefficient halves the rate but changes the coefficient convention.",
+    "precursor_vs_memory_control": "An increase in precursor count changes the collision exposure. Compare integrated factorial pair exposure before attributing a residual effect to chemical history/organization.",
+    "sampling_check": {
+      "distribution": "exact exponential first-event waiting time",
+      "mean_s": 53452.74606864045,
+      "median_s": 37460.02791897579,
+      "n": 20000,
+      "sample_standard_error_s": 377.34636427288956,
+      "seed": 28261130,
+      "theoretical_mean_s": 53315.641629943886,
+      "theoretical_median_s": 36955.58667554005
+    },
+    "successful_initiation_formula": "With independent rare initiations and constant early establishment probabilityPest: h_success=h_initiation*Pest. Time-dependent exposure: P(at least one success byT)=1-exp(-integral h(t)*Pest(t)dt), conditional on the model assumptions."
+  },
+  "limits": [
+    "No MATLAB runtime was used.",
+    "No actual prebiotic kinetic constants were fitted.",
+    "The large12-elongation cycle analysis uses a stated reduced linear model, not a recreation of an unpublished Table2 energy vector.",
+    "No support for heritable chemical variants or contemporary natural abiogenesis follows from these calculations.",
+    "The observed static code discrepancies have not been assigned a measured aggregate effect on the published figures."
+  ],
+  "reaction_ledger": [
+    {
+      "barrier_kJ_mol": 100.0,
+      "c": 2,
+      "i": 1,
+      "j": 1,
+      "k": 1.8793771796966307e-05,
+      "stoich": {
+        "1": -2,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "synthesis": true
+    },
+    {
+      "barrier_kJ_mol": 1300.0,
+      "c": 2,
+      "i": 1,
+      "j": 1,
+      "k": 1.1041759905881013e-215,
+      "stoich": {
+        "1": 2,
+        "2": -1,
+        "3": 0,
+        "4": 0
+      },
+      "synthesis": false
+    },
+    {
+      "barrier_kJ_mol": 10.0,
+      "c": 3,
+      "i": 1,
+      "j": 2,
+      "k": 109985927838.89519,
+      "stoich": {
+        "1": -1,
+        "2": -1,
+        "3": 1,
+        "4": 0
+      },
+      "synthesis": true
+    },
+    {
+      "barrier_kJ_mol": 440.0,
+      "c": 3,
+      "i": 1,
+      "j": 2,
+      "k": 5.111764627543472e-65,
+      "stoich": {
+        "1": 1,
+        "2": 1,
+        "3": -1,
+        "4": 0
+      },
+      "synthesis": false
+    },
+    {
+      "barrier_kJ_mol": 10.0,
+      "c": 4,
+      "i": 1,
+      "j": 3,
+      "k": 109985927838.89519,
+      "stoich": {
+        "1": -1,
+        "2": 0,
+        "3": -1,
+        "4": 1
+      },
+      "synthesis": true
+    },
+    {
+      "barrier_kJ_mol": 420.0,
+      "c": 4,
+      "i": 1,
+      "j": 3,
+      "k": 1.630874125715099e-61,
+      "stoich": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": -1
+      },
+      "synthesis": false
+    },
+    {
+      "barrier_kJ_mol": 370.0,
+      "c": 4,
+      "i": 2,
+      "j": 2,
+      "k": 9.37657923669637e-53,
+      "stoich": {
+        "1": 0,
+        "2": -2,
+        "3": 0,
+        "4": 1
+      },
+      "synthesis": true
+    },
+    {
+      "barrier_kJ_mol": 10.0,
+      "c": 4,
+      "i": 2,
+      "j": 2,
+      "k": 109985927838.89519,
+      "stoich": {
+        "1": 0,
+        "2": 2,
+        "3": 0,
+        "4": -1
+      },
+      "synthesis": false
+    }
+  ],
+  "source_audit": {
+    "archive": {
+      "bytes": 17753,
+      "sha256": "85ff81669dabab9f91fb1601c6c9bf1f6724d1c73e3132a2fe95ffa9876c8f35"
+    },
+    "commit": "0cbebf18e3d632a5d5349bf270b32e8f7abdec1a",
+    "files": {
+      ".DS_Store": {
+        "bytes": 6148,
+        "sha256": "9834962c8e57fec01c7d1149c026c509b7e5c9c247f00d4f4ee0a89cdfb4f01c"
+      },
+      "Citric.m": {
+        "bytes": 2065,
+        "sha256": "89701d0e98e9bdecfae2a043ad37914b9021bdda4ccf7d2b73fade85c5487c9f"
+      },
+      "Formose.m": {
+        "bytes": 1935,
+        "sha256": "b2b84b2f7e223ab44c4ba0b55cbac788136b4ba0184d6314192692d98366a982"
+      },
+      "SpecificSys.m": {
+        "bytes": 16,
+        "sha256": "010b9ef0243940de5fa03fc53c638cce3e209c2ae623f4da80d5374405b40c05"
+      },
+      "read me.txt": {
+        "bytes": 1295,
+        "sha256": "53040b03759e2dc4ed917e58848357b62cabefa3ef4680b7fb9153d49335cb0c"
+      },
+      "sim_general.m": {
+        "bytes": 4662,
+        "sha256": "eded669e1e297e84f4ee2a129530f45d16a54c14e77686008373e1a2fd5ee545"
+      },
+      "subfunctions/ClassifySet.m": {
+        "bytes": 454,
+        "sha256": "b282a4c0f805071c0c8a638e31f7041541bca23568c07e289f4dc4f7030cd0cb"
+      },
+      "subfunctions/DispRxn.m": {
+        "bytes": 856,
+        "sha256": "a01118f98c3de8d5c9be9d44b53575874a786525ad78570ea789065039ade657"
+      },
+      "subfunctions/DrawReacNet.m": {
+        "bytes": 1162,
+        "sha256": "c4bc955af8a93cf2e8a154abdbe7175a03a7a0e25dca6aae7087ed516e8bef63"
+      },
+      "subfunctions/GetrxnsInfoANDOthers.m": {
+        "bytes": 1042,
+        "sha256": "a9da02a3113d7c1da0c601bd34e68e40250555b183ff8241a82e92aed25892ad"
+      },
+      "subfunctions/InfSupply.m": {
+        "bytes": 488,
+        "sha256": "e2e1ad721f6eddb41c1036fc81ff44b50dae1ffd130a8037ee5e34d6c41adf69"
+      },
+      "subfunctions/Ini_rxn.m": {
+        "bytes": 143,
+        "sha256": "c7a5845615e0d868fb181ff4045f9bf229133e5d774c5093585c99e46eef7477"
+      },
+      "subfunctions/IsOrNotSelfRep.m": {
+        "bytes": 1942,
+        "sha256": "5a67dba78ed186b88ee311832d789ee3ac267accf273e3ce1d62baa84efb9eff"
+      },
+      "subfunctions/Updata_rate.m": {
+        "bytes": 548,
+        "sha256": "3411ec049cdf353ad68a459472123e6f98c56cf3a1efb796cb0380e9e6843d33"
+      }
+    },
+    "repository": "https://github.com/yuernestliu/Self-replication-simulator",
+    "status": "completed_static_read_not_execution",
+    "tree": "004971b97006634a9abe9aa6be6f2272e74c839c",
+    "upstream_matlab_executed": false,
+    "witnesses": {
+      "cleavage_guard": {
+        "archive_accepts": false,
+        "archive_effective_propensity_per_second": 0.0,
+        "correct_propensity_per_second": 109985927838.89519,
+        "deliberately_wrong_guard_check_seen_to_fail": true,
+        "physically_admissible": true,
+        "reaction": "4 -> 2 + 2",
+        "state_N2": 1,
+        "state_N4": 1
+      },
+      "energy_and_default_settings": {
+        "archive_contains_multistage_table2_scenario": false,
+        "default_scenario": "Citric",
+        "figure2_paper_energy_override_required": {
+          "1": 220.0,
+          "2": -760.0,
+          "3": -970.0,
+          "4": -1160.0
+        },
+        "formose_active_energy_override": false,
+        "formose_energies_randomly_sampled": true,
+        "notes": "The archive has Citric.m and Formose.m scenario files; no Table2 scenario. This is an inspected archive, not a search of all author code."
+      },
+      "food_not_fully_clamped": {
+        "archive_N1_after": 1002,
+        "event": "2 -> 1 + 1",
+        "food_species": 1,
+        "paper_clamped_N1_after": 1000,
+        "scope": "General code discrepancy; the corresponding reverse event is negligible for Figure2 energies."
+      },
+      "identical_reactants": {
+        "finite_number_same_macroscopic_normalization": "Ni*(Ni-1)",
+        "published_hazard_population_factor": "Ni^2",
+        "scope": "The factor1/2 is a rate-constant convention, not automatically a twofold bug. Excluding self-pairs is substantive at small Ni.",
+        "unordered_pair_normalization": "Ni*(Ni-1)/2 with correspondingly defined pair-rate coefficient"
+      },
+      "stale_global_denominator": {
+        "correct_propensity": 439501133.71393085,
+        "event": "2 + 2 -> 4",
+        "new_total": 1001007,
+        "old_total": 1001008,
+        "relative_error_one_event": -9.989930150888782e-07,
+        "scope": "One-event witness; cumulative trajectory effect not measured here.",
+        "stale_propensity": 439500694.65536815,
+        "unchanged_reaction": "1 + 3 -> 4"
+      }
+    }
+  },
+  "status": "theoretical_reanalysis_not_empirical_evidence_of_life",
+  "title": "FM-002 independent Liu-Sumpter source audit and establishment analysis"
+}
