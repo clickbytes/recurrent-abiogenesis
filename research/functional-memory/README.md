@@ -66,6 +66,21 @@ python research/functional-memory/analysis/fm007/reanalyse_chung2020.py
 python life.py work --fm
 ```
 
+## FM-006 exists as two executions of one plan
+
+`FM-006-PL.md` and `FM-006.md` are not translations of each other. Both were carried out from the same work order, on different branches, and both were kept when the branches were integrated in v5.1 (D-0024 of the main record). They overlap on one analysis, the droplet-turbidity thresholds of source C09, and differ in the rest: the Polish execution holds the vesicle population-transfer analysis, the English one the natural-microgel responses, the mineral supplements and a citation review.
+
+**The overlap, compared number by number at integration.** Nine traces from panel 6A, two thresholds each: first sampled fall of OD600 below 0.20 and below 0.12.
+
+| | Agreement |
+| --- | --- |
+| All eighteen threshold times (three G8N14G8, three G10A20, three N30, at both thresholds) | **identical** in both executions, including the three right-censored values at 0.12 and the one at 0.20 |
+
+**Two differences, recorded as findings and not reconciled here.**
+
+1. **"Final OD600" names two different readings.** The Polish execution gives 0.1759, 0.1628 and 0.2404 for the three G8N14G8 traces, read at the end of the labelled 20-minute window. The English one gives 0.1588, 0.1542 and 0.2357 "at a nominal 30 min", obtained by extending the half-minute cadence over twenty further readings that carry no time labels. Each is labelled where it stands; set side by side they look like a disagreement and are not one, but only one document says which reading it means.
+2. **The two disagree about what the workbook holds beyond 20 minutes.** The Polish execution states that panel 6A ends at 20 minutes and that recovering the instrument export to 30 minutes would settle how the summary panel codes its times. The English execution reports that the same traces have twenty further unlabelled readings in the workbook and uses them. Both cannot be a complete description of one file. Which is right is checkable against the workbook, whose hash both executions verify, and has not been checked in this pass.
+
 ## Iteration log
 
 - FM-001 (2026-11-30): opened this research track from master commit `bd855fe1d60835e2fca60d9b71c4f8a99d73204e`; distinguished precursor dynamics from origin of life; constructed and checked a bistable renewal counterexample. It narrows the inference rather than establishing a new origin. Direction: against the sufficiency of the proposed precursor criterion; neutral on whether contemporary abiogenesis occurs.

@@ -8,6 +8,19 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.1
+
+A structural pass: the four research branches are brought into `master`, and nothing in the paper is regraded by it. The author's condition for the decision that governs it was that everything must end consistent, so the decision lists what a merge leaves unreconciled as obligations rather than notes.
+
+| Change | Cut |
+| --- | --- |
+| **D-0024: the research branches enter `master` as method directories, not as evidence.** No claim, register record, conjecture or question of the main record is created, regraded or closed by a merge; the track's own rule that no precursor observation counts as an origination stays in force; the remote branches stay. The integration is not to be called finished until five things hold: validator coverage of the merged directories, one index of objects, one definition per term, the two executions of FM-006 compared, and one language | neutral |
+| `research/source-audits` merged without conflict: `analysis/archive/`, 20.2 MB in 41 files. All 33 entries of its checksum list verify | neutral |
+| The functional-memory branch merged with the one conflict the plan expected, in the table of research branches. It was merged at a later commit than the plan was written against, one that already contained the English synthesis and the marine-microgel work, so one merge brought in all three. Twenty-eight negative cases over the validator's checks; sixteen live questions on the track; all seven of its reproduction commands pass | neutral |
+| **The paper's standing is identical before and after: 81 clues at 9, 43 and 29; 21 register records; none at evidentiary level 4.** | neutral |
+| What the merges found is recorded in `TODO.md` and not repaired in this pass. The one finding of substance: the two executions of FM-006 agree on all eighteen threshold times and **disagree about what the source workbook holds beyond twenty minutes**, and give different values under one name | neutral |
+| The plan for this pass was written against one commit of the functional-memory branch and executed against another, after someone merged the English branch into it under an unrecorded rule. Recorded under the `premerge-*` tags, which mark all five starting points | neutral |
+
 #### Version 5.0
 
 The author observed that something recorded as extinct may have been eaten before it could evolve further. Consumption was already here — Darwin's remark of 1871, the *C* term in the rate model, variant V2, Section 8.3 — but only as a term acting **before** a product propagates. The same term acting afterwards is an alternative to Line 11's mechanism that this paper has never separated, and following it produced the sharpest result of the last ten versions out of three numbers the project had held since version 2.6 and used for one curve.

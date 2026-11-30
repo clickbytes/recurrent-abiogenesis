@@ -32,6 +32,15 @@ Recorded on 30 November 2026 at the `premerge-*` tags, before any branch is merg
 
 **`research/source-audits` (`premerge-source-audits`).** Adds `analysis/archive/`, 20.2 MB in 41 files including one 11 MB spreadsheet, with a `SHA256SUMS` file that has not been verified from this machine. It lacks v5.0.
 
+**Found by the merges of v5.1, recorded and not repaired.**
+
+- The 41 rows of the track's `QUESTIONS.md` are 22 distinct questions repeated across its dated update tables, and every one has a file. The validator accepts it. Not a defect.
+- **The two executions of FM-006 agree on all eighteen threshold times and disagree about the workbook.** One says the panel ends at 20 minutes; the other reports twenty further unlabelled readings and uses them; and the two give different values under the same name "final OD600". Written up in the track's README. Checkable against the workbook and not yet checked.
+- The two duplicated data files are confirmed identical by SHA-256: the Machatzke workbook under two names inside the track, and `matreux-fig4.xlsx` in the track and in `analysis/archive/thermal-gradients/`. Removal waits for a pass that first shows every script runs on one copy.
+- `analysis/archive/SHA256SUMS` verifies: 33 of 33 entries match. Four files in that directory are not listed — three scripts and a `.gitattributes`.
+- All seven reproduction commands of the track ran and passed. `analysis/fm007/reanalyse_chung2020.py` writes its JSON output with the platform's line endings, so running it on Windows marks the file as changed with no number different.
+- The merged directories are outside the validator except for the track's questions. That is the next pass (D-0024, point 5).
+
 **On `master` itself (`premerge-master`, v5.0).**
 
 - `sources/audit/pamiec-chemiczna-prog-transferu-2026-11-30.md` is still marked not integrated in `sources/audit/README.md`, and Q-032 and Q-031 both rely on it.
