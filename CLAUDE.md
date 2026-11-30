@@ -117,7 +117,8 @@ Written as skills under `.claude/skills/`, so they are followed rather than reme
 
 ## Practical
 
-- The paper is written in **English**; working conversation is in **Polish**. Commit messages in English.
+- **Językiem repozytorium jest polski** (D-0025): treść, rekordy, dokumentacja, komunikaty narzędzi i commitów. Wersja angielska istnieje tylko w tagach do `en-final`. Terminy ustala `SLOWNIK.md`, jeden angielski na jeden polski. Tłumaczenie nie jest redakcją: nie zmienia ocen, poziomów, statusów ani liczb. Ten plik jest jeszcze po angielsku i zostanie przetłumaczony w swoim przebiegu.
+- **Commit, tag i wypchnięcie łączy się warunkiem, nigdy średnikiem.** Wersja 5.1.1 została otagowana i wypchnięta na niepełnym commicie, bo krok przed nimi się nie powiódł, a następne polecenia wykonały się mimo to.
 - One substantive change per commit. The message says what was overturned, not only what was added.
 - A version bump plus a tag marks a closed pass. `git tag` lists them. Before a commit, `python build.py --check`.
 - `python life.py` answers questions about the records; reach for it before writing a script. Eleven throwaway scripts in one session is what it was built to replace. `life levels`, `life provenance` and `life unsourced` each surfaced a defect nobody had seen.

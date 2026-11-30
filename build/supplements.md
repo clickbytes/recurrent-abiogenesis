@@ -435,6 +435,30 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.1.2
+
+Decyzja o języku i naprawa księgowości poprzedniej wersji. Od tego wpisu historia jest pisana po polsku. Kierunek zmiany w ostatniej kolumnie zostaje na razie w dotychczasowym zapisie, bo odczytują go narzędzia.
+
+| Change | Cut |
+| --- | --- |
+| **D-0025: językiem repozytorium jest polski, a wersja angielska istnieje tylko w tagach.** Ostatni stan angielski wskazuje tag `en-final`. Decyzja wymienia, czego się nie tłumaczy — cytatów dosłownych, zawartości `sources/`, tytułów publikacji, identyfikatorów, nazw pól i wartości słownikowych — oraz ustala, że tłumaczenie nie jest redakcją: żadna ocena, poziom, status ani liczba nie zmienia się w przebiegu tłumaczenia | neutral |
+| **Przegląd brzmienia decyzji przed zapisaniem zmienił w niej trzy rzeczy.** Numer: plan integracji rezerwował D-0025 i D-0026 dla osi hipotezy i indeksu obiektów, ale decyzje są numerowane w kolejności podejmowania, a ta zapadła pierwsza. Zapis liczb: polski materiał w repozytorium używa przecinka dziesiętnego, więc decyzja go ustala, z kropką pozostawioną w identyfikatorach, danych i kodzie. Narzędzie porównujące z `en-final`: projekt mówił o nim tak, jakby istniało; decyzja zapisuje je jako zobowiązanie do spełnienia przed pierwszym przebiegiem tłumaczenia treści | neutral |
+| **`SLOWNIK.md`: jeden termin angielski, jeden polski.** Odpowiedniki wybrano według tego, czego już używa polski materiał w repozytorium, i przegląd poprawił sześć pozycji z pierwszego projektu: „wątek" dla rekordu i „Linia N" dla linii argumentu zamiast jednego słowa na oba; „obiekt" zamiast „bytu", żeby rejestr i przyszły indeks mówiły tym samym słowem; „dziedziczenie" zamiast „dziedziczności"; „poziom odczytu" zamiast „poziomu lektury"; „sprawdzenie" zamiast „kontroli" dla walidatora, bo „kontrola" jest zajęta przez kontrolę doświadczalną; „górna granica" zamiast „ograniczenia górnego"; oraz osobne „napływ" i „przybycie", które pierwszy projekt zlał w jedno | neutral |
+| **Wersja 5.1.1 została otagowana na niepełnym commicie, i to mój błąd.** Skrypt dopisujący dokumentację zatrzymał się po trzech z siedmiu edycji, a commit, tagi `v5.1.1` i `en-final` oraz wypchnięcie wykonały się mimo to, bo polecenia były połączone średnikiem zamiast warunkiem. Otagowany stan jest poprawny i przechodzi wszystkie sprawdzenia, ale jego linia wersji mówi 5.1, a w tej historii brakowało wiersza 5.1.1. Tagów nie przesunięto, bo wymagałoby to wymuszonego wypchnięcia. Brakujący wiersz jest poniżej, dopisany w tej wersji; dzięki temu po `en-final` nie przybył żaden tekst angielski | against |
+| Zamknięty pierwszy z pięciu warunków D-0024: scalone katalogi metod są pod walidatorem. Zostają cztery: jeden indeks obiektów, jedna definicja na termin, rozstrzygnięcie różnicy między dwoma wykonaniami FM-006 i jeden język | neutral |
+
+#### Version 5.1.1
+
+Wiersz dopisany w wersji 5.1.2; powód jest w jej wpisie powyżej. Stan opisany tutaj wskazują tagi `v5.1.1` i `en-final`.
+
+| Change | Cut |
+| --- | --- |
+| **Sprawdzenie `research`.** W torze pamięci funkcjonalnej i w plikach README archiwum sprawdza dwie rzeczy i nic więcej, bo te katalogi nie są dowodami i nie niosą ocen: czy każdy lokalny odnośnik dokądś prowadzi i czy każde odwołanie do pytania, decyzji albo wątku głównego rejestru wskazuje istniejący rekord. Własne identyfikatory toru, które używają liter Q i D z przedrostkiem, celowo nie są dopasowywane | neutral |
+| Przegląd wykonany przed napisaniem sprawdzenia **nie znalazł niczego zepsutego**: 77 plików, 349 lokalnych odnośników, 49 odwołań do głównego rejestru. Lista napraw, której spodziewał się plan, jest pusta | neutral |
+| Obie ścieżki niepowodzenia zostały zobaczone: odnośnik do nieistniejącego pliku i odwołanie do pytania, którego rejestr nie zawiera. Trzydzieści przypadków negatywnych | neutral |
+| Liczba sprawdzeń była wpisana ręcznie w trzech dokumentach i po dodaniu jednego sprawdzenia była błędna we wszystkich trzech. Żaden z nich nie podaje już tej liczby | neutral |
+| **Ostatnia wersja po angielsku.** | neutral |
+
 #### Version 5.1
 
 A structural pass: the four research branches are brought into `master`, and nothing in the paper is regraded by it. The author's condition for the decision that governs it was that everything must end consistent, so the decision lists what a merge leaves unreconciled as obligations rather than notes.

@@ -39,7 +39,9 @@ Recorded on 30 November 2026 at the `premerge-*` tags, before any branch is merg
 - The two duplicated data files are confirmed identical by SHA-256: the Machatzke workbook under two names inside the track, and `matreux-fig4.xlsx` in the track and in `analysis/archive/thermal-gradients/`. Removal waits for a pass that first shows every script runs on one copy.
 - `analysis/archive/SHA256SUMS` verifies: 33 of 33 entries match. Four files in that directory are not listed — three scripts and a `.gitattributes`.
 - All seven reproduction commands of the track ran and passed. `analysis/fm007/reanalyse_chung2020.py` writes its JSON output with the platform's line endings, so running it on Windows marks the file as changed with no number different.
-- The merged directories are outside the validator except for the track's questions. That is the next pass (D-0024, point 5).
+- ~~The merged directories are outside the validator except for the track's questions.~~ **Zamknięte w wersji 5.1.1.** Sprawdzenie `research` obejmuje 77 plików metod: 349 lokalnych odnośników i 49 odwołań do głównego rejestru, bez żadnego zepsutego w chwili dodania. To pierwszy z pięciu warunków D-0024.
+- **Tagi `v5.1.1` i `en-final` stoją na niepełnym commicie.** Stan jest poprawny, ale jego linia wersji mówi 5.1 i nie ma w nim wiersza historii; oba braki uzupełnia wersja 5.1.2. Tagów nie przesunięto. Przyczyna: commit, tag i wypchnięcie połączone średnikiem z krokiem, który się nie powiódł.
+- **Tłumaczenie jeszcze się nie zaczęło.** D-0025 ustala język, `SLOWNIK.md` terminy. Kolejność: najpierw narzędzia (mapa nagłówków sekcji, komunikaty, narzędzie porównujące z `en-final`), potem rekordy, potem manuskrypt po wyborze osi hipotezy, na końcu dokumentacja i tor pamięci funkcjonalnej. Ten plik też jest jeszcze po angielsku.
 
 **On `master` itself (`premerge-master`, v5.0).**
 
