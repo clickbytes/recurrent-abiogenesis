@@ -7,7 +7,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 | Reading level | Entries |
 | --- | --- |
 | `full-text` | 12 |
-| `abstract` | 32 |
+| `abstract` | 37 |
 | `search-extract` | 5 |
 | `secondary` | 28 |
 | `unstated` | 114 |
@@ -18,7 +18,6 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`satelliterecords`** — GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1
 - **`prjna1129866`** — ENA study PRJNA1129866: 41 runs, 27 RNA-seq, 8 whole-genome and 6 amplicon, for positive and negative derivatives of Streptococcus sanguinis with medium controls `[search-extract]`
 - **`ictvcode`** — International Committee on Taxonomy of Viruses: the International Code of Virus Classification and Nomenclature `[search-extract]`
-- **`mirrorimagepcr`** — Mirror-image polymerase chain reaction `[search extract]`
 - **`krakow1969`** —  `[secondary]`
 - **`wassenegger1994`** —  `[secondary]`
 - **`altmann1994`** —  `[secondary]`
@@ -60,6 +59,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`barrick2023`** — Fitness in the long-term evolution experiment with Escherichia coli
 - **`becraft2021`** — Evolutionary stasis of a deep subsurface microbial lineage
 - **`belilla2019`** — Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area
+- **`bergner2021`** — Diversification of mammalian deltaviruses by host shifting `[abstract]`
 - **`biebricher1986`** — Biebricher, C. K., Eigen, M. and Luce, R. (1986). Template-free RNA synthesis by Q-beta replicase. Nature 321, 89-91. `[abstract]`
 - **`biebricher1993`** — Template-directed and template-free RNA synthesis by Qbeta replicase `[abstract]`
 - **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase `[secondary]`
@@ -69,7 +69,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`blount2018`** — Contingency and determinism in evolution: replaying life's tape
 - **`borges2022`** — Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes
 - **`bos2014`** — Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis
-- **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[search extract]`
+- **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[abstract]`
 - **`caetanoanolles2023`** — A critical analysis of the current state of virus taxonomy `[abstract]`
 - **`catalan2019`** — Parsimonious scenario for the emergence of viroid-like replicons de novo
 - **`cervera2016`** — Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs `[abstract]`
@@ -123,6 +123,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons `[full text]`
 - **`jenkins2000`** —  `[abstract]`
 - **`jerome2022`** — Catalytic synthesis of polyribonucleic acid on prebiotic rock glasses
+- **`mirrorimagepcr`** — Mirror-image polymerase chain reaction `[full text]`
 - **`johnson2003`** — Fluxes of fluid and heat from the oceanic crustal reservoir
 - **`kachale2023`** — Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment
 - **`karl1989`** —  `[search-extract]`
@@ -138,7 +139,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`kretsch2025`** — Naturally ocurring large RNA nanostructures
 - **`krupovic2017`** — Multiple origins of viral capsid proteins from cellular ancestors
 - **`krupovic2019`** — Origin of viruses: primordial replicators recruiting capsids from hosts
-- **`kuo2009`** — Kuo, C.-H. and Ochman, H. (2009). Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria. Biol. Direct 4, 35. `[search extract]`
+- **`kuo2009`** — Kuo, C.-H. and Ochman, H. (2009). Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria. Biol. Direct 4, 35. `[full text]`
 - **`kvist2013`** — Barcoding in the dark? Mol `[abstract]`
 - **`lamarck1809`** — Philosophie zoologique
 - **`lamichhaney2018`** — Rapid hybrid speciation in Darwin's finches
@@ -148,7 +149,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`lee2023`** — Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs
 - **`viroiddb2022`** — {ViroidDB}: a database of viroids and viroid-like circular {RNAs} `[secondary]`
 - **`legendre2018`** — Pandoravirus celtis illustrates the microevolution processes at work in the giant Pandoraviridae genomes
-- **`leipe1999`** — Leipe, D. D., Aravind, L. and Koonin, E. V. (1999). Did DNA replication evolve twice independently? Nucleic Acids Res. 27, 3389-3401. `[search extract]`
+- **`leipe1999`** — Leipe, D. D., Aravind, L. and Koonin, E. V. (1999). Did DNA replication evolve twice independently? Nucleic Acids Res. 27, 3389-3401. `[abstract]`
 - **`lenski2023`** — Revisiting the design of the long-term evolution experiment with Escherichia coli
 - **`lezzhov2022`** — In-plant persistence and systemic transport of Nicotiana benthamiana retrozyme RNA `[abstract]`
 - **`lezzhov2025`** — Expression of the Nicotiana benthamiana retrozyme 1 (NbRZ1) genomic locus `[abstract]`
@@ -159,6 +160,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`lukasik2018`** — Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas
 - **`mackenzie2003`** — Estimating site occupancy, colonization and local extinction `[abstract]`
 - **`mackenzie2026`** — Circularly polarized luminescence as a contingency assay for 'mirror life' bio-hazards `[abstract]`
+- **`machatzke2026`** — DNA affects the phenotype of fuel-dependent coacervate droplets `[full text]`
 - **`martel2008`** — Purported nanobacteria in human blood as calcium carbonate nanoparticles
 - **`matsubara2022`** —  `[secondary]`
 - **`menez2018`** — Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere
@@ -168,7 +170,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)
 - **`miller1995`** — Boundaries of the {pSC101} minimal replicon are conditional `[search extract]`
 - **`mizuuchi2022`** — Evolutionary transition from a single RNA replicator to a multiple replicator network
-- **`moody2024`** — Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nat. Ecol. Evol. 8, 1654-1666. `[search extract]`
+- **`moody2024`** — Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nat. Ecol. Evol. 8, 1654-1666. `[abstract]`
 - **`moody1994`** — Evolution of host cell {RNA} into efficient template {RNA} by {Q}beta replicase: the origin of {RNA} in untemplated reactions `[abstract]`
 - **`moors2023`** — Survey of ten water bodies of the Dallol complex `[abstract]`
 - **`morris2012`** — The Black Queen Hypothesis: evolution of dependencies through adaptive gene loss
@@ -178,7 +180,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`nowack2008`** — Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes
 - **`nyerges2023`** — Nyerges, A. et al. (2023). A swapped genetic code prevents viral infections and gene transfer. Nature 615, 720-727. `[search extract]`
 - **`ohara2016`** — Dendrogramma is a siphonophore
-- **`ochman1999`** — Ochman, H., Elwyn, S. and Moran, N. A. (1999). Calibrating bacterial evolution. Proc. Natl. Acad. Sci. USA 96, 12638-12643. `[search extract]`
+- **`ochman1999`** — Ochman, H., Elwyn, S. and Moran, N. A. (1999). Calibrating bacterial evolution. Proc. Natl. Acad. Sci. USA 96, 12638-12643. `[full text]`
 - **`perezalvarez2003`** — A new satellite RNA variant in cucumber mosaic virus isolate P1 `[abstract]`
 - **`pinheiro2012`** — Synthetic genetic polymers capable of heredity and evolution `[abstract]`
 - **`prusiner1982`** — Novel proteinaceous infectious particles cause scrapie `[search extract]`
@@ -225,13 +227,14 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`weisman2020`** — Many, but not all, lineage-specific genes can be explained by homology detection failure
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
 - **`woese2002`** — On the evolution of cells
-- **`yamaguchi2012`** — Yamaguchi, M. et al. (2012). Prokaryote or eukaryote? A unique microorganism from the deep sea. J. Electron Microsc. 61, 423-431. `[search extract]`
+- **`wubisaro2025`** — Five things to consider before proposing that a circular RNA is a viroid `[full text]`
+- **`yamaguchi2012`** — Yamaguchi, M. et al. (2012). Prokaryote or eukaryote? A unique microorganism from the deep sea. J. Electron Microsc. 61, 423-431. `[abstract]`
 - **`yarus2009`** — RNA-amino acid binding: a stereochemical era for the genetic code
 - **`yonezawa2010`** — Was the universal common ancestry proved? Nature 468, E9
 - **`yonezawa2012`** — Some problems in proving the existence of the universal common ancestor of life on Earth
 - **`yuan2017`** — A bacterial global regulator forms a prion
 - **`zahid2015`** — Nicotiana small RNA sequences support a host genome origin of cucumber mosaic virus satellite RNA
-- **`zheludev2024`** — Zheludev, I. N. et al. (2024). Viroid-like colonists of human microbiomes. Cell 187, 6521-6536. `[search extract]`
+- **`zheludev2024`** — Zheludev, I. N. et al. (2024). Viroid-like colonists of human microbiomes. Cell 187, 6521-6536. `[full text]`
 - **`dafonseca2016`** — Unusual RNA plant virus integration in the soybean genome leads to the production of small RNAs `[abstract]`
 - **`deoliveiramartins2014`** — Testing for universal common ancestry
 - **`deoliveiramartins2016`** — Infinite-branch limits and permutation-based tests of common ancestry `[full-text]`

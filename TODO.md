@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.7.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.8**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -61,7 +61,7 @@ D-0024 reports the integration as complete only when all five of its end-state c
 | 4 | The two executions of FM-006 are compared number by number where they overlap | **closed in 5.4.4** | The workbook read cell by cell; both differences settled in the track's README. **Left open:** which times the unlabelled rows after row 42 correspond to (FM-Q20) |
 | 5 | The repository is in one language | **closed in 5.6** | D-0026, approved by the author: English, with the track's Polish originals and `sources/` as stated exceptions |
 
-**All five conditions hold as of version 5.6, so the integration begun in v5.1 is complete under D-0024.** D-0025 is retired and the validator refuses it (D-0027). The next free decision number is D-0031.
+**All five conditions hold as of version 5.6, so the integration begun in v5.1 is complete under D-0024.** D-0025 is retired and the validator refuses it (D-0027). The next free decision number is D-0032.
 
 ---
 
@@ -84,7 +84,7 @@ The hypothesis is neither refuted nor supported. The work below is ordered by wh
 
 - All three sources were reached as **search extracts**, not read. The annotations in `references.bib` quote what each extract supports and nothing more.
 - **Clue 6.6 is only half sourced.** Bowers et al. 2017 supports that assemblies are judged by expected marker genes. Nothing cited supports its second half, that sequences with no database match are set aside.
-- In 6.1 and 6.4 the source supports the observation; the sentence that turns it into an argument (every survey is a survey of two polymers; a harmless prion would never have been noticed) is this paper's inference. If the certainty grade is meant to cover the inference, C is still the honest grade, and that remains the author's call.
+- ~~In 6.1 and 6.4 the source supports the observation; the sentence that turns it into an argument (every survey is a survey of two polymers; a harmless prion would never have been noticed) is this paper's inference. If the certainty grade is meant to cover the inference, C is still the honest grade, and that remains the author's call.~~ **Settled in 5.8 by the definition already in Section 1:** certainty grades "how certain the observation is", and the reading under the hypothesis is a separate section of each clue. For 6.1 the source read in full also says a practical L-DNA sequencing technology is unavailable, which is the observation. **Clue 6.6 did not survive the reading and is regraded to C.**
 
 
 These block more than any item of work does.
@@ -133,7 +133,7 @@ These block more than any item of work does.
 
 **[decide] Should what was never done be a kind of record?** Q-030, raised in v4.6. The negative record exists in at least five formats and in no kind: experiments never performed, performed with insufficient data, data existing and unanalysed, retrieval that failed. It cannot be counted, queried or checked, and the two occasions when this project lost work were both unrecorded attempts. Three alternatives with costs are tabulated in Q-030, and the question states honestly that the remedy may not be worth its cost. Two smaller gaps measured with it: the 81 clues carry no falsifier while the 21 register records each carry a kill criterion, and the twelve open threads record nothing about what would end them.
 
-**[done in 5.6.3, D-0029] ~~Integrate `sources/audit/pamiec-chemiczna-prog-transferu-2026-11-30.md`.~~** What it leaves: **[decide]** what replaces persistence through serial transfer as the sufficient test for propagation in a closed sample; options are the three things the audit names (the trajectory between transfers, independently known kinetics, samples of different history compared under common conditions), singly or together, each costing a harder experiment. The original note follows. Arrived from the functional-memory branch against working version 4.3, swept into the v4.4 commit unread, read in full in v4.5. It is the **formal version of the Q-024 refutation and it is stronger than what v4.0 recorded**: for any pre-fixed number of transfers there exists an interval at which a bistable state looks high through all of them and then collapses, with the critical interval computed (T* about 20.038 model time units, y* about 0.59411) and verified by fourth-order Runge-Kutta at two step sizes. So a criterion based on a run of consecutive positive readings is **never** sufficient, at any length. It bears on Q-001 (a lineage seen in k samplings), Q-022 (where "a lineage persisting a defined time" was one candidate definition of one event, and is defective), Q-025 and companion Section 3.3. It also recomputes an independent result about a published vesicle experiment: the thinning of the lineage tree over ten transfers, mean 13.6162 of 96 wells with 2.5 and 97.5 percent quantiles at 10 and 17, follows from the sampling rules alone. Sources to add: Matsubara and colleagues, Ivan, Szilagyi and Szathmary, and the vesicle paper, all at search-extract or abstract level.
+**[done in 5.6.3, D-0029] ~~Integrate `sources/audit/pamiec-chemiczna-prog-transferu-2026-11-30.md`.~~** ~~What it leaves: **[decide]** what replaces persistence through serial transfer~~ **Decided in 5.8 (D-0031)**; inventing a criterion is this project's part, not the author's. The earlier wording follows: what replaces persistence through serial transfer as the sufficient test for propagation in a closed sample; options are the three things the audit names (the trajectory between transfers, independently known kinetics, samples of different history compared under common conditions), singly or together, each costing a harder experiment. The original note follows. Arrived from the functional-memory branch against working version 4.3, swept into the v4.4 commit unread, read in full in v4.5. It is the **formal version of the Q-024 refutation and it is stronger than what v4.0 recorded**: for any pre-fixed number of transfers there exists an interval at which a bistable state looks high through all of them and then collapses, with the critical interval computed (T* about 20.038 model time units, y* about 0.59411) and verified by fourth-order Runge-Kutta at two step sizes. So a criterion based on a run of consecutive positive readings is **never** sufficient, at any length. It bears on Q-001 (a lineage seen in k samplings), Q-022 (where "a lineage persisting a defined time" was one candidate definition of one event, and is defective), Q-025 and companion Section 3.3. It also recomputes an independent result about a published vesicle experiment: the thinning of the lineage tree over ten transfers, mean 13.6162 of 96 wells with 2.5 and 97.5 percent quantiles at 10 and 17, follows from the sampling rules alone. Sources to add: Matsubara and colleagues, Ivan, Szilagyi and Szathmary, and the vesicle paper, all at search-extract or abstract level.
 
 **[work] Build the negative control set, which now tests part 4 of the test.** Assemble entries into replication competence that are known to be *conferred* — a helper arriving, a host allele changing, a silencing mark lifting — and check whether the test of Section 4.3, with the fourth part added in v4.3, classifies them correctly. This is a calibration of our own instrument against known negatives, which Line 13 demands of everyone else's catalogues and has never been applied to ours. The composite literature is the control set, and Margulis, Dyson and Cairns-Smith are not in the bibliography. Companion Section 4.3.
 
@@ -242,7 +242,7 @@ Two are supported in nearly the clue's own words: 4.3 (Leipe et al. 1999) and 7.
 
 D-0030 sets the axis at four steps and places 23 of 52 objects on a step, each on a quoted statement of the atlas or the track; 4 are not applicable. **It was taken under the author's general approval and on the integration plan's recommendation, not chosen by the author from the plan's three options**; it stands until he says otherwise.
 
-- **[decide] Whether the manuscript's narrative is rewritten around the axis.** Not done. It would restate the paper's claim, and which claim the paper makes is Q-029. Options: leave the fourteen lines as the spine and cite the axis only in the brief (no cost, and the axis stays outside the argument); or rewrite the abstract and "the case in fourteen lines" by step (the paper then leads with the finding that no candidate is documented beyond formation, which is a weaker paper and a more accurate one).
+- **Whether the manuscript's narrative is rewritten around the axis: the no-cost option was taken in 5.8.** The fourteen lines stay the spine, and the axis enters as Supplement K, a table rendered from the entries. The rewrite of the abstract by step is still not done and still the author's, because it restates the claim (Q-029). The earlier wording follows. Not done. It would restate the paper's claim, and which claim the paper makes is Q-029. Options: leave the fourteen lines as the spine and cite the axis only in the brief (no cost, and the axis stays outside the argument); or rewrite the abstract and "the case in fourteen lines" by step (the paper then leads with the finding that no candidate is documented beyond formation, which is a weaker paper and a more accurate one).
 - **[work] The 25 unassessed entries.** Eighteen are known only from the register, and mapping evidentiary levels onto the axis needs its own decision. Seven are unassessed because their source says the matter is disputed or unresolved; each entry says which.
 
 ## The first review against D-0027 (one definition per term), version 5.7.1
@@ -262,3 +262,35 @@ Not reached: *origin*, *replicator* (withdrawn as a noun by D-0016), *acquisitio
 ## FM-006: the times of the unlabelled readings
 
 Still unknown after an attempt recorded in `research/functional-memory/questions/FM-Q20.md` in version 5.7.1. It needs the paper's Methods read in full or the instrument export; nothing in the repository can supply it.
+
+## What was read in version 5.8, and what still was not
+
+Read through a page-fetching tool, with the limits that tool has (verbatim text to a cut-off, quotations to 125 characters):
+
+| Clue | Source | Now read at | Result |
+| --- | --- | --- | --- |
+| 3.3 | `zheludev2024` (preprint) | full text, to mid-Methods | **confirmed**: "no detectable sequence or structural similarity to known biological agents" |
+| 10.2 | `kuo2009`, `ochman1999` | full text; full text in part | confirmed |
+| 6.1 | `mirrorimagepcr` | full text | confirmed, and strengthened: L-DNA sequencing "currently unavailable" |
+| 7.1 | `moody2024` | abstract | confirmed in the abstract |
+| 4.3 | `leipe1999` | abstract | confirmed in the abstract; body not loadable |
+| 6.6 | `bowers2017` | abstract and Table 1 | **not supported; regraded B to C** |
+| 9.1 | `yamaguchi2012` | abstract | morphology confirmed; depth, worm and specimen count **not in the abstract**, article closed |
+| 10.1 | `diener2016` | search extract | **two routes failed**; wording still unconfirmed |
+| 6.5 | `nyerges2023` | search extract | one route failed |
+
+`python life.py provenance` now shows which of the nine rest on a source read in full. Not attempted: `gago2009` and `obeliskhotspring2026`.
+
+Register: P5 now cites `bergner2021`, read in part. R4, R5 and R3 still cite nothing; R4's name returns no record in any NCBI database reached, and R5's lead was read and does not use its acronym.
+
+FM-006: the paper's Methods give the run as 30 minutes at 30 s, so the unlabelled rows of seven traces are 20.5 to 30 min. My statement in 5.4.4 that the unequal row counts ruled out a common clock was wrong and is struck through in the track's README.
+
+## The review against D-0027, second part (version 5.8)
+
+| Term | Defined in | Restated elsewhere | State |
+| --- | --- | --- | --- |
+| Certainty and discriminating power | Section 1, the grading table | every clue's Grade section repeats the wording of its own grade; generated figures read the fields | sound; the repetition is the grade's label, not a second definition |
+| Strengths S1 to S3 | Section 2 and Supplement F | D-0003, D-0014 and D-0020 use them by name | not read closely in this pass |
+| *Replicator* | withdrawn as a noun for the paper's claims by D-0016 | still used descriptively in clues, conjectures and Section 5, including the upgrade test | **open**: D-0016 withdrew it from claims and the upgrade test still says "a replicator". Not changed here, because rewording the falsifier is a reformulation |
+| *Acquisition*, *competence* | D-0016, D-0017, D-0021 | Section 27, the companion, W25 | consistent where checked: acquisition of competence is never called an origin after D-0021 |
+| *Origin* | the test of Section 4.3 | used throughout | not reviewed; too frequent for a pattern search to settle |

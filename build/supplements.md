@@ -435,6 +435,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.8
+
+| Change | Cut |
+| --- | --- |
+| **Clue 6.6 is regraded from B2 to C2: its source, read to its Table 1, does not support it.** The clue says genome pipelines reject assemblies lacking marker genes and set aside sequences with no database match. The standard cited in version 5.6.1 sets quality tiers by marker genes and rejects nothing; nothing read supports the second half at all. The nine discriminating clues are now seven A2 and two C2 | against |
+| **A statement of version 5.4.4 about the FM-006 workbook was wrong.** It said the unequal numbers of unlabelled rows showed the readings follow no common clock. The paper's Methods, read in full, give a 30-minute run at 30-second intervals, 61 readings, which is what seven of nine traces hold. The English execution's "30 min" is supported by the paper, though not by the file. Struck through in the track's README | against |
+| **Sources were read where they could be reached.** Seven of the nine discriminating clues now rest on a source read beyond a search extract, three of them on a full text and four on an abstract; clue 3.3's wording, unconfirmed in 5.6.4, is in the preprint's abstract word for word. Two attempts on Diener 2016 failed and clue 10.1 stays unconfirmed; the depth and the worm of clue 9.1 are not in the abstract and the article is closed. Every reading was through a page-fetching tool with a text cut-off, and each annotation says how far it got | neutral |
+| **D-0031 states what shows propagation in a closed sample**, replacing the test withdrawn by D-0029: turnover measured, samples of different history compared under common conditions, the transfer interval varied, the criterion written beforehand. Harder than what it replaces, and no dataset known to this project meets it | against |
+| The index of objects is rendered into the supplements as Supplement K, from the entries, with the finding it carries. The certainty of clues 6.1 and 6.4 is settled by the definition already in Section 1: certainty grades the observation. Register record P5 gains a source, read in part; R4 and R5 record a second failed attempt each | neutral |
+
 #### Version 5.7.1
 
 | Change | Cut |
@@ -1104,3 +1114,68 @@ The older field-and-bench item, capturing a precursor and its product in one ser
 Questions marked `data` alone can be pursued using public data, literature or this repository. In Q-028 the project checked the day-1 and day-5 bulk libraries for the third RNA in Jain et al., Fig. S20C. Both libraries can be identified. The published observations leave open which DNA molecule gave rise to the first separate strand and whether that strand served as a template. A higher grade for L3 requires evidence of that link. The source tables and accessions are recorded in `analysis/jain-s20c-provenance.md`.
 
 `python life.py work` prints the partition, and the table in J.1 is rendered from the same field, so a handover list cannot drift from the questions it hands over.
+
+## Supplement K. The index of objects, and how far each is documented along the axis
+
+Three collections name the objects this project tracks: the register of Supplement D, the research atlas kept under `sources/atlas/`, and the functional-memory track under `research/`. Each numbers its objects independently, and one identifier, K1, meant three different things among them. Decision D-0028 gives every object one entry, and every outside identifier a namespace: `register:`, `atlas:` or `fm:`.
+
+Decision D-0030 places an object on an axis of four steps, formation, maintenance, heredity and lineage, and only where the collection that names the object says how far it has been documented to go. An object known only from the register is left unassessed, because the register's evidentiary levels are deliberately not mapped onto the axis.
+
+**A step is not a claim about origin.** The table is rendered from the entries under `entities/`, each of which quotes the statement its step rests on.
+
+| ID | Object | Named in | Role | Step |
+| --- | --- | --- | --- | --- |
+| ENT-025 | Eggplant latent viroid (ELVd) | atlas:06 | control | lineage |
+| ENT-027 | Saccharibacteria TM7x | atlas:09 | control | lineage |
+| ENT-028 | Nanoarchaeum equitans | atlas:10 | control | lineage |
+| ENT-029 | Prometheoarchaeum syntrophicum MK-D1 | atlas:11 | control | lineage |
+| ENT-030 | Deep-biosphere community at IODP Site C0020 | atlas:12 | control | lineage |
+| ENT-031 | Dormant Micrococcus luteus | atlas:13 | control | lineage |
+| ENT-032 | Bacillus subtilis L-forms | atlas:14 | control | lineage |
+| ENT-033 | Prototaxites taiti | atlas:15 | candidate | lineage |
+| ENT-036 | Fractofusus and rangeomorphs | atlas:18 | candidate | lineage |
+| ENT-037 | Lokiarchaeum | atlas:19 | context | lineage |
+| ENT-040 | Dickinsonia | atlas:K3 | control | lineage |
+| ENT-046 | Known microorganisms and their extracellular material | fm:C03 | control | lineage |
+| ENT-026 | Yeast [GAR+] prion-like state | atlas:07 | candidate | heredity |
+| ENT-050 | Droplets protected during starvation (Tena-Solsona et al. 2018) | fm:C07 | control | maintenance |
+| ENT-052 | Droplets carrying supplied noncopying DNA (Machatzke et al. 2026) | fm:C09 | control | maintenance |
+| ENT-022 | Aster-like nanoparticles (ALNs) | atlas:01 | candidate | formation |
+| ENT-023 | Marine microgels and transparent exopolymer particles | atlas:02, fm:K02 | candidate | formation |
+| ENT-024 | Prochlorococcus extracellular vesicles | atlas:03 | control | formation |
+| ENT-038 | Nanobacteria (mineralo-fetuin particles) | atlas:K1, fm:C01 | control | formation |
+| ENT-041 | Mineral-organic particles in incubated natural water | fm:K01 | control | formation |
+| ENT-042 | Carbon-sulphur organic structures | fm:K03 | candidate | formation |
+| ENT-043 | Chemical gardens | fm:K04, fm:C02 | candidate | formation |
+| ENT-044 | Bacterial extracellular vesicles and other particles | fm:K05 | candidate | formation |
+| ENT-001 | Parakaryon myojinensis | register:C1 | candidate | unassessed |
+| ENT-002 | Borgs | register:G1, atlas:08 | candidate | unassessed |
+| ENT-003 | RNA selected from supplied random copolymer libraries | register:K1 | control | unassessed |
+| ENT-004 | RQ135 RNA | register:L1 | candidate | unassessed |
+| ENT-005 | Template derived from a transfer RNA of E. coli | register:L2 | candidate | unassessed |
+| ENT-006 | Replicons generated from DNA seeds by a transcription polymerase | register:L3 | candidate | unassessed |
+| ENT-007 | EcorpG | register:L4 | candidate | unassessed |
+| ENT-008 | Hammerhead ribozyme | register:M1 | candidate | unassessed |
+| ENT-009 | HDV-like and CPEB3 ribozymes | register:M2 | candidate | unassessed |
+| ENT-010 | Twister, pistol and hatchet ribozymes | register:M3 | candidate | unassessed |
+| ENT-011 | Obelisks | register:P1, atlas:04 | candidate | unassessed |
+| ENT-012 | Ambiviruses | register:P2 | candidate | unassessed |
+| ENT-013 | Zeta viruses | register:P3 | candidate | unassessed |
+| ENT-014 | Betaviroid-like RNAs | register:P4 | candidate | unassessed |
+| ENT-015 | Deltaviruses | register:P5 | candidate | unassessed |
+| ENT-016 | Viroids | register:R1 | candidate | unassessed |
+| ENT-017 | Retrozymes | register:R2, atlas:05 | candidate | unassessed |
+| ENT-018 | Unassigned circular RNA set | register:R3 | candidate | unassessed |
+| ENT-019 | DmlaVdlRNA1 | register:R4 | candidate | unassessed |
+| ENT-020 | CCAV | register:R5 | candidate | unassessed |
+| ENT-021 | Yeast prion [PSI+] | register:X1 | candidate | unassessed |
+| ENT-034 | Francevillian structures | atlas:16 | candidate | unassessed |
+| ENT-035 | Nuvvuagittuq hematite filaments | atlas:17 | candidate | unassessed |
+| ENT-039 | Apex chert microstructures | atlas:K2 | control | unassessed |
+| ENT-051 | Active coacervates that fragment on dissolution | fm:C08 | control | unassessed |
+| ENT-045 | Active microfractures under heat flow | fm:K06 | candidate | not-applicable |
+| ENT-047 | FM-001 bistability model | fm:C04 | model | not-applicable |
+| ENT-048 | FM-002 finite-growth model | fm:C05 | model | not-applicable |
+| ENT-049 | Formation, maintenance and dissolution thresholds (Chen et al. 2026) | fm:C06 | model | not-applicable |
+
+Read with that warning, the table says something the main text should not be read without. Everything at lineage is a known organism, a known replicator or a fossil of one. The only candidates placed beyond formation are two fossils of extinct organisms and one heritable state of an existing cell. Nothing in any of the three collections is documented crossing from one step to the next, which is the event the hypothesis is about.

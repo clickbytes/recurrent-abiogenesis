@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.7.1. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.8. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -165,7 +165,7 @@ Two things must be graded separately: how certain the observation is, and how mu
 |  | 1 | Both views predict it, but they predict different further consequences, named in the clue. |
 |  | 0 | Both views predict it equally. The clue establishes that something is possible, nothing more. |
 
-A clue is cited as, for example, A1: certain, partly discriminating. The grades are the authors' and a second independent grading is recommended before submission. The register holds 81 clues. Discriminating power is 2 for 9 of them, 1 for 43, and 0 for 29 after the regrading of clue 5.1 in version 2.2. Of the nine that discriminate fully, the certainty grades are seven A2, one B2 and one C2, which an earlier illustration brief misrepresented by placing all nine in the top right corner of the chart. That distribution is the honest summary of this paper: most of what we have shows that the hypothesis is not ruled out, not that it is right.
+A clue is cited as, for example, A1: certain, partly discriminating. The grades are the authors' and a second independent grading is recommended before submission. The register holds 81 clues. Discriminating power is 2 for 9 of them, 1 for 43, and 0 for 29 after the regrading of clue 5.1 in version 2.2. Of the nine that discriminate fully, the certainty grades are ~~seven A2, one B2 and one C2~~ seven A2 and two C2 (clue 6.6 regraded from B to C in version 5.8, when its source was read and did not support it), which an earlier illustration brief misrepresented by placing all nine in the top right corner of the chart. That distribution is the honest summary of this paper: most of what we have shows that the hypothesis is not ruled out, not that it is right.
 
 ### 1.6 Three conditions, and which pairs are met
 
@@ -502,7 +502,7 @@ One further result belongs here. Fragments of a replicable RNA, themselves unabl
 | 2.5 | One RNA replicator diversified into a network of five lineages within 1,200 hours. | Once copying starts, ecology follows quickly. | Started from a supplied replicase and translation system. | A0 | S1 | Mizuuchi et al. 2022 |
 | 2.6 | Self-replicating programs arise from random code with no fitness function. | The appearance of replicators is a general property of interacting systems. | A digital analogy with no chemistry in it. | C0 | none | Aguera y Arcas et al. 2024 |
 
-**Upgrade test.** ~~Observe a replicator appear without a replicating precursor in a closed natural sample, such as filtered lysate or pore water, and persist through serial transfer.~~ **Narrowed in version 5.6.3 (D-0029).** Persistence through serial transfer is necessary and not sufficient: in a bistable chemical model with no heredity in it, a state reads high through any number of transfers fixed in advance and then collapses. The appearance of a replicator without a replicating precursor in a closed natural sample is still the observation sought; what would show that it propagates is no longer stated here and awaits its own decision. This is the S2 falsifier of Section 2.3 and step 10 of the programme.
+**Upgrade test.** ~~Observe a replicator appear without a replicating precursor in a closed natural sample, such as filtered lysate or pore water, and persist through serial transfer.~~ **Narrowed in version 5.6.3 (D-0029).** Persistence through serial transfer is necessary and not sufficient: in a bistable chemical model with no heredity in it, a state reads high through any number of transfers fixed in advance and then collapses. The appearance of a replicator without a replicating precursor in a closed natural sample is still the observation sought; what would show that it propagates ~~is no longer stated here and awaits its own decision~~ is stated since version 5.8 in D-0031: turnover of the material measured, samples of different history compared under common conditions, and the transfer interval varied, with the criterion written down beforehand. This is the S2 falsifier of Section 2.3 and step 10 of the programme.
 
 ### 5.3 What the two lines establish, and what they do not
 
@@ -624,7 +624,7 @@ A second lineage built on DNA would show up in shotgun sequencing as abundant se
 | 6.3 | A structure-aware search found 161,979 putative RNA virus species, most of them already present in public databases. | The data we hold contain life-like entities that nobody recognised. | All of them share one polymerase gene and belong to known viruses, which is the opposite of an unplaceable find. | A1 | S2 | Hou et al. 2024 |
 | 6.4 | The one known heredity without nucleic acid, the prion, was discovered through disease. | A harmless equivalent would never have been noticed. | Our inference; no harmless equivalent outside cells is known. | B1 | S2 | Section 6; Prusiner 1982 |
 | 6.5 | A bacterium engineered with a swapped genetic code resists all tested viruses and exchanges no genes. | A natural system with another code would be isolated from the biosphere, neither eaten nor infected, and invisible through gene exchange. | An engineered case with no natural counterpart. | A2 | S2 | Nyerges et al. 2023 |
-| 6.6 | Genome pipelines reject assemblies that lack expected marker genes and set aside sequences with no database match. | The filter removes exactly what a new origin would look like. | Most rejected material is artefact, and treating it otherwise would flood every study with noise. | B2 | S2 | Method property; Bowers et al. 2017 |
+| 6.6 | Genome pipelines reject assemblies that lack expected marker genes and set aside sequences with no database match. | The filter removes exactly what a new origin would look like. | Most rejected material is artefact, and treating it otherwise would flood every study with noise. | C2 | S2 | Method property; Bowers et al. 2017 |
 
 **Upgrade test.** Add a defined artificial entity, for example vesicles containing mirror-image nucleic acid, to a real sample and record at which stage of a standard pipeline it disappears. Count labelled particles and compare with particles that yield assignable reads; the labelling and sorting methods for this are established and the comparison has not been reported in this form (Supplement G.2). This is step 8 of the programme and the only step that could convert this whole line from argument into measurement.
 

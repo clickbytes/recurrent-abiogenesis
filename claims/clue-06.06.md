@@ -2,7 +2,7 @@
 id: "6.6"
 kind: clue
 thread: T-06
-certainty: B
+certainty: C
 discriminates: 2
 strength: S2
 status: recorded
@@ -27,4 +27,4 @@ Most rejected material is artefact, and treating it otherwise would flood every 
 
 ## Grade
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+Certainty ~~**B**: published and not contradicted, resting on one study or specimen~~ **C**: disputed, or an inference of ours from published data. **Regraded in version 5.8.** The source cited in version 5.6.1 was read to its Table 1: it sets quality tiers by marker genes and does not say that assemblies lacking them are rejected, and nothing read says that sequences with no database match are set aside. The observation as worded is this paper's inference about how pipelines behave. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

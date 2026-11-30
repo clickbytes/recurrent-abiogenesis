@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.8
+
+| Change | Cut |
+| --- | --- |
+| **Clue 6.6 is regraded from B2 to C2: its source, read to its Table 1, does not support it.** The clue says genome pipelines reject assemblies lacking marker genes and set aside sequences with no database match. The standard cited in version 5.6.1 sets quality tiers by marker genes and rejects nothing; nothing read supports the second half at all. The nine discriminating clues are now seven A2 and two C2 | against |
+| **A statement of version 5.4.4 about the FM-006 workbook was wrong.** It said the unequal numbers of unlabelled rows showed the readings follow no common clock. The paper's Methods, read in full, give a 30-minute run at 30-second intervals, 61 readings, which is what seven of nine traces hold. The English execution's "30 min" is supported by the paper, though not by the file. Struck through in the track's README | against |
+| **Sources were read where they could be reached.** Seven of the nine discriminating clues now rest on a source read beyond a search extract, three of them on a full text and four on an abstract; clue 3.3's wording, unconfirmed in 5.6.4, is in the preprint's abstract word for word. Two attempts on Diener 2016 failed and clue 10.1 stays unconfirmed; the depth and the worm of clue 9.1 are not in the abstract and the article is closed. Every reading was through a page-fetching tool with a text cut-off, and each annotation says how far it got | neutral |
+| **D-0031 states what shows propagation in a closed sample**, replacing the test withdrawn by D-0029: turnover measured, samples of different history compared under common conditions, the transfer interval varied, the criterion written beforehand. Harder than what it replaces, and no dataset known to this project meets it | against |
+| The index of objects is rendered into the supplements as Supplement K, from the entries, with the finding it carries. The certainty of clues 6.1 and 6.4 is settled by the definition already in Section 1: certainty grades the observation. Register record P5 gains a source, read in part; R4 and R5 record a second failed attempt each | neutral |
+
 #### Version 5.7.1
 
 | Change | Cut |

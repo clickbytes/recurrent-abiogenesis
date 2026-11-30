@@ -135,6 +135,20 @@ def render_novelty():
     return "\n".join(out)
 
 
+def render_entities():
+    """The index of objects, by step of the axis (D-0028, D-0030). Rendered, so
+    the supplement cannot drift from the entries."""
+    rows = [fm for _, fm, _ in atoms.load("entities") if fm]
+    out = ["| ID | Object | Named in | Role | Step |", "| --- | --- | --- | --- | --- |"]
+    order = {s: n for n, s in enumerate(
+        ("lineage", "heredity", "maintenance", "formation", "unassessed", "not-applicable"))}
+    for fm in sorted(rows, key=lambda f: (order.get(f["stage"], 9), f["id"])):
+        out.append("| %s | %s | %s | %s | %s |" % (
+            fm["id"], fm["name"].strip('"'), ", ".join(atoms.aslist(fm, "aliases")),
+            fm["role"], fm["stage"]))
+    return "\n".join(out)
+
+
 def render_physical():
     """The questions that cannot be answered out of data alone.
 
@@ -208,7 +222,8 @@ def read_order(folder):
 
 def assemble(folder):
     parts, counts = [], {"claims": 0, "questions": 0, "conjectures": 0,
-                         "register": 0, "novelty": 0, "physical": 0}
+                         "register": 0, "novelty": 0, "physical": 0,
+                         "entities": 0}
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
@@ -225,7 +240,8 @@ def assemble(folder):
                               ("conjectures", "conjectures", render_conjectures),
                               ("register", "register", render_register),
                               ("novelty", "novelty", render_novelty),
-                              ("physical", "physical", render_physical)):
+                              ("physical", "physical", render_physical),
+                              ("entities", "entities", render_entities)):
             pattern = marker_re(name)
             hits = len(pattern.findall(text))
             if hits:
