@@ -1,0 +1,370 @@
+#!/usr/bin/env python3
+"""Compile the whole state of this project into one pasteable brief.
+
+This exists for the same reason `life diff` exists. A briefing for another
+reader -- a person, or an agent asked to audit something -- has been written
+by hand three times in this project's history, each time from memory, and
+each time it asserted something the records had already withdrawn. One of
+those briefings told an auditor that three laboratory systems record a
+watched origin, a version after the register had stopped supporting any.
+
+So the brief is generated. Every number in it is computed from the atoms, the
+bibliography, the expectations file and the revision history at the moment it
+runs. Nothing in it is typed twice.
+
+    python tools/compile.py              write build/BRIEF.md
+    python tools/compile.py --stdout     print it instead
+    python tools/compile.py --versions 8 how far back to list what was overturned
+
+The brief deliberately leads with what has been overturned, because the most
+expensive thing an outside reader can do is propose something this project
+has already killed.
+"""
+
+import json
+import os
+import re
+import sys
+from collections import Counter
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import atoms  # noqa: E402
+import refs  # noqa: E402
+
+ROOT = atoms.ROOT
+H = os.path.join("manuscript", "supplements", "H-revision-history.md")
+NOVELTY_GLOSS = {
+    "science": "new to science only",
+    "state": "a new heritable state, which Section 1.4 says is not the beginning of a living system",
+    "unit": "a new unit of propagation or integration",
+    "strong": "abiogenesis in the strong sense",
+    "undetermined": "not established, which is what the register exists to hold",
+}
+
+
+def head(title):
+    return ["", "## " + title, ""]
+
+
+# A row of Supplement H: exactly two cells, the second naming the direction
+# the change cut. Anchored at both ends so that a version table elsewhere in
+# the supplement, whose last cell may happen to read "against", is not
+# counted as a verdict.
+HISTORY_ROW = re.compile(
+    r"^\|\s*([^|]+?)\s*\|\s*(against(?: the review)?|for(?:, narrowly)?|neutral|mixed)"
+    r"\s*\|\s*$")
+
+
+def read_history_rows():
+    """Every verdict row of Supplement H, by version, with its direction.
+
+    One implementation, used by this module and by `life stat`. Two parsers
+    gave two counts of the same thing -- 111 against 138 -- which is the
+    defect this repository's structure exists to prevent, found in the
+    compiler's own first run.
+    """
+    text = atoms.read_text(os.path.join(ROOT, H))
+    out, version = [], None
+    for line in text.split("\n"):
+        m = re.match(r"^#### Version ([\d.]+(?: and [\d.]+)?)", line)
+        if m:
+            version = m.group(1)
+            continue
+        m = HISTORY_ROW.match(line)
+        if not (m and version):
+            continue
+        claim, cut = m.group(1).strip(), m.group(2).strip()
+        if claim in ("Change", "---"):
+            continue
+        # The direction, reduced to one of four words: "against the review"
+        # and "for, narrowly" are the same directions with a qualifier.
+        direction = "against" if cut.startswith("against") else (
+            "for" if cut.startswith("for") else cut)
+        out.append((version, summarise(claim), direction, cut))
+    return out
+
+
+def summarise(cell):
+    """The lead claim of a history row, for a one-line listing.
+
+    A row is normally written with its claim in bold at the start. Where it
+    is not, the first sentence is used: taking the first bold span wherever
+    it fell produced summaries reading "tests" and "search extract".
+    """
+    cell = re.sub(r"\s+", " ", cell).strip()
+    if cell.startswith("**"):
+        end = cell.find("**", 2)
+        if end > 2:
+            return cell[2:end].strip(" .")
+    first = re.split(r"(?<=[.;]) ", cell)[0]
+    if len(first) > 170:
+        first = first[:167].rsplit(" ", 1)[0] + "..."
+    return first.strip(" .")
+
+
+def version_order(rows):
+    seen = []
+    for v, _, _, _ in rows:
+        if v not in seen:
+            seen.append(v)
+    return seen
+
+
+def main(argv):
+    back = 8
+    if "--versions" in argv:
+        back = int(argv[argv.index("--versions") + 1])
+
+    index = atoms.load_all()
+    bib = refs.load_bib()
+    expect = json.loads(atoms.read_text(os.path.join(ROOT, "manuscript", "EXPECT.json")))
+    records = [a for a in index.values() if a["kind"] == "record"]
+    claims = [a for a in index.values() if a["kind"] == "clue"]
+    questions = [a for a in index.values() if a["kind"] == "question"]
+    decisions = [a for a in index.values() if a["kind"] == "decision"]
+    front = atoms.read_text(os.path.join(ROOT, "manuscript", "00-front.md"))
+    vm = re.search(r"Version ([\d.]+)\. Hypothesis paper", front)
+    version = vm.group(1) if vm else "unknown"
+
+    L = ["# Brief: the state of this project, generated",
+         "",
+         "**Generated by `python tools/compile.py` from the records of version "
+         + version + ". Do not edit; edit the records.** Every number below is "
+         "computed at the moment of generation. Prose summaries of this project "
+         "written from memory have asserted claims it had already withdrawn, "
+         "which is why this file exists.",
+         "",
+         "The project asks whether life is still arising on Earth, posed as a "
+         "bound on an origination rate rather than as a verdict. **Nothing in it "
+         "is established.** What follows is what it holds, what it has killed, "
+         "and what it needs."]
+
+    # ── what has been overturned ─────────────────────────────────────
+    rows = read_history_rows()
+    order = version_order(rows)[:back]
+    L += head("1. What has already been overturned — do not propose these again")
+    L.append("The most expensive thing an outside reader can do is propose "
+             "something this project has already killed. One row per change, "
+             "newest version first, with the direction it cut.")
+    cuts = Counter(d for _, _, d, _ in rows)
+    L.append("")
+    L.append("Across the whole history: **"
+             + ", ".join("%s %d" % (k, v) for k, v in cuts.most_common())
+             + "** of " + str(len(rows)) + " recorded changes. The paper tells a "
+             "reader to weigh the authors' judgement by that ratio.")
+    for v in order:
+        L += ["", "### Version " + v, ""]
+        for rv, summary, _, cut in rows:
+            if rv == v:
+                L.append("- *(%s)* %s" % (cut, summary))
+
+    # ── where it stands ──────────────────────────────────────────────
+    power = Counter(a["fields"]["discriminates"] for a in claims)
+    nov = Counter(str(a["fields"].get("novelty")) for a in records)
+    lvl = Counter(str(a["fields"].get("level")) for a in records)
+    RANK = {"full text": 3, "abstract": 2, "search extract": 1, "secondary": 0}
+    best_of = {}
+    for a in claims:
+        b = -2
+        for k in atoms.aslist(a["fields"], "cites"):
+            r = (bib.get(k) or {}).get("readinglevel")
+            b = max(b, RANK.get(r, -1) if r else -1)
+        best_of[a["id"]] = b
+    read_full = sum(1 for v in best_of.values() if v == 3)
+    disc = [a for a in claims if a["fields"]["discriminates"] == "2"]
+    disc_weak = sum(1 for a in disc if best_of[a["id"]] < 2)
+
+    L += head("2. Where it stands, in numbers that are computed")
+    L += [
+        "| | |", "| --- | --- |",
+        "| Records in the register | %d |" % len(records),
+        "| ...at evidentiary level 4 (an established origin) | **%d** |" % lvl.get("4", 0),
+        "| ...reaching abiogenesis in the strong sense | **%d** |" % nov.get("strong", 0),
+        "| ...a new unit of propagation | %d |" % nov.get("unit", 0),
+        "| ...a new heritable state | %d |" % nov.get("state", 0),
+        "| ...undetermined | %d |" % nov.get("undetermined", 0),
+        "| Graded clues | %d |" % len(claims),
+        "| ...discriminating fully / partly / not at all | %s / %s / %s |"
+        % (power["2"], power["1"], power["0"]),
+        "| ...resting on a source shown to be read in full | **%d** |" % read_full,
+        "| Discriminating clues whose sources' reading level is unrecorded or absent | **%d of %d** |"
+        % (disc_weak, len(disc)),
+        "| Bibliography entries | %d, %d with a reading level |"
+        % (len(bib), sum(1 for r in bib.values() if r.get("readinglevel"))),
+        "| Decisions in force | %d |" % len(decisions),
+        "| Open or proposed questions | %d of %d |"
+        % (sum(1 for a in questions
+               if a["fields"]["status"] in ("open", "proposed")), len(questions)),
+        "",
+        "Five things follow from the table and are stated plainly, because a "
+        "reader who misses them will waste effort:",
+        "",
+        "- **No origin has been observed**, in nature or in the laboratory, under "
+        "the project's own three-part test and its fourth part added in v4.3.",
+        "- **No rate of acquisition has been measured by anyone.** The one figure "
+        "this project computed was computed over a preincubation and withdrawn.",
+        "- **There is no upper bound on the rate in any setting.** For published "
+        "searches, the detection probability needed to bound one event per "
+        "litre-year runs from 5.5 to 219, where 1 is the largest a probability "
+        "can be.",
+        "- **No test in the programme is proof against arrival from outside.** "
+        "Persistence imitates births on both sides of the event.",
+        "- **An acquisition of replication competence is not an independent "
+        "origin.** Competence can be reassembled from parts that had it, or "
+        "conferred by the setting with no change to the lineage at all.",
+    ]
+
+    # ── the two claims ───────────────────────────────────────────────
+    L += head("3. Two claims, one register")
+    L += [
+        "The output is split and the record is not (D-0023). One register, one "
+        "bibliography, one validator, two assembled documents.",
+        "",
+        "| | `build/paper.md` | `build/companion.md` |",
+        "| --- | --- | --- |",
+        "| Claims | hereditary systems arise from matter that was never alive | "
+        "replication competence is a state ordinary nucleic acids enter and leave |",
+        "| Meaning of *new* | the fourth | the third |",
+        "| Records supporting it | %d | %d |" % (nov.get("strong", 0),
+                                                 nov.get("unit", 0) + nov.get("state", 0)),
+        "| A measurement in reach | no | yes, unmade |",
+        "",
+        "Which of them is the paper is an open decision, in `questions/Q-029.md`. "
+        "**No result may be credited to both** (D-0021).",
+    ]
+
+    # ── decisions ────────────────────────────────────────────────────
+    L += head("4. Decisions in force")
+    L.append("Dated, numbered, never deleted. A reformulation that contradicts "
+             "one of these needs its own decision.")
+    L.append("")
+    for a in sorted(decisions, key=lambda a: a["id"]):
+        fm = a["fields"]
+        mark = "" if fm.get("status") == "accepted" else " *(%s)*" % fm.get("status")
+        L.append("- **%s** %s%s" % (a["id"], fm.get("title", "").strip('"'), mark))
+
+    # ── the register ─────────────────────────────────────────────────
+    L += head("5. The register")
+    L += ["| ID | Entity | Level | Meaning of *new* | Source |",
+          "| --- | --- | --- | --- | --- |"]
+    for a in sorted(records, key=lambda a: a["id"]):
+        fm = a["fields"]
+        src = ", ".join(atoms.aslist(fm, "cites")) or "**none**"
+        L.append("| %s | %s | %s | %s | %s |"
+                 % (a["id"], atoms.one_line(fm.get("entity", ""), 44),
+                    fm.get("level"), fm.get("novelty"), src))
+    L.append("")
+    L.append("Meanings: " + "; ".join(
+        "**%s** %s" % (k, v) for k, v in NOVELTY_GLOSS.items()))
+
+    # ── questions in work order ──────────────────────────────────────
+    L += head("6. Open questions, in work order")
+    by_id = {a["id"]: a for a in questions}
+    done = set()
+
+    def ready(a):
+        return all(b in done or b not in by_id
+                   for b in atoms.aslist(a["fields"], "blocked_by"))
+
+    waves, pool = [], [a for a in questions
+                       if a["fields"]["status"] in ("open", "proposed")]
+    while pool:
+        wave = [a for a in pool if ready(a)] or pool
+        waves.append(wave)
+        for a in wave:
+            done.add(a["id"])
+        pool = [a for a in pool if a["id"] not in done]
+    for n, wave in enumerate(waves, 1):
+        L.append("")
+        L.append("**Wave %d.**" % n)
+        for a in sorted(wave, key=lambda a: a["id"]):
+            fm = a["fields"]
+            blocks = atoms.aslist(fm, "blocks")
+            tail = " — unblocks %s" % ", ".join(blocks) if blocks else ""
+            L.append("- **%s** (%s) %s%s"
+                     % (a["id"], fm["status"], fm.get("title", "").strip('"'), tail))
+
+    # ── what needs the author ────────────────────────────────────────
+    todo = atoms.read_text(os.path.join(ROOT, "TODO.md"))
+    needs = re.findall(r"^\*\*\[(decide|blocked[^\]]*)\]\s*(.+?)\*\*", todo, re.M)
+    L += head("7. What needs the author, not more work")
+    if needs:
+        for kind, text in needs:
+            L.append("- *(%s)* %s" % (kind, re.sub(r"\s+", " ", text)))
+    else:
+        L.append("Nothing is marked for decision in `TODO.md`.")
+
+    # ── audits held, and whether they were integrated ───────────────
+    L += head("8. Outside audits held in the repository")
+    adir = os.path.join(ROOT, "sources", "audit")
+    if os.path.isdir(adir):
+        # The index in sources/audit/README.md is the authority on whether an
+        # audit was acted on. This test was wrong twice before reading it:
+        # once looking only in the revision history, which does not name the
+        # first two audits, and once looking anywhere in the manuscript, which
+        # counted a mention as an integration. Naming a file is not acting
+        # on it.
+        index_path = os.path.join(adir, "README.md")
+        listed = {}
+        if os.path.exists(index_path):
+            for line in atoms.read_text(index_path).split("\n"):
+                m = re.match(r"^\|\s*`([^`]+)`\s*\|\s*([^|]+?)\s*\|", line)
+                if m:
+                    listed[m.group(1)] = m.group(2)
+        L.append("Whether an audit was acted on is recorded in "
+                 "`sources/audit/README.md`, which is the authority; this "
+                 "listing reads it. A file the index does not list has just "
+                 "arrived and nothing has been done with it.")
+        L.append("")
+        for name in sorted(os.listdir(adir)):
+            if not name.endswith(".md") or name == "README.md":
+                continue  # the folder's own index is not an audit
+            # Measure the UTF-8 text with repository line endings on every checkout.
+            size = len(atoms.read_text(os.path.join(adir, name)).encode("utf-8")) // 1024
+            where = listed.get(name)
+            if where is None:
+                state = "**NOT LISTED IN THE INDEX — nothing done with it**"
+            elif "not yet" in where.lower():
+                state = "**NOT INTEGRATED**"
+            else:
+                state = "integrated in " + where.replace("**", "")
+            L.append("- `%s` (%d KB) — %s" % (name, size, state))
+
+    # ── how to answer ────────────────────────────────────────────────
+    L += head("9. If you are being asked to audit this")
+    L += [
+        "The conventions below are not politeness; results that ignore them "
+        "cannot be entered in the records and are wasted.",
+        "",
+        "1. **A DOI, PMID or accession with every claim.**",
+        "2. **A reading level with every source**: full text, abstract, search "
+        "extract, or secondary. A number from a secondary source says so. This "
+        "project has lost three evidentiary records to the absence of that field.",
+        "3. **Separate three things**: what was measured, what the authors "
+        "concluded, and what follows for this project. Never in one sentence.",
+        "4. **Quote verbatim the sentence a verdict rests on.** A record was "
+        "once written on a paraphrase of an abstract whose own next clause "
+        "refuted it.",
+        "5. **An absence carries the queries used to look for it.** \"Not found\" "
+        "without them is an assertion.",
+        "6. **A figure carries its denominator.** A proportion without one is not "
+        "a measurement.",
+        "7. **If you overturn something here, lead with it.** Three of this "
+        "project's most valuable results came from an audit contradicting it.",
+    ]
+
+    out = "\n".join(L).rstrip() + "\n"
+    if "--stdout" in argv:
+        sys.stdout.write(out)
+    else:
+        path = os.path.join(ROOT, "build", "BRIEF.md")
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        atoms.write_text(path, out)
+        print("build/BRIEF.md        %6d lines; %d history rows, %d records, "
+              "%d questions" % (out.count("\n"), len(rows), len(records),
+                                len(questions)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

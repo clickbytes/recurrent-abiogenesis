@@ -1,6 +1,6 @@
 # Functional memory before template replication
 
-**Branch research programme, current iteration FM-006 — 2026-11-30. Unpublished. Theoretical work and reanalysis of published data, without peer review.**
+**Branch research programme, current iteration FM-006 — 2026-11-30. Research notes and reproducible analyses. No peer review of the branch results.**
 
 This programme develops the original question of [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis/tree/master): is life still arising, and did it ever stop? It moves the search upstream, to processes that may precede hereditary propagation. It does not redefine ordinary chemistry as life or replace H0a, H0b, S1–S3, or the main manuscript's origination-rate question.
 
@@ -14,7 +14,9 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
-| [FM-006 results](FM-006.md) | Droplet turbidity and censoring, natural microgel responses, verified mineral supplements and the missing evidence for renewal. |
+| [FM-006 droplet, microgel and mineral results (English)](FM-006.md) | Preparation-level thresholds, natural microgel responses and the verified mineral supplements. |
+| [FM-006 population transfer and droplet results (Polish)](FM-006-PL.md) | A complementary analysis of pre-feed vesicle turbidity and observed founder counts, with overlapping C09 workbook measurements. |
+| [Master v4.5–4.8 cross-audit](reports/master-cross-audit-2026-11-30.md) | Last Chance Lake as a field setting, the model transfer threshold and the neutral distribution of surviving founders. |
 | [Connections to living cells](reports/links-to-living-systems.md) | Living producers, habitats and functional counterparts for K01–K06 and C09, including the algal pyrenoid and the evidence needed to establish a lineage. |
 | [FM-006 calculations](analysis/fm006/README.md) · [Sources](SOURCES-FM006.md) | Reproduce the per-trace, per-station and DHA calculations and inspect the scope of each source. |
 | [English](FM-006-PLAN-EN.md) · [Original](FM-006-PLAN.md) | Original work order for FM-006. |
@@ -52,6 +54,9 @@ python research/functional-memory/analysis/model.py
 python research/functional-memory/analysis/fm002/run_all.py
 node research/functional-memory/analysis/fm004/model.js
 node research/functional-memory/analysis/fm005/model.js
+python research/functional-memory/analysis/fm006/audit.py --check
+python research/functional-memory/analysis/fm006/vesicles.py --check
+python life.py work --fm
 ```
 
 ## Iteration log
@@ -71,7 +76,9 @@ node research/functional-memory/analysis/fm005/model.js
 
 - FM-006 plan (2026-11-30): systematic comparison of real systems against the variant catalogue; priorities K02, mineral chemistry and noncopying functional carriers. Planned only, no new results.
 
-- FM-006 results (2026-11-30). Direct reanalysis of published droplets and natural microgel measurements, source verification of mineral-transfer concentrations, and recovery of the K01 supplement. The observed signals distinguish environmental response and persistence. Renewal of the mediators of two causally linked functions remains unmeasured. [Report](FM-006.md)
+- The preparatory audit at commit `65b209a` checked the FM-001 transfer threshold, neutral founder-count distribution and exposure arithmetic against master v4.8 (`cd4fc58`). Its planning status describes the snapshot reviewed at that time. [Cross-audit](reports/master-cross-audit-2026-11-30.md)
+
+- FM-006 completed (2026-11-30). The vesicle archive shows a pre-feed turbidity difference in all eight interpretable FR2 generations and 17, 15 and 13 surviving founder families in three drift runs. The parallel analysis measured pH-dependent changes in natural microgels and verified the mineral source and recipient conditions. Both reports analysed the same C09 workbook. Renewal of the material mediating two causally linked functions remains unresolved. [Population transfers](FM-006-PL.md) · [Droplets, microgels and minerals](FM-006.md)
 
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 

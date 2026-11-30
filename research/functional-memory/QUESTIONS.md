@@ -2,6 +2,8 @@
 
 Snapshot at FM-001 (2026-11-30), retained below; the FM-002 update follows. These are local working questions, not entries in the generated master question graph.
 
+The dated tables preserve the work as it stood in each iteration. From FM-006 onward each [current question](questions/) carries its own status, first requirement and remaining step. Run `python life.py work --fm` for the live partition and `python life.py diff <ref> --fm` for changes to the local records. The unqualified commands retain the manuscript scope.
+
 | ID | Question and what closes it | Status |
 | --- | --- | --- |
 | FM-Q01 | Can H, N, F and feedback dependence coexist without explicit lineages or an acquisition-of-heredity mechanism? An exact counterexample or a proof of impossibility closes the logical question. | Answered: FM-001 counterexample; neutral for main thesis |
@@ -107,7 +109,11 @@ Do not treat the variant catalogue as closure of the previous questions. FM-Q20 
 
 ## FM-006 planning note
 
-See [FM-006-PLAN.md](FM-006-PLAN.md) for the next source-led work order. FM-005 remains the last completed analytical iteration. No new question status or evidence grade is changed by recording this plan.
+At the time of the [FM-006 plan](FM-006-PLAN.md), FM-005 was the last completed iteration. The entries below record the ensuing audit and the completed FM-006 analyses.
+
+### Preparatory cross-audit
+
+The [master cross-audit](reports/master-cross-audit-2026-11-30.md) identified Last Chance Lake as a prospective setting for Q-031. Near-threshold transient transmission and neutral genealogical pruning supply controls for FM-Q05/Q08/Q19/Q21/Q22. FM-Q15 specifies how measured opportunities enter the denominator. The audit used the field values as printed in the master report.
 
 ## FM-006 results — 2026-11-30
 
@@ -119,4 +125,6 @@ See [FM-006-PLAN.md](FM-006-PLAN.md) for the next source-led work order. FM-005 
 | FM-Q18/Q19/Q21 | Compared source readouts with the existing renewal and partition criteria. The OD time series does not assign descendants. | Empirical renewal, repeated functional propagation and calibrated event exposure. Earlier conditional model results stand. |
 | FM-Q22 | Applied the catalogue and six endpoints to C09, K02, K06 and the K01 control. | Mechanisms and unmeasured endpoints listed per case. Other candidates have not been classified in this iteration. |
 
-FM-Q07/Q08/Q13 remain open. No examined case establishes independent origin or transmissible functional alternatives. [FM-006 report](FM-006.md) · [Reading ledger](SOURCES-FM006.md)
+| [FM-Q05](questions/FM-Q05.md) | Answered for the Dryad archive. Source maps identify transferred populations, and an optical difference precedes feeding in the interpretable FR2 generations. The numbers of founder families in three drift runs agree with the neutral model. | The well genealogy and turbidity measurements leave material renewal within individual vesicles unidentified. |
+
+FM-Q07/Q08/Q13 remain open. K02 supplies source and detection controls for [FM-Q10](questions/FM-Q10.md), [FM-Q13](questions/FM-Q13.md) and [FM-Q22](questions/FM-Q22.md). Independent origin and transmissible functional alternatives remain unestablished. [Population transfer report](FM-006-PL.md) · [Droplet, microgel and mineral report](FM-006.md) · [Source ledger](SOURCES-FM006.md)

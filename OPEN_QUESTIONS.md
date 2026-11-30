@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 17 | work can start now |
+| `open` | 18 | work can start now |
 | `proposed` | 5 | raised, not yet argued in the manuscript |
-| `answered` | 2 | settled as posed, residual task remains |
+| `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-26 of 88 steps complete across 27 questions.
+34 of 118 steps complete across 31 questions.
 
 ## The dependency graph
 
@@ -19,13 +19,19 @@ This is the branch point: where the thinking forks, what each fork would need to
 Q-001  At what rate do replicon lineages appear and disappear in nature?
   └─ unblocks Q-007  Is there any detector that does not assume the answer?
   └─ unblocks Q-010  Can a precursor and its product be captured in one series…
+Q-029  Does conditional replication make this paper's category of an origin…
+  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+Q-030  Should what was never done be a kind of record, and what else is the…
+  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
 Q-020  Which presences and absences in the public data can be trusted?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
 Q-022  In a closed vessel, what is the rate at which a product becomes a…
-  └─ unblocks Q-023  Do the five level 4 products share a recognisable property?
-Q-023  Do the five level 4 products share a recognisable property?
+  └─ unblocks Q-023  Do the laboratory products share a recognisable property?
+Q-023  Do the laboratory products share a recognisable property?
   └─ unblocks Q-024  Does the density of a competence signature predict where…
 Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-020  Which presences and absences in the public data can be…
@@ -33,8 +39,13 @@ Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+Q-031  On a soda lake shore watched through one re-flooding, does a…
+  └─ unblocks Q-026  What is the effective exposure of every search ever run?
+Q-028  Are the three reports of RNA appearing without an added template one…
+  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+  └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-025, Q-014, Q-027, Q-002, Q-003, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-027, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -58,6 +69,41 @@ Closes when: A fitted appearance rate with an interval, against a measured detec
 > ⚠ **Added in version 3.2, and it is a constraint on the model rather than on the data.** Three sampling dates and a fixed similarity threshold do not by themselves identify the parameters of a two-state model, and the quantity being modelled must be fixed first: the presence of one unit is not the same quantity as the number of units, and the two are not interchangeable. Published work on occupancy models also shows…
 
 Full entry: [`questions/Q-001.md`](questions/Q-001.md)
+
+### [ ] Q-029 · Does conditional replication make this paper's category of an origin event incoherent?
+
+**open** · threads T-11, T-13 · unblocks Q-001, Q-022
+
+Closes when: - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part…
+
+- [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
+- [x] The test of Section 4.3 gains a fourth part (D-0022)
+- [x] Record, per register record, which of the four meanings of *new* it reaches (D-0022)
+- [ ] Record, per register record, what its replication is conditional on
+- [ ] Establish whether any measured rate of appearance of conditionally competent replicons exists, in units with a denominator
+- [ ] State the consequence for V12 in Supplement F, as a decision if it changes the variant's standing
+- [ ] [decide] Third meaning or fourth: see the table above
+- [ ] Obtain Miller, Ingmer and Cohen 1995 in full
+- [ ] Record what each record's replication is conditional on
+- [ ] Build the negative control set: things that pass parts 1 to 3 and are known not to be beginnings
+
+Full entry: [`questions/Q-029.md`](questions/Q-029.md)
+
+### [ ] Q-030 · Should what was never done be a kind of record, and what else is the structure failing to hold?
+
+**open** · threads T-13 · unblocks Q-001, Q-022
+
+Closes when: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a…
+
+- [ ] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it
+- [ ] A falsifier for each of the 81 clues, or a stated reason why a clue needs none
+- [ ] A falsifier and a status rationale for each of the 14 threads; they already record what they argue
+- [ ] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose
+- [ ] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt
+
+> ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions, nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
+
+Full entry: [`questions/Q-030.md`](questions/Q-030.md)
 
 ### [ ] Q-020 · Which presences and absences in the public data can be trusted?
 
@@ -100,23 +146,26 @@ Full entry: [`questions/Q-021.md`](questions/Q-021.md)
 
 **open** · threads T-02, T-11 · unblocks Q-023 · blocked by Q-021
 
-Where it stands: **This is the measurement that dissolves the influx problem rather than working around it.** The non-identifiability defeating every time series — that an appearance may be an arrival — is a property of open systems. In a closed vessel λ influx is zero by definition, so this yields exactly the quantity no series can give. It would also be the first value this paper has ever had for *p* in Section 25, whose table…
+Where it stands: ~~This is the measurement that dissolves the influx problem rather than working around it. In a closed vessel λ influx is zero by definition. It would also be the first value this paper has ever had for *p*.~~ **All three claims withdrawn in version 3.6; this entry was left contradicting the decisions taken in the same version and is corrected in 3.7.** What stands instead: - Closure removes influx **from the…
 
-Closes when: Events per unit of polymerase per unit of template pool per hour, with a cellular polymerase and a defined pool of non-replicating RNA.
+Closes when: Events per unit of polymerase per unit of template pool per hour, with a cellular polymerase and a defined pool of non-replicating RNA — **against a measured process background**, without which a rate is not interpretable (D-0018).
 
+- [x] Q-028 answered from the literature first: copying in *trans* is shown for one variant of one system, and extension in *trans* for another (v3.9)
+- [ ] *Cis* and *trans* distinguished by a validated read-out, before any rate work
+- [ ] One event defined, and a minimum interesting rate stated — both marked `[decide]`, neither derivable from the records
+- [ ] Process background and detection delay calibrated across the whole preparation and read-out (D-0018)
 - [ ] Vessel, polymerase and template pool specified
-- [ ] Second-round templating distinguished from continued first-round synthesis
-- [ ] A rate with an interval, or a measured zero with a stated floor
+- [ ] A rate with an interval, or a measured zero with a stated floor **and a stated background**
 
 > ⚠ Zero events with modern enzymes is a real negative result and must be reported as one. The rate obtained is for the enzymes and conditions used and does not transfer to a natural setting without the exposure term of Q-026.
 
 Full entry: [`questions/Q-022.md`](questions/Q-022.md)
 
-### [ ] Q-023 · Do the five level 4 products share a recognisable property?
+### [ ] Q-023 · Do the laboratory products share a recognisable property?
 
 **open** · threads T-11, T-12 · unblocks Q-024 · blocked by Q-022
 
-Where it stands: Raised by the audit of version 3.4, which observed that the five agree in shape: an ordinary molecule that was doing something else becomes a template in the presence of a polymerase already present for another reason. Anything they share is searchable in genomes, which is what makes this worth more than a sixth specimen.
+Where it stands: Raised by the audit of version 3.4, which observed that the five agree in shape: an ordinary molecule that was doing something else becomes a template in the presence of a polymerase already present for another reason. Anything they share is searchable in genomes, which is what makes this worth more than a sixth specimen. **As of version 4.1 the set is thinner and the use of any result is conditional.** The two…
 
 Closes when: A shared property across RQ135, the transfer-RNA-derived template, the two products of the 1973 and 2001 work, and the DNA-seeded replicons: length, structural class, end chemistry, or a motif.
 
@@ -124,7 +173,7 @@ Closes when: A shared property across RQ135, the transfer-RNA-derived template, 
 - [ ] Candidate shared properties tested against a matched background
 - [ ] Any signature stated in a form that can be searched
 
-> ⚠ Two of the five rest on papers not yet obtained (Q-021), so this cannot start before that. A shared property among five laboratory products may reflect the conditions of the laboratory rather than anything general — the null that must be excluded is the one Supplement E.3 already names, that sequence is set by the environment of origin.
+> ⚠ Two of the five rest on papers not yet obtained (Q-021), and those full texts are unreachable from this machine, so this is blocked on the author's access. A shared property among five laboratory products may reflect the conditions of the laboratory rather than anything general — the null that must be excluded is the one Supplement E.3 already names, that sequence is set by the environment of origin.
 
 Full entry: [`questions/Q-023.md`](questions/Q-023.md)
 
@@ -302,22 +351,6 @@ Closes when: Two separate tests on the same material: recovery of a known target
 
 Full entry: [`questions/Q-019.md`](questions/Q-019.md)
 
-### [ ] Q-025 · Is competence gained and lost within one lineage?
-
-**open** · threads T-11, T-13
-
-Where it stands: **The question that decides whether the register is the wrong instrument for a deep reason or a shallow one.** If competence is a state a lineage enters and leaves, then independent origin is not a property of an entity, the register groups things by something none of them has on its own, and D-0016 follows for the whole project rather than for a word. Raised in version 3.4.
-
-Closes when: One lineage observed to acquire replication competence and later to lose it, or the reverse, with the lineage identity independent of the competence.
-
-- [ ] A candidate lineage with competence varying across conditions or time
-- [ ] Lineage identity established independently of competence
-- [ ] Gain and loss distinguished from the appearance and disappearance of the molecule
-
-> ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
-
-Full entry: [`questions/Q-025.md`](questions/Q-025.md)
-
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
 **proposed** · threads T-13 · unblocks Q-001
@@ -350,6 +383,20 @@ Closes when: The same series analysed under several defensible clustering rules,
 
 Full entry: [`questions/Q-018.md`](questions/Q-018.md)
 
+### [ ] Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
+
+**proposed** · threads T-01, T-02 · unblocks Q-026
+
+- [ ] [decide] Whether a field observation is in this project's scope at all; it needs travel, equipment and a season
+- [ ] The blinded calibration set assembled, and the sensitivity of each read-out attributed to the phenomenon it detects
+- [ ] Local boundary-forming compounds and their concentration on the observed surface measured — **both quantities together**, before the site is credited with any particular capacity
+- [ ] One re-flooding episode recorded from before it began
+- [ ] The held-out episode, with the simple-process models fitted on independent data
+
+> ⚠ This question concerns **boundaries, not heredity.** A boundary forming around dispersed matter is not a hereditary system, and the ladder above says so at every rung: only the transmission of a difference between separate units makes a candidate, and even then where the capacity to transmit came from is a further question. Under the four meanings of *new* in Section 1.4, nothing in this question reaches the fourth…
+
+Full entry: [`questions/Q-031.md`](questions/Q-031.md)
+
 ### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 
 **proposed** · threads T-05, T-07
@@ -366,22 +413,6 @@ Closes when: A depth gradient in unplaceable sequence, and a biogeography that f
 
 Full entry: [`questions/Q-014.md`](questions/Q-014.md)
 
-### [ ] Q-024 · Does the density of a competence signature predict where replicons are found?
-
-**proposed** · threads T-06, T-11 · blocked by Q-023
-
-Where it stands: **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all.
-
-Closes when: A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome.
-
-- [ ] A signature available from Q-023
-- [ ] Prediction registered before the outcome is examined
-- [ ] Scored against hosts with and without known replicons
-
-> ⚠ The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
-
-Full entry: [`questions/Q-024.md`](questions/Q-024.md)
-
 ### [ ] Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
 
 **proposed** · threads T-02, T-13
@@ -397,6 +428,22 @@ Closes when: A search of enzymology papers for reactions in which an RNA became 
 > ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
 
 Full entry: [`questions/Q-027.md`](questions/Q-027.md)
+
+### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
+
+**answered** · threads T-02, T-11 · unblocks Q-022, Q-023 · blocked by Q-021
+
+Closes when: - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the…
+
+- [x] Read Galls 2025 for the cis/trans experiments specifically
+- [x] Obtain Gholamalipour 2018 full text, with its supplement
+- [ ] Obtain Wettich 2001 full text — see Q-021; not reachable from this machine
+- [x] Tabulate and record the verdict against L4's level
+- [ ] Trace one named product of Fig. S20C from a particular DNA molecule to a first distinct complementary strand, and show that strand used as a template — the chain part 2 asks for, in one vessel, on public data
+- [ ] Finish the full-library check of SRR10059936 if a complete second-read file becomes available; the sampled result stands as its own measurement
+- [ ] A wider query, not closed: any case of copying in *trans* on material that had no prior replicon architecture
+
+Full entry: [`questions/Q-028.md`](questions/Q-028.md)
 
 ### [~] Q-002 · How much of the catalogue has never been tested by sequence?
 
@@ -429,6 +476,38 @@ Closes when: The published clustering applied to this register's own records, wi
 > ⚠ Structural darkness is concentrated in small clusters of short representatives, which is what divergence beyond recognition predicts and not what a separate genealogy at appreciable abundance predicts.
 
 Full entry: [`questions/Q-003.md`](questions/Q-003.md)
+
+### [~] Q-024 · Does the density of a competence signature predict where replicons are found?
+
+**answered** · threads T-06, T-11 · blocked by Q-023
+
+Where it stands: **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all.
+
+Closes when: A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome.
+
+- [ ] A signature available from Q-023
+- [ ] Prediction registered before the outcome is examined
+- [ ] Scored against hosts with and without known replicons
+
+> ⚠ The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
+
+Full entry: [`questions/Q-024.md`](questions/Q-024.md)
+
+### [~] Q-025 · Is competence gained and lost within one lineage?
+
+**answered** · threads T-11, T-13
+
+Where it stands: **The question that decides whether the register is the wrong instrument for a deep reason or a shallow one.** If competence is a state a lineage enters and leaves, then independent origin is not a property of an entity, the register groups things by something none of them has on its own, and D-0016 follows for the whole project rather than for a word. Raised in version 3.4.
+
+Closes when: One lineage observed to acquire replication competence and later to lose it, or the reverse, with the lineage identity independent of the competence.
+
+- [x] A candidate lineage with competence varying across conditions or time
+- [x] Lineage identity established independently of competence
+- [ ] Gain and loss distinguished from the appearance and disappearance of the molecule
+
+> ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
+
+Full entry: [`questions/Q-025.md`](questions/Q-025.md)
 
 ### [x] Q-011 · For short replicators, is the number of origins recoverable from sequence at all?
 

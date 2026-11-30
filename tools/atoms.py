@@ -115,7 +115,11 @@ KINDS = {
 }
 
 
-def load_all():
+FM_QUESTIONS = "research/functional-memory/questions"
+FM_KINDS = {FM_QUESTIONS: "question"}
+
+
+def load_all(kinds=KINDS):
     """Every atom of every kind, as a dict keyed by id.
 
     Each value is {"id", "kind", "folder", "path", "fields", "body"}. Every
@@ -123,12 +127,12 @@ def load_all():
     one function now.
     """
     out = {}
-    for folder in KINDS:
+    for folder in kinds:
         for path, fields, body in load(folder):
             if not fields:
                 continue
             out[fields["id"]] = {
-                "id": fields["id"], "kind": fields.get("kind", KINDS[folder]),
+                "id": fields["id"], "kind": fields.get("kind", kinds[folder]),
                 "folder": folder, "path": path, "fields": fields, "body": body,
             }
     return out

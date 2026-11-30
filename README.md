@@ -2,12 +2,13 @@
 
 **Is life still arising on Earth, and did it ever stop?** The question is posed as a bound on an origination rate rather than as a verdict. **Unpublished, not peer reviewed.**
 
-This is a research compendium, not a document. The manuscript is assembled from its parts, every number it asserts is computed from the record that produces it, and a validator fails the build when the prose and the record disagree.
+This research compendium assembles the manuscript from its source files. The build checks the counts quoted from the records against the expectations in [manuscript/EXPECT.json](manuscript/EXPECT.json). For scientific calculations, the [analysis guide](analysis/README.md) lists the commands, inputs and results that can be reproduced from this checkout.
 
 ```sh
 python build.py            # validate, then build everything into build/
-python build.py --check    # validate everything, including that the build is current
+python build.py --check    # validate the records and check the assembled Markdown
 python life.py stat        # what is here and what state it is in
+python tools/compile.py    # the whole state as one brief, for a reader or an agent
 ```
 
 Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make here and none is needed.
@@ -18,39 +19,49 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 | --- | --- |
 | [`build/paper.html`](build/paper.html) | the whole thing, assembled, one page |
 | [`build/paper.md`](build/paper.md) | the manuscript |
+| [`build/companion.md`](build/companion.md) | **the third-meaning claim, assembled from the same records** — what the material here does support, which is not what the title claims (D-0023) |
 | [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) | where the thinking forks, and what closing each fork unblocks |
 | [`TODO.md`](TODO.md) | outstanding work, marked for whether it needs work, a decision, or an answer from outside |
+| [`build/BRIEF.md`](build/BRIEF.md) | **the whole state of the project as one pasteable brief, generated** — what it holds, what it has already killed, and what it needs. Start here if you are auditing it |
+| [`build/BRIEF.md`](build/BRIEF.md) | **the whole state of the project as one pasteable brief, generated** — what it holds, what it has already killed, and what it needs. Start here if you are auditing it |
 
-Start with the abstract. It states the claim, then the six results that run against it.
+Start with the abstract. It states the claim, then the results that run against it, which now outnumber what supports it: **no origin has been observed, no rate measured and no bound set**, and the abstract says so.
+
+Then read [`build/companion.md`](build/companion.md), which is four pages. The register was joined to the paper's own taxonomy of novelty in v4.3, and **no record reaches the meaning of *new* that the title claims** while six reach weaker ones. The companion states the claim those six do support, from the same records, so the two can be judged separately. Which of them is the paper is an open decision, with its costs in `questions/Q-029.md`.
 
 ## Research branches
 
-The main manuscript and validated record remain on `master`. Separate research branches develop and test auxiliary mechanisms without silently changing the central hypothesis or its standards of evidence.
+The main manuscript and validated record remain on `master`. Separate research branches develop and test auxiliary hypotheses without changing the central claim or its standards of evidence. They are primarily theoretical where appropriate; laboratory work is proposed as validation, not reported as completed.
 
 | Branch | Scope | Status |
 | --- | --- | --- |
-| [Functional memory before template replication](research/functional-memory/README.md) | Theory-first study of history-dependent chemical organisation, material renewal and possible transitions to heredity. | FM-005: finite-pool renewal and rare imposed division models, noncopying carrier source audit; no natural origin established. |
+| [Functional memory before template replication](research/functional-memory/README.md) | History-dependent chemical organisation, material renewal and acquisition of transmission capacity. | [FM-006 results](research/functional-memory/FM-006-PL.md). Optical persistence, well-to-well transfer and the limits of evidence for renewal. |
 
-See the [main branch](https://github.com/clickbytes/recurrent-abiogenesis/tree/master) for the canonical compendium. This branch's provisional results are not merged into the manuscript; positive and negative outcomes are recorded equally.
+Each track preserves its assumptions, negative results, provenance and unresolved questions. Results return to the main record only after review against the original hypothesis and its evidentiary criteria. Opening a track does not close any outstanding main-programme work.
 
 ## Asking the repository about itself
 
-173 records across six kinds, and `git diff` shows text where the question is usually about meaning. `python life.py` answers that:
+The records come in six kinds, and `git diff` shows text where the question is usually about meaning. `python life.py` answers that:
 
 | | |
 | --- | --- |
-| `life stat` | records by kind, grade distribution, question statuses, bibliography coverage |
+| `life stat` | records by kind, grade distribution, question statuses, bibliography coverage, and the direction of every change in the history |
 | `life show 3.3` | one record with its references resolved in both directions |
 | `life thread T-11` | a thread's claims, questions and the conjectures resting on it |
 | `life orphans` | claims no conjecture rests on, threads with no question, questions that unblock nothing |
 | `life blocked` | the questions in work order, after everything that blocks them |
+| `life levels` | each register record's evidentiary level against how far its sources were actually read |
+| `life unsourced` | records citing nothing, with candidates to verify drawn from claims naming the same entity |
+| `life provenance` | how far the sources under each clue were read, with the nine discriminating clues in full |
+| `life work` | the live questions partitioned by what each needs first: data, access, a bench, a season, a decision, or a second person |
+| `life work --fm`, `life diff <ref> --fm` | the corresponding work partition and field history for questions on this research branch |
 | `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |
 | `life grep <pattern>` | search the records rather than the assembled text |
 | `life diff v3.2` | **what changed in meaning** since a tag: records added, fields changed, counts moved |
 
-`life diff` exists because the revision history was being written from memory. Its output is the row.
+`life diff` exists because the revision history was being written from memory. Its output is the row. `tools/compile.py` exists for the same reason one step out: a briefing for an outside reader had been written by hand three times, each time from memory, and one of those told an auditor that three laboratory systems record a watched origin — a version after the register had stopped supporting any. The brief is generated, and its own first run found three defects in the repository it describes.
 
-Two of this repository's more uncomfortable facts came from `life orphans`: 28 of 81 claims underpin no conjecture, and 16 of 20 questions unblock nothing.
+Its more uncomfortable facts came from these commands rather than from reading. `life orphans`: 28 of 81 claims underpin no conjecture, and 19 of 28 questions unblock nothing. `life levels`: three register records carried the paper's highest evidentiary level on sources read only as abstracts, for four versions, because records named no source in any field a tool could read — and once they did, **no record was left at that level**. `life provenance`: not one of the 81 clues rests on a source the repository can show was read in full. `life stat`: a question reported as answered in a commit message whose own record still said open.
 
 ## Guarding the build
 
@@ -72,35 +83,36 @@ The split is by **how durable a thing is**, because that is what went wrong befo
 | `claims/` | 81 graded clues, one file each | status and grade change; the statement does not |
 | `threads/` | the fourteen lines of argument | each has its own status and can die without taking the hypothesis with it |
 | `questions/` | open questions with dependencies | steps get checked; `OPEN_QUESTIONS.md` and Section 22 are both rendered from them |
-| `conjectures/` | the 23 what-ifs, each naming the clues it rests on | standing changes; the clue references are checked |
-| `register/` | 19 entities whose descent is undemonstrated | signatures and level change as searches are run |
-| `decisions/` | the twelve decisions that reformulated the hypothesis | **dated, numbered, never deleted**; a new one supersedes an old one |
+| `conjectures/` | the what-ifs, each naming the clues it rests on | standing changes; the clue references are checked |
+| `register/` | entities whose descent is undemonstrated, each naming its source where one is known | signatures and level change as searches are run |
+| `decisions/` | the decisions that reformulated the hypothesis | **dated, numbered, never deleted**; a new one supersedes an old one |
+| `manuscript/companion/` | the companion document, same records, its own claim | assembled to `build/companion.md`; shares every check |
 | `manuscript/` | the narrative, one file per section | four tables are **markers**, rendered from the records at build time; `EXPECT.json` holds what the prose asserts about them |
-| `analysis/` | code and inputs for every computed number | runs on the standard library; says which input it lacks |
-| `figures/` | generated SVG | computed from `claims/`, so a regrading moves the chart |
-| `sources/` | the author's dossiers and the external audit | kept whole, as received |
+| [`analysis/`](analysis/README.md) | research scripts, available inputs and reproduction status | runs on the Python standard library |
+| `figures/` | generated SVG | Figure 1 is a schematic. Figure 8 reads the grade counts from `claims/` |
+| `sources/` | the author's dossiers and every external audit | kept whole, as received |
 | `tools/`, `build.py` | validate, assemble, generate | no dependencies |
 | `build/` | the assembled document | **tracked**, and the validator fails if it is stale |
 
 ## The checks
 
-`python build.py --check` verifies that every record has the fields its kind requires; that the grade distribution, the number of conjectures and the register's counts — computed from the records — are the ones the prose states, and that each sentence quoting them is still present; that every reference between records resolves, including each conjecture's clues; that every citation key exists in `references.bib` and every claim either cites or says why not; that no decision is active alongside one it supersedes; that each question's steps match its status; that every repository path cited in the text exists and no retired file name appears anywhere; and that the committed build is what the sources produce now.
+`python build.py --check` validates record fields, grades and counts, the phrases listed in `manuscript/EXPECT.json`, references between records, citations, decision and question statuses, and the evidentiary levels in the register. It also checks manuscript formatting, cited repository paths and local file links in this README, `CLAUDE.md` and the analysis guide. Each runnable script at the top level of `analysis/` must have a link in the guide. The check regenerates the assembled Markdown and the open-question graph to detect stale copies. To check the numerical result of an analysis, run its command in the [analysis guide](analysis/README.md).
 
-Each check was seen to fail on a deliberately broken input before it was trusted. Between them they have caught, in this repository's own records: two counts in prose that disagreed with their tables, a decision recorded as superseding the one that superseded it, a conjecture citing a section as if it were a clue, a register record still carrying a signature the text beside it had withdrawn, and eight notes parsed into the bibliography as publications.
+Each check has been seen to fail on a deliberately broken input, and `python tools/test_check.py` repeats that for all twelve: it breaks one real file per check, asserts the right check fires with a message naming the file, and restores the file byte for byte. Between them they have caught, in this repository's own records: two counts in prose that disagreed with their tables, a decision recorded as superseding the one that superseded it, a conjecture citing a section as if it were a clue, a register record still carrying a signature the text beside it had withdrawn, and eight notes parsed into the bibliography as publications.
 
 ## What this paper is careful about
 
 **No clue is evidence.** Every observation has a standard explanation that has not been excluded. By the paper's own grading, 29 of 81 discriminate nothing between the hypothesis and the standard view, and only 9 discriminate fully — of which seven are undisputed, one rests on a single study and one on a single specimen found once.
 
-**It records what goes against it.** Of seven historical candidates for an independent origin examined to a conclusion, none survived. Both analyses the authors performed moved their own best material towards ordinary descent. An external audit of six of its questions overturned four of its claims, corrected one of its calculations, and supplied a measurement it had said did not exist. Supplement H lists every change with the direction it cut: ten against the hypothesis, two for it.
+**It records what goes against it.** Of seven historical candidates for an independent origin examined to a conclusion, none survived. Both analyses the authors performed moved their own best material towards ordinary descent. An external audit of six of its questions overturned four of its claims, corrected one of its calculations, and supplied a measurement it had said did not exist. Supplement H lists every change with the direction it cut: as of v4.1, 54 against the hypothesis, 11 for it and 45 neutral, which `python life.py stat` recounts.
 
 **Its corrections are the record.** A wrong claim is struck through and dated, never deleted. The reason to believe what the paper currently says is the visible history of what it got wrong.
 
 ## What would move the question
 
-One measurement, and it needs no laboratory: the rate at which replicon lineages appear and disappear in dated sample series. The procedure is specified, the datasets are named with accessions — including the cohort in which the paper's best candidate class was found, where persistence was measured and acquisition was not — and the limit is known in advance, since presence-only data cannot separate arrival from origination and so yields an upper bound rather than a measurement.
+**One dated history.** In one contemporary setting: a recognised precursor that does not replicate, a first distinct copy of it, and a further copy descended from that one — with the chance that a competent lineage was already present, or arrived, estimated. That would establish one natural case. Nothing weaker reaches the claim in the title, and the paper has nothing of the kind.
 
-See [`questions/Q-001.md`](questions/Q-001.md).
+Two things are in reach without a laboratory and are worth less than that. The rate at which replicon lineages appear and disappear in dated sample series ([`questions/Q-001.md`](questions/Q-001.md)) bounds appearance from above and cannot separate arrival from origination. And one laboratory dataset is public in which the chain above might be traced for a single product ([`questions/Q-028.md`](questions/Q-028.md), remaining steps).
 
 ## Conventions
 
@@ -108,4 +120,4 @@ See [`questions/Q-001.md`](questions/Q-001.md).
 
 ## Citing
 
-[`CITATION.cff`](CITATION.cff). Cite the tag you read: `v2.6` is the manuscript as audited, `v3.0` the restructure, `v3.1` the restructure made consistent with itself. Nothing here is peer reviewed and the paper says so in its first line.
+[`CITATION.cff`](CITATION.cff). Cite the tag you read: `v2.6` is the manuscript as first audited, `v3.0` the restructure, `v4.0` the version in which the paper's own audits left it with no observed origin and no measured rate, and `v4.1` that state made consistent across every section. Nothing here is peer reviewed and the paper says so in its first line.

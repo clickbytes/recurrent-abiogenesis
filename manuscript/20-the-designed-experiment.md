@@ -25,9 +25,7 @@ The detection method also exists, and it is the one that found the hot-spring ob
 
 ### 20.4 The obstacle, which must be designed around
 
-**A caution on the premise, added in version 3.2.** Everything in this subsection follows from the 1996 explanation that DNA template outcompetes RNA for the polymerase. Later work in which the cell's own polymerase extended RNA on an RNA template reports no visible inhibition by promoter-bearing DNA under the conditions tested (Section 4.1). The protocol below stands as a design; its premise does not stand unexamined, and the two-arm comparison it already requires is the part that survives either way.
-
-**A caution on the premise, added in version 3.2.** Everything in this subsection follows from the 1996 explanation that DNA template outcompetes RNA for the polymerase. Later work in which the cell's own polymerase extended RNA on an RNA template reports no visible inhibition by promoter-bearing DNA under the conditions tested (Section 4.1). The protocol below stands as a design; its premise does not stand unexamined, and the two-arm comparison it already requires is the part that survives either way.
+**A caution on the premise, added in version 3.2 and narrowed in version 3.8.** Everything in this subsection follows from the 1996 explanation that DNA template outcompetes RNA for the polymerase. Version 3.2 read later work as undercutting that explanation; version 3.6 withdrew most of that reading, because the two results use different enzymes and different endpoints and the 1996 paper never said DNA blocks RNA replication (Section 4.1). What stands is narrower: **no demonstration exists that DNA prevents a cellular polymerase from extending RNA on RNA**, so the premise is unsettled rather than refuted. The protocol below stands as a design, and the two-arm comparison it already requires is the part that survives either way.
 
 The 1996 result is not only the reason to look outside cells. It is also a constraint on where outside cells to look. If free DNA outcompetes RNA for the polymerase, then a debris-rich fraction is not automatically a favourable one, and the same sediment that supplies the opportunity supplies the obstacle.
 
@@ -44,7 +42,7 @@ The protocol therefore has to separate them rather than assume they are separate
 
 ### 20.5 What a result would mean, in either direction
 
-A positive result is a replicating RNA recovered from a cell-free environmental fraction with no DNA counterpart and no assignable host. That would be the first level 4 natural candidate in this paper's terms, and the only observation that would move S2 from conjecture to finding.
+A positive result is a replicating RNA recovered from a cell-free environmental fraction with no DNA counterpart and no assignable host. That would be the first level 4 record of any kind in this paper's terms, and the only observation that would move S2 from conjecture to finding.
 
 A negative result across the environments listed would be the first substantive evidence against S2, as distinct from an absence of evidence for it. The paper commits to that reading in advance. If the search is run competently in settings of this kind and returns nothing, the conjecture that hereditary systems arise on biosphere debris should be treated as disfavoured rather than merely unproven, and this paper's second strength should be withdrawn.
 
