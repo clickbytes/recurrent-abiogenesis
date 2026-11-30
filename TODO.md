@@ -48,6 +48,19 @@ Two limits are now known and must be built in from the start. **Presence-only da
 
 ---
 
+## 3a. Repository as a research compendium — proposed, awaiting a decision
+
+A restructure was proposed in conversation and **nothing has been built yet** beyond `CLAUDE.md`. Recorded here so the proposal is not lost the way the hop-viroid plan was.
+
+- **[decide] The three-layer split.** Evidence append-only, claims with status, hypothesis reformulated by dated decision records. This is the part that addresses a fluid hypothesis with many argument paths, and it changes how every file is written. Needs a yes before anything moves.
+- **[work] `OPEN_QUESTIONS.md`** as the branch point: questions with checkboxes, each carrying what would close it, which claims it feeds, and which thread it belongs to. The schema is drafted in conversation. **Not created yet** — it was deliberately left until the directory layout is decided, because its links point into that layout.
+- **[work] Atom files with YAML frontmatter** under `claims/`, `evidence/`, `questions/`, `decisions/`, `threads/`. The migration is mechanical from `supplements.md` D, G and I plus `references.md`, but it is a one-way move and should happen in one pass.
+- **[work] A build step** that assembles the atoms into the versioned document. `python` 3.14 with `yaml` and `jinja2` is present; **pandoc, LaTeX, quarto and make are not**, so the assembler is ours and has no dependencies. Output: `build/paper.md` and `build/paper.html`.
+- **[work] A validator** extending what already exists ad hoc: frontmatter schema, every citation key resolves, every claim has a status, every question has a next action, and the counts in prose match the tables they come from.
+- **[decide] `CITATION.cff` and a DOI.** A machine-readable citation file costs nothing. A DOI per release means a public deposit, which is a decision about making unpublished work citable, not a technical step.
+- **[decide] Preregistration of the Q1 analysis.** The plan is specified enough to register before running, which is the one defence against the failure mode this paper keeps catching in itself — criteria that move after the result is seen. Needs a decision about where, and about whether to register at all.
+- **[work] Reference format.** `references.bib` in BibLaTeX as the single source of truth, DOI as the key where one exists, reading level held in the evidence atom rather than in the bibliography. The current `references.md` would become generated output rather than a hand-maintained file.
+
 ## 4. Needs the author
 
 **[decide] Does the Y-Sat line stay in scope?** Section 18.4 is specified down to the dataset and is a separate research project rather than part of the thesis.

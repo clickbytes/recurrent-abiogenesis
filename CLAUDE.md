@@ -1,0 +1,52 @@
+# Working rhythm
+
+Conventions for this repository. They were not designed in advance; each one is here because something went wrong without it. The version that introduced each is in `supplements.md` H.
+
+## The rule that matters most
+
+**When a new thread opens while something is unresolved, write the unresolved thing down before going further.**
+
+This repository has lost work twice by not doing that: a plan specified down to its dataset accessions was abandoned without a note when the next idea arrived, and two analyses sat unperformed for three revisions while new records were added to the register. Both were recovered only because an outside review asked why the cheapest tests were the ones not run.
+
+So, in order:
+
+1. Before starting something new, record what is being left. `TODO.md` is the working list; `supplements.md` H.6 is the permanent record with the version that raised it.
+2. Record it even when it looks trivially resumable. The hop-viroid plan looked trivially resumable.
+3. If what is being left is a *question* rather than a task, it belongs in the open-questions graph, with what would close it.
+4. Never let a new record, clue or section enter while a comparison already named in the programme stands undone. This rule is in the paper itself, at the end of Section 23.
+
+## How claims are handled
+
+**Evidence is append-only. Claims change status. The hypothesis gets reformulated.** These are three different kinds of object and they must not be edited as if they were one.
+
+- An observation, once recorded with its provenance, is not rewritten. If it was misread, the correction is a new entry that supersedes it, and both stay visible.
+- A claim carries a status and a grade. Changing them is ordinary work and needs no ceremony beyond saying which version changed it.
+- A reformulation of the hypothesis — or of a criterion, a falsifier, a definition — is a decision, and decisions are dated, numbered and never deleted. The ones that were overwritten silently are why Section 2.3 and Section 4.3 contradicted each other for three revisions.
+
+## How numbers are handled
+
+- **Verify by parsing, not by reading.** Every count the prose asserts — 81 clues, 9/43/29, sixteen natural records, seven of which flagged — is checkable from the tables that produce it, and has been checked that way. Two inconsistencies were found this way that four read-throughs had missed.
+- A figure is quoted with its **denominator and its date**. "About 31 percent of clusters" became wrong when the archive grew; "4 percent of entries" and "41.6 percent of clusters" are two true statements about the same fact.
+- A citation carries its **reading level**: full text, abstract, search extract, or secondary. A number from a secondary source says so.
+- An **absence carries the queries used to look for it.** "Not found" without them is an assertion; with them it is checkable.
+- Figures that display data are **generated from the data**, not drawn. Figure 8 carried a discrepancy for four revisions because it was drawn by hand; it now cannot.
+
+## How corrections are handled
+
+- A wrong claim is **struck through and dated, never deleted.** The record of what this paper got wrong is the main reason to believe what it currently says.
+- Every change records **which direction it cut**: for the hypothesis, against it, or neutral. The ratio is in H.0 and H.1 and a reader is told to weigh the authors' judgement by it.
+- When a prediction of the paper is tested and fails, that is a result and it goes in the main text, not a footnote.
+
+## Division of labour with the author
+
+- **The author's part**: anything requiring a decision about scope, a judgement about which variant of the hypothesis to keep, contact with depositors or other people, and anything that puts material in front of others.
+- **My part**: analysis, verification, drafting, and keeping the record consistent.
+- Where a question needs the author rather than more work, it is marked `[decide]` in `TODO.md` and is not quietly resolved by guessing.
+
+## Practical
+
+- The paper is written in **English**; working conversation is in **Polish**. Commit messages in English.
+- One substantive change per commit. The message says what was overturned, not only what was added.
+- A version bump plus a tag marks a closed pass. Tags so far: `v2.4`, `v2.5`, `v2.6`.
+- Code lives in `analysis/`, runs on the standard library, and states which input it lacks when it cannot produce its result.
+- No tool is installed to solve a problem a short script can solve. There is no pandoc, LaTeX or make on this machine and the build does not need them.
