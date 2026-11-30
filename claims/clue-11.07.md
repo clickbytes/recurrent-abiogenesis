@@ -13,18 +13,18 @@ sources:
   - "Gago et al. 2009"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Spośród 11 378 wiroidopodobnych kolistych RNA odzyskanych z 5131 metatranskryptomów około 89 procent nie wykazuje wykrywalnego podobieństwa sekwencji do żadnego znanego czynnika wiroidopodobnego. Układają się one w ponad 4400 klastrów przy 90 procentach identyczności, a drzewa łączącego klastry nie zbudowano.
+Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, about 89 percent show no detectable sequence similarity to any known viroid-like agent. They fall into more than 4,400 clusters at 90 percent identity, and no tree joining the clusters was built.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Wiele płytkich, niespokrewnionych grup i brak pnia: wzorzec oczekiwany, jeśli takie replikony zaczynają się często i donikąd nie dochodzą.
+Many shallow, unrelated groups and no trunk: the pattern expected if such replicons begin often and go nowhere.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Przy około jednym błędzie na 400 nukleotydów na kopię podobieństwo może zostać szybko zatarte, więc jeden stary początek przewiduje ten sam rozrzut. Także opróbowanie jest płytkie.
+At about one error per 400 nucleotides per copy, similarity can be erased quickly, so one old origin predicts the same scatter. Sampling is also shallow.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.

@@ -12,18 +12,18 @@ sources:
   - "Li et al. 2010"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Priony nie mają kwasu nukleinowego, a mimo to mutują i podlegają selekcji. W hodowli komórkowej warianty przystosowane do komórek wyparły warianty przystosowane do mózgu, a po powrocie do mózgu stało się odwrotnie. Nowe szczepy wytworzono też de novo w układach bezkomórkowych.
+Prions have no nucleic acid, yet they mutate and are selected. In cell culture, variants adapted to the cells outcompeted variants adapted to brain, and the reverse on return to brain. New strains have also been generated de novo in cell-free systems.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Drugi rodzaj dziedziczenia, niesiony przez kształt białka, istnieje i może zacząć się od niczego poza samym białkiem.
+A second kind of heredity, carried by protein shape, exists and can start from nothing but the protein.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Białko jest kodowane przez gen gospodarza, więc układ zależy od komórki.
+The protein is encoded by a host gene, so the system depends on a cell.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

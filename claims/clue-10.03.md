@@ -13,18 +13,18 @@ sources:
   - "Sabin et al. 2020"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Uważano, że gruźlica towarzyszy ludziom od około 70 000 lat. Genomy ze szkieletów liczących 1000 lat dały wspólnego przodka młodszego niż 6000 lat; późniejsza analiza dała od 2190 do 4501 lat.
+Tuberculosis was held to have accompanied humans for about 70,000 years. Genomes from 1,000-year-old skeletons gave a common ancestor less than 6,000 years old; a later analysis gave 2,190 to 4,501 years.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Gdy wiek mikroorganizmu zmierzono na datowanym materiale, zamiast wnioskować o nim z historii jego gospodarza, spadł ponad dziesięciokrotnie.
+When the age of a microbe was measured from dated material instead of inferred from its host's history, it fell more than tenfold.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Jeden patogen, a ta liczba jest wiekiem opróbowanej różnorodności, a nie linii.
+One pathogen, and the figure is the age of the sampled diversity, not of the lineage.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.

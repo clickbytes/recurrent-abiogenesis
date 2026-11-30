@@ -13,18 +13,18 @@ sources:
   - "Martel and Young 2008"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Cząstki opisywane niegdyś jako nanobakterie okazały się kompleksami minerału i białka, które zarodkują kolejne kompleksy.
+Particles once described as nanobacteria proved to be complexes of mineral and protein that seed further complexes.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Propagacja bez żadnego materiału genetycznego zachodzi w zwykłej surowicy.
+Propagation without any genetic material occurs in ordinary serum.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Nie wykazano żadnej zmienności dziedzicznej; autorzy nazywają je nieożywionymi.
+No heritable variation has been shown; the authors call them non-living.
 
-## Ocena
+## Grade
 
-Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.

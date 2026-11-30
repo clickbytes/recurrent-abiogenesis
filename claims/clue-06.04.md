@@ -8,23 +8,23 @@ strength: S2
 status: recorded
 introduced: v1.7-or-earlier
 cites: []
-uncited_because: "źródłem jest własne rozumowanie tej pracy albo własność metody, a nie publikacja"
+uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
 sources:
-  - "Sekcja 6"
+  - "Section 6"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Jedyne znane dziedziczenie bez kwasu nukleinowego, prion, zostało odkryte dzięki chorobie.
+The one known heredity without nucleic acid, the prion, was discovered through disease.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Nieszkodliwy odpowiednik nigdy nie zostałby zauważony.
+A harmless equivalent would never have been noticed.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Nasz wniosek; nie jest znany żaden nieszkodliwy odpowiednik poza komórkami.
+Our inference; no harmless equivalent outside cells is known.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.

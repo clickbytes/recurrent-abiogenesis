@@ -13,19 +13,14 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-for _stream in (sys.stdout, sys.stderr):
-    try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
-    except (AttributeError, ValueError):
-        pass
 PY = [sys.executable, "-I"]
 
 STEPS = [
-    ("sprawdzenie",      ["tools/check.py"]),
-    ("otwarte pytania",  ["tools/questions.py"]),
-    ("bibliografia",     ["tools/refs.py", "--render"]),
-    ("ryciny",           ["analysis/make_figures.py"]),
-    ("manuskrypt",       ["tools/assemble.py"]),
+    ("validate",         ["tools/check.py"]),
+    ("open questions",   ["tools/questions.py"]),
+    ("bibliography",     ["tools/refs.py", "--render"]),
+    ("figures",          ["analysis/make_figures.py"]),
+    ("manuscript",       ["tools/assemble.py"]),
     # Last, because it reads the assembled state and the revision history:
     # the brief is how this project is described to anyone outside it, and
     # every briefing written by hand instead asserted something the records
@@ -36,7 +31,6 @@ STEPS = [
 
 def run(label, args):
     print("\n=== %s ===" % label)
-    sys.stdout.flush()
     r = subprocess.run(PY + [os.path.join(ROOT, args[0])] + args[1:], cwd=ROOT)
     return r.returncode
 
@@ -47,7 +41,7 @@ def main():
     # current. A normal run validates the sources, builds, and so has
     # nothing stale left to find.
     steps = STEPS[:1] if only_check else (
-        [("sprawdzenie źródeł", ["tools/check.py", "--sources-only"])] + STEPS[1:])
+        [("validate sources", ["tools/check.py", "--sources-only"])] + STEPS[1:])
     if "--quick" in sys.argv:
         steps = [(l, a + ["--no-html"] if a[0].endswith("assemble.py") else a)
                  for l, a in steps]
@@ -55,14 +49,14 @@ def main():
     for label, args in steps:
         if run(label, args) != 0:
             failed.append(label)
-            if args[0].endswith("check.py"):
-                print("\nSprawdzenie się nie powiodło; nie buduję. Najpierw napraw źródła.")
+            if label.startswith("validate"):
+                print("\nValidation failed; not building. Fix the sources first.")
                 return 1
     print()
     if failed:
-        print("Nie powiodło się: %s" % ", ".join(failed))
+        print("Failed: %s" % ", ".join(failed))
         return 1
-    print("Gotowe." if only_check else "Gotowe. Wynik w build/.")
+    print("Done." if only_check else "Done. Output in build/.")
     return 0
 
 

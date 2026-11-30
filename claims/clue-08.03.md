@@ -13,18 +13,18 @@ sources:
   - "Coale et al. 2024"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Organellum fotosyntetyczne powstało po raz drugi u Paulinella, a organellum wiążące azot, UCYN-A, powstało u morskiego glonu *Braarudosphaera bigelowii*, gdzie dzieli się w koordynacji z gospodarzem i importuje białka kodowane przez gospodarza.
+A photosynthetic organelle arose a second time in Paulinella, and a nitrogen-fixing organelle, UCYN-A, arose in the marine alga *Braarudosphaera bigelowii*, where it divides in coordination with the host and imports host-encoded proteins.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Nawet wielkie połączenia w historii komórki nie są jednorazowe.
+Even the great mergers of cell history are not unique.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Połączenia istniejących linii.
+Mergers of existing lineages.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.

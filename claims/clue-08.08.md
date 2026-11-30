@@ -14,18 +14,18 @@ sources:
   - "Vallejo-Marin et al. 2015"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Nowe gatunki powstały za ludzkiej pamięci albo w czasach objętych zapisem historycznym: klonalny rak po raz pierwszy widziany w 1995 roku, linia zięb izolowana w ciągu dwóch pokoleń, rośliny poliploidalne liczące około 140 lat.
+New species have formed within living memory or recorded history: a clonal crayfish first seen in 1995, a finch lineage isolated in two generations, polyploid plants about 140 years old.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Nowe linie pojawiają się nieustannie na płytkim końcu skali.
+Novel lineages appear continually at the shallow end of the scale.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Zwykła specjacja, która nie ma nic wspólnego z początkami życia.
+Ordinary speciation, which has nothing to do with origins of life.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.

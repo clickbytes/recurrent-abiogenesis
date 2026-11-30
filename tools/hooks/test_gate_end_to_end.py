@@ -17,16 +17,11 @@ import io, json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HOOK = os.path.join(ROOT, "tools", "hooks", "pre_commit_check.py")
 GIT = ["git", "-c", "safe.directory=" + ROOT.replace(os.sep, "/")]
-for _stream in (sys.stdout, sys.stderr):
-    try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
-    except (AttributeError, ValueError):
-        pass
 PAYLOAD = json.dumps({"tool_input": {"command": " ".join(["git", "commit", "-m", "t"])}})
 
 
 def run(as_hook):
-    kw = dict(capture_output=True, encoding="utf-8", errors="replace", cwd=ROOT)
+    kw = dict(capture_output=True, text=True, cwd=ROOT)
     if as_hook:
         return subprocess.run([sys.executable, "-I", HOOK], input=PAYLOAD, **kw)
     return subprocess.run([sys.executable, "-I", HOOK], input="", **kw)

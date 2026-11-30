@@ -13,18 +13,18 @@ sources:
   - "Duchene et al. 2016"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Tempa mutacji zmierzone w krótkich odcinkach czasu przewyższają tempa długoterminowe o rząd wielkości albo więcej, zarówno u wirusów, jak u bakterii i zwierząt.
+Mutation rates measured over short times exceed long-term rates by an order of magnitude or more, in viruses, bacteria and animals alike.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Zegary, które się mierzy, chodzą szybko; zegary, które się zakłada, chodzą wolno.
+Clocks that are measured run fast; clocks that are assumed run slow.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Selekcja oczyszczająca i wysycenie spowalniają pozorne tempo w długich odcinkach czasu, a efekt ten jest dobrze poznany.
+Purifying selection and saturation slow the apparent rate over long times, and the effect is well understood.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

@@ -13,18 +13,18 @@ sources:
   - "Blount, Lenski and Losos 2018"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Fotosynteza C4 wyewoluowała 62 razy. Przeglądy powtarzalnej ewolucji znajdują w jednych przypadkach uderzająco podobne rozwiązania, a w innych rozbieżne.
+C4 photosynthesis evolved 62 times. Reviews of repeated evolution find strikingly similar solutions in some cases and divergent ones in others.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Złożone rozwiązania są znajdowane wielokrotnie, gdy problem się powtarza.
+Complex solutions are found repeatedly when the problem recurs.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Konwergencja wewnątrz jednej genealogii, korzystająca ze wspólnych genów i wspólnych ograniczeń.
+Convergence inside one genealogy, using shared genes and shared constraints.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

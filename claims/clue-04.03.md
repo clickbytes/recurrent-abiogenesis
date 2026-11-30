@@ -12,18 +12,18 @@ sources:
   - "Leipe, Aravind and Koonin 1999"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Bakteryjne polimerazy DNA i prymazy nie są homologiczne z polimerazami i prymazami archeonów i eukariontów.
+Bacterial DNA polymerases and primases are not homologous to those of archaea and eukaryotes.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Maszynerię kopiującą genom wynaleziono co najmniej dwa razy, co trudno pogodzić z jednym przodkiem, który miał już DNA.
+The machinery that copies the genome was invented at least twice, which is hard to reconcile with one ancestor that already had DNA.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Dwa wynalazki po wspólnym przodku o genomie RNA albo mieszanym.
+Two inventions after a common ancestor with an RNA or mixed genome.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **2**: ujęcie standardowe tego nie przewiduje albo przewiduje to tylko z dodatkowym założeniem.
+Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

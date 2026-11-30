@@ -12,21 +12,21 @@ sources:
   - "Gago et al. 2009"
   - "Sanjuan et al. 2010"
   - "Drake 1991"
-  - "ta praca"
+  - "this paper"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Wśród 50 opublikowanych oszacowań tempa dla 28 obiektów żaden replikator nie niesie dużo więcej niż jednego błędu kopiowania na genom na kopię; replikatory RNA skupiają się w obrębie czynnika dziesięć od tej granicy, a wiroid o 399 nukleotydach leży dokładnie na niej.
+Across 50 published rate estimates for 28 entities, no replicator carries much more than one copying error per genome per copy; RNA replicators cluster within a factor of ten of that limit and a viroid of 399 nucleotides sits on it exactly.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Długość jest ograniczona od góry przez wierność, więc obiekt na szczeblu 3 jest prosty z konieczności, a nie z powodu młodości albo redukcji.
+Length is capped by fidelity, so an entity on rung 3 is simple by necessity rather than by youth or by reduction.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Ten sam wzorzec wynika z selekcji na szybkość replikacji i z historii linii; to reguła Drake'a, znana od dawna.
+The same pattern follows from selection for replication speed and from lineage history; it is Drake's rule, long known.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

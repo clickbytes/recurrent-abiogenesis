@@ -12,18 +12,18 @@ sources:
   - "Krupovic and Koonin 2017"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Białka budujące cząstki wirusowe powstały przy około dwudziestu osobnych okazjach, a dla kilku z nich przodka zidentyfikowano wśród białek komórkowych. Autorzy opisują niektóre rekrutacje jako stosunkowo niedawne: kapsyd alfawirusów z proteazy typu gospodarza, białko macierzy arenawirusów z białka z palcem RING, białko macierzy mononegawirusów z cyklofiliny.
+The proteins that build virus particles arose on about twenty separate occasions, and for several of them the ancestor has been identified among cellular proteins. The authors describe some recruitments as relatively recent: the alphavirus capsid from a host-type protease, the arenavirus matrix from a RING-finger protein, the mononegavirus matrix from a cyclophilin.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Nowe linie wirusów tworzyły się przez całą historię życia, a nie tylko na jej początku.
+New virus lineages have kept forming throughout the history of life, not only at its start.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Każde jest białkiem gospodarza przechwyconym przez replikator, który już istniał. To pochodność z definicji i datuje ona cząstkę, a nie replikator.
+Each is a host protein captured by a replicator that already existed. This is derivation by definition, and it dates the particle, not the replicator.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

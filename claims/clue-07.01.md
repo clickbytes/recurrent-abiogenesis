@@ -12,18 +12,18 @@ sources:
   - "Moody et al. 2024"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-LUCA żył w ekosystemie; jego metabolizm tworzył niszę dla innych mikroorganizmów.
+LUCA lived in an ecosystem; its metabolism made a niche for other microbes.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Obok niego żyły inne linie. Czy miały ten sam początek co on, nie wiadomo, bo żadna nie zostawiła zsekwencjonowanych potomków.
+Other lineages lived beside it. Whether they shared its origin is unknown, because none left sequenced descendants.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Sąsiedzi byli jego krewnymi, którzy później wymarli. To założenie, którego dane nie sprawdzają.
+The neighbours were its relatives, which later died out. This is an assumption the data do not test.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **2**: ujęcie standardowe tego nie przewiduje albo przewiduje to tylko z dodatkowym założeniem.
+Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

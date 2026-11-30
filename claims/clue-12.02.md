@@ -13,18 +13,18 @@ sources:
   - "Nature Communications 2026"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Podzbiór obelisków koduje określone warianty rybozymu hammerhead typu III, w obu polarnościach, a zarazem nie dzieli żadnego wykrywalnego podobieństwa z wiroidami ani z żadnym innym znanym czynnikiem.
+A subset of obelisks encodes specific variants of the type-III hammerhead ribozyme, in both polarities, while sharing no detectable similarity with viroids or any other known agent.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Ten sam motyw pojawia się w niespokrewnionych klasach replikatorów, a tak właśnie wygląda powtarzane niezależne nabycie.
+The same motif appears in unrelated replicator classes, which is what repeated independent acquisition looks like.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Konwergentne nabycie prostego motywu albo odziedziczenie go po wspólnym subwirusowym przodku, zbyt odległym, by go wykryć.
+Convergent acquisition of a simple motif, or inheritance from a shared subviral ancestor too distant to detect.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

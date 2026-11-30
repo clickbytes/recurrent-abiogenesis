@@ -9,7 +9,6 @@ parsing it here keeps the build free of any YAML dependency.
 import io
 import os
 import re
-import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -20,16 +19,6 @@ def read_text(path):
 
 def write_text(path, text):
     io.open(path, "w", encoding="utf-8", newline="\n").write(text)
-
-
-# Komunikaty narzędzi są po polsku (decyzja D-0025), a konsola Windows domyślnie
-# koduje wyjście w cp1252 i na pierwszym polskim znaku przerywa program.
-# Wszystkie narzędzia importują ten moduł, więc ustawia się to tutaj, raz.
-for _stream in (sys.stdout, sys.stderr):
-    try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
-    except (AttributeError, ValueError):
-        pass
 
 
 def frontmatter(path):
@@ -72,64 +61,10 @@ def aslist(fields, key):
     return [value] if value else []
 
 
-# Nagłówki sekcji w rekordach: nazwa angielska, pod którą narzędzia o sekcję
-# pytają, i jej polski odpowiednik (decyzja D-0025). Jedna
-# mapa dla wszystkich narzędzi. Dopóki trwa tłumaczenie, rekord może mieć
-# nagłówek w jednym albo drugim języku i jest czytany tak samo.
-HEADINGS = {
-    # przesłanki
-    "What was observed": "Co zaobserwowano",
-    "How it reads under the hypothesis": "Jak to czytać przy hipotezie",
-    "The standard explanation": "Wyjaśnienie standardowe",
-    "Grade": "Ocena",
-    # przypuszczenia
-    "What if": "Co jeśli",
-    "Rests on": "Opiera się na",
-    "Test": "Test",
-    "Standing today": "Stan obecny",
-    # wpisy rejestru
-    "Entity": "Obiekt",
-    "Size": "Wielkość",
-    "Signatures": "Sygnatury",
-    "Level": "Poziom",
-    "Kill criterion": "Kryterium odrzucenia",
-    # pytania
-    "The question": "Pytanie",
-    "What would close it": "Co by je zamknęło",
-    "Where it stands": "Stan",
-    "Steps": "Kroki",
-    "Steps remaining": "Pozostałe kroki",
-    "Caveat": "Zastrzeżenie",
-    "Discussion": "Dyskusja",
-    "Unblocks": "Odblokowuje",
-    # decyzje
-    "Context": "Kontekst",
-    "Decision": "Decyzja",
-    "Consequence": "Konsekwencja",
-    # wspólne
-    "Note": "Uwaga",
-}
-
-
-def heading(name):
-    """Polska nazwa nagłówka sekcji; nazwa nieznana wraca bez zmiany."""
-    return HEADINGS.get(name, name)
-
-
 def section(body, name):
-    """Tekst pod nagłówkiem `## name`, z białymi znakami sprowadzonymi do spacji.
-
-    `name` jest nazwą angielską. Sekcja zostaje znaleziona także wtedy, gdy
-    rekord jest już przetłumaczony i nosi nagłówek polski z mapy HEADINGS.
-    """
-    for candidate in (name, HEADINGS.get(name)):
-        if not candidate:
-            continue
-        m = re.search(r"^## %s\s*\n(.*?)(?=^## |\Z)" % re.escape(candidate),
-                      body, re.S | re.M)
-        if m:
-            return " ".join(m.group(1).split())
-    return ""
+    """Text under a `## name` heading, whitespace collapsed."""
+    m = re.search(r"^## %s\s*\n(.*?)(?=^## |\Z)" % re.escape(name), body, re.S | re.M)
+    return " ".join(m.group(1).split()) if m else ""
 
 
 def load(folder):

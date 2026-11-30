@@ -10,21 +10,21 @@ introduced: v1.7-or-earlier
 cites: [vaitilingom2012]
 sources:
   - "Vaitilingom et al. 2012"
-  - "ta praca"
+  - "this paper"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Woda chmurowa zawiera tak mało komórek, że według naszego oszacowania co najwyżej około jedna kropla na 20 000 zawiera komórkę.
+Cloud water holds so few cells that, by our estimate, at most about one droplet in 20,000 contains one.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Niezliczone bezkomórkowe reaktory przechodzą cykle zwilżania, wysychania i światła.
+Countless cell-free reactors cycle through wetting, drying and light.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Krople są krótkotrwałe.
+Droplets are short-lived.
 
-## Ocena
+## Grade
 
-Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.

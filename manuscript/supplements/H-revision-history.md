@@ -8,62 +8,25 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
-#### Version 5.3.1
+#### Version 5.4
 
 | Change | Cut |
 | --- | --- |
-| **Słownik terminów został usunięty na polecenie autora.** Plik powstał w wersji 5.1.2 i ustalał jeden polski odpowiednik na termin angielski. Zasada z D-0025, punkt 5, zostaje, a zdanie wskazujące plik jest w decyzji przekreślone i datowane. Koszt: nic nie ustala już odpowiedników poza mapą nagłówków sekcji w narzędziach, więc spójność terminów w dalszym tłumaczeniu opiera się na rekordach już przetłumaczonych i nie jest sprawdzana | neutral |
-
-#### Version 5.3
-
-Drugi przebieg tłumaczenia: trzy najkrótsze rodzaje rekordów. Sześćdziesiąt rekordów zmieniło język i nic poza nim.
-
-| Change | Cut |
-| --- | --- |
-| **Czternaście wątków, dwadzieścia jeden wpisów rejestru i dwadzieścia pięć przypuszczeń jest po polsku.** Dla wszystkich sześćdziesięciu plików ścisłe porównanie z `en-final` nie znajduje ani braku, ani przybytku w liczbach, identyfikatorach, DOI, kodzie, polach rekordu, przekreśleniach i wierszach tabel, a `life diff en-final` nie pokazuje zmiany w żadnym śledzonym polu. Poziomy, sygnatury, znaczenia słowa „nowy” i źródła są te same | neutral |
-| **Narzędzie porównujące znalazło błąd w mojej własnej wcześniejszej edycji.** Przekreślając w wersji 5.1.2 wpis w `TODO.md`, uciąłem jego drugie zdanie, zamiast przekreślić całość, wbrew regule, że twierdzenie przekreśla się i datuje, a nie usuwa. Zdanie wróciło, wewnątrz przekreślenia | against |
-| Sposób porównywania liczb zmienił się drugi raz, wymuszony przez pierwszy prawdziwy przekład: polski zapis czterocyfrowej liczby bez separatora dawał inne ciągi cyfr niż angielski z przecinkiem. Grupy cyfr są teraz sklejane przed porównaniem. Cena, zapisana w narzędziu: liczba z separatorem dziesiętnym i ta sama sekwencja cyfr bez niego są nieodróżnialne | neutral |
-| Jedna zmiana w rejestrze nie jest czystym przekładem i jest zapisana jako taka: pole `entity` wpisu L3 było po angielsku ucięte w połowie słowa, a po polsku nosi pełną nazwę, tę samą co w sekcji „Obiekt” | neutral |
-| `life unsourced` szukał kandydatów na źródła po angielskich słowach z nazw obiektów i po tej zmianie niczego nie znajduje. To narzędzie do tropów, a nie sprawdzenie; jego przepisanie jest zapisane w `TODO.md` i nie zostało zrobione tutaj | against |
-| Tabela rejestru w Suplemencie D i tabela przypuszczeń w Sekcji 17 renderują się w całości po polsku. Tabele przesłanek mają polskie nagłówki i angielskie wiersze do czasu przetłumaczenia przesłanek | neutral |
-
-#### Version 5.2
-
-Pierwszy przebieg tłumaczenia: narzędzia. Żaden rekord i żadna sekcja manuskryptu nie zmieniły się; zmienił się język, w którym narzędzia mówią, i powstało sprawdzenie, którym będzie mierzone tłumaczenie treści.
-
-| Change | Cut |
-| --- | --- |
-| **Narzędzie porównujące z `en-final` istnieje i zostało zobaczone, jak zawodzi** (D-0025, punkt 7). `tools/translation_check.py` tylko czyta i porównuje plik po pliku to, co nie zależy od języka: ciągi cyfr, DOI, adresy, identyfikatory rekordów, fragmenty kodu, pola rekordu poza prozą oraz liczbę przekreśleń, wierszy tabel, nagłówków i kroków. Autotest na sztucznych przykładach: wierne tłumaczenie przechodzi, siedem rodzajów zgubienia jest wykrywanych | neutral |
-| **Pierwsza wersja tego narzędzia zawiodła na prawdziwych danych, zanim cokolwiek sprawdziła.** Zgadywała język pliku po polskich znakach, żeby wiedzieć, czy przecinek jest dziesiętny, i w pliku mieszanym odczytała sto tysięcy jako ułamek, zgłaszając dwa braki, których nie było. Liczby są teraz porównywane jako ciągi cyfr bez separatorów. Cena jest zapisana w narzędziu: zapis z przecinkiem i zapis z kropką tej samej grupy cyfr są nieodróżnialne | against |
-| **Konsola tej maszyny przerywała program na pierwszym polskim znaku.** Wyjście było kodowane w cp1252. Wszystkie narzędzia piszą teraz w UTF-8, a te, które czytają wyjście innych — testy negatywne, bramka commitu i jej test — czytają je w UTF-8; inaczej znacznik niepowodzenia dochodziłby do nich zniekształcony i bramka przestałaby cokolwiek cytować | neutral |
-| Jedna mapa nagłówków sekcji w `tools/atoms.py`, zgodna ze `SLOWNIK.md`. Narzędzia pytają o sekcję nadal nazwą angielską i znajdują ją pod nagłówkiem angielskim albo polskim, więc rekordy można tłumaczyć rodzaj po rodzaju bez chwili, w której przestają być czytane | neutral |
-| Walidator, jego testy, bramka commitu, `build.py`, `life.py`, generatory i brief mówią po polsku. Trzydzieści przypadków negatywnych nadal pokazuje swoje sprawdzenie, osiem ścieżek bramki zachowuje się jak przedtem, każde z trzynastu poleceń `life` zostało uruchomione. Wartości słownikowe — statusy, rodzaje rekordów, kierunki zmian — drukują się tak, jak są zapisane | neutral |
-| **Zbudowane dokumenty są od tej wersji mieszane językowo**: nagłówki tabel i stałe zdania po polsku, wiersze z rekordów po angielsku. To stan przejściowy przewidziany w D-0025; kończy go tłumaczenie rekordów | neutral |
-| Brief ma w stałym tekście trzy liczby wpisane ręcznie: zakres wymaganego prawdopodobieństwa wykrycia i słowo „pięć” przed listą pięciu wniosków. Zostały przetłumaczone bez zmiany, bo tłumaczenie nie jest redakcją; to, że nie są obliczane, jest zapisane w `TODO.md` | neutral |
-
-#### Version 5.1.2
-
-Decyzja o języku i naprawa księgowości poprzedniej wersji. Od tego wpisu historia jest pisana po polsku. Kierunek zmiany w ostatniej kolumnie zostaje na razie w dotychczasowym zapisie, bo odczytują go narzędzia.
-
-| Change | Cut |
-| --- | --- |
-| **D-0025: językiem repozytorium jest polski, a wersja angielska istnieje tylko w tagach.** Ostatni stan angielski wskazuje tag `en-final`. Decyzja wymienia, czego się nie tłumaczy — cytatów dosłownych, zawartości `sources/`, tytułów publikacji, identyfikatorów, nazw pól i wartości słownikowych — oraz ustala, że tłumaczenie nie jest redakcją: żadna ocena, poziom, status ani liczba nie zmienia się w przebiegu tłumaczenia | neutral |
-| **Przegląd brzmienia decyzji przed zapisaniem zmienił w niej trzy rzeczy.** Numer: plan integracji rezerwował D-0025 i D-0026 dla osi hipotezy i indeksu obiektów, ale decyzje są numerowane w kolejności podejmowania, a ta zapadła pierwsza. Zapis liczb: polski materiał w repozytorium używa przecinka dziesiętnego, więc decyzja go ustala, z kropką pozostawioną w identyfikatorach, danych i kodzie. Narzędzie porównujące z `en-final`: projekt mówił o nim tak, jakby istniało; decyzja zapisuje je jako zobowiązanie do spełnienia przed pierwszym przebiegiem tłumaczenia treści | neutral |
-| **`SLOWNIK.md`: jeden termin angielski, jeden polski.** Odpowiedniki wybrano według tego, czego już używa polski materiał w repozytorium, i przegląd poprawił sześć pozycji z pierwszego projektu: „wątek" dla rekordu i „Linia N" dla linii argumentu zamiast jednego słowa na oba; „obiekt" zamiast „bytu", żeby rejestr i przyszły indeks mówiły tym samym słowem; „dziedziczenie" zamiast „dziedziczności"; „poziom odczytu" zamiast „poziomu lektury"; „sprawdzenie" zamiast „kontroli" dla walidatora, bo „kontrola" jest zajęta przez kontrolę doświadczalną; „górna granica" zamiast „ograniczenia górnego"; oraz osobne „napływ" i „przybycie", które pierwszy projekt zlał w jedno | neutral |
-| **Wersja 5.1.1 została otagowana na niepełnym commicie, i to mój błąd.** Skrypt dopisujący dokumentację zatrzymał się po trzech z siedmiu edycji, a commit, tagi `v5.1.1` i `en-final` oraz wypchnięcie wykonały się mimo to, bo polecenia były połączone średnikiem zamiast warunkiem. Otagowany stan jest poprawny i przechodzi wszystkie sprawdzenia, ale jego linia wersji mówi 5.1, a w tej historii brakowało wiersza 5.1.1. Tagów nie przesunięto, bo wymagałoby to wymuszonego wypchnięcia. Brakujący wiersz jest poniżej, dopisany w tej wersji; dzięki temu po `en-final` nie przybył żaden tekst angielski | against |
-| Zamknięty pierwszy z pięciu warunków D-0024: scalone katalogi metod są pod walidatorem. Zostają cztery: jeden indeks obiektów, jedna definicja na termin, rozstrzygnięcie różnicy między dwoma wykonaniami FM-006 i jeden język | neutral |
+| **The translation into Polish is reverted, at the author's request.** Versions 5.1.2 to 5.3.1 translated the tools, the threads, the register, the conjectures, the clues, the decisions and thirteen questions, under decision D-0025. The author withdrew the change on 30 November 2026. The tree is restored to the state tagged `en-final`, and only the bookkeeping that state lacked is added here. D-0025 and the translation remain in the tags `v5.1.2` to `v5.3.1` and in the history; they are not part of the current record | neutral |
+| Two parts of the translation work stopped before completion because model safeguards ended the agents doing them: questions Q-001 to Q-020 and the bibliography annotations. Neither is relevant now, and both are recorded so the gap is not mistaken for a choice | neutral |
+| Findings made while translating, which concern the records themselves and survive the revert, are listed in `TODO.md` under version 5.4 | neutral |
 
 #### Version 5.1.1
 
-Wiersz dopisany w wersji 5.1.2; powód jest w jej wpisie powyżej. Stan opisany tutaj wskazują tagi `v5.1.1` i `en-final`.
+This row was missing from the tagged state and is written in version 5.4. The state it describes is the one tagged `v5.1.1` and `en-final`.
 
 | Change | Cut |
 | --- | --- |
-| **Sprawdzenie `research`.** W torze pamięci funkcjonalnej i w plikach README archiwum sprawdza dwie rzeczy i nic więcej, bo te katalogi nie są dowodami i nie niosą ocen: czy każdy lokalny odnośnik dokądś prowadzi i czy każde odwołanie do pytania, decyzji albo wątku głównego rejestru wskazuje istniejący rekord. Własne identyfikatory toru, które używają liter Q i D z przedrostkiem, celowo nie są dopasowywane | neutral |
-| Przegląd wykonany przed napisaniem sprawdzenia **nie znalazł niczego zepsutego**: 77 plików, 349 lokalnych odnośników, 49 odwołań do głównego rejestru. Lista napraw, której spodziewał się plan, jest pusta | neutral |
-| Obie ścieżki niepowodzenia zostały zobaczone: odnośnik do nieistniejącego pliku i odwołanie do pytania, którego rejestr nie zawiera. Trzydzieści przypadków negatywnych | neutral |
-| Liczba sprawdzeń była wpisana ręcznie w trzech dokumentach i po dodaniu jednego sprawdzenia była błędna we wszystkich trzech. Żaden z nich nie podaje już tej liczby | neutral |
-| **Ostatnia wersja po angielsku.** | neutral |
+| **A `research` check.** In the functional-memory track and the archive's README files it verifies two things and nothing else, since those directories are not evidence and carry no grades: that every local link leads somewhere, and that every reference to a question, decision or thread of the main register names a record that exists. The track's own identifiers, which reuse the letters Q and D behind a prefix, are deliberately not matched | neutral |
+| The survey made before writing it found **nothing broken**: 77 files, 349 local links, 49 references to the main record | neutral |
+| Both failure paths were watched: a link to a file that does not exist, and a reference to a question the register does not hold. Thirty negative cases | neutral |
+| The number of checks had been typed into three documents and was wrong in all three after one check was added. None of them carries the number now | neutral |
+| **The tag was placed on an incomplete commit.** The script writing this documentation stopped after three of seven edits, and the commit, the tags and the push ran anyway, because the commands were joined by a semicolon. The tagged state passes every check; its version line says 5.1 and this row was absent. The tags were not moved, which would have needed a forced push | against |
 
 #### Version 5.1
 

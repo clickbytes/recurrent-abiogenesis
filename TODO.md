@@ -39,30 +39,7 @@ Recorded on 30 November 2026 at the `premerge-*` tags, before any branch is merg
 - The two duplicated data files are confirmed identical by SHA-256: the Machatzke workbook under two names inside the track, and `matreux-fig4.xlsx` in the track and in `analysis/archive/thermal-gradients/`. Removal waits for a pass that first shows every script runs on one copy.
 - `analysis/archive/SHA256SUMS` verifies: 33 of 33 entries match. Four files in that directory are not listed — three scripts and a `.gitattributes`.
 - All seven reproduction commands of the track ran and passed. `analysis/fm007/reanalyse_chung2020.py` writes its JSON output with the platform's line endings, so running it on Windows marks the file as changed with no number different.
-- ~~The merged directories are outside the validator except for the track's questions. That is the next pass (D-0024, point 5).~~ **Zamknięte w wersji 5.1.1.** Sprawdzenie `research` obejmuje 77 plików metod: 349 lokalnych odnośników i 49 odwołań do głównego rejestru, bez żadnego zepsutego w chwili dodania. To pierwszy z pięciu warunków D-0024.
-- **Tagi `v5.1.1` i `en-final` stoją na niepełnym commicie.** Stan jest poprawny, ale jego linia wersji mówi 5.1 i nie ma w nim wiersza historii; oba braki uzupełnia wersja 5.1.2. Tagów nie przesunięto. Przyczyna: commit, tag i wypchnięcie połączone średnikiem z krokiem, który się nie powiódł.
-- **Tłumaczenie: narzędzia (wersja 5.2) oraz wątki, rejestr i przypuszczenia (wersja 5.3) gotowe; zostają przesłanki, decyzje, pytania, bibliografia, manuskrypt, dokumentacja i tor pamięci funkcjonalnej.** Stan mierzy `python tools/translation_check.py en-final`. Znalezione przy tłumaczeniu narzędzi i nienaprawiane w tym przebiegu:
-  - Cztery wzorce w narzędziach czytają angielski tekst z plików, które są jeszcze po angielsku, i muszą zmienić się razem z nimi: nagłówek wersji i wiersz nagłówka tabeli w Suplemencie H, linia wersji w `manuscript/00-front.md` (wszystkie w `tools/compile.py`) oraz słowa „not yet” w `sources/audit/README.md`.
-  - Brief ma w stałym tekście liczby wpisane ręcznie (zakres od 5,5 do 219 i „pięć rzeczy”). Reguła mówi, że liczba wpisana dwa razy się rozjeżdża; powinny być obliczane albo związane w `manuscript/EXPECT.json`.
-  - Opis poleceń drukowany przez `life.py` bez argumentów jest docstringiem modułu i jest po angielsku; tak samo docstringi i komentarze wszystkich narzędzi oraz `analysis/`.
-  - Ryciny generowane (`figures/*.svg`) mają angielskie etykiety, a `analysis/make_figures.py` angielskie komunikaty.
-  - Kierunki zmian w historii (`against`, `for`, `neutral`, `mixed`) i nagłówek `| Change | Cut |` zostają po angielsku jako wartości słownikowe, dopóki czytają je narzędzia.
-  - **Znalezione przy tłumaczeniu rejestru i wątków, nienaprawiane.** (a) `life unsourced` szuka kandydatów na źródła po angielskich słowach z nazwy obiektu i ma angielską listę słów pomijanych; po przetłumaczeniu nazw obiektów nie znajduje już niczego, dopóki przesłanki są po angielsku, a potem przeszkodzi mu polska odmiana. To narzędzie do tropów, nie sprawdzenie, ale wymaga przepisania. (b) Pole `entity` wpisu L3 było w wersji angielskiej ucięte w połowie słowa; po polsku nosi pełną nazwę, taką jak w sekcji „Obiekt”. To jedyna zmiana w rejestrze, która nie jest czystym przekładem. (c) Wpis L3 cytuje część 2 testu z Sekcji 4.3, a L2 własne kryterium odrzucenia. Oba cytaty są przetłumaczone; gdy przyjdzie kolej na Sekcję 4.3, jej brzmienie musi być identyczne z cytatem w L3. (d) Nazwy linii są wpisane na stałe w `analysis/make_figures.py`.
-- **Pytania Q-001 do Q-020 nie są przetłumaczone.** Agent tłumaczący tę partię został zatrzymany przez zabezpieczenia modelu (kategoria `[bio]`, żądanie `req_011ChZsddD7ETHntf7b4x3MZ`), zanim zapisał jakikolwiek plik. Pozostałe pięć partii tej samej fali przeszło. Co by to dokończyło: ponowienie partii innym modelem albo w mniejszych częściach; to decyzja autora, bo zmiana modelu jest po jego stronie.
-- **Znalezione przez tłumaczy w fali 1, przetłumaczone wiernie i nienaprawiane.** Każda pozycja jest niespójnością w samym rekordzie, nie w przekładzie.
-  - Przesłanki 6.1, 6.4 i 6.6 mają ocenę pewności A albo B, czyli „niekwestionowane w literaturze” albo „opublikowane”, przy pustym polu `cites` i źródle opisanym jako własność metody albo własny wniosek.
-  - Przesłanka 11.1 powołuje się w treści na Li et al. 2010, którego nie ma w jej polach `cites` ani `sources`.
-  - Q-024: linia statusu w treści mówi `proposed`, pole rekordu `answered`; wszystkie trzy kroki są nieodhaczone, a ostatnia sekcja mówi, że pytanie obalono w wersji 4.0.
-  - Q-021: sekcja „Stan” podaje L4 na poziomie 3, a wpis ma poziom 2 od wersji 3.6; wiersz tabeli o pracy Chetverina z 1997 roku mówi, że dostarczyła tempo, a sprostowanie stoi kilka sekcji niżej bez przekreślenia wiersza.
-  - Q-026 przypisuje podział na Q-026a i Q-026b wersji 3.8, a opisuje go sekcja o wersji 3.6 tego samego pliku.
-  - Q-029 ma dwie sekcje kroków z częściowo powtórzonymi krokami; narzędzia czytają tylko pierwszą.
-  - Q-030 mówi o pierwszym akapicie `CLAUDE.md` i podaje liczby rekordów z wersji 4.6; oba są nieaktualne.
-  - Q-032 mówi o zamknięciu Q-028, które ma status `answered` z otwartymi krokami.
-  - D-0008 (v2.6) zastępuje D-0009 (v1.9): numeracja odwrotna do chronologii. D-0003, D-0016 i D-0024 podają trzy, pięć i zero wpisów na poziomie 4, każda według stanu z chwili decyzji.
-  - D-0020 do D-0024 mają w nagłówku krótszy tytuł niż w polu `title`.
-- **Do uzgodnienia przy przekładzie manuskryptu i dokumentacji.** Rekordy cytują po polsku fragmenty, które w źródle są jeszcze po angielsku: Sekcja 4.3 (w L3), Sekcje 1, 1.4 i 27 (w D-0019, D-0021, D-0022, Q-029) oraz `CLAUDE.md` (w Q-030). Brzmienie tych sekcji musi się z cytatami zgadzać.
-- **Terminy do ujednolicenia po fali 1, w osobnym przebiegu.** „próg błędu” i „próg błędów”; „bez ograniczenia” i „bez ograniczeń”; „litrorok” i „litrolata”; „próg wykrycia” i „próg wykrywania”; w cytowaniach autorów w polu `sources` zostało angielskie „and” i „et al.”; linia statusu pod tytułem pytania ma polskie etykiety w Q-021 do Q-033 i angielskie w nieprzetłumaczonych Q-001 do Q-020; fragmenty abstraktów pisane kursywą są przetłumaczone w L4 i Q-021, a mogłyby być traktowane jako cytaty dosłowne.
-- **Dalszy porządek tłumaczenia.** D-0025 ustala język. Słownik terminów został usunięty na polecenie autora w wersji 5.3.1; spójność terminów opiera się odtąd na rekordach już przetłumaczonych i nie jest niczym sprawdzana. Kolejność: najpierw narzędzia (mapa nagłówków sekcji, komunikaty, narzędzie porównujące z `en-final`), potem rekordy, potem manuskrypt po wyborze osi hipotezy, na końcu dokumentacja i tor pamięci funkcjonalnej. Ten plik też jest jeszcze po angielsku.
+- ~~The merged directories are outside the validator except for the track's questions. That is the next pass (D-0024, point 5).~~ **Closed in version 5.1.1.** A `research` check covers 77 method files: 349 local links and 49 references to the main record, none broken when the check was written. This is the first of the five conditions of D-0024; four remain: one index of objects, one definition per term, the FM-006 comparison resolved against the workbook, and one language.
 
 **On `master` itself (`premerge-master`, v5.0).**
 
@@ -206,3 +183,20 @@ Kept here so that this file is not read as the whole picture.
 | v3.9 | Q-028 answered: the template-free reports are not one mechanism. L3 lowered; no record at level 4. Q-026b answered: required detection probability exceeds 1 for every published search checked. The supplement of Jain 2020 read |
 | v4.0 | The rate from the 1997 experiment withdrawn; Q-024 refuted; V12 separated from V10 (D-0021); the rate model's defect recorded (D-0020) |
 | v4.1 | Every section, atom and document brought into line with the above; Q-028's answer written into its own record; two checks added for defects that had reached tagged versions |
+
+## Found while translating (versions 5.1.2 to 5.3.1), recorded in version 5.4, not repaired
+
+The translation was reverted, but these concern the records themselves, not the translation.
+
+- Clues 6.1, 6.4 and 6.6 carry certainty A or B ("uncontested in the literature", "published") with an empty `cites` field and a source described as a property of the method or as our own inference.
+- Clue 11.1 cites Li et al. 2010 in its text; that work is in neither its `cites` nor its `sources`.
+- Q-024: the status line in the body says `proposed`, the field says `answered`; all three steps are unchecked, and the last section says the question was refuted in version 4.0.
+- Q-021: "Where it stands" gives L4 at level 3; the record has been at level 2 since version 3.6. A table row says Chetverin 1997 supplied the rate; the correction is several sections later and the row is not struck through.
+- Q-026 attributes the split into Q-026a and Q-026b to version 3.8; the section that describes it is headed version 3.6.
+- Q-029 has two `## Steps` sections with partly repeated steps; `atoms.section()` reads only the first.
+- Q-030 refers to "the first paragraph of `CLAUDE.md`" and gives record counts from version 4.6; both are out of date.
+- Q-032 speaks of the closure of Q-028, whose status is `answered` with open steps.
+- D-0008 (introduced in v2.6) supersedes D-0009 (v1.9), so the numbering runs against the chronology. D-0003, D-0016 and D-0024 give three, five and zero records at level 4, each as of its own date.
+- D-0020 to D-0024 carry a shorter title in their heading than in their `title` field.
+- The `entity` field of register record L3 is cut off mid-word ("polyme").
+- `life unsourced` matches candidate sources on English words from entity names.

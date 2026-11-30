@@ -12,18 +12,18 @@ sources:
   - "Mizuuchi et al. 2022"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Jeden replikator RNA zróżnicował się w sieć pięciu linii w ciągu 1200 godzin.
+One RNA replicator diversified into a network of five lineages within 1,200 hours.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Gdy kopiowanie się zacznie, ekologia szybko za nim podąża.
+Once copying starts, ecology follows quickly.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Rozpoczęto od dostarczonej replikazy i dostarczonego układu translacji.
+Started from a supplied replicase and translation system.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.

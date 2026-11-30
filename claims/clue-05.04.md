@@ -13,18 +13,18 @@ sources:
   - "Mercier et al. 2013"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Bakterie morskie uwalniają pęcherzyki wypełnione DNA, RNA i białkiem. Bakterie bez ściany dzielą się przez pączkowanie błony, bez maszynerii podziałowej.
+Marine bacteria shed vesicles loaded with DNA, RNA and protein. Wall-less bacteria divide by blebbing with no division machinery.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Biosfera zalewa swoje otoczenie kompartmentami, polimerami i enzymami: to najlepiej zaopatrzony staw, jaki kiedykolwiek istniał.
+The biosphere floods its surroundings with compartments, polymers and enzymes: the best-stocked pond that ever existed.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Zwykłe produkty uboczne biologii komórki.
+Ordinary by-products of cell biology.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

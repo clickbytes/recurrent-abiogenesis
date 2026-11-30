@@ -13,18 +13,18 @@ sources:
   - "Herron et al. 2019"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Formy wielokomórkowe wyewoluowały z pojedynczych komórek w ciągu 60 dni u drożdży i w ciągu około 750 pokoleń u glonu poddanego drapieżnictwu.
+Multicellular forms evolved from single cells within 60 days in yeast and within about 750 generations in an alga under predation.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Wielkie przejścia mogą być szybkie.
+Major transitions can be fast.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Zmiany w obrębie istniejących organizmów, korzystające z istniejących genów.
+Changes within existing organisms, using existing genes.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.

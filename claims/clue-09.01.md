@@ -12,18 +12,18 @@ sources:
   - "Yamaguchi et al. 2012"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Parakaryon myojinensis: jedna komórka, zebrana z robaka na głębokości 1240 m i zbadana mikroskopią elektronową. Jej nukleoid jest otoczony pojedynczą błoną, a w jej wnętrzu znajduje się coś, co wygląda na symbionty. Nie pasuje ani do planu prokariotycznego, ani do eukariotycznego.
+Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy. Its nucleoid is enclosed by a single membrane, and it contains what look like symbionts. It fits neither the prokaryotic nor the eukaryotic plan.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Komórka zbudowana według trzeciego planu.
+A cell built on a third plan.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Nietypowy prokariont albo zdegenerowany eukariont. Jeden okaz, brak sekwencji, brak powtórzenia obserwacji.
+An unusual prokaryote or a degenerate eukaryote. One specimen, no sequence, no replication of the observation.
 
-## Ocena
+## Grade
 
-Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **2**: ujęcie standardowe tego nie przewiduje albo przewiduje to tylko z dodatkowym założeniem.
+Certainty **C**: disputed, or an inference of ours. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

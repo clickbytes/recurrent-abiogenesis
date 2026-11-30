@@ -12,18 +12,18 @@ sources:
   - "Menez et al. 2018"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Tryptofan i inne aminokwasy aromatyczne powstały bez udziału życia około 175 m pod dnem morskim w Masywie Atlantis.
+Tryptophan and other aromatic amino acids formed without life about 175 m below the sea floor in the Atlantis Massif.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Pierwszy krok początku przebiega we współczesnej skale.
+The first step of an origin runs in present-day rock.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Prekursor, daleki od układu żywego.
+A precursor, far from a living system.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.

@@ -12,18 +12,18 @@ sources:
   - "Moody et al. 2024"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Wiek LUCA oszacowano na podstawie duplikacji genów starszych niż sam LUCA.
+The age of LUCA was estimated from gene duplications older than LUCA itself.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Zapis czasu sprzed LUCA przetrwał w żyjących genomach i da się go odczytać.
+A record of the time before LUCA survives in living genomes and can be read.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Ten sam zapis pasuje do jednej linii.
+The same record fits a single lineage.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.

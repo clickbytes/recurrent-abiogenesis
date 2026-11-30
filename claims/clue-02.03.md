@@ -12,18 +12,18 @@ sources:
   - "Gianni et al. 2026"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Rybozym o długości 45 nukleotydów kopiuje siebie i swoją nić komplementarną.
+A ribozyme of 45 nucleotides copies itself and its complement.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Próg dla RNA, które wytwarza RNA, jest niski.
+The threshold for an RNA that makes RNA is low.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Wydajność bliska 0,2% w 72 dni, w osobnych reakcjach.
+Yield near 0.2% in 72 days, in separate reactions.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.

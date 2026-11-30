@@ -13,18 +13,18 @@ sources:
   - "Fontana and Schuster 1998"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Odwzorowanie sekwencji RNA na kształt jest silnie obciążone: stosunkowo nieliczne struktury są częste, a większość jest rzadka, każdą częstą strukturę można osiągnąć z dowolnej sekwencji przez znacznie mniej mutacji, niż wynosi długość łańcucha, a sekwencje zwijające się w ten sam kształt tworzą sieci, które perkolują przez przestrzeń sekwencji.
+The map from RNA sequence to shape is highly biased: relatively few structures are common and most are rare, every common structure can be reached from an arbitrary sequence by far fewer mutations than the chain length, and sequences folding into the same shape form networks that percolate sequence space.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Zbiór kształtów RNA, które da się znaleźć, jest mały i łatwo osiągalny, więc każdy początek przeszukujący przestrzeń sekwencji znajduje tę samą garść.
+The set of findable RNA shapes is small and easy to reach, so any origin searching sequence space finds the same handful.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Własność zwijania RNA, znana od lat 1990., która stosuje się tak samo w obrębie jednej linii.
+A property of RNA folding, known since the 1990s, which applies equally within one lineage.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

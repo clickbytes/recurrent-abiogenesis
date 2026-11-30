@@ -12,18 +12,18 @@ sources:
   - "Dvorak et al. 2014"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Synechococcus, rodzaj jednokomórkowych sinic, okazał się skrajnie polifiletyczny, czego autorzy nie stwierdzili u żadnych innych sinic, i zaproponowali model ewolucji sinic, który cechuje seryjna konwergencja cech.
+Synechococcus, the genus of unicellular cyanobacteria, proved extremely polyphyletic, which the authors found in no other cyanobacteria, and they proposed a model of cyanobacterial evolution characterised by serial convergence of features.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Do tej samej prostej formy komórki dochodzą wielokrotnie niespokrewnione linie, więc podobna forma nie jest dowodem bliskiego pokrewieństwa.
+The same simple cell form is arrived at repeatedly by unrelated lineages, so similar form is not evidence of close kinship.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Konwergencja w obrębie jednego drzewa, napędzana tą samą ekologią; rodzaj jest artefaktem taksonomicznym.
+Convergence within one tree, driven by the same ecology; the genus is a taxonomic artefact.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.

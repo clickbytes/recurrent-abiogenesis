@@ -8,23 +8,23 @@ strength: none
 status: recorded
 introduced: v1.7-or-earlier
 cites: []
-uncited_because: "źródłem jest własne rozumowanie tej pracy albo własność metody, a nie publikacja"
+uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
 sources:
-  - "Sekcje 11.2 i 13"
+  - "Sections 11.2 and 13"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Wspólny rodowód sprawdzono sekwencją tylko dla organizmów żyjących i nielicznych niedawnych szczątków. Każdy inny gatunek jest umieszczony w drzewie na podstawie formy, rozwoju albo biomarkerów.
+Shared ancestry has been tested by sequence only for living organisms and a few recent remains. Every other species is placed in the tree by form, development or biomarkers.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Większość gatunków, które kiedykolwiek żyły, jest w drzewie na mocy podobieństwa, a podobieństwo jest tym, co Linia 11 pokazuje jako zawodne.
+Most species that ever lived are in the tree by resemblance, and resemblance is what Line 11 shows to be unreliable.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Forma, rozwój i biomarkery są wiarygodne dla grup, o które chodzi, i dla żadnej z nich nie istnieje poważne alternatywne umiejscowienie.
+Form, development and biomarkers are reliable for the groups in question, and no serious alternative placement exists for any of them.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

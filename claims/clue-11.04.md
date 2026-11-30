@@ -13,18 +13,18 @@ sources:
   - "Vasas et al. 2015"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Sieci, które dziedziczą skład, rozmnażają się i nie mogą odejść od wbudowanego w nie stanu stacjonarnego.
+Networks that inherit composition reproduce, and cannot depart from their built-in steady state.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Chemia może kopiować samą siebie bez końca, nigdy nie ewoluując.
+Chemistry can copy itself indefinitely without ever evolving.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Wynik modelowy; rzeczywiste sieci z chemią kowalencyjną mogą wypaść lepiej.
+A model result; real networks with covalent chemistry may do better.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.

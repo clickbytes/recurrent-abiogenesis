@@ -13,18 +13,18 @@ sources:
   - "Nature Communications 2026"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Obeliski to RNA o długości około 1 kb, których odczyty sekwencjonowania składają się w koła (koliste złożenie samo nie dowodzi cząsteczki zamkniętej kowalencyjnie, a ich odkrywcy piszą "apparently circular"), bez podobieństwa sekwencji ani struktury do jakiegokolwiek znanego czynnika. W 2024 skatalogowano blisko 30 000 rodzajów w mikrobiomach człowieka; przegląd z 2025 wykazał, że są rozpowszechnione w oceanie, gdzie we frakcji prokariotycznej przewyższają liczebnością wirusy RNA, a przegląd z 2026 zidentyfikował odrębną rodzinę w geotermalnych kwaśnych gorących źródłach w Japonii. Klasa koduje jedno białko, Oblin-1, prawdopodobnie niezbędne do replikacji. Gospodarza zidentyfikowano tylko dla jednego obelisku: Obelisk-S.s, w *Streptococcus sanguinis*, gdzie występuje on jako wewnątrzkomórkowa populacja małych kolistych RNA.
+Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles (a circular assembly does not by itself show a covalently closed molecule, and their discoverers write "apparently circular"), with no sequence or structural similarity to any known agent. Nearly 30,000 kinds were catalogued in human microbiomes in 2024; a 2025 survey found them widespread in the ocean, where they exceed RNA viruses in the prokaryotic fraction, and a 2026 survey identified a distinct family in geothermal acidic hot springs in Japan. The class encodes a single protein, Oblin-1, probably essential for replication. A host has been identified for one obelisk only: Obelisk-S.s, in *Streptococcus sanguinis*, where it exists as an intracellular population of small circular RNAs.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Cała klasa replikatorów bez wykrywalnego rodowodu, obecna na całym świecie i nieznana jeszcze dwa lata temu.
+A whole class of replicators with no detectable ancestry, present worldwide and unknown until two years ago.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Szybko ewoluujące pochodne nieznanych elementów; rodowód zatarty przez dywergencję.
+Fast-evolving derivatives of unknown elements; ancestry lost to divergence.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **2**: ujęcie standardowe tego nie przewiduje albo przewiduje to tylko z dodatkowym założeniem.
+Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

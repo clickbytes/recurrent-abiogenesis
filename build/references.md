@@ -1,10 +1,10 @@
-# Bibliografia
+# References
 
-**Generowane z `references.bib` przez `tools/refs.py --render`. Nie edytować ręcznie.**
+**Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Przy każdym wpisie zapisany jest poziom odczytu: jak daleko ta praca przeczytała źródło, a nie własność publikacji.
+Reading level is recorded for every entry: how far this work read the source, not a property of the publication.
 
-| Poziom odczytu | Wpisy |
+| Reading level | Entries |
 | --- | --- |
 | `full-text` | 12 |
 | `abstract` | 32 |
@@ -12,7 +12,7 @@ Przy każdym wpisie zapisany jest poziom odczytu: jak daleko ta praca przeczyta�
 | `secondary` | 26 |
 | `unstated` | 123 |
 
-## Wpisy
+## Entries
 
 - **`gse63586`** — NCBI GEO series GSE63586: samples GSM1553177 and GSM1553178, runs SRX767062 and SRX767063
 - **`satelliterecords`** — GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1

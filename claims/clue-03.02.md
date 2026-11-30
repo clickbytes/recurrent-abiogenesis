@@ -14,18 +14,18 @@ sources:
   - "Yuan and Hochschild 2017"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Priony nie ograniczają się do chorób. W przeglądzie 690 dzikich szczepów drożdży prion [PSI+] znaleziono w 10 z nich, a [RNQ+] w 43, czyli w 1,45 i 6,23 procent; liczby podawane we wcześniejszych wersjach, 1 i około 6 procent, pochodziły z komentarza, a teraz podano liczby pierwotne. Białko Clostridium botulinum tworzy prion, znaleziony przez przeszukanie około 60 000 genomów bakteryjnych.
+Prions are not confined to disease. A survey of 690 wild yeast strains found the [PSI+] prion in 10 of them and [RNQ+] in 43, which is 1.45 and 6.23 percent; the figures quoted in earlier versions, 1 and about 6 percent, came from a commentary and the primary counts are now given. A protein of Clostridium botulinum forms a prion, found by screening about 60,000 bacterial genomes.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Dziedziczenie oparte na białku jest w przyrodzie rozpowszechnione i nie jest artefaktem laboratoryjnym ani wyłącznie patologią.
+Protein-based heredity is widespread in nature, not a laboratory artefact or only a pathology.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Mechanizm regulacji wewnątrz znanych organizmów.
+A mechanism of regulation inside known organisms.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

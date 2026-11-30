@@ -12,18 +12,18 @@ sources:
   - "Vetsigian, Woese and Goldenfeld 2006"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Model wczesnego życia jako wspólnot wymieniających się genami daje jeden uniwersalny kod bez jednego przodka.
+A model of early life as gene-sharing communities yields a single universal code without a single ancestor.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Uniwersalny kod jest tym, co uzgodniło wiele wczesnych linii, a nie tym, co przekazała w spadku jedna linia.
+The universal code is what many early lineages agreed on, not what one lineage bequeathed.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Model, a nie obserwacja; wspólne sekwencje białek nadal wskazują na wspólne pochodzenie.
+A model, not an observation; shared protein sequences still point to common descent.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.

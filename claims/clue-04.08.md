@@ -13,18 +13,18 @@ sources:
   - "Ling et al. 2025"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Bakterie i fagi wytwarzają RNA, które bez białka zwijają się w klatki większe od rybosomu. Ich funkcja jest nieznana.
+Bacteria and phages make RNAs that fold, without protein, into cages larger than a ribosome. Their function is unknown.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Złożone maszyny RNA tego rodzaju, jakich potrzebowałoby życie oparte na RNA, nadal istnieją.
+Elaborate RNA machines of the kind an RNA-based life would need still exist.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Nietypowe niekodujące RNA zwykłych komórek.
+Unusual non-coding RNAs of ordinary cells.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.

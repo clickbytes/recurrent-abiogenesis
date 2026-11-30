@@ -12,18 +12,18 @@ sources:
   - "Heuer et al. 2020"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Osad cieplejszy niż 45 stopni C zawiera strefy o miąższości do 192 m bez wykrywalnych komórek, podczas gdy w pobliżu życie utrzymuje się w 120 stopniach C.
+Sediment hotter than 45 degrees C holds zones up to 192 m thick with no detectable cells, while life persists nearby at 120 degrees C.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Ciepła, mokra, bogata w związki organiczne skała istnieje tam, gdzie nic nie zjada przybysza.
+Warm, wet, organic-rich rock exists where nothing eats a newcomer.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Jałowe, ponieważ warunki są wrogie każdej chemii tego rodzaju, a nie tylko komórkom.
+Sterile because conditions are hostile to any chemistry of this kind, not only to cells.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

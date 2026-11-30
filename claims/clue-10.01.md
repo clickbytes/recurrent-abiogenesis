@@ -13,18 +13,18 @@ sources:
   - "Gago et al. 2009"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Autor propozycji, że wiroidy są reliktami świata RNA, później nie znalazł jednoznacznych dowodów dawnego początku i zasugerował, że mogły wyewoluować de novo w czasach bliższych. Ich tempo mutacji jest dość wysokie, by przepisać pozycje niepodlegające ograniczeniom w ciągu około tysiąca rund kopiowania (nasze oszacowanie), więc brak podobieństwa nie mówi nic o wieku.
+The author of the proposal that viroids are relics of an RNA world later found no unequivocal evidence of ancient origin and suggested that they may have evolved de novo more recently. Their mutation rate is high enough to rewrite unconstrained positions within about a thousand rounds of copying (our estimate), so absence of similarity says nothing about age.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Najlepiej znani kandydaci na młode replikatory nie mają wykazanej dawności, według świadectwa samego autora propozycji.
+The best-known candidates for young replicators have no demonstrated antiquity, on the testimony of the proposal's own author.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Struktura jest zachowywana przez selekcję nawet wtedy, gdy sekwencja nie jest; niedawny początek jest równie niewykazany.
+Structure is conserved by selection even when sequence is not; a recent origin is equally undemonstrated.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **2**: ujęcie standardowe tego nie przewiduje albo przewiduje to tylko z dodatkowym założeniem.
+Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

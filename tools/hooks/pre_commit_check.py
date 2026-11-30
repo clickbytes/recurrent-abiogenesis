@@ -74,14 +74,10 @@ def unstaged_generated():
 
 def run_check():
     return subprocess.run([sys.executable, "-I", os.path.join(ROOT, "build.py"), "--check"],
-                          capture_output=True, encoding="utf-8", errors="replace", cwd=ROOT)
+                          capture_output=True, text=True, cwd=ROOT)
 
 
 def block(lines, as_hook):
-    try:
-        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
-    except (AttributeError, ValueError):
-        pass
     print("\n".join(lines), file=sys.stderr)
     return 2 if as_hook else 1
 
@@ -108,20 +104,20 @@ def main():
 
     if result.returncode != 0:
         failures = [line.strip() for line in (result.stdout + result.stderr).split("\n")
-                    if "BŁĄD" in line]
-        return block(["build.py --check się nie powiodło, więc ten commit został odrzucony."]
+                    if "FAIL" in line]
+        return block(["build.py --check failed, so this commit was refused."]
                      + ["  " + f for f in failures[:8]]
                      + ["",
-                        "Uruchom `python build.py`, potem dodaj do indeksu odtworzony wynik,",
-                        "albo napraw źródła, które wskazuje komunikat."], as_hook)
+                        "Run `python build.py`, then stage the regenerated output,",
+                        "or fix the sources the failure names."], as_hook)
 
     if loose:
-        return block(["Sprawdzenia przechodzą, ale pliki generowane nie są w indeksie:"]
+        return block(["The checks pass, but generated files are not staged:"]
                      + ["  " + rel for rel in loose]
                      + ["",
-                        "`build.py --check` naprawia nieaktualny wynik budowania, gdy go porównuje,",
-                        "więc commit teraz zapisałby wynik starszy od źródeł.",
-                        "Dodaj je przez `git add` i zatwierdź ponownie."], as_hook)
+                        "`build.py --check` repairs a stale build as it compares it,",
+                        "so committing now would record a build older than its sources.",
+                        "Stage them with `git add` and commit again."], as_hook)
 
     return 0
 

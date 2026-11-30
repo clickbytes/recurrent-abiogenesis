@@ -12,18 +12,18 @@ sources:
   - "Szollosi et al. 2013"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Drzewa genów zapisują transfery z linii, które wymarły albo nie zostały opróbowane. W jednym badaniu 36 sinic 28% transferów niosło tę sygnaturę.
+Gene trees record transfers from lineages that are extinct or unsampled. In one study of 36 cyanobacteria, 28% of transfers carried that signature.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Genomy przechowują geny z linii, które zniknęły, a niektóre z nich mogły być sąsiadami LUCA.
+Genomes hold genes from vanished lineages, some of which could be LUCA's neighbours.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Dawcy, którzy zniknęli, byli zwykłymi krewnymi w obrębie tego samego drzewa.
+The vanished donors were ordinary relatives within the same tree.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

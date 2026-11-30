@@ -26,11 +26,6 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 PY = sys.executable
-for _stream in (sys.stdout, sys.stderr):
-    try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
-    except (AttributeError, ValueError):
-        pass
 
 
 # Read and write bytes, not text. These tests edit real files in the
@@ -62,13 +57,13 @@ def validator(sources_only=True):
 # no file is no better than a crash.
 CASES = [
     dict(check="questions", rel="research/functional-memory/questions/FM-Q03.md",
-         find="needs: [data]", repl="needs: []", says="FM-Q03.md ma puste pole needs"),
+         find="needs: [data]", repl="needs: []", says="FM-Q03.md has an empty needs"),
     dict(check="questions", rel="research/functional-memory/questions/FM-Q03.md",
-         find="needs: [data]", repl="needs: [datum]", says="FM-Q03.md ma needs 'datum'"),
+         find="needs: [data]", repl="needs: [datum]", says="FM-Q03.md needs 'datum'"),
     dict(check="questions", rel="research/functional-memory/questions/FM-Q03.md",
-         find="id: FM-Q03", repl="id: FM-Q02", says="FM-Q03.md wymaga zgodnego"),
+         find="id: FM-Q03", repl="id: FM-Q02", says="FM-Q03.md requires a matching"),
     dict(check="questions", rel="research/functional-memory/QUESTIONS.md",
-         find="| FM-Q01 |", repl="| FM-Q999 |", says="deklaruje FM-Q999 bez"),
+         find="| FM-Q01 |", repl="| FM-Q999 |", says="declares FM-Q999 without"),
     dict(check="frontmatter",
          rel="claims/clue-01.01.md",
          find="certainty: A\n", repl="",
@@ -101,7 +96,7 @@ CASES = [
     dict(check="cites",
          rel="references.bib",
          find="@article{tutolo2024,", repl="@article{haas2024,",
-         says="występuje 2 razy"),
+         says="entries under the key"),
     dict(check="decisions",
          rel="decisions/D-0009.md",
          find="status: superseded", repl="status: accepted",
@@ -119,11 +114,11 @@ CASES = [
     dict(check="questions",
          rel="questions/Q-004.md",
          find="needs: [laboratory]", repl="needs: [bench]",
-         says="dozwolone są"),
+         says="not one of"),
     dict(check="questions",
          rel="questions/Q-004.md",
          find="needs: [laboratory]", repl="needs: []",
-         says="puste pole needs"),
+         says="empty needs field"),
     dict(check="levels",
          rel="register/M2.md",
          find="level: 3", repl="level: 4",
@@ -131,11 +126,11 @@ CASES = [
     dict(check="levels",
          rel="register/M2.md",
          find="level: 3", repl="level: four",
-         says="dozwolone są"),
+         says="not one of"),
     dict(check="levels",
          rel="register/M2.md",
          find="novelty: undetermined", repl="novelty: strong",
-         says="sensie mocnym"),
+         says="strong sense"),
     dict(check="levels",
          rel="register/M2.md",
          find="novelty: undetermined", repl="novelty: brand-new",
@@ -180,15 +175,15 @@ CASES = [
     dict(check="paths", sources_only=False,
          rel="analysis/README.md",
          find="](exposure.py)", repl="](missing-calculation.py)",
-         says="analysis/README.md prowadzi do missing-calculation.py"),
+         says="analysis/README.md links to missing-calculation.py"),
     dict(check="paths", sources_only=False,
          rel="analysis/README.md",
          find="](exposure.py)", repl="](README.md)",
-         says="analysis/README.md nie ma odnośnika do analysis/exposure.py"),
+         says="analysis/README.md has no link to analysis/exposure.py"),
     dict(check="paths", sources_only=False,
          rel="CLAUDE.md",
          find="](analysis/README.md)", repl="](README.md)",
-         says="CLAUDE.md nie ma odnośnika do analysis/README.md"),
+         says="CLAUDE.md has no link to analysis/README.md"),
 ]
 
 BUILD_CASE = dict(
@@ -204,8 +199,8 @@ def failed_checks(output):
     """The set of check names that reported a failure."""
     names = set()
     for line in output.splitlines():
-        if "BŁĄD" in line:
-            parts = line.split("BŁĄD", 1)[1].split()
+        if "FAIL" in line:
+            parts = line.split("FAIL", 1)[1].split()
             if parts:
                 names.add(parts[0])
     return names
@@ -216,21 +211,21 @@ def run_case(case, sources_only=True):
     find, repl = case["find"].encode("utf-8"), case["repl"].encode("utf-8")
     original = read(rel)
     if find not in original:
-        return False, ("%s: tekstu do zepsucia nie ma już w %s, więc ten "
-                       "przypadek niczego nie sprawdza" % (case["check"], rel))
+        return False, ("%s: the text to break is not in %s any more, so this "
+                       "case tests nothing" % (case["check"], rel))
     try:
         write(rel, original.replace(find, repl, 1))
         code, out = validator(sources_only=sources_only)
         fired = failed_checks(out)
         if code == 0:
-            return False, "%s: walidator przeszedł mimo zepsutego %s" % (case["check"], rel)
+            return False, "%s: the validator passed with %s broken" % (case["check"], rel)
         if case["check"] not in fired:
-            return False, ("%s: to sprawdzenie miało zawieść; zawiodło: %s"
-                           % (case["check"], ", ".join(sorted(fired)) or "nic"))
+            return False, ("%s: expected that check to fail; what failed was %s"
+                           % (case["check"], ", ".join(sorted(fired)) or "nothing"))
         line = next((l for l in out.splitlines()
-                     if "BŁĄD" in l and case["check"] in l), "")
+                     if "FAIL" in l and case["check"] in l), "")
         if case["says"] not in line:
-            return False, ("%s: komunikat nie wymienia %r\n      %s"
+            return False, ("%s: message does not mention %r\n      %s"
                            % (case["check"], case["says"], line.strip()))
         return True, line.strip()
     finally:
@@ -240,36 +235,36 @@ def run_case(case, sources_only=True):
 def main():
     code, _ = validator()
     if code != 0:
-        print("Walidator już zawodzi; najpierw napraw repozytorium, "
-              "potem uruchom te testy.")
+        print("The validator is already failing; fix the repository before "
+              "running these tests.")
         return 2
 
     width = max(len(c["check"]) for c in CASES + [BUILD_CASE])
     bad = 0
     for case in CASES:
         passed, detail = run_case(case, sources_only=case.get("sources_only", True))
-        print("  %-13s %-*s %s" % ("widziane" if passed else "NIE WIDZIANE",
-                                   width, case["check"], detail))
+        print("  %-7s %-*s %s" % ("seen" if passed else "NOT SEEN",
+                                  width, case["check"], detail))
         bad += 0 if passed else 1
 
     # The build check compares the committed build against the sources, so it
     # cannot run under --sources-only, and it rewrites build/ when it fires.
     passed, detail = run_case(BUILD_CASE, sources_only=False)
-    print("  %-13s %-*s %s" % ("widziane" if passed else "NIE WIDZIANE",
-                               width, "build", detail))
+    print("  %-7s %-*s %s" % ("seen" if passed else "NOT SEEN",
+                              width, "build", detail))
     bad += 0 if passed else 1
     subprocess.run([PY, "-I", "build.py"], cwd=ROOT, capture_output=True)
 
     code, out = validator(sources_only=False)
     if code != 0:
-        print("\nRepozytorium nie wróciło do czystego stanu. Niepowodzenia:")
+        print("\nThe repository did not come back clean. Failures:")
         print(out)
         return 2
 
-    print("\nPrzypadków: %d z %d. Każde sprawdzenie zostało zobaczone, jak zawodzi, "
-          "z komunikatem wskazującym plik." % (len(CASES) + 1 - bad, len(CASES) + 1))
+    print("\n%d of %d cases, covering every check, have now been seen to fail with a message that "
+          "names the file." % (len(CASES) + 1 - bad, len(CASES) + 1))
     if bad:
-        print("Przypadków, które nie pokazały swojego sprawdzenia: %d." % bad)
+        print("%d case(s) did not demonstrate their check." % bad)
     return 1 if bad else 0
 
 

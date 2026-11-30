@@ -13,18 +13,18 @@ sources:
   - "Ghafari et al. 2021"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Kalibracje na datowanych próbkach dają skale czasowe wirusów znacznie krótsze niż te uzyskane przy założeniu, że wirusy rozdzielały się wtedy, gdy rozdzielali się ich gospodarze.
+Calibrations on dated samples give virus timescales much shorter than those obtained by assuming that viruses split when their hosts split.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Stare daty wirusów zależą od założenia o współdywergencji.
+The old dates of viruses depend on an assumption of co-divergence.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Sekwencje wirusowe zachowane w genomach gospodarzy niezależnie potwierdzają wielki wiek niektórych rodzin.
+Viral sequences preserved in host genomes confirm great age for some families independently.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

@@ -13,18 +13,18 @@ sources:
   - "Di Giulio 2009"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Nanoarchaeum equitans składa kilka tRNA z połówek kodowanych przez osobne geny.
+Nanoarchaeum equitans assembles several tRNAs from halves encoded by separate genes.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Molekularna skamieniałość tego, jak tRNA powstało po raz pierwszy.
+A molecular fossil of how tRNA first formed.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Produkt uboczny skrajnej redukcji genomu; oba poglądy są opublikowane.
+A by-product of extreme genome reduction; both views are published.
 
-## Ocena
+## Grade
 
-Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.

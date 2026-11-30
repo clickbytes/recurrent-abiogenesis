@@ -12,18 +12,18 @@ sources:
   - "Aguera y Arcas et al. 2024"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Samoreplikujące się programy powstają z losowego kodu bez funkcji dostosowania.
+Self-replicating programs arise from random code with no fitness function.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Pojawianie się replikatorów jest ogólną własnością układów oddziałujących.
+The appearance of replicators is a general property of interacting systems.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Analogia cyfrowa, w której nie ma chemii.
+A digital analogy with no chemistry in it.
 
-## Ocena
+## Grade
 
-Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.

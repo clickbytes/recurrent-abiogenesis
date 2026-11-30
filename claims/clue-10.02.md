@@ -13,18 +13,18 @@ sources:
   - "Kuo and Ochman 2009"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Bakteryjne zegary molekularne nie mają własnej kalibracji. Tempa przyjmowano z eukariontów albo ze zdarzeń geologicznych, a porównane między liniami różniły się na tyle szeroko, że autorzy ostrzegli przed zegarem uniwersalnym.
+Bacterial molecular clocks have no calibration of their own. Rates were assumed from eukaryotes or from geological events, and when compared across lineages they varied widely enough that the authors warned against a universal clock.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Dla większości mikroorganizmów i dla wszystkich replikatorów wieku nigdy nie zmierzono. Nasza hipoteza potrzebuje zmierzonych wieków i zarzut wobec niej również.
+For most microbes and all replicators, an age has never been measured. Our hypothesis needs measured ages and so does the objection to it.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Uzyskane daty są zgrubne, ale nie systematycznie błędne, a niezależne dowody kopalne i izotopowe ograniczają głębokie drzewo.
+The resulting dates are rough but not systematically wrong, and independent fossil and isotopic evidence constrains the deep tree.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **2**: ujęcie standardowe tego nie przewiduje albo przewiduje to tylko z dodatkowym założeniem.
+Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

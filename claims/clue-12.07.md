@@ -12,18 +12,18 @@ sources:
   - "Salehi-Ashtiani and Szostak 2001"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Rybozym hammerhead występuje sporadycznie u silnie rozbieżnych organizmów: u wiroidów roślinnych, traszki, schistosom i świerszczy jaskiniowych.
+The hammerhead ribozyme occurs sporadically in highly divergent organisms: plant viroids, a newt, schistosomes, cave crickets.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Rozkład bez wzorca filogenetycznego jest tym, co daje powtarzane wynalezienie.
+A distribution with no phylogenetic pattern is what repeated invention produces.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Bardzo wczesna ewolucja motywu, przy czym wszystkie dzisiejsze przykłady pochodzą od jednego protoplasty; autorzy podają oba odczytania.
+Very early evolution of the motif, with all extant examples descended from one progenitor; the authors state both readings.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.

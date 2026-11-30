@@ -12,18 +12,18 @@ sources:
   - "Glavin et al. 2025"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Próbki przywiezione z planetoidy Bennu zawierały 14 z 20 aminokwasów białkowych i wszystkie pięć zasad azotowych, powstałe bez udziału życia.
+Samples returned from asteroid Bennu contained 14 of the 20 protein amino acids and all five nucleobases, formed without life.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Zestaw startowy jest ten sam wszędzie tam, gdzie zachodzi ta chemia, więc osobne początki zaczynałyby od tego samego alfabetu.
+The starting kit is the same wherever this chemistry runs, so separate origins would begin with the same alphabet.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Wspólne materiały wyjściowe nie pociągają za sobą wspólnych wyników.
+Shared starting materials do not imply shared outcomes.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

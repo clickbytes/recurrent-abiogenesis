@@ -66,8 +66,8 @@ def render_claims(thread):
     rows = [(fm, body) for _, fm, body in atoms.load("claims") if fm["thread"] == thread]
     rows.sort(key=lambda r: natural(r[0]["id"]))
     if not rows:
-        return "*W tym wątku nie ma numerowanych przesłanek.*"
-    out = ["| Nr | Przesłanka | Jak to czytać przy hipotezie | Wyjaśnienie standardowe | Ocena | Siła | Źródło |",
+        return "*No numbered clues in this thread.*"
+    out = ["| No. | Clue | Reading under the hypothesis | Standard explanation | Grade | Tag | Source |",
            "| --- | --- | --- | --- | --- | --- | --- |"]
     for fm, body in rows:
         out.append("| %s | %s | %s | %s | %s%s | %s | %s |" % (
@@ -82,7 +82,7 @@ def render_claims(thread):
 def render_conjectures():
     rows = [(fm, body) for _, fm, body in atoms.load("conjectures")]
     rows.sort(key=lambda r: natural(r[0]["id"]))
-    out = ["| ID | Co jeśli | Przesłanki | Test | Stan obecny |",
+    out = ["| ID | What if | Clues | Test | Standing today |",
            "| --- | --- | --- | --- | --- |"]
     for fm, body in rows:
         out.append("| %s | %s | %s | %s | %s |" % (
@@ -100,7 +100,7 @@ REGISTER_ORDER = "MRPCXGLK"
 def render_register():
     rows = [(fm, body) for _, fm, body in atoms.load("register")]
     rows.sort(key=lambda r: (REGISTER_ORDER.index(r[0]["id"][0]), natural(r[0]["id"])))
-    out = ["| ID | Obiekt | Wielkość | Sygnatury | Poziom | Kryterium odrzucenia |",
+    out = ["| ID | Entity | Size | Signatures | Level | Kill criterion |",
            "| --- | --- | --- | --- | --- | --- |"]
     for fm, body in rows:
         out.append("| %s | %s | %s | %s | %s | %s |" % (
@@ -120,13 +120,13 @@ def render_novelty():
     """
     rows = [fm for _, fm, _ in atoms.load("register") if fm]
     labels = [
-        ("science", "Nowy dla nauki", "wcześniej nieopisany; nie mówi nic o początku"),
-        ("state", "Nowy stan dziedziczny", "Sekcja 1.4: nie początek układu żywego"),
-        ("unit", "Nowa jednostka propagacji", "istniejący wcześniej materiał przekazujący swoje warianty w inny sposób albo partnerzy tworzący jedną rozmnażającą się organizację"),
-        ("strong", "Abiogeneza w sensie mocnym", "układ dziedziczny z chemii nieożywionej, niedziedziczący po żadnej istniejącej linii"),
-        ("undetermined", "Nierozstrzygnięte", "to, co ten rejestr ma przechowywać"),
+        ("science", "New to science", "previously undescribed; says nothing about origin"),
+        ("state", "A new heritable state", "Section 1.4: not the beginning of a living system"),
+        ("unit", "A new unit of propagation", "pre-existing material transmitting its variants a different way, or partners forming one reproducing organisation"),
+        ("strong", "Abiogenesis in the strong sense", "a hereditary system from non-living chemistry, inheriting from no existing lineage"),
+        ("undetermined", "Undetermined", "what this register exists to hold"),
     ]
-    out = ["| Znaczenie słowa „nowy” | Wpisy | Co stwierdza |",
+    out = ["| Meaning of *new* | Records | What it asserts |",
            "| --- | --- | --- |"]
     for key, name, gloss in labels:
         n = sum(1 for fm in rows if str(fm.get("novelty")) == key)
@@ -144,9 +144,9 @@ def render_physical():
     rows = [fm for _, fm, _ in atoms.load("questions")
             if fm and fm["status"] in ("open", "proposed")]
     ORDER = ("laboratory", "field", "access", "person")
-    LABEL = {"laboratory": "Laboratorium", "field": "Teren", "access": "Dostęp",
-             "person": "Druga osoba"}
-    out = ["| Potrzebuje | Pytanie | Potrzebuje także |", "| --- | --- | --- |"]
+    LABEL = {"laboratory": "Bench", "field": "Field", "access": "Access",
+             "person": "A second person"}
+    out = ["| Needs | Question | Also needs |", "| --- | --- | --- |"]
     seen = set()
     for key in ORDER:
         for fm in sorted((f for f in rows if key in atoms.aslist(f, "needs")),
@@ -165,10 +165,10 @@ def render_physical():
     data_only = [f for f in rows if atoms.aslist(f, "needs") == ["data"]]
     waiting = [f for f in rows
                if f["id"] not in seen and atoms.aslist(f, "needs") != ["data"]]
-    out.append("Z %d żywych pytań samych danych potrzebuje %d. Wymienione powyżej (%d) "
-               "potrzebują przyrządu, sezonu albo dostępu. Dalsze %d czeka na decyzję "
-               "albo na inną osobę i jest w J.4."
-               % (len(rows), len(data_only), len(seen), len(waiting)))
+    out.append("%d of the %d live questions need data alone. The %d above need an "
+               "instrument, a season or access. A further %d wait on a decision or "
+               "on another person, and are in J.4."
+               % (len(data_only), len(rows), len(seen), len(waiting)))
     return "\n".join(out)
 
 
@@ -189,9 +189,9 @@ def render_questions():
             if stands:
                 parts.append(stands)
             if closes:
-                parts.append("*Co by je zamknęło:* " + closes)
+                parts.append("*What would close it:* " + closes)
             if caveat:
-                parts.append("*Zastrzeżenie:* " + caveat)
+                parts.append("*Caveat:* " + caveat)
             out.append(" ".join(parts))
         out.append("")
     return "\n".join(out).rstrip()
@@ -212,7 +212,7 @@ def assemble(folder):
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
-            raise SystemExit("ORDER.txt wymienia sekcję, której nie ma: %s/%s"
+            raise SystemExit("ORDER.txt names a section that does not exist: %s/%s"
                              % (folder, name))
         text = atoms.read_text(path)
 
@@ -313,7 +313,7 @@ def to_html(title, *docs):
       a { color:#58a6ff }
     }
     """
-    return ("<!doctype html>\n<html lang=\"pl\"><head><meta charset=\"utf-8\">\n"
+    return ("<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n"
             "<title>%s</title>\n<style>%s</style></head><body>\n%s\n</body></html>\n"
             % (html.escape(title), style, "\n".join(body)))
@@ -329,16 +329,16 @@ def main():
     atoms.write_text(os.path.join(ROOT, "build", "companion.md"), comp)
 
     def describe(c):
-        return ", ".join("%d %s" % (v, k) for k, v in c.items() if v) or "bez znaczników"
+        return ", ".join("%d %s" % (v, k) for k, v in c.items() if v) or "no markers"
 
-    print("build/paper.md        %6d wierszy; wyrenderowano: %s" % (paper.count("\n"), describe(c1)))
-    print("build/supplements.md  %6d wierszy; wyrenderowano: %s" % (sups.count("\n"), describe(c2)))
-    print("build/companion.md    %6d wierszy; wyrenderowano: %s" % (comp.count("\n"), describe(c3)))
+    print("build/paper.md        %6d lines; rendered: %s" % (paper.count("\n"), describe(c1)))
+    print("build/supplements.md  %6d lines; rendered: %s" % (sups.count("\n"), describe(c2)))
+    print("build/companion.md    %6d lines; rendered: %s" % (comp.count("\n"), describe(c3)))
 
     if "--no-html" not in sys.argv:
         page = to_html("Recurrent Abiogenesis on Earth", paper, "\n---\n", sups)
         atoms.write_text(os.path.join(ROOT, "build", "paper.html"), page)
-        print("build/paper.html      %6d bajtów" % len(page))
+        print("build/paper.html      %6d bytes" % len(page))
 
     both = paper + sups + comp
     problems = []
@@ -346,25 +346,25 @@ def main():
     # supplements; the supplements also hold version tables whose first cell
     # looks like a clue number, so each kind is counted where it belongs.
     for label, pattern, folder, where in (
-            ("przesłanek", r"^\| \d+\.\d+ \|", "claims", paper),
-            ("przypuszczeń", r"^\| W\d+ \|", "conjectures", paper),
-            ("wpisów rejestru", r"^\| [%s]\d \|" % REGISTER_ORDER, "register", sups)):
+            ("claim", r"^\| \d+\.\d+ \|", "claims", paper),
+            ("conjecture", r"^\| W\d+ \|", "conjectures", paper),
+            ("register record", r"^\| [%s]\d \|" % REGISTER_ORDER, "register", sups)):
         rendered = len(re.findall(pattern, where, re.M))
         have = len(atoms.load(folder))
         if rendered != have:
-            problems.append("wyrenderowano %d wierszy %s z %d rekordów" % (rendered, label, have))
+            problems.append("%d %s rows rendered from %d atoms" % (rendered, label, have))
     left = ANY_MARKER.search(both)
     if left:
-        problems.append("w wyniku został niewyrenderowany znacznik: %s"
+        problems.append("an unrendered marker remains in the output: %s"
                         % left.group(0))
     # The novelty table is a summary, so its rows are not counted by the
     # patterns above; its own total is checked against the records instead.
     for m in re.finditer(r"^\| \| \*\*(\d+)\*\* \| \|$", comp, re.M):
         if int(m.group(1)) != len(atoms.load("register")):
-            problems.append("tabela znaczeń słowa „nowy” sumuje się do %s przy %d wpisach"
+            problems.append("the novelty table totals %s against %d records"
                             % (m.group(1), len(atoms.load("register"))))
     if problems:
-        print("\nNIEZGODNOŚĆ: " + "; ".join(problems))
+        print("\nMISMATCH: " + "; ".join(problems))
         return 1
     return 0
 

@@ -12,18 +12,18 @@ sources:
   - "Lukasik et al. 2018"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Symbiont cykady rozszczepił się na współzależne linie komórkowe co najmniej sześć razy w ciągu czterech milionów lat.
+A cicada symbiont split into interdependent cell lineages at least six times within four million years.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Ta sama reorganizacja komórki powtarza się pod tą samą presją.
+The same reorganisation of a cell recurs under the same pressure.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Ewolucja degeneracyjna w jednej linii.
+Degenerative evolution in one lineage.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.

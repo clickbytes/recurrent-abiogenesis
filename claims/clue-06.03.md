@@ -12,18 +12,18 @@ sources:
   - "Hou et al. 2024"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Wyszukiwanie uwzględniające strukturę znalazło 161 979 domniemanych gatunków wirusów RNA, z których większość była już obecna w publicznych bazach danych.
+A structure-aware search found 161,979 putative RNA virus species, most of them already present in public databases.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Dane, które posiadamy, zawierają obiekty podobne do życia, których nikt nie rozpoznał.
+The data we hold contain life-like entities that nobody recognised.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Wszystkie mają jeden wspólny gen polimerazy i należą do znanych wirusów, co jest przeciwieństwem znaleziska, którego nie da się umiejscowić.
+All of them share one polymerase gene and belong to known viruses, which is the opposite of an unplaceable find.
 
-## Ocena
+## Grade
 
-Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

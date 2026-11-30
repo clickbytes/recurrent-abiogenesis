@@ -13,18 +13,18 @@ sources:
   - "Koonin and Martin 2005"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Archeony i bakterie budują błony z różnych lipidów. Niektóre bakterie mają oba szlaki.
+Archaea and bacteria build membranes from different lipids. Some bacteria carry both pathways.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Błonę wynaleziono dwa razy albo przodek nie miał żadnej z nich.
+The membrane was invented twice, or the ancestor had neither.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Mieszana błona przodka, która później się rozdzieliła, co jest hipotezą wiodącą i osłabia przesłankę.
+A mixed ancestral membrane that later sorted, which is the leading hypothesis and weakens the clue.
 
-## Ocena
+## Grade
 
-Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.
+Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.

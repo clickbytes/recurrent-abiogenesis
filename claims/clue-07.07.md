@@ -12,18 +12,18 @@ sources:
   - "Raup and Valentine 1983"
 ---
 
-## Co zaobserwowano
+## What was observed
 
-Nawet przy dziesięciu początkach jedna ocalała genealogia pozostaje oczekiwanym wynikiem.
+With as many as ten origins, a single surviving genealogy is still the expected outcome.
 
-## Jak to czytać przy hipotezie
+## How it reads under the hypothesis
 
-Jedno drzewo dzisiaj daje się pogodzić z wieloma początkami.
+One tree today is compatible with many beginnings.
 
-## Wyjaśnienie standardowe
+## The standard explanation
 
-Możliwość pogodzenia nie jest dowodem, a obliczenie zakłada, że początki są niezależne i jednakowo dostosowane.
+Compatible is not evidence, and the calculation assumes origins are independent and equally fit.
 
-## Ocena
+## Grade
 
-Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
