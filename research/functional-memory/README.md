@@ -15,6 +15,7 @@ The working candidate is **functional memory**: a history-dependent organisation
 | File | Purpose |
 | --- | --- |
 | [FM-002.md](FM-002.md) | Current synthesis: initiation, loss-limited establishment, empirical bridges and two next theoretical priorities. |
+| [FM-002-PL.md](FM-002-PL.md) | Complete Polish synthesis from the research conversation, preserving findings, interpretation, limitations and next priorities with durable source links. |
 | [SOURCES-FM002.md](SOURCES-FM002.md) | New primary-source reading ledger, pinned data, execution limits and gaps. |
 | [analysis/fm002/README.md](analysis/fm002/README.md) | Four reproducible analyses, source tables and captured results. |
 | [reports/](reports/) | Detailed autocatalytic-network, Liu–Sumpter and empirical audits. |
@@ -36,6 +37,7 @@ python research/functional-memory/analysis/fm002/run_all.py
 - FM-001 (2026-11-30): opened this research track from master commit `bd855fe1d60835e2fca60d9b71c4f8a99d73204e`; distinguished precursor dynamics from origin of life; constructed and checked a bistable renewal counterexample. It narrows the inference rather than establishing a new origin. Direction: against the sufficiency of the proposed precursor criterion; neutral on whether contemporary abiogenesis occurs.
 - FM-002 (2026-11-30): reconstructed a 717-reaction dataset and 40 supplied flux witnesses; derived a conditional dilute-state stability certificate; ran an independent seeded-growth model and 90,000 branching trials; recalculated two final experimental source tables; identified foldamer/replicator switching, mineral history and a source-grounded initiation module as concrete targets. Direction: strengthens conditional mechanisms and rejects several shortcuts to heredity; no empirical update to the natural origination rate.
 - No laboratory work, new natural observations, or empirical rate estimates are claimed. Laboratory tests are prospective and optional for this theory-first programme.
+- FM-002 documentation (2026-11-30): archived the complete Polish synthesis as `FM-002-PL.md`, alongside the previously committed technical report, audit reports, code and analysed source data. Documentation only; no new calculation or change in evidentiary standing.
 
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 
