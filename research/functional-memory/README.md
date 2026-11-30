@@ -1,6 +1,6 @@
 # Functional memory before template replication
 
-**Branch research programme, current iteration FM-006 — 2026-11-30. Research notes and reproducible analyses. No peer review of the branch results.**
+**Branch research programme, current iteration FM-007 — 2026-11-30. Research notes and reproducible analyses. No peer review of the branch results.**
 
 This programme develops the original question of [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis/tree/master): is life still arising, and did it ever stop? It moves the search upstream, to processes that may precede hereditary propagation. It does not redefine ordinary chemistry as life or replace H0a, H0b, S1–S3, or the main manuscript's origination-rate question.
 
@@ -14,8 +14,14 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
+| [FM-007-PL.md](FM-007-PL.md) | Same-object/material/function audit, original isotope-workbook reanalysis and a carrier-specific next step. |
+| [FM-007 methodological report](reports/fm007-linked-renewal.md) | Separates co-observed exchange/function from excluding the residual-old-material explanation; minimum linked record. |
+| [SOURCES-FM007.md](SOURCES-FM007.md) | Natural, synthetic, biological and inorganic comparisons, reading levels, archive limits and supplement corrections. |
+| [analysis/fm007/README.md](analysis/fm007/README.md) | Original Chung Fig. 2 XLSX, checksummed reanalysis, conditional identifiability illustration and retrieval record. |
+| [FM-007-PLAN.md](FM-007-PLAN.md) | Search protocol recorded after initial discovery and before quantitative reanalysis. |
 | [FM-006 droplet, microgel and mineral results (English)](FM-006.md) | Preparation-level thresholds, natural microgel responses and the verified mineral supplements. |
 | [FM-006 population transfer and droplet results (Polish)](FM-006-PL.md) | A complementary analysis of pre-feed vesicle turbidity and observed founder counts, with overlapping C09 workbook measurements. |
+| [K02 follow-up on individual marine gels](reports/k02-single-gel-renewal.md) | Natural gel attachment, repeated recovery of one fibre, and a nine-particle time-series comparison. Identifies the missing measurement of active polymer replacement. |
 | [Master v4.5–4.8 cross-audit](reports/master-cross-audit-2026-11-30.md) | Last Chance Lake as a field setting, the model transfer threshold and the neutral distribution of surviving founders. |
 | [Connections to living cells](reports/links-to-living-systems.md) | Living producers, habitats and functional counterparts for K01–K06 and C09, including the algal pyrenoid and the evidence needed to establish a lineage. |
 | [FM-006 calculations](analysis/fm006/README.md) · [Sources](SOURCES-FM006.md) | Reproduce the per-trace, per-station and DHA calculations and inspect the scope of each source. |
@@ -56,6 +62,7 @@ node research/functional-memory/analysis/fm004/model.js
 node research/functional-memory/analysis/fm005/model.js
 python research/functional-memory/analysis/fm006/audit.py --check
 python research/functional-memory/analysis/fm006/vesicles.py --check
+python research/functional-memory/analysis/fm007/reanalyse_chung2020.py
 python life.py work --fm
 ```
 
@@ -79,6 +86,10 @@ python life.py work --fm
 - The preparatory audit at commit `65b209a` checked the FM-001 transfer threshold, neutral founder-count distribution and exposure arithmetic against master v4.8 (`cd4fc58`). Its planning status describes the snapshot reviewed at that time. [Cross-audit](reports/master-cross-audit-2026-11-30.md)
 
 - FM-006 completed (2026-11-30). The vesicle archive shows a pre-feed turbidity difference in all eight interpretable FR2 generations and 17, 15 and 13 surviving founder families in three drift runs. The parallel analysis measured pH-dependent changes in natural microgels and verified the mineral source and recipient conditions. Both reports analysed the same C09 workbook. Renewal of the material mediating two causally linked functions remains unresolved. [Population transfers](FM-006-PL.md) · [Droplets, microgels and minerals](FM-006.md)
+
+- K02 verification (2026-11-30). Independently checked the reported attachment and fibre observations and reproduced all nine values in the Alcolombri comparison from the original workbook. Clarified that the repeated fibre response does not itself measure material age. The current publisher and PMC workbooks have identical checksums; the depth correction does not change this time-based comparison. The next archive must link the same organisation, function and old/new active material. FM-Q10 remains open. Direction: against the sufficiency of functional recovery as evidence of renewal; neutral on independent origins. [Verification](reports/k02-single-gel-renewal.md#independent-verification-and-next-comparison--2026-11-30).
+
+- FM-007 (2026-11-30): audited linked object identity, active-material age and function. Reproduced an original isotope/functional comparator, identified tracer and sample-linkage limits in close gel systems, and defined the residual-material test without requiring complete replacement. Natural-gel renewal, historical memory and independent origin remain unestablished by these data. [Results](FM-007-PL.md). No main-register regrading follows from this work.
 
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 

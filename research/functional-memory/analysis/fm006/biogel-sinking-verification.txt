@@ -1,0 +1,25 @@
+K02 independent numerical verification, 2026-11-30
+Code snapshot: 531df4c1b2a01c64e0e9a1cc8082690b5658cb57
+Python: 3.12.14
+Input: Alcolombri et al., Source Data 1, sheet Fig.1B,C
+PMC URL: https://pmc-oa-opendata.s3.amazonaws.com/PMC11976954.1/41467_2025_57982_MOESM11_ESM.xlsx
+Publisher URL: https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57982-5/MediaObjects/41467_2025_57982_MOESM11_ESM.xlsx
+Bytes per file: 559168
+SHA-256 of both files: f6df75cb92df41ef40cd1775ad2609bbc2abd2a29dfe12345bba943e6c88dfab
+Exact byte comparison: equal
+Publisher correction: https://doi.org/10.1038/s41467-025-61253-8
+Correction concerns depth values; the rerun reads time and relative speed.
+The checked workbook includes corrected-depth columns.
+
+Reproduce with the unmodified workbook:
+python research/functional-memory/analysis/fm006/biogel_sinking.py <source-workbook.xlsx>
+
+Captured output:
+Latest shared hourly midpoint: 10.5 h
+Alteromonas macleodii (n=4): 0.8555, 0.8527, 0.8740, 0.7904
+  mean=0.8432, between-run sample SD=0.0364
+No Bacteria (n=5): 0.9652, 0.9437, 1.0172, 0.9869, 1.0459
+  mean=0.9918, between-run sample SD=0.0407
+
+Scope: hourly figure-source values, each particle run counted once.
+No per-frame video reprocessing, polymer-age measurement or renewal test.
