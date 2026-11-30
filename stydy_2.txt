@@ -1,0 +1,175 @@
+**Zakończyłem kolejną iterację. Najważniejszy wynik: 202 z 212 badanych fragmentów RNA jest identycznych z odcinkiem nowszego genomu albo daje się z nim dopasować przy najwyżej trzech zmianach pojedynczych nukleotydów.** Po sprawdzeniu podstawień oraz drobnych wstawień i ubytków pozostało dziesięć fragmentów poza tym progiem.
+
+Równolegle znalazłem lepiej udokumentowany przykład zjawiska bliskiego części Twojej intuicji: **u drożdży można mierzyć spontaniczne pojawianie się dziedzicznych stanów białek, a oddziaływanie innych organizmów może sprzyjać ich powstawaniu.** To daje konkretny materiał do badania współczesnych początków dziedziczenia. [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC2828720/?utm_source=chatgpt.com)
+
+Te dwa wyniki przesuwają nasz projekt: argument oparty na „nieznanych sekwencjach RNA” słabnie, natomiast badanie **samego przejścia do dziedzicznego namnażania określonej organizacji** staje się coraz bardziej konkretne.
+
+## 1. Co zostało z 73 fragmentów bez dokładnego dopasowania?
+
+W poprzedniej iteracji 139 z 212 fragmentów miało pełne, dokładne odpowiedniki w nowszym genomie *Nicotiana benthamiana*. Pozostałe 73 sprawdziłem teraz dokładniej.
+
+Najpierw dopuściłem maksymalnie trzy podstawienia — sytuacje, w których w odpowiadającym miejscu sekwencji występuje inna „litera”. Następnie dla fragmentów nadal niedopasowanych wykonałem osobny test uwzględniający także wstawienia i ubytki pojedynczych nukleotydów.
+
+W każdym przypadku uwzględniałem cały fragment. Nie usuwałem niewygodnych końców, żeby poprawić wynik.
+
+### Łączny bilans
+
+| Kolejny etap analizy | Liczba fragmentów |
+|---|---:|
+| Pełna, dokładna zgodność z nowszym genomem — wynik poprzedniej iteracji | **139** |
+| Dodatkowe dopasowania z jednym podstawieniem | **53** |
+| Dodatkowe dopasowania z dwoma podstawieniami | **6** |
+| Dodatkowe dopasowania z trzema podstawieniami | **2** |
+| Dodatkowe dopasowania po uwzględnieniu wstawień i ubytków | **2** |
+| Brak pełnego dopasowania w progu najwyżej trzech operacji | **10** |
+| **Łącznie** | **212** |
+
+Zatem **202/212, czyli około 95,3%, ma wykazany bardzo bliski odpowiednik w tej referencji DNA**.
+
+Tabela przedstawia kolejne etapy sprawdzania. Dla fragmentów znalezionych już w teście podstawień nie szukałem, czy dopasowanie z luką pozwalałoby opisać różnicę jeszcze mniejszą liczbą operacji.
+
+### Dwa wcześniejsze „podejrzane” fragmenty okazały się szczególnie pouczające
+
+W poprzedniej odpowiedzi wskazałem trzy fragmenty o stosunkowo dużym poparciu odczytami. Teraz mamy dla nich następujący wynik:
+
+| Fragment | Długość | Nowe ustalenie |
+|---|---:|---|
+| **contig_68** | 164 nukleotydy | Pełne dopasowanie z **jedną różnicą na pierwszej pozycji** |
+| **contig_118** | 196 nukleotydów | Pełne dopasowanie z **dwiema różnicami, na pozycjach 1 i 5** |
+| **contig_123** | 265 nukleotydów | Nadal brak pełnego dopasowania przy najwyżej trzech operacjach, także po dopuszczeniu luk |
+
+To zmienia znaczenie określenia „brak zgodności z genomem”. W pierwszych dwóch przypadkach niemal cały fragment odpowiada znanemu DNA, a różnica jest skupiona przy jego początku.
+
+Zauważyłem też szerszy wzorzec: **w 52 z 61 nowych dopasowań wszystkie podstawienia mieściły się w pierwszych lub ostatnich pięciu nukleotydach kontigu**. Liczyłem to dla pierwszego z najlepszych dopasowań każdego fragmentu.
+
+Jest to obserwacja pomocnicza, wykonana po obejrzeniu wyników. Uzasadnia sprawdzenie jakości odczytów i sposobu składania fragmentów, ale **nie dowodzi, że różnice są błędami**. Pozycja na końcu złożonego kontigu nie musi odpowiadać końcowi surowego odczytu; znaczenie może mieć również sposób wybierania i składania sekwencji.
+
+### Co ten wynik rzeczywiście rozstrzyga?
+
+Pokazuje, że większość tych fragmentów nie jest sekwencyjnie odległa od znanego DNA rośliny.
+
+Nie ustala natomiast, skąd wzięły się poszczególne różnice. Nadal możliwe są m.in.:
+
+- rzeczywiste warianty DNA roślin użytych w doświadczeniu;
+- zmiany powstałe podczas wytwarzania lub kopiowania RNA;
+- przetwarzanie RNA;
+- błędy sekwencjonowania lub składania odczytów.
+
+Nowsza referencja pochodzi z innej linii laboratoryjnej, więc nie zastępuje genomu dokładnie tego materiału, z którego pobrano RNA.
+
+**Nie uznaję też pozostałych dziesięciu fragmentów za dziesięciu kandydatów na nowe życie.** Wiemy tylko, że nie mają pełnego dopasowania w sprawdzonym progu. Mogą wymagać większej liczby różnic, dopasowania do innego wariantu genomu albo uwzględnienia połączeń wynikających z organizacji RNA.
+
+### Jak sprawdziłem obliczenia?
+
+Oba sposoby wyszukiwania porównałem z niezależnymi obliczeniami na danych kontrolnych. Następnie osobno odczytałem odpowiednie fragmenty prawdziwego genomu i sprawdziłem raportowane różnice. Potwierdzone zostały wszystkie reprezentatywne trafienia objęte tą kontrolą.
+
+Pełne dane, kod, współrzędne, wyniki kontroli i ograniczenia są w nowym pakiecie:
+
+**[retrozymy_iteracja2_2026-11-30.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-ee4ceba68738819187ee4ce3fcc20db4_eabab02d31848191bf237b359eabd605&account_id=personal)**
+
+To nasza wstępna analiza obliczeniowa, bez recenzji naukowej.
+
+## 2. Późniejsza publikacja nadal pozostawia źródło RNA otwarte
+
+Sprawdziłem również pracę Lezzhova i współautorów z 2025 roku, dotyczącą tego samego retrozymu.
+
+Autorzy badają w niej przede wszystkim promotor oraz potencjalny produkt białkowy. W dyskusji wyraźnie pozostawiają nierozstrzygnięte, czy RNA retrozymów wykrywane w roślinach pochodzi z transkrypcji genomowych loci DNA, czy z replikacji RNA–RNA. [mdpi.com](https://www.mdpi.com/2223-7747/14/8/1205?utm_source=chatgpt.com)
+
+To pomaga właściwie ustawić nasz wynik. Sprawdziliśmy jedną przesłankę sekwencyjną. Nie unieważniliśmy wszystkich obserwacji dotyczących biologii retrozymów i nie rozstrzygnęliśmy całego mechanizmu.
+
+Zrobiłem też audyt dostępności danych źródłowych. W sprawdzonych rekordach projektu znajdują się dwa zbiory RNA-Seq przypisane do tego samego BioSample. **Nie znalazłem w tych rekordach pełnego resekwencjonowania DNA tej próbki.** Dokładne metadane i adresy źródeł są w pakiecie.
+
+Surowe odczyty RNA są dostępne, lecz ich jakości nie analizowałem w tej iteracji. Ich sprawdzenie pozwoli ocenić, czy różnice są dobrze podparte pomiarami. Nawet wtedy pozostanie osobne pytanie o DNA materiału eksperymentalnego.
+
+## 3. Mocniejszy nowy kierunek: powstawanie dziedzicznych stanów białek
+
+Tutaj pojawia się coś bliższego obserwowaniu „początku”.
+
+W przypadku niektórych prionów drożdżowych dziedziczona informacja wiąże się ze sposobem organizacji białka. Określony stan może sprzyjać odtwarzaniu tego stanu w kolejnych cząsteczkach i utrzymywać się podczas podziałów komórki. Takie dziedziczenie nie wymaga, aby odpowiadała mu nowa zmiana sekwencji DNA. [nature.com](https://www.nature.com/articles/nature10875?utm_source=chatgpt.com)
+
+### A. Można zmierzyć spontaniczne pojawianie się takiego stanu
+
+Lancaster i współautorzy badali pojawianie się stanu **[PSI+]** w drożdżach. Oszacowali jego tempo na **5,8 × 10⁻⁷ na pokolenie** w swoim układzie laboratoryjnym.
+
+Istotna była kontrola: około **80% podobnie wyglądających zmian fenotypowych było genetycznymi naśladownictwami [PSI+]**, a nie właściwym stanem prionowym. Dopiero ich odróżnienie pozwoliło oszacować częstość badanego zjawiska. [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC2828720/?utm_source=chatgpt.com)
+
+To jest dla naszego projektu znacznie bardziej użyteczny rodzaj dowodu niż samo znalezienie nietypowego obiektu. Mamy określony stan wyjściowy, pojawianie się nowego stanu i sposób odróżnienia go od zjawisk tylko pozornie podobnych.
+
+### B. Zjawisko ma odpowiedniki w izolatach pochodzących z przyrody
+
+Halfmann i współautorzy wykryli prionowe stany oraz zależne od nich cechy w drożdżach pochodzących z różnych środowisk. Pokazuje to, że mechanizm nie ogranicza się do szczególnej historii kilku standardowych szczepów laboratoryjnych. [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3319070/?utm_source=chatgpt.com)
+
+Zakres wniosku pozostaje jednak precyzyjny: wykrycie stanu w przechowywanym izolacie nie jest obserwacją jego pierwszego powstania w terenie. Obecność w wielu izolatach nie daje też automatycznie liczby niezależnych początków — możliwe jest przenoszenie stanu między liniami.
+
+### C. Inne organizmy mogą sprzyjać pojawieniu się trwałego stanu dziedzicznego
+
+Szczególnie pasuje tu praca Jarosza i współautorów z 2014 roku.
+
+W doświadczeniach sygnały pochodzące od bakterii powodowały pojawienie się u drożdży stanu **[GAR+]**, zmieniającego wykorzystanie źródeł węgla. Cecha pozostawała dziedziczna przez **setki pokoleń po usunięciu bakterii**, bez bezpośredniej selekcji tej cechy. Autorzy badali również, czy obserwują indukcję stanu, czy jedynie wzrost udziału komórek posiadających go wcześniej. [escholarship.org](https://escholarship.org/content/qt85v4572h/qt85v4572h_noSplash_2305f80ac0203f1e89faefb819de53c2.pdf?utm_source=chatgpt.com)
+
+To wspiera konkretną część Twojej intuicji: **istniejąca biosfera może ułatwiać pojawianie się nowych stanów dziedzicznych**.
+
+[GAR+] jest nietypowym elementem prionopodobnym, którego organizacja strukturalna jest słabiej scharakteryzowana niż klasycznych amyloidowych prionów drożdży. Nie należy więc przedstawiać obu przypadków jako mechanistycznie identycznych. [escholarship.org](https://escholarship.org/content/qt85v4572h/qt85v4572h_noSplash_2305f80ac0203f1e89faefb819de53c2.pdf?utm_source=chatgpt.com)
+
+Trzeba też oddzielić dziedziczenie od korzyści. Późniejsze badania drożdży winiarskich nie wykazały uniwersalnej przewagi [GAR+]: skutki zależały od szczepu i warunków, a wpływ na fermentację bywał neutralny lub negatywny. [frontiersin.org](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.03311/full?utm_source=chatgpt.com)
+
+## 4. Co priony wnoszą do Twojej idei, a gdzie kończy się ten argument?
+
+**Wnoszą dobrze udokumentowane przykłady współczesnego pojawiania się trwałych stanów dziedzicznych z istniejących składników komórki.**
+
+Nie zaczynamy od gotowego nowego organizmu. Pojawia się stan, który może być dalej odtwarzany, a jego występowanie wpływa na funkcjonowanie komórki.
+
+Jednocześnie białka, mechanizmy ich wytwarzania i komórka gospodarza mają wcześniejszą historię ewolucyjną. Powstaje nowy stan w istniejącym układzie biologicznym. Nazwanie każdego takiego zdarzenia „powstaniem życia” wymagałoby dodatkowej decyzji definicyjnej.
+
+Dlatego proponuję zachować dwa poziomy projektu:
+
+| Poziom | Pytanie |
+|---|---|
+| **Pojawienie się dziedzicznego stanu lub replikatora** | Czy określona organizacja pojawia się i może być dalej odtwarzana? |
+| **Początek nowego układu żywego** | Czy pojawia się nowa organizacja reprodukcji, której nie opisuje wystarczająco samo przełączenie wcześniej istniejącego mechanizmu? |
+
+Pierwszy poziom ma już bardzo konkretne przykłady eksperymentalne. Drugi pozostaje silniejszym celem Twojego projektu.
+
+Podobne rozróżnienie jest potrzebne przy ewolucyjności. **Korzystna zmiana u drożdży nie dowodzi jeszcze, że sam stan prionowy potrafi rozwijać coraz szerszy repertuar funkcji.** Ewoluować może cały układ: komórka wraz z jej dziedzicznym stanem. W dalszej pracy trzeba wskazywać, której jednostki dotyczy każda obserwacja.
+
+## 5. Sprawdziłem również nowy trop środowiskowy: RNA z gorących źródeł
+
+W pracy z 2026 roku opisano potencjalne replikony RNA podobne do obelisków, znalezione w mikrobiomach kwaśnych gorących źródeł.
+
+Dla nas pouczający jest sposób ustalania ich przynależności. Pomimo braku wykrywalnego podobieństwa sekwencji do znanych białek obelisków przewidywana struktura białka wskazywała na związek z tą rodziną. Autorzy zaznaczyli również, że kolista topologia RNA pozostaje hipotezą — same złożone sekwencje nie dowodzą fizycznego istnienia zamkniętych pierścieni. [nature.com](https://www.nature.com/articles/s41467-026-71096-6?utm_source=chatgpt.com)
+
+To dobry kandydat do dalszego rozpoznawania różnorodności naturalnych układów RNA. Nie dokumentuje jednak momentu ich narodzin.
+
+Wynik wzmacnia zasadę, która przydała się już w naszym audycie: **brak dopasowania w jednym rodzaju porównania nie oznacza jeszcze braku związku ze znaną biologią**. Czasem potrzebna jest lepsza referencja, czasem porównanie struktury, a czasem inny rodzaj danych.
+
+## 6. Jak zmieniłbym teraz priorytety poszukiwań?
+
+Nie porzucałbym szerokiego pytania o wielokrotne początki życia. Zmieniłbym natomiast kolejność tego, co traktujemy jako mocną przesłankę.
+
+### Najwyższy priorytet: udokumentowane przejścia
+
+Najbardziej wartościowym obiektem poszukiwań staje się **zdarzenie, w którym można porównać sytuację przed pojawieniem się dziedzicznego namnażania i po jego pojawieniu się**.
+
+Chodzi o przypadki, w których można ustalić:
+
+1. Jaka organizacja istniała wcześniej.
+2. Co nowego zaczęło być odtwarzane.
+3. Czy stan utrzymuje się po ustaniu bodźca, który go wywołał.
+4. Czy różnice między wariantami wpływają na ich dalsze powodzenie.
+5. Jaką część koniecznej organizacji dostarcza otoczenie.
+
+To są pytania o obserwowalny proces. Pozwalają zestawiać bardzo różne układy bez zakładania z góry, że każdy z nich jest życiem.
+
+### Drugi priorytet: sprawdzanie pozostałych rozbieżności w danych RNA
+
+W przypadku retrozymów najbardziej wartościowe będzie teraz sprawdzenie, czy różnice są podparte surowymi odczytami dobrej jakości i czy występują w spójnym kontekście sekwencyjnym. Szczególną uwagę warto poświęcić różnicom na końcach kontigów oraz fragmentowi **contig_123**, który pozostał poza oboma sprawdzonymi progami.
+
+Nawet potwierdzenie rzeczywistej różnicy RNA–DNA nie ustanowi jeszcze momentu powstania nowej linii. Może natomiast pomóc odróżnić wariant biologiczny od artefaktu i wskazać, który mechanizm wymaga dalszych badań.
+
+### Trzeci priorytet: nietypowe obiekty środowiskowe
+
+Obeliski i inne słabo rozpoznane RNA pozostają ważne jako źródło kandydatów. Ich nietypowość pomaga znaleźć interesujący materiał. Dalsza ocena powinna jednak opierać się na wykazaniu namnażania, dziedziczenia i pochodzenia, a nie na trudności przypisania nazwy.
+
+**Najmocniejsze zdanie, które możemy obecnie obronić, brzmi: we współczesnych układach biologicznych mogą wielokrotnie pojawiać się nowe, trwałe stany dziedziczne, a otoczenie biologiczne może sprzyjać ich powstawaniu.** Przejście od tego ustalenia do tezy o nowych początkach życia pozostaje zadaniem badawczym.
+
+Ta iteracja daje nam do niego lepszy punkt wyjścia: znacznie mniej fragmentów RNA wygląda na pozbawione bliskiego odpowiednika w DNA, a znacznie wyraźniej widać, jak szukać **samego początku dziedziczenia** i jak odróżniać go od późniejszego wykrycia już istniejącego układu.

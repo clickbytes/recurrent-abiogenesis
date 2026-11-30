@@ -1,0 +1,9 @@
+# Temporary and scratch
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+
+# Analysis packages are distributed separately, not tracked here
+*.zip
