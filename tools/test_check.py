@@ -83,6 +83,12 @@ CASES = [
          rel="claims/clue-01.01.md",
          find="cites: [menez2018]", repl="cites: [nosuchkey2099]",
          says="nosuchkey2099"),
+    # A duplicate bibliography key passed every check in v4.7 until it was
+    # found by an entry count that came out one short.
+    dict(check="cites",
+         rel="references.bib",
+         find="@article{tutolo2024,", repl="@article{haas2024,",
+         says="entries under the key"),
     dict(check="decisions",
          rel="decisions/D-0009.md",
          find="status: superseded", repl="status: accepted",

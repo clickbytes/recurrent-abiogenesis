@@ -201,6 +201,16 @@ def main():
 
     # cites
     keys = atoms.bib_keys()
+    # A duplicate key is two entries under one name, and whichever the parser
+    # reaches first decides what a claim cited. Version 4.7 appended an entry
+    # under a key that already existed and every check passed.
+    import re as _re
+    all_keys = _re.findall(r"^@\w+\{([^,]+),", atoms.read_text(
+        os.path.join(ROOT, "references.bib")), _re.M)
+    for key in sorted({k for k in all_keys if all_keys.count(k) > 1}):
+        fail("cites", "references.bib has %d entries under the key %s; whichever "
+                      "the parser reaches first decides what a claim cited"
+             % (all_keys.count(key), key))
     with_cites = [(p, fm) for p, fm, _ in claims if fm and "cites" in fm]
     if with_cites:
         for path, fm in with_cites:

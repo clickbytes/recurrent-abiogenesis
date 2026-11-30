@@ -10,7 +10,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 | `abstract` | 32 |
 | `search-extract` | 5 |
 | `secondary` | 26 |
-| `unstated` | 124 |
+| `unstated` | 123 |
 
 ## Entries
 
@@ -47,6 +47,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`ribozymeslinear2026`** —  `[secondary]`
 - **`tsvlrna2026`** —  `[secondary]`
 - **`nagpal2026`** —  `[secondary]`
+- **`arizaleta2026`** — Mineralogy of Last Chance Lake: FTIR spectra and diffraction data `[search extract]`
 - **`abrahao2018`** — Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere
 - **`abreu2007`** — Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment `[abstract]`
 - **`aguerayarcas2024`** — Computational life: how well-formed, self-replicating programs emerge from simple interaction
@@ -75,6 +76,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`chetverin1997`** — Nonhomologous RNA recombination in a cell-free system: evidence for a transesterification mechanism guided by secondary structure `[full text]`
 - **`cleland2007`** — Epistemological issues in the study of microbial life: alternative terran biospheres? Stud
 - **`coale2024`** — Nitrogen-fixing organelle in a marine alga
+- **`cohen2024`** — Natural soda lake water supports some prebiotic reactions and membrane behaviour `[search extract]`
 - **`darwin1871`** — Letter to J
 - **`davies2005`** — Finding a second sample of life on Earth
 - **`davies2009`** — Signatures of a shadow biosphere
@@ -99,8 +101,10 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`grote2012`** — Streamlining and core genome conservation among highly divergent members of the SAR11 clade
 - **`grudziska2003`** — Spread of hop latent viroid in the same hop plants over three seasons, IHGC proceedings `[full-text]`
 - **`gutekunst2018`** — Clonal genome evolution and rapid invasive spread of the marbled crayfish
-- **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake
+- **`haasdata2023`** — Water and sediment biogeochemistry of Last Chance Lake and Goodenough Lake `[full text]`
+- **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake `[search extract]`
 - **`haba2025`** — The genomic origin of the London Underground mosquito
+- **`hadland2025`** — Microbial colonisation of fresh lava `[search extract]`
 - **`hajimorad2009`** — Hajimorad, M. R., Ghabrial, S. A. and Roossinck, M. J. (2009). De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts. Arch. Virol. 154, 137-140.
 - **`halfmann2012`** — Halfmann, R. et al. (2012). Prions are a common mechanism for phenotypic inheritance in wild yeasts. Nature 482, 363-368. (dagger) `[full-text]`
 - **`harada2026`** — Sukunaarchaeum mirabile and the limit of genome reduction
@@ -201,6 +205,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`szathmary1997`** — From replicators to reproducers: the first major transitions leading to life
 - **`szollosi2013`** — Lateral gene transfer from the dead
 - **`theobald2010`** — A formal test of the theory of universal common ancestry
+- **`tutolo2024`** — Hydrology and geochemistry of the Cariboo Plateau soda lakes `[search extract]`
 - **`vaitilingom2012`** — Long-term features of cloud microbiology at the Puy de Dome
 - **`vallejomarin2015`** — The recent origin of an allopolyploid plant
 - **`vasas2015`** — Evolution before genes

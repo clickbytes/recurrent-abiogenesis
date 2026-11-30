@@ -49,3 +49,13 @@ Two inputs are needed: the read accessions, which the dossier records as two RNA
 `error_load.py` is the harness for it. Run with no table, it prints the column schema, the sources to fill it from, and expected aggregates including 50 estimates across 28 entities, the per-class medians, the six values above one error per genome that must all be per-infection rates, and the eleven per-copy measurements whose top two are 1.00 and 0.70.
 
 With a filled table, `python analysis/error_load.py path/to/table.csv` prints the class summaries and reports each implemented check as `ok` or `MISMATCH`. The `unit` column carries the most weight, because Supplement B records that the axis mixes per-copy, per-infection and per-generation rates; it should be filled row by row from the source and never inferred from the class.
+
+## Site selection, version 4.7
+
+`gdzie-szukac-poczatku-2026-11-30.md` — where to direct a first field observation, and the conditions under which the answer would change. Written against version 4.6 and the functional-memory branch; searched 260 research files, the bibliography and the audits.
+
+**Inputs.** Two sheets of the deposit `10.6084/m9.figshare.23907951.v1`, downloaded and checksummed: MD5 `20984e398efb492fe6f0f12c1f18ab65` for S1 and `51613c8772961e2ff4543a31c77bb55a` for S2. The document records the sheet, the columns and the row numbers behind every figure it quotes, so each can be re-read without re-deriving which cell it came from.
+
+**What can be verified from it.** The September 2022 figures in Q-031's table; that the phosphate-to-chloride ratio rose about 2.03 times at LC2 and fell to 0.86 at LC4, which simple dilution would not do; and that the sensor sheet holds 2,942 readings from 13 series over nine days with every September reading from Goodenough.
+
+**What it does not do.** It does not assign any setting a probability of abiogenesis, and it says so. It concerns boundary formation, not heredity. The exposure illustration — 59 independent episodes at a recognition probability of 0.5 to bring the bound on *p* below 0.10 — holds for a defined class of visible transitions at fixed parameters and sets no bound for a class whose detectability is unknown.

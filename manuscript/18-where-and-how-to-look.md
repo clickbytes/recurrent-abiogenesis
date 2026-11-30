@@ -40,8 +40,13 @@ Steps 1, 2 and 3 are the ones we would run first. All three can be done with pub
 | Serpentinite pore space | Demonstrated abiotic amino acid synthesis | Seawater overprint |
 | Deep fracture water | Abiotic organic acids; long isolation | Biomass near detection limits |
 | Sterile brines | Water without detectable life | Mineral shapes that imitate cells |
+| **A soda lake shore across one re-flooding** | **The only setting in this table where the start of a process can be timed**: the swing from brine trapped between salt crusts to a re-flooded surface and back is recorded, and the water chemistry before the event is known (Q-031) | The post-rain water is still strongly saline; inflow, sediment and crust each supply ready-made objects, and the archive has no image of one structure before, during and after |
 | The original site of Parakaryon | The only cell of unknown plan ever recorded | One specimen; relocation may fail |
 | Problematic fossils and shape-matched microfossils | The untested majority of life's history | Preservation |
+
+**Version 4.7 adds the row above and the reason it is different in kind.** Every other setting in this table is chosen for what it contains. That one is chosen for when it can be watched: a measured transition in which salinity at one site fell from 321.54 to 163.23 g/l and phosphate from 21.11 to 5.11 mmol/l within a day, and at a second site from 458.88 to 97.87 g/l over four days. The ion ratios moved as simple dilution would not, so the event has to be apportioned between fresh inflow, exchange with the crust and inhomogeneity of the brine, and two samples cannot do it.
+
+**What it is not.** The question there is whether a boundary forms around matter already present — not whether heredity appears. A boundary is not a hereditary system, and Q-031 states at each rung of its ladder what the furthest justified conclusion would be. Nothing in this paper gives any setting the highest likelihood of a beginning, and this one is not an exception.
 
 ### 18.3 Recognising a hit
 

@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 18 | work can start now |
-| `proposed` | 4 | raised, not yet argued in the manuscript |
+| `proposed` | 5 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-34 of 113 steps complete across 30 questions.
+34 of 118 steps complete across 31 questions.
 
 ## The dependency graph
 
@@ -39,6 +39,8 @@ Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+Q-031  On a soda lake shore watched through one re-flooding, does a…
+  └─ unblocks Q-026  What is the effective exposure of every search ever run?
 Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
@@ -380,6 +382,20 @@ Closes when: The same series analysed under several defensible clustering rules,
 > ⚠ This may matter more than increasing the number of samples analysed, and it is cheaper. It is listed as proposed because it has had no literature pass.
 
 Full entry: [`questions/Q-018.md`](questions/Q-018.md)
+
+### [ ] Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
+
+**proposed** · threads T-01, T-02 · unblocks Q-026
+
+- [ ] [decide] Whether a field observation is in this project's scope at all; it needs travel, equipment and a season
+- [ ] The blinded calibration set assembled, and the sensitivity of each read-out attributed to the phenomenon it detects
+- [ ] Local boundary-forming compounds and their concentration on the observed surface measured — **both quantities together**, before the site is credited with any particular capacity
+- [ ] One re-flooding episode recorded from before it began
+- [ ] The held-out episode, with the simple-process models fitted on independent data
+
+> ⚠ This question concerns **boundaries, not heredity.** A boundary forming around dispersed matter is not a hereditary system, and the ladder above says so at every rung: only the transmission of a difference between separate units makes a candidate, and even then where the capacity to transmit came from is a further question. Under the four meanings of *new* in Section 1.4, nothing in this question reaches the fourth…
+
+Full entry: [`questions/Q-031.md`](questions/Q-031.md)
 
 ### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 
