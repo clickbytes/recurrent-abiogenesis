@@ -104,3 +104,7 @@ Next concrete archive task: acquire Machatzke source XLSX, SI and code, evaluate
 | FM-Q22 | For each selected candidate or control, assign observations to the distinct axes of VARIANTS-PL.md, mark unknown and conditional exclusions, and identify a measurement distinguishing passive persistence, renewal, rare/conditional copying, acquisition and recovery. | Proposed; organisational, no new evidence; links FM-Q14–21 |
 
 Do not treat the variant catalogue as closure of the previous questions. FM-Q20 raw-data access and FM-Q09/Q16 remain open. No new experiment numbers needed: existing E01–E25 map onto the axes; new IDs only when a distinct test is specified.
+
+## FM-006 planning note
+
+See [FM-006-PLAN.md](FM-006-PLAN.md) for the next source-led work order. FM-005 remains the last completed analytical iteration. No new question status or evidence grade is changed by recording this plan.

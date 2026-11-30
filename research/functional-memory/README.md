@@ -14,6 +14,7 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
+| [FM-006-PLAN.md](FM-006-PLAN.md) | Next planned iteration: source-led candidate search and functional renewal tests; not executed. |
 | [VARIANTS-PL.md](VARIANTS-PL.md) | Polish taxonomy of precursor pathways, alternative explanations, rare/conditional propagation and testable scenarios. |
 | [FM-005-PL.md](FM-005-PL.md) | Polish synthesis: renewal, rare division, finite pools and functional noncopying carriers. |
 | [analysis/fm005/README.md](analysis/fm005/README.md) | Reproducible finite-state model, 10,000 stochastic paths, partition sensitivity and exact sequence motif arithmetic. |
@@ -64,6 +65,8 @@ node research/functional-memory/analysis/fm005/model.js
 - FM-005 (2026-11-30): finite constituent-pool model, matched passive persistence control, rare imposed partition and repeated-cycle growth criterion; 10,000 stochastic paths and exact iid motif arithmetic. Chen et al. 2026 establishes prior theoretical precedent; Machatzke et al. 2026 provides a nonreplicating functional-carrier test system. No new empirical source data or independent-origin case. Earlier retrieval gaps remain open.
 
 - FM-005 conceptual supplement (2026-11-30): catalogued independent axes of precursor origin, form, maintenance, functional change, propagation, transmission and detectability, including failure/recovery alternatives. Planning only; no new empirical inference.
+
+- FM-006 plan (2026-11-30): systematic comparison of real systems against the variant catalogue; priorities K02, mineral chemistry and noncopying functional carriers. Planned only, no new results.
 
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 
