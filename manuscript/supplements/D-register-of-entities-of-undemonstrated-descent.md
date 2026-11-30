@@ -117,3 +117,11 @@ That is a research programme with one designed experiment at its centre, and it 
 Worse for its purpose, the entries are sorted by a noun the vocabulary audit has just retired. If replication is a relation rather than a property (Section 26.1), then "entities of undemonstrated descent" is a list of things grouped by something none of them has on its own.
 
 This supplement is therefore reclassified as **an annex of unresolved identification problems**: a useful record of what has not been placed and what searches remain undocumented, and not the centre of gravity of the argument. What replaces it as the centre is a rate, in Section 27.
+
+### D.8 The term of the relation this register never recorded
+
+Added in version 4.2. D-0016 holds that replication is a relation between a molecule and a setting containing a polymerase. This register is the instrument that would have to record such a relation, and it records one term of it. Every one of its 21 records is graded on evidence about **its own ancestry**; none has a field, a column or a sentence stating what its replication is conditional on.
+
+That is not a formal omission. Several of the classes held here are defined in part by conditional replication: deltaviruses (P5), which need a helper for transmission; viroids (R1) and retrozymes (R2), which need host polymerases; ambiviruses (P2); and two satellite-like records (R4, R5). The register was built to ask how many times these things arose, and the property by which several of them are recognised is one they do not have on their own.
+
+Q-029 records what follows. The honest entry for most records, once the field exists, will be that nobody has looked.

@@ -202,6 +202,14 @@ Worse for its purpose, the entries are sorted by a noun the vocabulary audit has
 
 This supplement is therefore reclassified as **an annex of unresolved identification problems**: a useful record of what has not been placed and what searches remain undocumented, and not the centre of gravity of the argument. What replaces it as the centre is a rate, in Section 27.
 
+### D.8 The term of the relation this register never recorded
+
+Added in version 4.2. D-0016 holds that replication is a relation between a molecule and a setting containing a polymerase. This register is the instrument that would have to record such a relation, and it records one term of it. Every one of its 21 records is graded on evidence about **its own ancestry**; none has a field, a column or a sentence stating what its replication is conditional on.
+
+That is not a formal omission. Several of the classes held here are defined in part by conditional replication: deltaviruses (P5), which need a helper for transmission; viroids (R1) and retrozymes (R2), which need host polymerases; ambiviruses (P2); and two satellite-like records (R4, R5). The register was built to ask how many times these things arose, and the property by which several of them are recognised is one they do not have on their own.
+
+Q-029 records what follows. The honest entry for most records, once the field exists, will be that nobody has looked.
+
 ## Supplement E. Criteria of assessment
 
 
@@ -329,6 +337,12 @@ The cost of this choice should be stated. Everything demonstrated under V6, V7 a
 
 One positive result from Section 20 would move it to V2 with evidence. One dated origin of a replicator clade younger than its host group, with no precursor under the rule of Section 2.1, would do the same for S2. Nothing in the present register does either.
 
+### F.3a The difficulty V12 acquired in version 4.2
+
+V12 says competence is a state entered and left repeatedly wherever a polymerase and a template pool coexist. A class of cases the project had never recorded shows that this is true and abundant, and that the commonest way into the state is for a **helper to arrive or a host allele to change** — with no change to the lineage at all. One plasmid fragment becomes an autonomously replicating unit when the host's topoisomerase I is mutated.
+
+V12 therefore risks being true and empty. D-0021 had already separated it from V10 on the ground that competence can be reassembled from parts that had it; this is the stronger form of the same objection. What V12 needs, to be a claim about anything, is a statement of which entries into competence are beginnings and which are the permitting of an old capacity — which the paper does not have, and which Q-029 asks for. Until then a measured rate of acquisition would be a rate of something that happens for several reasons, most of them uninteresting.
+
 ### F.4 Three words that are not one claim
 
 The strong form of V10 says that beginnings occur *still*, *often*, and *without interruption*. Those are three assertions with three kinds of evidence, set out in Section 1.4a: a single dated contemporary episode would establish the first and leave the other two untouched; the second needs a denominator and a threshold; the third concerns many epochs and cannot be had from any present-day observation. A reader weighing this paper should ask of each result which of the three it bears on. At present the answer is none.
@@ -420,6 +434,20 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 ### H.0 Changes by version, newest first
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
+
+#### Version 4.2
+
+The author asked whether anything sometimes replicates and sometimes does not. It does, in quantity, and **the record contained nothing about it**: no mention of defective interfering genomes, lysogeny, prophages or virophages anywhere in the claims, conjectures, register, questions, threads or manuscript, and one incidental use of the word *helper*. The class is the largest thing this project has overlooked, and it makes the central category harder to state rather than easier.
+
+| Change | Cut |
+| --- | --- |
+| **D-0016 was not ours, and is now supported rather than asserted.** That replication competence is conditional rather than absolute was an experimental conclusion about plasmid pSC101 in 1995, in a paper titled *Boundaries of the pSC101 minimal replicon are conditional*, which says it compels reassessment of what a core replicon is; it is also routine usage in the adeno-associated virus literature, where competence means competence in the presence of helper functions. Version 3.4 presented it as a reformulation of ours. **Third priority claim lost to earlier work**, after the rate framing and the single tree — and the only one of the three that gains evidence by the loss, since the decision had no case behind it when taken | mixed |
+| **The three-part test of Section 4.3 is necessary and not sufficient.** Its part 1 presupposes that the transition is a change in the molecule. In the same 1995 work a **310-base-pair fragment carrying only the origin and its binding sites replicates autonomously once the host's topoisomerase I gene is mutated** — the molecule unchanged, the host changed. That event passes all three parts: an identified non-replicating precursor, linked to the propagated unit within one experiment because it is the same molecule, with continuity demonstrable. **And nothing began.** The paper has no criterion excluding the permitting of an old capacity, and no record may be read as an origin on the test's strength alone | against |
+| **V12 risks being true and empty.** It says competence is a state entered and left wherever a polymerase and a template pool coexist. If the commonest way in is for a helper to arrive or a host allele to change, the claim is abundant and about nothing the hypothesis needs. D-0021 had separated V12 from V10 because competence can be reassembled from parts that had it; this is the stronger form of the same objection, since competence can be conferred with **no change to the lineage at all** | against |
+| **Q-025 is answered, and against the interest of the question.** It asked whether competence is gained and lost within one lineage, expecting that a yes would show independent origin is not a property of an entity. The yes is overwhelming and trivial. What remains of the question is the one form that would still bear on the hypothesis and for which no case was found: a lineage that loses the capacity entirely and later regains it, with copying as the measured quantity, where the regain is not the return of a helper or a host allele | against |
+| **The register records one term of a relation.** D-0016 holds that replication is a relation between a molecule and a setting; the register is the instrument that would have to record it, and all 21 of its records are graded on evidence about their own ancestry, with no field, column or sentence stating what their replication is conditional on. Several of the classes it holds are defined in part by that conditionality — deltaviruses, viroids, retrozymes, ambiviruses and two satellite-like records. Recorded as Supplement D.8; the honest entry for most records, once the field exists, will be that nobody looked | against |
+| **Q-001 has a second confound, probably larger than the first.** Defective genomes arise constantly during ordinary replication, cannot replicate without a helper, and are abundant: for one coronavirus, 70 percent or more of those at an examined passage were generated de novo. A longitudinal count of replicon lineages appearing and disappearing would be measuring their production and the availability of helpers, neither of which requires an origin. The question's upper bound is looser than its caveat implied and it needs a stated rule for excluding sequences recognisably derived from a co-present replicon | against |
+| Three sources added, all at reading level **search extract**, and one number deliberately left out: a poliovirus deletion rate that appeared in one search summary and could not be confirmed in a second is recorded in the bibliography as unverified and used nowhere | neutral |
 
 #### Version 4.1
 

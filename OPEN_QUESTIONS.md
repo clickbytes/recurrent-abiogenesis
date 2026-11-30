@@ -8,10 +8,10 @@ This is the branch point: where the thinking forks, what each fork would need to
 | --- | --- | --- |
 | `open` | 17 | work can start now |
 | `proposed` | 4 | raised, not yet argued in the manuscript |
-| `answered` | 4 | settled as posed, residual task remains |
+| `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-30 of 98 steps complete across 28 questions.
+32 of 103 steps complete across 29 questions.
 
 ## The dependency graph
 
@@ -19,6 +19,9 @@ This is the branch point: where the thinking forks, what each fork would need to
 Q-001  At what rate do replicon lineages appear and disappear in nature?
   └─ unblocks Q-007  Is there any detector that does not assume the answer?
   └─ unblocks Q-010  Can a precursor and its product be captured in one series…
+Q-029  Does conditional replication make this paper's category of an origin…
+  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
 Q-020  Which presences and absences in the public data can be trusted?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
@@ -37,7 +40,7 @@ Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-025, Q-014, Q-027, Q-002, Q-003, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-027, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -61,6 +64,20 @@ Closes when: A fitted appearance rate with an interval, against a measured detec
 > ⚠ **Added in version 3.2, and it is a constraint on the model rather than on the data.** Three sampling dates and a fixed similarity threshold do not by themselves identify the parameters of a two-state model, and the quantity being modelled must be fixed first: the presence of one unit is not the same quantity as the number of units, and the two are not interchangeable. Published work on occupancy models also shows…
 
 Full entry: [`questions/Q-001.md`](questions/Q-001.md)
+
+### [ ] Q-029 · Does conditional replication make this paper's category of an origin event incoherent?
+
+**open** · threads T-11, T-13 · unblocks Q-001, Q-022
+
+Closes when: - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part…
+
+- [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
+- [ ] Decide whether the test of Section 4.3 gains a fourth part [decide]
+- [ ] Record, per register record, what replication is conditional on
+- [ ] Establish whether any measured rate of appearance of conditionally competent replicons exists, in units with a denominator
+- [ ] State the consequence for V12 in Supplement F, as a decision if it changes the variant's standing
+
+Full entry: [`questions/Q-029.md`](questions/Q-029.md)
 
 ### [ ] Q-020 · Which presences and absences in the public data can be trusted?
 
@@ -308,22 +325,6 @@ Closes when: Two separate tests on the same material: recovery of a known target
 
 Full entry: [`questions/Q-019.md`](questions/Q-019.md)
 
-### [ ] Q-025 · Is competence gained and lost within one lineage?
-
-**open** · threads T-11, T-13
-
-Where it stands: **The question that decides whether the register is the wrong instrument for a deep reason or a shallow one.** If competence is a state a lineage enters and leaves, then independent origin is not a property of an entity, the register groups things by something none of them has on its own, and D-0016 follows for the whole project rather than for a word. Raised in version 3.4.
-
-Closes when: One lineage observed to acquire replication competence and later to lose it, or the reverse, with the lineage identity independent of the competence.
-
-- [ ] A candidate lineage with competence varying across conditions or time
-- [ ] Lineage identity established independently of competence
-- [ ] Gain and loss distinguished from the appearance and disappearance of the molecule
-
-> ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
-
-Full entry: [`questions/Q-025.md`](questions/Q-025.md)
-
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
 **proposed** · threads T-13 · unblocks Q-001
@@ -451,6 +452,22 @@ Closes when: A prospective test: signature density measured in host transcriptom
 > ⚠ The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
 
 Full entry: [`questions/Q-024.md`](questions/Q-024.md)
+
+### [~] Q-025 · Is competence gained and lost within one lineage?
+
+**answered** · threads T-11, T-13
+
+Where it stands: **The question that decides whether the register is the wrong instrument for a deep reason or a shallow one.** If competence is a state a lineage enters and leaves, then independent origin is not a property of an entity, the register groups things by something none of them has on its own, and D-0016 follows for the whole project rather than for a word. Raised in version 3.4.
+
+Closes when: One lineage observed to acquire replication competence and later to lose it, or the reverse, with the lineage identity independent of the competence.
+
+- [x] A candidate lineage with competence varying across conditions or time
+- [x] Lineage identity established independently of competence
+- [ ] Gain and loss distinguished from the appearance and disappearance of the molecule
+
+> ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
+
+Full entry: [`questions/Q-025.md`](questions/Q-025.md)
 
 ### [x] Q-011 · For short replicators, is the number of origins recoverable from sequence at all?
 

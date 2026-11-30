@@ -55,6 +55,8 @@ These block more than any item of work does.
 
 ## 2. Work that could change where the paper stands
 
+**[decide] What distinguishes a beginning from the permitting of an old capacity?** Raised as Q-029 in v4.2, and it is now the most consequential open item. A large class of nucleic acids replicates in one setting and is inert in another with no change to the molecule, and the project had recorded none of it. Two things follow and both need the author. The three-part test of Section 4.3 can be passed by an event in which nothing originated, so it needs a fourth part or an explicit statement of its limits. And V12 risks being true and empty, since the commonest way into replication competence is for a helper to arrive. Also [work]: obtain Miller, Ingmer and Cohen 1995 in full, and add a field to the register recording what each record's replication is conditional on.
+
 **[work] Trace one product of Fig. S20C end to end.** The most valuable item that needs no laboratory. Follow one named product from a particular DNA molecule to a first distinct complementary strand, and show that strand used as a template. That is the chain Section 4.3's part 2 asks for, in one vessel, and the data are public (PRJNA563092; the library examined so far is SRR10059936). It is the only thing in reach that could restore a level 4 record. Q-028, remaining steps.
 
 **[work] Record how far the sources under the nine discriminating clues were read.** `python life.py provenance` lists them. This is reading, not transcription: it cannot be inferred from anything in the repository. Start with the open-access ones. Each paper read in full and recorded is one row out of the table in Section 19.2a.

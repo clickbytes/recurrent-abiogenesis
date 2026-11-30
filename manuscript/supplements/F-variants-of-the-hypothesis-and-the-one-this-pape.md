@@ -43,6 +43,12 @@ The cost of this choice should be stated. Everything demonstrated under V6, V7 a
 
 One positive result from Section 20 would move it to V2 with evidence. One dated origin of a replicator clade younger than its host group, with no precursor under the rule of Section 2.1, would do the same for S2. Nothing in the present register does either.
 
+### F.3a The difficulty V12 acquired in version 4.2
+
+V12 says competence is a state entered and left repeatedly wherever a polymerase and a template pool coexist. A class of cases the project had never recorded shows that this is true and abundant, and that the commonest way into the state is for a **helper to arrive or a host allele to change** — with no change to the lineage at all. One plasmid fragment becomes an autonomously replicating unit when the host's topoisomerase I is mutated.
+
+V12 therefore risks being true and empty. D-0021 had already separated it from V10 on the ground that competence can be reassembled from parts that had it; this is the stronger form of the same objection. What V12 needs, to be a claim about anything, is a statement of which entries into competence are beginnings and which are the permitting of an old capacity — which the paper does not have, and which Q-029 asks for. Until then a measured rate of acquisition would be a rate of something that happens for several reasons, most of them uninteresting.
+
 ### F.4 Three words that are not one claim
 
 The strong form of V10 says that beginnings occur *still*, *often*, and *without interruption*. Those are three assertions with three kinds of evidence, set out in Section 1.4a: a single dated contemporary episode would establish the first and leave the other two untouched; the second needs a denominator and a threshold; the third concerns many epochs and cannot be had from any present-day observation. A reader weighing this paper should ask of each result which of the three it bears on. At present the answer is none.

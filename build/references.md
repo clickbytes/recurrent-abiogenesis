@@ -37,6 +37,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`itpase2022`** — Disease-associated inosine misincorporation into RNA hinders translation `[abstract]`
 - **`nbt2t2024`** — Complete genome assembly of Nicotiana benthamiana, NbT2T, accession GWHFGPU00000000.1
 - **`pdg2024`** — Review of Particle Physics: Statistics `[secondary]`
+- **`dvgreview2024`** — Defective viral genomes: advances in understanding their generation, function, and impact on infection outcomes `[search extract]`
 - **`obeliskocean2025`** — Viroid-like obelisk agents are widespread in the ocean and exceed the abundance of RNA viruses in the prokaryotic fraction `[search-extract]`
 - **`quantmeta2025`** —  `[secondary]`
 - **`lz2025`** — Dark matter search results from 4.2 tonne-years of exposure of the {LUX-ZEPLIN} experiment `[secondary]`
@@ -49,6 +50,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`abrahao2018`** — Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere
 - **`abreu2007`** — Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment `[abstract]`
 - **`aguerayarcas2024`** — Computational life: how well-formed, self-replicating programs emerge from simple interaction
+- **`aguilarrangel2023`** — High-resolution mapping reveals the mechanism and contribution of genome insertions and deletions to {RNA} virus evolution `[search extract]`
 - **`aiewsakun2016`** — Time-dependent rate phenomenon in viruses
 - **`alshayeb2022`** — Al-Shayeb, B. et al. (2022). Borgs are giant genetic elements with potential to expand metabolic capacity. Nature 610, 731-736.
 - **`baezortega2019`** — Somatic evolution and global expansion of an ancient transmissible cancer lineage
@@ -155,6 +157,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`mercier2013`** — Excess membrane synthesis drives a primitive mode of cell proliferation
 - **`metzger2016`** — Widespread transmission of independent cancer lineages within multiple bivalve species
 - **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)
+- **`miller1995`** — Boundaries of the {pSC101} minimal replicon are conditional `[search extract]`
 - **`mizuuchi2022`** — Evolutionary transition from a single RNA replicator to a multiple replicator network
 - **`moody2024`** — The nature of the last universal common ancestor and its impact on the early Earth system
 - **`moody1994`** — Evolution of host cell {RNA} into efficient template {RNA} by {Q}beta replicase: the origin of {RNA} in untemplated reactions `[abstract]`
