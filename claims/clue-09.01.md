@@ -14,7 +14,7 @@ sources:
 
 ## What was observed
 
-Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy. Its nucleoid is enclosed by a single membrane, and it contains what look like symbionts. It fits neither the prokaryotic nor the eukaryotic plan.
+Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy. **[Unverified in part, marked in version 5.9.** The abstract, which is all of the source that could be read, gives the deep sea off Japan, the size and the single nucleoid membrane; it does not give the depth, the worm or the count of one cell.**]** Its nucleoid is enclosed by a single membrane, and it contains what look like symbionts. It fits neither the prokaryotic nor the eukaryotic plan.
 
 ## How it reads under the hypothesis
 

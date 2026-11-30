@@ -328,6 +328,11 @@ def main():
         if top == 4 and not atoms.aslist(fm, "cites"):
             fail("levels", "%s claims evidentiary level 4 and names no source in "
                            "its frontmatter" % path)
+        # A record that names no source says why, as a clue must. Three
+        # records could not be sourced after recorded attempts; without this
+        # field an unsourced record and a forgotten one look the same.
+        if not atoms.aslist(fm, "cites") and not fm.get("uncited_because"):
+            fail("levels", "%s cites no source and gives no uncited_because" % path)
         nov = str(fm.get("novelty", ""))
         if nov not in NOVELTY:
             fail("levels", "%s has novelty %r, which is not one of %s"

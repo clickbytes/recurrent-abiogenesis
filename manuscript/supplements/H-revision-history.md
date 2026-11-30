@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.9
+
+| Change | Cut |
+| --- | --- |
+| **Three discriminating clues carried words their sources, as read, do not carry, and now say so in the observation itself.** Clue 10.1 on what Diener concluded, clue 9.1 on the depth, the worm and the count of one cell, clue 6.5 on "all tested viruses". Each is marked unverified with what was actually read. No grade changes, because the unread text may contain them | against |
+| **A register record that cites no source must now say why**, as a clue already had to. R3, R4 and R5 carry the reason, each after recorded attempts; the validator refuses a record without one. Before this, a record that could not be sourced and one nobody had tried to source were indistinguishable | neutral |
+| **The 30 entered three times in panel 6B of the FM-006 workbook is the length of the run.** No G8N14G8 trace falls below the threshold in its 61 readings, and the Methods give a 30-minute run, so the three values are right-censored. Computed from the workbook; the authors do not state it. FM-Q20's step is checked | neutral |
+| **The abstract says what the index of objects shows**: nothing is documented beyond formation except fossils and one heritable state of an existing cell, and nothing is documented crossing from one step to the next. The fourteen lines remain the spine of the paper; the abstract is not reorganised by step. Decided under the author's general approval | against |
+| The term *origin* was searched for a second definition outside Section 4.3 and none was found | neutral |
+
 #### Version 5.8.1
 
 | Change | Cut |

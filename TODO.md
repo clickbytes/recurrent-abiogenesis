@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.8.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.9**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -312,3 +312,15 @@ Each needs hands, access or the author, and each has its attempts recorded where
 | The abstract and the fourteen lines by step of the axis | not attempted | the author's choice of claim (Q-029) |
 | The field name `stage` against Section 27's Stages | recorded | a mechanical rename, if wanted |
 | The term *origin* under D-0027 | not reviewed | a reading of the manuscript, not a search |
+
+## After version 5.9: what is settled, and the residue
+
+**Settled in this version.**
+
+- Clues 10.1, 9.1 and 6.5 now say in their own observation which words are unverified. Nothing in them is asserted beyond what was read.
+- Register records R3, R4 and R5 each carry `uncited_because`, and the validator refuses a record that cites nothing without it. Every one of the 21 records now either names a source or says why it cannot.
+- FM-006: the 30 in panel 6B is the length of the run, so those three values are right-censored. FM-Q20's step is checked; what remains of it is the question itself.
+- The term *origin* was searched for a second definition outside the test of Section 4.3 and none was found. Section 4.3 discusses the effect of its fourth part one paragraph before introducing it, which is an order of presentation and not a second definition.
+- The narrative question is decided under the author's general approval: the fourteen lines remain the spine, the axis is Supplement K, and the abstract gains one paragraph saying what the index shows. The abstract is not reorganised by step.
+
+**Residue, which needs a person with a browser or a subscription, and changes nothing that is asserted today:** reading Diener 2016, Yamaguchi 2012, Nyerges 2023, Gago 2009 and the hot-spring Obelisk paper in full would either remove the three "unverified" marks or force a regrade; finding the papers behind R3, R4 and R5 would replace their `uncited_because`. Fifty-seven clues of weaker discriminating power still rest on sources with no reading level.

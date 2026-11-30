@@ -15,7 +15,7 @@ sources:
 
 ## What was observed
 
-The author of the proposal that viroids are relics of an RNA world later found no unequivocal evidence of ancient origin and suggested that they may have evolved de novo more recently. Their mutation rate is high enough to rewrite unconstrained positions within about a thousand rounds of copying (our estimate), so absence of similarity says nothing about age.
+The author of the proposal that viroids are relics of an RNA world later found no unequivocal evidence of ancient origin and suggested that they may have evolved de novo more recently. **[Unverified wording, marked in version 5.9.** What was read of the 2016 paper, in a search extract, is that viroids "cannot be regarded as primordial fossils, but appear to have evolved post LUCA". The phrases about unequivocal evidence and a more recent de novo origin are not confirmed; two attempts at the full text failed.**]** Their mutation rate is high enough to rewrite unconstrained positions within about a thousand rounds of copying (our estimate), so absence of similarity says nothing about age.
 
 ## How it reads under the hypothesis
 
