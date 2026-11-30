@@ -17,6 +17,10 @@ import io, json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HOOK = os.path.join(ROOT, "tools", "hooks", "pre_commit_check.py")
 GIT = ["git", "-c", "safe.directory=" + ROOT.replace(os.sep, "/")]
+# The rebuilds below are full builds. Until version 5.13 they used --quick,
+# which leaves the HTML page alone; the build check now compares that page
+# too, so a quick rebuild after a source change is knowingly incomplete and
+# the gate is right to refuse it.
 PAYLOAD = json.dumps({"tool_input": {"command": " ".join(["git", "commit", "-m", "t"])}})
 
 
@@ -38,7 +42,7 @@ def first_fail(r):
     return ""
 
 
-subprocess.run([sys.executable, "-I", os.path.join(ROOT, "build.py"), "--quick"],
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "build.py")],
                cwd=ROOT, capture_output=True)
 stage()
 
@@ -61,7 +65,7 @@ io.open(src, "w", encoding="utf-8", newline="\n").write(
 stage()
 r = run(False); results.append(("5 stale build staged with its source", 1, r.returncode, first_fail(r)))
 io.open(src, "w", encoding="utf-8", newline="\n").write(original)
-subprocess.run([sys.executable, "-I", os.path.join(ROOT, "build.py"), "--quick"],
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "build.py")],
                cwd=ROOT, capture_output=True)
 stage()
 r = run(False); results.append(("6 after rebuild and git add", 0, r.returncode, first_fail(r)))
@@ -73,7 +77,7 @@ io.open(src, "w", encoding="utf-8", newline="\n").write(
 r = run(True);  results.append(("7 invalid source, PreToolUse path", 2, r.returncode, first_fail(r)))
 io.open(src, "w", encoding="utf-8", newline="\n").write(backup)
 
-subprocess.run([sys.executable, "-I", os.path.join(ROOT, "build.py"), "--quick"],
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "build.py")],
                cwd=ROOT, capture_output=True)
 stage()
 r = run(False); results.append(("8 restored", 0, r.returncode, first_fail(r)))

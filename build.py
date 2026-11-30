@@ -3,7 +3,8 @@
 
     python build.py            check, then build everything
     python build.py --check    validate only
-    python build.py --quick    build without the HTML page
+    python build.py --quick    build without the HTML page; `--check` will then
+                               report the page as stale until a full build
 
 Order matters: validate before building, because a build from invalid
 sources produces a document that looks finished and is not.

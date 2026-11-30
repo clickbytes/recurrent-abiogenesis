@@ -435,6 +435,13 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.13.1
+
+| Change | Cut |
+| --- | --- |
+| **Version 5.13 was tagged and pushed with the commit gate's own test failing, two paths of eight.** The command chain piped the test into a filter, which hid its exit code; the same class of error as version 5.1.1, one rule later. The cause of the failure was real: the test rebuilt with `--quick`, which leaves the HTML page alone, and the build check extended in 5.13 now compares that page. The test uses full builds, `build.py` says what `--quick` leaves stale, and all eight paths pass. The tag was not moved | against |
+| `CLAUDE.md` gains the rule: a test whose result gates a commit is not piped through a filter; its exit code is what is tested | neutral |
+
 #### Version 5.13
 
 | Change | Cut |

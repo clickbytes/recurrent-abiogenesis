@@ -120,6 +120,7 @@ Written as skills under `.claude/skills/`, so they are followed rather than reme
 
 - **The repository is in English** (D-0026); working conversation is in **Polish**. The Polish originals of the functional-memory track and everything under `sources/` stay Polish on purpose, each track original with an English version beside it. Before translating a Polish file, list its directory. A translation of the whole repository into Polish was started in versions 5.1.2 to 5.3.1 and reverted in 5.4; those tags keep it.
 - **An identifier is never reused** (D-0027), including one whose record was withdrawn; `D-0025` is retired. A term is defined once, where it is introduced, and there is no glossary.
+- **A test that gates a commit is never piped through a filter.** A pipe returns the filter's exit code. Version 5.13 was pushed with the gate's own test failing because its output went through `tail`.
 - **Commit, tag and push are joined by a condition, never by a semicolon.** Version 5.1.1 was tagged and pushed on an incomplete commit because the step before them failed and the commands after it ran anyway.
 - One substantive change per commit. The message says what was overturned, not only what was added.
 - A version bump plus a tag marks a closed pass. `git tag` lists them. Before a commit, `python build.py --check`.
