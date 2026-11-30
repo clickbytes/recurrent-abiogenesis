@@ -75,7 +75,9 @@ A second distinction cuts across this one, because the word *new* carries four m
 
 Evidence at one level does not establish the next, and every clue in this paper now states which level it reaches. Applied honestly the result is uncomfortable and belongs here rather than in a footnote. The largest body of candidate material, the unassigned covalently closed circular RNAs recovered from metatranscriptomes, sits at level 1: those elements were detected and had ribozymes predicted, and replication was not shown for them. The viroids reach level 3. The obelisks, ambiviruses and zeta viruses sit between 2 and 3, with self-cleavage confirmed in vitro and replication inferred from the presence of both polarity strands rather than demonstrated.
 
-**No natural system in this paper's register reaches level 4.** Level 4 is reached only by the in vitro systems of Section 4, where the origin is known because it was watched. That sentence is the paper's evidential standing in one line, and no clue should be read as contradicting it.
+~~No natural system in this paper's register reaches level 4. Level 4 is reached only by the in vitro systems of Section 4, where the origin is known because it was watched.~~
+
+**Corrected in version 3.9. No system in this paper's register reaches level 4 — natural or laboratory.** The three laboratory records that carried it were examined one at a time across versions 3.6 and 3.9. Two rested on abstracts in which provenance was inferred from sequence. The third shows copying in trans in one reaction and an identified non-replicating precursor in another, and Section 4.3's part 2 requires them in the same one. **That sentence is the paper's evidential standing in one line, and it is now that no origin in this paper has been watched** — including in vitro. No clue should be read as contradicting it.
 
 ### 1.5 Clue cards and two axes of grading
 

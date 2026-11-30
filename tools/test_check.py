@@ -91,9 +91,14 @@ CASES = [
          rel="questions/Q-004.md",
          find="status: open", repl="status: closed",
          says="Q-004.md"),
+    # This case sets a record TO level 4 as well as removing its source, so
+    # that it exercises the rule rather than a fact about the register. The
+    # first version only deleted the source, and stopped testing anything the
+    # moment v3.9 left the paper with no record at level 4 at all.
     dict(check="levels",
          rel="register/L3.md",
-         find="cites: [jain2020]\n", repl="",
+         find="level: 3\nsignatures: []\ncites: [jain2020]",
+         repl="level: 4\nsignatures: []",
          says="L3.md"),
     dict(check="paths",
          rel="manuscript/27-the-track-measuring-acquisition-of-competence.md",

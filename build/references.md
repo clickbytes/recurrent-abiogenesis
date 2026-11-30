@@ -7,7 +7,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 | Reading level | Entries |
 | --- | --- |
 | `full-text` | 12 |
-| `abstract` | 33 |
+| `abstract` | 32 |
 | `search-extract` | 5 |
 | `secondary` | 25 |
 | `unstated` | 124 |
@@ -110,7 +110,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`hou2024`** — Artificial intelligence redefines RNA virus discovery
 - **`hume2019`** — Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll
 - **`ictv2026`** — Master Species List and ratified taxonomy proposals
-- **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons `[abstract]`
+- **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons `[full text]`
 - **`jenkins2000`** —  `[abstract]`
 - **`jerome2022`** — Catalytic synthesis of polyribonucleic acid on prebiotic rock glasses
 - **`johnson2003`** — Fluxes of fluid and heat from the oceanic crustal reservoir

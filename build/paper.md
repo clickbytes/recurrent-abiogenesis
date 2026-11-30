@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 3.8. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 3.9. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -124,7 +124,9 @@ A second distinction cuts across this one, because the word *new* carries four m
 
 Evidence at one level does not establish the next, and every clue in this paper now states which level it reaches. Applied honestly the result is uncomfortable and belongs here rather than in a footnote. The largest body of candidate material, the unassigned covalently closed circular RNAs recovered from metatranscriptomes, sits at level 1: those elements were detected and had ribozymes predicted, and replication was not shown for them. The viroids reach level 3. The obelisks, ambiviruses and zeta viruses sit between 2 and 3, with self-cleavage confirmed in vitro and replication inferred from the presence of both polarity strands rather than demonstrated.
 
-**No natural system in this paper's register reaches level 4.** Level 4 is reached only by the in vitro systems of Section 4, where the origin is known because it was watched. That sentence is the paper's evidential standing in one line, and no clue should be read as contradicting it.
+~~No natural system in this paper's register reaches level 4. Level 4 is reached only by the in vitro systems of Section 4, where the origin is known because it was watched.~~
+
+**Corrected in version 3.9. No system in this paper's register reaches level 4 — natural or laboratory.** The three laboratory records that carried it were examined one at a time across versions 3.6 and 3.9. Two rested on abstracts in which provenance was inferred from sequence. The third shows copying in trans in one reaction and an identified non-replicating precursor in another, and Section 4.3's part 2 requires them in the same one. **That sentence is the paper's evidential standing in one line, and it is now that no origin in this paper has been watched** — including in vitro. No clue should be read as contradicting it.
 
 ### 1.5 Clue cards and two axes of grading
 
@@ -397,7 +399,7 @@ The three are thirty years apart, use two different enzymes, and agree. In every
 
 Under the old rule all three systems above were derived and none was a candidate. Under the new rule all three were read as observed origins of a replicator, at evidentiary level 4, in vitro, and Section 1.2's second strength rested on them.
 
-~~All three.~~ **One. Corrected in version 3.6.** A verification audit asked what each level 4 claim rests on. For the 1991 and 1994 systems the answer is an abstract reporting that the product's provenance was *inferred from its sequence*, which is not an identified non-replicating precursor observed in the vessel, and neither full text has ever been obtained. Both are now level 3. Only the 2020 system, read in full, still reaches level 4. The two laboratory records added in version 3.5 did not reach it either, and one of them has since been lowered again to level 2 (L4; Section 4.4 and Q-028).
+~~All three.~~ ~~One.~~ **None. Corrected in version 3.6 and again in version 3.9.** A verification audit asked what each level 4 claim rests on. For the 1991 and 1994 systems the answer is an abstract reporting that the product's provenance was *inferred from its sequence*, which is not an identified non-replicating precursor observed in the vessel, and neither full text has ever been obtained. Both are now level 3. The 2020 system was read in full — with its supplementary tables, obtained in version 3.9 — and it does not reach level 4 either, because the reaction that demonstrates copying in trans contains no added template and the reaction containing the identified precursor does not establish what served as template. Part 2 below requires one experiment, not two. The two laboratory records added in version 3.5 did not reach it, and one has since been lowered again to level 2 (L4; Section 4.4 and Q-028).
 
 **A test in three parts.** Any claim of an observed origin must pass it, this paper's own records included. It was drawn up after the satellite case of Section 4.1 turned out to rest on two studies of two different satellites.
 
@@ -405,16 +407,26 @@ Under the old rule all three systems above were derived and none was a candidate
 2. **The order of events.** The earlier precursor and the later propagated unit are linked within one experiment or one series of samples. Two independent publications set side by side do not supply that link.
 3. **Continuity of the new unit.** Copying and transmission of its own variants are distinguished from continued production of similar molecules by the host. Repeated production is not a line of descent.
 
-One laboratory system above is **verified** to meet all three parts, because the precursor, the reaction and the product were in one vessel and the paper reporting it has been read in full; two more are reported to and have not been checked (version 3.6). No natural record in this paper meets part 2, and that, rather than any argument about sequence, is why none reaches level 4.
+**No system in this paper meets all three parts, and version 3.9 is the first to say so.** Two of the three laboratory records rest on abstracts and are unverified. The third has been read in full and **fails part 2**: its copying in trans and its identified precursor are in different reactions. No natural record meets part 2 either, and that, rather than any argument about sequence, is why none of them reaches level 4. The criterion is the same in both places, which is the only reason the register is worth anything.
 
 ### 4.4 The dispute this paper had not cited
 
 Versions up to 1.9 cited the template-free reactions of Section 4 in one direction only. The claim has been contested for forty years and the paper should say so.
 
+**Version 3.6 read these rows as one mechanism. Version 3.9 has the answer, and it is narrower.** Two defects introduced with that reading are also repaired here: an unsubstituted format token stood in the text, and the paragraph had been inserted between this table's header and its rows, so the table has rendered broken since version 3.6.
+
+Q-028 was commissioned to ask whether three of the entries below describe the same thing — elongation of a molecule's own folded-back 3' end — in three different enzymes. They do not quite.
+
+| System | What the audit found |
+| --- | --- |
+| 2018, T7 | **Mostly cis** where the data can decide: 783 of 993 and 478 of 630 extensions match the molecule's own sequence exactly. The remaining 21 to 24 percent fail the filter and may be cis as well. A separate 97 percent figure concerns a four-base complementarity window in products of 31 nucleotides or more, which is a weaker claim |
+| 2025, *E. coli* RNAP | **Cis for the main substrate, and trans extension demonstrated** between two primers each inert alone. No replication of the product |
+| 2001, *E. coli* holoenzyme | **Unassignable from the abstract**, which attributes autocatalytic profiles to *both* products and reports intramolecular elongation separately, tying neither to a product nor to a phase. L4 stays at level 2 on the absence of a distinction, not on cis being established |
+
+So the fifty-year dispute does not resolve into one mechanism. What version 3.9 can say is that **the strongest form of the claim — RNA appearing and then propagating by copying other molecules — is nowhere demonstrated in this table**, while intermolecular synthesis is real and is narrower than propagation.
+
 | Year | Finding |
 | --- | --- |
-**Version %s adds a reading of this table that none of its rows states.** Three of the entries describe the same mechanism — elongation of a molecule's own folded-back 3' end on an intramolecular template — in three different enzymes, and the 2001 entry does so in the words of the paper this project had been treating as its closest precedent. If that is one phenomenon, the fifty-year dispute has a candidate resolution in which **both sides were partly right and the word at issue was wrong**: RNA does appear where none was added, and it is not replication, because nothing is copied in trans. Q-028 asks whether the three are one, and L4 has been lowered to level 2 pending it.
-
 | 1975 | Highly purified replicase incubated without added template produces self-replicating RNA; the authors argue the templates are generated during the lag phase (Sumper and Luce) |
 | 1983 | An enzyme preparation stripped of one subunit produces no detectable RNA without added template; the authors conclude the earlier reaction was replication of undetected contaminating RNA (Hill and Blumenthal) |
 | 1986 | Enzyme prepared by the 1983 method is also capable of synthesis without added template, and condenses nucleoside triphosphates into roughly random oligonucleotides (Biebricher, Eigen and Luce) |
@@ -422,7 +434,7 @@ Versions up to 1.9 cited the template-free reactions of Section 4 in one directi
 | 1993 | Products are 30 to 45 nucleotides with no detectable homology to the virus or to the host; contamination is judged very unlikely (Biebricher, Eigen and McCaskill) |
 | 2001 | The same claim with **a cellular enzyme**: EcorpG from template-free incubation of *E. coli* holo RNA polymerase with the four standard substrates, amplifying autocatalytically. The authors also report that a few RNA strands sufficed to trigger an amplification avalanche, which is the contamination objection in their own words (Wettich and Biebricher; abstract only) |
 | 2018 | The 3' additions long treated as non-templated by T7 are shown to match the sequence of the existing RNA: **self-templated extension**, not untemplated synthesis (Gholamalipour and colleagues) |
-| 2025 | The mechanism in a cellular polymerase, read in full text: the 3' end **folds back and pairs with upstream bases in the same molecule**, giving an intramolecular duplex of 1 to 2 base pairs which the enzyme extends. The authors call their attempt to separate *cis* from *trans* an attempt (Galls and colleagues) |
+| 2025 | The mechanism in a cellular polymerase, read in full text: for the main substrate the 3' end **folds back and pairs with upstream bases in the same molecule**, giving an intramolecular duplex of 1 to 2 base pairs which the enzyme extends. **Version 3.9 corrects what version 3.6 made of this.** The same paper does show intermolecular extension: two labelled primers, each inert alone, extend on one another when mixed, and the authors write that *"RNA-templated RNA extension can occur in trans"*. What it does not show is the product serving as a template in turn, so there is extension in trans and no replication, and the word *attempt* refers to separating the two modes within one reaction (Galls and colleagues) |
 
 The dispute is not settled, and this paper does not settle it. Two consequences follow for the argument. First, the weakest form of the claim, that RNA appears from free nucleotides alone, is the form under attack, and it is not the form the hypothesis needs. Second, the three systems of Section 4.3 are unaffected by it: an RNA assembled from identified cellular sequences is not explained by trace contamination with a replicator, because the identified precursors do not replicate. The contamination objection makes the stronger claim harder and leaves the useful one standing.
 
@@ -592,6 +604,20 @@ For each class of possible life, an upper bound on its rate of origin follows fr
 > E_eff = Σ ∫ V(t) q(t) dt,  and  r₉₅ = 2.996 / E_eff for zero events,
 
 where q must absorb survival of the product, time to detectability, recovery, and correct attribution — not analytical sensitivity alone. Two consequences follow and both cut against this paper. If r varies in time, zero events bound a **weighted integral** of r, not r at any particular moment, so no finite search can bound "the rate today" as such. And if q is zero for some class of possible systems, the search yields **no finite bound for that class at all**, however large V and T are. The field this paper should be copying is one that reports exposure as a matter of course: a dark matter search states 4.2 ± 0.1 tonne-years from 280 live days, with a detector response model beside it.
+
+**Version 3.9 has the first actual number of this kind, and it is not a bound on the rate. It is a bound on the argument.** E cannot be computed for any published search, because none reports q. So the audit asked the inverse, which the stated volumes and durations do support: what would q have to be for zero events to bound even one event per litre-year? Since q is a probability, an answer above 1 means no detection efficiency whatever could rescue that search.
+
+| Survey | Exposure, litre-years | q required |
+| --- | --- | --- |
+| 159 samples of 10 litres, 15 minutes of filtration each | 0.045 | **66** |
+| One ocean station, 10 litres over 48 hours | 0.055 | **55** |
+| The same station's whole 100-litre mesocosm | 0.548 | **5.5** |
+| A 10-litre concentrate over 12 hours | 0.014 | **219** |
+| The same at 100 litres | 0.137 | **22** |
+
+Every one is impossible, and bounding one event per litre-year at a perfect q = 1 would need **at least 2.996 litre-years** of exposure — orders of magnitude beyond any of these. Two large surveys were left out of the table because no exposure can be formed for them at all: they aggregate millions of public datasets with no common volume and time, which is itself the finding. `analysis/exposure.py` computes the table.
+
+**What limits this, stated before anyone else states it.** None of these searches had zero events by this paper's definition, because their endpoint was sequence detection and not an acquisition of replication competence. The figures therefore bound the *form* of the argument rather than the rate: they show that the published search effort is nowhere near the scale at which a null result would mean anything, which is a different and more useful statement than a bound. The choice of surveys was purposive, by scale and by whether metadata existed.
 
 One priority claim is also withdrawn. Version 3.4 presented the rate framing as this paper's own. **Chen and Kipping analysed in 2018 what a hypothetical laboratory bound would imply for inference about abiogenesis**, so the idea is not new; what is still missing from the literature, and this is the part that holds up, is any such bound actually measured.
 
@@ -1634,7 +1660,9 @@ Taken separately, the failures of the object search look like a run of bad luck.
 
 Against that stood three records at evidentiary level 4, agreeing on one shape: **an ordinary molecule that was doing something else becomes a template, in the presence of a polymerase that was already there for another reason.** RQ135 from segments of ribosomal RNA and a phage origin; a replicable template from a transfer RNA; replicons from DNA seeds.
 
-~~Three records.~~ **One. Corrected in version 3.6, and this is the most expensive correction in the paper's history.** A verification audit asked what the level 4 claims actually rest on, and for two of the three the answer was an abstract. Sequence homology tells us what RQ135 resembles; it does not show that the resembled material was present and non-replicating in that reaction, which is what level 4 means here. L2's own kill criterion had been saying as much for four versions while its frontmatter claimed level 4. Both are now level 3. Only L3, read in full text, still reaches 4.
+~~Three records.~~ **One. Corrected in version 3.6, and this is the most expensive correction in the paper's history.** A verification audit asked what the level 4 claims actually rest on, and for two of the three the answer was an abstract. Sequence homology tells us what RQ135 resembles; it does not show that the resembled material was present and non-replicating in that reaction, which is what level 4 means here. L2's own kill criterion had been saying as much for four versions while its frontmatter claimed level 4. Both are now level 3.
+
+~~Only L3, read in full text, still reaches 4.~~ **None does. Corrected in version 3.9**, after an audit commissioned to ask a different question established that L3's copying in trans and its identified precursor sit in different reactions, which Section 4.3's part 2 forbids. The asymmetry this section was built on is not six to three, nor six to one. **It is six to nothing** — and what failed was not the evidence but the habit of reading a conclusion off two experiments at once, the same habit that produced the L4 error in version 3.5.
 
 **The asymmetry that produced this section may therefore be an artefact of how hard each side was searched.** Six failures were pursued to conclusion because this paper's method is to pursue its own candidates to conclusion; the three successes were taken from abstracts and never audited, because they were convenient. That is Line 13's argument — a catalogue is an instrument with an unmeasured response function — turned on the evidence for Line 13's own conclusion. The track below is kept, because one verified record and a measurable rate are still a better instrument than a register of twenty-one unresolved objects. But it is kept as a programme, not as a finding.
 
@@ -1642,7 +1670,7 @@ Against that stood three records at evidentiary level 4, agreeing on one shape: 
 
 One of the two survived, and differently from how it was offered. **EcorpG arose from template-free incubation of *E. coli* holoenzyme with the standard four substrates** — no inosine, no manganese — and amplified autocatalytically. That is a real addition, recorded as L4 at level 3, and it is not an observed origin: template-free means no identified precursor, so nothing shows the capacity arising from something that lacked it. It extends the dispute of Section 4.4 to a cellular enzyme, and the authors supply the reason it cannot settle it — a few strands sufficed to trigger an avalanche.
 
-A search that fails in six independent ways while one measurement succeeds is suggestive, and version 3.6 is careful about how much it is allowed to suggest, because the six failures were audited and the successes were not. Line 13 says a catalogue is an instrument; this project's register is a catalogue, which makes it Line 13's own unexamined case (Supplement D.7).
+A search that fails in six independent ways while the successes evaporate one by one under audit is not the signature of the wrong instrument. It is what a programme looks like before it has a result. Version 3.9 says that plainly and keeps the track below for the reason given in 27.2, not because the pattern above supports it. Line 13 says a catalogue is an instrument; this project's register is a catalogue, which makes it Line 13's own unexamined case (Supplement D.7).
 
 ### 27.2 What the track measures, and how far it narrows the influx problem
 

@@ -25,6 +25,20 @@ For each class of possible life, an upper bound on its rate of origin follows fr
 
 where q must absorb survival of the product, time to detectability, recovery, and correct attribution — not analytical sensitivity alone. Two consequences follow and both cut against this paper. If r varies in time, zero events bound a **weighted integral** of r, not r at any particular moment, so no finite search can bound "the rate today" as such. And if q is zero for some class of possible systems, the search yields **no finite bound for that class at all**, however large V and T are. The field this paper should be copying is one that reports exposure as a matter of course: a dark matter search states 4.2 ± 0.1 tonne-years from 280 live days, with a detector response model beside it.
 
+**Version 3.9 has the first actual number of this kind, and it is not a bound on the rate. It is a bound on the argument.** E cannot be computed for any published search, because none reports q. So the audit asked the inverse, which the stated volumes and durations do support: what would q have to be for zero events to bound even one event per litre-year? Since q is a probability, an answer above 1 means no detection efficiency whatever could rescue that search.
+
+| Survey | Exposure, litre-years | q required |
+| --- | --- | --- |
+| 159 samples of 10 litres, 15 minutes of filtration each | 0.045 | **66** |
+| One ocean station, 10 litres over 48 hours | 0.055 | **55** |
+| The same station's whole 100-litre mesocosm | 0.548 | **5.5** |
+| A 10-litre concentrate over 12 hours | 0.014 | **219** |
+| The same at 100 litres | 0.137 | **22** |
+
+Every one is impossible, and bounding one event per litre-year at a perfect q = 1 would need **at least 2.996 litre-years** of exposure — orders of magnitude beyond any of these. Two large surveys were left out of the table because no exposure can be formed for them at all: they aggregate millions of public datasets with no common volume and time, which is itself the finding. `analysis/exposure.py` computes the table.
+
+**What limits this, stated before anyone else states it.** None of these searches had zero events by this paper's definition, because their endpoint was sequence detection and not an acquisition of replication competence. The figures therefore bound the *form* of the argument rather than the rate: they show that the published search effort is nowhere near the scale at which a null result would mean anything, which is a different and more useful statement than a bound. The choice of surveys was purposive, by scale and by whether metadata existed.
+
 One priority claim is also withdrawn. Version 3.4 presented the rate framing as this paper's own. **Chen and Kipping analysed in 2018 what a hypothetical laboratory bound would imply for inference about abiogenesis**, so the idea is not new; what is still missing from the literature, and this is the part that holds up, is any such bound actually measured.
 
 For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. For the lower rows of Figure 4, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.

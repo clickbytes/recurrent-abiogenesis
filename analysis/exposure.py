@@ -23,6 +23,7 @@ import math
 import sys
 
 Z95 = -math.log(0.05)          # 2.995732, the Poisson zero count bound
+HOURS_PER_YEAR = 24.0 * 365.0
 
 
 def e_eff(volume_l, hours, q=1.0, reactions=1):
@@ -88,8 +89,65 @@ CASES = [
 ]
 
 
+def required_q(volume_l, hours, reactions=1, target_per_litre_year=1.0):
+    """The detection probability a search would NEED to bound a given rate.
+
+    Q-026 asks for the effective exposure of every search ever run. Nobody
+    reports q, so E cannot be computed. Q-026b asks the inverse, which the
+    published volumes and durations do support: given V and T, what would q
+    have to be for zero events to bound `target_per_litre_year`?
+
+        r95 = 2.996 / (V * T * q)  =>  q = 2.996 / (V * T * r95)
+
+    A value above 1 is the useful answer: no detection probability can rescue
+    that search, because q is a probability. Returns (exposure_litre_years, q).
+    """
+    e_raw = reactions * volume_l * hours / HOURS_PER_YEAR
+    if e_raw <= 0:
+        raise ValueError("volume, duration and count must be positive")
+    return e_raw, Z95 / (e_raw * target_per_litre_year)
+
+
+# The surveys checked in the cis/trans and exposure audit of v3.9. Volumes and
+# durations are what the papers and their sample registries state; the audit
+# records the queries. Two further surveys -- Zheludev 2024 and Lee 2022 -- are
+# omitted deliberately: they aggregate millions of public datasets with no
+# common volume-time at all, so no E can be formed for them, which is itself
+# the finding.
+SURVEYS = [
+    ("Lopez-Simon 2025, 159 samples of 10 L, 15 min filtration each",
+     10e-3 * 1000, 0.25, 159),
+    ("Tara station 152, 10 L over 48 h", 10.0, 48.0, 1),
+    ("Tara station 152, the whole 100 L mesocosm", 100.0, 48.0, 1),
+    ("Wolf 2020, 10 L concentrate over 12 h", 10.0, 12.0, 1),
+    ("Wolf 2020, 100 L over 12 h", 100.0, 12.0, 1),
+]
+
+
+def survey_table():
+    out = ["What q would have to be, for zero events to bound 1 event per litre-year",
+           "-" * 74,
+           "  %-56s %9s %7s" % ("survey", "E (L.yr)", "q req.")]
+    for label, vol, hours, n in SURVEYS:
+        e, q = required_q(vol, hours, n)
+        mark = "  IMPOSSIBLE" if q > 1 else ""
+        out.append("  %-56s %9.5f %7.1f%s" % (label, e, q, mark))
+    out += ["",
+            "  q is a probability, so any value above 1 means no detection efficiency",
+            "  could make that search bound the target rate. Bounding 1 event per",
+            "  litre-year at q = 1 needs at least %.3f litre-years of exposure." % Z95,
+            "",
+            "  Caveat that limits all of it: none of these searches had zero events by",
+            "  this project's definition, because their endpoint was sequence detection",
+            "  and not an acquisition of replication competence. So the figures bound",
+            "  the FORM of the argument, not the rate."]
+    return "\n".join(out)
+
+
 def main(argv):
     out = ["Effective exposure and the rate bound", "=" * 56, ""]
+    out.append(survey_table())
+    out.append("")
     for c in CASES:
         out.append(report(**c))
         out.append("")
