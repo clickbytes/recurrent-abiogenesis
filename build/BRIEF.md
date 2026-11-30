@@ -93,7 +93,7 @@ Across the whole history: **against 70, neutral 62, for 7, mixed 2** of 141 reco
 | ...resting on a source shown to be read in full | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **9 of 9** |
 | Bibliography entries | 211, 88 with a reading level |
-| Decisions in force | 23 |
+| Decisions in force | 24 |
 | Open or proposed questions | 25 of 33 |
 
 Five things follow from the table and are stated plainly, because a reader who misses them will waste effort:
@@ -144,6 +144,7 @@ Dated, numbered, never deleted. A reformulation that contradicts one of these ne
 - **D-0021** Variant V12 cannot support V10: acquisitions of competence and independent origins are different counts
 - **D-0022** Join the four meanings of new to the test and the records, and require every record to state which it reaches
 - **D-0023** Split the output and not the record: two documents, one register, one validator
+- **D-0024** Bring the research branches into master as method directories, not as evidence, and do not call the integration finished until the whole is consistent
 
 ## 5. The register
 
