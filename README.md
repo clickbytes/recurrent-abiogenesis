@@ -43,7 +43,9 @@ Standard library only. `analysis/README.md` explains what each one establishes a
 
 **Not reproducible as a number.** The retrozyme comparison of Section 23.2. Its 212 fragments were contigs assembled from reads in an earlier iteration; a re-assembly does not return the same set, so the conclusion can be re-derived but the count cannot. Labelled accordingly.
 
-**Outstanding.** `TODO.md` is the working list, ordered by what unblocks what and marked for whether an item needs work, a decision, or an answer from outside. Supplement H.6 in `supplements.md` is the authoritative record, with the version that raised each item. The one that comes first could change the method rather than the text: whether the number of independent origins is recoverable from sequence at all.
+**Audited.** Six of the paper's questions were put to a full literature audit in version 2.6. It overturned four of the paper's claims, corrected one of its calculations, and supplied a measurement the paper said did not exist. `supplements.md` I records it, and `supplements.md` H.0 lists each change with the direction it cut: ten against the hypothesis, two for it.
+
+**Outstanding.** `TODO.md` is the working list, ordered by what unblocks what and marked for whether an item needs work, a decision, or an answer from outside. Supplement H.6 in `supplements.md` is the authoritative record, with the version that raised each item. The item that could have changed the method is now answered: the number of roots represented by sampled RNA is recoverable in principle though no test has uniformly high power, the total historical number is not identifiable at all, and counting entities estimates neither. What comes first now is the one measurement the hypothesis needs, with its datasets named.
 
 ## Working on it
 

@@ -176,16 +176,16 @@
 <text class="faint" x="657" y="136.0" font-size="9.5">one study</text>
 <circle class="mark" cx="732.0" cy="132.0" r="6.3"/>
 <text class="countd" x="732.0" y="122.7" font-size="10" text-anchor="middle">1</text>
-<circle class="mark" cx="781.0" cy="132.0" r="10.9"/>
-<text class="count" x="781.0" y="135.6" font-size="10" text-anchor="middle">13</text>
+<circle class="mark" cx="781.0" cy="132.0" r="10.6"/>
+<text class="count" x="781.0" y="135.6" font-size="10" text-anchor="middle">12</text>
 <circle class="mark" cx="830.1" cy="132.0" r="9.5"/>
 <text class="count" x="830.1" y="135.6" font-size="10" text-anchor="middle">8</text>
 <text class="muted" x="644" y="166.0" font-size="11.5">C</text>
 <text class="faint" x="657" y="166.0" font-size="9.5">disputed</text>
 <circle class="mark" cx="732.0" cy="162.0" r="6.3"/>
 <text class="countd" x="732.0" y="152.7" font-size="10" text-anchor="middle">1</text>
-<circle class="mark" cx="781.0" cy="162.0" r="6.3"/>
-<text class="countd" x="781.0" y="152.7" font-size="10" text-anchor="middle">1</text>
+<circle class="mark" cx="781.0" cy="162.0" r="7.0"/>
+<text class="countd" x="781.0" y="152.0" font-size="10" text-anchor="middle">2</text>
 <circle class="mark" cx="830.1" cy="162.0" r="9.2"/>
 <text class="count" x="830.1" y="165.6" font-size="10" text-anchor="middle">7</text>
 <text class="faint" x="644" y="202.0" font-size="10">The nine fully discriminating clues</text>

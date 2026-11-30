@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v2.5**. The authoritative list of corrections and their history is Supplement H.6 in `supplements.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to `paper.md`.
+State at **v2.6**, after the literature audit recorded in Supplement I. The authoritative list of corrections and their history is Supplement H.6 in `supplements.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to `paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -10,23 +10,23 @@ Three kinds of item, marked throughout:
 
 ---
 
-## 1. The one item that could change the method
+## 1. Answered: the item that could have changed the method
 
-**[blocked] Q11: is the number of independent origins recoverable from sequence at all?**
+**Q11 is settled (Supplement I), and the answer was not the one this file predicted.**
 
-Two literature searches failed to complete and the question is recorded as unchecked, not as open. It matters more than anything else here: the calculation in Section 14.1 gives a sequence horizon of a thousand to a million years for short replicators, and if that holds, then one old origin and many independent ones are observationally identical beyond it. A large part of this paper's method — the register in Supplement D, the precursor searches, the cluster arguments — would then be addressed to a question its evidence cannot reach, and the honest response would be to stop inferring backwards and monitor forwards.
+The question split in two. The number of roots represented by RNA we can sample **is** recoverable in principle, because the two models differ at every finite branch length; what decays exponentially with branch length is the power of any fixed test, so there is no uniformly powerful test. Separately and more sharply, the **total historical number of origins is formally non-identifiable** whatever the data quality, because origins that left no sampled descendants change nothing in the observed distribution. And origin can be established retrospectively, which is how this paper's own level 4 records were made — so the claim that the question is decidable only prospectively was wrong.
 
-The prompt for it is written. What it must establish: whether the horizon calculation has been published for viroid-like RNAs; whether anyone has tested the statistical identifiability of one-origin against many-origin models; the state of the critique of formal tests of common ancestry after 2014; whether an equivalent of the orphan-gene expected-absence calculation exists for non-coding RNA; measured substitution rates beyond the one viroid; and whether prospective monitoring has been proposed as the alternative.
+**What this means for Supplement D: rebuild it, but not for the reason anticipated.** The register does not have to be abandoned as addressed to an unanswerable question. It has to be rebuilt because the audit found that **none of its sixteen natural records carries the dated double search its own criteria require**, and three records changed outright. The work is documentation, not demolition.
 
-**Do this before any further work on Supplement D.** A rebuild is cheaper than an extension that has to be undone.
-
----
+**What is permanently closed:** counting. Register records, unannotated clusters and first detections estimate nothing about the number of origins, whatever the sampling effort. Any future argument of that shape fails for a structural reason rather than for want of data.
 
 ## 2. Measurements that are specified and unstarted
 
-**[work] Q1: the appearance and loss rate of replicon lineages.** Section 22.3 gives it as a seven-step procedure. This is the quantity the hypothesis most needs and nobody has reported it — persistence of obelisk subspecies within donors is published, acquisition is not, in the same longitudinal cohort of about a hundred people. Needs: a series with at least three dated time points per unit, RNA libraries rather than DNA virome only, raw reads public. Step 4 of the procedure, the spiked detection floor, is the step that makes a negative result mean anything and the one most often skipped.
+**[work] Q1: the appearance and loss rate of replicon lineages. Now the first item, and now fully specified.** Section 22.3 gives the procedure and the audit supplied the datasets: **PRJNA398089**, the iHMP stool metatranscriptomes, with 762 runs, 104 donors and **98 of them at three or more dated visits** — the very series in which obelisk-alpha was first identified, never examined for circular RNA. Then **PRJEB90671** and **PRJEB90631**, one Baltic station on 33 dates across two years, where polyA selection must be weighed before any zero is read; **PRJEB12234** at four dates; **ERP000118** at eight.
 
-**[work] Apply the published structural clustering to the sixteen register records.** Supplement E.2 has required both a sequence and a structural search since version 1.8, and only Oblin-1 survives it. The clustering of the predicted-structure archive is published; what is undone is running the register's records against it and recording the database version and date for each. A day's work, and it will probably remove the orphan signature from several records.
+Two limits are now known and must be built in from the start. **Presence-only data cannot separate arrival from origination** — the fitted appearance rate merges them, so what Q1 delivers is an upper bound on origination rather than a measurement of it, and converting it requires the precursor question of Section 4.3 asked of each appearance separately. And **no calibrated detection limit exists for any circular RNA in a matched matrix**, so step 4 of the procedure has to be done before the result means anything; without it a prior negative means only "not detected by this method". Use multi-season occupancy models, which estimate detection probability as a separate parameter, rather than inventing a method.
+
+**[work] Document the register's searches, record by record.** The audit establishes that none of the sixteen natural records carries the dated, double, sequence-and-structure search that Supplement E.2 has required since version 1.8 — and that for several records a protein criterion cannot apply at all, which should be stated per record rather than left as a silent gap. Three records already changed: the Borg backbone lost its orphan signature when 10 of its 40 marker families turned out to have hits above 200 bits, the obelisk record now rests on the absence of an ancestor outside its own superfamily, and the zeta and betaviroid-like reading frames have only low-confidence predictions with no external search. The remaining work is to run and date the searches that are applicable and to mark the rest inapplicable.
 
 **[work] The retrozyme measurement, from scratch.** The count of 202 of 212 is not reproducible: the fragments were assembled contigs and the assembly was not kept (Section 23.4). The matching rules are implemented in `analysis/retrozyme_matching.py` and self-tested. Needs the read accessions — recorded in the dossier as two RNA-seq datasets under one BioSample — an assembler, and the public host genome. The result will be a new measurement with its own denominator, not a reproduction.
 
@@ -86,3 +86,4 @@ Kept here so that this file is not read as the whole picture.
 | v2.5 | The analysis package completed: three further scripts, two of which state the input they lack when run |
 | v2.5 | Figures 1 and 8 drawn, Figure 8 computed from the clue tables so it cannot drift from them |
 | v2.5 | The retrozyme count reclassified from unaudited to not reproducible, which is a stronger statement against the paper than the one it replaced |
+| v2.6 | Six questions put to a literature audit. It overturned four claims, corrected one calculation, supplied a rate the paper said was unmeasured, closed two citation items, named the datasets for Q1, and found that no primary paper in a set of thirty claims origination from never-living matter |
