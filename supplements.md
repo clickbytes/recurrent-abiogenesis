@@ -458,7 +458,7 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 | Q11 not checked; two searches did not complete. The most consequential of the twelve | 2.3 |
 | The 2026 mirror-life proposal cited through secondary reports | 2.3 |
 | The 83 percent cell-free RNA recovery figure in Section 20.2 has no reference | 2.0 |
-| **The package behind the satellite comparison of Section 23.1 is not in hand.** Shared separately in an earlier iteration; the dossier reporting its results states its contents were not reproduced or re-verified at compilation. The remedy is to re-run the comparison from the five public accessions and deposit the code, not to search for the archive | 2.4 |
+| ~~The package behind the satellite comparison of Section 23.1 is not in hand.~~ **Closed in version 2.4.** The comparison was rebuilt from the five public accessions and the stated alignment rule, reproduced every figure to the second decimal place, and its code, inputs and output are deposited in `analysis/` | raised and closed 2.4 |
 | **The package behind the retrozyme comparison of Section 23.2 is not in hand.** It exists only as a link to a conversation library and was never held with these documents. The 212-sequence fragment set as used cannot be recovered, though an equivalent can be rebuilt from public data | 2.4 |
 | No independent second grading of the register, recommended since 1.7 | 1.7 |
 | The published structural clustering not applied to the register's sixteen records | 2.3 |

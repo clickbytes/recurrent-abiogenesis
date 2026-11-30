@@ -1,0 +1,30 @@
+Ky = DQ975201.1, 336 nt. Primer-derived: positions 1-10 and 329-336.
+Internal region: Ky positions 11-328 (318 nt).
+
+Record       Label                        Length   Edits     Identity, full Identity, internal
+-----------------------------------------------------------------------------------------------
+M30588.1     WL / pWLsat47                   335      12   324/336 = 96.43%   306/318 = 96.23%
+D10037.1     metadata give isolate T73       335      13   323/336 = 96.13%   305/318 = 95.91%
+D10038.1     Y / pUT119GG-S                  369      63   307/370 = 82.97%   289/352 = 82.10%
+Z75876.1     To/1989/20.1                    339      15   324/339 = 95.58%   306/321 = 95.33%
+
+Nearest record: M30588.1 (WL / pWLsat47)
+  substitutions: 11, at Ky positions [33, 34, 89, 160, 192, 209, 285, 290, 292, 317, 328]
+  indel columns: 1, at Ky positions [224]
+  total edits:   12
+
+Reported in Section 23.1, for comparison:
+  M30588.1  96.43%% full, 96.23%% internal, 11 substitutions + 1 indel
+  D10037.1  96.13%% full, 95.91%% internal
+  D10038.1  82.97%% full, 82.10%% internal
+  Z75876.1  95.58%% full, 95.33%% internal
+
+--- Run metadata ---
+Date: 2026-11-30T10:55:06Z
+Python: 3.14.7
+Inputs: FASTA records in ./data, fetched from NCBI efetch
+  D10037.1.fasta  sha256=6de976c7c074f53a
+  D10038.1.fasta  sha256=ac8ef5d2a3d2b9d6
+  DQ975201.1.fasta  sha256=d03f515e5d1f2f45
+  M30588.1.fasta  sha256=7b7e9b77cea05024
+  Z75876.1.fasta  sha256=884680ea17c0bab3
