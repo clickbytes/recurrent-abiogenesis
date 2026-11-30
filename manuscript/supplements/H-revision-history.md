@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.4.7
+
+| Change | Cut |
+| --- | --- |
+| Clues 6.1, 6.4 and 6.6 carry certainty A or B with no source and a stated source of "this paper's own reasoning", which is the definition of C. Not regraded here: put to the author in `TODO.md` as a `[decide]` between citing a source, lowering to C, and leaving the inconsistency stated, with the cost of each | neutral |
+
 #### Version 5.4.6
 
 | Change | Cut |
