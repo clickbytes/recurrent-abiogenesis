@@ -2,6 +2,8 @@
 
 Snapshot at FM-001 (2026-11-30), retained below; the FM-002 update follows. These are local working questions, not entries in the generated master question graph.
 
+The dated tables preserve the work as it stood in each iteration. From FM-006 onward each [current question](questions/) carries its own status, first requirement and remaining step. Run `python life.py work --fm` for the live partition and `python life.py diff <ref> --fm` for changes to the local records. The unqualified commands retain the manuscript scope.
+
 | ID | Question and what closes it | Status |
 | --- | --- | --- |
 | FM-Q01 | Can H, N, F and feedback dependence coexist without explicit lineages or an acquisition-of-heredity mechanism? An exact counterexample or a proof of impossibility closes the logical question. | Answered: FM-001 counterexample; neutral for main thesis |
@@ -108,3 +110,7 @@ Do not treat the variant catalogue as closure of the previous questions. FM-Q20 
 ## FM-006 planning note
 
 See [FM-006-PLAN.md](FM-006-PLAN.md) for the next source-led work order. FM-005 remains the last completed analytical iteration. No new question status or evidence grade is changed by recording this plan.
+
+## FM-006 results
+
+[FM-Q05](questions/FM-Q05.md) is answered for the recovered Dryad archive. An optical difference already precedes feeding in the populations tested. Functional material turnover remains unidentified. [FM-Q20](questions/FM-Q20.md) now specifies the missing event records after the last archived reading. [FM-Q09](questions/FM-Q09.md) and [FM-Q16](questions/FM-Q16.md) record which supplements were recovered. The K02 audit advances [FM-Q10](questions/FM-Q10.md), [FM-Q13](questions/FM-Q13.md) and [FM-Q22](questions/FM-Q22.md). [Results and source ledger](FM-006-PL.md).

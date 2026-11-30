@@ -44,10 +44,10 @@ def write(rel, data):
 
 def validator(sources_only=True):
     """Run the validator and return (exit code, combined output)."""
-    cmd = [PY, "-I", os.path.join("tools", "check.py")]
+    cmd = [PY, "-I", "-X", "utf8", os.path.join("tools", "check.py")]
     if sources_only:
         cmd.append("--sources-only")
-    p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    p = subprocess.run(cmd, cwd=ROOT, capture_output=True, encoding="utf-8")
     return p.returncode, (p.stdout or "") + (p.stderr or "")
 
 
@@ -56,6 +56,14 @@ def validator(sources_only=True):
 # as well as the check name, because a check that fires with a message naming
 # no file is no better than a crash.
 CASES = [
+    dict(check="questions", rel="research/functional-memory/questions/FM-Q03.md",
+         find="needs: [data]", repl="needs: []", says="FM-Q03.md has an empty needs"),
+    dict(check="questions", rel="research/functional-memory/questions/FM-Q03.md",
+         find="needs: [data]", repl="needs: [datum]", says="FM-Q03.md needs 'datum'"),
+    dict(check="questions", rel="research/functional-memory/questions/FM-Q03.md",
+         find="id: FM-Q03", repl="id: FM-Q02", says="FM-Q03.md requires a matching"),
+    dict(check="questions", rel="research/functional-memory/QUESTIONS.md",
+         find="| FM-Q01 |", repl="| FM-Q999 |", says="declares FM-Q999 without"),
     dict(check="frontmatter",
          rel="claims/clue-01.01.md",
          find="certainty: A\n", repl="",

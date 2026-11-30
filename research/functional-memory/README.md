@@ -1,6 +1,6 @@
 # Functional memory before template replication
 
-**Branch research programme, current iteration FM-005 — 2026-11-30. Unpublished; theoretical results and bounded source audits, not peer reviewed.**
+**Branch research programme, current iteration FM-006 — 2026-11-30. Research notes and reproducible analyses. No peer review of the branch results.**
 
 This programme develops the original question of [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis/tree/master): is life still arising, and did it ever stop? It moves the search upstream, to processes that may precede hereditary propagation. It does not redefine ordinary chemistry as life or replace H0a, H0b, S1–S3, or the main manuscript's origination-rate question.
 
@@ -14,7 +14,8 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
-| [FM-006-PLAN.md](FM-006-PLAN.md) | Next planned iteration: source-led candidate search and functional renewal tests; not executed. |
+| [FM-006-PL.md](FM-006-PL.md) | Empirical transfer and pre-feed contrasts, threshold sensitivity, natural gel and mineral-source audits. |
+| [FM-006-PLAN.md](FM-006-PLAN.md) | Original candidate search plan and closure conditions. |
 | [VARIANTS-PL.md](VARIANTS-PL.md) | Polish taxonomy of precursor pathways, alternative explanations, rare/conditional propagation and testable scenarios. |
 | [FM-005-PL.md](FM-005-PL.md) | Polish synthesis: renewal, rare division, finite pools and functional noncopying carriers. |
 | [analysis/fm005/README.md](analysis/fm005/README.md) | Reproducible finite-state model, 10,000 stochastic paths, partition sensitivity and exact sequence motif arithmetic. |
@@ -49,6 +50,9 @@ python research/functional-memory/analysis/model.py
 python research/functional-memory/analysis/fm002/run_all.py
 node research/functional-memory/analysis/fm004/model.js
 node research/functional-memory/analysis/fm005/model.js
+python research/functional-memory/analysis/fm006/audit.py --check
+python research/functional-memory/analysis/fm006/vesicles.py --check
+python life.py work --fm
 ```
 
 ## Iteration log
@@ -67,6 +71,8 @@ node research/functional-memory/analysis/fm005/model.js
 - FM-005 conceptual supplement (2026-11-30): catalogued independent axes of precursor origin, form, maintenance, functional change, propagation, transmission and detectability, including failure/recovery alternatives. Planning only; no new empirical inference.
 
 - FM-006 plan (2026-11-30): systematic comparison of real systems against the variant catalogue; priorities K02, mineral chemistry and noncopying functional carriers. Planned only, no new results.
+
+- FM-006 results (2026-11-30). Incorporated the parent v4.8 question rules. Recovered original droplet and vesicle workbooks. In one vesicle run a selection contrast was present before feeding in every generation with an unambiguous pair of readings. The published droplet assays distinguish two optical thresholds. K02 supplies a measured control for objects leaving and returning to the detection window. The tested archives leave functional renewal and independent origin unresolved. [Report](FM-006-PL.md).
 
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 

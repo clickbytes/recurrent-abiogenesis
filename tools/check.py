@@ -80,13 +80,14 @@ def main():
     conjectures = atoms.load("conjectures")
     records = atoms.load("register")
     groups = (claims, threads, decisions, questions, conjectures, records)
+    fm_questions = atoms.load(atoms.FM_QUESTIONS)
 
     expect_path = os.path.join(ROOT, "manuscript", "EXPECT.json")
     expect = json.loads(atoms.read_text(expect_path)) if os.path.exists(expect_path) else {}
     man = atoms.manuscript_text()
 
     # frontmatter
-    for group in groups:
+    for group in (*groups, fm_questions):
         for path, fm, _ in group:
             if fm is None:
                 fail("frontmatter", "%s has no frontmatter" % path)
@@ -96,7 +97,7 @@ def main():
                     fail("frontmatter", "%s (%s) lacks %s" % (path, fm.get("kind"), field))
     if not failed("frontmatter"):
         ok("frontmatter", "%d atoms, all with the fields their kind requires"
-           % sum(len(g) for g in groups))
+           % (sum(len(g) for g in groups) + len(fm_questions)))
 
     # grades
     power, cert_at_2 = Counter(), Counter()
@@ -249,7 +250,16 @@ def main():
     # only value that means this project can do it unaided; the field exists
     # to make the proportion computable rather than asserted.
     NEEDS = ("data", "access", "laboratory", "field", "author", "person")
-    for path, fm, body in questions:
+    history = "research/functional-memory/QUESTIONS.md"
+    declared = set(re.findall(r"^\| (FM-Q\d+) \|", atoms.read_text(os.path.join(ROOT, history)), re.M))
+    filed = {Path(path).stem for path, _, _ in fm_questions}
+    for missing in sorted(declared - filed):
+        fail("questions", "%s declares %s without a current question file" % (history, missing))
+    for path, fm, _ in fm_questions:
+        if fm and (fm.get("id") != Path(path).stem or fm.get("kind") != "question"
+                   or not re.fullmatch(r"FM-Q\d+", Path(path).stem)):
+            fail("questions", "%s requires a matching FM question id and kind" % path)
+    for path, fm, body in questions + fm_questions:
         if not fm:
             continue
         want = atoms.aslist(fm, "needs")
@@ -260,7 +270,7 @@ def main():
             if word not in NEEDS:
                 fail("questions", "%s needs %r, which is not one of %s"
                      % (path, word, ", ".join(NEEDS)))
-        status, open_steps = fm["status"], body.count("- [ ]")
+        status, open_steps = fm.get("status"), body.count("- [ ]")
         if status not in ("open", "proposed", "answered", "closed"):
             fail("questions", "%s has unknown status %r" % (path, status))
         if status in ("open", "proposed") and open_steps == 0:
@@ -276,9 +286,10 @@ def main():
         for fm in live:
             for word in atoms.aslist(fm, "needs"):
                 n[word] += 1
-        ok("questions", "%d questions, steps consistent with status; of %d live, "
-                        "%s" % (len(questions), len(live),
-                                ", ".join("%s %d" % kv for kv in sorted(n.items()))))
+        ok("questions", "%d manuscript questions, steps consistent with status; of %d live, "
+                        "%s. Also validated %d functional-memory questions."
+           % (len(questions), len(live), ", ".join("%s %d" % kv for kv in sorted(n.items())),
+              len(fm_questions)))
 
     # levels
     # The vocabulary the register uses, and nothing else. "2-3" is a record

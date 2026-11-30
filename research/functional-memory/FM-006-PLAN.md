@@ -1,5 +1,7 @@
 # FM-006 — Plan: poszukiwanie funkcjonujących prekursorów życia
 
+Wyniki wykonanej iteracji i zakres przeszukania są w [raporcie FM-006](FM-006-PL.md). Poniżej zachowano plan w pierwotnym brzmieniu.
+
 30 listopada 2026. **Plan kolejnej iteracji, jeszcze niewykonany.** Kontynuacja FM-005 oraz [72 wariantów i 10 scenariuszy](VARIANTS-PL.md). Nie tworzymy kolejnych wariantów bez potrzeby; szukamy ich odpowiedników w danych.
 
 ## Cztery kierunki

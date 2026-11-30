@@ -38,7 +38,7 @@ def workbook(path):
                     val = strings[int(val)]
                 elif c.attrib.get("t") == "inlineStr":
                     val = "".join(c.find("s:is", NS).itertext())
-                elif val is not None:
+                elif val is not None and c.attrib.get("t") != "str":
                     val = float(val)
                 if val is not None:
                     cells[c.attrib["r"]] = val

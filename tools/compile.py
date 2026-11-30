@@ -319,7 +319,8 @@ def main(argv):
         for name in sorted(os.listdir(adir)):
             if not name.endswith(".md") or name == "README.md":
                 continue  # the folder's own index is not an audit
-            size = os.path.getsize(os.path.join(adir, name)) // 1024
+            # Measure the UTF-8 text with repository line endings on every checkout.
+            size = len(atoms.read_text(os.path.join(adir, name)).encode("utf-8")) // 1024
             where = listed.get(name)
             if where is None:
                 state = "**NOT LISTED IN THE INDEX — nothing done with it**"

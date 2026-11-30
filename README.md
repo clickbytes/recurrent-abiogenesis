@@ -35,19 +35,9 @@ The main manuscript and validated record remain on `master`. Separate research b
 
 | Branch | Scope | Status |
 | --- | --- | --- |
-| [Functional memory before template replication](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/functional-memory-before-template-replication/research/functional-memory) | Precursors to hereditary systems: history-dependent chemical organisation, renewal, and acquisition of new transmission competence. | FM-001 — theoretical counterexample and next questions; no natural origin established. |
+| [Functional memory before template replication](research/functional-memory/README.md) | History-dependent chemical organisation, material renewal and acquisition of transmission capacity. | [FM-006 results](research/functional-memory/FM-006-PL.md). Optical persistence, well-to-well transfer and the limits of evidence for renewal. |
 
 Each track preserves its assumptions, negative results, provenance and unresolved questions. Results return to the main record only after review against the original hypothesis and its evidentiary criteria. Opening a track does not close any outstanding main-programme work.
-
-## Research branches
-
-The main manuscript and validated record remain on `master`. Separate research branches develop and test auxiliary mechanisms without silently changing the central hypothesis or its standards of evidence.
-
-| Branch | Scope | Status |
-| --- | --- | --- |
-| [Functional memory before template replication](research/functional-memory/README.md) | Theory-first study of history-dependent chemical organisation, material renewal and possible transitions to heredity. | FM-005: finite-pool renewal and rare imposed division models, noncopying carrier source audit; no natural origin established. |
-
-See the [main branch](https://github.com/clickbytes/recurrent-abiogenesis/tree/master) for the canonical compendium. This branch's provisional results are not merged into the manuscript; positive and negative outcomes are recorded equally.
 
 ## Asking the repository about itself
 
@@ -64,6 +54,7 @@ The records come in six kinds, and `git diff` shows text where the question is u
 | `life unsourced` | records citing nothing, with candidates to verify drawn from claims naming the same entity |
 | `life provenance` | how far the sources under each clue were read, with the nine discriminating clues in full |
 | `life work` | the live questions partitioned by what each needs first: data, access, a bench, a season, a decision, or a second person |
+| `life work --fm`, `life diff <ref> --fm` | the corresponding work partition and field history for questions on this research branch |
 | `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |
 | `life grep <pattern>` | search the records rather than the assembled text |
 | `life diff v3.2` | **what changed in meaning** since a tag: records added, fields changed, counts moved |
