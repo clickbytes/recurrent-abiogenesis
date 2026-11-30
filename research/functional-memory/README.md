@@ -20,7 +20,7 @@ The working candidate is **functional memory**: a history-dependent organisation
 | [analysis/fm007/README.md](analysis/fm007/README.md) | Original Chung Fig. 2 XLSX, checksummed reanalysis, conditional identifiability illustration and retrieval record. |
 | [FM-007-PLAN.md](FM-007-PLAN.md) | Search protocol recorded after initial discovery and before quantitative reanalysis. |
 | [FM-006 droplet, microgel and mineral results (English)](FM-006.md) | Preparation-level thresholds, natural microgel responses and the verified mineral supplements. |
-| [FM-006 population transfer and droplet results (Polish)](FM-006-PL.md) | A complementary analysis of pre-feed vesicle turbidity and observed founder counts, with overlapping C09 workbook measurements. |
+| [FM-006 population transfer and droplet results](FM-006-PL-EN.md) · [Original](FM-006-PL.md) | A complementary analysis of pre-feed vesicle turbidity and observed founder counts, with overlapping C09 workbook measurements. |
 | [K02 follow-up on individual marine gels](reports/k02-single-gel-renewal.md) | Natural gel attachment, repeated recovery of one fibre, and a nine-particle time-series comparison. Identifies the missing measurement of active polymer replacement. |
 | [Master v4.5–4.8 cross-audit](reports/master-cross-audit-2026-11-30.md) | Last Chance Lake as a field setting, the model transfer threshold and the neutral distribution of surviving founders. |
 | [Connections to living cells](reports/links-to-living-systems.md) | Living producers, habitats and functional counterparts for K01–K06 and C09, including the algal pyrenoid and the evidence needed to establish a lineage. |
