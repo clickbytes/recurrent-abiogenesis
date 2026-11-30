@@ -103,6 +103,14 @@ CASES = [
     # two lines being matched. Every case below changes ONE token and depends
     # on nothing else in the file. M2 is a record with no source, so raising
     # its level is enough to fire the rule.
+    dict(check="questions",
+         rel="questions/Q-004.md",
+         find="needs: [laboratory]", repl="needs: [bench]",
+         says="not one of"),
+    dict(check="questions",
+         rel="questions/Q-004.md",
+         find="needs: [laboratory]", repl="needs: []",
+         says="empty needs field"),
     dict(check="levels",
          rel="register/M2.md",
          find="level: 3", repl="level: 4",

@@ -50,7 +50,7 @@ REQUIRED = {
     "clue": ["id", "kind", "thread", "certainty", "discriminates", "strength", "status"],
     "thread": ["id", "kind", "name", "line", "status"],
     "decision": ["id", "kind", "title", "status", "introduced"],
-    "question": ["id", "kind", "title", "status", "threads"],
+    "question": ["id", "kind", "title", "status", "threads", "needs"],
     "conjecture": ["id", "kind", "clues"],
     "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty"],
 }
@@ -245,9 +245,21 @@ def main():
            % len(decisions))
 
     # questions
+    # What a question needs before it can be worked on at all. `data` is the
+    # only value that means this project can do it unaided; the field exists
+    # to make the proportion computable rather than asserted.
+    NEEDS = ("data", "access", "laboratory", "field", "author", "person")
     for path, fm, body in questions:
         if not fm:
             continue
+        want = atoms.aslist(fm, "needs")
+        if not want:
+            fail("questions", "%s has an empty needs field; a question that needs "
+                              "nothing cannot be worked on" % path)
+        for word in want:
+            if word not in NEEDS:
+                fail("questions", "%s needs %r, which is not one of %s"
+                     % (path, word, ", ".join(NEEDS)))
         status, open_steps = fm["status"], body.count("- [ ]")
         if status not in ("open", "proposed", "answered", "closed"):
             fail("questions", "%s has unknown status %r" % (path, status))
@@ -257,8 +269,16 @@ def main():
             fail("questions", "%s is closed with %d unchecked steps; a question with "
                               "residual work is answered, not closed" % (path, open_steps))
     if not failed("questions"):
-        ok("questions", "%d questions, each with steps consistent with its status"
-           % len(questions))
+        from collections import Counter as _QC
+        live = [fm for _, fm, _ in questions
+                if fm and fm["status"] in ("open", "proposed")]
+        n = _QC()
+        for fm in live:
+            for word in atoms.aslist(fm, "needs"):
+                n[word] += 1
+        ok("questions", "%d questions, steps consistent with status; of %d live, "
+                        "%s" % (len(questions), len(live),
+                                ", ".join("%s %d" % kv for kv in sorted(n.items()))))
 
     # levels
     # The vocabulary the register uses, and nothing else. "2-3" is a record

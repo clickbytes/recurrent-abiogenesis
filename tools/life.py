@@ -44,9 +44,25 @@ BOLD, DIM, OFF = "\033[1m", "\033[2m", "\033[0m"
 if os.environ.get("NO_COLOR") or not sys.stdout.isatty():
     BOLD = DIM = OFF = ""
 
-TRACKED_FIELDS = ["status", "certainty", "discriminates", "strength", "level",
-                  "origin", "signatures", "thread", "clues", "blocks",
-                  "blocked_by", "introduced", "cites", "supersedes"]
+# Every field that is a statement about a record, so that changing one shows
+# up in a version diff. Derived from what the atoms carry rather than listed,
+# because `novelty` (v4.3) and `needs` (v4.8) were both added to the schema
+# and neither appeared in any diff: the revision-history row would have been
+# written without them.
+NOT_STATEMENTS = frozenset((
+    "id", "kind", "title", "name", "entity", "line", "sources",
+    "uncited_because", "threads", "claims",
+))
+
+
+def tracked_fields():
+    seen = set()
+    for a in atoms.load_all().values():
+        seen |= set(a["fields"])
+    return sorted(seen - NOT_STATEMENTS)
+
+
+TRACKED_FIELDS = tracked_fields()
 
 
 def head(text):
@@ -630,10 +646,52 @@ def cmd_provenance(args):
     return 0
 
 
+def cmd_work(args):
+    """The programme partitioned by what each question needs before it can start.
+
+    The division of labour was in CLAUDE.md and in no record, so it could not
+    be computed and the questions read as though this project were going to do
+    all of them. `data` is the only value that means we can do it unaided.
+    """
+    index = atoms.load_all()
+    live = [a for a in index.values()
+            if a["kind"] == "question"
+            and a["fields"]["status"] in ("open", "proposed")]
+    GLOSS = [
+        ("data", "public data, published literature, or this repository itself"),
+        ("access", "a full text, dataset or credential not open from here"),
+        ("laboratory", "bench work: enzymes, read-outs, controls"),
+        ("field", "travel and a season"),
+        ("author", "a decision about scope, or contact with other people"),
+        ("person", "a second assessor; self-assessment cannot close it"),
+    ]
+    head("%d live questions, by what each needs first" % len(live))
+    for key, gloss in GLOSS:
+        group = sorted((a for a in live if key in atoms.aslist(a["fields"], "needs")),
+                       key=lambda a: a["id"])
+        if not group:
+            continue
+        print()
+        print("  %s — %s" % (key.upper(), gloss))
+        for a in group:
+            others = [w for w in atoms.aslist(a["fields"], "needs") if w != key]
+            tail = DIM + "  (also %s)" % ", ".join(others) + OFF if others else ""
+            print("    %-6s %s%s"
+                  % (a["id"], atoms.one_line(a["fields"]["title"].strip('"'), 76), tail))
+
+    unaided = [a for a in live
+               if atoms.aslist(a["fields"], "needs") == ["data"]]
+    print()
+    print("  " + DIM + "%d of %d live questions need data alone, so %d cannot be "
+          "started\n  without a laboratory, a season, access, or a decision that is "
+          "not mine." % (len(unaided), len(live), len(live) - len(unaided)) + OFF)
+    return 0
+
+
 COMMANDS = {
     "stat": cmd_stat, "show": cmd_show, "thread": cmd_thread,
     "cites": cmd_cites, "uncited": cmd_uncited, "orphans": cmd_orphans,
-    "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "grep": cmd_grep, "diff": cmd_diff,
+    "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
 }
 
 

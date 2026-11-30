@@ -11,6 +11,8 @@ does not need them. Sections are read in the order given by
     <!-- register -->              the register of entities, from register/
     <!-- novelty -->               the register by which meaning of new it
                                    reaches, from the novelty field
+    <!-- physical -->              the questions needing a laboratory, a season
+                                   or access, from the needs field
 
 Output:
 
@@ -133,6 +135,43 @@ def render_novelty():
     return "\n".join(out)
 
 
+def render_physical():
+    """The questions that cannot be answered out of data alone.
+
+    Rendered rather than written, so that a handover list cannot drift from
+    the questions it hands over. Ordered by what it needs, then by id.
+    """
+    rows = [fm for _, fm, _ in atoms.load("questions")
+            if fm and fm["status"] in ("open", "proposed")]
+    ORDER = ("laboratory", "field", "access", "person")
+    LABEL = {"laboratory": "Bench", "field": "Field", "access": "Access",
+             "person": "A second person"}
+    out = ["| Needs | Question | Also needs |", "| --- | --- | --- |"]
+    seen = set()
+    for key in ORDER:
+        for fm in sorted((f for f in rows if key in atoms.aslist(f, "needs")),
+                         key=lambda f: f["id"]):
+            if fm["id"] in seen:
+                continue
+            seen.add(fm["id"])
+            others = [w for w in atoms.aslist(fm, "needs") if w != key]
+            out.append("| %s | **%s** %s | %s |"
+                       % (LABEL[key], fm["id"], fm["title"].strip('"'),
+                          ", ".join(others) or "--"))
+    out.append("")
+    # The count has to match the rows rendered, not the complement of
+    # data-only: a question needing `author` is neither, and the first version
+    # of this sentence said twelve above a table of ten.
+    data_only = [f for f in rows if atoms.aslist(f, "needs") == ["data"]]
+    waiting = [f for f in rows
+               if f["id"] not in seen and atoms.aslist(f, "needs") != ["data"]]
+    out.append("%d of the %d live questions need data alone. The %d above need an "
+               "instrument, a season or access. A further %d wait on a decision or "
+               "on another person, and are in J.4."
+               % (len(data_only), len(rows), len(seen), len(waiting)))
+    return "\n".join(out)
+
+
 def render_questions():
     out = []
     for _, fm, body in atoms.load("questions"):
@@ -169,7 +208,7 @@ def read_order(folder):
 
 def assemble(folder):
     parts, counts = [], {"claims": 0, "questions": 0, "conjectures": 0,
-                         "register": 0, "novelty": 0}
+                         "register": 0, "novelty": 0, "physical": 0}
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
@@ -185,7 +224,8 @@ def assemble(folder):
         for name, key, fn in (("questions", "questions", render_questions),
                               ("conjectures", "conjectures", render_conjectures),
                               ("register", "register", render_register),
-                              ("novelty", "novelty", render_novelty)):
+                              ("novelty", "novelty", render_novelty),
+                              ("physical", "physical", render_physical)):
             pattern = marker_re(name)
             hits = len(pattern.findall(text))
             if hits:

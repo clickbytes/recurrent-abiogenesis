@@ -64,6 +64,7 @@ Two further gaps measured at the same time, both inside existing kinds:
 
 - **The author's part**: a decision about scope, a judgement about which variant of the hypothesis to keep, contact with depositors or other people, and anything that puts material in front of others.
 - **My part**: analysis, verification, drafting, and keeping the record consistent. **Inventing a criterion is my part, not the author's** — asking the author to invent one was a misfiling, and the criterion turned out to be already written in Section 1.4.
+- **Every question carries a `needs` field**: `data`, `access`, `laboratory`, `field`, `author` or `person`. `data` is the only value that means this project can do it unaided, and the field exists because the division of labour was stated in these conventions and recorded nowhere, so every question read alike. `python life.py work` prints the partition; Supplement J renders the handover for everything that needs hands.
 - Where a question needs the author rather than more work, it is marked `[decide]` in `TODO.md` and is not quietly resolved by guessing. A `[decide]` is put as a choice between stated options with their costs, never as an open problem.
 
 ## Where things live

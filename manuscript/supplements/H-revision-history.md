@@ -8,6 +8,18 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 4.8
+
+The author's decision: specify what would have to be done physically so it can be handed over, and work here on what can be got out of data. That split had been in the conventions since version 3.0 and in no record, so it could not be computed and every question read as though this project were going to do all of them.
+
+| Change | Cut |
+| --- | --- |
+| **A `needs` field on every question** — `data`, `access`, `laboratory`, `field`, `author` or `person` — required by the validator and checked against its vocabulary. `data` is the only value that means this project can act unaided. The partition, computed rather than asserted: of 23 live questions, **11 need nothing but public data, published literature or this repository; ten need a bench, a season or access; two wait on a decision** | neutral |
+| **Supplement J, the handover**, with its table rendered from that field so a handover list cannot drift from the questions it hands over. It states the bench work in the order its own decisions impose, the field work with the arithmetic that belongs before the travel rather than after, and what is needed from people rather than instruments. It opens by saying that nothing in it has been done and that the paper's standing does not depend on any of it being attempted | neutral |
+| **The one number the bench work could produce is not the number in the title, and Supplement J says so before anything is funded.** A rate of competence acquisition supports the variant that predicts acquisition and says nothing about independent origins (D-0021). Likewise for the field: a single season is two orders of magnitude short of bounding anything, and the question concerns boundaries rather than heredity | against |
+| **Two fields added to the schema in the last five versions were invisible to the command that writes these rows.** `life diff` worked from a hand-listed set of tracked fields, and neither `novelty` (v4.3) nor `needs` (v4.8) was in it — so a change to a record's meaning of *new*, or to what a question needs, would never have appeared in any version diff, and this row would have been written without them. The list is now derived from what the atoms carry, with the fields that are not statements excluded by name | against |
+| `life work` added. A defect of mine in the same pass: the rendered table's own summary said "the 12 above" above a table of ten, because it counted the complement of data-only while rendering only the instrument, season and access rows — a question waiting on a decision is neither. Corrected to count the rows it actually renders. Twenty-four negative cases over twelve checks, two of them new for the `needs` vocabulary | neutral |
+
 #### Version 4.7
 
 A commissioned analysis asked where to direct a first field observation. It names a site, an event already captured geochemically, the observation missing from the public archive, a pilot with its first decision, a fallback site, and the first **prospective** exposure denominator this project has had. It is at `analysis/gdzie-szukac-poczatku-2026-11-30.md`, with the sheet, columns, row numbers and MD5 sums of everything it read.

@@ -53,6 +53,7 @@ The records come in six kinds, and `git diff` shows text where the question is u
 | `life levels` | each register record's evidentiary level against how far its sources were actually read |
 | `life unsourced` | records citing nothing, with candidates to verify drawn from claims naming the same entity |
 | `life provenance` | how far the sources under each clue were read, with the nine discriminating clues in full |
+| `life work` | the live questions partitioned by what each needs first: data, access, a bench, a season, a decision, or a second person |
 | `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |
 | `life grep <pattern>` | search the records rather than the assembled text |
 | `life diff v3.2` | **what changed in meaning** since a tag: records added, fields changed, counts moved |
