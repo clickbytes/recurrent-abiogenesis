@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.6.3
+
+| Change | Cut |
+| --- | --- |
+| **The upgrade test of Section 5 is narrowed, and with it the only operational form the S2 falsifier had there** (D-0029). It asked for a replicator in a closed natural sample that persists through serial transfer. An audit held unintegrated since version 4.4 shows that in a bistable chemical model with no heredity in it, a state reads high through any number of transfers fixed in advance and then collapses, with the critical interval computed and checked by a second method. Persistence through serial transfer is necessary and never sufficient. Step 14 of Section 18 is narrowed the same way | against |
+| **What replaces the criterion is not decided.** The audit names what carries more information than a run of readings; adopting any of it is a separate decision, put to the author in `TODO.md`. Until then the programme has no stated sufficient test for propagation in a closed sample | against |
+| The audit is marked integrated in `sources/audit/README.md`, twelve versions after it arrived. Two prior works it names enter the bibliography as secondary sources, without titles, because the audit gave none. Its remark that the vesicle workbooks could not be downloaded is recorded as out of date | neutral |
+
 #### Version 5.6.2
 
 | Change | Cut |

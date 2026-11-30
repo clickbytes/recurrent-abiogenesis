@@ -13,7 +13,7 @@ checks.
 | `verification-2026-11-30.md` | v3.6 | verification of the project's own citations; nine of eleven secondary entries resolved, three register records lowered |
 | `cis-trans-2026-11-30.md` | v3.9 | whether any system shows copying in trans; removed the last record at evidentiary level 4 |
 | `synteza-hipotezy-2026-11-30.md` | v4.0 | the synthesis: the withdrawn rate, the refutation of Q-024, and V12 separated from V10 |
-| `pamiec-chemiczna-prog-transferu-2026-11-30.md` | **not yet** | how long an apparently heritable chemical state can persist; see below |
+| `pamiec-chemiczna-prog-transferu-2026-11-30.md` | v5.6.3, D-0029 | how long an apparently heritable chemical state can persist; narrowed the upgrade test of Section 5 and step 14 of Section 18 |
 
 ## The duplicate removed in version 4.5
 
@@ -24,17 +24,15 @@ same commit. Sources here are append-only, and a truncated copy of a file that i
 already kept whole is not a source; keeping it would have meant two versions of one
 audit with no way to tell which was authoritative.
 
-## The one not yet acted on
+## The one that waited longest
 
 `pamiec-chemiczna-prog-transferu-2026-11-30.md` arrived against working version 4.3
-from the functional-memory branch and was swept into the version 4.4 commit without
-being read. It has since been read in full, and it carries a result this project
-needs: **for any pre-fixed number of transfers there is a transfer interval at which
-a bistable chemical state looks high through all of them and then collapses**, with
-the critical interval computed and checked by a second method. That is the formal
-version of what version 4.0 recorded informally when it refuted Q-024, and it is
-stronger: a criterion based on a run of consecutive positive readings is never
-sufficient, for any length of run.
+from the functional-memory branch, was swept into the version 4.4 commit without
+being read, was read in full in version 4.5, and was integrated only in version
+5.6.3. Its result: **for any pre-fixed number of transfers there is a transfer
+interval at which a bistable chemical state looks high through all of them and then
+collapses.** A criterion based on a run of consecutive positive readings is never
+sufficient, for any length of run. D-0029 records what that cost the paper.
 
-It is listed in `TODO.md` as the next integration and in the brief as not
-integrated, so it cannot be forgotten the way the hop-viroid plan was.
+Its note that the raw workbooks of the vesicle experiment could not be downloaded
+is out of date: the functional-memory track later obtained the full deposit.

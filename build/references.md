@@ -9,7 +9,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 | `full-text` | 12 |
 | `abstract` | 32 |
 | `search-extract` | 5 |
-| `secondary` | 26 |
+| `secondary` | 28 |
 | `unstated` | 123 |
 
 ## Entries
@@ -119,6 +119,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`hou2024`** — Artificial intelligence redefines RNA virus discovery
 - **`hume2019`** — Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll
 - **`ictv2026`** — Master Species List and ratified taxonomy proposals
+- **`ivan2026`** —  `[secondary]`
 - **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons `[full text]`
 - **`jenkins2000`** —  `[abstract]`
 - **`jerome2022`** — Catalytic synthesis of polyribonucleic acid on prebiotic rock glasses
@@ -159,6 +160,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`mackenzie2003`** — Estimating site occupancy, colonization and local extinction `[abstract]`
 - **`mackenzie2026`** — Circularly polarized luminescence as a contingency assay for 'mirror life' bio-hazards `[abstract]`
 - **`martel2008`** — Purported nanobacteria in human blood as calcium carbonate nanoparticles
+- **`matsubara2022`** —  `[secondary]`
 - **`menez2018`** — Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere
 - **`meng2025`** — Prebiotic synthesis of organic molecules by microlightning in water microdroplets
 - **`mercier2013`** — Excess membrane synthesis drives a primitive mode of cell proliferation

@@ -24,7 +24,7 @@ The steps are ordered by cost. The first seven use data that already exist.
 | 11 | Fit appearance and loss rates for replicon lineages across a published longitudinal series, by visit and by subject. | Any non-zero appearance rate, which would be the first such rate measured in nature. | W16, W20 |
 | 12 | Count the named taxa with no sequence in the public archives, and the placements reopened per year. | A large unsequenced fraction concentrated where an unplaced lineage could still sit. | W17 |
 | 13 | Cluster the public fold archives at structure level and report clusters with no sequence-detectable relative. | A measured orphan fraction, which Supplement E.2 requires and nobody has supplied. | W18, W13 |
-| 14 | Run amyloid-seeding assays on environmental samples, with serial transfer. | Propagating protein states outside any host, which would be a second carrier in the wild. | W19, W5 |
+| 14 | Run amyloid-seeding assays on environmental samples, with serial transfer. | ~~Propagating protein states outside any host, which would be a second carrier in the wild.~~ **Narrowed in version 5.6.3 (D-0029):** a signal persisting through serial transfer, which is necessary for a propagating protein state outside any host and does not establish one. | W19, W5 |
 | 15 | Search a graded series of settings, from sterile brine to biofilm, with one detector, and trace the result against biological density. | A curve. Monotonic decline favours the standard view, a peak at intermediate density favours this paper, flat refutes both. | W22, W3 |
 | 16 | Audit the primary de novo literature for the three distinctions of Q12. | Most papers stating none of the three, which would explain an unresolved forty-year dispute. | W23 |
 

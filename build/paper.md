@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.6.2. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.6.3. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -502,7 +502,7 @@ One further result belongs here. Fragments of a replicable RNA, themselves unabl
 | 2.5 | One RNA replicator diversified into a network of five lineages within 1,200 hours. | Once copying starts, ecology follows quickly. | Started from a supplied replicase and translation system. | A0 | S1 | Mizuuchi et al. 2022 |
 | 2.6 | Self-replicating programs arise from random code with no fitness function. | The appearance of replicators is a general property of interacting systems. | A digital analogy with no chemistry in it. | C0 | none | Aguera y Arcas et al. 2024 |
 
-**Upgrade test.** Observe a replicator appear without a replicating precursor in a closed natural sample, such as filtered lysate or pore water, and persist through serial transfer. This is the S2 falsifier of Section 2.3 and step 10 of the programme.
+**Upgrade test.** ~~Observe a replicator appear without a replicating precursor in a closed natural sample, such as filtered lysate or pore water, and persist through serial transfer.~~ **Narrowed in version 5.6.3 (D-0029).** Persistence through serial transfer is necessary and not sufficient: in a bistable chemical model with no heredity in it, a state reads high through any number of transfers fixed in advance and then collapses. The appearance of a replicator without a replicating precursor in a closed natural sample is still the observation sought; what would show that it propagates is no longer stated here and awaits its own decision. This is the S2 falsifier of Section 2.3 and step 10 of the programme.
 
 ### 5.3 What the two lines establish, and what they do not
 
@@ -1078,7 +1078,7 @@ The steps are ordered by cost. The first seven use data that already exist.
 | 11 | Fit appearance and loss rates for replicon lineages across a published longitudinal series, by visit and by subject. | Any non-zero appearance rate, which would be the first such rate measured in nature. | W16, W20 |
 | 12 | Count the named taxa with no sequence in the public archives, and the placements reopened per year. | A large unsequenced fraction concentrated where an unplaced lineage could still sit. | W17 |
 | 13 | Cluster the public fold archives at structure level and report clusters with no sequence-detectable relative. | A measured orphan fraction, which Supplement E.2 requires and nobody has supplied. | W18, W13 |
-| 14 | Run amyloid-seeding assays on environmental samples, with serial transfer. | Propagating protein states outside any host, which would be a second carrier in the wild. | W19, W5 |
+| 14 | Run amyloid-seeding assays on environmental samples, with serial transfer. | ~~Propagating protein states outside any host, which would be a second carrier in the wild.~~ **Narrowed in version 5.6.3 (D-0029):** a signal persisting through serial transfer, which is necessary for a propagating protein state outside any host and does not establish one. | W19, W5 |
 | 15 | Search a graded series of settings, from sterile brine to biofilm, with one detector, and trace the result against biological density. | A curve. Monotonic decline favours the standard view, a peak at intermediate density favours this paper, flat refutes both. | W22, W3 |
 | 16 | Audit the primary de novo literature for the three distinctions of Q12. | Most papers stating none of the three, which would explain an unresolved forty-year dispute. | W23 |
 
