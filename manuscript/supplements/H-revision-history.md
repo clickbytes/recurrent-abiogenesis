@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.4.6
+
+| Change | Cut |
+| --- | --- |
+| **Q-024's body still claimed the test refuted in version 4.0.** Its "Where it stands" called it the only test influx cannot imitate, and its status line said `proposed`; the field said `answered`, which is right, since the question was settled as posed and a conditioned test remains. Both struck through and dated | against |
+| **Q-021 gave L4 a level it lost in version 3.6**, and kept a table row saying the 1997 experiment supplied a rate after version 4.0 found it gives a frequency only. Both struck through and dated | against |
+| Clue 11.1 cited Li et al. 2010 in its text and not in its fields. `li2010` was already in the bibliography; it is added to `cites` and `sources`. No grade changes | neutral |
+
 #### Version 5.4.5
 
 | Change | Cut |

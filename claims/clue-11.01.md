@@ -7,10 +7,11 @@ discriminates: 1
 strength: S1
 status: recorded
 introduced: v1.7-or-earlier
-cites: [szathmary2006, szathmary1997]
+cites: [szathmary2006, szathmary1997, li2010]
 sources:
   - "Szathmary 2006"
   - "Szathmary and Maynard Smith 1997"
+  - "Li et al. 2010"
 ---
 
 ## What was observed

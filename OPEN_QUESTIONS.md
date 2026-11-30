@@ -516,7 +516,7 @@ Full entry: [`questions/Q-003.md`](questions/Q-003.md)
 
 **answered** · threads T-06, T-11 · blocked by Q-023
 
-Where it stands: **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all.
+Where it stands: ~~**The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate.~~ **Refuted in version 4.0 and struck here in version 5.4.6:** influx plus…
 
 Closes when: A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome.
 

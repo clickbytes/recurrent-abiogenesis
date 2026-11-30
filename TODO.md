@@ -205,9 +205,9 @@ Kept here so that this file is not read as the whole picture.
 The translation was reverted, but these concern the records themselves, not the translation.
 
 - Clues 6.1, 6.4 and 6.6 carry certainty A or B ("uncontested in the literature", "published") with an empty `cites` field and a source described as a property of the method or as our own inference.
-- Clue 11.1 cites Li et al. 2010 in its text; that work is in neither its `cites` nor its `sources`.
-- Q-024: the status line in the body says `proposed`, the field says `answered`; all three steps are unchecked, and the last section says the question was refuted in version 4.0.
-- Q-021: "Where it stands" gives L4 at level 3; the record has been at level 2 since version 3.6. A table row says Chetverin 1997 supplied the rate; the correction is several sections later and the row is not struck through.
+- ~~Clue 11.1 cites Li et al. 2010 in its text; that work is in neither its `cites` nor its `sources`.~~ **Fixed in 5.4.6:** `li2010` was already in `references.bib`.
+- ~~Q-024: the status line in the body says `proposed`, the field says `answered`; all three steps are unchecked, and the last section says the question was refuted in version 4.0.~~ **Fixed in 5.4.6:** the field `answered` was right; the body line and the refuted claim are struck.
+- ~~Q-021: "Where it stands" gives L4 at level 3; the record has been at level 2 since version 3.6. A table row says Chetverin 1997 supplied the rate; the correction is several sections later and the row is not struck through.~~ **Fixed in 5.4.6.**
 - ~~Q-026 attributes the split into Q-026a and Q-026b to version 3.8; the section that describes it is headed version 3.6.~~ **Fixed in 5.4.5**; the history shows the split entered in the 3.6 commit.
 - ~~Q-029 has two `## Steps` sections with partly repeated steps; `atoms.section()` reads only the first.~~ **Fixed in 5.4.5:** the second is headed "Steps added in version 4.3" and its two repeated steps are struck, so each is counted once.
 - ~~Q-030 refers to "the first paragraph of `CLAUDE.md`" and gives record counts from version 4.6; both are out of date.~~ **Fixed in 5.4.5.**
