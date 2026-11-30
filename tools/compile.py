@@ -124,7 +124,13 @@ def main(argv):
     decisions = [a for a in index.values() if a["kind"] == "decision"]
     front = atoms.read_text(os.path.join(ROOT, "manuscript", "00-front.md"))
     vm = re.search(r"Version ([\d.]+)\. Hypothesis paper", front)
-    version = vm.group(1) if vm else "unknown"
+    # Three things are read by their wording. If the wording changes, stop
+    # with a message; a brief that says "version unknown" over an empty
+    # history looks finished and is not.
+    if not vm:
+        raise SystemExit("compile.py: manuscript/00-front.md has no line of the form "
+                         "'Version X. Hypothesis paper'; the brief cannot name its version.")
+    version = vm.group(1)
 
     L = ["# Brief: the state of this project, generated",
          "",
@@ -141,6 +147,9 @@ def main(argv):
 
     # ── what has been overturned ─────────────────────────────────────
     rows = read_history_rows()
+    if not rows:
+        raise SystemExit("compile.py: no verdict row was read from %s; its headings "
+                         "('#### Version X') or its table rows have changed form." % H)
     order = version_order(rows)[:back]
     L += head("1. What has already been overturned — do not propose these again")
     L.append("The most expensive thing an outside reader can do is propose "
@@ -311,6 +320,9 @@ def main(argv):
                 m = re.match(r"^\|\s*`([^`]+)`\s*\|\s*([^|]+?)\s*\|", line)
                 if m:
                     listed[m.group(1)] = m.group(2)
+        if not listed:
+            raise SystemExit("compile.py: sources/audit/README.md lists no audit in its "
+                             "table; the brief cannot say which were integrated.")
         L.append("Whether an audit was acted on is recorded in "
                  "`sources/audit/README.md`, which is the authority; this "
                  "listing reads it. A file the index does not list has just "

@@ -153,6 +153,19 @@ def main():
                 if er.get(key) != value:
                     fail("counts", "register %s: atoms give %d, EXPECT.json says %s"
                          % (key, value, er.get(key)))
+        # The index of objects: three numbers the prose quotes (D-0030).
+        ee = expect.get("entities", {})
+        if ee:
+            steps = ("formation", "maintenance", "heredity", "lineage")
+            placed = [fm for _, fm, _ in entities if fm and fm.get("stage") in steps]
+            got_e = {"total": len(entities), "on_a_step": len(placed),
+                     "candidates_beyond_formation": sum(
+                         1 for fm in placed
+                         if fm.get("role") == "candidate" and fm.get("stage") != "formation")}
+            for key, value in got_e.items():
+                if ee.get(key) != value:
+                    fail("counts", "entities %s: the entries give %d, EXPECT.json says %s"
+                         % (key, value, ee.get(key)))
         if not failed("counts"):
             bits = []
             if conjectures:

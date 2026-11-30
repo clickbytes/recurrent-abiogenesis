@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.13.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.14**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -392,3 +392,10 @@ Asked by the author: is the framework that compiles the paper complete and consi
 - **`tools/assemble.py`, `tools/compile.py`, `tools/questions.py` and `tools/refs.py` have no tests of their own.** They are covered indirectly: the assembler counts rendered rows against records and refuses an unrendered marker, and the build check now catches any output that differs. A renderer that produced a wrong table consistently would not be caught.
 - **Counts in prose are bound only for clues, conjectures and the register** (`manuscript/EXPECT.json`). Sentences that quote other counts, such as the paragraph on the index of objects in the abstract and the closing paragraph of Supplement K, are typed and can drift from the entries.
 - **`tools/compile.py` reads three things by their English wording**: the version line, the headings of Supplement H and the words "not yet" in the audit index. A change of wording there breaks the brief silently.
+
+## The four limits of the build framework, repaired in version 5.14
+
+- **The commit gate outside Claude Code.** `python tools/hooks/install.py` installs it as a git pre-commit hook and `--status` reports it. Installed in this checkout. A fresh clone still needs the one command, because git does not version hooks; `CLAUDE.md` says so.
+- **Tests for the generators.** `python tools/test_generators.py` reads every rendered table back and compares it with the fields of the records by an independent path, and breaks one renderer in memory to confirm the comparison notices. It covers the tables of clues, conjectures, register, objects, novelty, provenance and handover, the open-questions file, the rendered bibliography and the computed lines of the brief. **Not covered:** the prose cells of the tables, which are copied text, and the HTML page.
+- **Counts in prose.** The paragraph of Supplement K that counts candidates beyond formation is bound in `manuscript/EXPECT.json` to three numbers computed from the entries. The abstract's paragraph on the index carries no number. Other sentences with numbers, in the history and in decisions, are dated statements and are not bound.
+- **The brief's compiler.** `tools/compile.py` now stops with a message when the version line, the history rows or the audit table cannot be read, where it used to write "unknown" and carry on.

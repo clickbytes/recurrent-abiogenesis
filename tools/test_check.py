@@ -78,6 +78,10 @@ CASES = [
          rel="manuscript/EXPECT.json",
          find='"total": 21,', repl='"total": 20,',
          says="21"),
+    # The index of objects is bound to the prose that quotes it.
+    dict(check="counts", rel="entities/ENT-033.md",
+         find="role: candidate", repl="role: control",
+         says="candidates_beyond_formation"),
     dict(check="prose",
          rel="manuscript/17-register-of-what-ifs.md",
          find="Twenty-five conjectures follow from the hypothesis",
@@ -268,8 +272,14 @@ def run_case(case, sources_only=True):
         if case["check"] not in fired:
             return False, ("%s: expected that check to fail; what failed was %s"
                            % (case["check"], ", ".join(sorted(fired)) or "nothing"))
-        line = next((l for l in out.splitlines()
-                     if "FAIL" in l and case["check"] in l), "")
+        # The lines of the check under test, by the name in the check column and
+        # not by a word anywhere in the message: a `counts` message about the
+        # entities was once taken for the message of the `entities` check. One
+        # break may make that check say several things; the expected fragment
+        # has to be in one of them.
+        mine = [l for l in out.splitlines()
+                if "FAIL" in l and l.split("FAIL", 1)[1].split()[:1] == [case["check"]]]
+        line = next((l for l in mine if case["says"] in l), mine[0] if mine else "")
         if case["says"] not in line:
             return False, ("%s: message does not mention %r\n      %s"
                            % (case["check"], case["says"], line.strip()))

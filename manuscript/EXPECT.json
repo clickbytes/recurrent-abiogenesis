@@ -34,5 +34,13 @@
       "not one of them reaches abiogenesis in the strong sense"
     ],
     "at_level_4": 0
+  },
+  "entities": {
+    "total": 52,
+    "on_a_step": 23,
+    "candidates_beyond_formation": 3,
+    "phrases": [
+      "The only candidates placed beyond formation are two fossils of extinct organisms and one heritable state of an existing cell"
+    ]
   }
 }

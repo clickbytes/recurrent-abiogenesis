@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.14
+
+| Change | Cut |
+| --- | --- |
+| **The generators have tests of their own.** `tools/test_generators.py` reads each rendered table back and compares it with the records cell by cell: grades and strengths of the 81 clues, levels of the register, steps, roles and aliases of the 52 objects, the sums of the novelty and provenance tables, the handover list, the open-questions file, the rendered bibliography and the computed lines of the brief. It swaps two columns of one renderer in memory and confirms that the comparison notices. Until now a renderer that was consistently wrong would have passed every check | neutral |
+| The sentence of Supplement K that counts candidates beyond formation is bound to the entries through `manuscript/EXPECT.json`, with a negative case. The brief's compiler stops with a message when a wording it depends on is missing, instead of writing "version unknown". The commit gate can be installed as a git hook with one command and is installed in this checkout | neutral |
+
 #### Version 5.13.1
 
 | Change | Cut |
