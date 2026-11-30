@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 4.5. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 4.6. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1403,6 +1403,8 @@ So the question survives in a form two steps narrower than it was first written:
 **Q28. Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?** *Status: answered.* *What would close it:* - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the whole reaction, and the full text should say which applies where. - A statement either way about whether any of the three products templates synthesis of a **separate** molecule.
 
 **Q29. Does conditional replication make this paper's category of an origin event incoherent?** *Status: open.* *What would close it:* - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part added to the test of Section 4.3, or an explicit statement that the test does not exclude permitted capacity and that no record may be read as an origin on its strength alone. - A field in the register recording, for each record, what its replication is conditional on, and whether that has been tested. For most records the honest entry will be that nobody looked.
+
+**Q30. Should what was never done be a kind of record, and what else is the structure failing to hold?** *Status: open.* *What would close it:* A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a seventh kind, its schema, its checks, its backfill of about a dozen known items | | What it buys | nothing; the rule stays a habit | the two gaps inside existing kinds close | the negative record becomes countable, checkable and queryable, and preregistration comes free | | What it risks | a third loss of the kind already suffered twice | leaves the scattered negative record scattered | a second to-do list that duplicates `TODO.md`, if the connection to the argument is not enforced | *Caveat:* The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions, nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
 
 ### 22.2 The data that has never been searched for them
 

@@ -435,6 +435,17 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 4.6
+
+`CLAUDE.md` rewritten for the repository as it now is, and the question behind the rewrite recorded as Q-030. The author asked what happens if the structure fails to hold what was never done, or what returned incomplete data. The measurement made in answer is worse than the question assumed in one place and better in another.
+
+| Change | Cut |
+| --- | --- |
+| **The negative record exists in at least five formats and in no kind.** Experiments never performed, experiments whose data are insufficient, data that exist and were never analysed, retrieval that failed: spread across Section 4.2, Q-021, Section 23, `TODO.md`, unchecked question steps and commit messages. None of it can be counted, queried or checked. **The two occasions on which this project lost work were both unrecorded attempts**, and the rule written instead depends on remembering to apply it. Q-030 tabulates three remedies with their costs and says plainly that the remedy may not be worth the surface it adds | against |
+| **The 81 clues carry no falsifier.** Their sections are what was observed, how it reads, the standard explanation, and a grade. The 21 register records each carry a kill criterion. The entities whose descent is undemonstrated state what would retire them; the clues that carry the argument state nothing | against |
+| **A measurement of mine in this same pass was wrong, and the correction is kept in place.** It reported that the fourteen threads have no bodies at all. They have bodies of 106 to 294 characters — a title, what the line argues, what it carries. The measurement counted `##` sections and reported bodies. What the threads do lack is a falsifier: two are marked argument-only and both say why, and the twelve open ones record nothing about what would end them | neutral |
+| `CLAUDE.md` now opens by sending a reader to the generated brief and states that it repeats no number, because a number typed twice drifts. It gains a section on the negative record as the weakest part of the structure, the rule that **the pass which finds a gap does not fill it**, the note that inventing a criterion is my part and not the author's, and the admission that the `annotation` field no tool parses makes the evidence layer the structure claims write-only | neutral |
+
 #### Version 4.5
 
 A brief that compiles the whole state of the project into one pasteable document, because the three briefings written by hand before it were written from memory and one of them told an auditor that three laboratory systems record a watched origin, a version after the register had stopped supporting any. **The compiler's own first run found three defects in the repository it describes**, which is the best argument for it.
