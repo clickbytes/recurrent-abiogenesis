@@ -208,11 +208,11 @@ The translation was reverted, but these concern the records themselves, not the 
 - Clue 11.1 cites Li et al. 2010 in its text; that work is in neither its `cites` nor its `sources`.
 - Q-024: the status line in the body says `proposed`, the field says `answered`; all three steps are unchecked, and the last section says the question was refuted in version 4.0.
 - Q-021: "Where it stands" gives L4 at level 3; the record has been at level 2 since version 3.6. A table row says Chetverin 1997 supplied the rate; the correction is several sections later and the row is not struck through.
-- Q-026 attributes the split into Q-026a and Q-026b to version 3.8; the section that describes it is headed version 3.6.
-- Q-029 has two `## Steps` sections with partly repeated steps; `atoms.section()` reads only the first.
-- Q-030 refers to "the first paragraph of `CLAUDE.md`" and gives record counts from version 4.6; both are out of date.
-- Q-032 speaks of the closure of Q-028, whose status is `answered` with open steps.
-- D-0008 (introduced in v2.6) supersedes D-0009 (v1.9), so the numbering runs against the chronology. D-0003, D-0016 and D-0024 give three, five and zero records at level 4, each as of its own date.
-- D-0020 to D-0024 carry a shorter title in their heading than in their `title` field.
-- The `entity` field of register record L3 is cut off mid-word ("polyme").
+- ~~Q-026 attributes the split into Q-026a and Q-026b to version 3.8; the section that describes it is headed version 3.6.~~ **Fixed in 5.4.5**; the history shows the split entered in the 3.6 commit.
+- ~~Q-029 has two `## Steps` sections with partly repeated steps; `atoms.section()` reads only the first.~~ **Fixed in 5.4.5:** the second is headed "Steps added in version 4.3" and its two repeated steps are struck, so each is counted once.
+- ~~Q-030 refers to "the first paragraph of `CLAUDE.md`" and gives record counts from version 4.6; both are out of date.~~ **Fixed in 5.4.5.**
+- ~~Q-032 speaks of the closure of Q-028, whose status is `answered` with open steps.~~ **Fixed in 5.4.5.**
+- D-0008 (introduced in v2.6) supersedes D-0009 (v1.9), so the numbering runs against the chronology. **Known and left as it is (5.4.5):** decision numbers are not changed. D-0003, D-0016 and D-0024 give three, five and zero records at level 4, each as of its own date.
+- ~~D-0020 to D-0024 carry a shorter title in their heading than in their `title` field.~~ **Fixed in 5.4.5.**
+- ~~The `entity` field of register record L3 is cut off mid-word ("polyme").~~ **Fixed in 5.4.5.**
 - `life unsourced` matches candidate sources on English words from entity names.

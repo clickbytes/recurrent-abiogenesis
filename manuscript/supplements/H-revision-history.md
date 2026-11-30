@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.4.5
+
+| Change | Cut |
+| --- | --- |
+| Six mechanical defects found while translating are fixed, one edit each: the `entity` field of L3 cut off mid-word; headings of D-0020 to D-0024 shorter than their `title` fields, now identical as in every earlier decision; a second Steps section in Q-029 repeating two steps of the first, so they were counted twice; Q-026 dating its own split to 3.8 when the history shows 3.6; Q-030 pointing at "the first paragraph" of `CLAUDE.md` and giving counts without their date; Q-032 calling Q-028 closed when it is answered. Old wording struck through and dated where it was a claim | neutral |
+| The count of question steps falls by two, because Q-029's repeated steps are now counted once | neutral |
+
 #### Version 5.4.4
 
 | Change | Cut |

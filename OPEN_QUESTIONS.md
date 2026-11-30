@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-35 of 128 steps complete across 33 questions.
+35 of 126 steps complete across 33 questions.
 
 ## The dependency graph
 
@@ -88,8 +88,6 @@ Closes when: - A statement of what distinguishes an acquisition of competence th
 - [ ] Establish whether any measured rate of appearance of conditionally competent replicons exists, in units with a denominator
 - [ ] State the consequence for V12 in Supplement F, as a decision if it changes the variant's standing
 - [ ] [decide] Third meaning or fourth: see the table above
-- [ ] Obtain Miller, Ingmer and Cohen 1995 in full
-- [ ] Record what each record's replication is conditional on
 - [ ] Build the negative control set: things that pass parts 1 to 3 and are known not to be beginnings
 
 Full entry: [`questions/Q-029.md`](questions/Q-029.md)
@@ -106,7 +104,7 @@ Closes when: A decision, because a new kind is a reformulation of the structure 
 - [ ] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose
 - [ ] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt
 
-> ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions, nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
+> ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions (counts as of version 4.6), nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
 
 Full entry: [`questions/Q-030.md`](questions/Q-030.md)
 
