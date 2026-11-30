@@ -35,7 +35,10 @@ The main manuscript and validated record remain on `master`. Separate research b
 
 | Branch | Scope | Status |
 | --- | --- | --- |
-| [Functional memory before template replication](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/functional-memory-before-template-replication/research/functional-memory) | Precursors to hereditary systems: history-dependent chemical organisation, renewal, and acquisition of new transmission competence. | FM-001 — theoretical counterexample and next questions; no natural origin established. |
+| [Functional memory before template replication](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/functional-memory-before-template-replication/research/functional-memory) | History-dependent chemical organisation, material renewal and transmission. | Ongoing models, source audits and empirical comparisons. |
+| [Source audits](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/source-audits/analysis/archive) | Inputs, working files and provenance for the source checks. | Permanent supporting archive. |
+| [English functional-memory synthesis](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/fm-english-synthesis/research/functional-memory) | English reports, comparison with living systems and the FM-006 reanalysis. | Saved independent line of work. |
+| [Marine microgels](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/marine-microgels/research/functional-memory/reports/k02-single-gel-renewal.md) | Single-gel function and material renewal, with a sinking-particle analysis. | Saved K02 follow-up. |
 
 Each track preserves its assumptions, negative results, provenance and unresolved questions. Results return to the main record only after review against the original hypothesis and its evidentiary criteria. Opening a track does not close any outstanding main-programme work.
 
