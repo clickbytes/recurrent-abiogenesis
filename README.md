@@ -43,7 +43,7 @@ Standard library only. `analysis/README.md` explains what each one establishes a
 
 **Not reproducible as a number.** The retrozyme comparison of Section 23.2. Its 212 fragments were contigs assembled from reads in an earlier iteration; a re-assembly does not return the same set, so the conclusion can be re-derived but the count cannot. Labelled accordingly.
 
-**Outstanding.** Supplement H.6 is the live list, with the version that raised each item. The largest are a literature question that two searches failed to settle, the 50 rows behind the error-load calculation, three unconverted figure briefs, and no independent second grading of the register.
+**Outstanding.** `TODO.md` is the working list, ordered by what unblocks what and marked for whether an item needs work, a decision, or an answer from outside. Supplement H.6 in `supplements.md` is the authoritative record, with the version that raised each item. The one that comes first could change the method rather than the text: whether the number of independent origins is recoverable from sequence at all.
 
 ## Working on it
 
