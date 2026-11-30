@@ -7,10 +7,10 @@ Reading level is recorded for every entry: how far this work read the source, no
 | Reading level | Entries |
 | --- | --- |
 | `full-text` | 12 |
-| `abstract` | 31 |
+| `abstract` | 32 |
 | `search-extract` | 5 |
-| `secondary` | 11 |
-| `unstated` | 126 |
+| `secondary` | 25 |
+| `unstated` | 125 |
 
 ## Entries
 
@@ -18,21 +18,34 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`satelliterecords`** — GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1
 - **`prjna1129866`** — ENA study PRJNA1129866: 41 runs, 27 RNA-seq, 8 whole-genome and 6 amplicon, for positive and negative derivatives of Streptococcus sanguinis with medium controls `[search-extract]`
 - **`ictvcode`** — International Committee on Taxonomy of Viruses: the International Code of Virus Classification and Nomenclature `[search-extract]`
-- **`ictv9th`** — Virus Taxonomy: Ninth Report of the International Committee on Taxonomy of Viruses `[secondary]`
+- **`krakow1969`** —  `[secondary]`
+- **`wassenegger1994`** —  `[secondary]`
+- **`altmann1994`** —  `[secondary]`
+- **`baugh2001`** —  `[secondary]`
+- **`gudima2006`** —  `[secondary]`
+- **`lehmann2007`** —  `[secondary]`
 - **`hsvd2009`** —  `[full-text]`
+- **`ictv9th`** — Virus Taxonomy: Ninth Report of the International Committee on Taxonomy of Viruses `[full text]`
 - **`occupancyfalsepositives2013`** —  `[secondary]`
+- **`wagner2013`** —  `[secondary]`
 - **`hdvwithinhost2016`** —  `[full-text]`
+- **`gholamalipour2018`** —  `[secondary]`
 - **`miuvig2019`** —  `[search-extract]`
+- **`dmiqe2020`** — The digital {MIQE} guidelines update: minimum information for publication of quantitative digital {PCR} experiments for 2020 `[secondary]`
+- **`mizuuchi2020`** —  `[secondary]`
 - **`viroiddiagnostics2022`** —  `[secondary]`
+- **`itpase2022`** — Disease-associated inosine misincorporation into RNA hinders translation `[abstract]`
 - **`nbt2t2024`** — Complete genome assembly of Nicotiana benthamiana, NbT2T, accession GWHFGPU00000000.1
+- **`pdg2024`** — Review of Particle Physics: Statistics `[secondary]`
 - **`obeliskocean2025`** — Viroid-like obelisk agents are widespread in the ocean and exceed the abundance of RNA viruses in the prokaryotic fraction `[search-extract]`
-- **`rnatemplated2025`** —  `[secondary]`
 - **`quantmeta2025`** —  `[secondary]`
+- **`lz2025`** — Dark matter search results from 4.2 tonne-years of exposure of the {LUX-ZEPLIN} experiment `[secondary]`
 - **`obeliskhotspring2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily `[full-text]`
 - **`btn2026`** — Bivalve Transmissible Neoplasia Group, University of Cambridge: group web page `[secondary]`
 - **`pstvdpolii2026`** —  `[secondary]`
 - **`ribozymeslinear2026`** —  `[secondary]`
 - **`tsvlrna2026`** —  `[secondary]`
+- **`nagpal2026`** —  `[secondary]`
 - **`abrahao2018`** — Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere
 - **`abreu2007`** — Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment `[abstract]`
 - **`aguerayarcas2024`** — Computational life: how well-formed, self-replicating programs emerge from simple interaction
@@ -42,10 +55,10 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`barrick2023`** — Fitness in the long-term evolution experiment with Escherichia coli
 - **`becraft2021`** — Evolutionary stasis of a deep subsurface microbial lineage
 - **`belilla2019`** — Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area
-- **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase
-- **`biebricher1973`** — An RNA that multiplies indefinitely with DNA-dependent RNA polymerase: selection from a random copolymer `[abstract]`
 - **`biebricher1986`** — Biebricher, C. K., Eigen, M. and Luce, R. (1986). Template-free RNA synthesis by Q-beta replicase. Nature 321, 89-91. `[abstract]`
 - **`biebricher1993`** — Template-directed and template-free RNA synthesis by Qbeta replicase `[abstract]`
+- **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase `[secondary]`
+- **`biebricher1973`** — An {RNA} that multiplies indefinitely with {DNA}-dependent {RNA} polymerase: selection from a random copolymer `[abstract]`
 - **`biller2014`** — Bacterial vesicles in marine ecosystems
 - **`blattner1997`** — The complete genome sequence of Escherichia coli K-12 `[abstract]`
 - **`blount2018`** — Contingency and determinism in evolution: replaying life's tape
@@ -55,8 +68,9 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`catalan2019`** — Parsimonious scenario for the emergence of viroid-like replicons de novo
 - **`cervera2016`** — Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs `[abstract]`
 - **`chao1994`** —  `[abstract]`
+- **`chenkipping2018`** — On the rate of abiogenesis from a Bayesian informatics perspective `[secondary]`
 - **`chetverin1991`** — On the nature of spontaneous RNA synthesis by Qbeta replicase `[abstract]`
-- **`chetverin1997`** — Nonhomologous RNA recombination in a cell-free system: evidence for a transesterification mechanism guided by secondary structure `[secondary]`
+- **`chetverin1997`** — Nonhomologous RNA recombination in a cell-free system: evidence for a transesterification mechanism guided by secondary structure `[full text]`
 - **`cleland2007`** — Epistemological issues in the study of microbial life: alternative terran biospheres? Stud
 - **`coale2024`** — Nitrogen-fixing organelle in a marine alga
 - **`darwin1871`** — Letter to J
@@ -74,10 +88,12 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`fontana1998`** — Continuity in evolution: on the nature of transitions
 - **`forgia2023`** — Hybrids of RNA viruses and viroid-like elements replicate in fungi
 - **`gago2009`** — Extremely high mutation rate of a hammerhead viroid
+- **`rnatemplated2025`** — A general RNA-templated RNA extension activity of {E. coli} RNA polymerase `[full text]`
 - **`ghafari2021`** — A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses
 - **`gianni2026`** — A self-replicating ribozyme of 45 nucleotides
 - **`giovannoni2005`** — Genome streamlining in a cosmopolitan oceanic bacterium
 - **`glavin2025`** — Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu
+- **`griesemer2000`** — The units of evolutionary transition `[secondary]`
 - **`grote2012`** — Streamlining and core genome conservation among highly divergent members of the SAR11 clade
 - **`grudziska2003`** — Spread of hop latent viroid in the same hop plants over three seasons, IHGC proceedings `[full-text]`
 - **`gutekunst2018`** — Clonal genome evolution and rapid invasive spread of the marbled crayfish
@@ -120,6 +136,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`lauber2013`** — The footprint of genome architecture in the largest genome expansion in RNA viruses
 - **`lee2022`** — Viroids and viroid-like circular RNAs: do they descend from primordial replicators? Life 12, 103
 - **`lee2023`** — Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs
+- **`viroiddb2022`** — {ViroidDB}: a database of viroids and viroid-like circular {RNAs} `[secondary]`
 - **`legendre2018`** — Pandoravirus celtis illustrates the microevolution processes at work in the giant Pandoraviridae genomes
 - **`leipe1999`** — Did DNA replication evolve twice independently? Nucleic Acids Res
 - **`lenski2023`** — Revisiting the design of the long-term evolution experiment with Escherichia coli
@@ -140,10 +157,10 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)
 - **`mizuuchi2022`** — Evolutionary transition from a single RNA replicator to a multiple replicator network
 - **`moody2024`** — The nature of the last universal common ancestor and its impact on the early Earth system
-- **`moody1994`** — Evolution of host-cell RNA into efficient template RNA by Qbeta replicase: the origin of RNA in untemplated reactions `[abstract]`
+- **`moody1994`** — Evolution of host cell {RNA} into efficient template {RNA} by {Q}beta replicase: the origin of {RNA} in untemplated reactions `[abstract]`
 - **`moors2023`** — Survey of ten water bodies of the Dallol complex `[abstract]`
 - **`morris2012`** — The Black Queen Hypothesis: evolution of dependencies through adaptive gene loss
-- **`munishkin1991`** — Efficient templates for Qbeta replicase are formed by recombination from heterologous sequences `[abstract]`
+- **`munishkin1991`** — Efficient templates for {Q}beta replicase are formed by recombination from heterologous sequences `[abstract]`
 - **`naturecommunications2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily
 - **`neuman2025`** — Giant RNA genomes: roles of host, translation elongation, genome architecture, and proteome in nidoviruses
 - **`nowack2008`** — Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes

@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 17 | work can start now |
+| `open` | 18 | work can start now |
 | `proposed` | 5 | raised, not yet argued in the manuscript |
 | `answered` | 2 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-26 of 88 steps complete across 27 questions.
+26 of 92 steps complete across 28 questions.
 
 ## The dependency graph
 
@@ -19,6 +19,9 @@ This is the branch point: where the thinking forks, what each fork would need to
 Q-001  At what rate do replicon lineages appear and disappear in nature?
   └─ unblocks Q-007  Is there any detector that does not assume the answer?
   └─ unblocks Q-010  Can a precursor and its product be captured in one series…
+Q-028  Are the three reports of RNA appearing without an added template one…
+  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+  └─ unblocks Q-023  Do the five level 4 products share a recognisable property?
 Q-020  Which presences and absences in the public data can be trusted?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
@@ -58,6 +61,19 @@ Closes when: A fitted appearance rate with an interval, against a measured detec
 > ⚠ **Added in version 3.2, and it is a constraint on the model rather than on the data.** Three sampling dates and a fixed similarity threshold do not by themselves identify the parameters of a two-state model, and the quantity being modelled must be fixed first: the presence of one unit is not the same quantity as the number of units, and the two are not interchangeable. Published work on occupancy models also shows…
 
 Full entry: [`questions/Q-001.md`](questions/Q-001.md)
+
+### [ ] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
+
+**open** · threads T-02, T-11 · unblocks Q-022, Q-023 · blocked by Q-021
+
+Closes when: - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the…
+
+- [ ] Read Galls 2025 for the cis/trans experiments specifically — the full text is open and in hand; its figure legend calls the separation an attempt
+- [ ] Obtain Gholamalipour 2018 full text
+- [ ] Obtain Wettich 2001 full text — see Q-021; not reachable from this machine
+- [ ] Tabulate and record the verdict against L4's level
+
+Full entry: [`questions/Q-028.md`](questions/Q-028.md)
 
 ### [ ] Q-020 · Which presences and absences in the public data can be trusted?
 

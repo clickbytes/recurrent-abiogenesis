@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 3.5. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 3.6. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -351,9 +351,19 @@ The polymerase is a product of evolution. Separately, and thirty years ago, the 
 
 A second line now points the same way. Galls and colleagues demonstrated general RNA-templated extension by the cell's own multisubunit polymerase in vitro, then searched existing wild-type sequencing for the signature and found roughly one qualifying read in 100,000, from which they infer possible suppression in cells. That endpoint is extension rather than sustained replication, and the enzyme is not T7, so it is a convergent hint and not a measurement.
 
-**And it undercuts the mechanism this paper built on, which version 3.2 records.** The 1996 negative was explained by competition from DNA template, and Section 20 is designed around that explanation: look where polymerase is free and no chromosome competes for it. In the later work, RNA-templated extension by the cell's own polymerase **was not visibly inhibited by the presence of promoter-bearing DNA** in the conditions tested. If that holds, competition from DNA is not the barrier, and the inference from it — that the cell-free fraction is the one setting where the purified-system result could hold in nature — loses its stated reason. The barrier may lie instead in whether the product of a first copying can become a productive template for a second, which is a different question in a different place, and Q-016 is now the question for it.
+**And version 3.2 read it as undercutting the mechanism this paper built on. Version 3.6 withdraws most of that reading.** The 1996 negative was explained by competition from DNA template, and Section 20 is designed around that explanation: look where polymerase is free and no chromosome competes for it. The 2025 work reports that RNA-templated extension by the cell's own polymerase **did not appear to be suppressed by the presence of a promoter-containing DNA template** — the authors' words, read in full text, at 10 nM DNA and 85 nM polymerase with 1 mM nucleoside triphosphates for 15 minutes.
 
-**And it undercuts the mechanism this paper built on, which version 3.2 records.** The 1996 negative was explained by competition from DNA template, and Section 20 is designed around that explanation: look where polymerase is free and no chromosome competes for it. In the later work, RNA-templated extension by the cell's own polymerase **was not visibly inhibited by the presence of promoter-bearing DNA** in the conditions tested. If that holds, competition from DNA is not the barrier, and the inference from it — that the cell-free fraction is the one setting where the purified-system result could hold in nature — loses its stated reason. The barrier may lie instead in whether the product of a first copying can become a productive template for a second, which is a different question in a different place, and Q-016 is now the question for it.
+Three things stop that from undercutting the 1996 explanation, and a verification audit found all three:
+
+| What 3.2 did | Why it fails |
+| --- | --- |
+| Set the two results against each other | **Different enzymes.** 1996 is T7, a single-subunit phage polymerase; 2025 is the multisubunit polymerase of *E. coli*. Neither result is evidence about the other's enzyme |
+| Read 1996 as *DNA blocks RNA replication* | **It does not say that.** RNA initially lost the competition with DNA and its amplification later prevailed. What DNA inhibited was a different endpoint: the appearance of an amplifiable product in a reaction with no RNA template added |
+| Treat *not suppressed* as a measurement | It is an **observation at one concentration pair**, not a fitted inhibition curve against rising DNA at fixed input RNA |
+
+What survives is narrow and still worth having: there is no demonstration that a cellular polymerase is prevented by DNA from extending RNA on an RNA template. Section 20's motivating mechanism is therefore **unsettled rather than refuted**, which is a weaker claim than version 3.2 made and a different one from version 3.0's.
+
+The barrier may lie instead in whether the product of a first copying can become a productive template for a second, which is a different question in a different place, and Q-016 is the question for it. Version 3.6 can name a candidate for the limiting step, from the 1996 paper's own kinetics: at 1 µM enzyme the authors fit about **80 seconds for binding and synthesis against about 600 seconds for release of the complex.** Release, not synthesis, is the slow step — and self-priming on a folded-back 3' end, which Section 4.4 now records as the mechanism common to three of these papers, produces exactly the hairpin that does not release.
 
 This changes where S2 stands, and in a direction that helps the programme rather than the claim. The step that fails is not debris in the environment; it is the inside of a living cell, for a stated and testable reason. If that reason is right, the cell-free extracellular fraction is the one setting where the purified-system result could hold in nature, because it is the one place with polymerase released by lysis and no chromosome competing for it. Section 20 turns that into an experiment, and records the obstacle that the same debris pool supplies: extracellular DNA, which on this reading is what wins the competition. **That reading is now in doubt for the reason given above**, so Section 20 should be read as a well-specified experiment whose motivating mechanism is contested, rather than as the experiment the mechanism requires.
 
@@ -385,7 +395,9 @@ The three are thirty years apart, use two different enzymes, and agree. In every
 
 **The rule this paper now adopts.** A candidate must be shown to have no ancestor *that replicated*. Shared sequence with a host molecule disqualifies a candidate only where that host molecule is itself a replicator. Where it is not, a shared sequence is evidence about the material and not about the lineage, and the case belongs in S1 or S2 rather than outside the register. This is a weaker rule than the one in Section 2.1 and a more exacting one to apply, because it requires a statement about the precursor's behaviour and not only about its sequence.
 
-Under the old rule all three systems above were derived and none was a candidate. Under the new rule all three are observed origins of a replicator, at evidentiary level 4, in vitro. They are the only level 4 records this paper has, and Section 1.2's second strength now rests on them.
+Under the old rule all three systems above were derived and none was a candidate. Under the new rule all three were read as observed origins of a replicator, at evidentiary level 4, in vitro, and Section 1.2's second strength rested on them.
+
+~~All three.~~ **One. Corrected in version 3.6.** A verification audit asked what each level 4 claim rests on. For the 1991 and 1994 systems the answer is an abstract reporting that the product's provenance was *inferred from its sequence*, which is not an identified non-replicating precursor observed in the vessel, and neither full text has ever been obtained. Both are now level 3. Only the 2020 system, read in full, still reaches level 4. The two laboratory records added in version 3.5 did not reach it either, and one of them has since been lowered again to level 2 (L4; Section 4.4 and Q-028).
 
 **A test in three parts.** Any claim of an observed origin must pass it, this paper's own records included. It was drawn up after the satellite case of Section 4.1 turned out to rest on two studies of two different satellites.
 
@@ -393,7 +405,7 @@ Under the old rule all three systems above were derived and none was a candidate
 2. **The order of events.** The earlier precursor and the later propagated unit are linked within one experiment or one series of samples. Two independent publications set side by side do not supply that link.
 3. **Continuity of the new unit.** Copying and transmission of its own variants are distinguished from continued production of similar molecules by the host. Repeated production is not a line of descent.
 
-The three laboratory systems above meet all three parts, because the precursor, the reaction and the product were in one vessel. No natural record in this paper meets part 2, and that, rather than any argument about sequence, is why none reaches level 4.
+One laboratory system above is **verified** to meet all three parts, because the precursor, the reaction and the product were in one vessel and the paper reporting it has been read in full; two more are reported to and have not been checked (version 3.6). No natural record in this paper meets part 2, and that, rather than any argument about sequence, is why none reaches level 4.
 
 ### 4.4 The dispute this paper had not cited
 
@@ -401,12 +413,16 @@ Versions up to 1.9 cited the template-free reactions of Section 4 in one directi
 
 | Year | Finding |
 | --- | --- |
+**Version %s adds a reading of this table that none of its rows states.** Three of the entries describe the same mechanism — elongation of a molecule's own folded-back 3' end on an intramolecular template — in three different enzymes, and the 2001 entry does so in the words of the paper this project had been treating as its closest precedent. If that is one phenomenon, the fifty-year dispute has a candidate resolution in which **both sides were partly right and the word at issue was wrong**: RNA does appear where none was added, and it is not replication, because nothing is copied in trans. Q-028 asks whether the three are one, and L4 has been lowered to level 2 pending it.
+
 | 1975 | Highly purified replicase incubated without added template produces self-replicating RNA; the authors argue the templates are generated during the lag phase (Sumper and Luce) |
 | 1983 | An enzyme preparation stripped of one subunit produces no detectable RNA without added template; the authors conclude the earlier reaction was replication of undetected contaminating RNA (Hill and Blumenthal) |
 | 1986 | Enzyme prepared by the 1983 method is also capable of synthesis without added template, and condenses nucleoside triphosphates into roughly random oligonucleotides (Biebricher, Eigen and Luce) |
 | 1991 | Spontaneous synthesis is template directed, and the immediate source of template RNA can be laboratory air (Chetverin, Chetverina and Munishkin) |
 | 1993 | Products are 30 to 45 nucleotides with no detectable homology to the virus or to the host; contamination is judged very unlikely (Biebricher, Eigen and McCaskill) |
 | 2001 | The same claim with **a cellular enzyme**: EcorpG from template-free incubation of *E. coli* holo RNA polymerase with the four standard substrates, amplifying autocatalytically. The authors also report that a few RNA strands sufficed to trigger an amplification avalanche, which is the contamination objection in their own words (Wettich and Biebricher; abstract only) |
+| 2018 | The 3' additions long treated as non-templated by T7 are shown to match the sequence of the existing RNA: **self-templated extension**, not untemplated synthesis (Gholamalipour and colleagues) |
+| 2025 | The mechanism in a cellular polymerase, read in full text: the 3' end **folds back and pairs with upstream bases in the same molecule**, giving an intramolecular duplex of 1 to 2 base pairs which the enzyme extends. The authors call their attempt to separate *cis* from *trans* an attempt (Galls and colleagues) |
 
 The dispute is not settled, and this paper does not settle it. Two consequences follow for the argument. First, the weakest form of the claim, that RNA appears from free nucleotides alone, is the form under attack, and it is not the form the hypothesis needs. Second, the three systems of Section 4.3 are unaffected by it: an RNA assembled from identified cellular sequences is not explained by trace contamination with a replicator, because the identified precursors do not replicate. The contamination objection makes the stronger claim harder and leaves the useful one standing.
 
@@ -570,6 +586,14 @@ A second lineage built on DNA would show up in shotgun sequencing as abundant se
 For each class of possible life, an upper bound on its rate of origin follows from the effort that could have detected it. With zero detections and an effective exposure E in litre-years, the 95 percent bound on the rate is 2.996/E, the Poisson value this paper has been rounding to 3/E.
 
 **The rounding was never the problem, and version 3.4 says what is.** No search in this literature, including every one this paper proposes, has ever reported its effective exposure. Without E the expression yields nothing, so the paper has **no upper bound on the rate of origination in any setting whatever** — not a weak one, none. That is a stronger admission than the one this section has been making, and it is why Q-026 asks for E of every search ever run before any further search is designed.
+
+**Version 3.6 adds what E has to contain, because the obvious construction of it is wrong.** Writing E as volume times time times a single sensitivity assumes that an event is as likely to be caught whenever it happens. It is not: an event near the end of the observation has less chance of reaching a confirmed endpoint than one near the start. The honest form carries a per-reaction probability q(t) that an event at time t yields a confirmed detection before observation ends,
+
+> E_eff = Σ ∫ V(t) q(t) dt,  and  r₉₅ = 2.996 / E_eff for zero events,
+
+where q must absorb survival of the product, time to detectability, recovery, and correct attribution — not analytical sensitivity alone. Two consequences follow and both cut against this paper. If r varies in time, zero events bound a **weighted integral** of r, not r at any particular moment, so no finite search can bound "the rate today" as such. And if q is zero for some class of possible systems, the search yields **no finite bound for that class at all**, however large V and T are. The field this paper should be copying is one that reports exposure as a matter of course: a dark matter search states 4.2 ± 0.1 tonne-years from 280 live days, with a detector response model beside it.
+
+One priority claim is also withdrawn. Version 3.4 presented the rate framing as this paper's own. **Chen and Kipping analysed in 2018 what a hypothetical laboratory bound would imply for inference about abiogenesis**, so the idea is not new; what is still missing from the literature, and this is the part that holds up, is any such bound actually measured.
 
 For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. For the lower rows of Figure 4, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.
 
@@ -779,7 +803,15 @@ The second column of this table in earlier versions, "free sites reach chance", 
 
 Second, **the 90 percent threshold is borrowed from the taxonomy of viroids and was never calibrated as a threshold for detecting common ancestry.** It is where a survey files two sequences separately, not where ancestry becomes undetectable.
 
-Version 3.4 can put numbers on that, and they are worse than the qualification suggests. The ninth report of the virus taxonomy committee **describes the threshold as arbitrary in its own text**, and the same body of sequences yields **226 clusters at 70 percent identity and 958 at 95 percent** — a factor of four from a setting, not from the world. Cluster counts nevertheless travel down this literature as counts of families, of lineages, and in earlier versions of this paper of beginnings. D-0008 already bars counting as an estimator of origins; this is the measurement showing why, and it is the cheapest item in the audit that produced it.
+Version 3.4 can put numbers on that, and they are worse than the qualification suggests. **Version 3.6 verified both halves and corrects the attribution of the first.** The quotation is real and reads "**An arbitrary level of less than 90% sequence similarity**" — but it is from the *Viroids* chapter of the ninth report, page 1225 of the 2012 printing, not from the taxonomy code, and this paper had been citing it as the code. The cluster numbers come from ViroidDB: 9691 deduplicated sequences, clustered with at least 75 percent mutual coverage, giving **226 clusters at 70 percent identity and 958 at 95** — a factor of 4.24 from a setting, not from the world.
+
+The full threshold series is better for this argument than the two endpoints were:
+
+| Identity threshold | 70% | 75% | 80% | 85% | 90% | 95% |
+| --- | --- | --- | --- | --- | --- | --- |
+| Clusters among 9691 sequences | 226 | 224 | 252 | 311 | 458 | 958 |
+
+**It is not monotonic.** Raising the threshold from 70 to 75 percent *reduces* the number of clusters. A series that does not increase with stringency cannot be a nested hierarchy, so these clusters are not coarse and fine views of one branching structure — which is a stronger statement than calling the threshold arbitrary, and it is made by the published numbers rather than by us. Cluster counts nevertheless travel down this literature as counts of families, of lineages, and in earlier versions of this paper of beginnings. D-0008 already bars counting as an estimator of origins; this is the measurement showing why, and it is the cheapest item in the audit that produced it.
 
 **What the formal question turns out to be, and it is two questions.** An audit of this literature, recorded in Supplement I, settles something earlier versions ran together. Under a model where two independent origins draw free bases from the same stationary distribution, the probability that a free site agrees is exactly 1/4; under common ancestry it is q(t) > 1/4 for every finite *t*. **The two distributions therefore differ at any finite time, so the question is not formally undecidable in the way we implied.** What decays is not the difference but the power to detect it: the Kullback-Leibler divergence for a pair of sequences of *n* free sites goes as n·exp(−16kt/3), so for any test of fixed size the power approaches the size as the branch lengthens. There is no test of uniformly high power against all branch lengths. Equality holds only in the limit of an infinite branch.
 
@@ -1277,6 +1309,8 @@ So the question survives in a form two steps narrower than it was first written:
 
 **Q27. How many unrecognised events of this kind lie in the enzymology literature?** *Status: proposed.* Cheap, and it tests the second of the audit's three challenges: that the boundary between origins research and molecular biology is a faculty boundary rather than a natural one. If a cellular polymerase can make RNA that propagates, those events were happening on laboratory benches before prebiotic chemistry settled its vocabulary, and were filed in another drawer. The two papers of Q-021 were found this way, by an audit looking for something else. Proposed in version 3.4. *What would close it:* A search of enzymology papers for reactions in which an RNA became a template and the authors described it as an artefact, a contaminant, or an unexplained product. *Caveat:* A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
 
+**Q28. Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?** *Status: open.* *What would close it:* - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the whole reaction, and the full text should say which applies where. - A statement either way about whether any of the three products templates synthesis of a **separate** molecule.
+
 ### 22.2 The data that has never been searched for them
 
 | Body of data | What it holds | Which question |
@@ -1576,31 +1610,53 @@ Taken separately, the failures of the object search look like a run of bad luck.
 | The 2009 satellite | 96.23 percent identity to a known satellite of the same family |
 | Obelisks | a structural relative inside the superfamily; undetectable sequence similarity did not mean undetectable similarity |
 | Borgs | strong structural hits for a quarter of the marker families |
-| Cluster counts | 226 at one threshold, 958 at another, with the threshold called arbitrary by the body that set it |
+| Cluster counts | 226 at one threshold, 958 at another, from a published sweep that is not even monotonic, with 90 percent called arbitrary in the taxonomy committee's own viroid chapter |
 | Architecture saturation | the same curve under one origin with structural conservation (Q-015, closed) |
 | Appearance rates in series | λ observed = λ origination + λ influx, and no sequencing depth or number of dates separates them |
 
-Against that, three records at evidentiary level 4, and they agree: **an ordinary molecule that was doing something else becomes a template, in the presence of a polymerase that was already there for another reason.** RQ135 from segments of ribosomal RNA and a phage origin; a replicable template from a transfer RNA; replicons from DNA seeds.
+Against that stood three records at evidentiary level 4, agreeing on one shape: **an ordinary molecule that was doing something else becomes a template, in the presence of a polymerase that was already there for another reason.** RQ135 from segments of ribosomal RNA and a phage origin; a replicable template from a transfer RNA; replicons from DNA seeds.
 
-**Three, not five, and version 3.5 records why the count fell.** The review that prompted this section named two further cases from 1973 and 2001 and read all five as one shape. The first stage of Q-021 reached the abstracts of both, and the shape does not hold for them. The 1973 product was *selected from a mixture of random polynucleotides* — a template pool made for the experiment — and replicates only if the medium contains **Mn²⁺ and ITP**. EcorpI was selected from a random poly(A,U,I,C) library, also with ITP. In neither case is there an ordinary molecule that was doing something else, because the starting material had no prior function; and in neither case is a cell's own polymerase working under a cell's own conditions, because inosine triphosphate is not a cellular substrate and manganese replacing magnesium is a known way of loosening polymerase specificity. Both are now register records K1, filed as controls on what selection can produce.
+~~Three records.~~ **One. Corrected in version 3.6, and this is the most expensive correction in the paper's history.** A verification audit asked what the level 4 claims actually rest on, and for two of the three the answer was an abstract. Sequence homology tells us what RQ135 resembles; it does not show that the resembled material was present and non-replicating in that reaction, which is what level 4 means here. L2's own kill criterion had been saying as much for four versions while its frontmatter claimed level 4. Both are now level 3. Only L3, read in full text, still reaches 4.
+
+**The asymmetry that produced this section may therefore be an artefact of how hard each side was searched.** Six failures were pursued to conclusion because this paper's method is to pursue its own candidates to conclusion; the three successes were taken from abstracts and never audited, because they were convenient. That is Line 13's argument — a catalogue is an instrument with an unmeasured response function — turned on the evidence for Line 13's own conclusion. The track below is kept, because one verified record and a measurable rate are still a better instrument than a register of twenty-one unresolved objects. But it is kept as a programme, not as a finding.
+
+**Three, not five, and version 3.5 records why the count fell.** The review that prompted this section named two further cases from 1973 and 2001 and read all five as one shape. The first stage of Q-021 reached the abstracts of both, and the shape does not hold for them. The 1973 product was *selected from a mixture of random polynucleotides* — a template pool made for the experiment — and replicates only if the medium contains **Mn²⁺ and ITP**. EcorpI was selected from a random poly(A,U,I,C) library, also with ITP. In neither case is there an ordinary molecule that was doing something else, because the starting material had no prior function; and in neither case is a cell's own polymerase working under a cell's own conditions, because the conditions are not a cell's — ~~inosine triphosphate is not a cellular substrate~~ **corrected in version 3.6**: ITP does arise in cells, but they maintain an enzyme whose job is to destroy it and its accumulation is a disease state, and manganese replacing magnesium is separately a known way of loosening polymerase specificity. Both are now register records K1, filed as controls on what selection can produce.
 
 One of the two survived, and differently from how it was offered. **EcorpG arose from template-free incubation of *E. coli* holoenzyme with the standard four substrates** — no inosine, no manganese — and amplified autocatalytically. That is a real addition, recorded as L4 at level 3, and it is not an observed origin: template-free means no identified precursor, so nothing shows the capacity arising from something that lacked it. It extends the dispute of Section 4.4 to a cellular enzyme, and the authors supply the reason it cannot settle it — a few strands sufficed to trigger an avalanche.
 
-A search that fails in six independent ways while one measurement succeeds five times is not unlucky. It is the signature of the wrong instrument. Line 13 says a catalogue is an instrument; this project's register is a catalogue, which makes it Line 13's own unexamined case (Supplement D.7).
+A search that fails in six independent ways while one measurement succeeds is suggestive, and version 3.6 is careful about how much it is allowed to suggest, because the six failures were audited and the successes were not. Line 13 says a catalogue is an instrument; this project's register is a catalogue, which makes it Line 13's own unexamined case (Supplement D.7).
 
-### 27.2 What the track measures, and why it dissolves the influx problem
+### 27.2 What the track measures, and how far it narrows the influx problem
 
 **The acquisition of replication competence, as a rate, in a setting where influx is zero by construction.**
 
-This is not a change of emphasis. The non-identifiability that defeats every time series — that an appearance may be an arrival — is a property of open systems. **In a closed vessel λ influx = 0 by definition**, so the quantity measured is exactly the one no series can yield. Q-022 is that measurement.
+This is not a change of emphasis. The non-identifiability that defeats every time series — that an appearance may be an arrival — is a property of open systems, and closing the vessel removes it.
+
+~~In a closed vessel λ influx = 0 by definition, so the quantity measured is exactly the one no series can yield.~~ **Narrowed in version 3.6. Closure sets influx to zero from the moment of closure, which is not the same as zero.** Three sources survive it: competent templates present at the start, their later activation, and material introduced during preparation. The third is not hypothetical — Chetverin and colleagues traced apparently spontaneous amplification to RNA in laboratory air in 1991, and a few strands are enough, which the authors of the 2001 work say of their own reaction.
+
+So a closed vessel converts an unidentifiable confound into a **measurable background**, which is a real gain and a smaller one than this section claimed. The background has to be calibrated for the whole process rather than the enzyme preparation alone, and the rate is interpretable only against it. D-0018 records this and D-0019 records what Q-022 can and cannot therefore deliver.
 
 ### 27.3 Four stages, in order of cost
 
 **Stage 0 — archaeology. Begun in version 3.5, and it cost the review its central claim.** The abstracts of both papers were obtained; neither full text is reachable without a browser session or institutional access, so the three items that matter — molecular generations, contamination controls, and any quantitative bound on residual template — remain unread. What the abstracts already settle is that **the project's central measurement was not made in 2001.** One of the two products is template-free on a cellular holoenzyme with standard substrates and is a genuine addition (L4); the other two were selected from supplied random libraries under non-cellular conditions and are controls (K1). Q-021 stays open on the full texts, and what it can still deliver is a bound on contamination rather than a rate.
 
-**Stage 1 — the rate, in vitro.** Events per unit of polymerase per unit of template pool per hour. This would be the first value this paper has ever had for *p* in Section 25, whose own table enters "nothing" under what is known. Q-022.
+**Stage 1 — the rate, in vitro.** Events per unit of polymerase per unit of template pool per hour. ~~This would be the first value this paper has ever had for *p* in Section 25.~~ **Corrected in version 3.6 on both counts** — it would not be *p*, and it would not be the first.
 
-**Stage 2 — the signature.** What the five level 4 products share: length, structural class, end chemistry, a motif. Anything they share is searchable in genomes. Q-023.
+It is not *p*. D-0019 names what Q-022 measures: the rate of a defined transition to productive copying in a defined enzymatic setting. The step from there to a rate at which life arises is an argument this paper has not made, so Section 25's table keeps "nothing" under *p* and version 3.6 is the first version to admit that Q-022 as designed would not have changed that entry.
+
+And it is not the first. **The measurement with a numerator and a denominator already exists, in the 1997 paper this project cited for something else.** Read in full text in version 3.6: *up to 150 RNA colonies could be seen when 2.7 × 10⁹ molecules (4.5 fmol) each of the 5' and 3' fragments were incubated together in a 10 µl aliquot*, preincubated 45 minutes. That is 150 events in 7.5 × 10⁻⁶ litre-hours, and `analysis/exposure.py` computes what follows:
+
+| Quantity | Value |
+| --- | --- |
+| Effective exposure, at the most favourable q of 1 | 7.5 × 10⁻⁶ L·h |
+| Rate of acquisition of amplifiability | 2.0 × 10⁷ per L·h |
+| Per supplied fragment molecule | 5.56 × 10⁻⁸ per 45 min, which the authors state as about 10⁻⁷ |
+
+Three caveats, and they are what make it a precedent rather than an answer. The pool was **supplied** at 2.7 × 10⁹ molecules of each fragment, so this is a rate in a setting built to produce the event. The enzyme is Qβ replicase and the fragments are halves of a known replicon, so the material already had the architecture. And the mechanism is recombination, which version 3.6 stops treating as a false positive — the audit is right that it may be how competence is actually acquired, and the same paper's controls exclude DNA traces as its source.
+
+What this changes: Stage 1 is not a first measurement but a **second, under conditions chosen to mean something.** Q-022.
+
+**Stage 2 — the signature.** What the laboratory products share: length, structural class, end chemistry, a motif. Anything they share is searchable in genomes. Q-023. Version 3.6 notes that this stage now has less to work with than when it was written: L2's product has no public sequence, L3 is a family rather than a sequence, and of the set only RQ135 is both public and verified (X54509.1, measured directly in this version). A signature drawn from one sequence is not a signature.
 
 **Stage 3 — the environment, with an expected yield.** Only now does a search of nature have a denominator: with effective exposure known, the bound is 2.996/E. This replaces Section 20 as the end of the programme rather than its centre. Q-026 asks for E of every search already run, since without it no bound exists at all.
 

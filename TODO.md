@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v3.1**, after the restructure was audited against itself and closed. Run `python build.py --check` before trusting any count in this file. The authoritative list of corrections and their history is Supplement H.6, in `manuscript/supplements/H-revision-history.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v3.6**, after the restructure was audited against itself and closed. Run `python build.py --check` before trusting any count in this file. The authoritative list of corrections and their history is Supplement H.6, in `manuscript/supplements/H-revision-history.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -20,23 +20,29 @@ The question split in two. The number of roots represented by RNA we can sample 
 
 **What is permanently closed:** counting. Register records, unannotated clusters and first detections estimate nothing about the number of origins, whatever the sampling effort. Any future argument of that shape fails for a structural reason rather than for want of data.
 
-## 2. The track, in the order version 3.4 puts it
+## 2. The track, reordered by the verification audit of v3.6
 
-The object search has failed from six independent directions; the transition has worked five times. Section 27 is the consequence, and it reorders everything below.
+The object search has failed from six independent directions; the transition was thought to have worked five times. **It has one verified case.** L1 and L2 fell to level 3 and L4 to level 2 in v3.6, because the first two rest on abstracts that infer provenance from sequence and the third describes a mechanism that is not copying at all. Section 27 is kept as a programme and the order below is the audit's, not v3.4's: **settle the mechanism before measuring any rate.**
 
-**[work] Q-021 — Stage 0, archaeology. The first move, and the cheapest consequential item in the project.** Two papers from 1973 and 2001, absent from this repository entirely, reporting RNA that propagates on a cell's own polymerase rather than a phage replicase or T7. An afternoon of reading, no materials. Either the project inherits a mechanistic model and skips three stages, or it learns exactly what it must measure itself. No other cheap result can reset the rest.
+**[work] Q-028 — is it one mechanism? The first move now, and it needs no laboratory.** Three papers on three enzymes describe elongation of a molecule's own folded-back 3' end on an intramolecular template: 2001 on *E. coli* holoenzyme, 2018 on T7, 2025 on *E. coli* polymerase and read in full. If all three are self-elongation then the paper's strongest cases for an observable transition are not transitions, and Section 4.4's fifty-year dispute resolves with the contested word wrong. The cheapest item in the register that can stop the programme. One of the three full texts is already in hand.
 
-**[work] Q-022 — Stage 1, the rate in a closed vessel.** Events per unit of polymerase per unit of template pool per hour. **This dissolves the identifiability problem rather than working around it**: influx is zero by construction, so it yields the quantity no time series can. It would be the first value this paper has ever had for *p* in Section 25.
+**[decide] The two inputs Q-022 cannot be designed without.** The audit asks for both and neither is mine to settle: **what counts as one event** (first product capable of a second round, first lineage persisting a defined time, or first growth in the number of competent molecules), and **which r\* would change a decision of this project**. Without the second, exposure cannot be planned and a zero bounds nothing anyone cares about. Also: is recombination of supplied RNAs an admissible mechanism? v3.6 says yes, and that is a scope decision.
 
-**[work] Q-023 — Stage 2, the signature.** What the five level 4 products share. Anything they share is searchable in genomes, which is why it is worth more than a sixth specimen. Blocked on Q-021 for two of the five.
+**[work] Q-022 — Stage 1, the rate.** ~~Dissolves the identifiability problem~~ — withdrawn in v3.6 (D-0018): a closed vessel converts influx into a **measurable background**, so calibrating recovery, background and detection delay comes first and the question is more expensive than v3.4 presented it. It does not measure *p* (D-0019); it measures the rate of a defined transition in a defined enzymatic setting. Its primary axis is *cis* against *trans*. Not the first such measurement either — Chetverin 1997 has one, computed in `analysis/exposure.py`.
+
+**[work] Q-023 — Stage 2, the signature.** Thinner than it looked: L2's product has no public sequence, L3 is a family rather than a sequence, and only RQ135 is both public and verified (X54509.1, measured in v3.6). A signature drawn from one sequence is not a signature. Blocked on Q-028 and on products being identified at all.
+
+**[blocked] Q-021 — the two full texts.** Eight retrieval routes have failed from this machine; both need a browser session or institutional access, which is the author's part. What is wanted from the 2001 text has changed: first whether its reported autocatalytic amplification can be reconciled with the intramolecular elongation the same abstract reports, because they cannot both describe the whole reaction. The contamination bound is second now. The 1973 passage count is wanted still but **cannot settle what it was asked for** — a large dilution excludes survival of the original molecules, not their amplifying progeny.
 
 **[work] Q-024 — the one prediction influx cannot imitate.** Signature density in a transcriptome predicting where replicons occur. Register the prediction before looking.
 
-**[work] Q-026 — the effective exposure of every search ever run.** Without E there is no bound at all, in any setting, including from the searches this paper proposes. This is what makes Stage 3 different from Section 20.
+**[work] Q-026 — the effective exposure of every search ever run**, now split. **Q-026a**, E for the searches already run, needs q and nobody reports it. **Q-026b**, what q would have to be for any published search to bound a rate worth caring about, is answerable now from the volumes and durations papers do report, and is the cheaper half. Without E there is no bound at all, in any setting, including from the searches this paper proposes.
 
 **[work] Q-020 — the controlled detection test**, still needed for anything observational, and Q-001 still blocked on it. Demoted below the track, because a calibrated detector for an object search is worth less than a rate.
 
-**[work] Q-025, Q-027.** Whether competence is gained and lost in one lineage — which decides whether the register was the wrong instrument for a deep reason. And a cheap sweep of the enzymology literature for reactions whose authors called the product an artefact.
+**[work] Q-025, Q-027.** Q-025 gained two partial precedents in v3.6 — HDV insertions removed with replication restored, and a PSTVd mutant regaining infectivity — both loss and restoration within a lineage that never left the competent world, which is weaker than the question asks. Q-027's sweep has begun: the audit found Baugh 2001, Gholamalipour 2018, Nagpal 2026, Krakow 1969, Altmann 1994, Lehmann 2007 and Wagner 2013, the last of which cuts against us, since Pol II extension of B2 RNA **destabilises** it. So copying and persistence need separate measurements.
+
+**[work] The two full texts the audit read and we did not**, which is a new kind of debt: Biebricher and Luce 1996 and Miller 2013 are cited in v3.6 at reading level secondary for figures the audit took from the primary text. Every number from them is secondhand until obtained.
 
 **[work] Document the register's searches**, now as maintenance of an annex rather than of the centre of the argument.
 

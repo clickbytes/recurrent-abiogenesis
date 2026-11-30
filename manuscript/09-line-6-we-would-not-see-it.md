@@ -19,6 +19,14 @@ For each class of possible life, an upper bound on its rate of origin follows fr
 
 **The rounding was never the problem, and version 3.4 says what is.** No search in this literature, including every one this paper proposes, has ever reported its effective exposure. Without E the expression yields nothing, so the paper has **no upper bound on the rate of origination in any setting whatever** — not a weak one, none. That is a stronger admission than the one this section has been making, and it is why Q-026 asks for E of every search ever run before any further search is designed.
 
+**Version 3.6 adds what E has to contain, because the obvious construction of it is wrong.** Writing E as volume times time times a single sensitivity assumes that an event is as likely to be caught whenever it happens. It is not: an event near the end of the observation has less chance of reaching a confirmed endpoint than one near the start. The honest form carries a per-reaction probability q(t) that an event at time t yields a confirmed detection before observation ends,
+
+> E_eff = Σ ∫ V(t) q(t) dt,  and  r₉₅ = 2.996 / E_eff for zero events,
+
+where q must absorb survival of the product, time to detectability, recovery, and correct attribution — not analytical sensitivity alone. Two consequences follow and both cut against this paper. If r varies in time, zero events bound a **weighted integral** of r, not r at any particular moment, so no finite search can bound "the rate today" as such. And if q is zero for some class of possible systems, the search yields **no finite bound for that class at all**, however large V and T are. The field this paper should be copying is one that reports exposure as a matter of course: a dark matter search states 4.2 ± 0.1 tonne-years from 280 live days, with a detector response model beside it.
+
+One priority claim is also withdrawn. Version 3.4 presented the rate framing as this paper's own. **Chen and Kipping analysed in 2018 what a hypothetical laboratory bound would imply for inference about abiogenesis**, so the idea is not new; what is still missing from the literature, and this is the part that holds up, is any such bound actually measured.
+
 For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. For the lower rows of Figure 4, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.
 
 This line carries three of the nine clues with discriminating power 2, and it is where the case is strongest. It is also the line that proves the least: showing that a search would have missed something is not evidence that the something is there.
