@@ -161,3 +161,22 @@ Not yet merged into the alphabetical list above. The reading status of each entr
 - Zahid, K. et al. (2015). Nicotiana small RNA sequences support a host genome origin of cucumber mosaic virus satellite RNA. PLoS Genet. 11, e1004906. (Read through a summarising tool.)
 Not yet merged into the alphabetical list. The note after each says how much was read.
 These entries are not yet merged into the alphabetical list above. The note after each says how much of the source was read.
+
+### Repaired in version 2.4
+
+Cited in the text without an entry in the list. Found by matching every citation name in the manuscript against this file.
+
+- Jain, S. S. et al. (2020). Transcription polymerase-catalyzed emergence of novel RNA replicons. Science 368, eaay0688. (Cited in Section 4.3 and Section 20.4, and held as register record L3. The supplementary file remains unread, which is recorded in Supplement H.6.)
+
+### Restored from the dossier in version 2.4
+
+Sources carried in the compiling author's dossier (`sources/study_1.txt`) that the manuscript used without listing. Reading status as recorded there.
+
+- Abreu, F. et al. (2007). Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment. Int. J. Syst. Evol. Microbiol. 57, 1318-1322. DOI 10.1099/ijs.0.64857-0. (Abstract only.)
+- Cervera, A., Urbina, D. and de la Peña, M. (2016). Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs. Genome Biol. 17, 135. DOI 10.1186/s13059-016-1002-4. (Abstract only. The primary description of the class recorded as R2.)
+- da Fonseca, G. C. et al. (2016). Unusual RNA plant virus integration in the soybean genome leads to the production of small RNAs. Plant Sci. 246, 62-69. DOI 10.1016/j.plantsci.2016.01.011. (Abstract only. Cited in Section 4.1 as the demonstrated counter-example on the direction of transfer.)
+- Kawakubo, S. et al. (2025). Bayesian phylogenetic analysis suggests that cucumber mosaic virus and its satellite RNA did not coevolve. J. Gen. Plant Pathol. 91, 298-303. DOI 10.1007/s10327-025-01241-4. (Abstract and data-availability statement only; the full model was not audited.)
+- Pinheiro, V. B. et al. (2012). Synthetic genetic polymers capable of heredity and evolution. Science 336, 341-344. (Abstract only. Cited in Section 6.1 as a third carrier demonstrated in the laboratory.)
+- NCBI GEO series GSE63586, samples GSM1553177 and GSM1553178, runs SRX767062 and SRX767063. (Metadata and file availability checked; reads not re-analysed. The series title and its detailed description disagree about the infecting virus — see Section 18.4.)
+- GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1. (Sequences retrieved; the comparison is reported in Section 23.1.)
+- Complete genome of *Nicotiana benthamiana* used as the reference in Section 23.2, with the retrozyme fragment set of 212 sequences. (The analysis package holding the code, coordinates and checksums is not part of this repository.)
