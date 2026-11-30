@@ -34,4 +34,4 @@ Complete the iteration with a source-by-observation comparison, reproducible cal
 
 ## Completion record — 2026-11-30
 
-Executed in [FM-007-PL.md](FM-007-PL.md), with the [source-by-observation audit](SOURCES-FM007.md), [linked-record method](reports/fm007-linked-renewal.md) and [original-workbook calculation](analysis/fm007/README.md). Only Chung Fig. 2 received numerical reanalysis. Close gel records remain partial; the search does not establish a natural case or a universal absence. This completion note does not retroactively change the above plan or its timing.
+Executed in [FM-007.md](FM-007.md) ([original](FM-007-PL.md)), with the [source-by-observation audit](SOURCES-FM007.md), [linked-record method](reports/fm007-linked-renewal.md) and [original-workbook calculation](analysis/fm007/README.md). Only Chung Fig. 2 received numerical reanalysis. Close gel records remain partial; the search does not establish a natural case or a universal absence. This completion note does not retroactively change the above plan or its timing.

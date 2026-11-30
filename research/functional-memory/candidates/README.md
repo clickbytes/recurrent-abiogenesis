@@ -1,36 +1,36 @@
-# Rejestr kandydatów — FM-003
+# Register of candidates — FM-003
 
-Data: 2026-11-30. Klasy obiektów do zbadania, nie wykaz nowego życia, gatunków ani niezależnych początków. Identyfikatory K01–K06 są lokalne dla FM-003; nie zastępują identyfikatorów głównego rejestru. Priorytet opisuje wartość badań, dostępność danych i możliwość kontroli, nie szansę biologicznego pochodzenia.
+Date: 2026-11-30. Classes of objects to study, not a list of new life, species or independent origins. Identifiers K01–K06 are local to FM-003; they do not replace the identifiers of the main register. Priority describes research value, availability of data and possibility of control, not the chance of biological origin.
 
-| ID i priorytet | Co wiadomo z dotychczasowych prac | Pytanie do ponownego zbadania | Zwykłe wyjaśnienie i granica |
+| ID and priority | What is known from work to date | Question to re-examine | Ordinary explanation and limit |
 | --- | --- | --- | --- |
-| K01 — cząstki mineralno-organiczne; bardzo wysoki | Wu et al. 2016, [DOI](https://doi.org/10.1038/srep28817): w inkubowanych próbkach naturalnej wody obserwowano cząstki 20–800 nm, zmiany wielkości i liczebności oraz dziewięć cykli filtracja–inkubacja w wodzie morskiej. Autorzy opisują je jako nieożywione. | Czy w czasie zachodzi nabywanie i utrzymywanie funkcji innych niż tworzenie cząstki? E01–E09. | Wytrącanie, koalescencja, adsorpcja, skład wody, resztkowe zarodki. DLS i względne jednostki liczby nie są prostym liczeniem potomstwa. |
-| K02 — naturalne mikrożele; wysoki | Chin et al. 1998, [DOI](https://doi.org/10.1038/35345): polimery rozpuszczonej materii organicznej z wody morskiej spontanicznie tworzą żele. | Czy lokalny skład może nabyć i odnawiać określoną funkcję katalityczną? E03–E09. | Fizyka żeli, agregacja, adsorpcja, pozostałości biologiczne; nieznana funkcja nie jest wykazaną funkcją. |
-| K03 — struktury węglowo-siarkowe; wysoki | Cosmidis i Templeton 2016, [DOI](https://doi.org/10.1038/ncomms12812): rurki i kuliste struktury organiczne zawierające siarkę powstają bez bezpośredniej aktywności biologicznej. | Czy ich wnętrze ułatwia późniejszą reakcję, której nie wyjaśnia sam gradient? E02–E07. | Nieożywiona samoorganizacja i wymuszenie gradientem; źródło materii organicznej należy rejestrować. |
-| K04 — ogrody chemiczne; wysoki | McMahon 2019, [DOI](https://doi.org/10.1098/rspb.2019.2410): laboratoryjne struktury mineralne mogą naśladować morfologię domniemanych mikroskamieniałości. | Czy przedział jest tylko osadem, czy wspomaga kolejne reakcje w jego wnętrzu? E03–E10. | Wytrącanie, osmoza i przepływ; podobieństwo do skamieniałości nie świadczy o życiu. Naturalne występowanie konkretnej odmiany wymaga osobnego dowodu. |
-| K05 — pęcherzyki i inne cząstki pozakomórkowe; średni–wysoki | Biller et al. 2014, [DOI](https://doi.org/10.1126/science.1243457): istniejące bakterie uwalniają pęcherzyki w ekosystemach morskich. | Czy nowy układ może zorganizować się z materiału biosfery bez bezpośredniego wytworzenia przez komórkę? E01, E04, E11–E12. | Wydzielanie przez komórki, rozpad, wirusy, fragmenty błon, zanieczyszczenie. Wariant S2 wymaga odróżnienia substratu od genealogii. |
-| K06 — aktywne mikroszczeliny; bardzo wysoki | Matreux et al. 2024, [DOI](https://doi.org/10.1038/s41586-024-07193-7): w modelowych szczelinach przepływ ciepła selektywnie koncentruje ponad 50 związków, wspomaga określoną reakcję. | Czy taka koncentracja zmienia szanse inicjacji i utrzymania w FM-A? Czy następna reakcja pomaga w odnowie warunków? E03–E10. | Zewnętrzny przepływ energii i selektywny transport; samo zatężanie nie dowodzi pamięci ani autonomii. |
+| K01 — mineral-organic particles; very high | Wu et al. 2016, [DOI](https://doi.org/10.1038/srep28817): in incubated samples of natural water, particles of 20–800 nm were observed, with changes of size and number, and nine filtration–incubation cycles in seawater. The authors describe them as non-living. | Does acquisition and maintenance of functions other than particle formation occur over time? E01–E09. | Precipitation, coalescence, adsorption, water composition, residual seeds. DLS and relative units of number are not a simple count of offspring. |
+| K02 — natural microgels; high | Chin et al. 1998, [DOI](https://doi.org/10.1038/35345): polymers of dissolved organic matter from seawater spontaneously form gels. | Can a local composition acquire and renew a defined catalytic function? E03–E09. | Gel physics, aggregation, adsorption, biological residues; an unknown function is not a demonstrated function. |
+| K03 — carbon-sulphur structures; high | Cosmidis and Templeton 2016, [DOI](https://doi.org/10.1038/ncomms12812): sulphur-containing organic tubes and spherical structures form without direct biological activity. | Does their interior facilitate a later reaction not explained by the gradient alone? E02–E07. | Non-living self-organisation and gradient forcing; the source of the organic matter should be recorded. |
+| K04 — chemical gardens; high | McMahon 2019, [DOI](https://doi.org/10.1098/rspb.2019.2410): laboratory mineral structures can imitate the morphology of putative microfossils. | Is the compartment only a precipitate, or does it support further reactions inside it? E03–E10. | Precipitation, osmosis and flow; resemblance to fossils is no evidence of life. Natural occurrence of a particular variety needs separate evidence. |
+| K05 — vesicles and other extracellular particles; medium–high | Biller et al. 2014, [DOI](https://doi.org/10.1126/science.1243457): existing bacteria release vesicles in marine ecosystems. | Can a new system organise itself from biosphere material without direct production by a cell? E01, E04, E11–E12. | Secretion by cells, decay, viruses, membrane fragments, contamination. Variant S2 requires distinguishing substrate from genealogy. |
+| K06 — active microfractures; very high | Matreux et al. 2024, [DOI](https://doi.org/10.1038/s41586-024-07193-7): in model fractures, heat flow selectively concentrates more than 50 compounds and supports a particular reaction. | Does such concentration change the chances of initiation and maintenance in FM-A? Does the next reaction help renew the conditions? E03–E10. | External energy flow and selective transport; concentration alone does not prove memory or autonomy. |
 
-## Kontrole i przykłady błędnej klasyfikacji
+## Controls and examples of misclassification
 
-- C01: Martel i Young 2008, [DOI](https://doi.org/10.1073/pnas.0711744105): przypadek nanobakterii wyjaśniany nieożywionymi cząstkami węglanu wapnia. Kontrola przeciw myleniu wzrostu, namnażania cząstek i wyglądu z życiem.
-- C02: biomorfy mineralne K04, kontrola morfologii i interpretacji skamieniałości.
-- C03: jednoznaczne przykłady znanych mikroorganizmów i ich materiału pozakomórkowego, pozytywna kontrola rozpoznawania morfologii, nie niezależnego początku.
-- C04: FM-001 — chemiczna bistabilność z odnową, kontrola przeciw utożsamianiu pamięci z dziedziczeniem.
-- C05: FM-002 — skończony rozrost i zanikanie, kontrola przeciw utożsamianiu amplifikacji z trwałą linią.
+- C01: Martel and Young 2008, [DOI](https://doi.org/10.1073/pnas.0711744105): the case of nanobacteria explained by non-living calcium carbonate particles. A control against confusing growth, multiplication of particles and appearance with life.
+- C02: mineral biomorphs of K04, a control on morphology and on the interpretation of fossils.
+- C03: unambiguous examples of known microorganisms and their extracellular material, a positive control for recognising morphology, not independent origin.
+- C04: FM-001 — chemical bistability with renewal, a control against equating memory with heredity.
+- C05: FM-002 — finite growth and decay, a control against equating amplification with a durable lineage.
 
-Wszystkie K mają status **otwarty — trop, nie nowy przypadek biologiczny**. Dotychczasowe niebiologiczne wyjaśnienia należy zachować; nie uznawać ich za brak dowodów na niebiologiczne pochodzenie.
+All K entries have the status **open — a lead, not a new biological case**. Existing non-biological explanations should be retained; do not treat them as absence of evidence for non-biological origin.
 
-## Karta pojedynczego obiektu (szablon)
+## Card for a single object (template)
 
-Używać dla określonej próbki/obiektu/serii, nie automatycznie dla całej klasy. Każda właściwość: wykazano / nie wykazano / wykluczono w określonych warunkach / nie badano / nieidentyfikowalne. Nie sumować punktów. Każde „wykazano” wymaga źródła, pomiaru, zakresu, kontroli, jednostki niezależnego powtórzenia i alternatywnego wyjaśnienia.
+Use for a defined sample/object/series, not automatically for the whole class. Each property: shown / not shown / excluded under defined conditions / not studied / unidentifiable. Do not add up points. Every “shown” requires a source, a measurement, a range, a control, a unit of independent replication and an alternative explanation.
 
-- ID, oryginalna klasyfikacja i jej autor, data, źródło i identyfikator próbki; środowisko, czas, warunki; dostępne dane i ograniczenia przygotowania/detekcji; materiał o pochodzeniu biologicznym i możliwość zasiewu.
-- Powstaje bez gotowego organizmu lub wcześniej obecnej organizacji? Samorzutna organizacja? Pamięć historii? Odtwarzanie organizacji w nowym materiale? Nabywanie funkcji? Kumulowanie funkcji? Funkcja wspierająca własne utrzymanie? Samopowielanie? Przekazywanie odróżnialnej zmienności? Niezależne pochodzenie?
-- Wskazać definicję jednostki (jeżeli istnieje), mierzoną funkcję, porównanie kontrolne, czas, liczbę niezależnych prób, straty, surowe obserwacje, poziom odczytania źródła i wniosek w granicach danych.
-- Status sprawy: nowy trop / zwykłe wyjaśnienie wystarcza / nierozstrzygnięta / mechanizm prekursorowy wykazany w określonym układzie / przekaz wykazany / niezależne pochodzenie wymaga osobnej oceny według głównego projektu.
+- ID, original classification and its author, date, source and sample identifier; setting, time, conditions; available data and limitations of preparation/detection; material of biological origin and possibility of seeding.
+- Arises without a ready-made organism or previously present organisation? Spontaneous organisation? Memory of history? Reconstitution of organisation in new material? Acquisition of function? Accumulation of functions? A function supporting its own maintenance? Self-replication? Transmission of distinguishable variation? Independent origin?
+- State the definition of the unit (if one exists), the measured function, the control comparison, time, number of independent replicates, losses, raw observations, the reading level of the source and the conclusion within the limits of the data.
+- Status of the case: new lead / ordinary explanation suffices / unresolved / precursor mechanism shown in a defined system / transmission shown / independent origin requires separate assessment under the main project.
 
-Zob. [FM-003](../FM-003-PL.md), [eksperymenty](../experiments/README.md), [źródła](../SOURCES-FM003.md).
+See [FM-003](../FM-003.md), [experiments](../experiments/README.md), [sources](../SOURCES-FM003.md).
 
 ## FM-004 classification refinement
 
@@ -46,4 +46,4 @@ C06: Chen et al. 2026, theoretical formation/maintenance/dissolution thresholds.
 
 ## Variant map for each candidate
 
-Use [VARIANTS-PL.md](../VARIANTS-PL.md) with the existing F/N/P/H/A/O contract. These local identifiers are descriptive hypotheses, not life-likelihood scores; mark unknown, measured, conditionally excluded or unidentifiable, and cite the source/assay for each. Existing classes and priorities unchanged pending evidence.
+Use [VARIANTS.md](../VARIANTS.md) with the existing F/N/P/H/A/O contract. These local identifiers are descriptive hypotheses, not life-likelihood scores; mark unknown, measured, conditionally excluded or unidentifiable, and cite the source/assay for each. Existing classes and priorities unchanged pending evidence.

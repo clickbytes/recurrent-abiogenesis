@@ -1,6 +1,6 @@
 # FM-007: original-data reanalysis and retrieval record
 
-This directory records the numerical part of [FM-007](../../FM-007-PL.md). Run from the repository root with Python 3 and the standard library:
+This directory records the numerical part of [FM-007](../../FM-007.md). Run from the repository root with Python 3 and the standard library:
 
 ```sh
 python research/functional-memory/analysis/fm007/reanalyse_chung2020.py
