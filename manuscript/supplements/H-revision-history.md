@@ -4,7 +4,29 @@
 Eight passes, 1.6 to 2.3. Each row is one substantive change, with the version that made it and the direction it cut: **for** the hypothesis, **against** it, or **neutral** where it altered method without favouring either side. This table replaces seven separate changelogs, which together ran to 140 lines and restated the same corrections in several places.
 
 The distribution is the point of keeping the record. Of 47 rows, 12 cut against the hypothesis and 6 cut for it. A reader deciding how much weight to give the paper's own judgement should use that ratio rather than any single section.
-### H.0000 Changes in version 3.3
+### H.0 Changes by version, newest first
+
+One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
+
+#### Version 3.4
+
+A review observed that the object search has failed from six independent directions while one measurement has succeeded five times, and read that as the signature of the wrong instrument. **Every factual claim it made about the state of this repository was checked and all six held** — the first audit of which that is true. Its proposals are accepted; what it overturns is written up first.
+
+| Change | Cut |
+| --- | --- |
+| **The word *replicator* is retired from any claim of ours.** Replication is a relation between a molecule and a setting containing a polymerase, and nothing in the five level 4 records replicates on its own. The vocabulary audit of Line 14 had examined fourteen terms and missed the project's own central noun. A register of objects, a taxonomy of objects and the question how many times they arose are all built on treating a relation as a property, so **the question may be ill-posed rather than hard** (D-0016) | against |
+| **The register is demoted to an annex of unresolved identification problems.** It is a catalogue; Line 13 holds that a catalogue is an instrument with an unmeasured response function; that argument had never been applied to it, which made it Line 13's own unexamined case. Its closed-case record is zero of seven and its two strongest entries are losing the property it was built to record | against |
+| **Architecture saturation is closed as a prediction about origins** (Q-015). Structural conservation under sequence divergence produces the same accumulation curve, so it does not discriminate, and the version 3.2 claim that it was the only test evading the sequence horizon is withdrawn | against |
+| **The 90 percent identity threshold, with numbers.** The ninth report of the virus taxonomy committee calls the threshold arbitrary in its own text, and the same sequences give 226 clusters at 70 percent against 958 at 95 — a factor of four from a setting rather than from the world | against |
+| **The paper has no upper bound on the rate of origination in any setting.** Section 9.1 gives 2.996/E for zero detections, and E, the effective exposure, has never been reported by anyone including us. Not a weak bound: none (Q-026) | against |
+| Section 20 is renamed from the decisive to the designed experiment, which Line 14 had already conceded, and it ceases to be the end of the programme | against |
+| Section 27, the track: measure the acquisition of competence as a rate in a closed vessel, where influx is zero by construction. **This dissolves the identifiability problem rather than working around it**, since the merging of origination and arrival is a property of open systems | neutral |
+| D-0017: the discriminating quantity becomes rate and repeatability rather than provenance. The cost is stated — variant V12 stops predicting orphans, which moves it towards a description of ordinary evolution of existing elements, the warning recorded as G1 | neutral |
+| Variant V12 recorded as the paper's intended destination, with V10 kept as its position. V12's whole advantage over V10 is that it has a number, and it has none yet; adopting it sooner would be adopting it on V10's basis | neutral |
+| Seven questions, Q-021 to Q-027, and conjecture W25. The version blocks of this supplement, which had grown a zero each time one was prepended, are collapsed into this one ordered section | neutral |
+| **Two papers absent from the repository entirely**, from 1973 and 2001, reporting RNA that propagates on a cell's own polymerase rather than a phage replicase. Verified absent by searching every file. If the archaeology holds, this project's central measurement was published as enzymology in 2001 and went unnoticed, and the paper moves to V12 at once (Q-021) | for |
+
+#### Version 3.3
 
 Tooling only. **No claim, grade, record or count changed**, and `life diff v3.2` reports no change in any tracked field, which is how that was established rather than asserted.
 
@@ -15,18 +37,7 @@ Tooling only. **No claim, grade, record or count changed**, and `life diff v3.2`
 | The conventions of `CLAUDE.md` restated as five skills in the repository, so they are followed rather than remembered. The one worth most, `audit-integrate`, fixes the order that had to be recalled three times: what an audit overturns is written up before what it proposes | neutral |
 | A gate that refuses a commit when the checks fail, and also when they pass while a regenerated file is unstaged — because the checker repairs a stale build as it compares it, so a refused commit followed by a retry would otherwise record the staleness after all. Eight paths tested, and the test found a wrong expectation of mine before it found anything else | neutral |
 
-
-### H.00 Changes in versions 3.0 and 3.1
-
-No claim changed in either. Both concern the form of the record, and are listed because the form is what failed before.
-
-| Ver | Change | Cut |
-| --- | --- | --- |
-| 3.0 | The single manuscript was split by durability: claims as one record each, the decisions that reformulated the hypothesis as dated records that supersede by reference, the open questions with their dependencies, and the narrative by section with its clue tables rendered from the claim records at build time. The extraction was verified at zero differences across all 81 rows | neutral |
-| 3.0 | A validator now fails the build when the grade distribution computed from the records differs from what the prose states. It refused two questions marked closed while they carried unfinished work, and the schema gained an *answered* status in consequence | neutral |
-| 3.1 | The restructure was audited against itself and nine places were found where the repository described a structure it did not have: paths to files that no longer existed, eight notes parsed into the bibliography as if they were publications, an evidence layer described and never built, and expectations fixed in code so that an honest regrading would have failed the build. Each is closed, and each new check was seen to fail on a deliberately broken input before it was trusted | neutral |
-| 3.1 | The what-if register, the register of entities and the open questions joined the claims as individual records, so the counts the prose quotes about them — twenty-three conjectures, sixteen natural records, seven without a demonstrated host — are computed and not asserted. Extraction was verified against the originals: every row identical except two cells, both corrections. Conjecture W21 had listed Section 14.1 among its clues, and no clue carries that number. Record G1 still showed the orphan signature in its signature cell after version 2.6 had withdrawn it in the text beside it | neutral |
-### H.000 Changes in version 3.2
+#### Version 3.2
 
 An external review proposed a research direction and audited this paper against it. The direction is accepted with its scope cost stated; four of the paper's own statements did not survive the review.
 
@@ -42,8 +53,18 @@ An external review proposed a research direction and audited this paper against 
 | Five questions added: the mechanistic one about sustained copying, whether an RNA or its host is appearing, which appearance events survive a change in the definition of a lineage, whether a pipeline can discover rather than only recover, and the controlled detection test that now comes first | neutral |
 | W24: the barrier is access to functions the host already has, rather than the chemistry of copying. It competes with W3 for priority and, unlike W3, a negative result settles it | neutral |
 
+#### Version 3.0 and 3.1
 
-### H.0 Changes in version 2.6
+No claim changed in either. Both concern the form of the record, and are listed because the form is what failed before.
+
+| Ver | Change | Cut |
+| --- | --- | --- |
+| 3.0 | The single manuscript was split by durability: claims as one record each, the decisions that reformulated the hypothesis as dated records that supersede by reference, the open questions with their dependencies, and the narrative by section with its clue tables rendered from the claim records at build time. The extraction was verified at zero differences across all 81 rows | neutral |
+| 3.0 | A validator now fails the build when the grade distribution computed from the records differs from what the prose states. It refused two questions marked closed while they carried unfinished work, and the schema gained an *answered* status in consequence | neutral |
+| 3.1 | The restructure was audited against itself and nine places were found where the repository described a structure it did not have: paths to files that no longer existed, eight notes parsed into the bibliography as if they were publications, an evidence layer described and never built, and expectations fixed in code so that an honest regrading would have failed the build. Each is closed, and each new check was seen to fail on a deliberately broken input before it was trusted | neutral |
+| 3.1 | The what-if register, the register of entities and the open questions joined the claims as individual records, so the counts the prose quotes about them — twenty-three conjectures, sixteen natural records, seven without a demonstrated host — are computed and not asserted. Extraction was verified against the originals: every row identical except two cells, both corrections. Conjecture W21 had listed Section 14.1 among its clues, and no clue carries that number. Record G1 still showed the orphan signature in its signature cell after version 2.6 had withdrawn it in the text beside it | neutral |
+
+#### Version 2.6
 
 The audit of Supplement I. Every row cut against the hypothesis except the last two.
 

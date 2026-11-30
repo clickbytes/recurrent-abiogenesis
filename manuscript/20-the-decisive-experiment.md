@@ -1,7 +1,9 @@
-## 20. The decisive experiment
+## 20. The designed experiment
 
 
 Everything above is argument about what has been observed. This section is the one place where the paper says what should be done, and it is specific enough to fail.
+
+**Renamed in version 3.4.** It was "the decisive experiment" for six versions, and Section 26.3 had already recorded that the name was a promise the section does not keep. It is also no longer the centre of the programme: a search whose expected yield is unknown cannot be decisive, and the fourth stage of the track in Section 27 replaces it with a search of known effective exposure. The protocol below stands; its billing does not.
 
 The case for S2 does not need another survey of unusual organisms. It needs one measurement that nobody has made, and the components of that measurement all exist in separate literatures that have not been put together.
 

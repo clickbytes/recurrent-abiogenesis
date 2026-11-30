@@ -17,8 +17,12 @@ Version 1.9 was preceded by an attempt to relax or replace the conditions of the
 | V8 | Heredity on carriers other than nucleic acid keeps appearing | Demonstrated for prions (Line 3). Untested elsewhere (W5). |
 | V9 | The origin of life is a continuous process and not an event | A framing. It makes no prediction that the others do not. |
 | V10 | Beginnings are frequent, and almost all stall below the threshold of unlimited evolution | The hypothesis of this paper: H0a with H0b, and Line 11. |
+| V11 | Origination happens deep in the crust and slow transport explains the geography | Q-014, proposed. Supplies a clock, and continental fracture water cannot be the venue. |
+| V12 | Replication competence is a state entered and left repeatedly, wherever a polymerase and a template pool coexist; the single tree records how rarely it is held, not how rarely it is reached | **The variant the paper would move to, and does not yet.** W25, Section 27, D-0016 and D-0017. It has a mechanism, absorbs S1 as that mechanism rather than apologising for it, and is falsifiable in both directions. It has no number, and a number is its entire advantage over V10. |
 
 ### F.2 Why the paper keeps V10
+
+**Why V10 is kept for now, and what would change it.** V12 is the better hypothesis if Q-021 or Q-022 yields a rate. Adopting it before then would mean adopting it on the same basis as V10 — an expectation rather than a measurement — and the one thing V12 claims over V10 is that it has a number. The paper therefore records V12 as its intended destination, keeps V10 as its position, and treats Stage 0 of Section 27 as the step that decides between them. If the archaeology holds, the central measurement of this project was published in 2001 as enzymology and the paper moves to V12 immediately.
 
 V1 fails on the record. V3, V4 and V5 concern the distant past and cannot support the word *now*. V9 cannot be tested. V6, V7 and V8 are demonstrated, and all three are V10 seen from the side of existing life: each describes a hereditary system that appeared recently and has a closed or narrowly bounded set of states. V2 is V10 seen from the side of chemistry, and it is the only variant that could supply the missing condition of Section 1.6.
 

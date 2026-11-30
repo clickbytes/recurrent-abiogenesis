@@ -20,23 +20,27 @@ The question split in two. The number of roots represented by RNA we can sample 
 
 **What is permanently closed:** counting. Register records, unannotated clusters and first detections estimate nothing about the number of origins, whatever the sampling effort. Any future argument of that shape fails for a structural reason rather than for want of data.
 
-## 2. Measurements, in the order version 3.2 puts them
+## 2. The track, in the order version 3.4 puts it
 
-**[work] Q-020 — the controlled detection test. This is now first.** Until it is done, an appearance in a time series and a change in what the method can see are indistinguishable (D-0015). The material is one deposit of 41 runs with positive and negative derivatives of a known obelisk host plus medium controls; nine total-RNA libraries are enough to begin. Metadata checked, no reads analysed. The honest first product is a map of where a known presence becomes a negative and where a negative control produces an apparent positive.
+The object search has failed from six independent directions; the transition has worked five times. Section 27 is the consequence, and it reorders everything below.
 
-**[work] Q-016 — the mechanistic question, in parallel.** Whether the product of a first copying becomes a productive template for a second, for one specified RNA in one specified setting, with continued transcription from DNA excluded. This tests W24 directly, and a negative result that names the stage at which the cycle stops settles it as well as a positive one. Two recent results point at the host apparatus rather than at the RNA, and neither shows a sustained cycle.
+**[work] Q-021 — Stage 0, archaeology. The first move, and the cheapest consequential item in the project.** Two papers from 1973 and 2001, absent from this repository entirely, reporting RNA that propagates on a cell's own polymerase rather than a phage replicase or T7. An afternoon of reading, no materials. Either the project inherits a mechanistic model and skips three stages, or it learns exactly what it must measure itself. No other cheap result can reset the rest.
 
-**[work] Q-001 — the appearance rate, now blocked on Q-020 and Q-017.** Still the quantity the hypothesis most needs, and the datasets are named. Two constraints are now recorded in the question itself: the event must be defined before anything is counted — first detection, colonisation, activation, a new variant, or a new propagation route are different events — and three sampling dates with a fixed similarity threshold do not identify the parameters of a two-state model. Presence-only data cannot separate arrival from origination in any case.
+**[work] Q-022 — Stage 1, the rate in a closed vessel.** Events per unit of polymerase per unit of template pool per hour. **This dissolves the identifiability problem rather than working around it**: influx is zero by construction, so it yields the quantity no time series can. It would be the first value this paper has ever had for *p* in Section 25.
 
-**[work] Q-017 — is the RNA appearing, or its host?** Paired dynamics where the data allow it; for host-unknown candidates, the uncertainty stated rather than omitted.
+**[work] Q-023 — Stage 2, the signature.** What the five level 4 products share. Anything they share is searchable in genomes, which is why it is worth more than a sixth specimen. Blocked on Q-021 for two of the five.
 
-**[work] Document the register's searches, record by record.** No natural record carries the dated double search Supplement E.2 requires, and for several a protein criterion cannot apply at all, which should be stated per record. Three records changed in version 2.6; the rest need the applicable searches run and dated.
+**[work] Q-024 — the one prediction influx cannot imitate.** Signature density in a transcriptome predicting where replicons occur. Register the prediction before looking.
 
-**[work] Q-019 — discovery against recovery.** Two tests on the same material, plus a per-stage loss record for every candidate. A general statement that methods carry biases is far less useful than naming the stage.
+**[work] Q-026 — the effective exposure of every search ever run.** Without E there is no bound at all, in any setting, including from the searches this paper proposes. This is what makes Stage 3 different from Section 20.
 
-**[work] The retrozyme measurement, from scratch.** Not reproducible as a count (D-0010); the matching rules are implemented so a fresh measurement applies the same ones. Needs the read accessions, an assembler and the public host genome.
+**[work] Q-020 — the controlled detection test**, still needed for anything observational, and Q-001 still blocked on it. Demoted below the track, because a calibrated detector for an object search is worth less than a rate.
 
-**[work] The obelisk error rate and the neutral-site comparison — reclassified, not dropped.** Both were called cheap and are not, for the reasons in Section 24.1. They stay on the list below the questions above.
+**[work] Q-025, Q-027.** Whether competence is gained and lost in one lineage — which decides whether the register was the wrong instrument for a deep reason. And a cheap sweep of the enzymology literature for reactions whose authors called the product an artefact.
+
+**[work] Document the register's searches**, now as maintenance of an annex rather than of the centre of the argument.
+
+**[work] The retrozyme measurement and the two tests reclassified in 3.2** as not cheap — below everything above.
 
 ## 3. Transcription and verification
 

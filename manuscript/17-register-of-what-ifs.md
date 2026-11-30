@@ -1,7 +1,7 @@
 ## 17. Register of what-ifs
 
 
-Twenty-four conjectures follow from the hypothesis. Each names the clues behind it, a test, and how it stands today. None is asserted. W1 to W15 concern the world, W16 to W23 concern the record, and W24, added in version 3.2, concerns the mechanism and is the one this paper would now test first.
+Twenty-five conjectures follow from the hypothesis. Each names the clues behind it, a test, and how it stands today. None is asserted. W1 to W15 concern the world, W16 to W23 concern the record, and W24 and W25 concern the mechanism. W25, added in version 3.4, is the reformulation behind Section 27 and the one the paper would now test first; W24 is the step it would test within it.
 
 <!-- conjectures -->
 

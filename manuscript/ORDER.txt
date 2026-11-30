@@ -28,4 +28,5 @@
 24-what-would-harden-this-hypothesis.md
 25-a-model-of-the-rate.md
 26-line-14-the-vocabulary-is-an-instrument.md
+27-the-track-measuring-acquisition-of-competence.md
 29-declarations.md

@@ -111,3 +111,9 @@ Three further cases are suspended rather than closed: Salinella, Paleodictyon an
 It establishes that the components of heredity recur independently at the scale of tens of nucleotides, and that the same reorganisation of the genetic code has been reached three times by different means. It establishes no candidate for recurrent abiogenesis. No natural record in it reaches evidentiary level 4. Its closed-case record runs seven to nothing against such candidates surviving scrutiny.
 
 That is a research programme with one designed experiment at its centre, and it is not a finding.
+
+**Version 3.4 demotes this supplement, and says why in its own terms.** The register is a catalogue of objects, and Line 13 holds that a catalogue is an instrument with an unmeasured response function. That argument was never applied here, which makes **this register Line 13's own unexamined case inside the project.** Two independent lines now say the same thing: the closed-case record stands at zero of seven, and the two strongest entries are losing the property the register was built to record — the obelisks have a structural relative within their superfamily, and a quarter of the Borg marker families have strong structural hits.
+
+Worse for its purpose, the entries are sorted by a noun the vocabulary audit has just retired. If replication is a relation rather than a property (Section 26.1), then "entities of undemonstrated descent" is a list of things grouped by something none of them has on its own.
+
+This supplement is therefore reclassified as **an annex of unresolved identification problems**: a useful record of what has not been placed and what searches remain undocumented, and not the centre of gravity of the argument. What replaces it as the centre is a rate, in Section 27.

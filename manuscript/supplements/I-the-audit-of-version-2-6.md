@@ -1,7 +1,7 @@
 ## Supplement I. The audit of version 2.6
 
 
-Six questions were put to an external literature audit: the identifiability of origin counts, the structural searches behind the register, acquisition in longitudinal series, the precision of the primary literature, the biosphere's two effects, and ten citations that could not stand as they were. The audit was returned on 30 November 2026 with its own method section, query strings for every absence, and checksums for the files it recomputed. It is kept in full at `sources/audit/`, so every verdict below can be traced to the entry that produced it. This supplement records what it changed. **It changed more of this paper than any previous pass, and almost all of it against the paper.**
+Six questions were put to an external literature audit: the identifiability of origin counts, the structural searches behind the register, acquisition in longitudinal series, the precision of the primary literature, the biosphere's two effects, and ten citations that could not stand as they were. The audit was returned on 30 November 2026 with its own method section, query strings for every absence, and checksums for the files it recomputed. It is kept in full at `sources/audit/`, alongside the review integrated in version 3.4, so every verdict below can be traced to the entry that produced it. This supplement records what it changed. **It changed more of this paper than any previous pass, and almost all of it against the paper.**
 
 Reading levels are the audit's own and are reproduced here: full text, abstract, search extract, secondary source. Where the audit reports an absence it records the queries used, which makes the absence checkable rather than asserted.
 

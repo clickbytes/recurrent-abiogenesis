@@ -9,8 +9,8 @@ Reading level is recorded for every entry: how far this work read the source, no
 | `full-text` | 12 |
 | `abstract` | 29 |
 | `search-extract` | 5 |
-| `secondary` | 10 |
-| `unstated` | 126 |
+| `secondary` | 11 |
+| `unstated` | 128 |
 
 ## Entries
 
@@ -18,6 +18,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`satelliterecords`** — GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1
 - **`prjna1129866`** — ENA study PRJNA1129866: 41 runs, 27 RNA-seq, 8 whole-genome and 6 amplicon, for positive and negative derivatives of Streptococcus sanguinis with medium controls `[search-extract]`
 - **`ictvcode`** — International Committee on Taxonomy of Viruses: the International Code of Virus Classification and Nomenclature `[search-extract]`
+- **`ictv9th`** — Virus Taxonomy: Ninth Report of the International Committee on Taxonomy of Viruses `[secondary]`
 - **`hsvd2009`** —  `[full-text]`
 - **`occupancyfalsepositives2013`** —  `[secondary]`
 - **`hdvwithinhost2016`** —  `[full-text]`
@@ -42,6 +43,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`becraft2021`** — Evolutionary stasis of a deep subsurface microbial lineage
 - **`belilla2019`** — Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area
 - **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase
+- **`biebricher1973`** — 
 - **`biebricher1986`** — Biebricher, C. K., Eigen, M. and Luce, R. (1986). Template-free RNA synthesis by Q-beta replicase. Nature 321, 89-91. `[abstract]`
 - **`biebricher1993`** — Template-directed and template-free RNA synthesis by Qbeta replicase `[abstract]`
 - **`biller2014`** — Bacterial vesicles in marine ecosystems
@@ -185,6 +187,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`vetsigian2006`** — Collective evolution and the genetic code
 - **`villanueva2021`** — Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids
 - **`weisman2020`** — Many, but not all, lineage-specific genes can be explained by homology detection failure
+- **`wettich2001`** — 
 - **`woese2002`** — On the evolution of cells
 - **`yamaguchi2012`** — Prokaryote or eukaryote? A unique microorganism from the deep sea
 - **`yarus2009`** — RNA-amino acid binding: a stereochemical era for the genetic code

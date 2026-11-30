@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 12 | work can start now |
-| `proposed` | 4 | raised, not yet argued in the manuscript |
+| `open` | 17 | work can start now |
+| `proposed` | 5 | raised, not yet argued in the manuscript |
 | `answered` | 2 | settled as posed, residual task remains |
-| `closed` | 2 | nothing left |
+| `closed` | 3 | nothing left |
 
-19 of 64 steps complete across 20 questions.
+23 of 85 steps complete across 27 questions.
 
 ## The dependency graph
 
@@ -21,12 +21,20 @@ Q-001  At what rate do replicon lineages appear and disappear in nature?
   └─ unblocks Q-010  Can a precursor and its product be captured in one series…
 Q-020  Which presences and absences in the public data can be trusted?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
+  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+Q-022  In a closed vessel, what is the rate at which a product becomes a…
+  └─ unblocks Q-023  Do the five level 4 products share a recognisable property?
+Q-023  Do the five level 4 products share a recognisable property?
+  └─ unblocks Q-024  Does the density of a competence signature predict where…
+Q-026  What is the effective exposure of every search ever run?
+  └─ unblocks Q-020  Which presences and absences in the public data can be…
 Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-015, Q-002, Q-003, Q-011, Q-012
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-025, Q-014, Q-027, Q-002, Q-003, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -68,6 +76,70 @@ Closes when: A map of the conditions under which a known presence becomes a nega
 > ⚠ The derivatives and the preparation variants are not independent instances of an obelisk arising, and the preparation variants differ in working day and fragmentation, so comparing them evaluates whole procedures rather than single factors. Six of the long-read sets are sequenced RT-PCR products rather than native long RNA. Read-level dilution locates a computational failure point; it does not reproduce extraction…
 
 Full entry: [`questions/Q-020.md`](questions/Q-020.md)
+
+### [ ] Q-021 · What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish?
+
+**open** · threads T-02, T-03 · unblocks Q-022
+
+Where it stands: **The first move of the track, and the cheapest consequential item in the project.** Neither paper appears anywhere in this repository — verified by searching every file for the authors and for the product names — so this is a real gap and not a formality. One of them reports RNA arising in a reaction with no template deliberately added, on a **bacterial** polymerase rather than a phage replicase or T7. If that…
+
+Closes when: Full texts of both, read for: how many molecular generations were demonstrated, what contamination controls were run, and what the history of the starting material was.
+
+- [ ] Both full texts obtained
+- [ ] Molecular generations, controls and starting material recorded for each
+- [ ] Verdict: does the project already have its mechanistic model, or must it make the measurement itself
+
+> ⚠ An afternoon of reading with no material cost, and the stake is that the project either inherits a model and skips three stages, or learns precisely what is missing. Either outcome moves it; no other cheap result can.
+
+Full entry: [`questions/Q-021.md`](questions/Q-021.md)
+
+### [ ] Q-022 · In a closed vessel, what is the rate at which a product becomes a template for a second round?
+
+**open** · threads T-02, T-11 · unblocks Q-023 · blocked by Q-021
+
+Where it stands: **This is the measurement that dissolves the influx problem rather than working around it.** The non-identifiability defeating every time series — that an appearance may be an arrival — is a property of open systems. In a closed vessel λ influx is zero by definition, so this yields exactly the quantity no series can give. It would also be the first value this paper has ever had for *p* in Section 25, whose table…
+
+Closes when: Events per unit of polymerase per unit of template pool per hour, with a cellular polymerase and a defined pool of non-replicating RNA.
+
+- [ ] Vessel, polymerase and template pool specified
+- [ ] Second-round templating distinguished from continued first-round synthesis
+- [ ] A rate with an interval, or a measured zero with a stated floor
+
+> ⚠ Zero events with modern enzymes is a real negative result and must be reported as one. The rate obtained is for the enzymes and conditions used and does not transfer to a natural setting without the exposure term of Q-026.
+
+Full entry: [`questions/Q-022.md`](questions/Q-022.md)
+
+### [ ] Q-023 · Do the five level 4 products share a recognisable property?
+
+**open** · threads T-11, T-12 · unblocks Q-024 · blocked by Q-022
+
+Where it stands: Raised by the audit of version 3.4, which observed that the five agree in shape: an ordinary molecule that was doing something else becomes a template in the presence of a polymerase already present for another reason. Anything they share is searchable in genomes, which is what makes this worth more than a sixth specimen.
+
+Closes when: A shared property across RQ135, the transfer-RNA-derived template, the two products of the 1973 and 2001 work, and the DNA-seeded replicons: length, structural class, end chemistry, or a motif.
+
+- [ ] The five products assembled with their sequences and context
+- [ ] Candidate shared properties tested against a matched background
+- [ ] Any signature stated in a form that can be searched
+
+> ⚠ Two of the five rest on papers not yet obtained (Q-021), so this cannot start before that. A shared property among five laboratory products may reflect the conditions of the laboratory rather than anything general — the null that must be excluded is the one Supplement E.3 already names, that sequence is set by the environment of origin.
+
+Full entry: [`questions/Q-023.md`](questions/Q-023.md)
+
+### [ ] Q-026 · What is the effective exposure of every search ever run?
+
+**open** · threads T-06 · unblocks Q-020
+
+Where it stands: **Without this the paper has no upper bound on the rate of origination in any setting at all** — not a weak bound, none. Section 9.1 gives the Poisson value 2.996/E for zero detections, and E has never been reported by anyone, this paper included. Raised in version 3.4, and it is the item that makes Stage 3 of the track different from Section 20: a search with an unknown expected yield cannot bound anything,…
+
+Closes when: E in litre-years, or an equivalent unit, for each published search for unplaceable replicating material, including every search this paper proposes.
+
+- [ ] Exposure computed for the published surveys of unassigned material
+- [ ] Exposure computed for the searches this paper proposes, before they are run
+- [ ] The resulting bound stated, or its absence stated as such
+
+> ⚠ Exposure is not volume: it needs the suitable fraction and the detection floor, and both are the subject of other questions (Q-020, Section 25.1). An exposure computed from volume alone would reproduce the error of the scale argument, which Section 8.1 already concedes.
+
+Full entry: [`questions/Q-026.md`](questions/Q-026.md)
 
 ### [ ] Q-004 · Does protein-state heredity occur outside cells?
 
@@ -227,6 +299,22 @@ Closes when: Two separate tests on the same material: recovery of a known target
 
 Full entry: [`questions/Q-019.md`](questions/Q-019.md)
 
+### [ ] Q-025 · Is competence gained and lost within one lineage?
+
+**open** · threads T-11, T-13
+
+Where it stands: **The question that decides whether the register is the wrong instrument for a deep reason or a shallow one.** If competence is a state a lineage enters and leaves, then independent origin is not a property of an entity, the register groups things by something none of them has on its own, and D-0016 follows for the whole project rather than for a word. Raised in version 3.4.
+
+Closes when: One lineage observed to acquire replication competence and later to lose it, or the reverse, with the lineage identity independent of the competence.
+
+- [ ] A candidate lineage with competence varying across conditions or time
+- [ ] Lineage identity established independently of competence
+- [ ] Gain and loss distinguished from the appearance and disappearance of the molecule
+
+> ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
+
+Full entry: [`questions/Q-025.md`](questions/Q-025.md)
+
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
 **proposed** · threads T-13 · unblocks Q-001
@@ -275,22 +363,37 @@ Closes when: A depth gradient in unplaceable sequence, and a biogeography that f
 
 Full entry: [`questions/Q-014.md`](questions/Q-014.md)
 
-### [ ] Q-015 · Does the number of distinct architectures saturate while sequence families keep growing?
+### [ ] Q-024 · Does the density of a competence signature predict where replicons are found?
 
-**proposed** · threads T-12
+**proposed** · threads T-06, T-11 · blocked by Q-023
 
-Where it stands: Proposed in conversation. **This is the only test in the register that evades the sequence horizon**, because it compares accumulation curves rather than similarities: frequent beginnings in a small set of attractors predict that architectures saturate while sequence families do not, and a single old origin predicts both keep growing together.
+Where it stands: **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all.
 
-Closes when: Accumulation curves for architecture against sequence family, over increasing metatranscriptome sampling.
+Closes when: A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome.
 
-- [ ] Architecture classes defined independently of sequence
-- [ ] Accumulation curves plotted for both
-- [ ] The positive pattern of a laboratory-born replicator applied to catalogued entities
-- [ ] The environment-signature prediction tested on obelisks from three habitats
+- [ ] A signature available from Q-023
+- [ ] Prediction registered before the outcome is examined
+- [ ] Scored against hosts with and without known replicons
 
-> ⚠ Convergence is demonstrated only at the scale of tens of nucleotides. An obelisk is about a thousand, thirty times above the demonstrated range, so the claim that whole architectures recur needs a threshold nobody has measured.
+> ⚠ The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
 
-Full entry: [`questions/Q-015.md`](questions/Q-015.md)
+Full entry: [`questions/Q-024.md`](questions/Q-024.md)
+
+### [ ] Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
+
+**proposed** · threads T-02, T-13
+
+Where it stands: Cheap, and it tests the second of the audit's three challenges: that the boundary between origins research and molecular biology is a faculty boundary rather than a natural one. If a cellular polymerase can make RNA that propagates, those events were happening on laboratory benches before prebiotic chemistry settled its vocabulary, and were filed in another drawer. The two papers of Q-021 were found this way, by an…
+
+Closes when: A search of enzymology papers for reactions in which an RNA became a template and the authors described it as an artefact, a contaminant, or an unexplained product.
+
+- [ ] Search terms designed around the words enzymologists would have used
+- [ ] Candidate reports collected with what their authors concluded
+- [ ] Count reported, including zero
+
+> ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
+
+Full entry: [`questions/Q-027.md`](questions/Q-027.md)
 
 ### [~] Q-002 · How much of the catalogue has never been tested by sequence?
 
@@ -354,3 +457,20 @@ Closes when: Thirty primary papers coded on three dimensions.
 > ⚠ Across the thirty, **none** claims origination from matter that was never alive, and seventeen claim a propagation unit formed from pre-existing material. That is the clearest available statement of where the boldest strength stands, and it comes from the literature rather than from us.
 
 Full entry: [`questions/Q-012.md`](questions/Q-012.md)
+
+### [x] Q-015 · Does the number of distinct architectures saturate while sequence families keep growing?
+
+**closed** · threads T-12
+
+Where it stands: **Closed against the proposal in version 3.4, by the audit that raised it.** The prediction was that frequent beginnings in a small set of attractors make the number of architectures saturate while sequence families keep growing, and that a single old origin makes both grow together. It does not discriminate: **structural conservation under sequence divergence produces the same curve.** One origin whose descendants…
+
+Closes when: Accumulation curves for architecture against sequence family, over increasing metatranscriptome sampling.
+
+- [x] Architecture classes defined independently of sequence — the premise, and it is where the prediction fails
+- [x] Accumulation curves plotted for both — withdrawn: the two hypotheses predict the same curve
+- [x] The positive pattern of a laboratory-born replicator applied to catalogued entities — moved to Q-023, where it is about a signature rather than a count
+- [x] The environment-signature prediction tested on obelisks from three habitats — moved to Q-024, which is prospective and cannot be mimicked by influx
+
+> ⚠ Convergence is demonstrated only at the scale of tens of nucleotides. An obelisk is about a thousand, thirty times above the demonstrated range, so the claim that whole architectures recur needs a threshold nobody has measured.
+
+Full entry: [`questions/Q-015.md`](questions/Q-015.md)

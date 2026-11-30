@@ -15,7 +15,9 @@ A second lineage built on DNA would show up in shotgun sequencing as abundant se
 
 ### 9.1 What the silence constrains
 
-For each class of possible life, an upper bound on its rate of origin follows from the effort that could have detected it. With zero detections and an effective exposure E in litre-years, the 95% bound on the rate is approximately 3/E.
+For each class of possible life, an upper bound on its rate of origin follows from the effort that could have detected it. With zero detections and an effective exposure E in litre-years, the 95 percent bound on the rate is 2.996/E, the Poisson value this paper has been rounding to 3/E.
+
+**The rounding was never the problem, and version 3.4 says what is.** No search in this literature, including every one this paper proposes, has ever reported its effective exposure. Without E the expression yields nothing, so the paper has **no upper bound on the rate of origination in any setting whatever** — not a weak one, none. That is a stronger admission than the one this section has been making, and it is why Q-026 asks for E of every search ever run before any further search is designed.
 
 For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. For the lower rows of Figure 4, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.
 
