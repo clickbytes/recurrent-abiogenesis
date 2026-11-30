@@ -13,18 +13,18 @@ sources:
   - "Barrick et al. 2023"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-In the long-term evolution experiment with Escherichia coli, fitness has continued to rise for more than 75,000 generations, and the data fit a power law rather than an asymptote.
+W długoterminowym eksperymencie ewolucyjnym z Escherichia coli dostosowanie rośnie nadal od ponad 75 000 pokoleń, a dane pasują do prawa potęgowego, a nie do asymptoty.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Rung 4 has no visible ceiling: once a lineage can evolve without limit, it keeps going indefinitely.
+Szczebel 4 nie ma widocznego sufitu: gdy linia może już ewoluować bez ograniczenia, robi to bez końca.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-An experiment in one constant environment; the power law is an extrapolation.
+Eksperyment w jednym stałym środowisku; prawo potęgowe jest ekstrapolacją.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

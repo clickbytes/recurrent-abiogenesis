@@ -12,18 +12,18 @@ sources:
   - "Salehi-Ashtiani and Szostak 2001"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-In vitro selection from an unbiased sample of random sequences, under near-physiological conditions, recovered the hammerhead motif as the most common self-cleaving RNA structure. The authors titled the result as evidence of multiple origins for that ribozyme.
+Selekcja in vitro z nieobciążonej próby sekwencji losowych, w warunkach bliskich fizjologicznym, odzyskała motyw hammerhead jako najczęstszą samotnącą się strukturę RNA. Autorzy zatytułowali ten wynik jako dowód wielokrotnych początków tego rybozymu.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-A functional replicator component can be found from nothing, repeatedly, with no ancestry involved. Independent beginnings would converge on the same parts.
+Funkcjonalny składnik replikatora da się znaleźć z niczego, wielokrotnie, bez udziału jakiegokolwiek rodowodu. Niezależne początki zbiegałyby się na tych samych częściach.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-The hammerhead is the simplest self-cleaving motif, so it is selected repeatedly within one tree of life.
+Hammerhead jest najprostszym samotnącym się motywem, więc jest wielokrotnie wybierany przez selekcję w obrębie jednego drzewa życia.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

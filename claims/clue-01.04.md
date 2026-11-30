@@ -12,18 +12,18 @@ sources:
   - "Meng et al. 2025"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Discharges between sprayed water droplets form carbon-nitrogen compounds, uracil among them.
+Wyładowania między rozpylonymi kroplami wody tworzą związki węgla z azotem, wśród nich uracyl.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Every waterfall and breaking wave is a small reactor.
+Każdy wodospad i każda załamująca się fala jest małym reaktorem.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Shown for an early-atmosphere gas mixture.
+Pokazano to dla mieszaniny gazów wczesnej atmosfery.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

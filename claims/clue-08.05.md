@@ -13,18 +13,18 @@ sources:
   - "Metzger et al. 2016"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-A dog tumour has lived as a free-spreading parasite for 4,000 to 8,500 years. Contagious cancers have arisen independently at least ten times in shellfish, by the count of the group that studies them, and cross between species.
+Psi nowotwór żyje jako swobodnie szerzący się pasożyt od 4000 do 8500 lat. Zaraźliwe nowotwory powstały niezależnie co najmniej dziesięć razy u mięczaków, według rachunku grupy, która je bada, i przechodzą między gatunkami.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-New self-propagating lineages keep being born from animal cells.
+Nowe samopropagujące się linie wciąż rodzą się z komórek zwierzęcych.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Derived from their hosts; not new life by any definition.
+Wywodzą się od swoich gospodarzy; nie są nowym życiem według żadnej definicji.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

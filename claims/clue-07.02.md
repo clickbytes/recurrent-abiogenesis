@@ -12,18 +12,18 @@ sources:
   - "Moody et al. 2024"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-LUCA was as complex as a modern prokaryote.
+LUCA był tak złożony jak współczesny prokariont.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Life had been evolving, and perhaps arising, for a long time before it.
+Życie ewoluowało, a być może powstawało, przez długi czas przed nim.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Fast early evolution from a single origin.
+Szybka wczesna ewolucja z jednego początku.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

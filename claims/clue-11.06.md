@@ -12,18 +12,18 @@ sources:
   - "Starnawski et al. 2017"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Buried sea-floor microbes divide once in tens to hundreds of years and show minimal genetic diversification over millennia.
+Mikroorganizmy pogrzebane w dnie morskim dzielą się raz na dziesiątki do setek lat i wykazują minimalne różnicowanie genetyczne w ciągu tysiącleci.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Even fully evolvable life can be held still, so stasis is no proof of great age or of primitiveness.
+Nawet życie w pełni zdolne do ewolucji można utrzymać w bezruchu, więc staza nie jest dowodem wielkiego wieku ani prymitywności.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Low energy slows everything; these are ordinary lineages.
+Niska energia spowalnia wszystko; to są zwykłe linie.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

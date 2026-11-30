@@ -8,23 +8,23 @@ strength: S2
 status: recorded
 introduced: v1.7-or-earlier
 cites: []
-uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
+uncited_because: "źródłem jest własne rozumowanie tej pracy albo własność metody, a nie publikacja"
 sources:
-  - "Method property"
+  - "Własność metody"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Genome pipelines reject assemblies that lack expected marker genes and set aside sequences with no database match.
+Potoki analizy genomów odrzucają złożenia, w których brakuje oczekiwanych genów markerowych, i odkładają na bok sekwencje bez dopasowania w bazach danych.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-The filter removes exactly what a new origin would look like.
+Filtr usuwa dokładnie to, jak wyglądałby nowy początek.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Most rejected material is artefact, and treating it otherwise would flood every study with noise.
+Większość odrzuconego materiału to artefakty, a traktowanie go inaczej zalałoby każde badanie szumem.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **2**: ujęcie standardowe tego nie przewiduje albo przewiduje to tylko z dodatkowym założeniem.

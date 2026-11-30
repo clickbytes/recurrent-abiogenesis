@@ -12,18 +12,18 @@ sources:
   - "Lin et al. 2011"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Many strains of a yeast prion were resolved into three basic conformational types. The study inferred those relationships from cross-propagation between alleles; it did not determine three atomic structures, and earlier versions of this paper described it as if it had.
+Wiele szczepów prionu drożdżowego sprowadzono do trzech podstawowych typów konformacyjnych. Badanie wywnioskowało te zależności z krzyżowej propagacji między allelami; nie wyznaczyło trzech struktur atomowych, a wcześniejsze wersje tej pracy opisywały je tak, jakby to zrobiło.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-The alphabet of protein-based heredity is small, which is what a closed set of states looks like in practice.
+Alfabet dziedziczenia opartego na białkach jest mały, a tak właśnie wygląda w praktyce zamknięty zbiór stanów.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Further types may yet be found, the grouping is inferred from propagation behaviour, and absence of more is not closure.
+Dalsze typy mogą jeszcze zostać znalezione, grupowanie jest wywnioskowane z zachowania przy propagacji, a brak kolejnych nie jest zamknięciem.
 
-## Grade
+## Ocena
 
-Certainty **C**: disputed, or an inference of ours. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

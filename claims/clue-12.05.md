@@ -13,18 +13,18 @@ sources:
   - "Koonin and Novozhilov 2009"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Some amino acids bind RNA sequences enriched in their own codons.
+Niektóre aminokwasy wiążą sekwencje RNA wzbogacone w ich własne kodony.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Part of the genetic code may be dictated by chemistry, and would be found again by any origin.
+Część kodu genetycznego może być podyktowana przez chemię i zostałaby znaleziona ponownie przez każdy początek.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-The evidence is judged inconclusive by others.
+Inni oceniają te dowody jako nierozstrzygające.
 
-## Grade
+## Ocena
 
-Certainty **C**: disputed, or an inference of ours. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

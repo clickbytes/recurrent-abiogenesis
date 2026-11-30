@@ -8,23 +8,23 @@ strength: S2
 status: recorded
 introduced: v1.7-or-earlier
 cites: []
-uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
+uncited_because: "źródłem jest własne rozumowanie tej pracy albo własność metody, a nie publikacja"
 sources:
-  - "Method property"
+  - "Własność metody"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Sequencing enzymes are specific to natural DNA and RNA of one handedness. Every survey of the biosphere is a survey of those two polymers.
+Enzymy używane do sekwencjonowania są swoiste dla naturalnego DNA i RNA o jednej skrętności. Każdy przegląd biosfery jest przeglądem tych dwóch polimerów.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-For most conceivable kinds of new life the search effort so far is close to zero, so absence of detection carries almost no information.
+Dla większości wyobrażalnych rodzajów nowego życia dotychczasowy wysiłek poszukiwawczy jest bliski zeru, więc brak wykrycia nie niesie prawie żadnej informacji.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Nothing suggests such kinds exist, and a method cannot be faulted for not finding what may not be there.
+Nic nie wskazuje, że takie rodzaje istnieją, a metodzie nie można zarzucać, że nie znajduje czegoś, czego może nie być.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **2**: ujęcie standardowe tego nie przewiduje albo przewiduje to tylko z dodatkowym założeniem.

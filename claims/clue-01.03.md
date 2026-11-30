@@ -12,18 +12,18 @@ sources:
   - "Hess et al. 2021"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Lightning produced the reactive phosphorus mineral schreibersite in a modern fulgurite.
+Piorun wytworzył reaktywny minerał fosforu, schreibersyt, we współczesnym fulgurycie.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Phosphorus, the scarcest ingredient, is still delivered.
+Fosfor, najrzadszy składnik, jest nadal dostarczany.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Quantities matter only locally.
+Ilości mają znaczenie tylko lokalnie.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

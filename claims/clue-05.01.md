@@ -9,22 +9,22 @@ status: recorded
 introduced: v1.7-or-earlier
 cites: [johnson2003]
 sources:
-  - "This paper"
+  - "Ta praca"
   - "Johnson and Pruis 2003"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-The planet exceeds all experiments by about 10^16 in litre-years per year.
+Planeta przewyższa wszystkie doświadczenia o około 10^16 w litrolatach na rok.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Laboratory failure says almost nothing about nature.
+Niepowodzenie w laboratorium nie mówi prawie nic o przyrodzie.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Volume is not suitability.
+Objętość to nie przydatność.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

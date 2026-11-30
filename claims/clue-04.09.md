@@ -13,18 +13,18 @@ sources:
   - "Abrahao et al. 2018"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Pandoraviruses carry many genes with no relatives, differing even between close strains. Tupanvirus encodes nearly a full translation apparatus except the ribosome.
+Pandorawirusy niosą wiele genów bez krewnych, różniących się nawet między bliskimi szczepami. Tupanwirus koduje niemal pełny aparat translacji z wyjątkiem rybosomu.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Genomes with a borrowed translation system and an unrelated remainder.
+Genomy z pożyczonym układem translacji i niespokrewnioną resztą.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-New genes born from the virus's own non-coding DNA; piecemeal gene capture from hosts.
+Nowe geny zrodzone z własnego niekodującego DNA wirusa; przechwytywanie genów od gospodarzy po kawałku.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

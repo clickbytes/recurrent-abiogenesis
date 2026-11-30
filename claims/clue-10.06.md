@@ -12,18 +12,18 @@ sources:
   - "Becraft et al. 2021"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-A deep-subsurface bacterium has genomes more than 99.2% identical on three continents. The authors rejected recent dispersal and concluded that it barely evolved since the populations were separated.
+Bakteria z głębokiego podpowierzchniowego środowiska ma na trzech kontynentach genomy identyczne w ponad 99,2%. Autorzy odrzucili niedawne rozprzestrzenienie i doszli do wniosku, że niemal nie ewoluowała, odkąd populacje zostały rozdzielone.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-The same data fit a young lineage that spread recently. Dispersal was rejected partly because the organism was not found in surface samples, which is an argument from non-detection.
+Te same dane pasują do młodej linii, która rozprzestrzeniła się niedawno. Rozprzestrzenienie odrzucono po części dlatego, że organizmu nie znaleziono w próbkach powierzchniowych, co jest argumentem z niewykrycia.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Geological isolation of the sites, plus very slow growth, which is independently plausible at those energy fluxes.
+Geologiczna izolacja stanowisk oraz bardzo powolny wzrost, który jest niezależnie wiarygodny przy tamtejszych strumieniach energii.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

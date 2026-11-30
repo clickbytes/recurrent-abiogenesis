@@ -12,18 +12,18 @@ sources:
   - "Krupovic, Dolja and Koonin 2019"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-The replication genes that define viral realms have no counterparts in cells.
+Geny replikacji, które definiują domeny wirusów, nie mają odpowiedników w komórkach.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Viruses are the visible second genealogies: independent in their core, dependent only for translation.
+Wirusy są widocznymi drugimi genealogiami: niezależne w swoim rdzeniu, zależne tylko w zakresie translacji.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-The genes descend from replicators older than LUCA, not from recent origins.
+Geny te pochodzą od replikatorów starszych niż LUCA, a nie z niedawnych początków.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

@@ -12,18 +12,18 @@ sources:
   - "Forgia et al. 2023"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-More than 20,000 candidate viroid-like circular RNAs were found in environmental data. Ambiviruses of fungi combine a viroid-like self-cleaving RNA with a viral polymerase gene; the type case is *Cryphonectria parasitica* ambivirus 1.
+W danych środowiskowych znaleziono ponad 20 000 kandydatów na wiroidopodobne koliste RNA. Ambiwirusy grzybów łączą wiroidopodobne, samotnące się RNA z wirusowym genem polimerazy; przypadkiem typowym jest *Cryphonectria parasitica* ambivirus 1.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-The space between a bare replicating RNA and a virus is populated today.
+Przestrzeń między nagim replikującym się RNA a wirusem jest dziś zasiedlona.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-An old co-evolution of viruses and subviral elements.
+Dawna koewolucja wirusów i elementów subwirusowych.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

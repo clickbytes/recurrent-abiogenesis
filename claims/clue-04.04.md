@@ -14,18 +14,18 @@ sources:
   - "Borges et al. 2022"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-The genetic code is not one code. Over 30 lineages use variants; one protist, *Blastocrithidia*, has given a meaning to all three stop codons, with UAA carrying the double role of sense codon and terminator rather than UGA; some phages use a code predicted to be incompatible with their host's machinery, and such recoding evolved repeatedly among close relatives.
+Kod genetyczny nie jest jednym kodem. Ponad 30 linii używa wariantów; jeden protist, *Blastocrithidia*, nadał znaczenie wszystkim trzem kodonom stop, przy czym podwójną rolę kodonu sensownego i terminatora pełni UAA, a nie UGA; niektóre fagi używają kodu, który według przewidywań jest niezgodny z maszynerią ich gospodarza, a takie przekodowanie ewoluowało wielokrotnie wśród bliskich krewnych.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-The universal code is a convention that can be left, and leaving it isolates.
+Kod uniwersalny jest konwencją, którą można porzucić, a porzucenie jej izoluje.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-All variants demonstrably derive from the standard code by reassignment.
+Wszystkie warianty w sposób dający się wykazać wywodzą się z kodu standardowego przez zmianę przypisania.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

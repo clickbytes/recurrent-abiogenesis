@@ -13,18 +13,18 @@ sources:
   - "Biebricher and Luce 1996"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-An RNA polymerase given only nucleotides, with no template, produces replicating RNA whose sequence differs from run to run. No such RNA was found in cells expressing the same polymerase.
+Polimeraza RNA, której podano same nukleotydy, bez matrycy, wytwarza replikujące się RNA o sekwencji różnej w każdym przebiegu. W komórkach wytwarzających tę samą polimerazę takiego RNA nie znaleziono.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-New hereditary sequences are born from monomers wherever such enzymes exist, which today is everywhere.
+Nowe sekwencje dziedziczne rodzą się z monomerów wszędzie tam, gdzie takie enzymy istnieją, czyli dziś wszędzie.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-The enzyme is a product of evolution, and the cellular environment suppresses the product.
+Enzym jest wytworem ewolucji, a środowisko komórkowe tłumi produkt.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

@@ -12,20 +12,20 @@ sources:
   - "Haas et al. 2024"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-~~Phosphate reaches 37 mM in a present-day soda lake.~~
+~~Fosforan osiąga 37 mM we współczesnym jeziorze sodowym.~~
 
-**Corrected in version 4.7: the lake is named and the figure dated.** Dissolved phosphate reaches about 37 mM in **Last Chance Lake, British Columbia**, which is a maximum and not a standing value. At two sites in that lake in September 2022 the measured phosphate was about 20 mmol/l before heavy rain and 3 to 5 mmol/l after it, within a single day at one of them. The clue quoted the peak with no site, no date and no range, which is why a search of this repository for the lake's name returned nothing while the clue about it sat in the register.
+**Poprawione w wersji 4.7: jezioro jest nazwane, a liczba opatrzona datą.** Rozpuszczony fosforan osiąga około 37 mM w **Last Chance Lake w Kolumbii Brytyjskiej**, co jest wartością maksymalną, a nie stałą. W dwóch miejscach tego jeziora we wrześniu 2022 zmierzone stężenie fosforanu wynosiło około 20 mmol/l przed ulewnym deszczem i od 3 do 5 mmol/l po nim, w jednym z nich w ciągu jednego dnia. Przesłanka podawała szczyt bez miejsca, bez daty i bez zakresu, i dlatego wyszukiwanie nazwy jeziora w tym repozytorium nie zwracało niczego, podczas gdy przesłanka o nim stała w rejestrze.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Concentrations needed in the laboratory occur in nature — **and version 4.7 adds that they do not stay.** The same water fell by a factor of four to six in a day. A chemistry designed around the maximum is designed around an annual peak; what the site offers is a **swing**, which is the point of interest rather than the peak (Q-031).
+Stężenia potrzebne w laboratorium występują w przyrodzie, **a wersja 4.7 dodaje, że się nie utrzymują.** Ta sama woda spadła cztero- do sześciokrotnie w ciągu dnia. Chemia zaprojektowana wokół maksimum jest zaprojektowana wokół rocznego szczytu; to, co miejsce oferuje, to **wahanie**, i to ono, a nie szczyt, jest przedmiotem zainteresowania (Q-031).
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-The same brines hinder other steps, and there is now a measured instance: vesicle formation from added compounds was inefficient in concentrated water from this lake. Vesicles formed first in a dilute model solution retained contents on later contact with it, so the **order** of the changes mattered rather than the concentration alone.
+Te same solanki utrudniają inne kroki i jest już zmierzony przypadek: tworzenie pęcherzyków z dodanych związków było mało wydajne w stężonej wodzie z tego jeziora. Pęcherzyki utworzone najpierw w rozcieńczonym roztworze modelowym zachowywały zawartość przy późniejszym kontakcie z nią, więc znaczenie miała **kolejność** zmian, a nie samo stężenie.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

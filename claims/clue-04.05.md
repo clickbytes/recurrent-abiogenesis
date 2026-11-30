@@ -13,18 +13,18 @@ sources:
   - "Kiguchi et al. 2025"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Borgs and Inocles are giant extrachromosomal elements of distinct origin, found in archaea and in the mouths of most people.
+Borgi i Inokle to olbrzymie elementy pozachromosomowe o odrębnym pochodzeniu, znajdowane w archeonach i w jamie ustnej większości ludzi.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Large hereditary entities outside the tree remain to be found in familiar places.
+Duże obiekty dziedziczne spoza drzewa wciąż czekają na odkrycie w znanych miejscach.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Mobile elements assembled from host genes.
+Elementy ruchome złożone z genów gospodarza.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

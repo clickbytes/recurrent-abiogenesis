@@ -12,18 +12,18 @@ sources:
   - "Jerome et al. 2022"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-RNA chains of 100 to 200 nucleotides form on basaltic glass.
+Łańcuchy RNA o długości od 100 do 200 nukleotydów tworzą się na szkliwie bazaltowym.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Polymers can form on common rock.
+Polimery mogą powstawać na pospolitej skale.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Activated nucleotides were supplied; the result is disputed.
+Dostarczono aktywowane nukleotydy; wynik jest sporny.
 
-## Grade
+## Ocena
 
-Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.
+Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

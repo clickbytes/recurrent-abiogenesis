@@ -12,18 +12,18 @@ sources:
   - "Moody et al. 2024"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Known life appeared soon after the Earth became habitable; the ancestor of all cells dates to about 4.2 billion years.
+Znane życie pojawiło się wkrótce po tym, jak Ziemia stała się zdatna do zamieszkania; przodek wszystkich komórek jest datowany na około 4,2 miliarda lat.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-If it happened fast once, it is not rare.
+Jeśli raz stało się to szybko, to nie jest rzadkie.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Speed on an empty planet says little about an occupied one.
+Szybkość na pustej planecie mówi niewiele o planecie zajętej.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

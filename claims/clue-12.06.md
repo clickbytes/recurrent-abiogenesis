@@ -13,18 +13,18 @@ sources:
   - "Grote et al. 2012"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Unrelated marine lineages, Prochlorococcus and the SAR11 clade, independently converged on genomes below 1.5 megabases under the same nutrient-poor conditions.
+Niespokrewnione linie morskie, Prochlorococcus i klad SAR11, niezależnie zbiegły się na genomach poniżej 1,5 megazasady w tych samych warunkach ubogich w składniki odżywcze.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Even whole-genome architecture converges when the selective problem is the same.
+Nawet architektura całego genomu ulega konwergencji, gdy problem selekcyjny jest ten sam.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Genome streamlining under selection, within one tree.
+Redukcja genomu pod działaniem selekcji, w obrębie jednego drzewa.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

@@ -12,18 +12,18 @@ sources:
   - "Katla et al. 2025"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Polymer vesicles made without any biochemistry grow, reproduce and pass on loose variation.
+Pęcherzyki polimerowe wytworzone bez żadnej biochemii rosną, rozmnażają się i przekazują luźną zmienność.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Compartments can inherit without genes.
+Kompartmenty mogą dziedziczyć bez genów.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Synthetic monomers; no information copying.
+Monomery syntetyczne; brak kopiowania informacji.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

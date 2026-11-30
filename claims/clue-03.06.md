@@ -13,18 +13,18 @@ sources:
   - "Lee and Koonin 2022"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Simulations show a route by which viroid-like replicons form de novo from minimal circular RNAs, and a late origin from mobile elements is judged more parsimonious than descent from an RNA world.
+Symulacje pokazują drogę, którą wiroidopodobne replikony tworzą się de novo z minimalnych kolistych RNA, a późny początek z elementów ruchomych uznaje się za bardziej oszczędny niż pochodzenie ze świata RNA.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Some replicators may be young.
+Niektóre replikatory mogą być młode.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-No clade has been dated, so a recent origin is equally undemonstrated.
+Żaden klad nie został datowany, więc niedawny początek jest równie niewykazany.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

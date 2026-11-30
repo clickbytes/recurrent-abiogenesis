@@ -10,21 +10,21 @@ introduced: v1.7-or-earlier
 cites: [moody2024]
 sources:
   - "Moody et al. 2024"
-  - "our inference"
+  - "nasz wniosek"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-LUCA had an immune system.
+LUCA miał układ odpornościowy.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Parasitic replicators already existed; they are as old as cells or older, and need not share their origin.
+Pasożytnicze replikatory już istniały; są tak stare jak komórki albo starsze i nie muszą mieć tego samego początku co one.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Viruses evolved from early cellular genes.
+Wirusy wyewoluowały z wczesnych genów komórkowych.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

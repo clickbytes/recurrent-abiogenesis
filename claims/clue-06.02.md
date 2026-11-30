@@ -13,18 +13,18 @@ sources:
   - "Kiguchi et al. 2025"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Obelisks are present in about 7% of human stool and half of oral samples analysed, and were unknown until 2024. Inocles occur in 74% of people and were unseen before long-read sequencing.
+Obeliski są obecne w około 7% analizowanych próbek ludzkiego kału i w połowie próbek z jamy ustnej, a do 2024 były nieznane. Inokle występują u 74% ludzi i nie były widziane przed sekwencjonowaniem długich odczytów.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Common hereditary entities stay hidden for decades in the most studied habitat on Earth.
+Pospolite obiekty dziedziczne pozostają ukryte przez dziesięciolecia w najlepiej zbadanym siedlisku na Ziemi.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Technical limits, now overcome.
+Ograniczenia techniczne, już pokonane.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

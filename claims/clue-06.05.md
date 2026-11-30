@@ -12,18 +12,18 @@ sources:
   - "Nyerges et al. 2023"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-A bacterium engineered with a swapped genetic code resists all tested viruses and exchanges no genes.
+Bakteria zmodyfikowana tak, by miała zamieniony kod genetyczny, jest oporna na wszystkie testowane wirusy i nie wymienia żadnych genów.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-A natural system with another code would be isolated from the biosphere, neither eaten nor infected, and invisible through gene exchange.
+Naturalny układ z innym kodem byłby odizolowany od biosfery, ani zjadany, ani zakażany, i niewidoczny przez wymianę genów.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-An engineered case with no natural counterpart.
+Przypadek skonstruowany, bez naturalnego odpowiednika.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **2**: ujęcie standardowe tego nie przewiduje albo przewiduje to tylko z dodatkowym założeniem.

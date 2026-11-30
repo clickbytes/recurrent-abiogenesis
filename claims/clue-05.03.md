@@ -12,18 +12,18 @@ sources:
   - "Belilla et al. 2019"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Hyperacid brines at Dallol contain liquid water and no detectable life.
+Hiperkwaśne solanki w Dallol zawierają ciekłą wodę i nie zawierają wykrywalnego życia.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-A second kind of empty niche, at the surface and accessible.
+Drugi rodzaj pustej niszy, na powierzchni i dostępny.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-An earlier team reported life there. A later survey of ten water bodies again found the most extreme ones lifeless (Moors et al. 2023).
+Wcześniejszy zespół donosił o życiu w tym miejscu. Późniejszy przegląd dziesięciu zbiorników wodnych ponownie wykazał, że najbardziej skrajne są pozbawione życia (Moors et al. 2023).
 
-## Grade
+## Ocena
 
-Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.
+Pewność **C**: sporne albo nasz własny wniosek. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

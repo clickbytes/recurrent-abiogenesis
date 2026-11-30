@@ -12,18 +12,18 @@ sources:
   - "ICTV 2026"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Official virus taxonomy recognises ten realms, the highest rank, with no established ancestry between them. Three were created in 2026 by dividing one realm whose kingdoms proved unrelated.
+Oficjalna taksonomia wirusów uznaje dziesięć domen, czyli najwyższą rangę, bez ustalonego rodowodu między nimi. Trzy utworzono w 2026 przez podział jednej domeny, której królestwa okazały się niespokrewnione.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-At least ten separate beginnings of hereditary lineages, and the count is rising as the data improve.
+Co najmniej dziesięć osobnych początków linii dziedzicznych, a liczba ta rośnie w miarę poprawy danych.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Viruses arose many times from genes of cells and of older replicators. The standard view already accepts polyphyly here.
+Wirusy powstawały wiele razy z genów komórek i starszych replikatorów. Ujęcie standardowe już przyjmuje tu polifiletyzm.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

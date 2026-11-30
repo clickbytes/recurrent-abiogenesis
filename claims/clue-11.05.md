@@ -13,18 +13,18 @@ sources:
   - "Neuman et al. 2025"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-The largest RNA genomes known, those of nidoviruses at up to 41.1 kilobases, crossed the 20 kilobase barrier after an ancestral lineage acquired a proofreading exoribonuclease. The smallest nidovirus family, at 12 to 16 kilobases, lacks that enzyme.
+Największe znane genomy RNA, należące do nidowirusów i sięgające 41,1 kilozasady, przekroczyły barierę 20 kilozasad po tym, jak linia przodków nabyła egzorybonukleazę o funkcji korekty błędów. Najmniejsza rodzina nidowirusów, o genomach od 12 do 16 kilozasad, nie ma tego enzymu.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-The feedback between fidelity and genome size is not only theory. It has been reconstructed once, and it required a specific invention.
+Sprzężenie zwrotne między wiernością a wielkością genomu nie jest tylko teorią. Zostało zrekonstruowane raz i wymagało konkretnego wynalazku.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-A well-supported virological reconstruction that says nothing about origins of life.
+Dobrze poparta rekonstrukcja wirusologiczna, która nie mówi nic o początkach życia.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

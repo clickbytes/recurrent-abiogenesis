@@ -13,18 +13,18 @@ sources:
   - "Kipping 2025"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-A Bayesian analysis of when life appeared, corrected for the fact that observers need an early start, gives odds of at least 3 to 1 that the origin of life is a fast process on a planet like the early Earth.
+Bayesowska analiza tego, kiedy pojawiło się życie, skorygowana o fakt, że obserwatorzy potrzebują wczesnego startu, daje szanse co najmniej 3 do 1, że początek życia jest procesem szybkim na planecie takiej jak wczesna Ziemia.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-A fast process on a sterile planet would be expected to succeed more than once.
+Po szybkim procesie na jałowej planecie należałoby oczekiwać, że powiedzie się więcej niż raz.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-The rate applies to a sterile planet in one epoch and rests on a single data point. It says nothing about the present.
+Tempo dotyczy jałowej planety w jednej epoce i opiera się na jednym punkcie danych. Nie mówi nic o teraźniejszości.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

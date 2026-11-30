@@ -12,18 +12,18 @@ sources:
   - "Sherwood Lollar et al. 2021"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Acetate and formate of abiotic isotopic signature make up more than half of the dissolved organic carbon in fracture water 2.4 km deep.
+Octan i mrówczan o abiotycznej sygnaturze izotopowej stanowią ponad połowę rozpuszczonego węgla organicznego w wodzie szczelinowej na głębokości 2,4 km.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Organic feedstock accumulates out of reach of the surface biosphere.
+Surowiec organiczny gromadzi się poza zasięgiem biosfery powierzchniowej.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Deep microbes may consume it; turnover is under a million years.
+Mogą go zużywać mikroorganizmy głębinowe; czas obiegu wynosi mniej niż milion lat.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

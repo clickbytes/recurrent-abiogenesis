@@ -13,18 +13,18 @@ sources:
   - "Schaeffer et al. 2022"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Self-replicating molecules emerge in mixtures of interconverting compounds; two different replicators can arise by chance from the same building blocks.
+Samoreplikujące się cząsteczki wyłaniają się w mieszaninach związków przechodzących jedne w drugie; z tych samych elementów budulcowych mogą przypadkiem powstać dwa różne replikatory.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Replication is a common outcome of chemistry, and more than one solution exists.
+Replikacja jest częstym wynikiem chemii i istnieje więcej niż jedno rozwiązanie.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-The building blocks were designed.
+Elementy budulcowe zostały zaprojektowane.
 
-## Grade
+## Ocena
 
-Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+Pewność **A**: niekwestionowane w literaturze. Moc rozróżniająca **0**: oba ujęcia przewidują to jednakowo.

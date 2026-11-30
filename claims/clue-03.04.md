@@ -12,18 +12,18 @@ sources:
   - "Virus Evolution 2022"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Narnaviruses and mitoviruses consist of one RNA under 4,000 nucleotides and, in most cases, one protein: a polymerase. In the survey behind this clue 36 of 40 mitovirus representatives carry a single reading frame and the remaining four carry additional predicted genes, so this is a tendency and not a rule. They have no capsid and never leave the cell as a particle.
+Narnawirusy i mitowirusy składają się z jednego RNA krótszego niż 4000 nukleotydów i, w większości przypadków, z jednego białka: polimerazy. W przeglądzie, na którym opiera się ta przesłanka, 36 z 40 przedstawicieli mitowirusów niesie jedną ramkę odczytu, a pozostałe cztery niosą dodatkowe przewidywane geny, więc jest to tendencja, a nie reguła. Nie mają kapsydu i nigdy nie opuszczają komórki jako cząstka.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-The minimal hereditary system: a molecule that encodes its own copier and nothing else.
+Minimalny układ dziedziczny: cząsteczka, która koduje własny enzym kopiujący i nic poza tym.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Reduced relatives of RNA bacteriophages.
+Zredukowani krewni bakteriofagów RNA.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

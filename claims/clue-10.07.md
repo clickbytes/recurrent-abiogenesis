@@ -13,18 +13,18 @@ sources:
   - "Schopf et al. 2015"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-Precambrian microfossils are matched to living cyanobacteria by shape. The concept of extreme morphological stasis built on them rests on morphology alone and does not imply genomic identity.
+Prekambryjskie mikroskamieniałości są dopasowywane do żyjących sinic na podstawie kształtu. Zbudowane na nich pojęcie skrajnej stazy morfologicznej opiera się na samej morfologii i nie pociąga za sobą identyczności genomowej.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Two billion years of the same form may be persistence, or it may be return, as with the Aldabra rail and the polyphyletic Synechococcus.
+Dwa miliardy lat tej samej formy mogą być trwaniem, a mogą być powrotem, jak w przypadku chruściela z Aldabry i polifiletycznego Synechococcus.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Habitat, development and behaviour also match in some cases, and no alternative maker is known.
+W niektórych przypadkach zgadzają się także siedlisko, rozwój i zachowanie, a żaden alternatywny wytwórca nie jest znany.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.

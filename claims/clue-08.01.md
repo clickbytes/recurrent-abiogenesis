@@ -12,18 +12,18 @@ sources:
   - "Hume and Martill 2019"
 ---
 
-## What was observed
+## Co zaobserwowano
 
-A rail from Madagascar colonised Aldabra and became flightless. The atoll was submerged about 136,000 years ago and everything on it died. The same rail colonised it again and became flightless again.
+Chruściel z Madagaskaru skolonizował Aldabrę i stał się nielotny. Atol został zalany około 136 000 lat temu i wszystko, co na nim żyło, wyginęło. Ten sam chruściel skolonizował go ponownie i ponownie stał się nielotny.
 
-## How it reads under the hypothesis
+## Jak to czytać przy hipotezie
 
-Given the same start and the same setting, the same form returns after extinction.
+Przy tym samym punkcie wyjścia i w tym samym środowisku ta sama forma wraca po wymarciu.
 
-## The standard explanation
+## Wyjaśnienie standardowe
 
-Both birds descend from one surviving parent population, so the genes were the same to begin with.
+Oba ptaki pochodzą od jednej ocalałej populacji rodzicielskiej, więc geny były te same od początku.
 
-## Grade
+## Ocena
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+Pewność **B**: opublikowane i niepodważone, oparte na jednym badaniu albo okazie. Moc rozróżniająca **1**: oba ujęcia to przewidują, ale przewidują różne dalsze konsekwencje.
