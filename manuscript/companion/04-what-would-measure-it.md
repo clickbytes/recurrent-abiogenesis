@@ -30,4 +30,10 @@ Whether that bound is worth having depends entirely on the rate one hoped to exc
 
 **Record what each register record's replication is conditional on.** The register states one term of the relation for all 21 records and the other for none. For most the honest entry will be that nobody looked.
 
-**Trace one laboratory product end to end.** Public data exist in which one product might be followed from a particular DNA molecule to a first distinct complementary strand, and that strand shown templating. It would restore a record at the third meaning of *new*, which is this document's claim and not the main paper's — a downgrade from how it was valued before version 4.3, and still worth doing.
+~~**Trace one laboratory product end to end.** Public data exist in which one product might be followed from a particular DNA molecule to a first distinct complementary strand, and that strand shown templating.~~
+
+**Closed in version 4.9, and negatively. The public data cannot carry it.** Both sequencing libraries for the chosen condition were identified, with their runs, samples and read counts. What the archive does not record is which DNA molecule produced a strand, or which strand was then used as a template. The deposited metadata do not even establish that the two samples came from one vessel, and if they did, finding both polarities at the end still would not say which came first.
+
+One detail is worth carrying because it invalidates an identifier this project had been using: **the authors number RNA species within each sample, so the entry numbered 4 is a 59-nucleotide reference on day 1 and an 87-nucleotide one on day 5.** The number does not track a molecule across samples, and no exact match for the later reference appears among the four published day-1 entries for that condition — which leaves open whether a rare species or an intermediate was present and undetected.
+
+More reads could refine the abundance estimate and would be compatible with several histories of which strand acted as a template, so the case is closed rather than paused. It reopens if a record ties a selected precursor to a first separate product and tests that product's templating in the same traced reaction. The audit is at `analysis/jain-s20c-provenance.md` with SHA-256 sums for every file it read.

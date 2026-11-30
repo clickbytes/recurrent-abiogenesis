@@ -3,7 +3,7 @@
 
 This supplement exists so that the physical work can be handed over, and so that it stops being read as work this project is going to do. The division of labour has been stated in the conventions since version 3.0 and recorded nowhere, so every question read alike. From version 4.8 each question carries a `needs` field and the table below is rendered from it.
 
-**The bench and field work proposed here is outstanding.** The paper's assessment in Section 19.2 rests on the available evidence. None of its records establishes the meaning of origin claimed by the title.
+**Nothing in this supplement has been done.** No measurement in it has been attempted, and **the paper's standing does not depend on any of it being attempted**: Section 19.2 states what the paper has, and none of its records establishes the meaning of origin its title claims. A reader should not take the paper to be waiting on these experiments.
 
 ### J.1 What cannot be answered out of data alone
 

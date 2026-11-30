@@ -53,6 +53,8 @@ The seven clues that carry most weight:
 
 **The register's own classification failed once.** The boundary between non-coding and protein-coding replicons was drawn by size and had to be redrawn by coding capacity, because protein-coding replicons exist at 286 nucleotides. Supplement E generalises the lesson: a taxonomic rank records a decision about where to file something and is not evidence about ancestry.
 
+**And as of version 4.9 there is no route to an observed origin that this project can execute itself.** The one candidate was a laboratory product in public data that might have been followed from an identified precursor to a first separate copy and on to that copy's use as a template — the chain part 2 of Section 4.3 requires. The archive was checked and does not carry it: the libraries are identifiable and the ancestry of an individual strand is not recorded, nor even that the two samples came from one vessel. Every remaining route to an observed origin needs a bench, a season, or access this project does not have (Supplement J).
+
 **No rate of acquisition has been measured, by anyone, and the paper has no bound either.** The one rate this paper computed was computed over a preincubation and was withdrawn in version 4.0. For the published searches whose volumes and durations are stated, the detection probability needed to bound even one event per litre-year runs from 5.5 to 219, where the largest possible value is 1 (Section 9.1).
 
 **No test in the programme is proof against arrival.** The one prediction believed to be — that the density of a competence signature in a host predicts where replicons are found — is imitated by arrivals that persist longer where the host suits them, with no local births at all (Section 27.4).

@@ -8,6 +8,18 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 4.9
+
+The remaining step of Q-028 was checked against the public archive and **closed negatively**. It was the last route to an observed origin that this project could have executed itself. The check was done by another agent with SHA-256 sums and the formulas to reproduce every lookup, and it integrated most of its own result; this version finishes the integration, states the consequence where a reader meets the paper's standing, records the direction it proposed, and supplies the history row and version it was committed without.
+
+| Change | Cut |
+| --- | --- |
+| **There is no longer any route to an observed origin that this project can execute itself.** The one candidate was a laboratory product in public data that might have been followed from an identified precursor to a first separate copy and on to that copy's use as a template — the chain part 2 of Section 4.3 requires. Both libraries were identified, with runs, samples and read counts. The archive does not record which DNA molecule produced a strand, nor which strand was then used as a template, **nor even that the two samples came from one vessel**. Every remaining route needs a bench, a season or access this project does not have | against |
+| **An identifier this project had been using is not one.** The authors number RNA species *within each sample*, so the entry numbered 4 is a 59-nucleotide reference on day 1 and an 87-nucleotide one on day 5. The number does not track a molecule across samples and must not be used as if it did. No exact match for the later reference appears among the four published day-1 entries for that condition, which leaves open whether a rare species or an intermediate was present and undetected | against |
+| The case is **closed rather than paused**: more reads could refine the abundance estimate and any result would be compatible with several histories of which strand acted as a template. It reopens only if a record ties a selected precursor to a first separate product and tests that product's templating in the same traced reaction | neutral |
+| **Q-032, the direction out of it, and it is a change of level rather than of subject.** Has any single particle or microgel been watched keeping an activity while its active material was replaced? The precedent is a cobalt catalyst layer that lost its labelled cobalt and, on restoring the voltage, recovered its own atoms. It looks **below** heredity, in a place where biology cannot be the explanation, which makes it the cleanest test case Q-029 could have — and it reaches nothing above, which the question says in its own table | neutral |
+| A sentence of mine in Supplement J had been softened to "the bench and field work proposed here is outstanding". Restored to **nothing in this supplement has been done**, with the clause that was dropped: the paper's standing does not depend on any of it being attempted, and a reader should not take the paper to be waiting on these experiments | neutral |
+
 #### Version 4.8
 
 The author's decision: specify what would have to be done physically so it can be handed over, and work here on what can be got out of data. That split had been in the conventions since version 3.0 and in no record, so it could not be computed and every question read as though this project were going to do all of them.

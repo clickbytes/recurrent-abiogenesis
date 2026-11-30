@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 18 | work can start now |
-| `proposed` | 5 | raised, not yet argued in the manuscript |
+| `proposed` | 6 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-35 of 119 steps complete across 31 questions.
+35 of 123 steps complete across 32 questions.
 
 ## The dependency graph
 
@@ -41,6 +41,8 @@ Q-018  Which appearance events survive a change in the definition of a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-031  On a soda lake shore watched through one re-flooding, does a…
   └─ unblocks Q-026  What is the effective exposure of every search ever run?
+Q-032  Has any single particle or microgel been watched keeping an activity…
+  └─ unblocks Q-029  Does conditional replication make this paper's category of…
 Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
@@ -396,6 +398,21 @@ Full entry: [`questions/Q-018.md`](questions/Q-018.md)
 > ⚠ This question concerns **boundaries, not heredity.** A boundary forming around dispersed matter is not a hereditary system, and the ladder above says so at every rung: only the transmission of a difference between separate units makes a candidate, and even then where the capacity to transmit came from is a further question. Under the four meanings of *new* in Section 1.4, nothing in this question reaches the fourth…
 
 Full entry: [`questions/Q-031.md`](questions/Q-031.md)
+
+### [ ] Q-032 · Has any single particle or microgel been watched keeping an activity while its active material was replaced?
+
+**proposed** · threads T-02, T-11 · unblocks Q-029
+
+Closes when: - A published single-object time series with activity and composition measured together, and the exchange of material demonstrated rather than assumed. - Or the recorded absence of one, with the queries used to look for it. Either answer bears on Q-029, which asks what distinguishes a beginning…
+
+- [ ] A literature pass for single-particle and single-microgel activity tracked across material exchange, with the queries recorded
+- [ ] The cobalt-catalyst result obtained in full and its claim stated in the authors' words rather than at second hand
+- [ ] For any candidate: whether the earlier history predicts later activity under equalised conditions, or only under the conditions that produced it
+- [ ] The outcome written into Q-029's criterion, or the absence recorded with its queries
+
+> ⚠ Both findings quoted above are **at second hand**: the cobalt result from another agent's report, and the model from a branch audit that this repository has still not integrated. Nothing in this question has been read in full here, and the first step is to fix that rather than to build on it. And an object that keeps an activity through material exchange is a long way from the paper's claim. Adsorption, slow…
+
+Full entry: [`questions/Q-032.md`](questions/Q-032.md)
 
 ### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 
