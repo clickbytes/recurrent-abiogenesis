@@ -571,21 +571,31 @@ def main():
                     "and no retired file name appears" % (len(cited), guide_links))
 
     # build
+    # Every file a generator writes. Until version 5.13 the brief, the
+    # rendered bibliography, the page and the figures were listed or left
+    # out without their generators being run, so a stale copy of any of them
+    # passed: the check compared a file with itself.
     generated = [os.path.join(ROOT, "build", "paper.md"),
                  os.path.join(ROOT, "build", "supplements.md"),
                  os.path.join(ROOT, "build", "companion.md"),
+                 os.path.join(ROOT, "build", "paper.html"),
+                 os.path.join(ROOT, "build", "references.md"),
                  os.path.join(ROOT, "build", "BRIEF.md"),
                  os.path.join(ROOT, "OPEN_QUESTIONS.md")]
+    generated += sorted(str(p) for p in Path(ROOT, "figures").glob("*.svg"))
     if os.path.exists(generated[0]) and "--sources-only" not in sys.argv:
         before = {p: atoms.read_text(p) for p in generated if os.path.exists(p)}
         py = [sys.executable, "-I"]
-        r1 = subprocess.run(py + [os.path.join(ROOT, "tools", "assemble.py"), "--no-html"],
-                            capture_output=True, text=True, cwd=ROOT)
-        r2 = subprocess.run(py + [os.path.join(ROOT, "tools", "questions.py")],
-                            capture_output=True, text=True, cwd=ROOT)
-        if r1.returncode or r2.returncode:
+        # The same generators build.py runs, in the same order; the brief last,
+        # because it reads the assembled state.
+        steps = (["tools", "questions.py"], ["tools", "refs.py", "--render"],
+                 ["analysis", "make_figures.py"], ["tools", "assemble.py"],
+                 ["tools", "compile.py"])
+        runs = [subprocess.run(py + [os.path.join(ROOT, *s[:2])] + s[2:],
+                               capture_output=True, text=True, cwd=ROOT) for s in steps]
+        if any(r.returncode for r in runs):
             fail("build", "the build itself failed: %s"
-                 % (r1.stdout + r1.stderr + r2.stdout + r2.stderr).strip()[-300:])
+                 % "".join(r.stdout + r.stderr for r in runs).strip()[-300:])
         else:
             stale = [os.path.relpath(p, ROOT).replace(os.sep, "/") for p in before
                      if atoms.read_text(p) != before[p]]

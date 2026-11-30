@@ -221,6 +221,17 @@ CASES = [
          says="CLAUDE.md has no link to analysis/README.md"),
 ]
 
+# Three generated files the build check did not really compare until version
+# 5.13: each is altered directly, and the check must notice.
+STALE_OUTPUT_CASES = [
+    dict(check="build", sources_only=False, rel="build/BRIEF.md",
+         find="# Brief:", repl="# Brief (stale copy):", says="build/BRIEF.md"),
+    dict(check="build", sources_only=False, rel="build/references.md",
+         find="# References", repl="# References (stale copy)", says="build/references.md"),
+    dict(check="build", sources_only=False, rel="figures/figure-08-register.svg",
+         find="</svg>", repl="<!-- stale --></svg>", says="figure-08-register.svg"),
+]
+
 BUILD_CASE = dict(
     check="build",
     rel="manuscript/02-the-null-model.md",
@@ -276,7 +287,7 @@ def main():
 
     width = max(len(c["check"]) for c in CASES + [BUILD_CASE])
     bad = 0
-    for case in CASES:
+    for case in CASES + STALE_OUTPUT_CASES:
         passed, detail = run_case(case, sources_only=case.get("sources_only", True))
         print("  %-7s %-*s %s" % ("seen" if passed else "NOT SEEN",
                                   width, case["check"], detail))
@@ -297,7 +308,7 @@ def main():
         return 2
 
     print("\n%d of %d cases, covering every check, have now been seen to fail with a message that "
-          "names the file." % (len(CASES) + 1 - bad, len(CASES) + 1))
+          "names the file." % (len(CASES) + len(STALE_OUTPUT_CASES) + 1 - bad, len(CASES) + len(STALE_OUTPUT_CASES) + 1))
     if bad:
         print("%d case(s) did not demonstrate their check." % bad)
     return 1 if bad else 0

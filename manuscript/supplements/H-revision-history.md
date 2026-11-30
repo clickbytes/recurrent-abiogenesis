@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.13
+
+| Change | Cut |
+| --- | --- |
+| **The check that the committed build matches the sources did not check four of the generated files.** It listed the brief and never regenerated it, and it left out the rendered bibliography, the page and the figures, so a stale copy of any of them passed. Found when the author asked whether the build framework is complete, by altering each output and running the check. It now reruns all five generators and compares every generated file; three negative cases cover it, 41 in all | against |
+| Four limits of the framework are recorded in `TODO.md` and not repaired: the commit gate is a Claude Code hook only, four generators have no tests of their own, counts in prose are bound for three kinds of record only, and the brief's compiler reads three things by their English wording | neutral |
+
 #### Version 5.12
 
 A closing pass before further work: no new source and no new record.

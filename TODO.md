@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.12**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.13**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -379,3 +379,16 @@ A second pass on 1 December 2026 was interrupted by the model's safeguards befor
 - **Relaxed title searches** found records for `ghafari2021`, `sage2011` and `ratcliff2012`; `barrick2023` matched a different paper on the same experiment. Not adopted yet.
 - **Clue 9.1.** An encyclopedia entry, a secondary source, gives the sample as taken from the bristle of a scale worm at about 1,240 m and says the species is known from a single specimen. Not entered.
 - **Numbers.** Of 22 clues that quote numbers and whose sources' abstracts are held, 15 quote at least one number that is not in the abstract. That is expected of abstracts and shows nothing by itself; clue 1.6 is the one confirmed discrepancy. The list is in the scratch output of that pass and was not saved to the repository.
+
+## The build framework, reviewed in version 5.13
+
+Asked by the author: is the framework that compiles the paper complete and consistent. One defect was found and fixed, and four limits are recorded.
+
+**Fixed.** The `build` check claimed that the committed build is what the sources produce, and it reran only two of the five generators. A stale `build/BRIEF.md`, `build/references.md`, `build/paper.html` or figure passed. It now reruns all five and compares every generated file; three negative cases alter an output directly and watch the check fire.
+
+**Limits, not repaired.**
+
+- **The commit gate exists only as a Claude Code hook.** `.git/hooks/` has no pre-commit, so a commit made from a plain terminal is not checked. `tools/hooks/pre_commit_check.py` supports that path; installing it is a local choice for the author.
+- **`tools/assemble.py`, `tools/compile.py`, `tools/questions.py` and `tools/refs.py` have no tests of their own.** They are covered indirectly: the assembler counts rendered rows against records and refuses an unrendered marker, and the build check now catches any output that differs. A renderer that produced a wrong table consistently would not be caught.
+- **Counts in prose are bound only for clues, conjectures and the register** (`manuscript/EXPECT.json`). Sentences that quote other counts, such as the paragraph on the index of objects in the abstract and the closing paragraph of Supplement K, are typed and can drift from the entries.
+- **`tools/compile.py` reads three things by their English wording**: the version line, the headings of Supplement H and the words "not yet" in the audit index. A change of wording there breaks the brief silently.
