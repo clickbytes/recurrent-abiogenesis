@@ -119,10 +119,14 @@ CASES = [
          rel="questions/Q-004.md",
          find="needs: [laboratory]", repl="needs: []",
          says="empty needs field"),
+    # A record at level 4 must name a source, so this case needs a record that
+    # names none. It used M2 until M2 gained sources in version 5.6.2 and the
+    # case stopped testing: the third time a case here depended on a fact about
+    # the data rather than on the rule. R4 has no source because none was found.
     dict(check="levels",
-         rel="register/M2.md",
-         find="level: 3", repl="level: 4",
-         says="M2.md"),
+         rel="register/R4.md",
+         find="level: 2", repl="level: 4",
+         says="R4.md claims evidentiary level 4"),
     dict(check="levels",
          rel="register/M2.md",
          find="level: 3", repl="level: four",

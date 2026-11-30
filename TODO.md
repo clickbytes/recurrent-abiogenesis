@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.6.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.6.2**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -223,3 +223,7 @@ The translation was reverted, but these concern the records themselves, not the 
 - ~~D-0020 to D-0024 carry a shorter title in their heading than in their `title` field.~~ **Fixed in 5.4.5.**
 - ~~The `entity` field of register record L3 is cut off mid-word ("polyme").~~ **Fixed in 5.4.5.**
 - `life unsourced` matches candidate sources on English words from entity names.
+
+## Register records without a source, after version 5.6.2
+
+Nine records cited nothing. **Five now cite a source**: M2, M3, P3, P4 and X1. All the new sources are at search-extract level, and P3 and P4 rest on one 2026 preprint whose title and authors are not in hand. **Four still cite nothing, each with its attempt written in the record**: P5 (papers identified by author and year only), R4 (not found by name), R5 (a lead whose acronym is unconfirmed) and R3 (no name to search by).

@@ -49,6 +49,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`tsvlrna2026`** —  `[secondary]`
 - **`nagpal2026`** —  `[secondary]`
 - **`arizaleta2026`** — Mineralogy of Last Chance Lake: FTIR spectra and diffraction data `[search extract]`
+- **`zetabetaviroid2026`** —  `[search extract]`
 - **`abrahao2018`** — Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere
 - **`abreu2007`** — Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment `[abstract]`
 - **`aguerayarcas2024`** — Computational life: how well-formed, self-replicating programs emerge from simple interaction
@@ -185,10 +186,12 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`raup1983`** — Multiple origins of life
 - **`raupvalentine1983`** — Multiple origins of life `[secondary]`
 - **`reaves2012`** — Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells
+- **`roth2014`** — A widespread self-cleaving ribozyme class is revealed by bioinformatics `[search extract]`
 - **`sabin2020`** — A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex
 - **`sadiq2022`** — Resolving deep evolutionary relationships within the RNA virus phylum Lenarviricota `[full-text]`
 - **`sage2011`** — The C4 plant lineages of planet Earth
 - **`salehiashtiani2001`** — In vitro evolution suggests multiple origins for the hammerhead ribozyme
+- **`salehiashtiani2006`** — A genome-wide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene `[search extract]`
 - **`sanjuan2010`** — Viral mutation rates
 - **`schaeffer2022`** — Reactive multi-component replicators
 - **`schaible2024`** — Multicellular magnetotactic bacteria are genetically heterogeneous consortia with metabolically differentiated cells `[abstract]`
@@ -215,6 +218,8 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`vasas2010`** — Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life
 - **`vetsigian2006`** — Collective evolution and the genetic code
 - **`villanueva2021`** — Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids
+- **`webb2009`** — Widespread occurrence of self-cleaving ribozymes `[search extract]`
+- **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[search extract]`
 - **`weisman2020`** — Many, but not all, lineage-specific genes can be explained by homology detection failure
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
 - **`woese2002`** — On the evolution of cells

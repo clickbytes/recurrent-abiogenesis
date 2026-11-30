@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.6.2
+
+| Change | Cut |
+| --- | --- |
+| **Five of the nine register records that cited nothing now cite a source**: M2 (two papers on HDV-like and CPEB3 ribozymes), M3 (the papers naming twister, pistol and hatchet), P3 and P4 (one 2026 preprint), and X1 (an entry already in the bibliography whose title names the entity). No level, signature or novelty changed | neutral |
+| **The new sources are weak and say so.** Every one is a search extract. P3 and P4 rest on a single preprint whose title and authors are not in hand, and the term "betaviroid-like" was found in no other source. None of the sources addresses its record's kill criterion | against |
+| **Four records still cite nothing**, and each now records the attempt in its own file, with the query used: P5, R4, R5 and R3. For R4 the search found a different, shorter grapevine RNA and nothing under the record's name | against |
+
 #### Version 5.6.1
 
 | Change | Cut |
