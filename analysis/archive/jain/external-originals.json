@@ -1,0 +1,32 @@
+[
+  {
+    "file": "S5.xlsx",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/081/S-EPMC7445081/Files/NIHMS1619025-supplement-Table_S5.xlsx",
+    "bytes": 29499,
+    "sha256": "7079ea602091da647009a7b322076437c70a3b0fc105e4325ebd27019cd2fb05"
+  },
+  {
+    "file": "S8.xlsx",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/081/S-EPMC7445081/Files/NIHMS1619025-supplement-Table_S8.xlsx",
+    "bytes": 13483,
+    "sha256": "bf9139149e98a263d206041ed2ea4f99ea214942138039f7269ddbfb2d1f66af"
+  },
+  {
+    "file": "S9.xlsx",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/081/S-EPMC7445081/Files/NIHMS1619025-supplement-Table_S9.xlsx",
+    "bytes": 15254,
+    "sha256": "63d318fe2d5369c6af26e196ded8f483d52536dc4f2c121d747f482c9fc783db"
+  },
+  {
+    "file": "SI.pdf",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/081/S-EPMC7445081/Files/NIHMS1619025-supplement-Supplement.pdf",
+    "bytes": 10741669,
+    "sha256": "334fc1015b91fc9a2f18873e968a1721d63800dca9aa02fc881871b8a13caff3"
+  },
+  {
+    "file": "paper.pdf",
+    "url": "https://daslab.stanford.edu/assets/pdfs/2020_Jain_Science.pdf",
+    "bytes": 1668515,
+    "sha256": "04a5346b167e23ba9dbff645d31f02016598e211836dffe41843c7bad8b54160"
+  }
+]

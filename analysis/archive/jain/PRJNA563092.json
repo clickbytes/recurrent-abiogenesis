@@ -1,0 +1,143 @@
+[
+{"run_accession":"SRR10059939","sample_accession":"SAMN12668357","sample_alias":"Seeded with DNase-treated DNA pool, Tube T7 RNAP Reaction, 1 day time point (Figure 5)","experiment_alias":"AF_SOL_895_11","experiment_accession":"SRX6793895","library_name":"AF_SOL_895_11","read_count":"5197117","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059940","sample_accession":"SAMN12668356","sample_alias":"Seeded with DNA pool, Tube T7 RNAP Reaction, 1 day time point (Figure 5)","experiment_alias":"AF_SOL_895_10","experiment_accession":"SRX6793894","library_name":"AF_SOL_895_10","read_count":"8105087","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059941","sample_accession":"SAMN12668354","sample_alias":"Unseeded, Tube T7 RNAP Reaction, 1 day time point (Figure 5)","experiment_alias":"AF_SOL_895_9","experiment_accession":"SRX6793892","library_name":"AF_SOL_895_9","read_count":"8577233","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059944","sample_accession":"SAMN12668351","sample_alias":"Seeded with DNase-treated DNA pool, Aggregated Drop T7 RNAP Reaction, 5 day time point (Figure 5)","experiment_alias":"AF_SOL_895_7","experiment_accession":"SRX6793889","library_name":"AF_SOL_895_7","read_count":"7611379","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059945","sample_accession":"SAMN12668350","sample_alias":"Seeded with DNase-treated DNA pool, Aggregated Drop T7 RNAP Reaction, 1 day time point (Figure 5)","experiment_alias":"AF_SOL_895_3","experiment_accession":"SRX6793888","library_name":"AF_SOL_895_3","read_count":"8994789","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059951","sample_accession":"SAMN12668346","sample_alias":"Unseeded, Aggregated Drop T7 RNAP Reaction, 1 day time point (Figure 5)","experiment_alias":"AF_SOL_895_1","experiment_accession":"SRX6793883","library_name":"AF_SOL_895_1","read_count":"5059695","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059956","sample_accession":"SAMN12668341","sample_alias":"Round 2 pool 2A, T7 RNAP replication products after diluting Round 1 pool 1A into new reaction","experiment_alias":"AF_SOL_881_13","experiment_accession":"SRX6793878","library_name":"AF_SOL_881_13","read_count":"831580","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059958","sample_accession":"SAMN12668339","sample_alias":"Round 1 pool 1B, No-template-added T7 RNAP tube reaction","experiment_alias":"AF_SOL_881_9","experiment_accession":"SRX6793876","library_name":"AF_SOL_881_9","read_count":"1157211","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059965","sample_accession":"SAMN12668333","sample_alias":"X3 diverse pool, Input, Pre-replication","experiment_alias":"AF_SOL_722_13","experiment_accession":"SRX6793869","library_name":"AF_SOL_722_13","read_count":"564787","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059973","sample_accession":"SAMN12668327","sample_alias":"RNA dimers from X1 diverse pool","experiment_alias":"AF_SOL_850_4","experiment_accession":"SRX6793861","library_name":"AF_SOL_850_4","read_count":"2108132","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059974","sample_accession":"SAMN12668327","sample_alias":"RNA dimers from X1 diverse pool","experiment_alias":"AF_SOL_850_3","experiment_accession":"SRX6793860","library_name":"AF_SOL_850_3","read_count":"1657055","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059976","sample_accession":"SAMN12668326","sample_alias":"Y21 diverse pool, Output, Post-replication","experiment_alias":"AF_SOL_826_258_7","experiment_accession":"SRX6793858","library_name":"AF_SOL_826_258_7","read_count":"535954","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059981","sample_accession":"SAMN12668298","sample_alias":"No-template-added T7 RNAP reaction 4 (Figure 1)","experiment_alias":"AF_SOL_826_tf4","experiment_accession":"SRX6793853","library_name":"AF_SOL_826_tf4","read_count":"59513","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059984","sample_accession":"SAMN12668322","sample_alias":"T7 RNAP replication products of Y2 RNA C strand with extra 3' A","experiment_alias":"AF_SOL_771_9","experiment_accession":"SRX6793850","library_name":"AF_SOL_771_9","read_count":"974961","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059989","sample_accession":"SAMN12668317","sample_alias":"No-template-added T7 RNAP reaction 23 (Figure 1)","experiment_alias":"AF_SOL_835_19","experiment_accession":"SRX6793845","library_name":"AF_SOL_835_19","read_count":"69532","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059994","sample_accession":"SAMN12668313","sample_alias":"No-template-added T7 RNAP reaction 19 (Figure 1)","experiment_alias":"AF_SOL_835_15","experiment_accession":"SRX6793840","library_name":"AF_SOL_835_15","read_count":"75468","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059995","sample_accession":"SAMN12668312","sample_alias":"No-template-added T7 RNAP reaction 18 (Figure 1)","experiment_alias":"AF_SOL_835_14","experiment_accession":"SRX6793839","library_name":"AF_SOL_835_14","read_count":"63946","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059997","sample_accession":"SAMN12668310","sample_alias":"No-template-added T7 RNAP reaction 16 (Figure 1)","experiment_alias":"AF_SOL_835_12","experiment_accession":"SRX6793837","library_name":"AF_SOL_835_12","read_count":"52449","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059946","sample_accession":"SAMN12668349","sample_alias":"Seeded with DNA pool, Aggregated Drop T7 RNAP Reaction, 5 day time point (Figure 5)","experiment_alias":"AF_SOL_895_6","experiment_accession":"SRX6793887","library_name":"AF_SOL_895_6","read_count":"4974305","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059947","sample_accession":"SAMN12668348","sample_alias":"Seeded with DNA pool, Aggregated Drop T7 RNAP Reaction, 1 day time point (Figure 5)","experiment_alias":"AF_SOL_895_2","experiment_accession":"SRX6793885","library_name":"AF_SOL_895_2","read_count":"5016368","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059948","sample_accession":"SAMN12668347","sample_alias":"Unseeded, Aggregated Drop T7 RNAP Reaction, 5 day time point (Figure 5)","experiment_alias":"AF_SOL_895_5","experiment_accession":"SRX6793884","library_name":"AF_SOL_895_5","read_count":"6099140","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059954","sample_accession":"SAMN12668343","sample_alias":"Round 2 pool 2C, T7 RNAP replication products after diluting Round 1 pool 1C into new reaction","experiment_alias":"AF_SOL_881_18","experiment_accession":"SRX6793880","library_name":"AF_SOL_881_18","read_count":"889395","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059961","sample_accession":"SAMN12668337","sample_alias":"No-template-added T7 RNAP reaction that yielded RNA species with match to human genome","experiment_alias":"AF_SOL_881_5","experiment_accession":"SRX6793873","library_name":"AF_SOL_881_5","read_count":"976313","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059964","sample_accession":"SAMN12668334","sample_alias":"X3 diverse pool, Output, Post-replication","experiment_alias":"AF_SOL_722_17","experiment_accession":"SRX6793870","library_name":"AF_SOL_722_17","read_count":"732184","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059972","sample_accession":"SAMN12668328","sample_alias":"RNA dimers from Y21 diverse pool","experiment_alias":"AF_SOL_850_1","experiment_accession":"SRX6793862","library_name":"AF_SOL_850_1","read_count":"1406275","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059978","sample_accession":"SAMN12668325","sample_alias":"Y21 diverse pool, Input, Pre-replication","experiment_alias":"AF_SOL_826_258_1","experiment_accession":"SRX6793856","library_name":"AF_SOL_826_258_1","read_count":"480021","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059982","sample_accession":"SAMN12668323","sample_alias":"X1 diverse pool, Input, Pre-replication","experiment_alias":"AF_SOL_826_257_2","experiment_accession":"SRX6793852","library_name":"AF_SOL_826_257_2","read_count":"615264","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059988","sample_accession":"SAMN12668318","sample_alias":"No-template-added T7 RNAP reaction 24 (Figure 1)","experiment_alias":"AF_SOL_835_20","experiment_accession":"SRX6793846","library_name":"AF_SOL_835_20","read_count":"46966","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059993","sample_accession":"SAMN12668314","sample_alias":"No-template-added T7 RNAP reaction 20 (Figure 1)","experiment_alias":"AF_SOL_835_16","experiment_accession":"SRX6793841","library_name":"AF_SOL_835_16","read_count":"72237","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059936","sample_accession":"SAMN12668359","sample_alias":"Seeded with hot alkali-treated DNA pool, Tube T7 RNAP Reaction, 5 day time point (Figure 5)","experiment_alias":"AF_SOL_895_16","experiment_accession":"SRX6793898","library_name":"AF_SOL_895_16","read_count":"6650968","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059938","sample_accession":"SAMN12668358","sample_alias":"Seeded with hot alkali-treated DNA pool, Tube T7 RNAP Reaction, 1 day time point (Figure 5)","experiment_alias":"AF_SOL_895_12","experiment_accession":"SRX6793896","library_name":"AF_SOL_895_12","read_count":"4315340","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059949","sample_accession":"SAMN12668301","sample_alias":"No-template-added T7 RNAP reaction 7 (Figure 1)","experiment_alias":"AF_SOL_826_tf7","experiment_accession":"SRX6793886","library_name":"AF_SOL_826_tf7","read_count":"67615","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059955","sample_accession":"SAMN12668342","sample_alias":"Round 2 pool 2B, T7 RNAP replication products after diluting Round 1 pool 1B into new reaction","experiment_alias":"AF_SOL_881_16","experiment_accession":"SRX6793879","library_name":"AF_SOL_881_16","read_count":"941094","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059959","sample_accession":"SAMN12668300","sample_alias":"No-template-added T7 RNAP reaction 6 (Figure 1)","experiment_alias":"AF_SOL_826_tf6","experiment_accession":"SRX6793875","library_name":"AF_SOL_826_tf6","read_count":"37322","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059963","sample_accession":"SAMN12668335","sample_alias":"X4 diverse pool, Input, Pre-replication","experiment_alias":"AF_SOL_722_4","experiment_accession":"SRX6793871","library_name":"AF_SOL_722_4","read_count":"624694","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059970","sample_accession":"SAMN12668299","sample_alias":"No-template-added T7 RNAP reaction 5 (Figure 1)","experiment_alias":"AF_SOL_826_tf5","experiment_accession":"SRX6793864","library_name":"AF_SOL_826_tf5","read_count":"62178","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059971","sample_accession":"SAMN12668328","sample_alias":"RNA dimers from Y21 diverse pool","experiment_alias":"AF_SOL_850_2","experiment_accession":"SRX6793863","library_name":"AF_SOL_850_2","read_count":"1842514","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059979","sample_accession":"SAMN12668324","sample_alias":"X1 diverse pool, Output, Post-replication","experiment_alias":"AF_SOL_826_257_10","experiment_accession":"SRX6793855","library_name":"AF_SOL_826_257_10","read_count":"552099","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059980","sample_accession":"SAMN12668324","sample_alias":"X1 diverse pool, Output, Post-replication","experiment_alias":"AF_SOL_826_257_9","experiment_accession":"SRX6793854","library_name":"AF_SOL_826_257_9","read_count":"723672","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059986","sample_accession":"SAMN12668320","sample_alias":"T7 RNAP replication products of Y2 RNA G strand with extra 3' A","experiment_alias":"AF_SOL_771_5","experiment_accession":"SRX6793848","library_name":"AF_SOL_771_5","read_count":"1015528","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059987","sample_accession":"SAMN12668319","sample_alias":"Chemically synthesized RNA oligo: Y2 RNA G strand with extra 3' A","experiment_alias":"AF_SOL_771_18","experiment_accession":"SRX6793847","library_name":"AF_SOL_771_18","read_count":"1250696","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059990","sample_accession":"SAMN12668316","sample_alias":"No-template-added T7 RNAP reaction 22 (Figure 1)","experiment_alias":"AF_SOL_835_18","experiment_accession":"SRX6793844","library_name":"AF_SOL_835_18","read_count":"38639","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059991","sample_accession":"SAMN12668315","sample_alias":"No-template-added T7 RNAP reaction 21 (Figure 1)","experiment_alias":"AF_SOL_835_17","experiment_accession":"SRX6793843","library_name":"AF_SOL_835_17","read_count":"50192","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059996","sample_accession":"SAMN12668311","sample_alias":"No-template-added T7 RNAP reaction 17 (Figure 1)","experiment_alias":"AF_SOL_835_13","experiment_accession":"SRX6793838","library_name":"AF_SOL_835_13","read_count":"76268","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10060004","sample_accession":"SAMN12668295","sample_alias":"No-template-added T7 RNAP reaction 1 (Figure 1)","experiment_alias":"AF_SOL_826_tf1","experiment_accession":"SRX6793830","library_name":"AF_SOL_826_tf1","read_count":"57983","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059934","sample_accession":"SAMN12668304","sample_alias":"No-template-added T7 RNAP reaction 10 (Figure 1)","experiment_alias":"AF_SOL_826_tf10","experiment_accession":"SRX6793900","library_name":"AF_SOL_826_tf10","read_count":"69064","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059935","sample_accession":"SAMN12668303","sample_alias":"No-template-added T7 RNAP reaction 9 (Figure 1)","experiment_alias":"AF_SOL_826_tf9","experiment_accession":"SRX6793899","library_name":"AF_SOL_826_tf9","read_count":"64194","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059937","sample_accession":"SAMN12668302","sample_alias":"No-template-added T7 RNAP reaction 8 (Figure 1)","experiment_alias":"AF_SOL_826_tf8","experiment_accession":"SRX6793897","library_name":"AF_SOL_826_tf8","read_count":"81024","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059952","sample_accession":"SAMN12668345","sample_alias":"Round 2 pool, T7 RNAP tube reaction products templated by Round 1 pool (a no-template-added T7 RNAP aggregated drop reaction)","experiment_alias":"AF_SOL_881_15","experiment_accession":"SRX6793882","library_name":"AF_SOL_881_15","read_count":"1325459","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059953","sample_accession":"SAMN12668344","sample_alias":"Round 1 pool, No-template-added T7 RNAP aggregated drop reaction","experiment_alias":"AF_SOL_881_8","experiment_accession":"SRX6793881","library_name":"AF_SOL_881_8","read_count":"1108305","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059960","sample_accession":"SAMN12668338","sample_alias":"Round 1 pool 1A, No-template-added T7 RNAP tube reaction","experiment_alias":"AF_SOL_881_1","experiment_accession":"SRX6793874","library_name":"AF_SOL_881_1","read_count":"864554","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059962","sample_accession":"SAMN12668336","sample_alias":"X4 diverse pool, Output, Post-replication","experiment_alias":"AF_SOL_713_5","experiment_accession":"SRX6793872","library_name":"AF_SOL_713_5","read_count":"151527","library_layout":"SINGLE","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059967","sample_accession":"SAMN12668331","sample_alias":"Y22 diverse pool, Input, Pre-replication","experiment_alias":"AF_SOL_722_5","experiment_accession":"SRX6793867","library_name":"AF_SOL_722_5","read_count":"670499","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059968","sample_accession":"SAMN12668330","sample_alias":"X2 diverse pool, Output, Post-replication","experiment_alias":"AF_SOL_722_11","experiment_accession":"SRX6793866","library_name":"AF_SOL_722_11","read_count":"713952","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059975","sample_accession":"SAMN12668326","sample_alias":"Y21 diverse pool, Output, Post-replication","experiment_alias":"AF_SOL_826_258_8","experiment_accession":"SRX6793859","library_name":"AF_SOL_826_258_8","read_count":"532173","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059977","sample_accession":"SAMN12668325","sample_alias":"Y21 diverse pool, Input, Pre-replication","experiment_alias":"AF_SOL_826_258_2","experiment_accession":"SRX6793857","library_name":"AF_SOL_826_258_2","read_count":"505218","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059983","sample_accession":"SAMN12668323","sample_alias":"X1 diverse pool, Input, Pre-replication","experiment_alias":"AF_SOL_826_257_1","experiment_accession":"SRX6793851","library_name":"AF_SOL_826_257_1","read_count":"515588","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059985","sample_accession":"SAMN12668321","sample_alias":"Chemically synthesized RNA oligo: Y2 RNA C strand with extra 3' A","experiment_alias":"AF_SOL_771_19","experiment_accession":"SRX6793849","library_name":"AF_SOL_771_19","read_count":"1745779","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059998","sample_accession":"SAMN12668309","sample_alias":"No-template-added T7 RNAP reaction 15 (Figure 1)","experiment_alias":"AF_SOL_835_11","experiment_accession":"SRX6793836","library_name":"AF_SOL_835_11","read_count":"66063","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10060000","sample_accession":"SAMN12668307","sample_alias":"No-template-added T7 RNAP reaction 13 (Figure 1)","experiment_alias":"AF_SOL_835_9","experiment_accession":"SRX6793834","library_name":"AF_SOL_835_9","read_count":"81052","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10060001","sample_accession":"SAMN12668306","sample_alias":"No-template-added T7 RNAP reaction 12 (Figure 1)","experiment_alias":"AF_SOL_826_tf12","experiment_accession":"SRX6793833","library_name":"AF_SOL_826_tf12","read_count":"51453","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10060002","sample_accession":"SAMN12668305","sample_alias":"No-template-added T7 RNAP reaction 11 (Figure 1)","experiment_alias":"AF_SOL_826_tf11","experiment_accession":"SRX6793832","library_name":"AF_SOL_826_tf11","read_count":"77719","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059942","sample_accession":"SAMN12668353","sample_alias":"Seeded with hot alkali-treated DNA pool, Aggregated Drop T7 RNAP Reaction, 5 day time point (Figure 5)","experiment_alias":"AF_SOL_895_8","experiment_accession":"SRX6793891","library_name":"AF_SOL_895_8","read_count":"7146203","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059943","sample_accession":"SAMN12668352","sample_alias":"Seeded with hot alkali-treated DNA pool, Aggregated Drop T7 RNAP Reaction, 1 day time point (Figure 5)","experiment_alias":"AF_SOL_895_4","experiment_accession":"SRX6793890","library_name":"AF_SOL_895_4","read_count":"5444561","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059950","sample_accession":"SAMN12668355","sample_alias":"Unseeded, Tube T7 RNAP Reaction, 5 day time point (Figure 5)","experiment_alias":"AF_SOL_895_13","experiment_accession":"SRX6793893","library_name":"AF_SOL_895_13","read_count":"6385589","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059957","sample_accession":"SAMN12668340","sample_alias":"Round 1 pool 1C, No-template-added T7 RNAP tube reaction","experiment_alias":"AF_SOL_881_11","experiment_accession":"SRX6793877","library_name":"AF_SOL_881_11","read_count":"996487","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059966","sample_accession":"SAMN12668332","sample_alias":"Y22 diverse pool, Output, Post-replication","experiment_alias":"AF_SOL_713_6","experiment_accession":"SRX6793868","library_name":"AF_SOL_713_6","read_count":"162440","library_layout":"SINGLE","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059969","sample_accession":"SAMN12668329","sample_alias":"X2 diverse pool, Input, Pre-replication","experiment_alias":"AF_SOL_722_7","experiment_accession":"SRX6793865","library_name":"AF_SOL_722_7","read_count":"547611","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059992","sample_accession":"SAMN12668297","sample_alias":"No-template-added T7 RNAP reaction 3 (Figure 1)","experiment_alias":"AF_SOL_826_tf3","experiment_accession":"SRX6793842","library_name":"AF_SOL_826_tf3","read_count":"88850","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10059999","sample_accession":"SAMN12668308","sample_alias":"No-template-added T7 RNAP reaction 14 (Figure 1)","experiment_alias":"AF_SOL_835_10","experiment_accession":"SRX6793835","library_name":"AF_SOL_835_10","read_count":"64328","library_layout":"PAIRED","library_strategy":"OTHER"}
+,
+{"run_accession":"SRR10060003","sample_accession":"SAMN12668296","sample_alias":"No-template-added T7 RNAP reaction 2 (Figure 1)","experiment_alias":"AF_SOL_826_tf2","experiment_accession":"SRX6793831","library_name":"AF_SOL_826_tf2","read_count":"73929","library_layout":"PAIRED","library_strategy":"OTHER"}
+]

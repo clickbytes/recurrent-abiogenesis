@@ -8,6 +8,7 @@ __pycache__/
 
 # Analysis packages are distributed separately, not tracked here
 *.zip
+!/analysis/archive/vesicles/dryad-422652.zip
 
 # build/ IS tracked: the assembled document is the citable artefact,
 # and tools/check.py verifies it matches the sources.

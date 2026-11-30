@@ -1,0 +1,5 @@
+# Preserve the exact bytes in downloaded records, extracts and historical scripts.
+jain/*.xml -text
+jain/*.json -text
+tara/*.json -text
+literature/helpers/*.py -text -whitespace

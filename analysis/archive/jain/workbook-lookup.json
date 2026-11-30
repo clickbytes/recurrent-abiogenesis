@@ -1,0 +1,52 @@
+{
+  "target": "S5 Sheet1!C457",
+  "s5_population_rows": 467,
+  "literal_matches_in_all_s5": [
+    457
+  ],
+  "samples": [
+    {
+      "day": 1,
+      "s5_rows": [
+        439,
+        440,
+        441,
+        442
+      ],
+      "candidate_4_length_nt": 59,
+      "exact_matches_to_C457": [],
+      "s9_row": 71,
+      "s9_read_count": 4315340,
+      "ena_run": "SRR10059938",
+      "biosample": "SAMN12668358"
+    },
+    {
+      "day": 5,
+      "s5_rows": [
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468
+      ],
+      "candidate_4_length_nt": 87,
+      "exact_matches_to_C457": [
+        457
+      ],
+      "s9_row": 72,
+      "s9_read_count": 6650968,
+      "ena_run": "SRR10059936",
+      "biosample": "SAMN12668359"
+    }
+  ]
+}
