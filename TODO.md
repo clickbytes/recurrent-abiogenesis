@@ -1,12 +1,38 @@
 # Outstanding work
 
-State at **v5.11**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.12**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
 - **[blocked]** waiting on an answer from outside this document set
 - **[decide]** needs the author's judgement, not more work
 - **[work]** can be done now by whoever picks it up
+
+---
+
+## What is open now (version 5.12)
+
+The one current list. Everything below it is either the standing work list of earlier versions or, from "Log of passes" on, a dated log in which later sections supersede earlier ones.
+
+**Needs the author.**
+
+- Q-034: which reading of *rung* is meant for prokaryotes and eukaryotes.
+- Q-029: whether the paper claims the third or the fourth meaning of *new*; with it, whether the abstract and the fourteen lines are reorganised by step of the axis.
+- D-0030 (the axis) and D-0031 (what shows propagation) were taken under general approval and stand until the author says otherwise.
+- The older `[decide]` items of section 1 below.
+
+**Found and not yet entered** (a pass stopped part-way in version 5.11; details in the last section of this file): the paper naming the entity of register R4; support for the identification of R5; a rejection of `legendre2018` to be reversed; three title matches to adopt; a secondary source for the details of clue 9.1.
+
+**Needs reading, by a person or in a later pass.**
+
+- Thirteen clues whose sources have no reading level, and the clues read only to the opening of an abstract.
+- Clue 6.5's phrase "all tested viruses"; clue 1.6's range, which disagrees with its source's abstract; the depth and the worm of clue 9.1.
+- Register R3, which gives no name to search by.
+
+**Smaller.**
+
+- The field name `stage` against Section 27's Stages; the term *origin* under D-0027, searched but not read for.
+- The stale local worktree of the functional-memory branch at `D:/Git/life-functional-memory`; harmless, and the author's to update or remove.
 
 ---
 
@@ -73,7 +99,7 @@ Read this before choosing anything below, because it decides what is worth doing
 - **No rate has been measured, by anyone, and there is no bound.** The rate this paper computed in v3.6 was computed over a preincubation and is withdrawn. For published searches, the detection probability needed to bound one event per litre-year runs from 5.5 to 219, where 1 is the maximum.
 - **No test in the programme is proof against arrival** (Q-024, refuted in v4.0).
 - **V12 cannot support V10** (D-0021): an acquisition of competence is not an independent origin.
-- **Not one of the 81 clues rests on a source this repository can show was read in full** (Section 19.2a).
+- ~~**Not one of the 81 clues rests on a source this repository can show was read in full** (Section 19.2a).~~ No longer true since version 5.8; Section 19.2a renders the current distribution. Most clues still rest on nothing deeper than an abstract.
 - What does stand: RNA copied in trans for one laboratory variant; intermolecular extension by a cellular polymerase; amplifiable molecules forming from fragments that cannot amplify, at about 10⁻⁷ per molecule; one measured rate of a new heritable state, in yeast.
 
 The hypothesis is neither refuted nor supported. The work below is ordered by what could change that.
@@ -206,6 +232,10 @@ Kept here so that this file is not read as the whole picture.
 | v3.9 | Q-028 answered: the template-free reports are not one mechanism. L3 lowered; no record at level 4. Q-026b answered: required detection probability exceeds 1 for every published search checked. The supplement of Jain 2020 read |
 | v4.0 | The rate from the 1997 experiment withdrawn; Q-024 refuted; V12 separated from V10 (D-0021); the rate model's defect recorded (D-0020) |
 | v4.1 | Every section, atom and document brought into line with the above; Q-028's answer written into its own record; two checks added for defects that had reached tagged versions |
+
+## Log of passes, oldest first
+
+Each section below was true as of the version in its heading. Where two disagree, the later one holds, and the list at the top of this file is the current state.
 
 ## Found while translating (versions 5.1.2 to 5.3.1), recorded in version 5.4, not repaired
 

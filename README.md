@@ -44,7 +44,7 @@ Each track preserves its assumptions, negative results, provenance and unresolve
 
 ## Asking the repository about itself
 
-The records come in six kinds, and `git diff` shows text where the question is usually about meaning. `python life.py` answers that:
+The records come in several kinds, and `git diff` shows text where the question is usually about meaning. `python life.py` answers that:
 
 | | |
 | --- | --- |
@@ -64,7 +64,7 @@ The records come in six kinds, and `git diff` shows text where the question is u
 
 `life diff` exists because the revision history was being written from memory. Its output is the row. `tools/compile.py` exists for the same reason one step out: a briefing for an outside reader had been written by hand three times, each time from memory, and one of those told an auditor that three laboratory systems record a watched origin — a version after the register had stopped supporting any. The brief is generated, and its own first run found three defects in the repository it describes.
 
-Its more uncomfortable facts came from these commands rather than from reading. `life orphans`: 28 of 81 claims underpin no conjecture, and 19 of 28 questions unblock nothing. `life levels`: three register records carried the paper's highest evidentiary level on sources read only as abstracts, for four versions, because records named no source in any field a tool could read — and once they did, **no record was left at that level**. `life provenance`: not one of the 81 clues rests on a source the repository can show was read in full. `life stat`: a question reported as answered in a commit message whose own record still said open.
+Its more uncomfortable facts came from these commands rather than from reading. `life orphans`, when first run: 28 of 81 claims underpinned no conjecture, and 19 of 28 questions unblocked nothing. `life levels`: three register records carried the paper's highest evidentiary level on sources read only as abstracts, for four versions, because records named no source in any field a tool could read — and once they did, **no record was left at that level**. `life provenance`, at version 3.8: not one of the 81 clues rested on a source the repository could show was read in full, which stayed true until version 5.6. Run the commands for today's figures. `life stat`: a question reported as answered in a commit message whose own record still said open.
 
 ## Guarding the build
 

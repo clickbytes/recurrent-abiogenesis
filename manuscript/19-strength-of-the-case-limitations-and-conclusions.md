@@ -69,7 +69,7 @@ The seven clues that carry most weight:
 
 A convention of this project is that a citation carries its reading level: full text, abstract, search extract, or secondary. Version 3.6 showed what happens when that is not computable. Three register records had carried the paper's highest evidentiary level for four versions on sources read only as abstracts, and the defect was invisible because records recorded no source in any machine-readable field — so only an outside audit could find it.
 
-Version 3.8 asked the same question of the clues, where it matters more, and the answer is worse.
+Version 3.8 asked the same question of the clues, where it matters more, and the answer is worse. The table that follows is the answer **as it stood in version 3.8**; the current one is rendered below it.
 
 | Of 81 clues, the best source is | Count |
 | --- | --- |
@@ -79,11 +79,15 @@ Version 3.8 asked the same question of the clues, where it matters more, and the
 | cited, but with no reading level recorded | 73 |
 | not cited at all, with the reason given in the clue | 4 |
 
-**Nine clues out of 81 discriminate between this hypothesis and the standard view, and for all nine the reading level of every source is unrecorded or the clue cites nothing.** Not one of the eighty-one rests on a source this repository can show was read in full.
+~~**Nine clues out of 81 discriminate between this hypothesis and the standard view, and for all nine the reading level of every source is unrecorded or the clue cites nothing.** Not one of the eighty-one rests on a source this repository can show was read in full.~~ **True from version 3.8 to version 5.6; no longer true, and struck in version 5.12.** From version 5.6.1 sources were read where they could be reached. The state at this build, rendered from the records and not typed:
+
+<!-- provenance -->
+
+A reading level of abstract here usually means that the abstract was retrieved and its opening compared with the clue, not that every detail of the clue was checked against it; the annotations in `references.bib` say which.
 
 Three things this does not mean, because the distinction matters. It does not mean the sources were not read: much of the material was read, and the record of how far was simply never kept in a form anything could check. It does not mean the claims are wrong. And it is not a new weakness — it is an old one made visible, which is the only kind this project can act on.
 
-What it does mean is that the paper cannot presently support a statement of the form *this clue is graded A because the primary report was read*. Fifty clues carry certainty A and for forty-five of them the depth of reading behind that grade is unrecorded. Until that is repaired, **the grades are assertions about the literature rather than about our reading of it**, and `python life.py provenance` prints the table above on demand so that the gap cannot close quietly.
+What it does mean is that the paper cannot presently support a statement of the form *this clue is graded A because the primary report was read*. ~~Fifty clues carry certainty A and for forty-five of them the depth of reading behind that grade is unrecorded.~~ (As of version 3.8; struck in version 5.12. The rendered table above gives the present distribution.) For most clues the reading behind the grade is still no deeper than an abstract. Until that is repaired, **the grades are assertions about the literature rather than about our reading of it**, and `python life.py provenance` prints the table above on demand so that the gap cannot close quietly.
 
 ### 19.3 Conclusions
 

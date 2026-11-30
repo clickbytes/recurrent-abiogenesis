@@ -29,7 +29,7 @@
 <h1>Recurrent Abiogenesis on Earth</h1>
 <p>Nov 29, 2026 · @KeaneV</p>
 <p><strong>What if life is still arising? A hypothesis, its case file, its null model and what would refute it</strong></p>
-<p>Version 5.11. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.</p>
+<p>Version 5.12. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.</p>
 <h2>Abstract</h2>
 <p>We propose that life is still arising on Earth, and that the reason we see a single tree of life is that only one beginning ever gained the capacity to evolve without limit. In short: life arises often; life able to evolve without limit arose once. <strong>The proposal is not established by anything in this paper, and the paper says below exactly how far short of it the record falls.</strong></p>
 <p>The question is posed as a rate rather than a verdict. Let <em>r(t)</em> be the rate at which hereditary systems originate per litre-year of suitable setting. The dispute is usually framed as <em>once</em> against <em>now</em>, which forces a claim about the present out of evidence about the past; framed as a rate it becomes a question about the upper bound on <em>r</em> in each epoch, and it admits the possibility that <em>r</em> fell to zero and recovered. No epoch has a bound low enough to exclude origination. <s>The bound for the present is the weakest of all.</s> <strong>For the present there is no bound at all</strong> (corrected in versions 3.4 and 3.9): no search has reported the exposure a bound requires, and for the published searches whose volumes and durations are stated, the detection probability needed to bound even one event per litre-year runs from 5.5 to 219, where the largest possible value is 1. That is the paper&#x27;s claim, and it is weaker than its title.</p>
@@ -744,7 +744,7 @@
 <p><strong><em>Still</em>, <em>often</em> and <em>without interruption</em> are three burdens, and the paper meets none of them</strong> (Section 1.4a).</p>
 <h3>19.2a How far the sources were read, which this paper could not say until version 3.8</h3>
 <p>A convention of this project is that a citation carries its reading level: full text, abstract, search extract, or secondary. Version 3.6 showed what happens when that is not computable. Three register records had carried the paper&#x27;s highest evidentiary level for four versions on sources read only as abstracts, and the defect was invisible because records recorded no source in any machine-readable field — so only an outside audit could find it.</p>
-<p>Version 3.8 asked the same question of the clues, where it matters more, and the answer is worse.</p>
+<p>Version 3.8 asked the same question of the clues, where it matters more, and the answer is worse. The table that follows is the answer <strong>as it stood in version 3.8</strong>; the current one is rendered below it.</p>
 <table><thead><tr><th>Of 81 clues, the best source is</th><th>Count</th></tr></thead><tbody>
 <tr><td>read in full</td><td>0</td></tr>
 <tr><td>an abstract</td><td>3</td></tr>
@@ -752,9 +752,18 @@
 <tr><td>cited, but with no reading level recorded</td><td>73</td></tr>
 <tr><td>not cited at all, with the reason given in the clue</td><td>4</td></tr>
 </tbody></table>
-<p><strong>Nine clues out of 81 discriminate between this hypothesis and the standard view, and for all nine the reading level of every source is unrecorded or the clue cites nothing.</strong> Not one of the eighty-one rests on a source this repository can show was read in full.</p>
+<p><s><strong>Nine clues out of 81 discriminate between this hypothesis and the standard view, and for all nine the reading level of every source is unrecorded or the clue cites nothing.</strong> Not one of the eighty-one rests on a source this repository can show was read in full.</s> <strong>True from version 3.8 to version 5.6; no longer true, and struck in version 5.12.</strong> From version 5.6.1 sources were read where they could be reached. The state at this build, rendered from the records and not typed:</p>
+<table><thead><tr><th>Of 81 clues, the best source is</th><th>Count</th><th>Of the 9 that discriminate</th></tr></thead><tbody>
+<tr><td>read in full</td><td>6</td><td>4</td></tr>
+<tr><td>an abstract</td><td>59</td><td>5</td></tr>
+<tr><td>a search extract</td><td>2</td><td>0</td></tr>
+<tr><td>secondary</td><td>0</td><td>0</td></tr>
+<tr><td>cited, but with no reading level recorded</td><td>13</td><td>0</td></tr>
+<tr><td>not cited at all, with the reason given in the clue</td><td>1</td><td>0</td></tr>
+</tbody></table>
+<p>A reading level of abstract here usually means that the abstract was retrieved and its opening compared with the clue, not that every detail of the clue was checked against it; the annotations in <code>references.bib</code> say which.</p>
 <p>Three things this does not mean, because the distinction matters. It does not mean the sources were not read: much of the material was read, and the record of how far was simply never kept in a form anything could check. It does not mean the claims are wrong. And it is not a new weakness — it is an old one made visible, which is the only kind this project can act on.</p>
-<p>What it does mean is that the paper cannot presently support a statement of the form <em>this clue is graded A because the primary report was read</em>. Fifty clues carry certainty A and for forty-five of them the depth of reading behind that grade is unrecorded. Until that is repaired, <strong>the grades are assertions about the literature rather than about our reading of it</strong>, and <code>python life.py provenance</code> prints the table above on demand so that the gap cannot close quietly.</p>
+<p>What it does mean is that the paper cannot presently support a statement of the form <em>this clue is graded A because the primary report was read</em>. <s>Fifty clues carry certainty A and for forty-five of them the depth of reading behind that grade is unrecorded.</s> (As of version 3.8; struck in version 5.12. The rendered table above gives the present distribution.) For most clues the reading behind the grade is still no deeper than an abstract. Until that is repaired, <strong>the grades are assertions about the literature rather than about our reading of it</strong>, and <code>python life.py provenance</code> prints the table above on demand so that the gap cannot close quietly.</p>
 <h3>19.3 Conclusions</h3>
 <p>The question whether life is still arising on Earth is usually closed by pointing to the single tree of life. This paper has argued that the tree records something narrower: the descendants of the one lineage that became able to evolve without limit.</p>
 <p>Below that threshold, hereditary systems exist on several carriers, some have no known ancestry, their ages have not been measured, and the error load of every one of them is pinned within reach of a limit they cannot cross. Theory explains why such systems would stay simple for as long as they exist, and the one case where the limit was crossed shows that crossing it took a specific invention.</p>
@@ -1349,6 +1358,13 @@
 <p>The distribution is the point of keeping the record. Of 47 rows, 12 cut against the hypothesis and 6 cut for it. A reader deciding how much weight to give the paper&#x27;s own judgement should use that ratio rather than any single section.</p>
 <h3>H.0 Changes by version, newest first</h3>
 <p>One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.</p>
+<h4>Version 5.12</h4>
+<p>A closing pass before further work: no new source and no new record.</p>
+<table><thead><tr><th>Change</th><th>Cut</th></tr></thead><tbody>
+<tr><td><strong>Section 19.2a said that not one clue rests on a source read in full, and its table said &quot;read in full: 0&quot;, after both had stopped being true in version 5.8.</strong> The table was typed by hand in version 3.8. It is now labelled as the state of that version, the two present-tense sentences are struck through, and the current distribution is rendered from the records at each build</td><td>against</td></tr>
+<tr><td>The same sentence stood in <code>CLAUDE.md</code>, the README and the working list, and is corrected in each. The README&#x27;s counts from <code>life orphans</code> are marked as the figures of the version that found them</td><td>against</td></tr>
+<tr><td><code>TODO.md</code> had grown fourteen dated sections, several superseded by later ones. It now opens with one list of what is open, and the dated sections are marked as a log in which the later holds</td><td>neutral</td></tr>
+</tbody></table>
 <h4>Version 5.11</h4>
 <table><thead><tr><th>Change</th><th>Cut</th></tr></thead><tbody>
 <tr><td><strong>Q-034 is raised</strong>: whether prokaryotes and eukaryotes are two rungs, and in which sense. As a limit on heredity, the ladder of Section 3, they are on the same rung. As a step of integration, the third meaning of <em>new</em>, the eukaryotic cell is a different one, reached inside one lineage. Either way it concerns the second or third meaning and cannot count toward the paper&#x27;s claim. Status proposed; the first step is the author saying which reading he means</td><td>neutral</td></tr>

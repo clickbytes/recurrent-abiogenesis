@@ -435,6 +435,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.12
+
+A closing pass before further work: no new source and no new record.
+
+| Change | Cut |
+| --- | --- |
+| **Section 19.2a said that not one clue rests on a source read in full, and its table said "read in full: 0", after both had stopped being true in version 5.8.** The table was typed by hand in version 3.8. It is now labelled as the state of that version, the two present-tense sentences are struck through, and the current distribution is rendered from the records at each build | against |
+| The same sentence stood in `CLAUDE.md`, the README and the working list, and is corrected in each. The README's counts from `life orphans` are marked as the figures of the version that found them | against |
+| `TODO.md` had grown fourteen dated sections, several superseded by later ones. It now opens with one list of what is open, and the dated sections are marked as a log in which the later holds | neutral |
+
 #### Version 5.11
 
 | Change | Cut |

@@ -149,6 +149,38 @@ def render_entities():
     return "\n".join(out)
 
 
+def render_provenance():
+    """How far the best source under each clue was read, from the records.
+
+    Section 19.2a carried this table typed by hand as of version 3.8 and it
+    stayed at "read in full: 0" for forty versions after that stopped being
+    true. Same ranking as `life provenance`.
+    """
+    import refs
+    bib = refs.load_bib()
+    rank = {"full text": 3, "abstract": 2, "search extract": 1, "secondary": 0}
+    name = {3: "read in full", 2: "an abstract", 1: "a search extract", 0: "secondary",
+            -1: "cited, but with no reading level recorded",
+            -2: "not cited at all, with the reason given in the clue"}
+    tally, disc = {}, {}
+    for _, fm, _ in atoms.load("claims"):
+        if not fm:
+            continue
+        best = -2
+        for key in atoms.aslist(fm, "cites"):
+            level = (bib.get(key) or {}).get("readinglevel")
+            best = max(best, rank.get(level, -1) if level else -1)
+        tally[best] = tally.get(best, 0) + 1
+        if str(fm.get("discriminates")) == "2":
+            disc[best] = disc.get(best, 0) + 1
+    total = sum(tally.values())
+    out = ["| Of %d clues, the best source is | Count | Of the %d that discriminate |"
+           % (total, sum(disc.values())), "| --- | --- | --- |"]
+    for level in sorted(name, reverse=True):
+        out.append("| %s | %d | %d |" % (name[level], tally.get(level, 0), disc.get(level, 0)))
+    return "\n".join(out)
+
+
 def render_physical():
     """The questions that cannot be answered out of data alone.
 
@@ -223,7 +255,7 @@ def read_order(folder):
 def assemble(folder):
     parts, counts = [], {"claims": 0, "questions": 0, "conjectures": 0,
                          "register": 0, "novelty": 0, "physical": 0,
-                         "entities": 0}
+                         "entities": 0, "provenance": 0}
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
@@ -241,7 +273,8 @@ def assemble(folder):
                               ("register", "register", render_register),
                               ("novelty", "novelty", render_novelty),
                               ("physical", "physical", render_physical),
-                              ("entities", "entities", render_entities)):
+                              ("entities", "entities", render_entities),
+                              ("provenance", "provenance", render_provenance)):
             pattern = marker_re(name)
             hits = len(pattern.findall(text))
             if hits:
