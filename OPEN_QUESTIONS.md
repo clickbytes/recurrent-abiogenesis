@@ -7,8 +7,8 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 18 | work can start now |
-| `proposed` | 5 | raised, not yet argued in the manuscript |
-| `answered` | 2 | settled as posed, residual task remains |
+| `proposed` | 4 | raised, not yet argued in the manuscript |
+| `answered` | 3 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
 26 of 95 steps complete across 28 questions.
@@ -385,22 +385,6 @@ Closes when: A depth gradient in unplaceable sequence, and a biogeography that f
 
 Full entry: [`questions/Q-014.md`](questions/Q-014.md)
 
-### [ ] Q-024 · Does the density of a competence signature predict where replicons are found?
-
-**proposed** · threads T-06, T-11 · blocked by Q-023
-
-Where it stands: **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all.
-
-Closes when: A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome.
-
-- [ ] A signature available from Q-023
-- [ ] Prediction registered before the outcome is examined
-- [ ] Scored against hosts with and without known replicons
-
-> ⚠ The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
-
-Full entry: [`questions/Q-024.md`](questions/Q-024.md)
-
 ### [ ] Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
 
 **proposed** · threads T-02, T-13
@@ -448,6 +432,22 @@ Closes when: The published clustering applied to this register's own records, wi
 > ⚠ Structural darkness is concentrated in small clusters of short representatives, which is what divergence beyond recognition predicts and not what a separate genealogy at appreciable abundance predicts.
 
 Full entry: [`questions/Q-003.md`](questions/Q-003.md)
+
+### [~] Q-024 · Does the density of a competence signature predict where replicons are found?
+
+**answered** · threads T-06, T-11 · blocked by Q-023
+
+Where it stands: **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all.
+
+Closes when: A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome.
+
+- [ ] A signature available from Q-023
+- [ ] Prediction registered before the outcome is examined
+- [ ] Scored against hosts with and without known replicons
+
+> ⚠ The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
+
+Full entry: [`questions/Q-024.md`](questions/Q-024.md)
 
 ### [x] Q-011 · For short replicators, is the number of origins recoverable from sequence at all?
 

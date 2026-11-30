@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 3.9. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 4.0. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -17,7 +17,9 @@ Three strengths are distinguished throughout, because they rest on different evi
 
 The proposal rests on an established distinction between hereditary systems whose set of possible states is closed and systems whose set is open. Prions, which evolve without nucleic acid, belong to the first kind. Cells belong to the second. Between them lies a class bounded by copying error: we assemble 50 published mutation rate estimates for 28 entities and show that none carries more than about one error per copy, that RNA replicators sit within a factor of ten of that limit while DNA-based entities sit one to two orders of magnitude below it, and that the two known ways across the gap are a proofreading enzyme or a borrowed ribosome. Under this view, simple hereditary entities are simple because they cannot become anything else.
 
-We give the three rates of birth that have been measured and the three laboratory systems in which the origin of a replicator was watched, assemble fourteen lines of clues from geology, chemistry, virology and every kingdom of cellular life, and state for each line what the standard view predicts instead. **None of the clues is evidence:** each has a standard explanation that has not been excluded, and by our own grading 29 of 81 discriminate nothing at all. The rule the paper applies is that what must be traced is the ancestry of the capacity to replicate and not the ancestry of the sequence; under it, three published systems spanning thirty years record a replicator arising from identified nucleic acid that did not itself replicate, and no natural case reaches the same standard.
+We give the three rates of birth that have been measured and the three laboratory systems ~~in which the origin of a replicator was watched~~ — **a claim this abstract carried until version 4.0 and the register had already stopped supporting; see below** — assemble fourteen lines of clues from geology, chemistry, virology and every kingdom of cellular life, and state for each line what the standard view predicts instead. **None of the clues is evidence:** each has a standard explanation that has not been excluded, and by our own grading 29 of 81 discriminate nothing at all. The rule the paper applies is that what must be traced is the ancestry of the capacity to replicate and not the ancestry of the sequence. ~~Under it, three published systems spanning thirty years record a replicator arising from identified nucleic acid that did not itself replicate, and no natural case reaches the same standard.~~
+
+**Corrected in version 4.0, and it is the paper's largest single retraction. Under that rule, no system in this paper reaches the standard — laboratory or natural.** Two of the three rested on abstracts in which the product's provenance was inferred from its sequence. The third was read in full, and its copying in trans and its identified non-replicating precursor are in *different reactions*, while the paper's own criterion requires them in one experiment. So the paper offers no observed acquisition of the capacity to replicate at all, and the sentence this abstract had been carrying contradicted its own register for one version.
 
 Five results run against the hypothesis and are stated here rather than left to a critic. Of seven historical candidates for independent origin examined to a conclusion, **none resolved in favour of independent origin**, and the last of the seven was closed by a comparison this paper proposed and then ran on itself. Of two sequence analyses the authors carried out, both moved their own best material towards ordinary descent. A literature search against twelve questions the paper had called unasked found four of them already answered, one duplicating a published proposal, and one borrowed from another field. And the model of *r* removes the paper's own scale argument from its support.
 
@@ -127,6 +129,18 @@ Evidence at one level does not establish the next, and every clue in this paper 
 ~~No natural system in this paper's register reaches level 4. Level 4 is reached only by the in vitro systems of Section 4, where the origin is known because it was watched.~~
 
 **Corrected in version 3.9. No system in this paper's register reaches level 4 — natural or laboratory.** The three laboratory records that carried it were examined one at a time across versions 3.6 and 3.9. Two rested on abstracts in which provenance was inferred from sequence. The third shows copying in trans in one reaction and an identified non-replicating precursor in another, and Section 4.3's part 2 requires them in the same one. **That sentence is the paper's evidential standing in one line, and it is now that no origin in this paper has been watched** — including in vitro. No clue should be read as contradicting it.
+
+### 1.4a Three words, three different burdens
+
+**Version 4.0 separates what the strong claim had been running together.** *Still*, *often* and *without interruption* are not degrees of one assertion; they need different evidence and they fail independently.
+
+| Word | What would establish it | What the paper has |
+| --- | --- | --- |
+| **still** — it happens now | one dated episode in one contemporary setting, with precursor, first distinct copy and a further copy descended from it, and the prior presence or arrival of a competent lineage estimated | nothing |
+| **often** — at an interesting frequency | the above, plus a denominator and a stated threshold below which the answer stops mattering | nothing, and no bound either: required detection probability for published searches runs from 5.5 to 219 where the maximum possible is 1 (Section 9.1) |
+| **without interruption** — it never stopped | a history across epochs, which no present-day observation can supply | nothing |
+
+Two further separations belong here. **An acquisition of the capacity to replicate is not an independent origin** — competence can be assembled from parts that had it before, which is what this paper's own best laboratory case does, so the count of acquisitions may grow while the count of origins stays fixed (D-0021). And **the common ancestry of known cells does not fix how many times the threshold of open-ended evolution was crossed**: many origins with a single preserved genealogy is already consistent with the model of Raup and Valentine, who showed in 1983 that one surviving lineage is a weak constraint on the number of starts.
 
 ### 1.5 Clue cards and two axes of grading
 
@@ -1345,7 +1359,7 @@ So the question survives in a form two steps narrower than it was first written:
 
 **Q23. Do the laboratory products share a recognisable property?** *Status: open.* Raised by the audit of version 3.4, which observed that the five agree in shape: an ordinary molecule that was doing something else becomes a template in the presence of a polymerase already present for another reason. Anything they share is searchable in genomes, which is what makes this worth more than a sixth specimen. *What would close it:* A shared property across RQ135, the transfer-RNA-derived template, the two products of the 1973 and 2001 work, and the DNA-seeded replicons: length, structural class, end chemistry, or a motif. *Caveat:* Two of the five rest on papers not yet obtained (Q-021), so this cannot start before that. A shared property among five laboratory products may reflect the conditions of the laboratory rather than anything general — the null that must be excluded is the one Supplement E.3 already names, that sequence is set by the environment of origin.
 
-**Q24. Does the density of a competence signature predict where replicons are found?** *Status: proposed.* **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all. *What would close it:* A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome. *Caveat:* The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
+**Q24. Does the density of a competence signature predict where replicons are found?** *Status: answered.* **The only test in the programme that influx cannot imitate**, which is why it matters more than its position in the queue suggests. Arrival from outside knows nothing about the sequence composition of a host. If signature density predicts where replicons occur, that is a difference between hypotheses rather than another candidate. Proposed in version 3.4 and dependent on Q-023 producing a signature at all. *What would close it:* A prospective test: signature density measured in host transcriptomes, used to predict which hosts carry replicons, scored against the outcome. *Caveat:* The prediction must be recorded before looking, or it becomes the post-hoc pattern-finding this project has caught itself in before. Host range is confounded with sampling depth, so the comparison needs hosts matched for how well they have been sequenced.
 
 **Q25. Is competence gained and lost within one lineage?** *Status: open.* **The question that decides whether the register is the wrong instrument for a deep reason or a shallow one.** If competence is a state a lineage enters and leaves, then independent origin is not a property of an entity, the register groups things by something none of them has on its own, and D-0016 follows for the whole project rather than for a word. Raised in version 3.4. *What would close it:* One lineage observed to acquire replication competence and later to lose it, or the reverse, with the lineage identity independent of the competence. *Caveat:* Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
 
@@ -1553,6 +1567,8 @@ One of those measurements is a direct observation of the coupling this section i
 
 **And the cell-free fraction is not established as a low-loss setting.** The paper has treated sub-0.22-micrometre filtrate as the place where nothing eats a newcomer. Filtrate retains active enzymes, one experiment found the marker persisting at least ten days in it, and the artificial control water still contained some 3.65 x 10^2 cells per millilitre. The matched comparison that would settle it — whole water against filtrate, scored for loss of a replicator before propagation — has not been done. If it falls monotonically with density, Darwin was right; if it peaks at intermediate density, this paper's reading of Section 8.3 is right; if it is flat, both are wrong. This is question Q9, and version 2.2 adds that it is the only question in the paper whose answer discriminates between the two views *regardless of which way it comes out*.
 
+**A structural defect in this parameterisation, found in version 4.0 and not yet repaired.** Writing the biosphere-assisted rate as *p₀(1 + S)(1 − C)* makes it a multiple of the biosphere-free rate. So **if *p₀* is zero, the assisted rate is zero whatever *S* is** — and the paper then cannot express the possibility it exists to examine: that the remnants of an existing biosphere make origins possible which bare chemistry cannot reach. The formula forbids S2 wherever S3 fails, by its algebra and not by any evidence. A repair means an additive term that does not vanish with *p₀*, which is a reformulation and so a decision; D-0020 records the defect and declines to make the repair in the same version that found it.
+
 **S3 and S2 are the same formula with different values.** Strength S3 asks about *p₀*; strength S2 asks about *p₀(1 + S)(1 − C)* with *S* large. They are not two claims of different boldness but one quantity evaluated in two settings, which is what Supplement F.2 was reaching for when it said V2 is V10 seen from the side of chemistry.
 
 **Intermittency gets a mechanism.** *r* falls to zero if any factor does. *n · v* can fall to zero when a setting disappears; *C* can approach 1 when the biosphere becomes dense and ubiquitous; *S* can fall when productivity collapses. So a gap requires no special event, and the four readings of Section 1.1 correspond to four histories of these factors rather than to four metaphysical positions.
@@ -1692,11 +1708,19 @@ It is not *p*. D-0019 names what Q-022 measures: the rate of a defined transitio
 
 And it is not the first. **The measurement with a numerator and a denominator already exists, in the 1997 paper this project cited for something else.** Read in full text in version 3.6: *up to 150 RNA colonies could be seen when 2.7 × 10⁹ molecules (4.5 fmol) each of the 5' and 3' fragments were incubated together in a 10 µl aliquot*, preincubated 45 minutes. That is 150 events in 7.5 × 10⁻⁶ litre-hours, and `analysis/exposure.py` computes what follows:
 
+~~| Effective exposure | 7.5 × 10⁻⁶ L·h |~~ ~~| Rate of acquisition of amplifiability | 2.0 × 10⁷ per L·h |~~
+
+**Withdrawn in version 4.0. The rate was computed over the wrong interval, and the evidence against it is a sentence this paper had already quoted.** The figure legend reads: fragments *"preincubated separately or in a mixture in a Mg²⁺-free buffer during 45 min"*. Those forty-five minutes are **before contact with the replicase, in a buffer without the magnesium the enzyme needs** — and the authors allow that what forms in them may be no more than a non-covalent association of the two fragments. Dividing the maximum colony yield by a preincubation is not a measured rate of anything.
+
+What may be quoted is what the paper reports, with no time denominator at all:
+
 | Quantity | Value |
 | --- | --- |
-| Effective exposure, at the most favourable q of 1 | 7.5 × 10⁻⁶ L·h |
-| Rate of acquisition of amplifiability | 2.0 × 10⁷ per L·h |
-| Per supplied fragment molecule | 5.56 × 10⁻⁸ per 45 min, which the authors state as about 10⁻⁷ |
+| Colonies, at most | 150 |
+| Molecules of each fragment supplied | 2.7 × 10⁹ |
+| Per supplied fragment molecule | 5.56 × 10⁻⁸, which the authors state as about 10⁻⁷ |
+
+**So the project has no measured rate from anyone, including this.** Version 3.6 announced that Stage 1 was a second measurement rather than a first; version 4.0 withdraws that too. It is a first, and it has not been made.
 
 Three caveats, and they are what make it a precedent rather than an answer. The pool was **supplied** at 2.7 × 10⁹ molecules of each fragment, so this is a rate in a setting built to produce the event. The enzyme is Qβ replicase and the fragments are halves of a known replicon, so the material already had the architecture. And the mechanism is recombination, which version 3.6 stops treating as a false positive — the audit is right that it may be how competence is actually acquired, and the same paper's controls exclude DNA traces as its source.
 
@@ -1706,9 +1730,13 @@ What this changes: Stage 1 is not a first measurement but a **second, under cond
 
 **Stage 3 — the environment, with an expected yield.** Only now does a search of nature have a denominator: with effective exposure known, the bound is 2.996/E. This replaces Section 20 as the end of the programme rather than its centre. Q-026 asks for E of every search already run, since without it no bound exists at all.
 
-### 27.4 The one prediction influx cannot imitate
+### 27.4 ~~The one prediction influx cannot imitate~~ — refuted in version 4.0
 
-Stage 2 yields what the programme has lacked from the start: **a prospective prediction that arrival cannot mimic.** Influx knows nothing about the sequence composition of a host. If the density of a competence signature in a transcriptome predicts where replicons are found, that is a difference between hypotheses rather than another specimen. Q-024.
+~~Stage 2 yields a prospective prediction that arrival cannot mimic. Influx knows nothing about the sequence composition of a host.~~
+
+**Wrong, and refuted in version 4.0 by a two-line counterexample.** Arrivals land everywhere but *persist longer* where host composition suits them. With zero local births, signature density then predicts replicon presence exactly as the hypothesis says it should. Influx plus differential persistence imitates the prediction perfectly, and the same confusion runs the other way too: a longer-lasting precursor has more time to make a first transmission, so persistence can imitate frequent births on both sides of the event. The FM-001 research branch gives the formal case — two states with sixfold different fluxes surviving the turnover of 99.9 percent of the material, in a model with no offspring in it.
+
+What survives is conditional: signature density remains a prediction of the hypothesis, but testing it requires measuring **differential persistence** in the same hosts first, and without that a positive result means nothing. **The programme has no influx-proof test.** Q-024.
 
 ### 27.5 What this costs, stated plainly
 

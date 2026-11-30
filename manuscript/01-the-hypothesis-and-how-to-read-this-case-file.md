@@ -79,6 +79,18 @@ Evidence at one level does not establish the next, and every clue in this paper 
 
 **Corrected in version 3.9. No system in this paper's register reaches level 4 — natural or laboratory.** The three laboratory records that carried it were examined one at a time across versions 3.6 and 3.9. Two rested on abstracts in which provenance was inferred from sequence. The third shows copying in trans in one reaction and an identified non-replicating precursor in another, and Section 4.3's part 2 requires them in the same one. **That sentence is the paper's evidential standing in one line, and it is now that no origin in this paper has been watched** — including in vitro. No clue should be read as contradicting it.
 
+### 1.4a Three words, three different burdens
+
+**Version 4.0 separates what the strong claim had been running together.** *Still*, *often* and *without interruption* are not degrees of one assertion; they need different evidence and they fail independently.
+
+| Word | What would establish it | What the paper has |
+| --- | --- | --- |
+| **still** — it happens now | one dated episode in one contemporary setting, with precursor, first distinct copy and a further copy descended from it, and the prior presence or arrival of a competent lineage estimated | nothing |
+| **often** — at an interesting frequency | the above, plus a denominator and a stated threshold below which the answer stops mattering | nothing, and no bound either: required detection probability for published searches runs from 5.5 to 219 where the maximum possible is 1 (Section 9.1) |
+| **without interruption** — it never stopped | a history across epochs, which no present-day observation can supply | nothing |
+
+Two further separations belong here. **An acquisition of the capacity to replicate is not an independent origin** — competence can be assembled from parts that had it before, which is what this paper's own best laboratory case does, so the count of acquisitions may grow while the count of origins stays fixed (D-0021). And **the common ancestry of known cells does not fix how many times the threshold of open-ended evolution was crossed**: many origins with a single preserved genealogy is already consistent with the model of Raup and Valentine, who showed in 1983 that one surviving lineage is a weak constraint on the number of starts.
+
 ### 1.5 Clue cards and two axes of grading
 
 Every clue is recorded with what was observed, how it reads under the hypothesis, the standard explanation, and its source. Each line ends with the test that would upgrade it.

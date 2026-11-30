@@ -49,11 +49,19 @@ It is not *p*. D-0019 names what Q-022 measures: the rate of a defined transitio
 
 And it is not the first. **The measurement with a numerator and a denominator already exists, in the 1997 paper this project cited for something else.** Read in full text in version 3.6: *up to 150 RNA colonies could be seen when 2.7 × 10⁹ molecules (4.5 fmol) each of the 5' and 3' fragments were incubated together in a 10 µl aliquot*, preincubated 45 minutes. That is 150 events in 7.5 × 10⁻⁶ litre-hours, and `analysis/exposure.py` computes what follows:
 
+~~| Effective exposure | 7.5 × 10⁻⁶ L·h |~~ ~~| Rate of acquisition of amplifiability | 2.0 × 10⁷ per L·h |~~
+
+**Withdrawn in version 4.0. The rate was computed over the wrong interval, and the evidence against it is a sentence this paper had already quoted.** The figure legend reads: fragments *"preincubated separately or in a mixture in a Mg²⁺-free buffer during 45 min"*. Those forty-five minutes are **before contact with the replicase, in a buffer without the magnesium the enzyme needs** — and the authors allow that what forms in them may be no more than a non-covalent association of the two fragments. Dividing the maximum colony yield by a preincubation is not a measured rate of anything.
+
+What may be quoted is what the paper reports, with no time denominator at all:
+
 | Quantity | Value |
 | --- | --- |
-| Effective exposure, at the most favourable q of 1 | 7.5 × 10⁻⁶ L·h |
-| Rate of acquisition of amplifiability | 2.0 × 10⁷ per L·h |
-| Per supplied fragment molecule | 5.56 × 10⁻⁸ per 45 min, which the authors state as about 10⁻⁷ |
+| Colonies, at most | 150 |
+| Molecules of each fragment supplied | 2.7 × 10⁹ |
+| Per supplied fragment molecule | 5.56 × 10⁻⁸, which the authors state as about 10⁻⁷ |
+
+**So the project has no measured rate from anyone, including this.** Version 3.6 announced that Stage 1 was a second measurement rather than a first; version 4.0 withdraws that too. It is a first, and it has not been made.
 
 Three caveats, and they are what make it a precedent rather than an answer. The pool was **supplied** at 2.7 × 10⁹ molecules of each fragment, so this is a rate in a setting built to produce the event. The enzyme is Qβ replicase and the fragments are halves of a known replicon, so the material already had the architecture. And the mechanism is recombination, which version 3.6 stops treating as a false positive — the audit is right that it may be how competence is actually acquired, and the same paper's controls exclude DNA traces as its source.
 
@@ -63,9 +71,13 @@ What this changes: Stage 1 is not a first measurement but a **second, under cond
 
 **Stage 3 — the environment, with an expected yield.** Only now does a search of nature have a denominator: with effective exposure known, the bound is 2.996/E. This replaces Section 20 as the end of the programme rather than its centre. Q-026 asks for E of every search already run, since without it no bound exists at all.
 
-### 27.4 The one prediction influx cannot imitate
+### 27.4 ~~The one prediction influx cannot imitate~~ — refuted in version 4.0
 
-Stage 2 yields what the programme has lacked from the start: **a prospective prediction that arrival cannot mimic.** Influx knows nothing about the sequence composition of a host. If the density of a competence signature in a transcriptome predicts where replicons are found, that is a difference between hypotheses rather than another specimen. Q-024.
+~~Stage 2 yields a prospective prediction that arrival cannot mimic. Influx knows nothing about the sequence composition of a host.~~
+
+**Wrong, and refuted in version 4.0 by a two-line counterexample.** Arrivals land everywhere but *persist longer* where host composition suits them. With zero local births, signature density then predicts replicon presence exactly as the hypothesis says it should. Influx plus differential persistence imitates the prediction perfectly, and the same confusion runs the other way too: a longer-lasting precursor has more time to make a first transmission, so persistence can imitate frequent births on both sides of the event. The FM-001 research branch gives the formal case — two states with sixfold different fluxes surviving the turnover of 99.9 percent of the material, in a model with no offspring in it.
+
+What survives is conditional: signature density remains a prediction of the hypothesis, but testing it requires measuring **differential persistence** in the same hosts first, and without that a positive result means nothing. **The programme has no influx-proof test.** Q-024.
 
 ### 27.5 What this costs, stated plainly
 

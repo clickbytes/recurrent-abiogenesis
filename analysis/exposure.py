@@ -74,15 +74,16 @@ def report(label, volume_l, hours, reactions=1, q=None, events=None, note=""):
 
 
 CASES = [
-    # The one measurement in this literature that has both a numerator and a
-    # denominator. Chetverin and colleagues, Cell 1997, read in full text:
-    # "up to 150 RNA colonies could be seen when 2.7 x 10^9 molecules
-    # (4.5 fmol) each of the 5' and 3' fragments were incubated together in a
-    # 10 microlitre aliquot", preincubated 45 min.
-    dict(label="Chetverin 1997, recombination of RQ135 fragments (Qbeta replicase)",
-         volume_l=10e-6, hours=45 / 60.0, reactions=1, events=150,
-         note="pool supplied at 2.7e9 molecules of each fragment; this is a rate "
-              "in a setting with a deliberately supplied pool, not a natural rate"),
+    # The Chetverin 1997 case was carried here from version 3.6 as "the one
+    # measurement with a numerator and a denominator". Version 4.0 withdrew it:
+    # the 45 minutes are a PREINCUBATION in magnesium-free buffer, before the
+    # replicase is present, and the authors allow that only a non-covalent
+    # association of the two fragments forms in them. Dividing a colony yield by
+    # a preincubation is not a rate. What the paper supports is a per-molecule
+    # frequency with no time in it: at most 150 colonies from 2.7e9 molecules of
+    # each fragment, about 1e-7 per molecule. It is not a case here because this
+    # module computes exposures, and that experiment has none.
+    #
     # An illustrative design for Q-022, to show what scale buys.
     dict(label="Q-022 as sketched: 100 reactions of 10 uL for 24 h",
          volume_l=10e-6, hours=24.0, reactions=100, events=None),
@@ -109,14 +110,18 @@ def required_q(volume_l, hours, reactions=1, target_per_litre_year=1.0):
 
 
 # The surveys checked in the cis/trans and exposure audit of v3.9. Volumes and
-# durations are what the papers and their sample registries state; the audit
-# records the queries. Two further surveys -- Zheludev 2024 and Lee 2022 -- are
-# omitted deliberately: they aggregate millions of public datasets with no
-# common volume-time at all, so no E can be formed for them, which is itself
-# the finding.
+# durations are what the papers and their sample registries state. Two further
+# surveys -- Zheludev 2024 and Lee 2022 -- are omitted deliberately: they
+# aggregate millions of public datasets with no common volume-time at all, so
+# no exposure can be formed for them, which is itself the finding.
+#
+# Version 4.0 adds the warning that applies to every row: the duration is the
+# time each litre was actually observed, not the length of the campaign. The
+# same confusion, applied to a preincubation, produced the rate this project
+# withdrew from Section 27.3.
 SURVEYS = [
     ("Lopez-Simon 2025, 159 samples of 10 L, 15 min filtration each",
-     10e-3 * 1000, 0.25, 159),
+     10.0, 0.25, 159),
     ("Tara station 152, 10 L over 48 h", 10.0, 48.0, 1),
     ("Tara station 152, the whole 100 L mesocosm", 100.0, 48.0, 1),
     ("Wolf 2020, 10 L concentrate over 12 h", 10.0, 12.0, 1),
@@ -137,10 +142,11 @@ def survey_table():
             "  could make that search bound the target rate. Bounding 1 event per",
             "  litre-year at q = 1 needs at least %.3f litre-years of exposure." % Z95,
             "",
-            "  Caveat that limits all of it: none of these searches had zero events by",
-            "  this project's definition, because their endpoint was sequence detection",
-            "  and not an acquisition of replication competence. So the figures bound",
-            "  the FORM of the argument, not the rate."]
+            "  Two caveats, and both limit all of it. None of these searches had zero",
+            "  events by this project's definition, because their endpoint was sequence",
+            "  detection and not an acquisition of replication competence. And the",
+            "  duration must be the time each litre was observed, not the length of the",
+            "  campaign. So the figures bound the FORM of the argument, not the rate."]
     return "\n".join(out)
 
 
@@ -151,12 +157,14 @@ def main(argv):
     for c in CASES:
         out.append(report(**c))
         out.append("")
-    # The per-molecule figure, which is the form the 1997 paper itself used.
+    # The per-molecule figure, which is the only form the 1997 paper supports.
     n, m = 150, 2.7e9
-    out += ["Per supplied molecule, the form the 1997 paper used:",
-            "  %d colonies / %.3g molecules = %.4e per fragment molecule "
-            "per 45 min" % (n, m, n / m),
+    out += ["Per supplied molecule, the only form the 1997 paper supports:",
+            "  %d colonies / %.3g molecules = %.4e per fragment molecule"
+            % (n, m, n / m),
             "  the paper states this as approximately 1e-7",
+            "  NO time denominator: the 45 min often attached to it is a",
+            "  preincubation in magnesium-free buffer, before the replicase.",
             "",
             "What this module cannot do",
             "-" * 26,

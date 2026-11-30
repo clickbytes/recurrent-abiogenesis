@@ -9,7 +9,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 | `full-text` | 12 |
 | `abstract` | 32 |
 | `search-extract` | 5 |
-| `secondary` | 25 |
+| `secondary` | 26 |
 | `unstated` | 124 |
 
 ## Entries
@@ -173,6 +173,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`raoult2008`** — Nanobacteria are mineralo fetuin complexes
 - **`ratcliff2012`** — Experimental evolution of multicellularity
 - **`raup1983`** — Multiple origins of life
+- **`raupvalentine1983`** — Multiple origins of life `[secondary]`
 - **`reaves2012`** — Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells
 - **`sabin2020`** — A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex
 - **`sadiq2022`** — Resolving deep evolutionary relationships within the RNA virus phylum Lenarviricota `[full-text]`
