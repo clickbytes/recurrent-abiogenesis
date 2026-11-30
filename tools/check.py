@@ -92,13 +92,13 @@ def main():
     for group in (*groups, fm_questions):
         for path, fm, _ in group:
             if fm is None:
-                fail("frontmatter", "%s has no frontmatter" % path)
+                fail("frontmatter", "%s nie ma nagłówka z polami" % path)
                 continue
             for field in REQUIRED.get(fm.get("kind"), []):
                 if field not in fm:
-                    fail("frontmatter", "%s (%s) lacks %s" % (path, fm.get("kind"), field))
+                    fail("frontmatter", "%s (%s) nie ma pola %s" % (path, fm.get("kind"), field))
     if not failed("frontmatter"):
-        ok("frontmatter", "%d atoms, all with the fields their kind requires"
+        ok("frontmatter", "%d rekordów, każdy z polami wymaganymi dla swojego rodzaju"
            % (sum(len(g) for g in groups) + len(fm_questions)))
 
     # grades
@@ -113,27 +113,27 @@ def main():
         want_power = {str(k): v for k, v in ec.get("by_power", {}).items()}
         want_cert = ec.get("certainty_at_power_2", {})
         if ec.get("total") != len(claims):
-            fail("grades", "EXPECT.json says %s claims, the atoms number %d"
+            fail("grades", "EXPECT.json podaje %s przesłanek, a rekordów jest %d"
                  % (ec.get("total"), len(claims)))
         if dict(power) != want_power:
-            fail("grades", "by power the atoms give %s, EXPECT.json says %s"
+            fail("grades", "według mocy rekordy dają %s, a EXPECT.json podaje %s"
                  % (dict(sorted(power.items())), want_power))
         if dict(cert_at_2) != want_cert:
-            fail("grades", "certainty at power 2: atoms give %s, EXPECT.json says %s"
+            fail("grades", "pewność przy mocy 2: rekordy dają %s, a EXPECT.json podaje %s"
                  % (dict(sorted(cert_at_2.items())), want_cert))
         if not failed("grades"):
-            ok("grades", "%d claims: %s at power 2, %s at 1, %s at 0; at power 2: %s"
+            ok("grades", "%d przesłanek: %s o mocy 2, %s o mocy 1, %s o mocy 0; przy mocy 2: %s"
                % (len(claims), power["2"], power["1"], power["0"],
                   ", ".join("%s=%d" % (k, cert_at_2[k]) for k in "ABC")))
     else:
-        fail("grades", "manuscript/EXPECT.json is missing or has no claims block")
+        fail("grades", "brakuje manuscript/EXPECT.json albo nie ma w nim bloku claims")
 
     # counts for conjectures and the register
     if conjectures or records:
         ej, er = expect.get("conjectures", {}), expect.get("register", {})
         natural, hu = [], []
         if conjectures and ej.get("total") != len(conjectures):
-            fail("counts", "EXPECT.json says %s conjectures, the atoms number %d"
+            fail("counts", "EXPECT.json podaje %s przypuszczeń, a rekordów jest %d"
                  % (ej.get("total"), len(conjectures)))
         if records:
             natural = [fm for _, fm, _ in records if fm and fm.get("origin") != "laboratory"]
@@ -144,14 +144,14 @@ def main():
                                         if fm and str(fm.get("level")) == "4")
             for key, value in got.items():
                 if er.get(key) != value:
-                    fail("counts", "register %s: atoms give %d, EXPECT.json says %s"
+                    fail("counts", "rejestr, %s: rekordy dają %d, a EXPECT.json podaje %s"
                          % (key, value, er.get(key)))
         if not failed("counts"):
             bits = []
             if conjectures:
-                bits.append("%d conjectures" % len(conjectures))
+                bits.append("%d przypuszczeń" % len(conjectures))
             if records:
-                bits.append("%d register records, %d natural, %d without a demonstrated host"
+                bits.append("%d wpisów rejestru, %d naturalnych, %d bez wykazanego gospodarza"
                             % (len(records), len(natural), len(hu)))
             ok("counts", "; ".join(bits))
 
@@ -162,10 +162,10 @@ def main():
             phrases += block.get("phrases", [])
     for phrase in phrases:
         if phrase not in man:
-            fail("prose", "the manuscript does not contain %r — a count changed "
-                          "without the sentence that quotes it" % phrase)
+            fail("prose", "w manuskrypcie nie ma zdania %r: liczba zmieniła się "
+                          "bez zdania, które ją podaje" % phrase)
     if phrases and not failed("prose"):
-        ok("prose", "all %d phrases that quote a count are present" % len(phrases))
+        ok("prose", "wszystkie %d zdań podających liczbę są w manuskrypcie" % len(phrases))
 
     # refs
     ids = {
@@ -176,31 +176,31 @@ def main():
     }
     for path, fm, _ in claims:
         if fm and fm["thread"] not in ids["thread"]:
-            fail("refs", "%s points at unknown thread %s" % (path, fm["thread"]))
+            fail("refs", "%s wskazuje nieznany wątek %s" % (path, fm["thread"]))
     for path, fm, _ in questions:
         if not fm:
             continue
         for t in atoms.aslist(fm, "threads"):
             if t not in ids["thread"]:
-                fail("refs", "%s points at unknown thread %s" % (path, t))
+                fail("refs", "%s wskazuje nieznany wątek %s" % (path, t))
         for key in ("blocks", "blocked_by"):
             for q in atoms.aslist(fm, key):
                 if q not in ids["question"]:
-                    fail("refs", "%s %s points at unknown question %s" % (path, key, q))
+                    fail("refs", "%s, pole %s: nieznane pytanie %s" % (path, key, q))
     for path, fm, _ in threads:
         for c in atoms.aslist(fm or {}, "claims"):
             if c not in ids["claim"]:
-                fail("refs", "%s lists unknown claim %s" % (path, c))
+                fail("refs", "%s wymienia nieznaną przesłankę %s" % (path, c))
     for path, fm, _ in decisions:
         for d in atoms.aslist(fm or {}, "supersedes"):
             if d not in ids["decision"]:
-                fail("refs", "%s supersedes unknown decision %s" % (path, d))
+                fail("refs", "%s zastępuje nieznaną decyzję %s" % (path, d))
     for path, fm, _ in conjectures:
         for c in atoms.aslist(fm or {}, "clues"):
             if c not in ids["claim"]:
-                fail("refs", "%s rests on unknown clue %s" % (path, c))
+                fail("refs", "%s opiera się na nieznanej przesłance %s" % (path, c))
     if not failed("refs"):
-        ok("refs", "every thread, question, claim and decision reference resolves")
+        ok("refs", "każde odwołanie do wątku, pytania, przesłanki i decyzji wskazuje istniejący rekord")
 
     # cites
     keys = atoms.bib_keys()
@@ -211,29 +211,29 @@ def main():
     all_keys = _re.findall(r"^@\w+\{([^,]+),", atoms.read_text(
         os.path.join(ROOT, "references.bib")), _re.M)
     for key in sorted({k for k in all_keys if all_keys.count(k) > 1}):
-        fail("cites", "references.bib has %d entries under the key %s; whichever "
-                      "the parser reaches first decides what a claim cited"
-             % (all_keys.count(key), key))
+        fail("cites", "references.bib: klucz %s występuje %d razy; o tym, co przesłanka cytuje, "
+                      "decyduje wtedy wpis, do którego parser dotrze pierwszy"
+             % (key, all_keys.count(key)))
     with_cites = [(p, fm) for p, fm, _ in claims if fm and "cites" in fm]
     if with_cites:
         for path, fm in with_cites:
             cited = atoms.aslist(fm, "cites")
             for key in cited:
                 if key not in keys:
-                    fail("cites", "%s cites %s, which is not in references.bib" % (path, key))
+                    fail("cites", "%s cytuje %s, którego nie ma w references.bib" % (path, key))
             if not cited and not fm.get("uncited_because"):
-                fail("cites", "%s cites nothing and gives no uncited_because" % path)
+                fail("cites", "%s niczego nie cytuje i nie podaje uncited_because" % path)
         missing = [p for p, fm, _ in claims if fm and "cites" not in fm]
         if missing:
-            fail("cites", "%d claims have no cites field: %s"
+            fail("cites", "przesłanki bez pola cites (%d): %s"
                  % (len(missing), ", ".join(missing[:3])))
         if not failed("cites"):
             n = sum(len(atoms.aslist(fm, "cites")) for _, fm in with_cites)
             bare = sum(1 for _, fm in with_cites if not atoms.aslist(fm, "cites"))
-            ok("cites", "%d citations from %d claims resolve; %d claims cite nothing "
-                        "and say why" % (n, len(with_cites), bare))
+            ok("cites", "cytowań: %d, z %d przesłanek, wszystkie wskazują wpis; przesłanek, które niczego "
+                        "nie cytują i podają powód: %d" % (n, len(with_cites), bare))
     else:
-        fail("cites", "no claim carries a cites field; sources are unverifiable strings")
+        fail("cites", "żadna przesłanka nie ma pola cites; źródła są niesprawdzalnymi napisami")
 
     # decisions
     by_id = {fm["id"]: fm for _, fm, _ in decisions if fm}
@@ -241,10 +241,10 @@ def main():
         for d in atoms.aslist(fm or {}, "supersedes"):
             other = by_id.get(d)
             if other and other.get("status") == "accepted":
-                fail("decisions", "%s supersedes %s, which is still marked accepted"
+                fail("decisions", "%s zastępuje %s, która nadal ma status accepted"
                      % (fm["id"], d))
     if not failed("decisions"):
-        ok("decisions", "%d decisions, none active alongside one it supersedes"
+        ok("decisions", "decyzji: %d, żadna nie obowiązuje obok tej, którą zastępuje"
            % len(decisions))
 
     # questions
@@ -256,30 +256,30 @@ def main():
     declared = set(re.findall(r"^\| (FM-Q\d+) \|", atoms.read_text(os.path.join(ROOT, history)), re.M))
     filed = {Path(path).stem for path, _, _ in fm_questions}
     for missing in sorted(declared - filed):
-        fail("questions", "%s declares %s without a current question file" % (history, missing))
+        fail("questions", "%s deklaruje %s bez bieżącego pliku pytania" % (history, missing))
     for path, fm, _ in fm_questions:
         if fm and (fm.get("id") != Path(path).stem or fm.get("kind") != "question"
                    or not re.fullmatch(r"FM-Q\d+", Path(path).stem)):
-            fail("questions", "%s requires a matching FM question id and kind" % path)
+            fail("questions", "%s wymaga zgodnego identyfikatora i rodzaju pytania FM" % path)
     for path, fm, body in questions + fm_questions:
         if not fm:
             continue
         want = atoms.aslist(fm, "needs")
         if not want:
-            fail("questions", "%s has an empty needs field; a question that needs "
-                              "nothing cannot be worked on" % path)
+            fail("questions", "%s ma puste pole needs; pytania, które niczego nie "
+                              "potrzebuje, nie da się podjąć" % path)
         for word in want:
             if word not in NEEDS:
-                fail("questions", "%s needs %r, which is not one of %s"
+                fail("questions", "%s ma needs %r, a dozwolone są: %s"
                      % (path, word, ", ".join(NEEDS)))
         status, open_steps = fm.get("status"), body.count("- [ ]")
         if status not in ("open", "proposed", "answered", "closed"):
-            fail("questions", "%s has unknown status %r" % (path, status))
+            fail("questions", "%s ma nieznany status %r" % (path, status))
         if status in ("open", "proposed") and open_steps == 0:
-            fail("questions", "%s is %s but every step is checked" % (path, status))
+            fail("questions", "%s ma status %s, a wszystkie kroki są odhaczone" % (path, status))
         if status == "closed" and open_steps > 0:
-            fail("questions", "%s is closed with %d unchecked steps; a question with "
-                              "residual work is answered, not closed" % (path, open_steps))
+            fail("questions", "%s ma status closed i nieodhaczone kroki (%d); pytanie, w którym "
+                              "została praca, ma status answered, nie closed" % (path, open_steps))
     if not failed("questions"):
         from collections import Counter as _QC
         live = [fm for _, fm, _ in questions
@@ -288,8 +288,8 @@ def main():
         for fm in live:
             for word in atoms.aslist(fm, "needs"):
                 n[word] += 1
-        ok("questions", "%d manuscript questions, steps consistent with status; of %d live, "
-                        "%s. Also validated %d functional-memory questions."
+        ok("questions", "pytań manuskryptu: %d, kroki zgodne ze statusem; żywych %d, w tym "
+                        "%s. Sprawdzono też pytania toru pamięci funkcjonalnej: %d."
            % (len(questions), len(live), ", ".join("%s %d" % kv for kv in sorted(n.items())),
               len(fm_questions)))
 
@@ -309,7 +309,7 @@ def main():
             continue
         raw = str(fm.get("level", ""))
         if raw not in LEVELS:
-            fail("levels", "%s has level %r, which is not one of %s"
+            fail("levels", "%s ma poziom %r, a dozwolone są: %s"
                  % (path, raw, ", ".join(sorted(LEVELS))))
             continue
         top = LEVELS[raw]
@@ -319,23 +319,23 @@ def main():
         # versions on sources read only as abstracts, and nothing could see it
         # because records recorded no source at all.
         if top == 4 and not atoms.aslist(fm, "cites"):
-            fail("levels", "%s claims evidentiary level 4 and names no source in "
-                           "its frontmatter" % path)
+            fail("levels", "%s deklaruje poziom dowodowy 4 i nie wskazuje źródła w "
+                           "swoich polach" % path)
         nov = str(fm.get("novelty", ""))
         if nov not in NOVELTY:
-            fail("levels", "%s has novelty %r, which is not one of %s"
+            fail("levels", "%s ma novelty %r, a dozwolone są: %s"
                  % (path, nov, ", ".join(NOVELTY)))
         elif nov == "strong":
-            fail("levels", "%s claims abiogenesis in the strong sense; no record "
-                           "in this paper may, and Section 1.4 says why" % path)
+            fail("levels", "%s deklaruje abiogenezę w sensie mocnym; żaden wpis "
+                           "tej pracy nie może, a Sekcja 1.4 mówi dlaczego" % path)
     if not failed("levels"):
         at4 = sum(1 for _, fm, _ in records
                   if fm and LEVELS.get(str(fm.get("level"))) == 4)
         sourced = sum(1 for _, fm, _ in records if fm and atoms.aslist(fm, "cites"))
         from collections import Counter as _C
         nov = _C(str(fm.get("novelty")) for _, fm, _ in records if fm)
-        ok("levels", "%d records use the level vocabulary; %d at level 4, each "
-                     "naming its source; %d of %d name any source; novelty %s"
+        ok("levels", "wpisów ze słownikowym poziomem: %d; na poziomie 4: %d, każdy "
+                     "ze źródłem; jakiekolwiek źródło wskazuje %d z %d; novelty %s"
            % (len(records), at4, sourced, len(records),
               ", ".join("%s=%d" % kv for kv in sorted(nov.items()))))
 
@@ -361,20 +361,20 @@ def main():
         for i, line in enumerate(lines):
             m = token.search(line)
             if m:
-                fail("text", "%s:%d carries the unsubstituted token %r"
+                fail("text", "%s:%d zawiera niepodstawiony znacznik %r"
                      % (rel, i + 1, m.group(0)))
             if separator.match(line.strip()):
                 before = lines[i - 1].strip() if i else ""
                 after = lines[i + 1].strip() if i + 1 < len(lines) else ""
                 if not before.startswith("|"):
-                    fail("text", "%s:%d is a table separator with no header row above it"
+                    fail("text", "%s:%d to separator tabeli bez wiersza nagłówka nad nim"
                          % (rel, i + 1))
                 if not after.startswith("|"):
-                    fail("text", "%s:%d is a table header with no row beneath it; "
-                                 "something was inserted between a table and its rows"
+                    fail("text", "%s:%d to nagłówek tabeli bez wiersza pod nim; "
+                                 "coś zostało wstawione między tabelę a jej wiersze"
                          % (rel, i + 1))
     if not failed("text"):
-        ok("text", "%d files carry no unsubstituted token and no table split from its rows"
+        ok("text", "plików: %d, bez niepodstawionego znacznika i bez tabeli oddzielonej od wierszy"
            % len(scan))
 
     # research
@@ -406,16 +406,16 @@ def main():
                     continue
                 n_links += 1
                 if not target.exists():
-                    fail("research", "%s:%d links to %s, which does not exist"
+                    fail("research", "%s:%d prowadzi do %s, którego nie ma"
                          % (rel, number, href))
             for ref in record_ref.findall(line):
                 n_refs += 1
                 if ref not in known:
-                    fail("research", "%s:%d refers to %s, and the main record has "
-                                     "no such entry" % (rel, number, ref))
+                    fail("research", "%s:%d odwołuje się do %s, a w głównym rejestrze "
+                                     "nie ma takiego rekordu" % (rel, number, ref))
     if not failed("research"):
-        ok("research", "%d method files: %d local links resolve and %d references "
-                       "to the main record name existing entries"
+        ok("research", "plików metod: %d; lokalnych odnośników: %d, wszystkie prowadzą do pliku; odwołań "
+                       "do głównego rejestru: %d, wszystkie wskazują istniejący rekord"
            % (len(method_files), n_links, n_refs))
 
     # paths
@@ -424,7 +424,7 @@ def main():
         r"conjectures|register|manuscript|build)/[\w./-]+)`", man))
     for path in sorted(cited):
         if not os.path.exists(os.path.join(ROOT, path)):
-            fail("paths", "the manuscript cites %s, which does not exist" % path)
+            fail("paths", "manuskrypt wskazuje %s, którego nie ma" % path)
     # The guides link to generated files as well as sources. Check these
     # links in the full validation, when the build outputs should exist.
     guide_links = 0
@@ -433,7 +433,7 @@ def main():
         for guide in ("README.md", "CLAUDE.md", "analysis/README.md"):
             full = Path(ROOT, guide)
             if not full.is_file():
-                fail("paths", "missing guide %s" % guide)
+                fail("paths", "brakuje przewodnika %s" % guide)
                 continue
             linked = set()
             for href in re.findall(r"\[[^\]\n]*\]\(([^()\s]+)\)", atoms.read_text(full)):
@@ -444,14 +444,14 @@ def main():
                 target = (full.parent / unquote(url.path)).resolve()
                 linked.add(target)
                 if not target.exists():
-                    fail("paths", "%s links to %s, which does not exist" % (guide, href))
+                    fail("paths", "%s prowadzi do %s, którego nie ma" % (guide, href))
             if guide == "analysis/README.md":
                 entry_point = re.compile(r"""^if __name__\s*==\s*['"]__main__['"]\s*:""", re.M)
                 for script in sorted(analysis_dir.glob("*.py")):
                     if script.resolve() not in linked and entry_point.search(atoms.read_text(script)):
-                        fail("paths", "%s has no link to analysis/%s" % (guide, script.name))
+                        fail("paths", "%s nie ma odnośnika do analysis/%s" % (guide, script.name))
             elif (analysis_dir / "README.md").resolve() not in linked:
-                fail("paths", "%s has no link to analysis/README.md" % guide)
+                fail("paths", "%s nie ma odnośnika do analysis/README.md" % guide)
     for folder, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if not (folder == ROOT and d in SCAN_SKIP)]
         for name in files:
@@ -461,13 +461,13 @@ def main():
             for retired in RETIRED:
                 for m in re.finditer(r"(?<![\w/-])%s" % re.escape(retired), text):
                     line = text.count("\n", 0, m.start()) + 1
-                    fail("paths", "%s:%d names %s, retired in v3.0; the assembled "
-                                  "files are under build/"
+                    fail("paths", "%s:%d wymienia %s, wycofany w v3.0; złożone "
+                                  "pliki są w build/"
                          % (os.path.relpath(os.path.join(folder, name), ROOT).replace(os.sep, "/"),
                             line, retired))
     if not failed("paths"):
-        ok("paths", "%d cited manuscript paths and %d local guide links checked, "
-                    "and no retired file name appears" % (len(cited), guide_links))
+        ok("paths", "ścieżek wskazanych w manuskrypcie: %d, lokalnych odnośników w przewodnikach: %d, "
+                    "i nigdzie nie pada wycofana nazwa pliku" % (len(cited), guide_links))
 
     # build
     generated = [os.path.join(ROOT, "build", "paper.md"),
@@ -483,28 +483,28 @@ def main():
         r2 = subprocess.run(py + [os.path.join(ROOT, "tools", "questions.py")],
                             capture_output=True, text=True, cwd=ROOT)
         if r1.returncode or r2.returncode:
-            fail("build", "the build itself failed: %s"
+            fail("build", "samo budowanie się nie powiodło: %s"
                  % (r1.stdout + r1.stderr + r2.stdout + r2.stderr).strip()[-300:])
         else:
             stale = [os.path.relpath(p, ROOT).replace(os.sep, "/") for p in before
                      if atoms.read_text(p) != before[p]]
             if stale:
-                fail("build", "%s differed from what the sources produce and has "
-                              "been rebuilt — review and commit" % ", ".join(stale))
+                fail("build", "%s różnił się od tego, co dają źródła, i został "
+                              "zbudowany od nowa: przejrzyj i zatwierdź" % ", ".join(stale))
             else:
-                ok("build", "the committed build is what the sources produce now")
+                ok("build", "zatwierdzony wynik budowania jest tym, co źródła dają teraz")
 
     width = max([len(c) for c, _ in notes + failures] + [6])
     if not QUIET:
         for check, message in notes:
             print("  ok    %-*s  %s" % (width, check, message))
     for check, message in failures:
-        print("  FAIL  %-*s  %s" % (width, check, message))
+        print("  BŁĄD  %-*s  %s" % (width, check, message))
     print()
     if failures:
-        print("%d failure(s)." % len(failures))
+        print("Niepowodzeń: %d." % len(failures))
         return 1
-    print("All checks passed.")
+    print("Wszystkie sprawdzenia przeszły.")
     return 0
 
 
