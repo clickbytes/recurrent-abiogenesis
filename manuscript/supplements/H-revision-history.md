@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.7.1
+
+| Change | Cut |
+| --- | --- |
+| **The first review against the rule of one definition per term found one defect.** What level 4 requires is defined by the test of Section 4.3, and two places restated it as it stood before that test gained its fourth part: register record L1 and a comment in the validator. Both now point to the section. The review was bounded and says which terms it did not reach | against |
+| One collision is recorded and left: "stage" names the three stages of the measurement track in Section 27 and is also the field for a step of the axis in the index of objects | neutral |
+| An attempt to find which times the unlabelled readings of the FM-006 workbook correspond to failed and is recorded with its query in FM-Q20. It needs the paper's Methods or the instrument export | neutral |
+
 #### Version 5.7
 
 | Change | Cut |

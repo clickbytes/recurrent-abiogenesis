@@ -9,3 +9,5 @@ threads: []
 
 - [x] Check both OD thresholds on the labelled time axis through 20 min. For the three G8N14G8 traces the workbook also contains twenty further readings each without time labels. [Cells and cadence sensitivity](../analysis/fm006/README.md)
 - [ ] Recover the timestamps for those readings and the event or censoring codes behind the 30-min summaries. Testing replacement of the functional carrier requires a separate measurement.
+
+**Attempt of 1 December 2026 (main record version 5.7.1), failed.** One web search for the paper's methods, naming the four authors, OD600, the half-minute cadence and PMC13031873, returned nothing on this paper. The workbook itself was read cell by cell in version 5.4.4 and holds no time for any row after 42; the unlabelled rows number 8, 20 and 22 across traces, so they do not share one clock. What would complete it: the Methods section of the paper read in full for the duration of the turbidity run, or the instrument export from the authors.

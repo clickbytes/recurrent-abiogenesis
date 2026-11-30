@@ -320,8 +320,8 @@ def main():
                  % (path, raw, ", ".join(sorted(LEVELS))))
             continue
         top = LEVELS[raw]
-        # Level 4 is a claim about a particular paper: that an identified,
-        # non-replicating precursor was observed in the same vessel. A record
+        # Level 4 is a claim about a particular paper: that it meets the test
+        # of Section 4.3, which is where the requirement is defined. A record
         # making it must name the paper. Three records carried it for four
         # versions on sources read only as abstracts, and nothing could see it
         # because records recorded no source at all.

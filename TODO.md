@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.7**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.7.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -244,3 +244,21 @@ D-0030 sets the axis at four steps and places 23 of 52 objects on a step, each o
 
 - **[decide] Whether the manuscript's narrative is rewritten around the axis.** Not done. It would restate the paper's claim, and which claim the paper makes is Q-029. Options: leave the fourteen lines as the spine and cite the axis only in the brief (no cost, and the axis stays outside the argument); or rewrite the abstract and "the case in fourteen lines" by step (the paper then leads with the finding that no candidate is documented beyond formation, which is a weaker paper and a more accurate one).
 - **[work] The 25 unassessed entries.** Eighteen are known only from the register, and mapping evidentiary levels onto the axis needs its own decision. Seven are unassessed because their source says the matter is disputed or unresolved; each entry says which.
+
+## The first review against D-0027 (one definition per term), version 5.7.1
+
+Bounded: the terms with the highest stakes, searched by pattern in the manuscript, the records and the tools. Not a complete review, and the next one should start from the terms this one did not reach.
+
+| Term | Defined in | Restated elsewhere | State |
+| --- | --- | --- | --- |
+| Evidentiary levels 1 to 4 | Section 1.4 | Supplement D points to Section 1.4 and does not redefine | sound |
+| What level 4 requires | the test of Section 4.3, under D-0003 and D-0022 | `register/L1.md` and a comment in `tools/check.py` each restated it as it stood in version 3.6, without the fourth part added in 4.3 | **fixed in 5.7.1**: both now point to Section 4.3 |
+| The four meanings of *new* | Section 1.4 | D-0022 and the companion use them by name; the validator holds the vocabulary | sound |
+| `K1` | three collections | resolved by namespaces (D-0028) | sound |
+| "Stage" | Section 27 names Stages 1 to 3 of the measurement track; D-0030 uses `stage` as the field for a step of the axis | **open**: one word, two uses. D-0030 calls its values steps in prose; the field name came from the integration plan. Renaming the field is mechanical and was not done |
+
+Not reached: *origin*, *replicator* (withdrawn as a noun by D-0016), *acquisition*, *competence*, *signature*, and the S1 to S3 strengths.
+
+## FM-006: the times of the unlabelled readings
+
+Still unknown after an attempt recorded in `research/functional-memory/questions/FM-Q20.md` in version 5.7.1. It needs the paper's Methods read in full or the instrument export; nothing in the repository can supply it.
