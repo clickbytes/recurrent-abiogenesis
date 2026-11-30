@@ -1,0 +1,834 @@
+{
+ "abrahao2018": {
+  "status": "found",
+  "query": "TITLE:\"Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere\"",
+  "title": "Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere.",
+  "year": "2018",
+  "doi": "10.1038/s41467-018-03168-1",
+  "pmid": "29487281",
+  "pmcid": "PMC5829246",
+  "open": "Y",
+  "abstract": "Here we report the discovery of two Tupanvirus strains, the longest tailed Mimiviridae members isolated in amoebae. Their genomes are 1.44-1.51 Mb linear double-strand DNA coding for 1276-1425 predicted proteins. Tupanviruses share the same ancestors with mimivirus lineages and these giant viruses present the largest translational apparatus within the known virosphere, with up to 70 tRNA, 20 aaRS, 11 factors for all translation steps, and factors related to tRNA/mRNA maturation and ribosome protein modification. Moreover, two sequences with significant similarity to intronic regions of 18 S rRNA genes are encoded by the tupanviruses and highly expressed. In this translation-associated gene set, only the ribosome is lacking. At high multiplicity of infections, tupanvirus is also cytotoxic and causes a severe shutdown of ribosomal RNA and a progressive degradation of the nucleus in host and non-host cells. The analysis of tupanviruses constitutes a new step toward understanding the evolution of giant viruses."
+ },
+ "aguerayarcas2024": {
+  "status": "no matching record",
+  "query": "TITLE:\"Computational life: how well-formed, self-replicating programs emerge from simple interaction\"",
+  "hits": 0
+ },
+ "aiewsakun2016": {
+  "status": "found",
+  "query": "TITLE:\"Time-dependent rate phenomenon in viruses\"",
+  "title": "Time-Dependent Rate Phenomenon in Viruses.",
+  "year": "2016",
+  "doi": "10.1128/jvi.00593-16",
+  "pmid": "27252529",
+  "pmcid": "PMC4984659",
+  "open": "Y",
+  "abstract": "UnlabelledAmong the most fundamental questions in viral evolutionary biology are how fast viruses evolve and how evolutionary rates differ among viruses and fluctuate through time. Traditionally, viruses are loosely classed into two groups: slow-evolving DNA viruses and fast-evolving RNA viruses. As viral evolutionary rate estimates become more available, it appears that the rates are negatively correlated with the measurement timescales and that the boundary between the rates of DNA and RNA viruses might not be as clear as previously thought. In this study, we collected 396 viral evolutionary rate estimates across almost all viral genome types and replication strategies, and we examined their rate dynamics. We showed that the time-dependent rate phenomenon exists across multiple levels of viral taxonomy, from the Baltimore classification viral groups to genera. We also showed that, by taking the rate decay dynamics into account, a clear division between the rates of DNA and RNA viruses as well as reverse-transcribing viruses could be recovered. Surprisingly, despite large differences in their biology, our analyses suggested that the rate decay speed is independent of viral types and thus might be useful for better estimation of the evolutionary time scale of any virus. To illustrate this, we used our model to reestimate the evolutionary timescales of extant lentiviruses, which were previously suggested to be very young by standard phylogenetic analyses. Our analyses suggested that these viruses are millions of years old, in agreement with paleovirological evidence, and therefore, for the first time, reconciled molecular analyses of ancient and extant viruses.ImportanceThis work provides direct evidence that viral evolutionary rate estimates decay with their measurement timescales and that the rate decay speeds do not differ significantly among viruses despite the vast differences in their molecular features. After adjustment for the rate decay dynamics, the division between the rates of double-stranded DNA (dsDNA), single-stranded RNA (ssRNA), and ssDNA/reverse-transcribing viruses could be seen more clearly than before. Our results provide a guideline for further improvement of the molecular clock. As a demonstration of this, we used our model to reestimate the timescales of modern lentiviruses, which were previously thought to be very young, and concluded that they are millions of years old. This result matches the estimate from paleovirological analyses, thus bridging the gap between ancient and extant viral evolutionary studies."
+ },
+ "alshayeb2022": {
+  "status": "found",
+  "query": "TITLE:\"Borgs are giant genetic elements with potential to expand metabolic capacity\"",
+  "title": "Borgs are giant genetic elements with potential to expand metabolic capacity.",
+  "year": "2022",
+  "doi": "10.1038/s41586-022-05256-1",
+  "pmid": "36261517",
+  "pmcid": "PMC9605863",
+  "open": "Y",
+  "abstract": "Anaerobic methane oxidation exerts a key control on greenhouse gas emissions1, yet factors that modulate the activity of microorganisms performing this function remain poorly understood. Here we discovered extraordinarily large, diverse DNA sequences that primarily encode hypothetical proteins through studying groundwater, sediments and wetland soil where methane production and oxidation occur. Four curated, complete genomes are linear, up to approximately 1 Mb in length and share genome organization, including replichore structure, long inverted terminal repeats and genome-wide unique perfect tandem direct repeats that are intergenic or generate amino acid repeats. We infer that these are highly divergent archaeal extrachromosomal elements with a distinct evolutionary origin. Gene sequence similarity, phylogeny and local divergence of sequence composition indicate that many of their genes were assimilated from methane-oxidizing Methanoperedens archaea. We refer to these elements as 'Borgs'. We identified at least 19 different Borg types coexisting with Methanoperedens spp. in four distinct ecosystems. Borgs provide methane-oxidizing Methanoperedens archaea access to genes encoding proteins involved in redox reactions and energy conservation (for example, clusters of multihaem cytochromes and methyl coenzyme M reductase). These data suggest that Borgs might have previously unrecognized roles in the metabolism of this group of archaea, which are known to modulate greenhouse gas emissions, but further studies are now needed to establish their functional relevance."
+ },
+ "baezortega2019": {
+  "status": "found",
+  "query": "TITLE:\"Somatic evolution and global expansion of an ancient transmissible cancer lineage\"",
+  "title": "Somatic evolution and global expansion of an ancient transmissible cancer lineage.",
+  "year": "2019",
+  "doi": "10.1126/science.aau9923",
+  "pmid": "31371581",
+  "pmcid": "PMC7116271",
+  "open": "N",
+  "abstract": "The canine transmissible venereal tumor (CTVT) is a cancer lineage that arose several millennia ago and survives by \"metastasizing\" between hosts through cell transfer. The somatic mutations in this cancer record its phylogeography and evolutionary history. We constructed a time-resolved phylogeny from 546 CTVT exomes and describe the lineage's worldwide expansion. Examining variation in mutational exposure, we identify a highly context-specific mutational process that operated early in the cancer's evolution but subsequently vanished, correlate ultraviolet-light mutagenesis with tumor latitude, and describe tumors with heritable hyperactivity of an endogenous mutational process. CTVT displays little evidence of ongoing positive selection, and negative selection is detectable only in essential genes. We illustrate how long-lived clonal organisms capture changing mutagenic environments, and reveal that neutral genetic drift is the dominant feature of long-term cancer evolution."
+ },
+ "barrick2023": {
+  "status": "no matching record",
+  "query": "TITLE:\"Fitness in the long-term evolution experiment with Escherichia coli\"",
+  "hits": 1
+ },
+ "becraft2021": {
+  "status": "found",
+  "query": "TITLE:\"Evolutionary stasis of a deep subsurface microbial lineage\"",
+  "title": "Evolutionary stasis of a deep subsurface microbial lineage.",
+  "year": "2021",
+  "doi": "10.1038/s41396-021-00965-3",
+  "pmid": "33824425",
+  "pmcid": "PMC8443664",
+  "open": "Y",
+  "abstract": "Sulfate-reducing bacteria Candidatus Desulforudis audaxviator (CDA) were originally discovered in deep fracture fluids accessed via South African gold mines and have since been found in geographically widespread deep subsurface locations. In order to constrain models for subsurface microbial evolution, we compared CDA genomes from Africa, North America and Eurasia using single cell genomics. Unexpectedly, 126 partial single amplified genomes from the three continents, a complete genome from of an isolate from Eurasia, and metagenome-assembled genomes from Africa and Eurasia shared >99.2% average nucleotide identity, low frequency of SNP's, and near-perfectly conserved prophages and CRISPRs. Our analyses reject sample cross-contamination, recent natural dispersal, and unusually strong purifying selection as likely explanations for these unexpected results. We therefore conclude that the analyzed CDA populations underwent only minimal evolution since their physical separation, potentially as far back as the breakup of Pangea between 165 and 55 Ma ago. High-fidelity DNA replication and repair mechanisms are the most plausible explanation for the highly conserved genome of CDA. CDA presents a stark contrast to the current model organisms in microbial evolutionary studies, which often develop adaptive traits over far shorter periods of time."
+ },
+ "belilla2019": {
+  "status": "found",
+  "query": "TITLE:\"Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area\"",
+  "title": "Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area.",
+  "year": "2019",
+  "doi": "10.1038/s41559-019-1005-0",
+  "pmid": "31666740",
+  "pmcid": "PMC6837875",
+  "open": "Y",
+  "abstract": "Microbial life has adapted to various individual extreme conditions; yet, organisms simultaneously adapted to very low pH, high salt and high temperature are unknown. We combined environmental 16S/18S ribosomal RNA gene metabarcoding, cultural approaches, fluorescence-activated cell sorting, scanning electron microscopy and chemical analyses to study samples along such unique polyextreme gradients in the Dallol-Danakil area in Ethiopia. We identified two physicochemical barriers to life in the presence of surface liquid water defined by (1) high chaotropicity-low water activity in Mg2+/Ca2+-dominated brines and (2) hyperacidity-salt combinations (pH ~0/NaCl-dominated salt saturation). When detected, life was dominated by highly diverse ultrasmall archaea that were widely distributed across phyla with and without previously known halophilic members. We hypothesize that a high cytoplasmic K+-level was an original archaeal adaptation to hyperthermophily, subsequently exapted during several transitions to extreme halophily. We detect active silica encrustment/fossilization of cells but also abiotic biomorphs of varied chemistry. Our work helps circumscribing habitability and calls for cautionary interpretations of morphological biosignatures on Earth and beyond."
+ },
+ "biller2014": {
+  "status": "found",
+  "query": "TITLE:\"Bacterial vesicles in marine ecosystems\"",
+  "title": "Bacterial vesicles in marine ecosystems.",
+  "year": "2014",
+  "doi": "10.1126/science.1243457",
+  "pmid": "24408433",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Many heterotrophic bacteria are known to release extracellular vesicles, facilitating interactions between cells and their environment from a distance. Vesicle production has not been described in photoautotrophs, however, and the prevalence and characteristics of vesicles in natural ecosystems is unknown. Here, we report that cultures of Prochlorococcus, a numerically dominant marine cyanobacterium, continuously release lipid vesicles containing proteins, DNA, and RNA. We also show that vesicles carrying DNA from diverse bacteria are abundant in coastal and open-ocean seawater samples. Prochlorococcus vesicles can support the growth of heterotrophic bacterial cultures, which implicates these structures in marine carbon flux. The ability of vesicles to deliver diverse compounds in discrete packages adds another layer of complexity to the flow of information, energy, and biomolecules in marine microbial communities."
+ },
+ "blount2018": {
+  "status": "found",
+  "query": "TITLE:\"Contingency and determinism in evolution: replaying life's tape\"",
+  "title": "Contingency and determinism in evolution: Replaying life's tape.",
+  "year": "2018",
+  "doi": "10.1126/science.aam5979",
+  "pmid": "30409860",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Historical processes display some degree of \"contingency,\" meaning their outcomes are sensitive to seemingly inconsequential events that can fundamentally change the future. Contingency is what makes historical outcomes unpredictable. Unlike many other natural phenomena, evolution is a historical process. Evolutionary change is often driven by the deterministic force of natural selection, but natural selection works upon variation that arises unpredictably through time by random mutation, and even beneficial mutations can be lost by chance through genetic drift. Moreover, evolution has taken place within a planetary environment with a particular history of its own. This tension between determinism and contingency makes evolutionary biology a kind of hybrid between science and history. While philosophers of science examine the nuances of contingency, biologists have performed many empirical studies of evolutionary repeatability and contingency. Here, we review the experimental and comparative evidence from these studies. Replicate populations in evolutionary \"replay\" experiments often show parallel changes, especially in overall performance, although idiosyncratic outcomes show that the particulars of a lineage's history can affect which of several evolutionary paths is taken. Comparative biologists have found many notable examples of convergent adaptation to similar conditions, but quantification of how frequently such convergence occurs is difficult. On balance, the evidence indicates that evolution tends to be surprisingly repeatable among closely related lineages, but disparate outcomes become more likely as the footprint of history grows deeper. Ongoing research on the structure of adaptive landscapes is providing additional insight into the interplay of fate and chance in the evolutionary process."
+ },
+ "borges2022": {
+  "status": "found",
+  "query": "TITLE:\"Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes\"",
+  "title": "Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes.",
+  "year": "2022",
+  "doi": "10.1038/s41564-022-01128-6",
+  "pmid": "35618772",
+  "pmcid": "PMC9197471",
+  "open": "Y",
+  "abstract": "Bacteriophages (phages) are obligate parasites that use host bacterial translation machinery to produce viral proteins. However, some phages have alternative genetic codes with reassigned stop codons that are predicted to be incompatible with bacterial translation systems. We analysed 9,422 phage genomes and found that stop-codon recoding has evolved in diverse clades of phages that infect bacteria present in both human and animal gut microbiota. Recoded stop codons are particularly over-represented in phage structural and lysis genes. We propose that recoded stop codons might function to prevent premature production of late-stage proteins. Stop-codon recoding has evolved several times in closely related lineages, which suggests that adaptive recoding can occur over very short evolutionary timescales."
+ },
+ "bos2014": {
+  "status": "found",
+  "query": "TITLE:\"Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis\"",
+  "title": "Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis.",
+  "year": "2014",
+  "doi": "10.1038/nature13591",
+  "pmid": "25141181",
+  "pmcid": "PMC4550673",
+  "open": "N",
+  "abstract": "Modern strains of Mycobacterium tuberculosis from the Americas are closely related to those from Europe, supporting the assumption that human tuberculosis was introduced post-contact. This notion, however, is incompatible with archaeological evidence of pre-contact tuberculosis in the New World. Comparative genomics of modern isolates suggests that M. tuberculosis attained its worldwide distribution following human dispersals out of Africa during the Pleistocene epoch, although this has yet to be confirmed with ancient calibration points. Here we present three 1,000-year-old mycobacterial genomes from Peruvian human skeletons, revealing that a member of the M. tuberculosis complex caused human disease before contact. The ancient strains are distinct from known human-adapted forms and are most closely related to those adapted to seals and sea lions. Two independent dating approaches suggest a most recent common ancestor for the M. tuberculosis complex less than 6,000 years ago, which supports a Holocene dispersal of the disease. Our results implicate sea mammals as having played a role in transmitting the disease to humans across the ocean."
+ },
+ "catalan2019": {
+  "status": "found",
+  "query": "TITLE:\"Parsimonious scenario for the emergence of viroid-like replicons de novo\"",
+  "title": "Parsimonious Scenario for the Emergence of Viroid-Like Replicons De Novo.",
+  "year": "2019",
+  "doi": "10.3390/v11050425",
+  "pmid": "31075860",
+  "pmcid": "PMC6563258",
+  "open": "Y",
+  "abstract": "Viroids are small, non-coding, circular RNA molecules that infect plants. Different hypotheses for their evolutionary origin have been put forward, such as an early emergence in a precellular RNA World or several de novo independent evolutionary origins in plants. Here, we discuss the plausibility of de novo emergence of viroid-like replicons by giving theoretical support to the likelihood of different steps along a parsimonious evolutionary pathway. While Avsunviroidae-like structures are relatively easy to obtain through evolution of a population of random RNA sequences of fixed length, rod-like structures typical of Pospiviroidae are difficult to fix. Using different quantitative approaches, we evaluated the likelihood that RNA sequences fold into a rod-like structure and bear specific sequence motifs facilitating interactions with other molecules, e.g., RNA polymerases, RNases, and ligases. By means of numerical simulations, we show that circular RNA replicons analogous to Pospiviroidae emerge if evolution is seeded with minimal circular RNAs that grow through the gradual addition of nucleotides. Further, these rod-like replicons often maintain their structure if independent functional modules are acquired that impose selective constraints. The evolutionary scenario we propose here is consistent with the structural and biochemical properties of viroids described to date."
+ },
+ "coale2024": {
+  "status": "found",
+  "query": "TITLE:\"Nitrogen-fixing organelle in a marine alga\"",
+  "title": "Nitrogen-fixing organelle in a marine alga.",
+  "year": "2024",
+  "doi": "10.1126/science.adk1075",
+  "pmid": "38603509",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Symbiotic interactions were key to the evolution of chloroplast and mitochondria organelles, which mediate carbon and energy metabolism in eukaryotes. Biological nitrogen fixation, the reduction of abundant atmospheric nitrogen gas (N2) to biologically available ammonia, is a key metabolic process performed exclusively by prokaryotes. Candidatus Atelocyanobacterium thalassa, or UCYN-A, is a metabolically streamlined N2-fixing cyanobacterium previously reported to be an endosymbiont of a marine unicellular alga. Here we show that UCYN-A has been tightly integrated into algal cell architecture and organellar division and that it imports proteins encoded by the algal genome. These are characteristics of organelles and show that UCYN-A has evolved beyond endosymbiosis and functions as an early evolutionary stage N2-fixing organelle, or \"nitroplast.\""
+ },
+ "digiulio2009": {
+  "status": "found",
+  "query": "TITLE:\"Formal proof that the split genes of tRNAs of Nanoarchaeum equitans are an ancestral character\"",
+  "title": "Formal proof that the split genes of tRNAs of Nanoarchaeum equitans are an ancestral character.",
+  "year": "2009",
+  "doi": "10.1007/s00239-009-9280-z",
+  "pmid": "19760446",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "A proof is given that the genes of the tRNA molecule of Nanoarchaeum equitans split into the 5' and 3' halves are an ancestral trait. First, the existence of a natural succession of evolutionary stages will be proven, formed in the order of the three gene structures of tRNAs known today: (i) the split genes of tRNAs, (ii) the genes of tRNAs with introns, and (iii) the genes of tRNAs continuously codifying for the tRNA molecule. This succession of evolutionary stages identifies the split genes of tRNAs as a pleisiomorphic character. The proof that this succession of evolutionary stages is, moreover, true is performed by proving that all the possible remaining five successions of evolutionary stages are false. Indeed, the succession of evolutionary stages considering split genes as a derived character turns out to be false in that the increase in complexity inherent to this succession cannot be justified by the split genes of tRNAs because these could not have conferred any selective advantage justifying this increase in complexity. Furthermore, genetic drift is unable to explain the evolution of split genes of tRNAs because of the enormous genetic effective size of the population observed in these organisms. The remaining four successions of evolutionary stages are also false because: (i) they are not natural successions of evolutionary stages, (ii) the absolute observed frequencies of these evolutionary stages are such as to exclude categorically that they might be natural successions of evolutionary stages, and also (iii) two of these are falsified by the fact that they do not place the evolutionary stage of genes of tRNAs with introns in a close evolutionary relationship with that of the split genes of tRNAs which can, instead, be proven to have a close evolutionary link. Therefore, there remains only the succession of evolutionary stages considering the split genes of tRNAs codifying for the 5' and 3' halves, as a pleisiomorphic character, as the only succession compatible with all the arguments presented in this article and as the one that actually operated during the evolution of the tRNA molecule. This proof has two very important implications. One regards how the tRNA molecule originated; considering how tRNA originated as the union of two hairpin-like structures, the split genes of tRNAs might be the transition stage through which the evolution of this molecule passed. The other regards when the genes of tRNAs originated, reaching the conclusion that the origin of these genes is polyphyletic, i.e. not monophyletic and hence contrary to the assumptions of the current paradigm."
+ },
+ "drake1991": {
+  "status": "found",
+  "query": "TITLE:\"A constant rate of spontaneous mutation in DNA-based microbes\"",
+  "title": "A constant rate of spontaneous mutation in DNA-based microbes.",
+  "year": "1991",
+  "doi": "10.1073/pnas.88.16.7160",
+  "pmid": "1831267",
+  "pmcid": "PMC52253",
+  "open": "N",
+  "abstract": "In terms of evolution and fitness, the most significant spontaneous mutation rate is likely to be that for the entire genome (or its nonfrivolous fraction). Information is now available to calculate this rate for several DNA-based haploid microbes, including bacteriophages with single- or double-stranded DNA, a bacterium, a yeast, and a filamentous fungus. Their genome sizes vary by approximately 6500-fold. Their average mutation rates per base pair vary by approximately 16,000-fold, whereas their mutation rates per genome vary by only approximately 2.5-fold, apparently randomly, around a mean value of 0.0033 per DNA replication. The average mutation rate per base pair is inversely proportional to genome size. Therefore, a nearly invariant microbial mutation rate appears to have evolved. Because this rate is uniform in such diverse organisms, it is likely to be determined by deep general forces, perhaps by a balance between the usually deleterious effects of mutation and the physiological costs of further reducing mutation rates."
+ },
+ "dvorak2014": {
+  "status": "found",
+  "query": "TITLE:\"Synechococcus: 3 billion years of global dominance\"",
+  "title": "Synechococcus: 3 billion years of global dominance.",
+  "year": "2014",
+  "doi": "10.1111/mec.12948",
+  "pmid": "25283338",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Cyanobacteria are among the most important primary producers on the Earth. However, the evolutionary forces driving cyanobacterial species diversity remain largely enigmatic due to both their distinction from macro-organisms and an undersampling of sequenced genomes. Thus, we present a new genome of a Synechococcus-like cyanobacterium from a novel evolutionary lineage. Further, we analyse all existing 16S rRNA sequences and genomes of Synechococcus-like cyanobacteria. Chronograms showed extremely polyphyletic relationships in Synechococcus, which has not been observed in any other cyanobacteria. Moreover, most Synechococcus lineages bifurcated after the Great Oxidation Event, including the most abundant marine picoplankton lineage. Quantification of horizontal gene transfer among 70 cyanobacterial genomes revealed significant differences among studied genomes. Horizontal gene transfer levels were not correlated with ecology, genome size or phenotype, but were correlated with the age of divergence. All findings were synthetized into a novel model of cyanobacterial evolution, characterized by serial convergence of the features, that is multicellularity and ecology."
+ },
+ "fontana1998": {
+  "status": "found",
+  "query": "TITLE:\"Continuity in evolution: on the nature of transitions\"",
+  "title": "Continuity in evolution: on the nature of transitions.",
+  "year": "1998",
+  "doi": "10.1126/science.280.5368.1451",
+  "pmid": "9603737",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "To distinguish continuous from discontinuous evolutionary change, a relation of nearness between phenotypes is needed. Such a relation is based on the probability of one phenotype being accessible from another through changes in the genotype. This nearness relation is exemplified by calculating the shape neighborhood of a transfer RNA secondary structure and provides a characterization of discontinuous shape transformations in RNA. The simulation of replicating and mutating RNA populations under selection shows that sudden adaptive progress coincides mostly, but not always, with discontinuous shape transformations. The nature of these transformations illuminates the key role of neutral genetic drift in their realization."
+ },
+ "forgia2023": {
+  "status": "found",
+  "query": "TITLE:\"Hybrids of RNA viruses and viroid-like elements replicate in fungi\"",
+  "title": "Hybrids of RNA viruses and viroid-like elements replicate in fungi.",
+  "year": "2023",
+  "doi": "10.1038/s41467-023-38301-2",
+  "pmid": "37147358",
+  "pmcid": "PMC10162972",
+  "open": "Y",
+  "abstract": "Earth's life may have originated as self-replicating RNA, and it has been argued that RNA viruses and viroid-like elements are remnants of such pre-cellular RNA world. RNA viruses are defined by linear RNA genomes encoding an RNA-dependent RNA polymerase (RdRp), whereas viroid-like elements consist of small, single-stranded, circular RNA genomes that, in some cases, encode paired self-cleaving ribozymes. Here we show that the number of candidate viroid-like elements occurring in geographically and ecologically diverse niches is much higher than previously thought. We report that, amongst these circular genomes, fungal ambiviruses are viroid-like elements that undergo rolling circle replication and encode their own viral RdRp. Thus, ambiviruses are distinct infectious RNAs showing hybrid features of viroid-like RNAs and viruses. We also detected similar circular RNAs, containing active ribozymes and encoding RdRps, related to mitochondrial-like fungal viruses, highlighting fungi as an evolutionary hub for RNA viruses and viroid-like elements. Our findings point to a deep co-evolutionary history between RNA viruses and subviral elements and offer new perspectives in the origin and evolution of primordial infectious agents, and RNA life."
+ },
+ "ghafari2021": {
+  "status": "no matching record",
+  "query": "TITLE:\"A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses\"",
+  "hits": 0
+ },
+ "gianni2026": {
+  "status": "no matching record",
+  "query": "TITLE:\"A self-replicating ribozyme of 45 nucleotides\"",
+  "hits": 0
+ },
+ "giovannoni2005": {
+  "status": "found",
+  "query": "TITLE:\"Genome streamlining in a cosmopolitan oceanic bacterium\"",
+  "title": "Genome streamlining in a cosmopolitan oceanic bacterium.",
+  "year": "2005",
+  "doi": "10.1126/science.1114057",
+  "pmid": "16109880",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "The SAR11 clade consists of very small, heterotrophic marine alpha-proteobacteria that are found throughout the oceans, where they account for about 25% of all microbial cells. Pelagibacter ubique, the first cultured member of this clade, has the smallest genome and encodes the smallest number of predicted open reading frames known for a free-living microorganism. In contrast to parasitic bacteria and archaea with small genomes, P. ubique has complete biosynthetic pathways for all 20 amino acids and all but a few cofactors. P. ubique has no pseudogenes, introns, transposons, extrachromosomal elements, or inteins; few paralogs; and the shortest intergenic spacers yet observed for any cell."
+ },
+ "glavin2025": {
+  "status": "found",
+  "query": "TITLE:\"Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu\"",
+  "title": "Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu.",
+  "year": "2025",
+  "doi": "10.1038/s41550-024-02472-9",
+  "pmid": "39990238",
+  "pmcid": "PMC11842271",
+  "open": "Y",
+  "abstract": "Organic matter in meteorites reveals clues about early Solar System chemistry and the origin of molecules important to life, but terrestrial exposure complicates interpretation. Samples returned from the B-type asteroid Bennu by the Origins, Spectral Interpretation, Resource Identification, and Security-Regolith Explorer mission enabled us to study pristine carbonaceous astromaterial without uncontrolled exposure to Earth's biosphere. Here we show that Bennu samples are volatile rich, with more carbon, nitrogen and ammonia than samples from asteroid Ryugu and most meteorites. Nitrogen-15 isotopic enrichments indicate that ammonia and other N-containing soluble molecules formed in a cold molecular cloud or the outer protoplanetary disk. We detected amino acids (including 14 of the 20 used in terrestrial biology), amines, formaldehyde, carboxylic acids, polycyclic aromatic hydrocarbons and N-heterocycles (including all five nucleobases found in DNA and RNA), along with ~10,000 N-bearing chemical species. All chiral non-protein amino acids were racemic or nearly so, implying that terrestrial life's left-handed chirality may not be due to bias in prebiotic molecules delivered by impacts. The relative abundances of amino acids and other soluble organics suggest formation and alteration by low-temperature reactions, possibly in NH3-rich fluids. Bennu's parent asteroid developed in or accreted ices from a reservoir in the outer Solar System where ammonia ice was stable."
+ },
+ "grote2012": {
+  "status": "found",
+  "query": "TITLE:\"Streamlining and core genome conservation among highly divergent members of the SAR11 clade\"",
+  "title": "Streamlining and core genome conservation among highly divergent members of the SAR11 clade.",
+  "year": "2012",
+  "doi": "10.1128/mbio.00252-12",
+  "pmid": "22991429",
+  "pmcid": "PMC3448164",
+  "open": "Y",
+  "abstract": "SAR11 is an ancient and diverse clade of heterotrophic bacteria that are abundant throughout the world's oceans, where they play a major role in the ocean carbon cycle. Correlations between the phylogenetic branching order and spatiotemporal patterns in cell distributions from planktonic ocean environments indicate that SAR11 has evolved into perhaps a dozen or more specialized ecotypes that span evolutionary distances equivalent to a bacterial order. We isolated and sequenced genomes from diverse SAR11 cultures that represent three major lineages and encompass the full breadth of the clade. The new data expand observations about genome evolution and gene content that previously had been restricted to the SAR11 Ia subclade, providing a much broader perspective on the clade's origins, evolution, and ecology. We found small genomes throughout the clade and a very high proportion of core genome genes (48 to 56%), indicating that small genome size is probably an ancestral characteristic. In their level of core genome conservation, the members of SAR11 are outliers, the most conserved free-living bacteria known. Shared features of the clade include low GC content, high gene synteny, a large hypervariable region bounded by rRNA genes, and low numbers of paralogs. Variation among the genomes included genes for phosphorus metabolism, glycolysis, and C1 metabolism, suggesting that adaptive specialization in nutrient resource utilization is important to niche partitioning and ecotype divergence within the clade. These data provide support for the conclusion that streamlining selection for efficient cell replication in the planktonic habitat has occurred throughout the evolution and diversification of this clade. IMPORTANCE The SAR11 clade is the most abundant group of marine microorganisms worldwide, making them key players in the global carbon cycle. Growing knowledge about their biochemistry and metabolism is leading to a more mechanistic understanding of organic carbon oxidation and sequestration in the oceans. The discovery of small genomes in SAR11 provided crucial support for the theory that streamlining selection can drive genome reduction in low-nutrient environments. Study of isolates in culture revealed atypical organic nutrient requirements that can be attributed to genome reduction, such as conditional auxotrophy for glycine and its precursors, a requirement for reduced sulfur compounds, and evidence for widespread cycling of C1 compounds in marine environments. However, understanding the genetic variation and distribution of such pathways and characteristics like streamlining throughout the group has required the isolation and genome sequencing of diverse SAR11 representatives, an analysis of which we provide here."
+ },
+ "gutekunst2018": {
+  "status": "found",
+  "query": "TITLE:\"Clonal genome evolution and rapid invasive spread of the marbled crayfish\"",
+  "title": "Clonal genome evolution and rapid invasive spread of the marbled crayfish.",
+  "year": "2018",
+  "doi": "10.1038/s41559-018-0467-9",
+  "pmid": "29403072",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "The marbled crayfish Procambarus virginalis is a unique freshwater crayfish characterized by very recent speciation and parthenogenetic reproduction. Marbled crayfish also represent an emerging invasive species and have formed wild populations in diverse freshwater habitats. However, our understanding of marbled crayfish biology, evolution and invasive spread has been hampered by the lack of freshwater crayfish genome sequences. We have now established a de novo draft assembly of the marbled crayfish genome. We determined the genome size at approximately 3.5 gigabase pairs and identified >21,000 genes. Further analysis confirmed the close relationship to the genome of the slough crayfish, Procambarus fallax, and also established a triploid AA'B genotype with a high level of heterozygosity. Systematic fieldwork and genotyping demonstrated the rapid expansion of marbled crayfish on Madagascar and established the marbled crayfish as a potent invader of freshwater ecosystems. Furthermore, comparative whole-genome sequencing demonstrated the clonality of the population and their genetic identity with the oldest known stock from the German aquarium trade. Our study closes an important gap in the phylogenetic analysis of animal genomes and uncovers the unique evolutionary history of an emerging invasive species."
+ },
+ "herron2019": {
+  "status": "found",
+  "query": "TITLE:\"De novo origins of multicellularity in response to predation\"",
+  "title": "De novo origins of multicellularity in response to predation.",
+  "year": "2019",
+  "doi": "10.1038/s41598-019-39558-8",
+  "pmid": "30787483",
+  "pmcid": "PMC6382799",
+  "open": "Y",
+  "abstract": "The transition from unicellular to multicellular life was one of a few major events in the history of life that created new opportunities for more complex biological systems to evolve. Predation is hypothesized as one selective pressure that may have driven the evolution of multicellularity. Here we show that de novo origins of simple multicellularity can evolve in response to predation. We subjected outcrossed populations of the unicellular green alga Chlamydomonas reinhardtii to selection by the filter-feeding predator Paramecium tetraurelia. Two of five experimental populations evolved multicellular structures not observed in unselected control populations within ~750 asexual generations. Considerable variation exists in the evolved multicellular life cycles, with both cell number and propagule size varying among isolates. Survival assays show that evolved multicellular traits provide effective protection against predation. These results support the hypothesis that selection imposed by predators may have played a role in some origins of multicellularity."
+ },
+ "hess2021": {
+  "status": "found",
+  "query": "TITLE:\"Lightning strikes as a major facilitator of prebiotic phosphorus reduction on early Earth\"",
+  "title": "Lightning strikes as a major facilitator of prebiotic phosphorus reduction on early Earth.",
+  "year": "2021",
+  "doi": "10.1038/s41467-021-21849-2",
+  "pmid": "33727565",
+  "pmcid": "PMC7966383",
+  "open": "Y",
+  "abstract": "When hydrated, phosphides such as the mineral schreibersite, (Fe,Ni)3P, allow for the synthesis of important phosphorus-bearing organic compounds. Such phosphides are common accessory minerals in meteorites; consequently, meteorites are proposed to be a main source of prebiotic reactive phosphorus on early Earth. Here, we propose an alternative source for widespread phosphorus reduction, arguing that lightning strikes on early Earth potentially formed 10-1000 kg of phosphide and 100-10,000 kg of phosphite and hypophosphite annually. Therefore, lightning could have been a significant source of prebiotic, reactive phosphorus which would have been concentrated on landmasses in tropical regions. Lightning strikes could likewise provide a continual source of prebiotic reactive phosphorus independent of meteorite flux on other Earth-like planets, potentially facilitating the emergence of terrestrial life indefinitely."
+ },
+ "heuer2020": {
+  "status": "found",
+  "query": "TITLE:\"Temperature limits to deep subseafloor life in the Nankai Trough subduction zone\"",
+  "title": "Temperature limits to deep subseafloor life in the Nankai Trough subduction zone.",
+  "year": "2020",
+  "doi": "10.1126/science.abd7934",
+  "pmid": "33273103",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Microorganisms in marine subsurface sediments substantially contribute to global biomass. Sediments warmer than 40°C account for roughly half the marine sediment volume, but the processes mediated by microbial populations in these hard-to-access environments are poorly understood. We investigated microbial life in up to 1.2-kilometer-deep and up to 120°C hot sediments in the Nankai Trough subduction zone. Above 45°C, concentrations of vegetative cells drop two orders of magnitude and endospores become more than 6000 times more abundant than vegetative cells. Methane is biologically produced and oxidized until sediments reach 80° to 85°C. In 100° to 120°C sediments, isotopic evidence and increased cell concentrations demonstrate the activity of acetate-degrading hyperthermophiles. Above 45°C, populated zones alternate with zones up to 192 meters thick where microbes were undetectable."
+ },
+ "ho2011": {
+  "status": "found",
+  "query": "TITLE:\"Time-dependent rates of molecular evolution\"",
+  "title": "Time-dependent rates of molecular evolution.",
+  "year": "2011",
+  "doi": "10.1111/j.1365-294x.2011.05178.x",
+  "pmid": "21740474",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "For over half a century, it has been known that the rate of morphological evolution appears to vary with the time frame of measurement. Rates of microevolutionary change, measured between successive generations, were found to be far higher than rates of macroevolutionary change inferred from the fossil record. More recently, it has been suggested that rates of molecular evolution are also time dependent, with the estimated rate depending on the timescale of measurement. This followed surprising observations that estimates of mutation rates, obtained in studies of pedigrees and laboratory mutation-accumulation lines, exceeded long-term substitution rates by an order of magnitude or more. Although a range of studies have provided evidence for such a pattern, the hypothesis remains relatively contentious. Furthermore, there is ongoing discussion about the factors that can cause molecular rate estimates to be dependent on time. Here we present an overview of our current understanding of time-dependent rates. We provide a summary of the evidence for time-dependent rates in animals, bacteria and viruses. We review the various biological and methodological factors that can cause rates to be time dependent, including the effects of natural selection, calibration errors, model misspecification and other artefacts. We also describe the challenges in calibrating estimates of molecular rates, particularly on the intermediate timescales that are critical for an accurate characterization of time-dependent rates. This has important consequences for the use of molecular-clock methods to estimate timescales of recent evolutionary events."
+ },
+ "hou2024": {
+  "status": "found",
+  "query": "TITLE:\"Artificial intelligence redefines RNA virus discovery\"",
+  "title": "Artificial intelligence redefines RNA virus discovery",
+  "year": "2023",
+  "doi": "10.21203/rs.3.rs-2832379/v1",
+  "pmid": null,
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Abstract  RNA viruses are diverse components of global ecosystems. The metagenomic identification of RNA viruses is currently limited to those with sequence similarity to known viruses, such that highly divergent viruses that comprise the \"dark matter\" of the virosphere remain challenging to detect. We developed a deep learning algorithm – LucaProt – to search for highly divergent RNA-dependent RNA polymerase (RdRP) sequences in 10,487 global meta-transcriptomes. LucaProt integrates both sequence and structural information to accurately and efficiently detect RdRP sequences. With this approach we identified 180,571 RNA viral species and 180 superclades (viral phyla/classes). This is the broadest diversity of RNA viruses described to date, including many viruses undetectable using BLAST or HMM approaches. The newly identified RNA viruses were present in diverse ecological niches, including the air, hot springs and hydrothermal vents, and both virus diversity and abundance varied substantially among ecological types. We also identified the longest RNA virus genome (nido-like) observed so far, at 47,250 nucleotides, and expanded the diversity of RNA bacteriophage to more than ten phyla/classes. This study marks the beginning of a new era of virus discovery, with the potential to redefine our understanding of the global virosphere and reshape our understanding of virus evolutionary history."
+ },
+ "hume2019": {
+  "status": "no matching record",
+  "query": "TITLE:\"Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll\"",
+  "hits": 0
+ },
+ "ictv2026": {
+  "status": "no matching record",
+  "query": "TITLE:\"Master Species List and ratified taxonomy proposals\"",
+  "hits": 0
+ },
+ "jerome2022": {
+  "status": "found",
+  "query": "TITLE:\"Catalytic synthesis of polyribonucleic acid on prebiotic rock glasses\"",
+  "title": "Catalytic Synthesis of Polyribonucleic Acid on Prebiotic Rock Glasses.",
+  "year": "2022",
+  "doi": "10.1089/ast.2022.0027",
+  "pmid": "35588195",
+  "pmcid": "PMC9233534",
+  "open": "Y",
+  "abstract": "Reported here are experiments that show that ribonucleoside triphosphates are converted to polyribonucleic acid when incubated with rock glasses similar to those likely present 4.3-4.4 billion years ago on the Hadean Earth surface, where they were formed by impacts and volcanism. This polyribonucleic acid averages 100-300 nucleotides in length, with a substantial fraction of 3',-5'-dinucleotide linkages. Chemical analyses, including classical methods that were used to prove the structure of natural RNA, establish a polyribonucleic acid structure for these products. The polyribonucleic acid accumulated and was stable for months, with a synthesis rate of 2 × 10-3 pmoles of triphosphate polymerized each hour per gram of glass (25°C, pH 7.5). These results suggest that polyribonucleotides were available to Hadean environments if triphosphates were. As many proposals are emerging describing how triphosphates might have been made on the Hadean Earth, the process observed here offers an important missing step in models for the prebiotic synthesis of RNA."
+ },
+ "johnson2003": {
+  "status": "no matching record",
+  "query": "TITLE:\"Fluxes of fluid and heat from the oceanic crustal reservoir\"",
+  "hits": 0
+ },
+ "kachale2023": {
+  "status": "found",
+  "query": "TITLE:\"Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment\"",
+  "title": "Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment.",
+  "year": "2023",
+  "doi": "10.1038/s41586-022-05584-2",
+  "pmid": "36631608",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Cognate tRNAs deliver specific amino acids to translating ribosomes according to the standard genetic code, and three codons with no cognate tRNAs serve as stop codons. Some protists have reassigned all stop codons as sense codons, neglecting this fundamental principle1-4. Here we analyse the in-frame stop codons in 7,259 predicted protein-coding genes of a previously undescribed trypanosomatid, Blastocrithidia nonstop. We reveal that in this species in-frame stop codons are underrepresented in genes expressed at high levels and that UAA serves as the only termination codon. Whereas new tRNAsGlu fully cognate to UAG and UAA evolved to reassign these stop codons, the UGA reassignment followed a different path through shortening the anticodon stem of tRNATrpCCA from five to four base pairs (bp). The canonical 5-bp tRNATrp recognizes UGG as dictated by the genetic code, whereas its shortened 4-bp variant incorporates tryptophan also into in-frame UGA. Mimicking this evolutionary twist by engineering both variants from B. nonstop, Trypanosoma brucei and Saccharomyces cerevisiae and expressing them in the last two species, we recorded a significantly higher readthrough for all 4-bp variants. Furthermore, a gene encoding B. nonstop release factor 1 acquired a mutation that specifically restricts UGA recognition, robustly potentiating the UGA reassignment. Virtually the same strategy has been adopted by the ciliate Condylostoma magnum. Hence, we describe a previously unknown, universal mechanism that has been exploited in unrelated eukaryotes with reassigned stop codons."
+ },
+ "katla2025": {
+  "status": "no matching record",
+  "query": "TITLE:\"Self-reproducing polymer vesicles with heritable variation\"",
+  "hits": 0
+ },
+ "kelly2013": {
+  "status": "found",
+  "query": "TITLE:\"Saccharomyces cerevisiae: a sexy yeast with a prion problem\"",
+  "title": "Saccharomyces cerevisiae: a sexy yeast with a prion problem.",
+  "year": "2013",
+  "doi": "10.4161/pri.24845",
+  "pmid": "23764836",
+  "pmcid": "PMC3783106",
+  "open": "Y",
+  "abstract": "Yeast prions are infectious proteins that spread exclusively by mating. The frequency of prions in the wild therefore largely reflects the rate of spread by mating counterbalanced by prion growth slowing effects in the host. We recently showed that the frequency of outcross mating is about 1% of mitotic doublings with 23-46% of total matings being outcrosses. These findings imply that even the mildest forms of the [PSI+], [URE3] and [PIN+] prions impart > 1% growth/survival detriment on their hosts. Our estimate of outcrossing suggests that Saccharomyces cerevisiae is far more sexual than previously thought and would therefore be more responsive to the adaptive effects of natural selection compared with a strictly asexual yeast. Further, given its large effective population size, a growth/survival detriment of > 1% for yeast prions should strongly select against prion-infected strains in wild populations of Saccharomyces cerevisiae."
+ },
+ "kiguchi2025": {
+  "status": "no matching record",
+  "query": "TITLE:\"Long-read metagenomics reveals Inocles, large extrachromosomal elements in the human oral microbiome\"",
+  "hits": 0
+ },
+ "koonin2005": {
+  "status": "found",
+  "query": "TITLE:\"On the origin of genomes and cells within inorganic compartments\"",
+  "title": "On the origin of genomes and cells within inorganic compartments.",
+  "year": "2005",
+  "doi": "10.1016/j.tig.2005.09.006",
+  "pmid": "16223546",
+  "pmcid": "PMC7172762",
+  "open": "Y",
+  "abstract": "Building on the model of Russell and Hall for the emergence of life at a warm submarine hydrothermal vent, we suggest that, within a hydrothermally formed system of contiguous iron-sulfide (FeS) compartments, populations of virus-like RNA molecules, which eventually encoded one or a few proteins each, became the agents of both variation and selection. The initial darwinian selection was for molecular self-replication. Combinatorial sorting of genetic elements among compartments would have resulted in preferred proliferation and selection of increasingly complex molecular ensembles--those compartment contents that achieved replication advantages. The last universal common ancestor (LUCA) we propose was not free-living but an inorganically housed assemblage of expressed and replicable genetic elements. The evolution of the enzymatic systems for (i) DNA replication; and (ii) membrane and cell wall biosynthesis, enabled independent escape of the first archaebacterial and eubacterial cells from their hydrothermal hatchery, within which the LUCA itself remained confined."
+ },
+ "koonin2009": {
+  "status": "found",
+  "query": "TITLE:\"Origin and evolution of the genetic code: the universal enigma\"",
+  "title": "Origin and evolution of the genetic code: the universal enigma.",
+  "year": "2009",
+  "doi": "10.1002/iub.146",
+  "pmid": "19117371",
+  "pmcid": "PMC3293468",
+  "open": "N",
+  "abstract": "The genetic code is nearly universal, and the arrangement of the codons in the standard codon table is highly nonrandom. The three main concepts on the origin and evolution of the code are the stereochemical theory, according to which codon assignments are dictated by physicochemical affinity between amino acids and the cognate codons (anticodons); the coevolution theory, which posits that the code structure coevolved with amino acid biosynthesis pathways; and the error minimization theory under which selection to minimize the adverse effect of point mutations and translation errors was the principal factor of the code's evolution. These theories are not mutually exclusive and are also compatible with the frozen accident hypothesis, that is, the notion that the standard code might have no special properties but was fixed simply because all extant life forms share a common ancestor, with subsequent changes to the code, mostly, precluded by the deleterious effect of codon reassignment. Mathematical analysis of the structure and possible evolutionary trajectories of the code shows that it is highly robust to translational misreading but there are numerous more robust codes, so the standard code potentially could evolve from a random code via a short sequence of codon series reassignments. Thus, much of the evolution that led to the standard code could be a combination of frozen accident with selection for error minimization although contributions from coevolution of the code with metabolic pathways and weak affinities between amino acids and nucleotide triplets cannot be ruled out. However, such scenarios for the code evolution are based on formal schemes whose relevance to the actual primordial evolution is uncertain. A real understanding of the code origin and evolution is likely to be attainable only in conjunction with a credible scenario for the evolution of the coding principle itself and the translation system."
+ },
+ "kretsch2025": {
+  "status": "no matching record",
+  "query": "TITLE:\"Naturally ocurring large RNA nanostructures\"",
+  "hits": 0
+ },
+ "krupovic2017": {
+  "status": "found",
+  "query": "TITLE:\"Multiple origins of viral capsid proteins from cellular ancestors\"",
+  "title": "Multiple origins of viral capsid proteins from cellular ancestors.",
+  "year": "2017",
+  "doi": "10.1073/pnas.1621061114",
+  "pmid": "28265094",
+  "pmcid": "PMC5373398",
+  "open": "N",
+  "abstract": "Viruses are the most abundant biological entities on earth and show remarkable diversity of genome sequences, replication and expression strategies, and virion structures. Evolutionary genomics of viruses revealed many unexpected connections but the general scenario(s) for the evolution of the virosphere remains a matter of intense debate among proponents of the cellular regression, escaped genes, and primordial virus world hypotheses. A comprehensive sequence and structure analysis of major virion proteins indicates that they evolved on about 20 independent occasions, and in some of these cases likely ancestors are identifiable among the proteins of cellular organisms. Virus genomes typically consist of distinct structural and replication modules that recombine frequently and can have different evolutionary trajectories. The present analysis suggests that, although the replication modules of at least some classes of viruses might descend from primordial selfish genetic elements, bona fide viruses evolved on multiple, independent occasions throughout the course of evolution by the recruitment of diverse host proteins that became major virion components."
+ },
+ "krupovic2019": {
+  "status": "found",
+  "query": "TITLE:\"Origin of viruses: primordial replicators recruiting capsids from hosts\"",
+  "title": "Origin of viruses: primordial replicators recruiting capsids from hosts.",
+  "year": "2019",
+  "doi": "10.1038/s41579-019-0205-6",
+  "pmid": "31142823",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Viruses are ubiquitous parasites of cellular life and the most abundant biological entities on Earth. It is widely accepted that viruses are polyphyletic, but a consensus scenario for their ultimate origin is still lacking. Traditionally, three scenarios for the origin of viruses have been considered: descent from primordial, precellular genetic elements, reductive evolution from cellular ancestors and escape of genes from cellular hosts, achieving partial replicative autonomy and becoming parasitic genetic elements. These classical scenarios give different timelines for the origin(s) of viruses and do not explain the provenance of the two key functional modules that are responsible, respectively, for viral genome replication and virion morphogenesis. Here, we outline a 'chimeric' scenario under which different types of primordial, selfish replicons gave rise to viruses by recruiting host proteins for virion formation. We also propose that new groups of viruses have repeatedly emerged at all stages of the evolution of life, often through the displacement of ancestral structural and genome replication genes."
+ },
+ "lamichhaney2018": {
+  "status": "found",
+  "query": "TITLE:\"Rapid hybrid speciation in Darwin's finches\"",
+  "title": "Rapid hybrid speciation in Darwin's finches.",
+  "year": "2018",
+  "doi": "10.1126/science.aao4593",
+  "pmid": "29170277",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Homoploid hybrid speciation in animals has been inferred frequently from patterns of variation, but few examples have withstood critical scrutiny. Here we report a directly documented example, from its origin to reproductive isolation. An immigrant Darwin's finch to Daphne Major in the Galápagos archipelago initiated a new genetic lineage by breeding with a resident finch (Geospiza fortis). Genome sequencing of the immigrant identified it as a G. conirostris male that originated on Española >100 kilometers from Daphne Major. From the second generation onward, the lineage bred endogamously and, despite intense inbreeding, was ecologically successful and showed transgressive segregation of bill morphology. This example shows that reproductive isolation, which typically develops over hundreds of generations, can be established in only three."
+ },
+ "lauber2013": {
+  "status": "found",
+  "query": "TITLE:\"The footprint of genome architecture in the largest genome expansion in RNA viruses\"",
+  "title": "The footprint of genome architecture in the largest genome expansion in RNA viruses.",
+  "year": "2013",
+  "doi": "10.1371/journal.ppat.1003500",
+  "pmid": "23874204",
+  "pmcid": "PMC3715407",
+  "open": "Y",
+  "abstract": "The small size of RNA virus genomes (2-to-32 kb) has been attributed to high mutation rates during replication, which is thought to lack proof-reading. This paradigm is being revisited owing to the discovery of a 3'-to-5' exoribonuclease (ExoN) in nidoviruses, a monophyletic group of positive-stranded RNA viruses with a conserved genome architecture. ExoN, a homolog of canonical DNA proof-reading enzymes, is exclusively encoded by nidoviruses with genomes larger than 20 kb. All other known non-segmented RNA viruses have smaller genomes. Here we use evolutionary analyses to show that the two- to three-fold expansion of the nidovirus genome was accompanied by a large number of replacements in conserved proteins at a scale comparable to that in the Tree of Life. To unravel common evolutionary patterns in such genetically diverse viruses, we established the relation between genomic regions in nidoviruses in a sequence alignment-free manner. We exploited the conservation of the genome architecture to partition each genome into five non-overlapping regions: 5' untranslated region (UTR), open reading frame (ORF) 1a, ORF1b, 3'ORFs (encompassing the 3'-proximal ORFs), and 3' UTR. Each region was analyzed for its contribution to genome size change under different models. The non-linear model statistically outperformed the linear one and captured >92% of data variation. Accordingly, nidovirus genomes were concluded to have reached different points on an expansion trajectory dominated by consecutive increases of ORF1b, ORF1a, and 3'ORFs. Our findings indicate a unidirectional hierarchical relation between these genome regions, which are distinguished by their expression mechanism. In contrast, these regions cooperate bi-directionally on a functional level in the virus life cycle, in which they predominantly control genome replication, genome expression, and virus dissemination, respectively. Collectively, our findings suggest that genome architecture and the associated region-specific division of labor leave a footprint on genome expansion and may limit RNA genome size."
+ },
+ "lee2022": {
+  "status": "found",
+  "query": "TITLE:\"Viroids and viroid-like circular RNAs: do they descend from primordial replicators\"",
+  "title": "Viroids and Viroid-like Circular RNAs: Do They Descend from Primordial Replicators?",
+  "year": "2022",
+  "doi": "10.3390/life12010103",
+  "pmid": "35054497",
+  "pmcid": "PMC8781251",
+  "open": "Y",
+  "abstract": "Viroids are a unique class of plant pathogens that consist of small circular RNA molecules, between 220 and 450 nucleotides in size. Viroids encode no proteins and are the smallest known infectious agents. Viroids replicate via the rolling circle mechanism, producing multimeric intermediates which are cleaved to unit length either by ribozymes formed from both polarities of the viroid genomic RNA or by coopted host RNAses. Many viroid-like small circular RNAs are satellites of plant RNA viruses. Ribozyviruses, represented by human hepatitis delta virus, are larger viroid-like circular RNAs that additionally encode the viral nucleocapsid protein. It has been proposed that viroids are direct descendants of primordial RNA replicons that were present in the hypothetical RNA world. We argue, however, that much later origin of viroids, possibly, from recently discovered mobile genetic elements known as retrozymes, is a far more parsimonious evolutionary scenario. Nevertheless, viroids and viroid-like circular RNAs are minimal replicators that are likely to be close to the theoretical lower limit of replicator size and arguably comprise the paradigm for replicator emergence. Thus, although viroid-like replicators are unlikely to be direct descendants of primordial RNA replicators, the study of the diversity and evolution of these ultimate genetic parasites can yield insights into the earliest stages of the evolution of life."
+ },
+ "lee2023": {
+  "status": "found",
+  "query": "TITLE:\"Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs\"",
+  "title": "Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs.",
+  "year": "2023",
+  "doi": "10.1016/j.cell.2022.12.039",
+  "pmid": "36696902",
+  "pmcid": "PMC9911046",
+  "open": "N",
+  "abstract": "Viroids and viroid-like covalently closed circular (ccc) RNAs are minimal replicators that typically encode no proteins and hijack cellular enzymes for replication. The extent and diversity of viroid-like agents are poorly understood. We developed a computational pipeline to identify viroid-like cccRNAs and applied it to 5,131 metatranscriptomes and 1,344 plant transcriptomes. The search yielded 11,378 viroid-like cccRNAs spanning 4,409 species-level clusters, a 5-fold increase compared to the previously identified viroid-like elements. Within this diverse collection, we discovered numerous putative viroids, satellite RNAs, retrozymes, and ribozy-like viruses. Diverse ribozyme combinations and unusual ribozymes within the cccRNAs were identified. Self-cleaving ribozymes were identified in ambiviruses, some mito-like viruses and capsid-encoding satellite virus-like cccRNAs. The broad presence of viroid-like cccRNAs in diverse transcriptomes and ecosystems implies that their host range is far broader than currently known, and matches to CRISPR spacers suggest that some cccRNAs replicate in prokaryotes."
+ },
+ "legendre2018": {
+  "status": "found",
+  "query": "TITLE:\"Pandoravirus celtis illustrates the microevolution processes at work in the giant Pandoraviridae genomes\"",
+  "title": "Pandoravirus Celtis Illustrates the Microevolution Processes at Work in the Giant <i>Pandoraviridae</i> Genomes.",
+  "year": "2019",
+  "doi": "10.3389/fmicb.2019.00430",
+  "pmid": "30906288",
+  "pmcid": "PMC6418002",
+  "open": "Y",
+  "abstract": "With genomes of up to 2.7 Mb propagated in μm-long oblong particles and initially predicted to encode more than 2000 proteins, members of the Pandoraviridae family display the most extreme features of the known viral world. The mere existence of such giant viruses raises fundamental questions about their origin and the processes governing their evolution. A previous analysis of six newly available isolates, independently confirmed by a study including three others, established that the Pandoraviridae pan-genome is open, meaning that each new strain exhibits protein-coding genes not previously identified in other family members. With an average increment of about 60 proteins, the gene repertoire shows no sign of reaching a limit and remains largely coding for proteins without recognizable homologs in other viruses or cells (ORFans). To explain these results, we proposed that most new protein-coding genes were created de novo, from pre-existing non-coding regions of the G+C rich pandoravirus genomes. The comparison of the gene content of a new isolate, pandoravirus celtis, closely related (96% identical genome) to the previously described p. quercus is now used to test this hypothesis by studying genomic changes in a microevolution range. Our results confirm that the differences between these two similar gene contents mostly consist of protein-coding genes without known homologs, with statistical signatures close to that of intergenic regions. These newborn proteins are under slight negative selection, perhaps to maintain stable folds and prevent protein aggregation pending the eventual emergence of fitness-increasing functions. Our study also unraveled several insertion events mediated by a transposase of the hAT family, 3 copies of which are found in p. celtis and are presumably active. Members of the Pandoraviridae are presently the first viruses known to encode this type of transposase."
+ },
+ "lenski2023": {
+  "status": "found",
+  "query": "TITLE:\"Revisiting the design of the long-term evolution experiment with Escherichia coli\"",
+  "title": "Revisiting the Design of the Long-Term Evolution Experiment with Escherichia coli.",
+  "year": "2023",
+  "doi": "10.1007/s00239-023-10095-3",
+  "pmid": "36790511",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "The long-term evolution experiment (LTEE) with Escherichia coli began in 1988 and it continues to this day, with its 12 populations having recently reached 75,000 generations of evolution in a simple, well-controlled environment. The LTEE was designed to explore open-ended questions about the dynamics and repeatability of phenotypic and genetic evolution. Here I discuss various aspects of the LTEE's experimental design that have enabled its stability and success, including the choices of the culture regime, growth medium, ancestral strain, and statistical replication. I also discuss some of the challenges associated with a long-running project, such as handling procedural errors (e.g., cross-contamination) and managing the expanding collection of frozen samples. The simplicity of the experimental design and procedures have supported the long-term stability of the LTEE. That stability-along with the inherent creativity of the evolutionary process and the emergence of new genomic technologies-provides a platform that has allowed talented students and collaborators to pose questions, collect data, and make discoveries that go far beyond anything I could have imagined at the start of the LTEE."
+ },
+ "li2010": {
+  "status": "found",
+  "query": "TITLE:\"Darwinian evolution of prions in cell culture\"",
+  "title": "Darwinian evolution of prions in cell culture.",
+  "year": "2010",
+  "doi": "10.1126/science.1183218",
+  "pmid": "20044542",
+  "pmcid": "PMC2848070",
+  "open": "N",
+  "abstract": "Prions are infectious proteins consisting mainly of PrP(Sc), a beta sheet-rich conformer of the normal host protein PrP(C), and occur in different strains. Strain identity is thought to be encoded by PrP(Sc) conformation. We found that biologically cloned prion populations gradually became heterogeneous by accumulating \"mutants,\" and selective pressures resulted in the emergence of different mutants as major constituents of the evolving population. Thus, when transferred from brain to cultured cells, \"cell-adapted\" prions outcompeted their \"brain-adapted\" counterparts, and the opposite occurred when prions were returned from cells to brain. Similarly, the inhibitor swainsonine selected for a resistant substrain, whereas, in its absence, the susceptible substrain outgrew its resistant counterpart. Prions, albeit devoid of a nucleic acid genome, are thus subject to mutation and selective amplification."
+ },
+ "ling2025": {
+  "status": "no matching record",
+  "query": "TITLE:\"Large self-assembling RNA cages of bacteria and phages\"",
+  "hits": 0
+ },
+ "liu2020": {
+  "status": "found",
+  "query": "TITLE:\"Spontaneous emergence of self-replicating molecules containing nucleobases and amino acids\"",
+  "title": "Spontaneous Emergence of Self-Replicating Molecules Containing Nucleobases and Amino Acids.",
+  "year": "2020",
+  "doi": "10.1021/jacs.9b10796",
+  "pmid": "32023041",
+  "pmcid": "PMC7059183",
+  "open": "Y",
+  "abstract": "The conditions that led to the formation of the first organisms and the ways that life originates from a lifeless chemical soup are poorly understood. The recent hypothesis of \"RNA-peptide coevolution\" suggests that the current close relationship between amino acids and nucleobases may well have extended to the origin of life. We now show how the interplay between these compound classes can give rise to new self-replicating molecules using a dynamic combinatorial approach. We report two strategies for the fabrication of chimeric amino acid/nucleobase self-replicating macrocycles capable of exponential growth. The first one relies on mixing nucleobase- and peptide-based building blocks, where the ligation of these two gives rise to highly specific chimeric ring structures. The second one starts from peptide nucleic acid (PNA) building blocks in which nucleobases are already linked to amino acids from the start. While previously reported nucleic acid-based self-replicating systems rely on presynthesis of (short) oligonucleotide sequences, self-replication in the present systems start from units containing only a single nucleobase. Self-replication is accompanied by self-assembly, spontaneously giving rise to an ordered one-dimensional arrangement of nucleobase nanostructures."
+ },
+ "lukasik2018": {
+  "status": "found",
+  "query": "TITLE:\"Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas\"",
+  "title": "Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas.",
+  "year": "2018",
+  "doi": "10.1073/pnas.1712321115",
+  "pmid": "29279407",
+  "pmcid": "PMC5777040",
+  "open": "N",
+  "abstract": "Bacterial endosymbionts that provide nutrients to hosts often have genomes that are extremely stable in structure and gene content. In contrast, the genome of the endosymbiont Hodgkinia cicadicola has fractured into multiple distinct lineages in some species of the cicada genus Tettigades To better understand the frequency, timing, and outcomes of Hodgkinia lineage splitting throughout this cicada genus, we sampled cicadas over three field seasons in Chile and performed genomics and microscopy on representative samples. We found that a single ancestral Hodgkinia lineage has split at least six independent times in Tettigades over the last 4 million years, resulting in complexes of between two and six distinct Hodgkinia lineages per host. Individual genomes in these symbiotic complexes differ dramatically in relative abundance, genome size, organization, and gene content. Each Hodgkinia lineage retains a small set of core genes involved in genetic information processing, but the high level of gene loss experienced by all genomes suggests that extensive sharing of gene products among symbiont cells must occur. In total, Hodgkinia complexes that consist of multiple lineages encode nearly complete sets of genes present on the ancestral single lineage and presumably perform the same functions as symbionts that have not undergone splitting. However, differences in the timing of the splits, along with dissimilar gene loss patterns on the resulting genomes, have led to very different outcomes of lineage splitting in extant cicadas."
+ },
+ "martel2008": {
+  "status": "found",
+  "query": "TITLE:\"Purported nanobacteria in human blood as calcium carbonate nanoparticles\"",
+  "title": "Purported nanobacteria in human blood as calcium carbonate nanoparticles.",
+  "year": "2008",
+  "doi": "10.1073/pnas.0711744105",
+  "pmid": "18385376",
+  "pmcid": "PMC2291092",
+  "open": "N",
+  "abstract": "Recent evidence suggests a role for nanobacteria in a growing number of human diseases, including renal stone formation, cardiovascular diseases, and cancer. This large body of research studies promotes the view that nanobacteria are not only alive but that they are associated with disease pathogenesis. However, it is still unclear whether they represent novel life forms, overlooked nanometer-size bacteria, or some other primitive self-replicating microorganisms. Here, we report that CaCO(3) precipitates prepared in vitro are remarkably similar to purported nanobacteria in terms of their uniformly sized, membrane-delineated vesicular shapes, with cellular division-like formations and aggregations in the form of colonies. The gradual appearance of nanobacteria-like particles in incubated human serum as well as the changes seen with their size and shape can be influenced and explained by introducing varying levels of CO(2) and NaHCO(3) as well as other conditions known to influence the precipitation of CaCO(3). Western blotting reveals that the monoclonal antibodies, claimed to be specific for nanobacteria, react in fact with serum albumin. Furthermore, nanobacteria-like particles obtained from human blood are able to withstand high doses of gamma-irradiation up to 30 kGy, and no bacterial DNA is found by performing broad-range PCR amplifications. Collectively, our results provide a more plausible abiotic explanation for the unusual properties of purported nanobacteria."
+ },
+ "menez2018": {
+  "status": "found",
+  "query": "TITLE:\"Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere\"",
+  "title": "Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere.",
+  "year": "2018",
+  "doi": "10.1038/s41586-018-0684-z",
+  "pmid": "30405236",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Abiotic hydrocarbons and carboxylic acids are known to be formed on Earth, notably during the hydrothermal alteration of mantle rocks. Although the abiotic formation of amino acids has been predicted both from experimental studies and thermodynamic calculations, its occurrence has not been demonstrated in terrestrial settings. Here, using a multimodal approach that combines high-resolution imaging techniques, we obtain evidence for the occurrence of aromatic amino acids formed abiotically and subsequently preserved at depth beneath the Atlantis Massif (Mid-Atlantic Ridge). These aromatic amino acids may have been formed through Friedel-Crafts reactions catalysed by an iron-rich saponite clay during a late alteration stage of the massif serpentinites. Demonstrating the potential of fluid-rock interactions in the oceanic lithosphere to generate amino acids abiotically gives credence to the hydrothermal theory for the origin of life, and may shed light on ancient metabolisms and the functioning of the present-day deep biosphere."
+ },
+ "meng2025": {
+  "status": "no matching record",
+  "query": "TITLE:\"Prebiotic synthesis of organic molecules by microlightning in water microdroplets\"",
+  "hits": 0
+ },
+ "mercier2013": {
+  "status": "found",
+  "query": "TITLE:\"Excess membrane synthesis drives a primitive mode of cell proliferation\"",
+  "title": "Excess membrane synthesis drives a primitive mode of cell proliferation.",
+  "year": "2013",
+  "doi": "10.1016/j.cell.2013.01.043",
+  "pmid": "23452849",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "The peptidoglycan cell wall is a hallmark of the bacterial subkingdom. Surprisingly, many modern bacteria retain the ability to switch into a wall-free state called the L-form. L-form proliferation is remarkable in being independent of the normally essential FtsZ-based division machinery and in occurring by membrane blebbing and tubulation. We show that mutations leading to excess membrane synthesis are sufficient to drive L-form division in Bacillus subtilis. Artificially increasing the cell surface area to volume ratio in wild-type protoplasts generates similar shape changes and cell division. Our findings show that simple biophysical processes could have supported efficient cell proliferation during the evolution of early cells and provide an extant biological model for studying this problem."
+ },
+ "metzger2016": {
+  "status": "found",
+  "query": "TITLE:\"Widespread transmission of independent cancer lineages within multiple bivalve species\"",
+  "title": "Widespread transmission of independent cancer lineages within multiple bivalve species.",
+  "year": "2016",
+  "doi": "10.1038/nature18599",
+  "pmid": "27338791",
+  "pmcid": "PMC4939143",
+  "open": "Y",
+  "abstract": "Most cancers arise from oncogenic changes in the genomes of somatic cells, and while the cells may migrate by metastasis, they remain within that single individual. Natural transmission of cancer cells from one individual to another has been observed in two distinct cases in mammals (Tasmanian devils and dogs), but these are generally considered to be rare exceptions in nature. The discovery of transmissible cancer in soft-shell clams (Mya arenaria) suggested that this phenomenon might be more widespread. Here we analyse disseminated neoplasia in mussels (Mytilus trossulus), cockles (Cerastoderma edule), and golden carpet shell clams (Polititapes aureus) and find that neoplasias in all three species are attributable to independent transmissible cancer lineages. In mussels and cockles, the cancer lineages are derived from their respective host species; however, unexpectedly, cancer cells in P. aureus are all derived from Venerupis corrugata, a different species living in the same geographical area. No cases of disseminated neoplasia have thus far been found in V. corrugata from the same region. These findings show that transmission of cancer cells in the marine environment is common in multiple species, that it has originated many times, and that while most transmissible cancers are found spreading within the species of origin, cross-species transmission of cancer cells can occur."
+ },
+ "mizuuchi2022": {
+  "status": "found",
+  "query": "TITLE:\"Evolutionary transition from a single RNA replicator to a multiple replicator network\"",
+  "title": "Evolutionary transition from a single RNA replicator to a multiple replicator network.",
+  "year": "2022",
+  "doi": "10.1038/s41467-022-29113-x",
+  "pmid": "35304447",
+  "pmcid": "PMC8933500",
+  "open": "Y",
+  "abstract": "In prebiotic evolution, self-replicating molecules are believed to have evolved into complex living systems by expanding their information and functions open-endedly. Theoretically, such evolutionary complexification could occur through successive appearance of novel replicators that interact with one another to form replication networks. Here we perform long-term evolution experiments of RNA that replicates using a self-encoded RNA replicase. The RNA diversifies into multiple coexisting host and parasite lineages, whose frequencies in the population initially fluctuate and gradually stabilize. The final population, comprising five RNA lineages, forms a replicator network with diverse interactions, including cooperation to help the replication of all other members. These results support the capability of molecular replicators to spontaneously develop complexity through Darwinian evolution, a critical step for the emergence of life."
+ },
+ "neuman2025": {
+  "status": "found",
+  "query": "TITLE:\"Giant RNA genomes: roles of host, translation elongation, genome architecture, and proteome in nidoviruses\"",
+  "title": "Giant RNA genomes: Roles of host, translation elongation, genome architecture, and proteome in nidoviruses.",
+  "year": "2025",
+  "doi": "10.1073/pnas.2413675122",
+  "pmid": "39928875",
+  "pmcid": "PMC11848433",
+  "open": "Y",
+  "abstract": "Positive-strand RNA viruses of the order Nidovirales have the largest known RNA genomes of vertebrate and invertebrate viruses with 36.7 and 41.1 kb, respectively. The acquisition of a proofreading exoribonuclease (ExoN) by an ancestral nidovirus enabled crossing of the 20 kb barrier. Other factors constraining genome size variations in nidoviruses remain poorly defined. We assemble 76 genome sequences of invertebrate nidoviruses from >500.000 published transcriptome experiments and triple the number of known nidoviruses with >36 kb genomes, including a 64 kb RNA genome. Many of the identified viral lineages acquired putative enzymatic and other protein domains linked to genome size, host phyla, or virus families. The inserted domains may regulate viral replication and virion formation, or modulate infection otherwise. We classify ExoN-encoding nidoviruses into seven groups and four subgroups, according to canonical and noncanonical modes of viral replicase expression by ribosomes and genomic organization (reModes). The most-represented group employing the canonical reMode comprises invertebrate and vertebrate nidoviruses, including coronaviruses. Six groups with noncanonical reModes include invertebrate nidoviruses with 31-to-64 kb genomes. Among them are viruses with segmented genomes and viruses utilizing dual ribosomal frameshifting that we validate experimentally. Moreover, largest polyprotein length and genome size in nidoviruses show reMode- and host phylum-dependent relationships. We hypothesize that the polyprotein length increase in nidoviruses may be limited by the host-inherent translation fidelity, ultimately setting a nidovirus genome size limit. Thus, expansion of ExoN-encoding RNA virus genomes, the vertebrate/invertebrate host division, the control of viral replicase expression, and translation fidelity are interconnected."
+ },
+ "nowack2008": {
+  "status": "found",
+  "query": "TITLE:\"Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes\"",
+  "title": "Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes.",
+  "year": "2008",
+  "doi": "10.1016/j.cub.2008.02.051",
+  "pmid": "18356055",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "BackgroundIt is commonly accepted that a single primary endosymbiosis gave rise to the photosynthetic organelles of plants, the plastids. Recently, we presented evidence that photosynthetic inclusions, termed \"chromatophores,\" present in the filose thecamoeba Paulinella chromatophora originated from an independent, more recent primary endosymbiotic event. To clarify metabolic capabilities of the chromatophore and its state of integration into the host, we present here the complete genome sequence of the chromatophore.ResultsOur data reveal a fundamental reduction of the chromatophore genome. The single, circular chromosome of 1.02 Mb encodes 867 protein-coding genes and is, therewith, the smallest cyanobacterial genome reported to date. Compared to Synechococcus WH5701, a free-living relative of the chromatophore, only 26% of the genes were retained. Eleven putative pseudogenes were identified, indicating that reductive genome evolution is ongoing. Although the chromatophore genome contains a complete set of photosynthesis genes, it lacks not only genes thought to be dispensable for an intracellular lifestyle but also genes of essential pathways for amino acid and cofactor synthesis.ConclusionsOur data characterize the chromatophore as a photosynthetic entity that is absolutely dependent on its host for growth and survival. Thus, the chromatophores of P. chromatophora are the only known cyanobacterial descendants besides plastids with a significantly reduced genome that confer photosynthesis to their eukaryotic host. Their comparison with plastids and bacterial endosymbionts of invertebrates sheds light on early steps of the integration of a photosynthetic prokaryote into a eukaryotic cell."
+ },
+ "randau2005": {
+  "status": "found",
+  "query": "TITLE:\"Nanoarchaeum equitans creates functional tRNAs from separate genes for their 5'- and 3'-halves\"",
+  "title": "Nanoarchaeum equitans creates functional tRNAs from separate genes for their 5'- and 3'-halves.",
+  "year": "2005",
+  "doi": "10.1038/nature03233",
+  "pmid": "15690044",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "Analysis of the genome sequence of the small hyperthermophilic archaeal parasite Nanoarchaeum equitans has not revealed genes encoding the glutamate, histidine, tryptophan and initiator methionine transfer RNA species. Here we develop a computational approach to genome analysis that searches for widely separated genes encoding tRNA halves that, on the basis of structural prediction, could form intact tRNA molecules. A search of the N. equitans genome reveals nine genes that encode tRNA halves; together they account for the missing tRNA genes. The tRNA sequences are split after the anticodon-adjacent position 37, the normal location of tRNA introns. The terminal sequences can be accommodated in an intervening sequence that includes a 12-14-nucleotide GC-rich RNA duplex between the end of the 5' tRNA half and the beginning of the 3' tRNA half. Reverse transcriptase polymerase chain reaction and aminoacylation experiments of N. equitans tRNA demonstrated maturation to full-size tRNA and acceptor activity of the tRNA(His) and tRNA(Glu) species predicted in silico. As the joining mechanism possibly involves tRNA trans-splicing, the presence of an intron might have been required for early tRNA synthesis."
+ },
+ "raoult2008": {
+  "status": "found",
+  "query": "TITLE:\"Nanobacteria are mineralo fetuin complexes\"",
+  "title": "Nanobacteria are mineralo fetuin complexes.",
+  "year": "2008",
+  "doi": "10.1371/journal.ppat.0040041",
+  "pmid": "18282102",
+  "pmcid": "PMC2242841",
+  "open": "Y",
+  "abstract": "\"Nanobacteria\" are nanometer-scale spherical and ovoid particles which have spurred one of the biggest controversies in modern microbiology. Their biological nature has been severely challenged by both geologists and microbiologists, with opinions ranging from considering them crystal structures to new life forms. Although the nature of these autonomously replicating particles is still under debate, their role in several calcification-related diseases has been reported. In order to gain better insights on this calciferous agent, we performed a large-scale project, including the analysis of \"nanobacteria\" susceptibility to physical and chemical compounds as well as the comprehensive nucleotide, biochemical, proteomic, and antigenic analysis of these particles. Our results definitively ruled out the existence of \"nanobacteria\" as living organisms and pointed out the paradoxical role of fetuin (an anti-mineralization protein) in the formation of these self-propagating mineral complexes which we propose to call \"nanons.\" The presence of fetuin within renal calculi was also evidenced, suggesting its role as a hydroxyapatite nucleating factor."
+ },
+ "ratcliff2012": {
+  "status": "found",
+  "query": "TITLE:\"Experimental evolution of multicellularity\"",
+  "title": "Experimental evolution of multicellularity via cuboidal cell packing in fission yeast.",
+  "year": "2024",
+  "doi": "10.1093/evlett/qrae024",
+  "pmid": "39957727",
+  "pmcid": "PMC11827335",
+  "open": "Y",
+  "abstract": "The evolution of multicellularity represents a major transition in life's history, enabling the rise of complex organisms. Multicellular groups can evolve through multiple developmental modes, but a common step is the formation of permanent cell-cell attachments after division. The characteristics of the multicellular morphology that emerges have profound consequences for the subsequent evolution of a nascent multicellular lineage, but little prior work has investigated these dynamics directly. Here, we examine a widespread yet understudied emergent multicellular morphology: cuboidal packing. Extinct and extant multicellular organisms across the tree of life have evolved to form groups in which spherical cells divide but remain attached, forming approximately cubic subunits. To experimentally investigate the evolution of cuboidal cell packing, we used settling selection to favor the evolution of simple multicellularity in unicellular, spherical Schizosaccharomyces pombe yeast. Multicellular clusters with cuboidal organization rapidly evolved, displacing the unicellular ancestor. These clusters displayed key hallmarks of an evolutionary transition in individuality: groups possess an emergent life cycle driven by physical fracture, group size is heritable, and they respond to group-level selection via multicellular adaptation. In 2 out of 5 lineages, group formation was driven by mutations in the ace2 gene, preventing daughter cell separation after division. Remarkably, ace2 mutations also underlie the transition to multicellularity in Saccharomyces cerevisiae and Candida glabrata, lineages that last shared a common ancestor > 300 million years ago. Our results provide insight into the evolution of cuboidal cell packing, an understudied multicellular morphology, and highlight the deeply convergent potential for a transition to multicellular individuality within fungi."
+ },
+ "raup1983": {
+  "status": "found",
+  "query": "TITLE:\"Multiple origins of life\"",
+  "title": "Multiple origins of life.",
+  "year": "1983",
+  "doi": "10.1073/pnas.80.10.2981",
+  "pmid": "6574468",
+  "pmcid": "PMC393957",
+  "open": "N",
+  "abstract": "There is some indication that life may have originated readily under primitive earth conditions. If there were multiple origins of life, the result could have been a polyphyletic biota today. Using simple stochastic models for diversification and extinction, we conclude: (i) the probability of survival of life is low unless there are multiple origins, and (ii) given survival of life and given as many as 10 independent origins of life, the odds are that all but one would have gone extinct, yielding the monophyletic biota we have now. The fact of the survival of our particular form of life does not imply that it was unique or superior."
+ },
+ "sabin2020": {
+  "status": "found",
+  "query": "TITLE:\"A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex\"",
+  "title": "A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex.",
+  "year": "2020",
+  "doi": "10.1186/s13059-020-02112-1",
+  "pmid": "32778135",
+  "pmcid": "PMC7418204",
+  "open": "Y",
+  "abstract": "BackgroundAlthough tuberculosis accounts for the highest mortality from a bacterial infection on a global scale, questions persist regarding its origin. One hypothesis based on modern Mycobacterium tuberculosis complex (MTBC) genomes suggests their most recent common ancestor followed human migrations out of Africa approximately 70,000 years before present. However, studies using ancient genomes as calibration points have yielded much younger dates of less than 6000 years. Here, we aim to address this discrepancy through the analysis of the highest-coverage and highest-quality ancient MTBC genome available to date, reconstructed from a calcified lung nodule of Bishop Peder Winstrup of Lund (b. 1605-d. 1679).ResultsA metagenomic approach for taxonomic classification of whole DNA content permitted the identification of abundant DNA belonging to the human host and the MTBC, with few non-TB bacterial taxa comprising the background. Genomic enrichment enabled the reconstruction of a 141-fold coverage M. tuberculosis genome. In utilizing this high-quality, high-coverage seventeenth-century genome as a calibration point for dating the MTBC, we employed multiple Bayesian tree models, including birth-death models, which allowed us to model pathogen population dynamics and data sampling strategies more realistically than those based on the coalescent.ConclusionsThe results of our metagenomic analysis demonstrate the unique preservation environment calcified nodules provide for DNA. Importantly, we estimate a most recent common ancestor date for the MTBC of between 2190 and 4501 before present and for Lineage 4 of between 929 and 2084 before present using multiple models, confirming a Neolithic emergence for the MTBC."
+ },
+ "sage2011": {
+  "status": "no matching record",
+  "query": "TITLE:\"The C4 plant lineages of planet Earth\"",
+  "hits": 0
+ },
+ "salehiashtiani2001": {
+  "status": "found",
+  "query": "TITLE:\"In vitro evolution suggests multiple origins for the hammerhead ribozyme\"",
+  "title": "In vitro evolution suggests multiple origins for the hammerhead ribozyme.",
+  "year": "2001",
+  "doi": "10.1038/35102081",
+  "pmid": "11689947",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "The hammerhead ribozyme was originally discovered in a group of RNAs associated with plant viruses, and has subsequently been identified in the genome of the newt (Notophthalamus viridescens), in schistosomes and in cave crickets (Dolichopoda species). The sporadic occurrence of this self-cleaving RNA motif in highly divergent organisms could be a consequence of the very early evolution of the hammerhead ribozyme, with all extant examples being descended from a single ancestral progenitor. Alternatively, the hammerhead ribozyme may have evolved independently many times. To better understand the observed distribution of hammerhead ribozymes, we used in vitro selection to search an unbiased sample of random sequences for comparably active self-cleaving motifs. Here we show that, under near-physiological conditions, the hammerhead ribozyme motif is the most common (and thus the simplest) RNA structure capable of self-cleavage at biologically observed rates. Our results suggest that the evolutionary process may have been channelled, in nature as in the laboratory, towards repeated selection of the simplest solution to a biochemical problem."
+ },
+ "sanjuan2010": {
+  "status": "found",
+  "query": "TITLE:\"Viral mutation rates\"",
+  "title": "Viral mutation rates.",
+  "year": "2010",
+  "doi": "10.1128/jvi.00694-10",
+  "pmid": "20660197",
+  "pmcid": "PMC2937809",
+  "open": "N",
+  "abstract": "Accurate estimates of virus mutation rates are important to understand the evolution of the viruses and to combat them. However, methods of estimation are varied and often complex. Here, we critically review over 40 original studies and establish criteria to facilitate comparative analyses. The mutation rates of 23 viruses are presented as substitutions per nucleotide per cell infection (s/n/c) and corrected for selection bias where necessary, using a new statistical method. The resulting rates range from 10(-8) to 10(-6) s/n/c for DNA viruses and from 10(-6) to 10(-4) s/n/c for RNA viruses. Similar to what has been shown previously for DNA viruses, there appears to be a negative correlation between mutation rate and genome size among RNA viruses, but this result requires further experimental testing. Contrary to some suggestions, the mutation rate of retroviruses is not lower than that of other RNA viruses. We also show that nucleotide substitutions are on average four times more common than insertions/deletions (indels). Finally, we provide estimates of the mutation rate per nucleotide per strand copying, which tends to be lower than that per cell infection because some viruses undergo several rounds of copying per cell, particularly double-stranded DNA viruses. A regularly updated virus mutation rate data set will be available at www.uv.es/rsanjuan/virmut."
+ },
+ "schaeffer2022": {
+  "status": "no matching record",
+  "query": "TITLE:\"Reactive multi-component replicators\"",
+  "hits": 0
+ },
+ "schopf1994": {
+  "status": "found",
+  "query": "TITLE:\"Disparate rates, differing fates: tempo and mode of evolution changed from the Precambrian to the Phanerozoic\"",
+  "title": "Disparate rates, differing fates: tempo and mode of evolution changed from the Precambrian to the Phanerozoic.",
+  "year": "1994",
+  "doi": "10.1073/pnas.91.15.6735",
+  "pmid": "8041691",
+  "pmcid": "PMC44277",
+  "open": "N",
+  "abstract": "Over the past quarter century, detailed genus- and species-level similarities in cellular morphology between described taxa of Precambrian microfossils and extant cyanobacteria have been noted and regarded as biologically and taxonomically significant by numerous workers world-wide. Such similarities are particularly well documented for members of the Oscillatoriaceae and Chroococcaceae, the two most abundant and widespread Precambrian cyanobacterial families. For species of two additional families, the Entophysalidaceae and Pleurocapsaceae, species-level morphologic similarities are supported by in-depth fossil-modern comparisons of environment, taphonomy, development, and behavior. Morphologically and probably physiologically as well, such cyanobacterial \"living fossils\" have exhibited an extraordinarily slow (hypobradytelic) rate of evolutionary change, evidently a result of the broad ecologic tolerance characteristic of many members of the group and a striking example of G. G. Simpson's [Simpson, G.G. (1944) Tempo and Mode in Evolution (Columbia Univ. Press, New York)] \"rule of the survival of the relatively unspecialized.\" In both tempo and mode of evolution, much of the Precambrian history of life--that dominated by microscopic cyanobacteria and related prokaryotes--appears to have differed markedly from the more recent Phanerozoic evolution megascopic, horotelic, adaptationally specialized eukaryotes."
+ },
+ "schopf2015": {
+  "status": "no matching record",
+  "query": "TITLE:\"Sulfur-cycling fossil bacteria from the 1\"",
+  "hits": 0
+ },
+ "sherwoodlollar2021": {
+  "status": "no matching record",
+  "query": "TITLE:\"A window into the abiotic carbon cycle\"",
+  "hits": 0
+ },
+ "shulgina2021": {
+  "status": "found",
+  "query": "TITLE:\"A computational screen for alternative genetic codes in over 250,000 genomes\"",
+  "title": "A computational screen for alternative genetic codes in over 250,000 genomes.",
+  "year": "2021",
+  "doi": "10.7554/elife.71402",
+  "pmid": "34751130",
+  "pmcid": "PMC8629427",
+  "open": "Y",
+  "abstract": "The genetic code has been proposed to be a 'frozen accident,' but the discovery of alternative genetic codes over the past four decades has shown that it can evolve to some degree. Since most examples were found anecdotally, it is difficult to draw general conclusions about the evolutionary trajectories of codon reassignment and why some codons are affected more frequently. To fill in the diversity of genetic codes, we developed Codetta, a computational method to predict the amino acid decoding of each codon from nucleotide sequence data. We surveyed the genetic code usage of over 250,000 bacterial and archaeal genome sequences in GenBank and discovered five new reassignments of arginine codons (AGG, CGA, and CGG), representing the first sense codon changes in bacteria. In a clade of uncultivated Bacilli, the reassignment of AGG to become the dominant methionine codon likely evolved by a change in the amino acid charging of an arginine tRNA. The reassignments of CGA and/or CGG were found in genomes with low GC content, an evolutionary force that likely helped drive these codons to low frequency and enable their reassignment."
+ },
+ "starnawski2017": {
+  "status": "found",
+  "query": "TITLE:\"Microbial community assembly and evolution in subseafloor sediment\"",
+  "title": "Microbial community assembly and evolution in subseafloor sediment.",
+  "year": "2017",
+  "doi": "10.1073/pnas.1614190114",
+  "pmid": "28242677",
+  "pmcid": "PMC5358386",
+  "open": "N",
+  "abstract": "Bacterial and archaeal communities inhabiting the subsurface seabed live under strong energy limitation and have growth rates that are orders of magnitude slower than laboratory-grown cultures. It is not understood how subsurface microbial communities are assembled and whether populations undergo adaptive evolution or accumulate mutations as a result of impaired DNA repair under such energy-limited conditions. Here we use amplicon sequencing to explore changes of microbial communities during burial and isolation from the surface to the >5,000-y-old subsurface of marine sediment and identify a small core set of mostly uncultured bacteria and archaea that is present throughout the sediment column. These persisting populations constitute a small fraction of the entire community at the surface but become predominant in the subsurface. We followed patterns of genome diversity with depth in four dominant lineages of the persisting populations by mapping metagenomic sequence reads onto single-cell genomes. Nucleotide sequence diversity was uniformly low and did not change with age and depth of the sediment. Likewise, there was no detectable change in mutation rates and efficacy of selection. Our results indicate that subsurface microbial communities predominantly assemble by selective survival of taxa able to persist under extreme energy limitation."
+ },
+ "szathmary1997": {
+  "status": "found",
+  "query": "TITLE:\"From replicators to reproducers: the first major transitions leading to life\"",
+  "title": "From replicators to reproducers: the first major transitions leading to life.",
+  "year": "1997",
+  "doi": "10.1006/jtbi.1996.0389",
+  "pmid": "9299299",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "A classification of replicators is proposed: life depends on replicators that can exist in an indefinitely large number of forms (unlimited heredity), and whose replication is modular rather than processive. The first template replicators would have increased at a rate less than exponential, because of self-inhibition arising from molecular complementarity. The result would be the survival of a varied population of replicators, rather than the victory of one type. This variability was important, because inaccurate copying meant that individual replicators were small (Eigen's paradox). The origin of cooperation between replicators, and the problem of molecular parasites, are discussed. Today, cooperation depends on cellular compartments, and on the linkage of genes on chromosomes, but we argue that at an earlier stage surface metabolism, in which replicators react only with neighbours, was important. The origin of translation and the genetic code is discussed. The essential step is the binding of amino acids to specific oligonucleotides. We suggest that this binding originated, not as a step in protein synthesis, but in the formation of coenzymes in a metabolically complex RNA world. Existing organisms are not replicators (that is, new individuals do not arise by copying), but reproducers that contain replicators. We outline Griesemer's concept of a reproducer, which brings out the essential role of development in evolution."
+ },
+ "szathmary2006": {
+  "status": "found",
+  "query": "TITLE:\"The origin of replicators and reproducers\"",
+  "title": "The origin of replicators and reproducers.",
+  "year": "2006",
+  "doi": "10.1098/rstb.2006.1912",
+  "pmid": "17008217",
+  "pmcid": "PMC1664675",
+  "open": "N",
+  "abstract": "Replicators are fundamental to the origin of life and evolvability. Their survival depends on the accuracy of replication and the efficiency of growth relative to spontaneous decay. Infrabiological systems are built of two coupled autocatalytic systems, in contrast to minimal living systems that must comprise at least a metabolic subsystem, a hereditary subsystem and a boundary, serving respective functions. Some scenarios prefer to unite all these functions into one primordial system, as illustrated in the lipid world scenario, which is considered as a didactic example in detail. Experimentally produced chemical replicators grow parabolically owing to product inhibition. A selection consequence is survival of everybody. The chromatographized replicator model predicts that such replicators spreading on surfaces can be selected for higher replication rate because double strands are washed away slower than single strands from the surface. Analysis of real ribozymes suggests that the error threshold of replication is less severe by about one order of magnitude than thought previously. Surface-bound dynamics is predicted to play a crucial role also for exponential replicators: unlinked genes belonging to the same genome do not displace each other by competition, and efficient and accurate replicases can spread. The most efficient form of such useful population structure is encapsulation by reproducing vesicles. The stochastic corrector model shows how such a bag of genes can survive, and what the role of chromosome formation and intragenic recombination could be. Prebiotic and early evolution cannot be understood without the models of dynamics."
+ },
+ "szollosi2013": {
+  "status": "found",
+  "query": "TITLE:\"Lateral gene transfer from the dead\"",
+  "title": "Lateral gene transfer from the dead.",
+  "year": "2013",
+  "doi": "10.1093/sysbio/syt003",
+  "pmid": "23355531",
+  "pmcid": "PMC3622898",
+  "open": "Y",
+  "abstract": "In phylogenetic studies, the evolution of molecular sequences is assumed to have taken place along the phylogeny traced by the ancestors of extant species. In the presence of lateral gene transfer, however, this may not be the case, because the species lineage from which a gene was transferred may have gone extinct or not have been sampled. Because it is not feasible to specify or reconstruct the complete phylogeny of all species, we must describe the evolution of genes outside the represented phylogeny by modeling the speciation dynamics that gave rise to the complete phylogeny. We demonstrate that if the number of sampled species is small compared with the total number of existing species, the overwhelming majority of gene transfers involve speciation to and evolution along extinct or unsampled lineages. We show that the evolution of genes along extinct or unsampled lineages can to good approximation be treated as those of independently evolving lineages described by a few global parameters. Using this result, we derive an algorithm to calculate the probability of a gene tree and recover the maximum-likelihood reconciliation given the phylogeny of the sampled species. Examining 473 near-universal gene families from 36 cyanobacteria, we find that nearly a third of transfer events (28%) appear to have topological signatures of evolution along extinct species, but only approximately 6% of transfers trace their ancestry to before the common ancestor of the sampled cyanobacteria."
+ },
+ "vaitilingom2012": {
+  "status": "no matching record",
+  "query": "TITLE:\"Long-term features of cloud microbiology at the Puy de Dome\"",
+  "hits": 0
+ },
+ "vallejomarin2015": {
+  "status": "no matching record",
+  "query": "TITLE:\"The recent origin of an allopolyploid plant\"",
+  "hits": 0
+ },
+ "vasas2010": {
+  "status": "no matching record",
+  "query": "TITLE:\"Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life\"",
+  "hits": 0
+ },
+ "vasas2015": {
+  "status": "found",
+  "query": "TITLE:\"Evolution before genes\"",
+  "title": "Evolution before genes.",
+  "year": "2012",
+  "doi": "10.1186/1745-6150-7-1",
+  "pmid": "22221860",
+  "pmcid": "PMC3284417",
+  "open": "Y",
+  "abstract": "BackgroundOur current understanding of evolution is so tightly linked to template-dependent replication of DNA and RNA molecules that the old idea from Oparin of a self-reproducing 'garbage bag' ('coacervate') of chemicals that predated fully-fledged cell-like entities seems to be farfetched to most scientists today. However, this is exactly the kind of scheme we propose for how Darwinian evolution could have occurred prior to template replication.ResultsWe cannot confirm previous claims that autocatalytic sets of organic polymer molecules could undergo evolution in any interesting sense by themselves. While we and others have previously imagined inhibition would result in selectability, we found that it produced multiple attractors in an autocatalytic set that cannot be selected for. Instead, we discovered that if general conditions are satisfied, the accumulation of adaptations in chemical reaction networks can occur. These conditions are the existence of rare reactions producing viable cores (analogous to a genotype), that sustains a molecular periphery (analogous to a phenotype).ConclusionsWe conclude that only when a chemical reaction network consists of many such viable cores, can it be evolvable. When many cores are enclosed in a compartment there is competition between cores within the same compartment, and when there are many compartments, there is between-compartment competition due to the phenotypic effects of cores and their periphery at the compartment level. Acquisition of cores by rare chemical events, and loss of cores at division, allows macromutation, limited heredity and selectability, thus explaining how a poor man's natural selection could have operated prior to genetic templates. This is the only demonstration to date of a mechanism by which pre-template accumulation of adaptation could occur."
+ },
+ "vetsigian2006": {
+  "status": "found",
+  "query": "TITLE:\"Collective evolution and the genetic code\"",
+  "title": "Collective evolution and the genetic code.",
+  "year": "2006",
+  "doi": "10.1073/pnas.0603780103",
+  "pmid": "16818880",
+  "pmcid": "PMC1502294",
+  "open": "N",
+  "abstract": "A dynamical theory for the evolution of the genetic code is presented, which accounts for its universality and optimality. The central concept is that a variety of collective, but non-Darwinian, mechanisms likely to be present in early communal life generically lead to refinement and selection of innovation-sharing protocols, such as the genetic code. Our proposal is illustrated by using a simplified computer model and placed within the context of a sequence of transitions that early life may have made, before the emergence of vertical descent."
+ },
+ "villanueva2021": {
+  "status": "found",
+  "query": "TITLE:\"Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids\"",
+  "title": "Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids.",
+  "year": "2021",
+  "doi": "10.1038/s41396-020-00772-2",
+  "pmid": "32929208",
+  "pmcid": "PMC7852524",
+  "open": "Y",
+  "abstract": "Archaea synthesize membranes of isoprenoid lipids that are ether-linked to glycerol-1-phosphate (G1P), while Bacteria/Eukarya produce membranes consisting of fatty acids ester-bound to glycerol-3-phosphate (G3P). This dichotomy in membrane lipid composition (i.e., the 'lipid divide') is believed to have arisen after the Last Universal Common Ancestor (LUCA). A leading hypothesis is that LUCA possessed a heterochiral 'mixed archaeal/bacterial membrane'. However, no natural microbial representatives supporting this scenario have been shown to exist today. Here, we demonstrate that bacteria of the Fibrobacteres-Chlorobi-Bacteroidetes (FCB) group superphylum encode a putative archaeal pathway for ether-bound isoprenoid membrane lipids in addition to the bacterial fatty acid membrane pathway. Key genes were expressed in the environment and their recombinant expression in Escherichia coli resulted in the formation of a 'mixed archaeal/bacterial membrane'. Genomic evidence and biochemical assays suggest that the archaeal-like lipids of members of the FCB group could possess either a G1P or G3P stereochemistry. Our results support the existence of 'mixed membranes' in natural environments and their stability over a long period in evolutionary history, thereby bridging a once-thought fundamental divide in biology."
+ },
+ "yarus2009": {
+  "status": "found",
+  "query": "TITLE:\"RNA-amino acid binding: a stereochemical era for the genetic code\"",
+  "title": "RNA-amino acid binding: a stereochemical era for the genetic code.",
+  "year": "2009",
+  "doi": "10.1007/s00239-009-9270-1",
+  "pmid": "19795157",
+  "pmcid": null,
+  "open": "N",
+  "abstract": "By combining crystallographic and NMR structural data for RNA-bound amino acids within riboswitches, aptamers, and RNPs, chemical principles governing specific RNA interaction with amino acids can be deduced. Such principles, which we summarize in a \"polar profile\", are useful in explaining newly selected specific RNA binding sites for free amino acids bearing varied side chains charged, neutral polar, aliphatic, and aromatic. Such amino acid sites can be queried for parallels to the genetic code. Using recent sequences for 337 independent binding sites directed to 8 amino acids and containing 18,551 nucleotides in all, we show a highly robust connection between amino acids and cognate coding triplets within their RNA binding sites. The apparent probability (P) that cognate triplets around these sites are unrelated to binding sites is congruent with 5.3 x 10(-45) for codons overall, and P congruent with 2.1 x 10(-46) for cognate anticodons. Therefore, some triplets are unequivocally localized near their present amino acids. Accordingly, there was likely a stereochemical era during evolution of the genetic code, relying on chemical interactions between amino acids and the tertiary structures of RNA binding sites. Use of cognate coding triplets in RNA binding sites is nevertheless sparse, with only 21% of possible triplets appearing. Reasoning from such broad recurrent trends in our results, a majority (approximately 75%) of modern amino acids entered the code in this stereochemical era; nevertheless, a minority (approximately 21%) of modern codons and anticodons were assigned via RNA binding sites. A Direct RNA Template scheme embodying a credible early history for coded peptide synthesis is readily constructed based on these observations."
+ },
+ "yuan2017": {
+  "status": "found",
+  "query": "TITLE:\"A bacterial global regulator forms a prion\"",
+  "title": "A bacterial global regulator forms a prion.",
+  "year": "2017",
+  "doi": "10.1126/science.aai7776",
+  "pmid": "28082594",
+  "pmcid": "PMC5460984",
+  "open": "N",
+  "abstract": "Prions are self-propagating protein aggregates that act as protein-based elements of inheritance in fungi. Although prevalent in eukaryotes, prions have not been identified in bacteria. Here we found that a bacterial protein, transcription terminator Rho of Clostridium botulinum (Cb-Rho), could form a prion. We identified a candidate prion-forming domain (cPrD) in Cb-Rho and showed that it conferred amyloidogenicity on Cb-Rho and could functionally replace the PrD of a yeast prion-forming protein. Furthermore, its cPrD enabled Cb-Rho to access alternative conformations in Escherichia coli-a soluble form that terminated transcription efficiently and an aggregated, self-propagating prion form that was functionally compromised. The prion form caused genome-wide changes in the transcriptome. Thus, Cb-Rho functions as a protein-based element of inheritance in bacteria, suggesting that the emergence of prions predates the evolutionary split between eukaryotes and bacteria."
+ }
+}

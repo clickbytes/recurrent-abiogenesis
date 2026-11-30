@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.9**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.10**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -324,3 +324,17 @@ Each needs hands, access or the author, and each has its attempts recorded where
 - The narrative question is decided under the author's general approval: the fourteen lines remain the spine, the axis is Supplement K, and the abstract gains one paragraph saying what the index shows. The abstract is not reorganised by step.
 
 **Residue, which needs a person with a browser or a subscription, and changes nothing that is asserted today:** reading Diener 2016, Yamaguchi 2012, Nyerges 2023, Gago 2009 and the hot-spring Obelisk paper in full would either remove the three "unverified" marks or force a regrade; finding the papers behind R3, R4 and R5 would replace their `uncited_because`. Fifty-seven clues of weaker discriminating power still rest on sources with no reading level.
+
+## After version 5.10: a route that works, and what it changed
+
+The Europe PMC open API returns abstracts and open full texts where page fetches met browser checks and logins. It should be the first route tried from now on.
+
+- **Clue 10.1 is confirmed** against the full text of Diener 2016, word for word, and the "unverified" mark of 5.9 is withdrawn.
+- Clue 6.5 is checked against the full abstract; "all tested viruses" is not in it. Clue 9.1's depth, worm and count of one cell remain unverified: that article is not in Europe PMC as full text.
+- The hot-spring Obelisk paper was reached and confirms the 3.817 quoted in register record P1.
+- **64 sources under the weaker clues now have a reading level of abstract** (65 were matched; one, `legendre2018`, turned out on reading to be a later paper by the same group and was not adopted), retrieved and kept in `sources/abstracts/`. Their openings were read against the clues; details were not checked one by one, and that is what each annotation says. 19 entries were not found by title and 2 returned a record of the wrong year and were not adopted (ratcliff2012, vasas2015).
+- **A discrepancy found on the way:** clue 1.6 says RNA chains of 100 to 200 nucleotides; the abstract of its source says they average 100 to 300. Marked in the clue, not corrected.
+
+## A lead from the author, recorded and not yet a record (1 December 2026)
+
+*Prokaryotes and eukaryotes may be two different rungs of evolution.* Not entered as a conjecture in this pass, under the rule that a new record waits while work named earlier stands open. What the records already hold that bears on it: Section 1.4's third meaning of *new*, "several partners form one reproducing organisation", which is what the origin of the eukaryotic cell is on the standard account; the atlas's case 19 (Lokiarchaeum, "innovation within old lineage") and control cases of obligate partnership (TM7x, Nanoarchaeum); clue 9.1 (Parakaryon); and clue 8.3, organelles arising a second time. What would have to be decided before it becomes a conjecture: whether a rung means a step on the ladder of Section 3 (limits on heredity), in which case both kinds of cell sit on the same top rung, or a step of integration, in which case it is a transition inside one lineage and reaches the third meaning, not the fourth.

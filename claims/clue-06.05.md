@@ -14,7 +14,7 @@ sources:
 
 ## What was observed
 
-A bacterium engineered with a swapped genetic code resists all tested viruses and exchanges no genes. **[Wording unverified, marked in version 5.9.** A search extract of the abstract says the swapped code makes cells "fully resistant to viral infection" and prevents the escape of synthetic genetic information; "all tested viruses" and "exchanges no genes" are this record's words, and the abstract was not reached directly.**]**
+A bacterium engineered with a swapped genetic code resists all tested viruses and exchanges no genes. **[Checked against the abstract in version 5.10.** It says the swapped code "renders cells resistant to viral infections" and "prevents the escape of synthetic genetic information". "All tested viruses" is this record's wording and is not in the abstract; the full text was not reachable. ~~Wording unverified, marked in version 5.9.~~**]**
 
 ## How it reads under the hypothesis
 

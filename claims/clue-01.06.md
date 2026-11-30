@@ -14,7 +14,7 @@ sources:
 
 ## What was observed
 
-RNA chains of 100 to 200 nucleotides form on basaltic glass.
+RNA chains of 100 to 200 nucleotides form on basaltic glass. **[Discrepancy found in version 5.10:** the abstract of the source says the polyribonucleic acid "averages 100-300 nucleotides in length", not 100 to 200. Not corrected here; the full text was not read.**]**
 
 ## How it reads under the hypothesis
 

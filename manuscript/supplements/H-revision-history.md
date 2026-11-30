@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.10
+
+| Change | Cut |
+| --- | --- |
+| **Clue 10.1 is confirmed against the full text**, and the mark of version 5.9 calling its wording unverified is withdrawn. Diener 2016 says, word for word, that his analysis "reveals no unequivocal evidence for an ancient origin of viroids" and suggests they "may have evolved de novo more recently". Two page fetches had failed; the Europe PMC open API returned the article | for |
+| The same route reached the hot-spring Obelisk paper, which confirms a figure quoted in register record P1, and the full abstracts behind clues 6.5 and 10.1. "All tested viruses" in clue 6.5 is not in its abstract and stays marked | neutral |
+| **64 sources under the weaker clues gain a reading level of abstract.** A sixty-fifth match was a later paper by the same group and was rejected on reading its abstract. The abstracts are kept in `sources/abstracts/` as received. Only their openings were read against the clues, and each annotation says so; this is a recorded minimum, not a verification. 21 entries were not found or returned a record of the wrong year and stay without a level | neutral |
+| **Clue 1.6 disagrees with its source's abstract**: the clue says RNA chains of 100 to 200 nucleotides, the abstract says they average 100 to 300. Marked in the clue and not corrected | against |
+| A lead from the author, that prokaryotes and eukaryotes may be two rungs, is recorded in `TODO.md` with what the records already hold on it; it is not entered as a conjecture in this pass | neutral |
+
 #### Version 5.9
 
 | Change | Cut |
