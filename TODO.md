@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.8**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.8.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -279,7 +279,7 @@ Read through a page-fetching tool, with the limits that tool has (verbatim text 
 | 10.1 | `diener2016` | search extract | **two routes failed**; wording still unconfirmed |
 | 6.5 | `nyerges2023` | search extract | one route failed |
 
-`python life.py provenance` now shows which of the nine rest on a source read in full. Not attempted: `gago2009` and `obeliskhotspring2026`.
+`python life.py provenance` now shows which of the nine rest on a source read in full. ~~Not attempted: `gago2009` and `obeliskhotspring2026`.~~ **Attempted in 5.8.1 and failed**: HTTP 403 by two routes for the first, a login redirect for the second.
 
 Register: P5 now cites `bergner2021`, read in part. R4, R5 and R3 still cite nothing; R4's name returns no record in any NCBI database reached, and R5's lead was read and does not use its acronym.
 
@@ -291,6 +291,24 @@ FM-006: the paper's Methods give the run as 30 minutes at 30 s, so the unlabelle
 | --- | --- | --- | --- |
 | Certainty and discriminating power | Section 1, the grading table | every clue's Grade section repeats the wording of its own grade; generated figures read the fields | sound; the repetition is the grade's label, not a second definition |
 | Strengths S1 to S3 | Section 2 and Supplement F | D-0003, D-0014 and D-0020 use them by name | not read closely in this pass |
-| *Replicator* | withdrawn as a noun for the paper's claims by D-0016 | still used descriptively in clues, conjectures and Section 5, including the upgrade test | **open**: D-0016 withdrew it from claims and the upgrade test still says "a replicator". Not changed here, because rewording the falsifier is a reformulation |
+| *Replicator* | withdrawn as a noun for the paper's claims by D-0016 | still used descriptively in clues, conjectures and Section 5, including the upgrade test | **fixed in 5.8.1 where I had written it myself**: the narrowed upgrade test of Section 5 now says replication competence. Older uses in clues and conjectures are descriptive and stay |
 | *Acquisition*, *competence* | D-0016, D-0017, D-0021 | Section 27, the companion, W25 | consistent where checked: acquisition of competence is never called an origin after D-0021 |
 | *Origin* | the test of Section 4.3 | used throughout | not reviewed; too frequent for a pattern search to settle |
+
+## What cannot be closed from this machine, as of version 5.8.1
+
+Each needs hands, access or the author, and each has its attempts recorded where it lives.
+
+| Item | What was tried | What would close it |
+| --- | --- | --- |
+| Clue 10.1, Diener 2016 | PMC (browser check); publisher (login) | the PDF obtained by hand |
+| Clue 9.1, depth, worm and specimen count | publisher abstract read; article closed | the article through a subscription |
+| Clue 6.5, Nyerges 2023; clue 10.1, Gago 2009 | PubMed (cookies); Europe PMC and publisher (403) | a browser |
+| `obeliskhotspring2026`, under clue 3.3 and record P1 | publisher (login) | a browser |
+| Register R4, DmlaVdlRNA1 | web search; NCBI all-database search, zero records | the paper the record was first written from, which was never recorded |
+| Register R5, CCAV | lead read in full; acronym absent | the original use of the acronym |
+| Register R3 | nothing: the record gives no name to search by | where the 165-nt figure came from |
+| FM-006, traces with 49 and 63 readings; the meaning of 30 in panel 6B | paper's Methods and Figure 6 caption read | the authors |
+| The abstract and the fourteen lines by step of the axis | not attempted | the author's choice of claim (Q-029) |
+| The field name `stage` against Section 27's Stages | recorded | a mechanical rename, if wanted |
+| The term *origin* under D-0027 | not reviewed | a reading of the manuscript, not a search |

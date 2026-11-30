@@ -435,6 +435,13 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.8.1
+
+| Change | Cut |
+| --- | --- |
+| Version 5.6.3 narrowed the upgrade test of Section 5 and in doing so wrote "a replicator", the noun D-0016 withdrew from the paper's claims. Struck through; the sentence now says replication competence | against |
+| Two last retrievals failed and are recorded in the bibliography: Gago 2009 by two routes, and the hot-spring Obelisk paper, which has no reading level and leaves the structural figures of register record P1 unverified here. `TODO.md` ends with one table of what cannot be closed from this machine and what would close each item | neutral |
+
 #### Version 5.8
 
 | Change | Cut |
