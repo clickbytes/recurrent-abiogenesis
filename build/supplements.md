@@ -435,6 +435,19 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.0
+
+The author observed that something recorded as extinct may have been eaten before it could evolve further. Consumption was already here — Darwin's remark of 1871, the *C* term in the rate model, variant V2, Section 8.3 — but only as a term acting **before** a product propagates. The same term acting afterwards is an alternative to Line 11's mechanism that this paper has never separated, and following it produced the sharpest result of the last ten versions out of three numbers the project had held since version 2.6 and used for one curve.
+
+| Change | Cut |
+| --- | --- |
+| **The published searches do not fail because their volumes are small. For a transient product they could not have worked.** The measured half-lives of a free ribosomal RNA fraction — 5.72 hours in natural water, 18.71 diluted, 30.70 artificial — put a ceiling on the detection probability *q* that no instrument can raise: **0.055 at daily sampling, 1.4 × 10⁻⁹ at weekly.** Against a required *q* of 5.5 to 219 the shortfall at weekly sampling is about **4 × 10⁹**, and this paper had already recorded that where *q* is zero for a class no finite bound exists for it. Q-026's answer understated its own case by nine orders of magnitude | against |
+| **And the limitation sits in the worst possible place.** A replicating lineage is maintained against decay and is not bounded this way; the ceiling applies to a product that is **not yet propagating**, which is the window the hypothesis most needs to see into. The design consequence reverses the natural order of a survey proposal: **sampling interval before volume** | against |
+| **Line 11 has never separated incapacity from removal** (Q-033). It says most beginnings cannot evolve without limit and offers the error threshold as the mechanism. The same evidence fits beginnings eaten before their capacity is tested — same prediction about what we see, different prediction about what is there. Seven clues hang there and none distinguishes them. If removal dominates, **H0b changes from "only one crossed the threshold" to "only one survived long enough to try"**, and Section 3's ladder with the fifty-estimate error-load compilation explains something that needs no explaining. Removal is also the more testable of the two, because loss rates can be measured and the capacity of a system that no longer exists cannot | against |
+| **A second mechanism for the absence of precursors, and the paper had argued the two as one.** Section 14.1 explains missing precursors by divergence erasing the signal, which is a problem of statistics with more sequencing as its remedy in principle. **Removal is not a problem of statistics and no amount of sequencing fixes it** — a precursor that was consumed leaves no sequence to diverge | against |
+| Thread T-11 gains the alternative and, for the first time, a falsifier: a loss rate high enough that the expected lifetime of an unmaintained product is shorter than any evolution needs. The thread review of version 4.6 had found that the twelve open threads record nothing about what would end them; this is the first one that does | neutral |
+| `analysis/exposure.py` gains the survival and *q*-ceiling functions, so the table is computed rather than quoted. The one setting with no figure at all is **sediment**, where a beginning is most often proposed, and that absence was recorded in version 2.6 and still stands | neutral |
+
 #### Version 4.9
 
 The remaining step of Q-028 was checked against the public archive and **closed negatively**. It was the last route to an observed origin that this project could have executed itself. The check was done by another agent with SHA-256 sums and the formulas to reproduce every lookup, and it integrated most of its own result; this version finishes the integration, states the consequence where a reader meets the paper's standing, records the direction it proposed, and supplies the history row and version it was committed without.
@@ -890,7 +903,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-12 of the 24 live questions need data alone. The 10 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+12 of the 25 live questions need data alone. The 10 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 

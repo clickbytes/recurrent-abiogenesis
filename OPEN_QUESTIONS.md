@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 18 | work can start now |
+| `open` | 19 | work can start now |
 | `proposed` | 6 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-35 of 123 steps complete across 32 questions.
+35 of 128 steps complete across 33 questions.
 
 ## The dependency graph
 
@@ -25,6 +25,9 @@ Q-029  Does conditional replication make this paper's category of an origin…
 Q-030  Should what was never done be a kind of record, and what else is the…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+Q-033  Is Line 11's mechanism incapacity or removal: do beginnings stall,…
+  └─ unblocks Q-026  What is the effective exposure of every search ever run?
+  └─ unblocks Q-009  Does the biosphere raise or lower the rate, and can the…
 Q-020  Which presences and absences in the public data can be trusted?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
@@ -106,6 +109,22 @@ Closes when: A decision, because a new kind is a reformulation of the structure 
 > ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions, nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
 
 Full entry: [`questions/Q-030.md`](questions/Q-030.md)
+
+### [ ] Q-033 · Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?
+
+**open** · threads T-11, T-08 · unblocks Q-026, Q-009
+
+Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a beginning is proposed — sediment above all, where the project has recorded that no figure exists. - A test that separates the two readings. The most promising: under incapacity, simple hereditary systems should be **abundant and…
+
+- [ ] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
+- [ ] The three half-lives obtained at full-text level; they are currently held from an audit
+- [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
+- [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
+- [ ] The *q* ceiling written into Q-026's statement of what a search can bound
+
+> ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
+
+Full entry: [`questions/Q-033.md`](questions/Q-033.md)
 
 ### [ ] Q-020 · Which presences and absences in the public data can be trusted?
 
