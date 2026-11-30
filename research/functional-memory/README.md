@@ -15,6 +15,7 @@ The working candidate is **functional memory**: a history-dependent organisation
 | File | Purpose |
 | --- | --- |
 | [FM-006 results](FM-006.md) | Droplet turbidity and censoring, natural microgel responses, verified mineral supplements and the missing evidence for renewal. |
+| [Connections to living cells](reports/links-to-living-systems.md) | Living producers, habitats and functional counterparts for K01–K06 and C09, including the algal pyrenoid and the evidence needed to establish a lineage. |
 | [FM-006 calculations](analysis/fm006/README.md) · [Sources](SOURCES-FM006.md) | Reproduce the per-trace, per-station and DHA calculations and inspect the scope of each source. |
 | [English](FM-006-PLAN-EN.md) · [Original](FM-006-PLAN.md) | Original work order for FM-006. |
 | [English](VARIANTS.md) · [Original](VARIANTS-PL.md) | Taxonomy of precursor pathways, alternative explanations, rare/conditional propagation and testable scenarios. |
