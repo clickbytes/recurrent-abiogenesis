@@ -154,26 +154,26 @@ Datowane, numerowane, nigdy nieusuwane. Przeformułowanie sprzeczne z którąś 
 | ID | Obiekt | Poziom | Znaczenie słowa „nowy” | Źródło |
 | --- | --- | --- | --- | --- |
 | C1 | Parakaryon myojinensis | N | science | yamaguchi2012 |
-| G1 | Borgs | 2 | undetermined | alshayeb2022 |
-| K1 | RNA selected from supplied random… | 3 | unit | biebricher1973, wettich2001 |
-| L1 | RQ135 RNA | 3 | unit | munishkin1991 |
-| L2 | Template derived from a transfer RNA of E.… | 3 | unit | moody1994 |
-| L3 | Replicons generated from DNA seeds by a… | 3 | unit | jain2020 |
-| L4 | EcorpG, from template-free incubation of… | 2 | unit | wettich2001 |
-| M1 | Hammerhead ribozyme | 3 | undetermined | salehiashtiani2001 |
-| M2 | HDV-like and CPEB3 ribozymes | 3 | undetermined | **brak** |
+| G1 | Borgi | 2 | undetermined | alshayeb2022 |
+| K1 | RNA wyselekcjonowane z dostarczonych… | 3 | unit | biebricher1973, wettich2001 |
+| L1 | RNA RQ135 | 3 | unit | munishkin1991 |
+| L2 | Matryca pochodząca z transferowego RNA E.… | 3 | unit | moody1994 |
+| L3 | Replikony wytworzone z zarodków DNA przez… | 3 | unit | jain2020 |
+| L4 | EcorpG, z inkubacji holoenzymu polimerazy… | 2 | unit | wettich2001 |
+| M1 | Rybozym hammerhead | 3 | undetermined | salehiashtiani2001 |
+| M2 | Rybozymy HDV-podobne i CPEB3 | 3 | undetermined | **brak** |
 | M3 | Twister | 3 | undetermined | **brak** |
-| P1 | Obelisks | 2-3 | undetermined | zheludev2024 |
-| P2 | Ambiviruses | 2-3 | undetermined | forgia2023 |
-| P3 | Zeta viruses | 2-3 | undetermined | **brak** |
-| P4 | Betaviroid-like RNAs | 2-3 | undetermined | **brak** |
-| P5 | Deltaviruses | 3 | undetermined | **brak** |
-| R1 | Viroids | 3 | undetermined | diener2016 |
-| R2 | Retrozymes | 3 | undetermined | cervera2016, lezzhov2022, lezzhov2025 |
-| R3 | Unassigned circular RNA set | 1 | undetermined | **brak** |
+| P1 | Obeliski | 2-3 | undetermined | zheludev2024 |
+| P2 | Ambiwirusy | 2-3 | undetermined | forgia2023 |
+| P3 | Wirusy zeta | 2-3 | undetermined | **brak** |
+| P4 | RNA betawiroidopodobne | 2-3 | undetermined | **brak** |
+| P5 | Deltawirusy | 3 | undetermined | **brak** |
+| R1 | Wiroidy | 3 | undetermined | diener2016 |
+| R2 | Retrozymy | 3 | undetermined | cervera2016, lezzhov2022, lezzhov2025 |
+| R3 | Zbiór nieprzypisanych kolistych RNA | 1 | undetermined | **brak** |
 | R4 | DmlaVdlRNA1 | 2 | undetermined | **brak** |
-| R5 | CCAV (contested) | 1 | undetermined | **brak** |
-| X1 | Yeast prion \[PSI+\] | 3 | state | **brak** |
+| R5 | CCAV (sporny) | 1 | undetermined | **brak** |
+| X1 | Prion drożdżowy \[PSI+\] | 3 | state | **brak** |
 
 Znaczenia: **science** nowy tylko dla nauki; **state** nowy stan dziedziczny, który według Sekcji 1.4 nie jest początkiem układu żywego; **unit** nowa jednostka propagacji albo integracji; **strong** abiogeneza w sensie mocnym; **undetermined** nieustalone, i właśnie to rejestr ma przechowywać
 
