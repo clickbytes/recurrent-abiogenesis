@@ -23,6 +23,16 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 
 Start with the abstract. It states the claim, then the six results that run against it.
 
+## Research branches
+
+The main manuscript and validated record remain on `master`. Separate research branches develop and test auxiliary hypotheses without changing the central claim or its standards of evidence. They are primarily theoretical where appropriate; laboratory work is proposed as validation, not reported as completed.
+
+| Branch | Scope | Status |
+| --- | --- | --- |
+| [Functional memory before template replication](https://github.com/clickbytes/recurrent-abiogenesis/tree/research/functional-memory-before-template-replication/research/functional-memory) | Precursors to hereditary systems: history-dependent chemical organisation, renewal, and acquisition of new transmission competence. | FM-001 — theoretical counterexample and next questions; no natural origin established. |
+
+Each track preserves its assumptions, negative results, provenance and unresolved questions. Results return to the main record only after review against the original hypothesis and its evidentiary criteria. Opening a track does not close any outstanding main-programme work.
+
 ## Asking the repository about itself
 
 173 records across six kinds, and `git diff` shows text where the question is usually about meaning. `python life.py` answers that:
