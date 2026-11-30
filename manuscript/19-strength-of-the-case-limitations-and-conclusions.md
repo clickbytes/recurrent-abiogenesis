@@ -53,6 +53,26 @@ The seven clues that carry most weight:
 
 **The register's own classification failed once.** The boundary between non-coding and protein-coding replicons was drawn by size and had to be redrawn by coding capacity, because protein-coding replicons exist at 286 nucleotides. Supplement E generalises the lesson: a taxonomic rank records a decision about where to file something and is not evidence about ancestry.
 
+### 19.2a How far the sources were read, which this paper could not say until version 3.8
+
+A convention of this project is that a citation carries its reading level: full text, abstract, search extract, or secondary. Version 3.6 showed what happens when that is not computable. Three register records had carried the paper's highest evidentiary level for four versions on sources read only as abstracts, and the defect was invisible because records recorded no source in any machine-readable field — so only an outside audit could find it.
+
+Version 3.8 asked the same question of the clues, where it matters more, and the answer is worse.
+
+| Of 81 clues, the best source is | Count |
+| --- | --- |
+| read in full | 0 |
+| an abstract | 3 |
+| secondary | 1 |
+| cited, but with no reading level recorded | 73 |
+| not cited at all, with the reason given in the clue | 4 |
+
+**Nine clues out of 81 discriminate between this hypothesis and the standard view, and for all nine the reading level of every source is unrecorded or the clue cites nothing.** Not one of the eighty-one rests on a source this repository can show was read in full.
+
+Three things this does not mean, because the distinction matters. It does not mean the sources were not read: much of the material was read, and the record of how far was simply never kept in a form anything could check. It does not mean the claims are wrong. And it is not a new weakness — it is an old one made visible, which is the only kind this project can act on.
+
+What it does mean is that the paper cannot presently support a statement of the form *this clue is graded A because the primary report was read*. Fifty clues carry certainty A and for forty-five of them the depth of reading behind that grade is unrecorded. Until that is repaired, **the grades are assertions about the literature rather than about our reading of it**, and `python life.py provenance` prints the table above on demand so that the gap cannot close quietly.
+
 ### 19.3 Conclusions
 
 The question whether life is still arising on Earth is usually closed by pointing to the single tree of life. This paper has argued that the tree records something narrower: the descendants of the one lineage that became able to evolve without limit.

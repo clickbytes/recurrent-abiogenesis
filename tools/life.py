@@ -500,7 +500,7 @@ def cmd_levels(args):
         keys = atoms.aslist(fm, "cites")
         raw = str(fm.get("level", "?"))
         top = LEVELS.get(raw)
-        best, label = -1, DIM + "none recorded" + OFF
+        best, label = -2, DIM + "no source" + OFF
         for k in keys:
             lvl = (bib.get(k) or {}).get("readinglevel") or "unstated"
             if RANK.get(lvl, -1) > best:
@@ -516,16 +516,109 @@ def cmd_levels(args):
               % (a["id"], raw, label, ", ".join(keys) or "-", flag))
     if gaps:
         print()
-        print("  " + DIM + "%d records name no source in frontmatter (%s)."
-              "\n  The paper is in their prose; it is not computable. Open work."
+        print("  " + DIM + "%d records cite no source (%s). For these the paper is"
+              "\n  in no field, no prose and no rendered column. See life unsourced."
               % (len(gaps), ", ".join(gaps)) + OFF)
+    return 0
+
+
+def cmd_unsourced(args):
+    """Register records that cite no source, with candidates to check.
+
+    Sixteen of twenty-one records name no paper in frontmatter, prose or the
+    rendered table. The entities are not in doubt -- viroids and obelisks are
+    not contested objects -- but a paper whose discipline is that a citation
+    carries its reading level cannot hold a register of unsourced records.
+
+    Assigning them is research, not transcription: for these records the paper
+    is in no field, no prose and no rendered column, so it means going back to
+    whatever was read when the record was made. What this command can do is
+    narrow the search honestly, by listing the bibliography keys cited by
+    CLAIMS whose text names the same entity. Those are candidates to verify,
+    never citations to adopt."""
+    index = atoms.load_all()
+    recs = [a for a in index.values()
+            if a["kind"] == "record" and not atoms.aslist(a["fields"], "cites")]
+    claims = [a for a in index.values() if a["kind"] == "clue"]
+    head("%d register records cite no source" % len(recs))
+    for a in sorted(recs, key=lambda a: a["id"]):
+        entity = (a["fields"].get("entity") or "").strip()
+        # match on the entity's distinctive words, not the whole string, and
+        # ignore words too common to mean anything
+        words = [w.lower().strip("[]()*\\,.") for w in entity.split()]
+        words = [w for w in words
+                 if len(w) > 4 and w not in ("viruses", "virus", "unassigned",
+                                             "contested", "circular", "ribozymes",
+                                             "ribozyme", "yeast", "prion")]
+        keys = set()
+        for c in claims:
+            text = (c["body"] + " " + str(c["fields"].get("statement", ""))).lower()
+            if any(w in text for w in words):
+                keys |= set(atoms.aslist(c["fields"], "cites"))
+        print("  %-4s %-30s %s" % (a["id"], atoms.one_line(entity, 30),
+                                   DIM + "no candidate found" + OFF if not keys
+                                   else ", ".join(sorted(keys)[:6])
+                                   + ("" if len(keys) <= 6 else " (+%d)" % (len(keys) - 6))))
+    print()
+    print("  " + DIM + "Candidates are keys cited by claims naming the same entity."
+          "\n  They are leads to verify against the record, not citations to adopt."
+          + OFF)
+    return 0
+
+
+def cmd_provenance(args):
+    """How far the sources under each claim were actually read.
+
+    The register lost three level 4 records in v3.6 because they rested on
+    abstracts and nothing could compute that. This is the same question asked
+    of the claims, where it matters more: the nine power-2 clues are the only
+    ones that discriminate the hypothesis from the standard view.
+    """
+    import refs
+    bib = refs.load_bib()
+    RANK = {"full text": 3, "abstract": 2, "search extract": 1, "secondary": 0}
+    NAME = {3: "read in full", 2: "abstract only", 1: "search extract",
+            0: "secondary", -1: "no reading level recorded", -2: "no source cited"}
+    rows = []
+    for _, fm, body in atoms.load("claims"):
+        if not fm:
+            continue
+        keys = atoms.aslist(fm, "cites")
+        best = -2
+        for k in keys:
+            lvl = (bib.get(k) or {}).get("readinglevel")
+            best = max(best, RANK.get(lvl, -1) if lvl else -1)
+        rows.append((fm["id"], str(fm.get("certainty")), str(fm.get("discriminates")),
+                     keys, best))
+
+    head("%d clues by how far their best source was read" % len(rows))
+    tally = {}
+    for _, _, _, _, best in rows:
+        tally[best] = tally.get(best, 0) + 1
+    for lvl in sorted(tally, reverse=True):
+        print("  %-28s %d" % (NAME[lvl], tally[lvl]))
+
+    disc = [r for r in rows if r[2] == "2"]
+    print()
+    head("the %d clues that discriminate, in full" % len(disc))
+    for cid, cert, power, keys, best in sorted(disc):
+        flag = "" if best >= 2 else "  <--"
+        print("  %-6s %s%s  %-28s %s%s"
+              % (cid, cert, power, NAME[best], ", ".join(keys) or "-", flag))
+    weak = sum(1 for r in disc if r[4] < 2)
+    if weak:
+        print()
+        print("  " + DIM + "%d of the %d discriminating clues rest on sources whose"
+              "\n  reading level is unrecorded or absent. That is the defect that"
+              "\n  cost the register three level 4 records in v3.6, in the place"
+              "\n  where it carries the argument." % (weak, len(disc)) + OFF)
     return 0
 
 
 COMMANDS = {
     "stat": cmd_stat, "show": cmd_show, "thread": cmd_thread,
     "cites": cmd_cites, "uncited": cmd_uncited, "orphans": cmd_orphans,
-    "blocked": cmd_blocked, "levels": cmd_levels, "grep": cmd_grep, "diff": cmd_diff,
+    "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "grep": cmd_grep, "diff": cmd_diff,
 }
 
 

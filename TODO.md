@@ -42,7 +42,9 @@ The object search has failed from six independent directions; the transition was
 
 **[work] Q-025, Q-027.** Q-025 gained two partial precedents in v3.6 — HDV insertions removed with replication restored, and a PSTVd mutant regaining infectivity — both loss and restoration within a lineage that never left the competent world, which is weaker than the question asks. Q-027's sweep has begun: the audit found Baugh 2001, Gholamalipour 2018, Nagpal 2026, Krakow 1969, Altmann 1994, Lehmann 2007 and Wagner 2013, the last of which cuts against us, since Pol II extension of B2 RNA **destabilises** it. So copying and persistence need separate measurements.
 
-**[work] Sixteen of twenty-one register records name no source in their frontmatter.** `life levels`, added in v3.7, lists them. The papers are named in each record's prose, so this is transcription rather than research, and it is what let three records carry evidentiary level 4 on abstracts for four versions with nothing able to see it. The validator now refuses a level 4 record with no source; the other levels are unprotected until the field is filled.
+**[work] The reading level of almost every source is unrecorded, and that now includes all nine discriminating clues.** `life provenance`, added in v3.8, prints it: of 81 clues **none** has a source this repository can show was read in full, 73 cite sources with no reading level, and 45 of 50 A-certainty clues are in that state. 124 of 202 bibliography entries have no level. This is the same defect that cost the register three level 4 records in v3.6, sitting in the middle of the argument instead of the annex, and it is now recorded in Section 19.2a. Repairing it is reading, not transcription: it cannot be inferred from anything in the repository.
+
+**[work] Nine register records cite no source at all.** ~~Sixteen, and the papers are named in each record's prose, so this is transcription.~~ **Both halves were wrong and v3.8 corrects them.** For the natural records the paper was in no field, no prose and no rendered column: the register held unsourced records, which for a paper whose discipline is that a citation carries its reading level is the sharper version of the defect. Seven were assigned in v3.8 from entries whose titles name the entity, which is reading. The remaining nine — M2, M3, P3, P4, P5, R3, R4, R5, X1 — need whatever was read when the record was made, which is research. `life unsourced` lists them with candidates to verify.
 
 **[work] `jain2020` is the whole of the paper's level 4 standing and we have read its abstract.** v3.7 gives it a reading level for the first time. The audit read the full text and we have not, so every figure from it is secondhand, and the supplementary tables S1/S5 and figure S7 are unread by anyone involved. Q-028 asks this paper the cis/trans question first.
 
@@ -58,7 +60,7 @@ The object search has failed from six independent directions; the transition was
 
 **[work] Citation verification, ten items.** The prompt lists them. Three cannot stand as they are: the 2026 mirror-life proposal is cited through two secondary reports and needs its primary reference; the quoted 15 percent figure for described species with sequence data is a secondary citation whose origin was not identified; the 83 percent cell-free RNA recovery figure in Section 20.2 has no reference at all and should be dropped if none is found.
 
-**[work] Moody et al. 1994 full text.** Unread since version 1.9. It is one of the paper's three level-4 records, so the record rests on an abstract.
+**[work] Moody et al. 1994 full text.** Unread since version 1.9. Because it rests on an abstract, v3.6 lowered its record L2 from level 4 to level 3 — the record's own kill criterion had said so for four versions while its frontmatter claimed level 4. The paper now has one record at level 4, not three, and that one also rests on an abstract (`life levels`).
 
 **[work] The audit of about thirty primary de novo claims (Q12).** Tests Line 14 and can refute it. Code each paper for which of the four meanings of *new* it uses, whether it states a numerical detection floor when invoking or excluding contamination, and whether it separates the ancestry of the sequence from the ancestry of the capacity to replicate.
 
@@ -66,7 +68,7 @@ The object search has failed from six independent directions; the transition was
 
 ## 3a. The structure — closed at v3.1, with what remains
 
-The restructure is finished and consistent with itself: 164 records in six kinds, four tables rendered from them, every claim linked to the bibliography by key, expectations held in data, and a validator each of whose checks has been seen to fail. What remains is transcription and decisions, not structure.
+The restructure is finished and consistent with itself: 188 atoms in six kinds, four tables rendered from them, every claim linked to the bibliography by key, expectations held in data, and a validator each of whose checks has been seen to fail. What remains is transcription and decisions, not structure.
 
 - **[work] DOIs and reading levels in `references.bib`.** 23 of 172 entries carry a DOI and 46 a reading level; `python tools/refs.py --render` prints the current coverage. The older entries never had either field, so this is transcription against the sources. Three entries are known by DOI alone and carry no title or authors rather than invented ones: `hsvd2009`, `hdvwithinhost2016`, `chao1994`, the last with a year inferred from its PubMed record.
 - **[work] `introduced` is coarse.** Three clues are dated to v1.9 and the conjectures from W16 to v2.2, because the revision history says so; everything else reads `v1.7-or-earlier`. Refining it needs the earlier manuscript versions, which are in the dossier under `sources/`.
@@ -80,7 +82,7 @@ The restructure is finished and consistent with itself: 164 records in six kinds
 - **[work] `life new` and `life set`.** Mutations that are valid by construction, replacing the scratchpad scripts entirely: `life set 11.3 certainty=C` would update the record, recompute `EXPECT.json`, name the sentence in the prose to fix, and regenerate the figure — or refuse.
 - **[work] Tests for `check.py` and `assemble.py`.** The gate has two test files; the validator and the assembler have none, and were verified by breaking inputs by hand. One passing and one failing input per check would institutionalise the rule that a check unseen to fail is not a check.
 - **[work] Prose citations as keys.** The records cite by key, the prose still cites by string, so `references.bib` is the source of truth for the records and not for the narrative. Worth doing when the bibliography has more than 30 DOIs of 182.
-- **[decide] Whether `life orphans` findings are defects.** 28 of 81 claims underpin no conjecture and 16 of 20 questions unblock nothing. Either the arguments should reach more of the evidence, or the register holds observations that no longer serve an argument and should say so.
+- **[decide] Whether `life orphans` findings are defects.** 28 of 81 claims underpin no conjecture and 19 of 28 questions unblock nothing. Either the arguments should reach more of the evidence, or the register holds observations that no longer serve an argument and should say so.
 
 ## 4. Needs the author
 

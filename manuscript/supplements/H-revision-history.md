@@ -8,6 +8,19 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 3.8
+
+The consistency pass continued until a sweep came back clean. It did not come back clean on the thing it was looking for. **The defect that cost the register three level 4 records in version 3.6 turns out to sit under all nine of the clues that carry the argument**, and this version's main work is recording that rather than any of the small repairs it set out to make.
+
+| Change | Cut |
+| --- | --- |
+| **Not one of the 81 clues rests on a source this repository can show was read in full.** Three rest on abstracts, one on a secondary account, 73 cite sources with no reading level recorded at all, and 4 cite nothing with the reason given. Of the nine clues that discriminate between this hypothesis and the standard view, **nine have no recorded reading level or no source**. Fifty clues carry certainty A and for forty-five the depth of reading behind the grade is unrecorded, so the grades are presently assertions about the literature rather than about our reading of it. Recorded in Section 19.2a and printed by `life provenance` | against |
+| **Every one of the validator's eleven checks has now been watched failing**, which CLAUDE.md has required since v3.0 and nothing had ever done. `tools/test_check.py` breaks one real input per check, asserts that the right check fires and that the message names the file, and restores the file byte-exactly. Writing it found that the `grades` message reports the two distributions without naming the atom that moved — true to the convention, which asks only which of the three disagrees, and worth knowing | neutral |
+| **A claim of mine from version 3.7 was too strong and is corrected.** I wrote that the unsourced register records name their papers in prose, so filling the field was transcription. For the natural records the paper is in **no field, no prose and no rendered column**: the register held unsourced records. Seven have been assigned from bibliography entries whose titles name the entity, which is reading rather than inference; nine remain and are research | against |
+| A duplicated paragraph in Section 20, the second instance of a defect found in Section 4 during v3.6, and the surviving copy narrowed to match what v3.6 left of the premise it cautions about | neutral |
+| Two withdrawn phrasings still asserted outside the history: `influx is zero by construction` in W-25 and the ITP clause in Q-021. Four stale counts in README and TODO, including a claim that every validator check had been seen to fail, which was false when written and is true now | neutral |
+| `life unsourced` and `life provenance` added. Two messages in my own new code were inaccurate and are fixed: a source with no recorded reading level was printed as having no source, and a footer repeated the overstatement this version corrects | neutral |
+
 #### Version 3.7
 
 A consistency pass, taken while the next literature question was out with another reader. No position changes. What it found is that **version 3.6 left two of its own decisions contradicted in the records they were about**, and that the defect behind the level 4 collapse was structural and had a mechanical fix.

@@ -35,7 +35,7 @@ Each track preserves its assumptions, negative results, provenance and unresolve
 
 ## Asking the repository about itself
 
-173 records across six kinds, and `git diff` shows text where the question is usually about meaning. `python life.py` answers that:
+188 atoms across six kinds, and `git diff` shows text where the question is usually about meaning. `python life.py` answers that:
 
 | | |
 | --- | --- |
@@ -45,13 +45,15 @@ Each track preserves its assumptions, negative results, provenance and unresolve
 | `life orphans` | claims no conjecture rests on, threads with no question, questions that unblock nothing |
 | `life blocked` | the questions in work order, after everything that blocks them |
 | `life levels` | each register record's evidentiary level against how far its sources were actually read |
+| `life unsourced` | records citing nothing, with candidates to verify drawn from claims naming the same entity |
+| `life provenance` | how far the sources under each clue were read, with the nine discriminating clues in full |
 | `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |
 | `life grep <pattern>` | search the records rather than the assembled text |
 | `life diff v3.2` | **what changed in meaning** since a tag: records added, fields changed, counts moved |
 
 `life diff` exists because the revision history was being written from memory. Its output is the row.
 
-Two of this repository's more uncomfortable facts came from `life orphans`: 28 of 81 claims underpin no conjecture, and 16 of 20 questions unblock nothing. A third came from `life levels`, added in v3.7: **the paper's only remaining record at evidentiary level 4 rests on a source we have read only the abstract of**, and 16 of 21 records name no source in their frontmatter at all. That last gap is why three records could carry level 4 on abstracts for four versions without anything noticing — the papers were in the prose, so nothing was hidden, but nothing was computable either.
+Two of this repository's more uncomfortable facts came from `life orphans`: 28 of 81 claims underpin no conjecture, and 19 of 28 questions unblock nothing. A third came from `life levels`, added in v3.7: **the paper's only remaining record at evidentiary level 4 rests on a source we have read only the abstract of.** ~~16 of 21 records name no source in their frontmatter, but the papers are in their prose.~~ **Corrected in v3.8: for the natural records the papers were in no field, no prose and no rendered column — the register held unsourced records.** Seven have been assigned from bibliography entries whose titles name the entity, nine remain, and `life unsourced` lists those with candidates to verify rather than citations to adopt.
 
 ## Guarding the build
 
