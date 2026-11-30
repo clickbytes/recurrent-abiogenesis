@@ -21,6 +21,14 @@ What follows is modest and useful. The empty cells of the register in Supplement
 
 What does not follow is any licence to treat an unusual organism as a candidate. This line removes a kind of evidence from both sides. If rank is not evidence about ancestry, then novelty of rank is not evidence for this paper either, and version 2.2 withdraws the residual use of it in clue 4.1, which is now read as a statement about how virologists file replication genes and not as a count of beginnings.
 
+### 21.2a What the existing standards already do, added in version 3.2
+
+Two qualifications belong here, both found by a review that was looking for the opposite.
+
+The virus taxonomy code already covers viroids, satellite nucleic acids, viriforms and named capsidless lineages, and **states explicitly that the boundaries of its conceptual space may be imprecise.** So the absence of a new kingdom is not evidence that the subject has been overlooked, and the presence of an entity in the taxonomy is not a claim that its origin is settled. The strong form of this line — that the catalogue cannot accommodate what this paper points at — is wrong on its own terms.
+
+Reporting standards for uncultivated viral genomes already require the data source, the genome quality, the identification tools, the analysis parameters and any host prediction. The record fields this paper proposes should be read as an extension of that practice, not as a replacement for it. Where this line still has force is narrower and survives both: a rank records a filing decision, most of the catalogue has never been tested by sequence, and **the levels of description get mixed** — a new taxon, a new channel of inheritance, a new unit of selection and an independent origin of a lineage are four claims needing four kinds of evidence, and they are routinely argued as one.
+
 ### 21.3 Where doubt of this kind is unproductive
 
 A paper built on doubt should say where doubt stops paying, or it licenses anything. Four cases, stated as plainly as the rest:

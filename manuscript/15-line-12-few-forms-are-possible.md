@@ -11,6 +11,8 @@ The answer appears to depend entirely on length. At the scale of a functional mo
 
 **Upgrade test.** The question has a measurable answer. Run independent in vitro selections from separate random pools and record the longest functional structure recovered more than once. The hammerhead core, a few tens of nucleotides, is recoverable. A ribosomal RNA, about 1,500 nucleotides, is not: there are 4^1500 sequences of that length, which no pool can sample. Somewhere between lies a threshold, and a viroid of 399 nucleotides sits in the unmeasured interval.
 
+**A correction to how a shared motif may be read, from version 3.2.** Self-cleaving ribozymes of the kind this line relies on have since been reported in **linear** RNA virus genomes, where they can support the initiation of translation. The same motif therefore implies neither the same function nor a separate replicon. For a candidate this means its full context has to be established — whether it is part of a longer molecule, a product of that molecule's processing, or a unit with a cycle of its own — before a shared motif is read as evidence about the history of anything but the module. A shared ribozyme may record the history of one module; the history of the system around it needs separate data.
+
 ### 15.2 Where convergence stops
 
 | Scale | Can an independent origin arrive at the same thing? | Evidence |

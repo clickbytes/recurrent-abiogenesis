@@ -15,6 +15,22 @@ No claim changed in either. Both concern the form of the record, and are listed 
 | 3.0 | A validator now fails the build when the grade distribution computed from the records differs from what the prose states. It refused two questions marked closed while they carried unfinished work, and the schema gained an *answered* status in consequence | neutral |
 | 3.1 | The restructure was audited against itself and nine places were found where the repository described a structure it did not have: paths to files that no longer existed, eight notes parsed into the bibliography as if they were publications, an evidence layer described and never built, and expectations fixed in code so that an honest regrading would have failed the build. Each is closed, and each new check was seen to fail on a deliberately broken input before it was trusted | neutral |
 | 3.1 | The what-if register, the register of entities and the open questions joined the claims as individual records, so the counts the prose quotes about them — twenty-three conjectures, sixteen natural records, seven without a demonstrated host — are computed and not asserted. Extraction was verified against the originals: every row identical except two cells, both corrections. Conjecture W21 had listed Section 14.1 among its clues, and no clue carries that number. Record G1 still showed the orphan signature in its signature cell after version 2.6 had withdrawn it in the text beside it | neutral |
+### H.000 Changes in version 3.2
+
+An external review proposed a research direction and audited this paper against it. The direction is accepted with its scope cost stated; four of the paper's own statements did not survive the review.
+
+| Change | Cut |
+| --- | --- |
+| **The DNA-competition mechanism is in doubt.** Section 20 is designed around the 1996 explanation that DNA template outcompetes RNA for the polymerase. In later work the cell's own polymerase extended RNA on an RNA template with no visible inhibition by promoter-bearing DNA. The experiment stands as a design; its motivating mechanism does not stand unexamined | against |
+| **Two tests called cheapest are not cheap.** A per-copy error rate for an obelisk requires separating technical from replication error, knowing the number of copying cycles, and accounting for selection — none available for an entity whose cycle is not established. A neutral-site comparison between two entities with no detectable homology presupposes a correspondence of positions and a null expectation, which is the hard part | against |
+| **Line 13's strong form is wrong on its own terms.** The virus taxonomy code already covers viroids, satellites and capsidless lineages and states that its boundaries may be imprecise, and reporting standards for uncultivated genomes already require much of what this paper proposes. What survives is narrower: rank is a filing decision, most of the catalogue is unsequenced, and four kinds of claim get argued as one | against |
+| **A shared motif implies neither the same function nor a separate replicon.** Self-cleaving ribozymes of the kind Line 12 relies on occur in linear virus genomes, where they can support translation initiation | against |
+| Three histories are tracked instead of two: the material, the capacity to replicate, and the establishment of a lineage. The age of the components does not settle the age of their functional combination (D-0013) | neutral |
+| A known DNA counterpart becomes an asset on a separate track, since without a precursor there is nothing against which to show a functional change. The cost is stated: that track can establish a new channel of inheritance inside a host, never S3 (D-0014) | neutral |
+| Detection calibration precedes any rate estimate, and Q-001 is blocked on it (D-0015). In one published comparison three of four pipelines missed a known viroid in a low-signal library | neutral |
+| Five questions added: the mechanistic one about sustained copying, whether an RNA or its host is appearing, which appearance events survive a change in the definition of a lineage, whether a pipeline can discover rather than only recover, and the controlled detection test that now comes first | neutral |
+| W24: the barrier is access to functions the host already has, rather than the chemistry of copying. It competes with W3 for priority and, unlike W3, a negative result settles it | neutral |
+
 
 ### H.0 Changes in version 2.6
 

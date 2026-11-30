@@ -8,20 +8,30 @@ Reading level is recorded for every entry: how far this work read the source, no
 | --- | --- |
 | `full-text` | 12 |
 | `abstract` | 29 |
-| `search-extract` | 2 |
-| `secondary` | 3 |
+| `search-extract` | 5 |
+| `secondary` | 10 |
 | `unstated` | 126 |
 
 ## Entries
 
 - **`gse63586`** — NCBI GEO series GSE63586: samples GSM1553177 and GSM1553178, runs SRX767062 and SRX767063
 - **`satelliterecords`** — GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1
+- **`prjna1129866`** — ENA study PRJNA1129866: 41 runs, 27 RNA-seq, 8 whole-genome and 6 amplicon, for positive and negative derivatives of Streptococcus sanguinis with medium controls `[search-extract]`
+- **`ictvcode`** — International Committee on Taxonomy of Viruses: the International Code of Virus Classification and Nomenclature `[search-extract]`
 - **`hsvd2009`** —  `[full-text]`
+- **`occupancyfalsepositives2013`** —  `[secondary]`
 - **`hdvwithinhost2016`** —  `[full-text]`
+- **`miuvig2019`** —  `[search-extract]`
+- **`viroiddiagnostics2022`** —  `[secondary]`
 - **`nbt2t2024`** — Complete genome assembly of Nicotiana benthamiana, NbT2T, accession GWHFGPU00000000.1
 - **`obeliskocean2025`** — Viroid-like obelisk agents are widespread in the ocean and exceed the abundance of RNA viruses in the prokaryotic fraction `[search-extract]`
+- **`rnatemplated2025`** —  `[secondary]`
+- **`quantmeta2025`** —  `[secondary]`
 - **`obeliskhotspring2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily `[full-text]`
 - **`btn2026`** — Bivalve Transmissible Neoplasia Group, University of Cambridge: group web page `[secondary]`
+- **`pstvdpolii2026`** —  `[secondary]`
+- **`ribozymeslinear2026`** —  `[secondary]`
+- **`tsvlrna2026`** —  `[secondary]`
 - **`abrahao2018`** — Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere
 - **`abreu2007`** — Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment `[abstract]`
 - **`aguerayarcas2024`** — Computational life: how well-formed, self-replicating programs emerge from simple interaction

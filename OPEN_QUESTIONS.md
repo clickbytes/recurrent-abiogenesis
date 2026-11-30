@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 8 | work can start now |
-| `proposed` | 3 | raised, not yet argued in the manuscript |
+| `open` | 12 | work can start now |
+| `proposed` | 4 | raised, not yet argued in the manuscript |
 | `answered` | 2 | settled as posed, residual task remains |
 | `closed` | 2 | nothing left |
 
-18 of 45 steps complete across 15 questions.
+19 of 64 steps complete across 20 questions.
 
 ## The dependency graph
 
@@ -19,31 +19,55 @@ This is the branch point: where the thinking forks, what each fork would need to
 Q-001  At what rate do replicon lineages appear and disappear in nature?
   └─ unblocks Q-007  Is there any detector that does not assume the answer?
   └─ unblocks Q-010  Can a precursor and its product be captured in one series…
+Q-020  Which presences and absences in the public data can be trusted?
+  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+Q-018  Which appearance events survive a change in the definition of a…
+  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-015, Q-002, Q-003, Q-011, Q-012
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-015, Q-002, Q-003, Q-011, Q-012
 ```
 
 ## The questions
 
 ### [ ] Q-001 · At what rate do replicon lineages appear and disappear in nature?
 
-**open** · threads T-03, T-11 · unblocks Q-007, Q-010
+**open** · threads T-03, T-11 · unblocks Q-007, Q-010 · blocked by Q-017, Q-020
 
 Where it stands: The design is standard in virome work and the adjacent rates are published. The quantity itself has never been reported — including in the cohort where obelisk-alpha was first found, where persistence was measured and acquisition was not. Datasets: PRJNA398089 (762 runs, 104 donors, 98 with 3 or more dates), PRJEB90671 and PRJEB90631 (33 dates, one station, polyA-selected), PRJEB12234, ERP000118.
 
 Closes when: A fitted appearance rate with an interval, against a measured detection floor — including a rate indistinguishable from zero, which would be the first real upper bound on origination in the present.
 
+- [ ] **The event defined before anything is counted**: first detection, colonisation of a host, activation of material already present, appearance of a variant, or acquisition of a propagation route. These are different events and the model must say which
+- [ ] Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
 - [x] Qualifying public series identified with accessions (v2.6)
 - [ ] Detection floor measured by matched-matrix spike-in dilution
 - [ ] Per-visit catalogue built with the circularity and strand-co-occurrence detector
 - [ ] Appearance and loss rates fitted with detection probability as a separate parameter
 - [ ] Each appearance tested for a precursor that itself replicated
 
-> ⚠ Presence-only data cannot separate arrival from local origination: the fitted rate merges them. What this question can deliver is an upper bound on origination, not a measurement of it.
+> ⚠ **Added in version 3.2, and it is a constraint on the model rather than on the data.** Three sampling dates and a fixed similarity threshold do not by themselves identify the parameters of a two-state model, and the quantity being modelled must be fixed first: the presence of one unit is not the same quantity as the number of units, and the two are not interchangeable. Published work on occupancy models also shows…
 
 Full entry: [`questions/Q-001.md`](questions/Q-001.md)
+
+### [ ] Q-020 · Which presences and absences in the public data can be trusted?
+
+**open** · threads T-06 · unblocks Q-001
+
+Where it stands: **The first task in the programme as of version 3.2 (D-0015).** One deposit is suitable: 41 sequencing runs — 27 RNA-seq, 8 whole-genome and 6 amplicon — covering derivatives of a known obelisk host that the original authors describe as positive and negative, together with medium controls. Nine total-RNA libraries, three of each kind, are enough to begin. Metadata have been checked; no raw reads have been analysed.…
+
+Closes when: A map of the conditions under which a known presence becomes a negative result, and under which a negative control produces an apparent positive, reported per pipeline stage. A finding that every pipeline tested is stable across a stated range is equally useful, since it is what later dynamics…
+
+- [x] Deposit identified and its metadata checked (v3.2)
+- [ ] Nine total-RNA libraries analysed through each candidate pipeline
+- [ ] Stage at which a known signal is lost, located by read-level dilution
+- [ ] Apparent positives in negative controls counted
+- [ ] The map written up, including the case where everything proves stable
+
+> ⚠ The derivatives and the preparation variants are not independent instances of an obelisk arising, and the preparation variants differ in working day and fragmentation, so comparing them evaluates whole procedures rather than single factors. Six of the long-read sets are sequenced RT-PCR products rather than native long RNA. Read-level dilution locates a computational failure point; it does not reproduce extraction…
+
+Full entry: [`questions/Q-020.md`](questions/Q-020.md)
 
 ### [ ] Q-004 · Does protein-state heredity occur outside cells?
 
@@ -155,6 +179,54 @@ Closes when: An appearance in a dated series whose precursor is identified in th
 
 Full entry: [`questions/Q-010.md`](questions/Q-010.md)
 
+### [ ] Q-016 · What distinguishes an RNA that yields a single product from one that sustains successive generations?
+
+**open** · threads T-03, T-11
+
+Where it stands: **The central mechanistic question, and the one this paper would now put first.** Two results point at the host apparatus rather than at the RNA: a bacterial polymerase extends RNA on an RNA template, reportedly without visible inhibition by promoter-bearing DNA; and a plant polymerase is reported to reorganise while copying a viroid, with a host factor mediating the RNA contact, the structural part resting on…
+
+Closes when: A demonstration, for one specified RNA in one specified setting, that products of a first copying become productive templates for a second — distinguished from a continued supply of transcripts from DNA. A negative result that names the stage at which the cycle stops is equally decisive.
+
+- [ ] The stage at which the cycle stops identified for one RNA: template recognition, completion, separation of products, end processing, or re-use
+- [ ] Products shown to act as templates, with continued transcription from DNA excluded
+- [ ] The result placed against W24, which it tests directly
+
+> ⚠ An increase in the amount of an RNA has several possible causes, and the quantity alone does not separate them. This question replaces a general one — are such beginnings possible — with a specific one that a negative answer also settles: which step forbids them.
+
+Full entry: [`questions/Q-016.md`](questions/Q-016.md)
+
+### [ ] Q-017 · Is an RNA appearing, or is its host?
+
+**open** · threads T-03, T-06 · blocked by Q-001
+
+Where it stands: Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be…
+
+Closes when: Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them.
+
+- [ ] Candidate RNA and host abundance tracked together where paired data exist
+- [ ] The three situations distinguished for at least one event
+- [ ] For host-unknown candidates, the uncertainty stated rather than omitted
+
+> ⚠ Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation.
+
+Full entry: [`questions/Q-017.md`](questions/Q-017.md)
+
+### [ ] Q-019 · Can the pipeline discover the object, or only recover it when given its sequence?
+
+**open** · threads T-06, T-13
+
+Where it stands: A method can recover an RNA reliably when handed its exact reference and still fail to flag the same object as a novel candidate. The two abilities are routinely reported as one. This question also carries the stage-by-stage loss record: for each candidate, where it is lost — library preparation, reads, assembly, filtering, interpretation, or comparison across time. A general statement that methods carry biases is…
+
+Closes when: Two separate tests on the same material: recovery of a known target given its reference, and detection of the same object as an unknown candidate with its sequence and family hidden until the result is scored.
+
+- [ ] Recovery test with the reference supplied
+- [ ] Discovery test with the reference withheld until scoring
+- [ ] A per-stage loss record kept for every candidate
+
+> ⚠ High diagnostic sensitivity is not the same as the ability to discover a new class of object, and this paper's claims about the blind spot of Line 6 need the second, not the first.
+
+Full entry: [`questions/Q-019.md`](questions/Q-019.md)
+
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
 **proposed** · threads T-13 · unblocks Q-001
@@ -170,6 +242,22 @@ Closes when: A threshold sweep: recompute the cluster counts this paper relies o
 > ⚠ This cuts both ways and must be reported as such. Morphology under-splits, which strengthens the detectability line but **undermines this paper's own clues that the same forms recur**. Thresholds over-split, which undermines the cluster scatter. Neither direction favours the hypothesis.
 
 Full entry: [`questions/Q-013.md`](questions/Q-013.md)
+
+### [ ] Q-018 · Which appearance events survive a change in the definition of a lineage?
+
+**proposed** · threads T-11, T-13 · unblocks Q-001 · blocked by Q-013
+
+Where it stands: Raised in version 3.2 as the sharper, event-level form of Q-013. Sequences counted as one lineage at one identity threshold are separate lineages at another, and a change in the length of the assembled region can move the assignment too. If an apparent birth disappears under a small change in the grouping rule, that is information about the stability of the unit of measurement rather than about biology.
+
+Closes when: The same series analysed under several defensible clustering rules, reporting which appearance and loss events persist under all of them.
+
+- [ ] Several defensible lineage definitions specified in advance
+- [ ] Appearance and loss events recomputed under each
+- [ ] Only the events stable under all of them carried forward
+
+> ⚠ This may matter more than increasing the number of samples analysed, and it is cheaper. It is listed as proposed because it has had no literature pass.
+
+Full entry: [`questions/Q-018.md`](questions/Q-018.md)
 
 ### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 
