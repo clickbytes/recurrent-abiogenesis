@@ -18,6 +18,8 @@ For the sample behind the third example in Jain et al., Fig. S20C, the [Q-028 pr
 
 The [supporting archive](archive/README.md) contains saved inputs and working tools for this and earlier source checks.
 
+For [Q-032 on mineral surface function](archive/mineral-function/README.md), run `python analysis/archive/mineral-function/compare.py` to reproduce both film-activity ratios from the authors' workbook.
+
 ## Re-running the satellite comparison
 
 The five inputs are committed so the comparison can be run offline against the same bytes. The comparison was first performed in an earlier iteration whose analysis package was lost (Section 23.4). It has now been rebuilt from the specification alone — global alignment minimising substitutions and single-nucleotide indels at unit cost, ties broken diagonal first, then gap in the reference, then gap in Ky — and every reported figure came out identical:
