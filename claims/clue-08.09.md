@@ -1,0 +1,28 @@
+---
+id: "8.9"
+kind: clue
+thread: T-08
+certainty: A
+discriminates: 1
+strength: none
+status: recorded
+sources:
+  - "Lenski 2023"
+  - "Barrick et al. 2023"
+---
+
+## What was observed
+
+In the long-term evolution experiment with Escherichia coli, fitness has continued to rise for more than 75,000 generations, and the data fit a power law rather than an asymptote.
+
+## How it reads under the hypothesis
+
+Rung 4 has no visible ceiling: once a lineage can evolve without limit, it keeps going indefinitely.
+
+## The standard explanation
+
+An experiment in one constant environment; the power law is an extrapolation.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

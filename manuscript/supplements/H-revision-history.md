@@ -1,0 +1,132 @@
+## Supplement H. Revision history
+
+
+Eight passes, 1.6 to 2.3. Each row is one substantive change, with the version that made it and the direction it cut: **for** the hypothesis, **against** it, or **neutral** where it altered method without favouring either side. This table replaces seven separate changelogs, which together ran to 140 lines and restated the same corrections in several places.
+
+The distribution is the point of keeping the record. Of 47 rows, 12 cut against the hypothesis and 6 cut for it. A reader deciding how much weight to give the paper's own judgement should use that ratio rather than any single section.
+
+### H.0 Changes in version 2.6
+
+The audit of Supplement I. Every row cut against the hypothesis except the last two.
+
+| Change | Cut |
+| --- | --- |
+| W21 and Q11 corrected: the two models differ at any finite branch length, so the question is not undecidable; what decays is the power of a fixed test. The **total historical** number of origins is non-identifiable, which is a different and sharper result. Origin is establishable retrospectively, so the prospective-only claim is withdrawn | against |
+| The claim that acquisition in the same host has never been recorded is **false**: hop latent viroid, twelve plants, three seasons, two of nine previously negative plants positive. The question narrows to appearance against a measured floor with import excluded | against |
+| The strong form of Line 14 withdrawn: fifteen of thirty primary papers separate material from capacity, and the earliest paper in the dispute gave a numerical contamination control | against |
+| No register record carries the dated double search Supplement E.2 requires. The orphan signature is withdrawn from the Borg record, where 10 of 40 marker families have strong structural hits; the obelisk record is narrowed to the absence of an ancestor outside its own superfamily; two records have no usable structural evidence either way | against |
+| The second column of the horizon table was not a well-defined quantity: approach to chance is asymptotic and the published range used different tolerances at its two ends. Withdrawn and replaced with an explicit tolerance | against |
+| The multiplicative form of the rate model cannot represent a route that exists only because the biosphere does — which is S2. Recorded as a defect rather than patched. S and C are also not separable from their product | against |
+| The sub-0.22-micrometre fraction is not established as low-loss, which is the assumption Section 20 rests on | against |
+| Nine citation corrections, including Duchene et al. reclassified from review to original analysis, the prion strain study from three structures to three conformational types from cross-propagation, mitoviruses from a rule to a tendency at 36 of 40, and the wild-yeast prion frequencies replaced with primary counts | against |
+| Substitution rates **are** measured for viroid-like RNA, 6.7 to 9.6 x 10^-4 per site per year over fifteen years, which puts the horizon at the fast end: centuries to a few thousand years | neutral |
+| Two outstanding citations closed: the 83 percent recovery figure and the primary reference for the mirror-life proposal | neutral |
+| The qualifying longitudinal series are identified with accessions, including 98 of 104 iHMP donors with three or more dates, in the series where obelisk-alpha was first found and which has never been examined for circular RNA | for |
+| Across thirty primary papers, **none** claims origination from matter that was never alive | for |
+
+### H.1 Changes of position
+
+| Ver | Change | Cut |
+| --- | --- | --- |
+| 1.7 | The claim split into three strengths, S1 to S3, by whether a new system draws on existing life, on biosphere debris, or on matter that was never alive. Every clue tagged | neutral |
+| 1.7 | Clues graded on two axes, certainty and discriminating power, because one axis had conflated them | against |
+| 1.7 | The H0b prediction of an empty size range between error ceiling and cell was wrong: nidoviruses and large DNA viruses occupy it. The claim is now conditional on proofreading or a borrowed ribosome | against |
+| 1.7 | Line 10 reframed around the absence of bacterial clock calibration rather than short-term rate inflation, which selection and saturation already explain | against |
+| 1.8 | Class I and class II separated: not derived and recent, against not derived and of unknown age. Only the first bears on H0a | neutral |
+| 1.9 | The three conditions of H0a stated — hereditary, independent, recent — and the evidence sorted by which pair each observation meets. No observation meets all three | against |
+| 1.9 | Common ancestry of cells is not evidence of a single origin. A published Bayesian analysis favours a fast origin on a sterile planet, which supports more than one early origin and is silent about the present | for |
+| 2.0 | **The central rule changed:** what must be traced is the ancestry of the capacity to replicate, not the ancestry of the sequence | for |
+| 2.2 | The question restated as a bound on a rate *r(t)*, with four readings of the record including an intermittent one | neutral |
+| 2.2 | Class I and II, S1 to S3 and the three conditions demoted from gates to axes. Version 1.9's requirement of a dated appearance had emptied the register, which disciplines nothing | for |
+| 2.2 | H0b demoted from a claim of the paper to one of six explanations of the single tree | neutral |
+| 2.2 | The falsifiers, W3, step 2 and the conclusion were still phrased against the superseded sequence rule, making one finding simultaneously a hit and a refutation. Resolved in favour of the newer rule, at the cost that a precursor search can no longer end the hypothesis by finding precursors | neutral |
+
+### H.2 Corrections against the primary literature
+
+| Ver | Correction | Cut |
+| --- | --- | --- |
+| 1.7 | The formal test of universal common ancestry (Theobald 2010) withdrawn as support; its critics cited instead | against |
+| 1.8 | The negative in-cell test was Biebricher and Luce 1996, not the authors of the 2020 result, and the cause proposed was competition from DNA template, not the cellular environment in general | neutral |
+| 1.8 | Obelisk genome size is 730 to 1340 nt; a replicative host is demonstrated for one lineage | neutral |
+| 1.8 | Ambivirus diversity is 345 unique sequences and 81 complete circular genomes after clustering, not the pre-clustering figure above 2,500 | against |
+| 1.8 | Parakaryon myojinensis is a class II candidate by its discoverers' own reading | against |
+| 1.8 | Clue 4.4 strengthens: all three stop codons reassigned in three unrelated lineages, by different molecular means in each | for |
+| 1.8 | Viroid de novo emergence is family-specific; rod-like Pospiviroidae structures were difficult to fix in simulation | against |
+| 1.8 | The direction of descent between the HDV and CPEB3 ribozymes rests on two sources, and the paper establishing the family's distribution does not address direction | neutral |
+| 2.0 | Retrozymes downgraded from level 3 to level 2-3: the locus carries a promoter, so the RNA pool has two possible sources | against |
+| 2.0 | The obelisk clue corrected: the 2026 survey concerns hot springs in Japan, a separate 2025 survey the ocean. The reference to seawater beneath the Ross Ice Shelf could not be confirmed and is withdrawn | against |
+| 2.1 | **Prions.** Mammalian prions in cell culture mutate, respond to changed conditions by selection among variants, and become diverse again after cloning. The limit is on the number of reachable states, not on whether selection acts. Line 11 renamed accordingly | against |
+| 2.1 | Obelisk circularity is an inference from assembly, not a demonstration of a covalently closed molecule; the discoverers' own wording adopted | against |
+| 2.3 | Step 8's standing complaint that no method exists for comparing activity with reads is false. Activity labelling with sorting is mature | against |
+| 2.3 | Q4's obstacle: seeded-amplification assays are already used on soil and water, and matrix inhibition is quantified | neutral |
+
+### H.3 Results recorded against the hypothesis
+
+| Ver | Finding | |
+| --- | --- | --- |
+| 1.7 | Klosneuvirus translation genes proved to be piecemeal host acquisitions, weakening W11 | |
+| 1.7 | The Black Queen Hypothesis accounts for dependence on a borrowed ribosome without separate origins | |
+| 1.8 | Roughly one qualifying RNA-extension read per 100,000 in wild-type bacteria, from which the authors infer possible suppression in cells | |
+| 1.8 | Both positive controls for de novo replicator formation carry a contamination caveat stated by their own authors | |
+| 1.8 | The closed-case base rate entered as an explicit prior: of seven candidates examined to a conclusion, none resolved in favour of independent origin | |
+| 1.9 | The cluster-count test withdrawn. The null model shows sequence data cannot count origins of such replicons beyond a horizon of a thousand to a million years | |
+| 2.3 | Structural darkness in the predicted-structure archive is concentrated in small clusters covering some 4 percent of proteins — what divergence predicts, not a separate genealogy at abundance | |
+| 2.3 | A re-analysis raised annotation of one metabolomics data set from 9 percent to over 50 percent by assigning dark signals to reactions during measurement. The nanobacteria lesson in a second discipline | |
+| 2.3 | A 2009 analysis finds no plausible situation in which the early Earth's habitable zone was fully sterilised, removing the cleanest mechanism for a gap in *r* | |
+| 2.3 | Four of twelve questions called unasked were already answered, one duplicated a published proposal, one was borrowed from another field | |
+
+### H.4 Additions of method
+
+| Ver | Addition |
+| --- | --- |
+| 1.7 | Section 2, the null model: the standard view in its own terms, with one falsifier per claim. Section 3.3, the error ceiling across 50 estimates for 28 entities. Section 4, the three measured rates of birth. Line 12 and W15 |
+| 1.8 | Four claims, four standards: an RNA detected, copied, replicating, and a replicon originating. Section 20, the designed experiment with its own falsifier. Orphan claims to be dated to the databases searched. Supplements D and E |
+| 1.9 | Section 20.6, water with nothing living in it. Supplement F, ten variants of the hypothesis. E.2, the expected-absence control |
+| 2.0 | Section 4.3, three published systems in which a replicator arose from identified non-replicating nucleic acid — the paper's only level 4 records. Section 4.4, the forty-year dispute over template-free synthesis, previously cited in one direction only. Section 20 split into two arms, DNA retained and depleted |
+| 2.1 | A three-part test for any claimed origin: a trace of origin, the order of events within one experiment or series, and continuity of the new unit. Joining two independent publications does not satisfy part 2 |
+| 2.2 | Line 13 and Line 14. Section 21.4, a seven-entry description to use in place of a rank. Section 22.3, Q1 as a procedure. Section 23, the authors' own two analyses. Section 24, twenty-five deficiencies. Section 25, the model of the rate. Supplement B restored as a specification |
+| 2.3 | Supplement G, the search pass against the twelve questions, with its own verdict table and its two incomplete searches recorded |
+
+### H.5a Figures and code, added in version 2.5
+
+| Ver | Change |
+| --- | --- |
+| 2.4 | The satellite comparison rebuilt from specification and reproduced exactly; code, inputs and checksums deposited |
+| 2.5 | The retrozyme count reclassified from *unaudited* to *not reproducible*: the fragments were assembled contigs and assembly is not deterministic, so the denominator cannot be recovered by anyone. The matching rules are implemented so that a fresh measurement applies the same ones |
+| 2.5 | Figures 1 and 8 drawn. Figure 8 is computed from the clue tables, which makes the discrepancy it carried for four passes structurally impossible. Figure 1 was redesigned as small multiples after a layout check found five label collisions in the first draft |
+| 2.5 | A harness for the 50 missing error-load rows, which checks a filled table against every aggregate Section 3.3 asserts |
+| 2.5 | A top-level README, so the repository states what the documents are and which numbers are reproducible |
+
+### H.5 The paper's own analyses
+
+| Ver | Analysis | Outcome |
+| --- | --- | --- |
+| 2.2 | GenBank DQ975201 against four deposited satellite records | 11 substitutions and one indel from the satellite WL, 96.23 percent identity across the internal region. The case closes as descent; the substitution count in all earlier versions was ten, following the source's text against its own figure |
+| 2.2 | 212 retrozyme fragments against the complete host genome | 202 matched within three operations. Record R2 tightened further towards transcription |
+| 2.3 | Twelve literature searches against Section 22 | Three of twelve novelty claims survived |
+
+### H.6 Outstanding, carried forward
+
+| Item | First recorded |
+| --- | --- |
+| ~~Figure 8 not redrawn.~~ **Closed in version 2.5.** Generated from the clue tables by `analysis/make_figures.py`, so it follows a regrading automatically. The correction it carried for four passes — nine fully discriminating clues shown as nine A rather than seven A, one B, one C — is now structurally impossible | raised 1.9, closed 2.5 |
+| ~~Figure 1 draws the ladder and its crossing.~~ **Closed in version 2.5.** Redrawn as four independent axes in small multiples, with nothing joining a row across columns and every mark on the openness axis hollow, since no bound on reachable states has been measured for anything | raised 2.2, closed 2.5 |
+| Supplement B's 50 rows not regenerated from the cited rate tables | 2.2 |
+| Moody et al. 1994 full text unread. **Searched and not obtained in version 2.6**, with the queries recorded; the abstract names neither the isoacceptor nor the clone length, and the 135-nucleotide figure sometimes attached to this record belongs to a different paper | 1.9 |
+| The ten unmatched retrozyme fragments not examined against raw reads | 2.2 |
+| ~~Q11 not checked.~~ **Closed in version 2.6 and it overturned the claim.** The number of roots represented by sampled RNA is recoverable in principle but with no uniformly powerful test; the total historical number is non-identifiable; and origin is establishable retrospectively, so the earlier wording was wrong in both halves | raised 2.3, closed 2.6 |
+| ~~The 2026 mirror-life proposal cited through secondary reports.~~ **Closed in version 2.6.** The primary publication is identified; it proposes a screen and reports no detection and no validated field threshold | raised 2.3, closed 2.6 |
+| ~~The 83 percent cell-free RNA recovery figure has no reference.~~ **Closed in version 2.6.** It is 83.1 plus or minus 6.5 percent, n = 3, calibrated on ribosomal RNA, with a named primary source | raised 2.0, closed 2.6 |
+| ~~The package behind the satellite comparison of Section 23.1 is not in hand.~~ **Closed in version 2.4.** The comparison was rebuilt from the five public accessions and the stated alignment rule, reproduced every figure to the second decimal place, and its code, inputs and output are deposited in `analysis/` | raised and closed 2.4 |
+| **The retrozyme count of Section 23.2 is not reproducible.** The package exists only as a link to a conversation library, and the 212 fragments were assembled contigs: re-assembly from the same reads does not return the same set, so the denominator cannot be recovered by anyone. Reclassified in version 2.5 from *missing package* to *not reproducible*, which is a stronger statement against the paper. The matching rules are implemented in `analysis/retrozyme_matching.py`; what is outstanding is a fresh measurement, which needs the read accessions and an assembler | 2.4, reclassified 2.5 |
+| **The 50 rows of the error-load table.** A harness exists at `analysis/error_load.py` that checks a filled table against every aggregate Section 3.3 asserts, so the remaining work is transcription from the cited rate tables, with the `unit` column taken from the source row by row | 2.2, harness added 2.5 |
+| No independent second grading of the register, recommended since 1.7. Unchanged: the audit of version 2.6 checked searches and citations, not the two grading axes, which still need a second person | 1.7 |
+| ~~The structural clustering not applied to the register's records.~~ **Done in version 2.6, against the paper.** No record of the sixteen carries a documented dated double search; three records changed, and the orphan signature is withdrawn from the Borg record | raised 2.3, closed 2.6 |
+
+| **No calibrated detection limit exists for any circular RNA in a matched matrix.** Until one does, a prior negative in any series means "not detected by this method" and bounds nothing | 2.6 |
+| **No measurement of free environmental polymerase activity after natural lysis**, in activity per litre with cells, particles and vesicles distinguished. This is the supply term Section 20 depends on | 2.6 |
+| **No half-life for a free RNA fraction in natural sediment.** Figures exist for sediment DNA and for ribosomal markers in water, and neither fills this field | 2.6 |
+| **The sub-0.22-micrometre fraction is not established as a low-loss setting**, which is the assumption Section 20 rests on. The matched comparison of whole water against filtrate, scored for loss of a replicator before propagation, has not been done | 2.6 |
+| **The product of supply and loss has never been measured against biological density**, and the two factors are not separable from it. The loss side alone has a measured gradient | 2.6 |
+
+**One rule adopted in version 2.2 and restated here because this table is where it bites.** No new record enters the register while a comparison already named in the programme stands undone. Both analyses in H.5 had been outstanding for three versions while new records were being added.

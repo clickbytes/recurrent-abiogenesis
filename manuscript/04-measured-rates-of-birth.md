@@ -1,0 +1,82 @@
+## 4. Measured rates of birth
+
+
+If heredity keeps arising, it arises at some rate. Three rates have been measured. All three are S1: the new system was built from the parts of an existing one.
+
+| System | Measured rate or event | How | Tag | Source |
+| --- | --- | --- | --- | --- |
+| Yeast prion \[PSI+\] | 5.8 x 10^-7 per cell per generation, which is 0.579 appearances per million generations with a 95% interval of 0.459 to 0.746, from 18 replicates | Fluctuation test; the authors also found that genetic mimics account for up to 80% of phenotypes involving nonsense suppression, and those mimics appear at 2.34 per million generations, interval 2.04 to 2.77 — four times the rate of the prion state itself | S1 | Lancaster et al. 2010 |
+| Satellite RNA of cucumber mosaic virus | One appearance after at least eight serial passages of a cloned virus; none after eleven passages of a second strain | Serial passage from molecularly cloned transcripts; the abstract calls the sequence unique among known satellites; the full text reports ten substitutions and one change in length relative to the known satellite WL1 (sequence deposited as GenBank DQ975201) | S1 | Hajimorad et al. 2009 |
+| RNA replicated by T7 polymerase | Species generated from substrate with no template added, differing between runs | Prolonged incubation of the enzyme with nucleotides; none of the species was found in cells expressing the same polymerase | S1 | Biebricher and Luce 1996 |
+
+### 4.1 What the rates do and do not establish
+
+The prion figure is the only one that is a rate in the proper sense. It gives the order of magnitude at which a new hereditary state appears in a population that is not selected for it: roughly one cell in two million per generation. A population of 10^9 yeast cells therefore contains hundreds of new prion lineages at any time. This is heredity coming into existence, repeatedly, under measurement.
+
+One arithmetic step makes the figure concrete. A dense culture holds about 10^9 cells per millilitre, so a litre holds about 10^12 cells. At 5.8 x 10^-7 per cell per generation, that litre produces on the order of 600,000 independent appearances of this one prion state in a single generation. The number is for one protein in one species under laboratory conditions and should not be extrapolated to the biosphere without measurements that do not exist. It is given to show the scale at which a measured origination rate operates, against the laboratory total of 1,000 litre-years in Section 8.1.
+
+The satellite RNA is the most interesting case for S2 and the most contested. Its sequence is identical to no known satellite, which is what the abstract means by unique, and it is close to one: the full text reports ten substitutions and one change in length relative to the satellite WL1, an appearance in two passage series, and that contamination was not fully excluded (Hajimorad et al., 2009). A satellite that close to a known one is most simply a member of an existing satellite lineage, present below the limit of detection or introduced, and a new variant arising from an earlier satellite population has been described in this same virus (Perez Alvarez et al., 2003). Later work on a different satellite found small RNAs and genomic fragments in tobacco that resemble it, with no complete precursor and with the direction of transfer left open (Zahid et al., 2015). The two studies concern different satellites, and setting them side by side does not amount to an observed origin.
+
+That open direction is not a formality, because transfer in the opposite sense has been demonstrated in this virus: a sequence of cucumber mosaic virus RNA1 occurs as DNA integrated in the soybean genome, confirmed by DNA sequencing, and produces small RNAs (da Fonseca et al., 2016). It concerns the viral genome rather than a satellite, so it does not settle the satellite's history. It does establish that plant-virus sequence similarity can arise by transfer *into* the host, which is the explanation a precursor search must exclude before a host locus can be read as the origin of a replicator. The case therefore illustrates both the phenomenon we are looking for and the discipline required to interpret it: a sequence new to its observers is not thereby a new beginning of replication.
+
+The T7 result is the cleanest demonstration that replicating sequences need no ancestor of their own kind, and the clearest illustration of its limits. Those limits belong to two separate experiments and are easily run together.
+
+The polymerase is a product of evolution. Separately, and thirty years ago, the question was put to living cells: Biebricher and Luce examined intracellular RNA from *Escherichia coli* overproducing T7 polymerase against uninduced controls and detected neither distinctive RNA species nor RNA recoverable by T7-dependent amplification. The authors of the 2020 emergence result did not test cells at all, and state no reason why the process could not occur in one. The negative result is the 1996 one, and the cause its authors proposed was specific: competition from DNA template, which their in vitro work showed the polymerase prefers, together with inhibition by the general nucleic-acid load of the cytoplasm. That proposed cause was not established mechanistically, and one negative experiment under one set of conditions is not proof of universal absence.
+
+A second line now points the same way. Galls and colleagues demonstrated general RNA-templated extension by the cell's own multisubunit polymerase in vitro, then searched existing wild-type sequencing for the signature and found roughly one qualifying read in 100,000, from which they infer possible suppression in cells. That endpoint is extension rather than sustained replication, and the enzyme is not T7, so it is a convergent hint and not a measurement.
+
+This changes where S2 stands, and in a direction that helps the programme rather than the claim. The step that fails is not debris in the environment; it is the inside of a living cell, for a stated and testable reason. If that reason is right, the cell-free extracellular fraction is the one setting where the purified-system result could hold in nature, because it is the one place with polymerase released by lysis and no chromosome competing for it. Section 20 turns that into an experiment, and records the obstacle that the same debris pool supplies: extracellular DNA, which is exactly what wins the competition.
+
+### 4.2 The rates that have never been measured
+
+| System | Rate needed | Why it has not been measured |
+| --- | --- | --- |
+| Obelisks | Appearance of a new clade per host population per year | Discovered in 2024; no clade dated, no mutation rate published |
+| Viroids | Appearance per host population per year | Only within-population mutation measured, never origination |
+| Protein-state heredity outside cells | Appearance per litre of environmental sample | No assay exists that would detect it |
+| Any replicon in nature with no precursor | Appearance per litre-year | Never searched for; step 10 of the programme |
+| Any replicon lineage in nature, of any ancestry | Appearance and loss per host per year, from repeat sampling | The data exist and the measurement has never been made; question Q1 of Section 22 |
+
+The last row is the number the hypothesis actually needs. Nobody has an upper bound on it, because no experiment has been run that could have produced one.
+
+### 4.3 What the rule in Section 2.1 was measuring, and what it should measure
+
+The rule above disqualifies a candidate whose sequence can be traced to a host. Section 1.4 says the opposite about materials: use of ready-made molecules does not disqualify. Version 1.9 left those two statements side by side without noticing that they pull against each other, and the literature reviewed for version 2.0 shows exactly where they part.
+
+The property that defines a replicator is not its sequence. It is the capacity to be copied. That capacity has a history of its own, and the two histories can separate. A sequence can descend from a host molecule while the capacity to replicate does not, because the host molecule did not replicate. Three published systems record precisely that.
+
+| System | Starting material, identified | What the authors concluded |
+| --- | --- | --- |
+| RQ135 RNA, 135 nucleotides, isolated from a reaction with no RNA added | Segments homologous to ribosomal 23S RNA and to the replication origin of phage lambda, unrelated to the genome of the virus whose enzyme copied it | The features that let the enzyme recognise a template are not confined to viral RNA and can appear by recombination among RNAs that ordinarily occur in cells (Munishkin et al., 1991) |
+| A replicable RNA cloned from untemplated reactions | A transfer RNA of *Escherichia coli* | The RNA arose by the evolution of that transfer RNA into a replicatable template, and not by synthesis from the nucleoside triphosphates present (Moody et al., 1994) |
+| Hundreds of novel replicons generated by a transcription polymerase | DNA seeds | Novel replicons originate from DNA seeds through transcription, generation of repeats, and selection (Jain et al., 2020) |
+
+The three are thirty years apart, use two different enzymes, and agree. In every case the starting material was a known molecule of the existing biosphere that was not itself a replicator, and in every case the product was.
+
+**The rule this paper now adopts.** A candidate must be shown to have no ancestor *that replicated*. Shared sequence with a host molecule disqualifies a candidate only where that host molecule is itself a replicator. Where it is not, a shared sequence is evidence about the material and not about the lineage, and the case belongs in S1 or S2 rather than outside the register. This is a weaker rule than the one in Section 2.1 and a more exacting one to apply, because it requires a statement about the precursor's behaviour and not only about its sequence.
+
+Under the old rule all three systems above were derived and none was a candidate. Under the new rule all three are observed origins of a replicator, at evidentiary level 4, in vitro. They are the only level 4 records this paper has, and Section 1.2's second strength now rests on them.
+
+**A test in three parts.** Any claim of an observed origin must pass it, this paper's own records included. It was drawn up after the satellite case of Section 4.1 turned out to rest on two studies of two different satellites.
+
+1. **A trace of origin.** Material from before the replicator appeared contains a recognisable precursor. The similarity exceeds what chance would give, and other possible sources of the sequence have been considered.
+2. **The order of events.** The earlier precursor and the later propagated unit are linked within one experiment or one series of samples. Two independent publications set side by side do not supply that link.
+3. **Continuity of the new unit.** Copying and transmission of its own variants are distinguished from continued production of similar molecules by the host. Repeated production is not a line of descent.
+
+The three laboratory systems above meet all three parts, because the precursor, the reaction and the product were in one vessel. No natural record in this paper meets part 2, and that, rather than any argument about sequence, is why none reaches level 4.
+
+### 4.4 The dispute this paper had not cited
+
+Versions up to 1.9 cited the template-free reactions of Section 4 in one direction only. The claim has been contested for forty years and the paper should say so.
+
+| Year | Finding |
+| --- | --- |
+| 1975 | Highly purified replicase incubated without added template produces self-replicating RNA; the authors argue the templates are generated during the lag phase (Sumper and Luce) |
+| 1983 | An enzyme preparation stripped of one subunit produces no detectable RNA without added template; the authors conclude the earlier reaction was replication of undetected contaminating RNA (Hill and Blumenthal) |
+| 1986 | Enzyme prepared by the 1983 method is also capable of synthesis without added template, and condenses nucleoside triphosphates into roughly random oligonucleotides (Biebricher, Eigen and Luce) |
+| 1991 | Spontaneous synthesis is template directed, and the immediate source of template RNA can be laboratory air (Chetverin, Chetverina and Munishkin) |
+| 1993 | Products are 30 to 45 nucleotides with no detectable homology to the virus or to the host; contamination is judged very unlikely (Biebricher, Eigen and McCaskill) |
+
+The dispute is not settled, and this paper does not settle it. Two consequences follow for the argument. First, the weakest form of the claim, that RNA appears from free nucleotides alone, is the form under attack, and it is not the form the hypothesis needs. Second, the three systems of Section 4.3 are unaffected by it: an RNA assembled from identified cellular sequences is not explained by trace contamination with a replicator, because the identified precursors do not replicate. The contamination objection makes the stronger claim harder and leaves the useful one standing.
+
+One further result belongs here. Fragments of a replicable RNA, themselves unable to replicate, are converted into replicable molecules by non-homologous recombination in a cell-free system containing only the enzyme and nucleotides, and the joining step has been observed in the absence of any protein (Chetverin et al., 1997). The acquisition of the capacity to replicate is therefore a chemical event that can be studied directly, which is what Section 4.3 requires of a candidate.

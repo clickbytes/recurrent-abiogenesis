@@ -1,0 +1,27 @@
+---
+id: "7.6"
+kind: clue
+thread: T-07
+certainty: B
+discriminates: 1
+strength: S3
+status: recorded
+sources:
+  - "Vetsigian, Woese and Goldenfeld 2006"
+---
+
+## What was observed
+
+A model of early life as gene-sharing communities yields a single universal code without a single ancestor.
+
+## How it reads under the hypothesis
+
+The universal code is what many early lineages agreed on, not what one lineage bequeathed.
+
+## The standard explanation
+
+A model, not an observation; shared protein sequences still point to common descent.
+
+## Grade
+
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.

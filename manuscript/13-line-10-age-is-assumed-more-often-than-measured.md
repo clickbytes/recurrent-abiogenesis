@@ -1,0 +1,36 @@
+## 13. Line 10: age is assumed more often than measured
+
+
+The hypothesis says that life is arising now. The usual reply is that the simple entities we see are ancient. This section asks how that is known.
+
+### 13.1 What is not in question
+
+Biology does not claim that bacteria and archaea stood still. It claims that they evolved for as long as we did, in other directions. The depth of their lineages rests on the large differences between their universal genes, on their shared ribosome and code, and on a fossil and isotopic record that is independent of any molecular clock.
+
+None of the clues below touches the common ancestry of sequenced organisms. They concern dates, and the identity of things that cannot be sequenced.
+
+### 13.2 The real weakness is calibration, not rate
+
+One argument available here is the time-dependent rate phenomenon: clocks measured over short intervals run faster than clocks measured over long ones. It is weaker than it looks. Purifying selection and saturation explain the pattern, the effect does not propagate to deep divergences, and at least one careful study found pedigree and long-term rates statistically indistinguishable — 0.55 substitutions per site per million years from pedigrees against 0.86 from bones spanning 37,000 years, in the same mitochondrial region (Millar et al., 2008). The argument is retained at reduced weight.
+
+The stronger point is upstream of the rate. A molecular clock needs a calibration, and bacteria have almost none of their own. Attempts to calibrate bacterial evolution have relied on the assumption that sequence divergence rates in bacteria resemble those of higher eukaryotes, or those of the few bacterial taxa whose ancestors can be dated (Ochman, Elwyn and Moran, 1999). The dates themselves came from linking bacterial lineages to large-scale geological events, and even those rough figures depend on assuming that modern taxa descend from the original occupants of the niche. The most accurate bacterial calibrations come from obligate endosymbionts dated by their insect hosts' fossils, which works only for lineages locked to a host.
+
+When those calibrations were tested against each other, the rate of 16S rRNA evolution turned out to be consistent within a clade but to vary widely across lineages, and the authors cautioned explicitly against assuming a universal molecular clock for inferring divergence times in bacteria (Kuo and Ochman, 2009).
+
+This is the version of the argument that survives review. It does not shorten the tree. It says that for most microbial and replicator lineages, no number of years has ever been measured, and that the figures in circulation inherit assumptions from eukaryotes, from geology, or from host fossils.
+
+### 13.3 Clues
+
+<!-- claims: thread=T-10 -->
+
+**Upgrade test.** Compile every lineage for which both an assumed and a measured age exist, and plot one against the other. Date replicator clades from time-stamped samples. These are steps 1 and 4 of the programme.
+
+### 13.4 A counter-example, recorded
+
+Errors run both ways. The mosquito of the London Underground was thought to have arisen there within the last 150 years. Genomic analysis places its origin more than 1,000 years ago near the Mediterranean (Haba et al., 2025).
+
+The lesson of this line is not that things are younger than we think. It is that assumed ages are unreliable in either direction, and that the hypothesis needs measured ones.
+
+### 13.5 Simple is not young, and not old
+
+Lamarck read simplicity as youth. The standard view reads it as ancient reduction or ancient stasis. Section 3 gives a third reading: a system may be simple because its rung allows nothing else, and its simplicity then carries no information about its age at all.

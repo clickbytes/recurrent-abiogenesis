@@ -1,0 +1,33 @@
+## 15. Line 12: few forms are possible
+
+
+This line asks a question the rest of the paper leaves implicit: if life arises more than once, does it have more than one way to look?
+
+The answer appears to depend entirely on length. At the scale of a functional motif, the same solutions are found again and again, including from random sequence in a test tube. At the scale of a gene, they cannot be.
+
+### 15.1 Clues
+
+<!-- claims: thread=T-12 -->
+
+**Upgrade test.** The question has a measurable answer. Run independent in vitro selections from separate random pools and record the longest functional structure recovered more than once. The hammerhead core, a few tens of nucleotides, is recoverable. A ribosomal RNA, about 1,500 nucleotides, is not: there are 4^1500 sequences of that length, which no pool can sample. Somewhere between lies a threshold, and a viroid of 399 nucleotides sits in the unmeasured interval.
+
+### 15.2 Where convergence stops
+
+| Scale | Can an independent origin arrive at the same thing? | Evidence |
+| --- | --- | --- |
+| Building blocks: amino acids, nucleobases, one handedness in a biosphere already full of it | Yes | Clue 12.4; abiotic synthesis generally |
+| Functional motifs of tens of nucleotides | Yes, demonstrated in a test tube | Clues 12.1, 12.2, 12.3 |
+| Parts of the genetic code | Possibly | Clue 12.5, disputed |
+| Cell form and genome size under identical selection | Yes, within known life | Clues 8.6, 12.6 |
+| A gene of several hundred nucleotides | Unknown. This is the open question | None |
+| A ribosomal RNA of about 1,500 nucleotides | No | The size of sequence space |
+
+### 15.3 What this line gives the hypothesis, and what it takes away
+
+It gives two things. First, an independent origin inside today's biosphere would not look alien: it would use the same bases, the same handedness and the same small repertoire of folds, which answers the objection that no second form of life has ever been spotted. Second, it removes the need to explain why obelisks and viroids share a motif without sharing ancestry; repeated invention of a short motif is the expected outcome, not an anomaly.
+
+It takes away the hope of an easy diagnosis. If forms converge at small scale, then a newly arisen replicator and a degenerate fragment of an existing genome will look alike, and the only thing that separates them is the question in Section 2.1: is there a precursor, or not? Convergence makes the hypothesis more plausible and harder to prove at the same time.
+
+That trade is the honest shape of this line, and it is why the programme in Section 18 is built around precursors and dates rather than around looking for something strange.
+
+One consequence runs against the reading a reviewer of this line first proposed. If short motifs are found again easily, it might seem that the absence of relatives for an obelisk means less than we claimed in clue 3.3. The opposite follows. Convergence is demonstrated at the scale of tens of nucleotides and is impossible at the scale of a ribosomal RNA. An obelisk is about a thousand nucleotides, which is above the demonstrated range by a factor of thirty, so convergence does not explain its lack of relatives and the standard explanation must still rest on divergence beyond recognition. Line 12 does not weaken clue 3.3; it tells us which explanations are left.

@@ -8,6 +8,7 @@ Version 2.6. Hypothesis paper. Not peer reviewed. Author names and affiliations 
 
 ## Abstract
 
+
 We propose that life is still arising on Earth, and that the reason we see a single tree of life is that only one beginning ever gained the capacity to evolve without limit. In short: life arises often; life able to evolve without limit arose once.
 
 The question is posed as a rate rather than a verdict. Let *r(t)* be the rate at which hereditary systems originate per litre-year of suitable setting. The dispute is usually framed as *once* against *now*, which forces a claim about the present out of evidence about the past; framed as a rate it becomes a question about the upper bound on *r* in each epoch, and it admits the possibility that *r* fell to zero and recovered. No epoch has a bound low enough to exclude origination, and the bound for the present is the weakest of all. That is the paper's claim, and it is weaker than its title.
@@ -30,6 +31,7 @@ Keywords: abiogenesis; recurrent origins; evolvability; limited heredity; error 
 
 ## The case in fourteen lines
 
+
 1. **The raw material forms today.** Amino acids and organic acids are made without life in present-day rock.
 2. **Heredity starts by itself.** Replicating molecules arise from mixtures that contained none.
 3. **Heredity exists on other carriers.** Prions evolve without any nucleic acid.
@@ -46,6 +48,7 @@ Keywords: abiogenesis; recurrent origins; evolvability; limited heredity; error 
 14. **The vocabulary is an instrument too.** The words this subject reasons with were coined between 1864 and 1971 and carry assumptions nobody has revisited: a soup that was dilute, a chemistry that was *pre*-biotic, an ancestor that was *universal*, a world made of RNA.
 
 ## 1. The hypothesis and how to read this case file
+
 
 ### 1.1 The hypothesis in two parts
 
@@ -157,6 +160,7 @@ The first three rows do not add up to the fourth. Each has a standard explanatio
 
 ## 2. The null model
 
+
 A hypothesis paper is worth reading only if its hypothesis could be wrong. This section states the view we are arguing against, as its holders would state it, and then sets the two side by side.
 
 ### 2.1 What the standard view holds
@@ -233,6 +237,7 @@ One line of reasoning bears on that number, and it runs our way. Kipping (2020) 
 We therefore treat "once" and "more than once, early" as equally open, and keep the dispute for the word *now*.
 
 ## 3. The privilege of evolution
+
 
 The objection that simple organisms should have evolved by now assumes that everything alive can evolve without limit. Theory and measurement say otherwise.
 
@@ -321,6 +326,7 @@ Simple hereditary entities need not be young, and they need not be old. They are
 
 ## 4. Measured rates of birth
 
+
 If heredity keeps arising, it arises at some rate. Three rates have been measured. All three are S1: the new system was built from the parts of an existing one.
 
 | System | Measured rate or event | How | Tag | Source |
@@ -403,6 +409,7 @@ One further result belongs here. Fragments of a replicable RNA, themselves unabl
 
 ## 5. Lines 1 and 2: the raw material forms today, and heredity starts by itself
 
+
 ### 5.1 Line 1. The ingredients are being made now
 
 | No. | Clue | Reading under the hypothesis | Standard explanation | Grade | Tag | Source |
@@ -437,6 +444,7 @@ These lines are therefore not arguments for the hypothesis. They are the demonst
 
 ## 6. Line 3: heredity exists on other carriers
 
+
 Hereditary systems other than the genome of a cell exist now. They were found late, by accident, or through the damage they cause. Their rungs are given in Section 3.6.
 
 | No. | Clue | Reading under the hypothesis | Standard explanation | Grade | Tag | Source |
@@ -460,6 +468,7 @@ Protein-based heredity was discovered because it kills sheep, cattle and people.
 Clue 3.3 is one of the nine clues in this paper with discriminating power 2, and the reason is worth stating precisely. The standard view can accommodate obelisks, but only by assuming that their ancestry exists and has been erased by divergence. That assumption is reasonable and is also untested: no obelisk clade has been dated, and no precursor has been sought in the genomes of the bacteria that host them. Until one of those two things is done, the class is equally compatible with both views, and it is the cheapest place to look.
 
 ## 7. Line 4: our drawers strain
+
 
 Classification sorts everything into the tree of cells or into a short list of side categories. Several entities sit badly where we have put them.
 
@@ -487,6 +496,7 @@ Whatever arises without a ribosome of its own is placed, by convention, outside 
 This is not a complaint about words. It is the reason the hypothesis is testable at all: if new beginnings are being made and they land below rung 4, then they are in the catalogues already, under other names, and the question is their ancestry rather than their discovery.
 
 ## 8. Line 5: there is room and time
+
 
 A common reply to the hypothesis is that origin-of-life experiments have never produced life, and that Pasteur settled the matter. Both compare a flask with a planet.
 
@@ -530,6 +540,7 @@ It also costs the hypothesis its most romantic form. A beginning that happens in
 
 ## 9. Line 6: we would not see it
 
+
 That no second form of life has been found is true. How much that weighs depends on what our methods could have found.
 
 &#91;embedded content: detectability matrix · 6 classes of possible life against 8 methods\]
@@ -566,6 +577,7 @@ Put together: the hypothesis predicts new hereditary entities of exactly the siz
 The same coupling cuts the other way, and the paper should say so. If small unplaceable sequences are systematically discarded, they are also systematically unexamined for precursors, so the standard explanation has had no more opportunity to be tested than ours has.
 
 ## 10. Line 7: LUCA was not first, not alone, and perhaps not one
+
 
 The strongest argument against the hypothesis is that every cell descends from one ancestor. This section asks what that ancestor was.
 
@@ -605,6 +617,7 @@ A formal statistical test is sometimes cited as proving universal common ancestr
 
 ## 11. Line 8: life repeats itself
 
+
 If life arises again and again, does it take the same shapes each time? Within known life, repetition is the rule and single events are the exception.
 
 &#91;embedded content: counts drawn from the sources cited in Line 8 · 7 innovations and the single origin of cells\]
@@ -639,6 +652,7 @@ In the sense of separate origins of life producing the same organism, the sequen
 
 ## 12. Line 9: observations without explanation
 
+
 A few records have never been placed in the tree, because nobody has a sequence. They are the only cases in which shared ancestry has not been tested at all.
 
 | No. | Clue | Reading under the hypothesis | Standard explanation | Grade | Tag | Source |
@@ -665,6 +679,7 @@ These cases merit more work than any sequenced organism, for a reason that has n
 That is also the honest limit of this line. It contains one clue with discriminating power 2, and that clue rests on a single specimen from 2012 that nobody has found again.
 
 ## 13. Line 10: age is assumed more often than measured
+
 
 The hypothesis says that life is arising now. The usual reply is that the simple entities we see are ancient. This section asks how that is known.
 
@@ -709,6 +724,7 @@ The lesson of this line is not that things are younger than we think. It is that
 Lamarck read simplicity as youth. The standard view reads it as ancient reduction or ancient stasis. Section 3 gives a third reading: a system may be simple because its rung allows nothing else, and its simplicity then carries no information about its age at all.
 
 ## 14. Line 11: most beginnings cannot evolve without limit
+
 
 Section 3 set out the theory and the measurement. Here the observations are entered in the register.
 
@@ -778,6 +794,7 @@ The cost of the answer is that it makes the hypothesis less exciting. The entiti
 
 ## 15. Line 12: few forms are possible
 
+
 This line asks a question the rest of the paper leaves implicit: if life arises more than once, does it have more than one way to look?
 
 The answer appears to depend entirely on length. At the scale of a functional motif, the same solutions are found again and again, including from random sequence in a test tube. At the scale of a gene, they cannot be.
@@ -818,6 +835,7 @@ That trade is the honest shape of this line, and it is why the programme in Sect
 One consequence runs against the reading a reviewer of this line first proposed. If short motifs are found again easily, it might seem that the absence of relatives for an obelisk means less than we claimed in clue 3.3. The opposite follows. Convergence is demonstrated at the scale of tens of nucleotides and is impossible at the scale of a ribosomal RNA. An obelisk is about a thousand nucleotides, which is above the demonstrated range by a factor of thirty, so convergence does not explain its lack of relatives and the standard explanation must still rest on divergence beyond recognition. Line 12 does not weaken clue 3.3; it tells us which explanations are left.
 
 ## 16. If life keeps arising, why do we see one tree?
+
 
 The hypothesis must answer this question or fail. There are five answers, and they are not exclusive.
 
@@ -873,6 +891,7 @@ Under both, the single tree is evidence of a first mover, not of a single birth.
 
 ## 17. Register of what-ifs
 
+
 Twenty-three conjectures follow from the hypothesis. Each names the clues behind it, a test, and how it stands today. None is asserted. W1 to W15 concern the world; W16 to W23 concern the record, and are collected at the end of the table.
 
 | ID | What if | Clues | Test | Standing today |
@@ -914,6 +933,7 @@ W16 to W23 are of a different kind from the rest. They are not conjectures about
 Section 2.3 gives one falsifier for each claim, each a finite experiment. The compound condition of version 1.5, which required five results at once and was therefore unreachable, has been withdrawn.
 
 ## 18. Where and how to look
+
 
 ### 18.1 The programme
 
@@ -990,6 +1010,7 @@ A state that lasts L, sampled every interval D, is met with probability P = min(
 
 ## 19. Strength of the case, limitations and conclusions
 
+
 ### 19.1 Where the case is strong and where it is thin
 
 ![The register: 81 clues across 14 lines](figures/figure-08-register.svg)
@@ -1054,6 +1075,7 @@ The next step costs little, and version 2.2 changes what it is. The age of the y
 
 ## 20. The decisive experiment
 
+
 Everything above is argument about what has been observed. This section is the one place where the paper says what should be done, and it is specific enough to fail.
 
 The case for S2 does not need another survey of unusual organisms. It needs one measurement that nobody has made, and the components of that measurement all exist in separate literatures that have not been put together.
@@ -1107,6 +1129,7 @@ We list this as an S3 companion to the main experiment. A negative result would 
 
 ## 21. Line 13: the catalogue is an instrument
 
+
 This line is new in version 2.2 and originates as an objection to the paper rather than a clue for it. Earlier versions used taxonomic novelty as a signal: ten viral realms, obelisks with no rank, a genus that proved polyphyletic. Supplement E.6 then established the opposite rule, that a rank records a filing decision and is not evidence about ancestry. Line 13 takes that rule seriously enough to turn it on the whole catalogue, including the parts this paper leans on.
 
 The claim is not that the classification of organisms is wrong. It is that the classification is an instrument with a response function, that nobody has measured the response function, and that this paper's register is a sample drawn through it. Four properties of the instrument matter, and each has a measurement attached.
@@ -1159,6 +1182,7 @@ Three consequences follow for this paper. The ribosome convention of Section 7.1
 The card is not a contribution to taxonomy and makes no claim about relationships. It is a form for recording what has been shown, and its purpose is to stop the absence of data from counting as evidence of independence.
 
 ## 22. Twelve questions, and what has already been asked of them
+
 
 Sections 18 and 20 give the programme and the one designed experiment. This section is different in kind: it lists questions this paper did not think to ask before version 2.2, with the public material that bears on each. Seven of the twelve need no new sample. They are ordered by what they would settle, not by cost.
 
@@ -1227,6 +1251,7 @@ It lowers it in one respect and raises it in another. Lower, because a paper tha
 
 ## 23. The author's own analyses, and what they cost the paper
 
+
 Two analyses of public records were carried out between versions 2.1 and 2.2. Both are reported here in full, including the respect in which each runs against the paper.
 
 **The state of the evidence behind them, stated before the results and not after.** The original analysis packages — code, input files, checksums, alignment coordinates — were lost. One had been shared separately in an earlier iteration, and the dossier reporting its results states that its contents were not reproduced or re-verified at the time of compilation; the other existed only as a link to a conversation library.
@@ -1292,6 +1317,7 @@ Two details test the specification rather than the result, and both behaved. The
 
 ## 24. What would harden this hypothesis
 
+
 The sections above state what the hypothesis claims, what would refute it, and what has been tested. This one asks a different question, and version 2.2 adds it because nothing in the paper had asked it: not *is the hypothesis true* but *what is missing that would make it a stronger hypothesis than it is*. The two are not the same. A claim can be true and badly supported, and most of what follows would improve the support whichever way the answer comes out.
 
 The deficiencies sort into seven kinds. Within each, the questions are ordered so that the first could be begun this week.
@@ -1348,6 +1374,7 @@ Of everything above, two would change the paper's standing more than the rest to
 **The second is a question the paper cannot answer about itself: what would someone who wanted this hypothesis to be false do next?** Version 2.2 has an answer, and it is uncomfortable enough to belong here. They would run Q1, find a rate indistinguishable from zero with a floor stated, and publish the first upper bound on origination in the present. That is the same experiment. A hypothesis whose best friend and worst enemy would run the identical measurement is in the healthiest state this subject allows, and getting there is the only thing the twenty-four sections above have actually achieved.
 
 ## 25. A model of the rate
+
 
 Section 1.1 restates the question as a bound on *r(t)*, and Section 24.4 records that the paper supplies no model of what *r* depends on, so that *r* is a label rather than a quantity and the intermittent reading cannot be tested against any epoch. This section supplies the missing form. It is our own construction from published inputs, it contains no new data, and its purpose is to make the disagreement quantitative rather than to settle it.
 
@@ -1417,6 +1444,7 @@ Not one cell of this table contains a number that constrains the hypothesis. Tha
 
 ## 26. Line 14: the vocabulary is an instrument
 
+
 Line 13 holds that the catalogue of life is an instrument with an unmeasured response function. This line extends the same argument to the words, and it comes from the compiling author's observation that the term *primordial soup* is both archaic and imprecise, and the suspicion that it is not alone.
 
 It is not alone. Most of the vocabulary this subject reasons with was fixed between the 1860s and the 1970s, and several terms encode claims that were live hypotheses then and have not been revisited since. A term of that kind is not a harmless convenience. It supplies the default answer to the question the paper is asking, it determines what a reader counts as the thing to be explained, and it survives because revising a word costs a field more than keeping it.
@@ -1474,6 +1502,7 @@ Two findings in that table matter beyond the verdict. On the meanings of *new*, 
 So Line 14 keeps its narrow form — terms carry unrevised assumptions, and naming them costs nothing — and **loses its explanatory claim.** The forty-year dispute is not a consequence of sloppy vocabulary. Version 2.6 records that as the clearest case in this paper of a prediction tested against the literature and failing.
 
 ## Declarations
+
 
 **Status.** Hypothesis paper. Not peer reviewed. No experiments or fieldwork were performed. Three analyses of existing data were performed: the error-load calculation of Section 3.3, and the two sequence comparisons of Section 23, which were carried out on public records by the compiling author between versions 2.1 and 2.2. Both of the latter weakened cases this paper had relied on.
 

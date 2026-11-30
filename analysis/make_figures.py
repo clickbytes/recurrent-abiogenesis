@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Generate Figures 1 and 8 as SVG, from the manuscript itself.
+"""Generate Figures 1 and 8 as SVG, from the claim atoms.
 
-Figure 8 is computed from the clue tables in `paper.md`, so it cannot
-drift from the text: if a clue is regraded, rerun this and the chart
-follows. Figure 1 is a schematic and carries its own small table of
+Figure 8 is computed from the atoms in `claims/`, so it cannot drift from
+them: if a clue is regraded, rerun this and the chart follows. Figure 1 is a schematic and carries its own small table of
 positions, which is marked as the authors' arrangement in the caption.
 
 Both files are self-contained, use no external fonts, and carry a
@@ -19,7 +18,7 @@ import re
 from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PAPER = os.path.join(HERE, os.pardir, "paper.md")
+CLAIMS = os.path.join(HERE, os.pardir, "claims")
 OUT = os.path.join(HERE, os.pardir, "figures")
 
 # One accent hue, used for magnitude only; text keeps text inks. No
@@ -69,8 +68,23 @@ def svg(width, height, body, title, desc):
 # ---------------------------------------------------------------- Figure 8
 
 def read_clue_matrix():
-    text = io.open(PAPER, encoding="utf-8").read()
-    rows = re.findall(r"^\| (\d+)\.(\d+) \|.*?\| ([ABC])([012]) \|", text, re.M)
+    """Read the grading matrix from the claim atoms.
+
+    Figure 8 is computed from the atoms rather than from the manuscript, so
+    a regrading moves the chart on the next build and cannot leave it
+    behind. The earlier version of this figure read a prose table and
+    carried a discrepancy for four revisions.
+    """
+    rows = []
+    for name in sorted(os.listdir(CLAIMS)):
+        if not name.endswith(".md"):
+            continue
+        text = io.open(os.path.join(CLAIMS, name), encoding="utf-8").read()
+        cid = re.search(r'^id: "(.+?)"', text, re.M).group(1)
+        cert = re.search(r"^certainty: (\w)", text, re.M).group(1)
+        power = re.search(r"^discriminates: (\d)", text, re.M).group(1)
+        line, sub = cid.split(".")
+        rows.append((line, sub, cert, power))
     by_line = defaultdict(Counter)
     certainty = Counter()
     for line, _, cert, power in rows:

@@ -1,0 +1,27 @@
+---
+id: "7.5"
+kind: clue
+thread: T-07
+certainty: A
+discriminates: 1
+strength: S3
+status: recorded
+sources:
+  - "Szollosi et al. 2013"
+---
+
+## What was observed
+
+Gene trees record transfers from lineages that are extinct or unsampled. In one study of 36 cyanobacteria, 28% of transfers carried that signature.
+
+## How it reads under the hypothesis
+
+Genomes hold genes from vanished lineages, some of which could be LUCA's neighbours.
+
+## The standard explanation
+
+The vanished donors were ordinary relatives within the same tree.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

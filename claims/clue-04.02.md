@@ -1,0 +1,27 @@
+---
+id: "4.2"
+kind: clue
+thread: T-04
+certainty: A
+discriminates: 1
+strength: S2
+status: recorded
+sources:
+  - "Krupovic, Dolja and Koonin 2019"
+---
+
+## What was observed
+
+The replication genes that define viral realms have no counterparts in cells.
+
+## How it reads under the hypothesis
+
+Viruses are the visible second genealogies: independent in their core, dependent only for translation.
+
+## The standard explanation
+
+The genes descend from replicators older than LUCA, not from recent origins.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

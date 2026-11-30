@@ -1,0 +1,27 @@
+---
+id: "9.1"
+kind: clue
+thread: T-09
+certainty: C
+discriminates: 2
+strength: S3
+status: recorded
+sources:
+  - "Yamaguchi et al. 2012"
+---
+
+## What was observed
+
+Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy. Its nucleoid is enclosed by a single membrane, and it contains what look like symbionts. It fits neither the prokaryotic nor the eukaryotic plan.
+
+## How it reads under the hypothesis
+
+A cell built on a third plan.
+
+## The standard explanation
+
+An unusual prokaryote or a degenerate eukaryote. One specimen, no sequence, no replication of the observation.
+
+## Grade
+
+Certainty **C**: disputed, or an inference of ours. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

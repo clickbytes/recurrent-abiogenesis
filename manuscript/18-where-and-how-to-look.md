@@ -1,0 +1,75 @@
+## 18. Where and how to look
+
+
+### 18.1 The programme
+
+The steps are ordered by cost. The first seven use data that already exist.
+
+&#91;embedded content, to be redrawn: the search programme · 16 steps in two bands\]
+
+**Figure 7.** The search programme. Sixteen steps. Those needing only public data are steps 1 to 7, 11, 12, 13 and 16; the rest need a laboratory or field access. Step 11 is the one to mark, not step 1: dating a clade no longer decides how the others are weighted, because the horizon calculated in Section 14.1 means a young clade is produced by one old origin as readily as by a recent one. What a measured appearance rate decides, nothing else in the programme does.
+
+| Step | What to do | A hit would be | Serves |
+| --- | --- | --- | --- |
+| 1 | Date the clades of obelisks, viroid-like RNAs and mycoviroids from time-stamped samples and host distribution. | Any clade younger than 100,000 years. | W3, W6 |
+| 2 | For each such replicon, search host genomes and transcriptomes for a precursor, and record separately whether any precursor found was itself a replicator, which is the distinction the rule of Section 4.3 turns on. Begin with the one case whose sequence is already public: compare GenBank DQ975201 with every known satellite of cucumber mosaic virus, with the helper virus and with the tobacco genome, at thresholds fixed beforehand. | A replicon with no precursor that replicated, where the method would have found one. Section 23 reports the DQ975201 comparison, which came out the other way. | W3 |
+| 3 | For each class of replicator, set genome length against the inverse of its error rate; measure the rate where it is unknown, beginning with obelisks. | A class far below its ceiling, or an obelisk rate near one error per 1,000 nucleotides as predicted. | W1 |
+| 4 | Compile all lineages with both an assumed and a measured age, and record which calibration each assumed age rests on. | A systematic excess of assumed over measured age, or a calibration chain with no independent anchor. | W6 |
+| 5 | Map departures from the standard code against how isolated each genome is; chart the size distribution of all known replicators against whether each proofreads or borrows a ribosome. | Departures confined to isolated genomes; no replicator at cell scale with neither mechanism. | W2 |
+| 6 | Census of core cellular systems that exist in two unrelated versions; search near the root for genes entering from outside the tree. | More doubled systems than replication alone. | W8, W9 |
+| 7 | Screen public metagenomes for coherent sequence with no ribosomal, universal or viral hallmark genes and no structural relatives. | Abundant unplaceable genomes, surviving a structure-aware search. | W11 |
+| 8 | Calibrate the blind spot: spike-in controls with defined artificial entities; re-analyse existing activity-labelling and sorting data for labelled particles yielding no assignable reads; screens for self-propagating protein states. | Active particles that yield no reads. | W5, W13 |
+| 9 | Measure the convergence threshold: independent in vitro selections from separate random pools, recording the longest structure recovered more than once. | A threshold length, and where 399 nucleotides falls relative to it. | W7, W15 |
+| 10 | Watch it happen: closed microcosms of lysate and biofilm; mineral chambers behind 0.02 micrometre filters left at vents and springs for years. | A replicator or organised chemistry absent from controls. | W3, W12 |
+| 11 | Fit appearance and loss rates for replicon lineages across a published longitudinal series, by visit and by subject. | Any non-zero appearance rate, which would be the first such rate measured in nature. | W16, W20 |
+| 12 | Count the named taxa with no sequence in the public archives, and the placements reopened per year. | A large unsequenced fraction concentrated where an unplaced lineage could still sit. | W17 |
+| 13 | Cluster the public fold archives at structure level and report clusters with no sequence-detectable relative. | A measured orphan fraction, which Supplement E.2 requires and nobody has supplied. | W18, W13 |
+| 14 | Run amyloid-seeding assays on environmental samples, with serial transfer. | Propagating protein states outside any host, which would be a second carrier in the wild. | W19, W5 |
+| 15 | Search a graded series of settings, from sterile brine to biofilm, with one detector, and trace the result against biological density. | A curve. Monotonic decline favours the standard view, a peak at intermediate density favours this paper, flat refutes both. | W22, W3 |
+| 16 | Audit the primary de novo literature for the three distinctions of Q12. | Most papers stating none of the three, which would explain an unresolved forty-year dispute. | W23 |
+
+Steps 1, 2 and 3 are the ones we would run first. All three can be done with public sequence data and a modest laboratory, and between them they settle whether the entities the hypothesis points to are young, unparented and ceiling-bound, or none of those things. One comparison inside step 2 needs no laboratory and has not been run for this paper. The satellite that appeared in 2009 is deposited as DQ975201, and its distance from each known satellite, from the helper virus and from the host genome can be computed in an afternoon. A close match to an existing satellite along its whole length would close the case as descent. A mosaic of host segments would make it the first natural candidate for the rule of Section 4.3.
+
+### 18.2 Where
+
+| Setting | Why | Main confounder |
+| --- | --- | --- |
+| Microbiomes, biofilms, lysates | Densest supply of nucleotides, polymerases and vesicles; where obelisks live | Contamination; undetected precursors |
+| Hot springs and their dsRNA fraction | Obelisk-like replicons were found there in 2026, far from any human microbiome | Thermophile biology is poorly catalogued |
+| Hot sediment and crust, 80 to 120 degrees C | Organic matter and water without detectable cells | Drilling contamination |
+| Serpentinite pore space | Demonstrated abiotic amino acid synthesis | Seawater overprint |
+| Deep fracture water | Abiotic organic acids; long isolation | Biomass near detection limits |
+| Sterile brines | Water without detectable life | Mineral shapes that imitate cells |
+| The original site of Parakaryon | The only cell of unknown plan ever recorded | One specimen; relocation may fail |
+| Problematic fossils and shape-matched microfossils | The untested majority of life's history | Preservation |
+
+### 18.3 Recognising a hit
+
+A candidate must pass five questions in order.
+
+1. Is the signal reproducible?
+2. Is variation inherited when it propagates?
+3. Is homology to known life absent, by sequence and by structure?
+4. Are fast evolution, new genes born from non-coding host DNA, and artefact excluded?
+5. Is there positive evidence of independence, such as a different chemistry or a coherent unrelated system?
+
+Failure to classify something is not a hit. Two celebrated anomalies were settled by new data: the bacterium said to use arsenic in its DNA does not (Reaves et al., 2012), and the animal proposed as a new phylum was part of a siphonophore (O'Hara et al., 2016). A third has been settled against this paper's own expectation, and Section 19.2 records it.
+
+### 18.4 One test specified down to the dataset
+
+Step 2 is the cheapest step in the programme and it has stood undone for three passes, which is what Section 23.3 is about. It has a second instance that is specified to the same level and has not been run either, and naming it here is the only way it stops being a direction and becomes a task.
+
+The question is whether the small RNAs of a host plant that resemble a satellite RNA point to a genomic locus that gave rise to it. The public material is a series of two libraries, one control and one infected, deposited as GSE63586, with samples GSM1553177 and GSM1553178 and the corresponding runs SRX767062 and SRX767063.
+
+Four things must be settled before the data are interpreted, and the first is a defect in the record rather than in the analysis.
+
+1. **The metadata disagree with themselves.** The series title describes the infecting virus as a 2b-deletion mutant, while the detailed description says the virus carried no satellite RNA. These are different experiments and only one of them is the control the question needs. This must be resolved with the depositors, not guessed.
+2. **Two libraries are not replicates.** One control and one infected sample support no general statement about the effect of infection. What they can support is a search for sequence, which is what is wanted here.
+3. **A matched background is required.** With very many short RNAs, the question is not whether matches exist but whether they exceed what sequences of the same length and nucleotide composition produce by chance. The background has to be built from length-matched and composition-matched controls before a hit means anything.
+4. **Clustering, not scatter.** Short similar fragments spread across a genome do not assemble into one molecule. The test is whether hits concentrate in one coherent region, and then whether that locus carries variants that reappear in the later RNA line.
+
+Even a complete answer leaves the ordering of events open, and the direction of transfer has a demonstrated counter-example in this same virus (Section 4.1). So this test can identify a locus worth examining and cannot by itself establish an origin. It is listed because it is specified, public, and undone.
+
+### 18.5 Sampling in time
+
+A state that lasts L, sampled every interval D, is met with probability P = min(1, L/D). Annual sampling has about a 0.3% chance of meeting a state that lasts a day. Short-lived beginnings require continuous observation, which is the reason for step 10.

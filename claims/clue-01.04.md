@@ -1,0 +1,27 @@
+---
+id: "1.4"
+kind: clue
+thread: T-01
+certainty: B
+discriminates: 0
+strength: S3
+status: recorded
+sources:
+  - "Meng et al. 2025"
+---
+
+## What was observed
+
+Discharges between sprayed water droplets form carbon-nitrogen compounds, uracil among them.
+
+## How it reads under the hypothesis
+
+Every waterfall and breaking wave is a small reactor.
+
+## The standard explanation
+
+Shown for an early-atmosphere gas mixture.
+
+## Grade
+
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.

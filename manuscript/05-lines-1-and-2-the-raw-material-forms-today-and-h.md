@@ -1,0 +1,20 @@
+## 5. Lines 1 and 2: the raw material forms today, and heredity starts by itself
+
+
+### 5.1 Line 1. The ingredients are being made now
+
+<!-- claims: thread=T-01 -->
+
+**Upgrade test.** Show in sterile incubations of the same rocks and fluids that these products are selective, chiral or self-amplifying beyond what minerals alone explain. That is the falsifier for S3 in Section 2.3, run in the other direction.
+
+### 5.2 Line 2. Heredity starts by itself
+
+<!-- claims: thread=T-02 -->
+
+**Upgrade test.** Observe a replicator appear without a replicating precursor in a closed natural sample, such as filtered lysate or pore water, and persist through serial transfer. This is the S2 falsifier of Section 2.3 and step 10 of the programme.
+
+### 5.3 What the two lines establish, and what they do not
+
+Every clue in these two lines has discriminating power 0. The standard view predicts all of them, because none of them concerns ancestry. The chain from simple molecules to copying has been observed link by link, part in the field and part in the laboratory, and the complete chain has never been seen running unaided in nature.
+
+These lines are therefore not arguments for the hypothesis. They are the demonstration that it is chemically unexceptional: nothing in it requires a step that has not been done. The arguments begin at Line 3, where ancestry comes into question.

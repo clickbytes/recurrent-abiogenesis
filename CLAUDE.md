@@ -43,6 +43,23 @@ So, in order:
 - **My part**: analysis, verification, drafting, and keeping the record consistent.
 - Where a question needs the author rather than more work, it is marked `[decide]` in `TODO.md` and is not quietly resolved by guessing.
 
+## Where things live now
+
+The repository was restructured in `v3.0` into a research compendium. The split is by **durability**, which is the distinction the paper violated for three revisions.
+
+- A source, once recorded, is not rewritten: `evidence/`, `references.bib`.
+- A claim changes status and grade, not statement: `claims/`, one file per clue.
+- A reformulation of the hypothesis, a criterion or a falsifier is a **decision**: `decisions/`, dated, numbered, never deleted, superseding by reference.
+- A line of argument is a **thread**: `threads/`, with its own status, able to die without taking the hypothesis with it.
+- A fork in the thinking is a **question**: `questions/`, with `blocks` and `blocked_by`; `OPEN_QUESTIONS.md` is generated and must not be hand-edited.
+- The narrative is `manuscript/`, one file per section, assembled in the order given by `ORDER.txt`. **Clue tables are markers**, rendered from `claims/` at build time, so a regrading changes the manuscript and the figures together.
+
+`python build.py` validates and then builds. Validate before building: a build from invalid sources produces a document that looks finished and is not.
+
+**Never hand-edit a generated file.** `OPEN_QUESTIONS.md`, `build/`, `figures/*.svg` and `build/references.md` are output. Editing them is work that the next build discards.
+
+**Never add a claim to the manuscript prose.** Add the atom; the table follows. The prose check exists because a count was changed in a table once without the sentence that quoted it.
+
 ## Practical
 
 - The paper is written in **English**; working conversation is in **Polish**. Commit messages in English.

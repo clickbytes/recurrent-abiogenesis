@@ -1,0 +1,28 @@
+---
+id: "11.1"
+kind: clue
+thread: T-11
+certainty: A
+discriminates: 1
+strength: S1
+status: recorded
+sources:
+  - "Szathmary 2006"
+  - "Szathmary and Maynard Smith 1997"
+---
+
+## What was observed
+
+Replicators are formally divided into those with a closed set of heritable states and those with an open one. Prions are named among the first, and mammalian prions in cell culture mutate and are selected all the same (Li et al. 2010).
+
+## How it reads under the hypothesis
+
+Hereditary systems that evolve only within a bounded set of states, and so do not become complex, are a recognised category, with living members.
+
+## The standard explanation
+
+The category describes components and parasites of cells, not separate origins.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

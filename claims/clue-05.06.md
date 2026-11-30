@@ -1,0 +1,28 @@
+---
+id: "5.6"
+kind: clue
+thread: T-05
+certainty: C
+discriminates: 0
+strength: S3
+status: recorded
+sources:
+  - "Vaitilingom et al. 2012"
+  - "this paper"
+---
+
+## What was observed
+
+Cloud water holds so few cells that, by our estimate, at most about one droplet in 20,000 contains one.
+
+## How it reads under the hypothesis
+
+Countless cell-free reactors cycle through wetting, drying and light.
+
+## The standard explanation
+
+Droplets are short-lived.
+
+## Grade
+
+Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.

@@ -1,0 +1,28 @@
+---
+id: "12.5"
+kind: clue
+thread: T-12
+certainty: C
+discriminates: 1
+strength: S3
+status: recorded
+sources:
+  - "Yarus et al. 2009"
+  - "Koonin and Novozhilov 2009"
+---
+
+## What was observed
+
+Some amino acids bind RNA sequences enriched in their own codons.
+
+## How it reads under the hypothesis
+
+Part of the genetic code may be dictated by chemistry, and would be found again by any origin.
+
+## The standard explanation
+
+The evidence is judged inconclusive by others.
+
+## Grade
+
+Certainty **C**: disputed, or an inference of ours. Discriminating power **1**: both views predict it but predict different further consequences.

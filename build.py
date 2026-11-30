@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""One entry point for the whole repository. There is no make on this machine.
+
+    python build.py            check, then build everything
+    python build.py --check    validate only
+    python build.py --quick    build without the HTML page
+
+Order matters: validate before building, because a build from invalid
+sources produces a document that looks finished and is not.
+"""
+import os
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+PY = [sys.executable, "-I"]
+
+STEPS = [
+    ("validate",         ["tools/check.py"]),
+    ("open questions",   ["tools/questions.py"]),
+    ("bibliography",     ["tools/refs.py", "--render"]),
+    ("figures",          ["analysis/make_figures.py"]),
+    ("manuscript",       ["tools/assemble.py"]),
+]
+
+
+def run(label, args):
+    print("\n=== %s ===" % label)
+    r = subprocess.run(PY + [os.path.join(ROOT, args[0])] + args[1:], cwd=ROOT)
+    return r.returncode
+
+
+def main():
+    only_check = "--check" in sys.argv
+    steps = STEPS[:1] if only_check else STEPS
+    if "--quick" in sys.argv:
+        steps = [(l, a + ["--no-html"] if a[0].endswith("assemble.py") else a)
+                 for l, a in steps]
+    failed = []
+    for label, args in steps:
+        if run(label, args) != 0:
+            failed.append(label)
+            if label == "validate":
+                print("\nValidation failed; not building. Fix the sources first.")
+                return 1
+    print()
+    if failed:
+        print("Failed: %s" % ", ".join(failed))
+        return 1
+    print("Done." if only_check else "Done. Output in build/.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,192 @@
+# References
+
+**Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
+
+Reading level is recorded for every entry: how far this work read the source, not a property of the publication.
+
+| Reading level | Entries |
+| --- | --- |
+| `full-text` | 8 |
+| `abstract` | 30 |
+| `secondary` | 2 |
+| `unstated` | 137 |
+
+## Entries
+
+- **`abrahao2018`** — Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere
+- **`abreu2007`** — Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment `[abstract]`
+- **`aguerayarcas2024`** — Computational life: how well-formed, self-replicating programs emerge from simple interaction
+- **`aiewsakun2016`** — Time-dependent rate phenomenon in viruses
+- **`alshayebetal2022nd`** — 
+- **`alshayeb2022`** — Borgs are giant genetic elements with potential to expand metabolic capacity
+- **`baezortega2019`** — Somatic evolution and global expansion of an ancient transmissible cancer lineage
+- **`barrick2023`** — Fitness in the long-term evolution experiment with Escherichia coli
+- **`becraft2021`** — Evolutionary stasis of a deep subsurface microbial lineage
+- **`belilla2019`** — Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area
+- **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase
+- **`biebricher1986`** — Template-free RNA synthesis by Q-beta replicase
+- **`biebricher1986a`** — Template-free RNA synthesis by Qbeta replicase `[abstract]`
+- **`biebricher1993`** — Template-directed and template-free RNA synthesis by Qbeta replicase `[abstract]`
+- **`biller2014`** — Bacterial vesicles in marine ecosystems
+- **`bivalvetransmissibleneoplasind`** — 
+- **`blattner1997`** — The complete genome sequence of Escherichia coli K-12 `[abstract]`
+- **`blount2018`** — Contingency and determinism in evolution: replaying life's tape
+- **`borges2022`** — Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes
+- **`bos2014`** — Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis
+- **`caetanoanolles2023`** — A critical analysis of the current state of virus taxonomy `[abstract]`
+- **`catalan2019`** — Parsimonious scenario for the emergence of viroid-like replicons de novo
+- **`cervera2016`** — Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs `[abstract]`
+- **`chetverin1991`** — On the nature of spontaneous RNA synthesis by Qbeta replicase `[abstract]`
+- **`chetverin1997`** — Nonhomologous RNA recombination in a cell-free system: evidence for a transesterification mechanism guided by secondary structure `[secondary]`
+- **`cleland2007`** — Epistemological issues in the study of microbial life: alternative terran biospheres? Stud
+- **`coale2024`** — Nitrogen-fixing organelle in a marine alga
+- **`completegenomeassemblyofnico2024`** — , 1928-1943
+- **`completegenomeofnicotianabennd`** — 
+- **`darwin1871`** — Letter to J
+- **`davies2005`** — Finding a second sample of life on Earth
+- **`davies2009`** — Signatures of a shadow biosphere
+- **`dellanno2004`** — DOI 10
+- **`digiulio2009`** — Formal proof that the split genes of tRNAs of Nanoarchaeum equitans are an ancestral character
+- **`diener2016`** — Viroids: "living fossils" of primordial RNAs? Biol
+- **`drake1991`** — A constant rate of spontaneous mutation in DNA-based microbes
+- **`duchene2016`** — Genome-scale rates of evolutionary change in bacteria
+- **`duchene2016a`** — Genome-scale rates of evolutionary change in bacteria `[abstract]`
+- **`dvorak2014`** — Synechococcus: 3 billion years of global dominance
+- **`eigen1971`** — Selforganization of matter and the evolution of biological macromolecules
+- **`endo2025`** — Cell-free RNA in seawater `[full-text]`
+- **`fontana1998`** — Continuity in evolution: on the nature of transitions
+- **`forgia2023`** — Hybrids of RNA viruses and viroid-like elements replicate in fungi
+- **`gago2009`** — Extremely high mutation rate of a hammerhead viroid
+- **`genbanknd`** — 
+- **`ghafari2021`** — A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses
+- **`gianni2026`** — A self-replicating ribozyme of 45 nucleotides
+- **`giovannoni2005`** — Genome streamlining in a cosmopolitan oceanic bacterium
+- **`glavin2025`** — Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu
+- **`grote2012`** — Streamlining and core genome conservation among highly divergent members of the SAR11 clade
+- **`grudziska2003`** — Spread of hop latent viroid in the same hop plants over three seasons, IHGC proceedings `[full-text]`
+- **`gutekunst2018`** — Clonal genome evolution and rapid invasive spread of the marbled crayfish
+- **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake
+- **`haba2025`** — The genomic origin of the London Underground mosquito
+- **`hajimoradetal2009nd`** — 
+- **`hajimorad2009`** — De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts
+- **`halfmann2012`** — Prions are a common mechanism for phenotypic inheritance in wild yeasts
+- **`halfmann2012a`** — Prions are a common mechanism for phenotypic inheritance in wild yeasts `[full-text]`
+- **`harada2026`** — Sukunaarchaeum mirabile and the limit of genome reduction
+- **`herron2019`** — De novo origins of multicellularity in response to predation
+- **`hess2021`** — Lightning strikes as a major facilitator of prebiotic phosphorus reduction on early Earth
+- **`heuer2020`** — Temperature limits to deep subseafloor life in the Nankai Trough subduction zone
+- **`hill1983`** — Does Qbeta replicase synthesize RNA in the absence of template? Nature 301, 350-352 `[abstract]`
+- **`ho2011`** — Time-dependent rates of molecular evolution
+- **`hopstuntviroidfifteenyearsernd`** —  `[full-text]`
+- **`hou2024`** — Artificial intelligence redefines RNA virus discovery
+- **`hume2019`** — Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll
+- **`ictv2026`** — Master Species List and ratified taxonomy proposals
+- **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons
+- **`jenkins2000`** — , PMID 10654264, and Elena, S `[abstract]`
+- **`jerome2022`** — Catalytic synthesis of polyribonucleic acid on prebiotic rock glasses
+- **`johnson2003`** — Fluxes of fluid and heat from the oceanic crustal reservoir
+- **`kachale2023`** — Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment
+- **`katla2025`** — Self-reproducing polymer vesicles with heritable variation
+- **`kawakubo2025`** — Bayesian phylogenetic analysis suggests that cucumber mosaic virus and its satellite RNA did not coevolve `[abstract]`
+- **`kelly2013`** — Saccharomyces cerevisiae: a sexy yeast with a prion problem
+- **`kiguchi2025`** — Long-read metagenomics reveals Inocles, large extrachromosomal elements in the human oral microbiome
+- **`kipping2020`** — An objective Bayesian analysis of life's early start and our late arrival `[abstract]`
+- **`kipping2025`** — Strong evidence that abiogenesis is a rapid process on Earth analogs `[abstract]`
+- **`koonin2005`** — On the origin of genomes and cells within inorganic compartments
+- **`koonin2009`** — Origin and evolution of the genetic code: the universal enigma
+- **`koonin2010`** — The common ancestry of life
+- **`kretsch2025`** — Naturally ocurring large RNA nanostructures
+- **`krupovic2017`** — Multiple origins of viral capsid proteins from cellular ancestors
+- **`krupovic2019`** — Origin of viruses: primordial replicators recruiting capsids from hosts
+- **`kuo2009`** — Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria
+- **`kvist2013`** — Barcoding in the dark? Mol `[abstract]`
+- **`lamarck1809`** — Philosophie zoologique
+- **`lamichhaney2018`** — Rapid hybrid speciation in Darwin's finches
+- **`lancaster2010`** — The spontaneous appearance rate of the yeast prion \[PSI+\] and its implications for the evolution of the evolvability properties of the \[PSI+\] system
+- **`lauber2013`** — The footprint of genome architecture in the largest genome expansion in RNA viruses
+- **`lee2022`** — Viroids and viroid-like circular RNAs: do they descend from primordial replicators? Life 12, 103
+- **`lee2023`** — Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs
+- **`legendre2018`** — Pandoravirus celtis illustrates the microevolution processes at work in the giant Pandoraviridae genomes
+- **`leipe1999`** — Did DNA replication evolve twice independently? Nucleic Acids Res
+- **`lenski2023`** — Revisiting the design of the long-term evolution experiment with Escherichia coli
+- **`lezzhov2022`** — In-plant persistence and systemic transport of Nicotiana benthamiana retrozyme RNA `[abstract]`
+- **`lezzhov2025`** — Expression of the Nicotiana benthamiana retrozyme 1 (NbRZ1) genomic locus `[abstract]`
+- **`lietal2010nd`** — 
+- **`li2010`** — Darwinian evolution of prions in cell culture
+- **`lin2011`** — Inter-allelic prion propagation reveals conformational relationships among a multitude of [PSI] strains `[full-text]`
+- **`ling2025`** — Large self-assembling RNA cages of bacteria and phages
+- **`liu2020`** — Spontaneous emergence of self-replicating molecules containing nucleobases and amino acids
+- **`lukasik2018`** — Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas
+- **`mackenzie2003`** — Estimating site occupancy, colonization and local extinction `[abstract]`
+- **`mackenzie2026`** — Circularly polarized luminescence as a contingency assay for 'mirror life' bio-hazards `[abstract]`
+- **`martel2008`** — Purported nanobacteria in human blood as calcium carbonate nanoparticles
+- **`menez2018`** — Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere
+- **`meng2025`** — Prebiotic synthesis of organic molecules by microlightning in water microdroplets
+- **`mercier2013`** — Excess membrane synthesis drives a primitive mode of cell proliferation
+- **`metzger2016`** — Widespread transmission of independent cancer lineages within multiple bivalve species
+- **`millar2008`** — Mutation and evolutionary rates in Adelie penguins from the Antarctic
+- **`millar2008a`** — , already listed
+- **`mizuuchi2022`** — Evolutionary transition from a single RNA replicator to a multiple replicator network
+- **`moody2024`** — The nature of the last universal common ancestor and its impact on the early Earth system
+- **`moody1994`** — Evolution of host-cell RNA into efficient template RNA by Qbeta replicase: the origin of RNA in untemplated reactions `[abstract]`
+- **`moors2023`** — Survey of ten water bodies of the Dallol complex `[abstract]`
+- **`morris2012`** — The Black Queen Hypothesis: evolution of dependencies through adaptive gene loss
+- **`munishkin1991`** — Efficient templates for Qbeta replicase are formed by recombination from heterologous sequences `[abstract]`
+- **`ncbigeoseriesgse63586nd`** — 
+- **`naturecommunications2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily
+- **`neuman2025`** — Giant RNA genomes: roles of host, translation elongation, genome architecture, and proteome in nidoviruses
+- **`nowack2008`** — Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes
+- **`nyerges2023`** — A swapped genetic code prevents viral infections and gene transfer
+- **`ohara2016`** — Dendrogramma is a siphonophore
+- **`ochman1999`** — Calibrating bacterial evolution
+- **`perezalvarez2003`** — A new satellite RNA variant in cucumber mosaic virus isolate P1 `[abstract]`
+- **`pinheiro2012`** — Synthetic genetic polymers capable of heredity and evolution `[abstract]`
+- **`randau2005`** — Nanoarchaeum equitans creates functional tRNAs from separate genes for their 5'- and 3'-halves
+- **`raoult2008`** — Nanobacteria are mineralo fetuin complexes
+- **`ratcliff2012`** — Experimental evolution of multicellularity
+- **`raup1983`** — Multiple origins of life
+- **`reaves2012`** — Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells
+- **`sabin2020`** — A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex
+- **`sadiq2022`** — Resolving deep evolutionary relationships within the RNA virus phylum Lenarviricota `[full-text]`
+- **`sage2011`** — The C4 plant lineages of planet Earth
+- **`salehiashtiani2001`** — In vitro evolution suggests multiple origins for the hammerhead ribozyme
+- **`sanjuan2010`** — Viral mutation rates
+- **`schaeffer2022`** — Reactive multi-component replicators
+- **`schaible2024`** — Multicellular magnetotactic bacteria are genetically heterogeneous consortia with metabolically differentiated cells `[abstract]`
+- **`scharf2016`** — Quantifying the origins of life on a planetary scale `[full-text]`
+- **`schoelmerich2024`** — Borg extrachromosomal elements of methane-oxidizing archaea have conserved and expressed genetic repertoires `[abstract]`
+- **`schopf1994`** — Disparate rates, differing fates: tempo and mode of evolution changed from the Precambrian to the Phanerozoic
+- **`schopf2015`** — Sulfur-cycling fossil bacteria from the 1
+- **`schulz2017`** — Giant viruses with an expanded complement of translation system components
+- **`schuster1994`** — From sequences to shapes and back: a case study in RNA secondary structures `[secondary]`
+- **`sherwoodlollar2021`** — A window into the abiotic carbon cycle
+- **`shulgina2021`** — A computational screen for alternative genetic codes in over 250,000 genomes
+- **`sober2002`** — Testing the hypothesis of common ancestry `[abstract]`
+- **`starnawski2017`** — Microbial community assembly and evolution in subseafloor sediment
+- **`sumper1975`** — Evidence for de novo production of self-replicating and environmentally adapted RNA structures by bacteriophage Qbeta replicase `[abstract]`
+- **`szathmary2000`** — The evolution of replicators
+- **`szathmary2006`** — The origin of replicators and reproducers
+- **`szathmary1997`** — From replicators to reproducers: the first major transitions leading to life
+- **`szollosi2013`** — Lateral gene transfer from the dead
+- **`theanalysispackageforthesatend`** — 
+- **`thehotspringobelisksurveycitnd`** —  `[abstract]`
+- **`theoceanobelisksurveycitedin2025`** — , wraf033 `[abstract]`
+- **`theobald2010`** — A formal test of the theory of universal common ancestry
+- **`vaitilingom2012`** — Long-term features of cloud microbiology at the Puy de Dome
+- **`vallejomarin2015`** — The recent origin of an allopolyploid plant
+- **`vasas2015`** — Evolution before genes
+- **`vasas2010`** — Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life
+- **`vetsigian2006`** — Collective evolution and the genetic code
+- **`villanueva2021`** — Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids
+- **`weisman2020`** — Many, but not all, lineage-specific genes can be explained by homology detection failure
+- **`woese2002`** — On the evolution of cells
+- **`yamaguchi2012`** — Prokaryote or eukaryote? A unique microorganism from the deep sea
+- **`yarus2009`** — RNA-amino acid binding: a stereochemical era for the genetic code
+- **`yonezawa2010`** — Was the universal common ancestry proved? Nature 468, E9
+- **`yonezawa2012`** — Some problems in proving the existence of the universal common ancestor of life on Earth
+- **`yuan2017`** — A bacterial global regulator forms a prion
+- **`zahid2015`** — Nicotiana small RNA sequences support a host genome origin of cucumber mosaic virus satellite RNA
+- **`zheludev2024`** — Viroid-like colonists of human microbiomes
+- **`dafonseca2016`** — Unusual RNA plant virus integration in the soybean genome leads to the production of small RNAs `[abstract]`
+- **`deoliveiramartins2014`** — Testing for universal common ancestry
+- **`deoliveiramartins2016`** — Infinite-branch limits and permutation-based tests of common ancestry `[full-text]`

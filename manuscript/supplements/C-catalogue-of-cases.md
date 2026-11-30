@@ -1,0 +1,4 @@
+## Supplement C. Catalogue of cases
+
+
+Not in this file. The catalogue of 71 cases — 9 bacteria, 9 archaea, 10 protists and algae, 9 fungi and related lineages, 9 plants, 10 animals, 4 unresolved or fossil cases and 11 cell-free systems — is held in the compiling author's working dossier, which is not part of this document set. It is kept beside this document set as `sources/study_1.txt`, with its original per-case notes and verification marks. Those marks predate the two grading axes of version 1.7 and the rule of Section 4.3, so they are not a current ranking and carry no weight as evidence. Supplement A.1 states why the sequenced organisms in that catalogue are controls rather than clues. The pointer is recorded here so that the gap between Supplements B and D is a known absence and not an oversight.

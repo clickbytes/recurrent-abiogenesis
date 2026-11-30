@@ -1,0 +1,77 @@
+## Supplement G. The search pass of version 2.3
+
+
+Version 2.2 claimed that twelve questions had never been put and that six bodies of data had never been searched for them. This supplement is the record of testing that claim. It is placed in the supplements rather than the main text because its subject is the paper's own standing and not the world.
+
+**What this pass was and was not.** Twelve literature searches were run, one per question, in November 2026. Results were read as titles, abstracts and search extracts. **No primary paper was read in full in this pass**, several figures below are quoted from secondary sources that say so, and two searches did not complete. Every verdict here is therefore provisional in the direction of being too generous to the paper: a fuller reading is more likely to find further precedent than less. Where a verdict says a question is answered, the citation needs checking against the primary text before any later version relies on it.
+
+### G.1 The verdicts
+
+| Question | Verdict | What it does to the paper |
+| --- | --- | --- |
+| Q1 Appearance and loss rates of replicon lineages | Narrowed, and strengthened | The design is standard and the adjacent rates are published for viromes. Persistence of obelisk subspecies in donors over about a year is reported; acquisition is not. The sharpest form of the question survives intact and now has a template |
+| Q2 Unsequenced fraction of the catalogue | Not new | A subfield exists. Cite it; the residual task is narrow |
+| Q3 Structure-level orphans | Substantially answered | Withdrawn as a proposal. The published figures become a control, and their shape favours divergence over separate genealogy |
+| Q4 Protein-state heredity outside cells | Narrowed, with a quantified obstacle | Environmental application established for one known agent; matrix inhibition means a floor must be set per matrix |
+| Q5 Active particles against reads | Method exists; the paper's complaint was wrong | Step 8's "no method" is withdrawn. One unreported quantity survives, obtainable by re-analysis |
+| Q6 Detectability of the other handedness | Duplicates a published proposal | Cite and drop the implication of novelty. Still untested |
+| Q7 Unknown features in untargeted archives | Answered, and a warning | The unassigned fraction is a reservoir of artefacts first. Recorded against the paper |
+| Q8 Has the rate been zero | Live debate elsewhere for the deep past | The intermittent reading is borrowed, not new. The present-day form is untouched |
+| Q9 Does the biosphere raise or lower the rate | Open | One adjacent frame exists, running in the opposite time direction |
+| Q10 Precursor and product in one series | Open; identical to Q1 in practice | Unchanged |
+| Q11 Is the number of origins recoverable from sequence | **Not checked** | Two attempts did not complete. Recorded as unchecked, not as open |
+| Q12 Precision of the primary literature | Open | No meta-research review was found, and the structure of the dispute in Section 4.4 supports the diagnosis |
+
+Four claims of novelty failed, one duplicated a published proposal, one was borrowed from another field, four were narrowed, two stand, and one was not checked. **The score on the paper's own claim is three of twelve.**
+
+### G.2 What was found, question by question
+
+**Q1.** A 2.5-year series from one adult reports that about 80 percent of viral forms persisted and that loss and acquisition were uncommon, and separately that one phage family showed substitution rates high enough for the authors to extrapolate that new viral species could arise within a person's lifetime — which is this paper's own argument arriving from an unrelated direction. A 12-month series in ten adults reports a persistent personal virome with slow drift. A large early-life cohort reports higher turnover in the virome than in the bacteriome. The obelisk survey's own cohort was chosen for being longitudinal, about a hundred donors over roughly a year, and the authors report persistence of subspecies within donors. None of these fits appearance and loss rates for viroid-like or circular elements against a stated floor. The question therefore survives in the form given in Section 22.3, and the virome studies supply the method.
+
+**Q2.** The dark-taxa literature. A frequently quoted estimate holds that about 15 percent of described animal species are represented in public databases, quoted in the source consulted from a secondary reference whose origin was not identified; a 2015 analysis reports that fewer than half of newly sequenced invertebrate taxa entering the archive are identified to species; a 2021 definition of dark taxa uses a threshold of under 10 percent of species described within a clade. The question is theirs, not this paper's.
+
+**Q3.** The clustering of the predicted-structure archive reports 711,705 clusters, about 31 percent of the total, with no structural or domain-family annotation, and notes that unannotated clusters are small, accounting for about 4 percent of all proteins in the archive. A companion literature reports about 19 percent of the space as functionally dark by sequence alone, and that annotation difficulty rises as the number of homologs falls. The figures are given for specific archive versions, which is exactly the dating Supplement E.2 requires and which this paper's own records lack.
+
+**Q4.** Seeded amplification is used on soil and water in wildlife disease surveillance. Published work finds higher sensitivity in soils with low clay and moderate to high silt, reduced sensitivity and specificity in high-clay soils, and the need to adjust the assay threshold with texture; environmental matrices interfere more than biological samples. One 2025 application to soil at a carcass disposal site used a protocol optimised to reduce false positives. The discovery-screen use remains unreported.
+
+**Q5.** Activity labelling with sorting and sequencing reports 25 to 70 percent of soil cells translationally active against earlier estimates of 0.1 to 2 percent, finds the active fraction to be a taxonomic subset, and states plainly that DNA-based community analysis cannot distinguish active from dormant or dead cells. A 2025 preprint, published in 2026, extends the approach to viruses, reporting a 15-fold enrichment of one order in the active fraction and that viral contigs made up about 77 percent of assembled contigs above 5 kb in it. The method is mature; the specific comparison Line 6 needs is not reported.
+
+**Q6.** A 2026 proposal uses circularly polarised luminescence on wild samples including soil and water to detect mirror-image biology, and is described by its authors as a proposal not yet demonstrated. The older shadow-biosphere literature had proposed introducing candidate material into settings ordinary life cannot use, and named mirror steranes as a signature. This paper's Section 20.6 is a variant of the second idea and its Q6 is a variant of the first.
+
+**Q7.** Reported annotation rates in untargeted work run from about 1.8 to 16 percent of features, with the remainder termed the dark metabolome and its size acknowledged to depend on definitions. A 2025 study re-analysed a 1,969-ion data set and raised annotation from 9 percent to over 50 percent by assigning dark ions to reactions occurring during the measurement, arguing that such artefacts are routinely misassigned as genuine metabolites; estimates of the share of features arising as in-instrument fragments range from about 2 to 36 percent in optimised work, with a much higher figure reported from a pure-compound library. The lesson for this paper is stated in Section 22.1 and belongs in Supplement E.5 beside the nanobacteria case.
+
+**Q8.** Modelling of large early impacts gives the impactor sizes required to vaporise the ocean or melt the surface and concludes that sterilising impacts, while larger than previously estimated, could have occurred more than once during late accretion; a 2009 analysis found no plausible situation in which the habitable zone was fully sterilised, and subsurface habitability is modelled as growing continuously through the period; the intensity and even the existence of a late heavy bombardment are disputed. A 2026 paper frames the Hadean as a transition from impact-dominated sterilisation to persistent near-surface niches. The frame of repeated origination with extinction between is therefore established in that field and unresolved within it.
+
+**Q9.** No source was found that treats a present-day biosphere as a factor in a new origination. The closest frame runs the other way in time: a perspective proposing that early life adapted from consuming dwindling environmental supplies of monomers to synthesising its own. Adjacent work argues that a sporadically supplied nucleotide pool can still yield a replicating polymer, with a large delay, and a review argues that abiotic nucleotide supply is unlikely to reach concentrations sufficient for polymerisation. The coupling in Section 25.2 appears not to have been modelled.
+
+**Q11.** Two searches on the recoverability of origin counts from saturated short sequences did not complete, for reasons unrelated to the subject. The question is recorded as unchecked. Given that it is the most consequential of the twelve — if it holds, a large part of this paper's method is addressed to a question its evidence cannot reach — leaving it unchecked is the largest outstanding item in this version.
+
+**Q12.** No meta-research review of reporting standards in this literature was found. What the search returned instead was the structure of the dispute itself: the original de novo claim rested on failure to find contaminating RNA, on product size differences and on kinetic differences; the 1983 critique restored de novo-like behaviour by adding back a heat-stable component and concluded the enzyme was copying undetected contaminant; the defence rested on further purification, on lag phases lengthening at lower substrate, and on sequence changes with enzyme concentration. A later review describes the case as convincing while noting that contamination is intrinsically hard to exclude in any laboratory doing such work. That is a forty-year argument conducted almost entirely through controls, with no stated numerical floor on either side, which is the pattern Q12 predicts and which one reading of about thirty papers would confirm or refute.
+
+### G.3 What the pass changed, and what it did not
+
+It changed four claims of novelty, one verdict on the paper's own instruments, one grading, and one warning. It did not change the hypothesis, any falsifier, or the standing of a single record in Supplement D.
+
+Two results are worth more than the corrections. The first is that Q1 came out of the pass better than it went in: the design exists, the adjacent quantities are published, and the specific thing the hypothesis needs — an appearance where there was absence, scored against a floor — is the one thing nobody has reported, in the very cohort where the paper's best candidate class was found. The second is that the pass found an argument for this paper in a place the paper had not looked: a substitution rate high enough for the authors of a virome study to extrapolate that new viral species arise within a human lifetime, which is recurrence of a kind, measured, in a setting nobody treats as exotic.
+
+And one result runs the other way and is the honest conclusion of the exercise. In three of the four cases where the paper thought a question was unasked, the answer already existed and pointed away from the hypothesis: structural darkness concentrated in small, low-abundance clusters; unassigned chemical signals turning out to be artefacts of measurement; and no complete sterilisation of the early Earth, which removes the cleanest mechanism for a gap. A paper that looks for unasked questions will find that the asked ones have answers, and that those answers are usually ordinary.
+
+### G.4 Sources consulted in this pass
+
+Listed in the form in which they were read. None was read in full, and the notes say where a figure is second-hand.
+
+- Minot, S. et al. (2013). Rapid evolution of the human gut virome. *PNAS* 110, 12450. (Extract only; the 80 percent persistence figure and the phage substitution rate are from the abstract and extract.)
+- Shkoporov, A. N. et al. (2019). The human gut virome is highly diverse, stable and individual-specific. *Cell Host & Microbe*. (Abstract only.)
+- Longitudinal early-life virome analyses, including a TEDDY-cohort report and a 2024 *Nature Microbiology* phage-bacteria study. (Titles and extracts only; authors not individually verified.)
+- Zheludev, I. N. et al. (2024). Viroid-like colonists of human microbiomes. *Cell* 187, 6521. (Already in the reference list; the longitudinal cohort description and the persistence statement were read in this pass.)
+- Dark-taxa literature, including a 2016 *Phil. Trans. R. Soc. B* paper on dark taxa and dark texts, a 2019 Canadian invertebrate reference library paper carrying the 15 percent figure as a secondary citation, and a 2021 preprint defining dark-taxa thresholds. (Extracts only.)
+- Barrio-Hernandez, I. et al. (2023). Clustering predicted structures at the scale of the known protein universe. *Nature* 622. (Abstract and extract only; the 711,705 and 31 percent figures are from them.)
+- A 2023 preprint on deep-learning-assisted protein family curation and a companion 2023 *Nature* paper on uncovering new families and folds. (Extracts only; author attributions not verified.)
+- Environmental seeded-amplification literature, including a USGS-linked study of soil texture effects and a 2025 field application. (Extracts only; no primary text read.)
+- Activity-labelling literature, including a 2019 *Nature Communications* soil paper, a 2023 biocrust paper, and a 2025-2026 extension to viruses in *ISME Communications*. (Extracts only; author attributions inferred from titles and not verified.)
+- Davies, P. C. W. et al. (2009). Signatures of a shadow biosphere. (Already cited in Section 1.3; read again here for the enrichment proposal.)
+- A 2026 proposal for circularly polarised luminescence detection of mirror-image biology in environmental samples, read through two secondary reports rather than the primary paper. **This citation is the weakest in the list and must be replaced with the primary reference.**
+- Dark-metabolome literature, including a 2025 review of annotation rates, a 2025 study reassigning dark ions to in-measurement reactions, and a perspective on in-source fragmentation. (Extracts only; a 14 percent annotation figure from a trade publication was discarded and is not used.)
+- Hadean impact literature, including Abramov, O. and Mojzsis, S. J. (2009), *Nature* 459, on microbial habitability during late bombardment; a 2022 arXiv analysis of sterilising impact sizes; and a 2026 *Nature Communications* paper on a Hadean timeline. (Abstracts and extracts only.)
+- Provisioning and nucleotide-supply literature, including a 2019 perspective in *Emerging Topics in Life Sciences* and a 2013 analysis of sporadically fed nucleotide pools. (Extracts only.)
+- The Qβ replicase exchange: Sumper and Luce (1975), Hill and Blumenthal (1983), Biebricher, Eigen and Luce (1986), and a later review. (Already in the reference list; re-read here as abstracts for Q12.)

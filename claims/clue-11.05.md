@@ -1,0 +1,28 @@
+---
+id: "11.5"
+kind: clue
+thread: T-11
+certainty: A
+discriminates: 1
+strength: S2
+status: recorded
+sources:
+  - "Lauber et al. 2013"
+  - "Neuman et al. 2025"
+---
+
+## What was observed
+
+The largest RNA genomes known, those of nidoviruses at up to 41.1 kilobases, crossed the 20 kilobase barrier after an ancestral lineage acquired a proofreading exoribonuclease. The smallest nidovirus family, at 12 to 16 kilobases, lacks that enzyme.
+
+## How it reads under the hypothesis
+
+The feedback between fidelity and genome size is not only theory. It has been reconstructed once, and it required a specific invention.
+
+## The standard explanation
+
+A well-supported virological reconstruction that says nothing about origins of life.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

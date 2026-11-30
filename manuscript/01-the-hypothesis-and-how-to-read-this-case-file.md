@@ -1,0 +1,110 @@
+## 1. The hypothesis and how to read this case file
+
+
+### 1.1 The hypothesis in two parts
+
+**H0a.** Heredity is still arising. Systems that copy themselves with heritable variation continue to form on Earth from matter that was not part of an existing lineage as a whole.
+
+**H0b.** The threshold was crossed once. Of all such beginnings, one gained the capacity to evolve without limit, and every cell descends from it. Whether the threshold can be crossed again is open.
+
+Together: life arises often; life able to evolve without limit arose once.
+
+**The question as a rate.** H0a and H0b are propositions, and propositions of this kind invite a verdict that the evidence cannot deliver. The underlying question is quantitative and survives better in that form. Let *r(t)* be the rate at which hereditary systems originate per litre-year of suitable setting at time *t*. Four readings of the record are then distinguishable in principle, and only the first is excluded by anything observed:
+
+| Reading | Statement about *r(t)* | Status |
+| --- | --- | --- |
+| Single event | *r* is non-zero in one narrow window of the Archean and zero since | Not excluded, not shown |
+| Early plurality | *r* was high while the planet was sterile and fell to zero when it was occupied | Favoured by the Bayesian argument of Section 2.5 for the first half, untested for the second |
+| Continuous | *r* has been non-zero throughout, at a value below every bound measured so far | The claim of this paper |
+| Intermittent | *r* has been non-zero in most epochs and has fallen to zero in some, by sterilisation, by competition, or by loss of a setting | Never considered in this literature, and the weakest form of the paper's claim |
+
+The fourth reading matters more than its novelty suggests. The usual dispute is between *once* and *now*, which forces a claim about the present out of evidence about the past. Intermittency asks instead whether the process ever stopped, which is a question about bounds in each epoch and admits gaps without conceding the point. A single interval with *r* = 0 refutes neither recurrence nor continuity of the process; it records a period when the setting was absent. The paper's claim in this form is therefore: **no epoch, including the present, has a measured upper bound on *r* low enough to exclude origination, and the bound for the present is the weakest of all.** Section 9.1 gives the only bound this paper can compute, Section 22 gives the measurements that would improve it, and Section 2.3 states what would make the bound tight enough to abandon the claim.
+
+Version 1.8 adds a separation that version 1.7 left implicit and that the entity-level clues need. A system that is not derived from the known tree may be recent or it may be ancient, and the two support different claims.
+
+**Class I.** Not derived, and young. This is the only class that bears on H0a. It requires a positive reason to think the system is recent, and Section 2.4 explains why dating can supply that reason only in one direction.
+
+**Class II.** Not derived, age unknown or argued to be ancient. This supports the weaker claim that life has arisen more than once, without claiming it is arising now. Parakaryon myojinensis sits here, by its discoverers' own reading, and so do the deltaviruses on the reading their own authors give.
+
+The distinction matters because a register that mixes them appears to support H0a with cases that do not. Where this paper's clues concern an entity rather than a pattern, the class is now stated.
+
+**The classes are bookkeeping, not a gate.** An earlier draft made a dated appearance a requirement for candidacy, and the consequence was immediate: no record in the register met the rule. A criterion that empties the register does not discipline the argument, it ends it, and it does so for a reason unconnected with the world, namely that nobody has sampled the same site twice with this question in mind. Class I is therefore kept as a label on what has been shown about an entity, not as a condition of entry, and the same applies to the three strengths of Section 1.2 and the three conditions of Section 1.6. All of them describe axes along which a case can be placed. None of them disqualifies a case from being examined. What a case must still supply is a way to fail, which Supplement E.7 states, and that requirement is not relaxed.
+
+### 1.2 Three strengths of the claim
+
+A reviewer of version 1.5 objected that H0a is partly true by definition: if any system with heritable variation counts as life, then a new prion strain already satisfies it, and nobody disputes that new prion strains appear. The objection is fair, and the answer is to split the claim.
+
+| Tag | Claim | Status | What would settle it |
+| --- | --- | --- | --- |
+| S1 | New hereditary systems form from the parts of existing life: its enzymes, its nucleotides, its proteins. | Demonstrated in the laboratory. Not disputed. | Nothing; it is established. The question is only whether it also happens outside a flask. |
+| S2 | They form in nature from the debris of the biosphere, without a parent system of their own kind. | Testable now. Untested. | A replicon appearing in a closed natural sample with no precursor sequence in any genome present. |
+| S3 | They form from matter that was never alive. | Only the ingredients and the setting have been observed. | Organised, self-amplifying chemistry in sterile rock or brine that mineral catalysis does not reproduce. |
+
+Every clue in Sections 5 to 15 is tagged S1, S2 or S3. A clue tagged S1 is strong evidence for a claim nobody contests; it earns its place only as a demonstration that the step is chemically possible. The hypothesis stands or falls on S2, and its boldest form is S3.
+
+H0b is a separate matter: it is a claim about the past, and Section 16 sets out what supports it.
+
+### 1.3 Prior art
+
+The first author of this hypothesis was Lamarck. In Philosophie zoologique (1809) he held that nature begins and still begins by forming the simplest organisms directly, and asked whether simple organisms had not been newly fashioned rather than having reproduced themselves. In his scheme each beginning then climbed toward complexity, so the simplest organisms alive today were the youngest. The scheme failed twice over. Pasteur showed that microbes do not arise in sterile broth, and comparative biology showed that simple organisms are not on their way to becoming complex.
+
+We keep Lamarck's first claim and drop his second. Beginnings may be frequent. They need not climb, because most of them cannot (Section 3). Pasteur's result concerns cells in a flask over weeks, and Section 8 argues that this scale does not constrain the planet. Lamarck's priority is within evolutionary thought, not in the whole history of the idea: continuous spontaneous generation was the common view before him.
+
+Later statements lie closer to the modern literature. Darwin (1871) remarked that a new origin today would be consumed. Raup and Valentine (1983) calculated that even ten origins would be expected to leave one surviving genealogy. Davies and Lineweaver (2005), Cleland (2007) and Davies et al. (2009) asked how a second sample of life on Earth might be recognised.
+
+### 1.4 What counts
+
+| Term | Meaning here |
+| --- | --- |
+| Life, minimal sense | Any system that propagates with heritable variation and is subject to selection. |
+| Evolvable life | Life whose set of possible heritable states is open, so that it can accumulate complexity without limit. |
+| Arising | Formation of such a system without inheriting its organisation as a whole from a parent system. Use of ready-made molecules does not disqualify, but it does determine which of S1, S2 and S3 the case supports. |
+| Carrier | The material that holds the inherited difference: a nucleic acid, a protein fold, a composition. |
+| LUCA | The last common ancestor of all known cells. A node on a tree, not the first living thing. |
+| Clue | An observation that fits the hypothesis and also has a standard explanation. |
+| Evidence | An observation that fits the hypothesis and for which the standard explanations have been excluded. This paper contains none. |
+
+**Four claims, four standards.** One requirement cuts across the table above, because conflating these four is the commonest way a register of this kind overstates itself.
+
+1. **An RNA is detected.** It is present in a sample, at some abundance.
+2. **An RNA is copied.** One RNA instructs the synthesis of another.
+3. **An RNA replicates.** The products themselves become productive templates, so the process sustains.
+4. **A replicon originates.** A novel heritable system has an established origin.
+
+A second distinction cuts across this one, because the word *new* carries four meanings in this literature and this paper has used at least three of them. **New to science:** previously undescribed. The date of discovery says nothing about the date of origin, and the obelisks are the standing example. **A new heritable state or variant:** a conformational state appearing in an existing cell. Its appearance can be watched and measured, and it is not the beginning of a living system. **A new unit of propagation or integration:** pre-existing material acquires a different way of transmitting its own variants, or several partners form one reproducing organisation. A biological precursor does not rule out novelty of organisation, but it does rule out any reading in which the material was independent of existing life. **Abiogenesis in the strong sense:** a hereditary system from non-living chemistry, inheriting its organisation from no existing lineage. Conflating these four is the commonest way a claim in this field is overstated, including in earlier versions of this paper, and the four levels of evidence above do not catch it, because a claim can reach level 4 at the second meaning and say nothing about the fourth.
+
+Evidence at one level does not establish the next, and every clue in this paper now states which level it reaches. Applied honestly the result is uncomfortable and belongs here rather than in a footnote. The largest body of candidate material, the unassigned covalently closed circular RNAs recovered from metatranscriptomes, sits at level 1: those elements were detected and had ribozymes predicted, and replication was not shown for them. The viroids reach level 3. The obelisks, ambiviruses and zeta viruses sit between 2 and 3, with self-cleavage confirmed in vitro and replication inferred from the presence of both polarity strands rather than demonstrated.
+
+**No natural system in this paper's register reaches level 4.** Level 4 is reached only by the in vitro systems of Section 4, where the origin is known because it was watched. That sentence is the paper's evidential standing in one line, and no clue should be read as contradicting it.
+
+### 1.5 Clue cards and two axes of grading
+
+Every clue is recorded with what was observed, how it reads under the hypothesis, the standard explanation, and its source. Each line ends with the test that would upgrade it.
+
+Two things must be graded separately: how certain the observation is, and how much it discriminates between our hypothesis and the standard view. A famous, undisputed fact can discriminate nothing.
+
+| Axis | Levels | Meaning |
+| --- | --- | --- |
+| Certainty | A | Undisputed in the literature. |
+|  | B | Published and not contradicted, but resting on one study or one specimen. |
+|  | C | Disputed, or an inference of ours from published data. |
+| Discriminating power | 2 | The standard view does not predict this observation, or predicts it only with an added assumption. |
+|  | 1 | Both views predict it, but they predict different further consequences, named in the clue. |
+|  | 0 | Both views predict it equally. The clue establishes that something is possible, nothing more. |
+
+A clue is cited as, for example, A1: certain, partly discriminating. The grades are the authors' and a second independent grading is recommended before submission. The register holds 81 clues. Discriminating power is 2 for 9 of them, 1 for 43, and 0 for 29 after the regrading of clue 5.1 in version 2.2. Of the nine that discriminate fully, the certainty grades are seven A2, one B2 and one C2, which an earlier illustration brief misrepresented by placing all nine in the top right corner of the chart. That distribution is the honest summary of this paper: most of what we have shows that the hypothesis is not ruled out, not that it is right.
+
+### 1.6 Three conditions, and which pairs are met
+
+H0a asks three things of one entity at once. It must be hereditary: a system that copies itself with heritable variation, not chemistry alone. It must be independent: not derived from an existing lineage under the rule of Section 2.1. And it must be recent. Stated this way, the evidence in this paper sorts cleanly, and the sorting shows where the hypothesis stands better than any single clue does.
+
+| Conditions met | Missing | What has been observed | Where |
+| --- | --- | --- | --- |
+| Hereditary and recent | Independence | Prion states; replicons that appear in polymerase reactions; viroid-like RNAs judged to be of late origin; virus particle proteins recruited from host genes; contagious cancers | Sections 4 and 5.2; clues 3.6, 4.10, 8.5 |
+| Hereditary and independent | Recency | Viral replication genes with no cellular counterpart; a LUCA that already had neighbours and parasites | Clues 4.2, 7.1, 7.3 |
+| Independent and recent | Heredity | Amino acids and organic acids forming without life in present-day rock; liquid water with no cells in it | Line 1; clues 5.2, 5.3 |
+| All three | None | Nothing | S2 and S3 |
+
+Three things follow. First, no stage of the process has been shown to have stopped: the chemistry runs, heredity starts, and new replicator lineages keep appearing. What has not been observed is the three together in one place outside existing life. Second, the claim that most beginnings cannot evolve without limit (Line 11) makes the empty fourth row expected: an entity that met all three conditions would, on our own argument, be short, short-lived and below the detection floor described in Section 9. Third, the fourth row is what the experiment of Section 20 tests, and nothing else in this paper tests it.
+
+The first three rows do not add up to the fourth. Each has a standard explanation, and the standard view of Section 2.1 predicts all three rows filled and the fourth empty for ever.

@@ -1,0 +1,28 @@
+---
+id: "5.4"
+kind: clue
+thread: T-05
+certainty: A
+discriminates: 1
+strength: S2
+status: recorded
+sources:
+  - "Biller et al. 2014"
+  - "Mercier et al. 2013"
+---
+
+## What was observed
+
+Marine bacteria shed vesicles loaded with DNA, RNA and protein. Wall-less bacteria divide by blebbing with no division machinery.
+
+## How it reads under the hypothesis
+
+The biosphere floods its surroundings with compartments, polymers and enzymes: the best-stocked pond that ever existed.
+
+## The standard explanation
+
+Ordinary by-products of cell biology.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

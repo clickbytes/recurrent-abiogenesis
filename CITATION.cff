@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Recurrent Abiogenesis on Earth: a hypothesis, its case file, its null model and what would refute it"
+message: "This is an unpublished, non-peer-reviewed hypothesis paper. Cite the version you read, by tag."
+type: software
+abstract: >-
+  A research compendium asking whether life is still arising on Earth, and
+  whether it ever stopped. The question is posed as a bound on an
+  origination rate rather than as a verdict. The repository holds the
+  manuscript, 81 graded claims as individual records, a register of
+  entities whose descent is undemonstrated, the decisions that reformulated
+  the hypothesis, the open questions with their dependencies, and the code
+  for every number the manuscript asserts.
+authors:
+  - given-names: "Paweł"
+    family-names: "Potępa"
+    role: "author of the hypothesis and compiling author"
+repository-code: "https://github.com/clickbytes/recurrent-abiogenesis"
+license: CC-BY-4.0
+keywords:
+  - abiogenesis
+  - recurrent origins
+  - evolvability
+  - limited heredity
+  - error threshold
+  - viroids
+  - obelisks
+  - replicators
+  - detectability
+  - research compendium
+references:
+  - type: generic
+    title: "Analysis code and inputs"
+    notes: "analysis/ — the satellite comparison reproduces in full; the retrozyme count is not reproducible and is labelled so."

@@ -1,0 +1,27 @@
+---
+id: "11.3"
+kind: clue
+thread: T-11
+certainty: C
+discriminates: 1
+strength: S1
+status: recorded
+sources:
+  - "Lin et al. 2011"
+---
+
+## What was observed
+
+Many strains of a yeast prion were resolved into three basic conformational types. The study inferred those relationships from cross-propagation between alleles; it did not determine three atomic structures, and earlier versions of this paper described it as if it had.
+
+## How it reads under the hypothesis
+
+The alphabet of protein-based heredity is small, which is what a closed set of states looks like in practice.
+
+## The standard explanation
+
+Further types may yet be found, the grouping is inferred from propagation behaviour, and absence of more is not closure.
+
+## Grade
+
+Certainty **C**: disputed, or an inference of ours. Discriminating power **1**: both views predict it but predict different further consequences.

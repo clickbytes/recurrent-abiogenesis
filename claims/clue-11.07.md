@@ -1,0 +1,28 @@
+---
+id: "11.7"
+kind: clue
+thread: T-11
+certainty: A
+discriminates: 0
+strength: S2
+status: recorded
+sources:
+  - "Lee et al. 2023"
+  - "Gago et al. 2009"
+---
+
+## What was observed
+
+Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, about 89 percent show no detectable sequence similarity to any known viroid-like agent. They fall into more than 4,400 clusters at 90 percent identity, and no tree joining the clusters was built.
+
+## How it reads under the hypothesis
+
+Many shallow, unrelated groups and no trunk: the pattern expected if such replicons begin often and go nowhere.
+
+## The standard explanation
+
+At about one error per 400 nucleotides per copy, similarity can be erased quickly, so one old origin predicts the same scatter. Sampling is also shallow.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.

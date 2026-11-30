@@ -1,0 +1,28 @@
+---
+id: "10.3"
+kind: clue
+thread: T-10
+certainty: B
+discriminates: 1
+strength: S2
+status: recorded
+sources:
+  - "Bos et al. 2014"
+  - "Sabin et al. 2020"
+---
+
+## What was observed
+
+Tuberculosis was held to have accompanied humans for about 70,000 years. Genomes from 1,000-year-old skeletons gave a common ancestor less than 6,000 years old; a later analysis gave 2,190 to 4,501 years.
+
+## How it reads under the hypothesis
+
+When the age of a microbe was measured from dated material instead of inferred from its host's history, it fell more than tenfold.
+
+## The standard explanation
+
+One pathogen, and the figure is the age of the sampled diversity, not of the lineage.
+
+## Grade
+
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.

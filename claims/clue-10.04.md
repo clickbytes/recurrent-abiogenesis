@@ -1,0 +1,28 @@
+---
+id: "10.4"
+kind: clue
+thread: T-10
+certainty: A
+discriminates: 1
+strength: S2
+status: recorded
+sources:
+  - "Ho et al. 2011"
+  - "Duchene et al. 2016"
+---
+
+## What was observed
+
+Mutation rates measured over short times exceed long-term rates by an order of magnitude or more, in viruses, bacteria and animals alike.
+
+## How it reads under the hypothesis
+
+Clocks that are measured run fast; clocks that are assumed run slow.
+
+## The standard explanation
+
+Purifying selection and saturation slow the apparent rate over long times, and the effect is well understood.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

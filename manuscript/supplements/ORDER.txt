@@ -1,0 +1,11 @@
+# Assembly order for the supplements.
+00-front.md
+A-clues-by-kingdom.md
+B-the-error-load-calculation.md
+C-catalogue-of-cases.md
+D-register-of-entities-of-undemonstrated-descent.md
+E-criteria-of-assessment.md
+F-variants-of-the-hypothesis-and-the-one-this-pape.md
+G-the-search-pass-of-version-2-3.md
+H-revision-history.md
+I-the-audit-of-version-2-6.md

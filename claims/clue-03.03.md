@@ -1,0 +1,28 @@
+---
+id: "3.3"
+kind: clue
+thread: T-03
+certainty: A
+discriminates: 2
+strength: S2
+status: recorded
+sources:
+  - "Zheludev et al. 2024"
+  - "Nature Communications 2026"
+---
+
+## What was observed
+
+Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles (a circular assembly does not by itself show a covalently closed molecule, and their discoverers write "apparently circular"), with no sequence or structural similarity to any known agent. Nearly 30,000 kinds were catalogued in human microbiomes in 2024; a 2025 survey found them widespread in the ocean, where they exceed RNA viruses in the prokaryotic fraction, and a 2026 survey identified a distinct family in geothermal acidic hot springs in Japan. The class encodes a single protein, Oblin-1, probably essential for replication. A host has been identified for one obelisk only: Obelisk-S.s, in *Streptococcus sanguinis*, where it exists as an intracellular population of small circular RNAs.
+
+## How it reads under the hypothesis
+
+A whole class of replicators with no detectable ancestry, present worldwide and unknown until two years ago.
+
+## The standard explanation
+
+Fast-evolving derivatives of unknown elements; ancestry lost to divergence.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

@@ -1,0 +1,27 @@
+---
+id: "6.5"
+kind: clue
+thread: T-06
+certainty: A
+discriminates: 2
+strength: S2
+status: recorded
+sources:
+  - "Nyerges et al. 2023"
+---
+
+## What was observed
+
+A bacterium engineered with a swapped genetic code resists all tested viruses and exchanges no genes.
+
+## How it reads under the hypothesis
+
+A natural system with another code would be isolated from the biosphere, neither eaten nor infected, and invisible through gene exchange.
+
+## The standard explanation
+
+An engineered case with no natural counterpart.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.

@@ -4,6 +4,10 @@
 ~$*
 .DS_Store
 Thumbs.db
+__pycache__/
 
 # Analysis packages are distributed separately, not tracked here
 *.zip
+
+# build/ IS tracked: the assembled document is the citable artefact,
+# and tools/check.py verifies it matches the sources.

@@ -4,6 +4,7 @@ Companion to `paper.md`. Section numbers cited here refer to that file.
 
 ## Supplement A. Clues by kingdom
 
+
 The hypothesis draws on every part of biology. This index shows which clues come from where, and which well-known oddities are not clues because sequencing has placed them in the tree.
 
 | Domain or kingdom | Cases used as clues | Clue numbers | Looks like a clue, but is placed in the tree |
@@ -32,6 +33,7 @@ On the evidence assembled here, none of the cellular kingdoms can supply a candi
 
 ## Supplement B. The error-load calculation
 
+
 Section 3.3 and the Declarations both cite this supplement, and it was absent from the working file through versions 1.9 to 2.1. Version 2.2 restores it as a specification rather than as a table, because the row-by-row values were not carried forward and inventing them would be worse than recording the gap.
 
 **What the calculation is.** For each entity, errors per genome per copy is the product of the published per-site mutation rate and the genome length in nucleotides. Nothing else is computed. The quantity is Drake's per-genome rate, applied across replication chemistries rather than within one.
@@ -55,9 +57,11 @@ Three further figures from Section 3.3 belong to the same calculation and need t
 
 ## Supplement C. Catalogue of cases
 
+
 Not in this file. The catalogue of 71 cases — 9 bacteria, 9 archaea, 10 protists and algae, 9 fungi and related lineages, 9 plants, 10 animals, 4 unresolved or fossil cases and 11 cell-free systems — is held in the compiling author's working dossier, which is not part of this document set. It is kept beside this document set as `sources/study_1.txt`, with its original per-case notes and verification marks. Those marks predate the two grading axes of version 1.7 and the rule of Section 4.3, so they are not a current ranking and carry no weight as evidence. Supplement A.1 states why the sequenced organisms in that catalogue are controls rather than clues. The pointer is recorded here so that the gap between Supplements B and D is a known absence and not an oversight.
 
 ## Supplement D. Register of entities of undemonstrated descent
+
 
 This supplement lists the entities whose descent from known life has not been demonstrated. It is compiled separately from the argument above and its criteria are neutral: a sceptic applying them would compile the same list. A place on it is a statement about the state of knowledge, never a finding.
 
@@ -192,6 +196,7 @@ That is a research programme with one designed experiment at its centre, and it 
 
 ## Supplement E. Criteria of assessment
 
+
 This supplement states the rules by which the claims above are graded. It is separable from the hypothesis: the rules apply to anyone assessing a claim that something is not derived from known life, whatever they expect the answer to be. Several of them were produced by the verification pass for version 1.8, and two of them weakened this paper's own instruments.
 
 ### E.1 Four claims, four standards
@@ -273,6 +278,7 @@ The eighth is the one that separates a register from a collection of anomalies. 
 
 ## Supplement F. Variants of the hypothesis, and the one this paper keeps
 
+
 Version 1.9 was preceded by an attempt to relax or replace the conditions of the hypothesis and to see which versions the present evidence supports. The result is recorded here so that a reader can see what was considered and set aside.
 
 ### F.1 The variants
@@ -301,6 +307,7 @@ The cost of this choice should be stated. Everything demonstrated under V6, V7 a
 One positive result from Section 20 would move it to V2 with evidence. One dated origin of a replicator clade younger than its host group, with no precursor under the rule of Section 2.1, would do the same for S2. Nothing in the present register does either.
 
 ## Supplement G. The search pass of version 2.3
+
 
 Version 2.2 claimed that twelve questions had never been put and that six bodies of data had never been searched for them. This supplement is the record of testing that claim. It is placed in the supplements rather than the main text because its subject is the paper's own standing and not the world.
 
@@ -378,6 +385,7 @@ Listed in the form in which they were read. None was read in full, and the notes
 - The Qβ replicase exchange: Sumper and Luce (1975), Hill and Blumenthal (1983), Biebricher, Eigen and Luce (1986), and a later review. (Already in the reference list; re-read here as abstracts for Q12.)
 
 ## Supplement H. Revision history
+
 
 Eight passes, 1.6 to 2.3. Each row is one substantive change, with the version that made it and the direction it cut: **for** the hypothesis, **against** it, or **neutral** where it altered method without favouring either side. This table replaces seven separate changelogs, which together ran to 140 lines and restated the same corrections in several places.
 
@@ -510,6 +518,7 @@ The audit of Supplement I. Every row cut against the hypothesis except the last 
 **One rule adopted in version 2.2 and restated here because this table is where it bites.** No new record enters the register while a comparison already named in the programme stands undone. Both analyses in H.5 had been outstanding for three versions while new records were being added.
 
 ## Supplement I. The audit of version 2.6
+
 
 Six questions were put to an external literature audit: the identifiability of origin counts, the structural searches behind the register, acquisition in longitudinal series, the precision of the primary literature, the biosphere's two effects, and ten citations that could not stand as they were. The audit was returned on 30 November 2026 with its own method section, query strings for every absence, and checksums for the files it recomputed. It is kept in full at `sources/audit/`, so every verdict below can be traced to the entry that produced it. This supplement records what it changed. **It changed more of this paper than any previous pass, and almost all of it against the paper.**
 

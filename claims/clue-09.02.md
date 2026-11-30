@@ -1,0 +1,27 @@
+---
+id: "9.2"
+kind: clue
+thread: T-09
+certainty: A
+discriminates: 1
+strength: none
+status: recorded
+sources:
+  - "Sections 11.2 and 13"
+---
+
+## What was observed
+
+Shared ancestry has been tested by sequence only for living organisms and a few recent remains. Every other species is placed in the tree by form, development or biomarkers.
+
+## How it reads under the hypothesis
+
+Most species that ever lived are in the tree by resemblance, and resemblance is what Line 11 shows to be unreliable.
+
+## The standard explanation
+
+Form, development and biomarkers are reliable for the groups in question, and no serious alternative placement exists for any of them.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.

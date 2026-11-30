@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v2.6**, after the literature audit recorded in Supplement I. The authoritative list of corrections and their history is Supplement H.6 in `supplements.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to `paper.md`.
+State at **v3.0**, after the restructure into a research compendium. Run `python build.py --check` before trusting any count in this file. The authoritative list of corrections and their history is Supplement H.6 in `supplements.md`; this file is the working view of it, ordered by what unblocks what. Section numbers refer to `paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -48,18 +48,17 @@ Two limits are now known and must be built in from the start. **Presence-only da
 
 ---
 
-## 3a. Repository as a research compendium — proposed, awaiting a decision
+## 3a. The restructure — done, with what remains
 
-A restructure was proposed in conversation and **nothing has been built yet** beyond `CLAUDE.md`. Recorded here so the proposal is not lost the way the hop-viroid plan was.
+Built in `v3.0`: `claims/` (81 atoms, extracted with zero differences against the original tables), `threads/`, `decisions/` (12), `questions/` (15), `manuscript/` split by section with clue tables rendered from atoms, `references.bib` (177 entries), `tools/` with a nine-check validator, `build.py`, `OPEN_QUESTIONS.md` generated, `CITATION.cff`.
 
-- **[decide] The three-layer split.** Evidence append-only, claims with status, hypothesis reformulated by dated decision records. This is the part that addresses a fluid hypothesis with many argument paths, and it changes how every file is written. Needs a yes before anything moves.
-- **[work] `OPEN_QUESTIONS.md`** as the branch point: questions with checkboxes, each carrying what would close it, which claims it feeds, and which thread it belongs to. The schema is drafted in conversation. **Not created yet** — it was deliberately left until the directory layout is decided, because its links point into that layout.
-- **[work] Atom files with YAML frontmatter** under `claims/`, `evidence/`, `questions/`, `decisions/`, `threads/`. The migration is mechanical from `supplements.md` D, G and I plus `references.md`, but it is a one-way move and should happen in one pass.
-- **[work] A build step** that assembles the atoms into the versioned document. `python` 3.14 with `yaml` and `jinja2` is present; **pandoc, LaTeX, quarto and make are not**, so the assembler is ours and has no dependencies. Output: `build/paper.md` and `build/paper.html`.
-- **[work] A validator** extending what already exists ad hoc: frontmatter schema, every citation key resolves, every claim has a status, every question has a next action, and the counts in prose match the tables they come from.
-- **[decide] `CITATION.cff` and a DOI.** A machine-readable citation file costs nothing. A DOI per release means a public deposit, which is a decision about making unpublished work citable, not a technical step.
-- **[decide] Preregistration of the Q1 analysis.** The plan is specified enough to register before running, which is the one defence against the failure mode this paper keeps catching in itself — criteria that move after the result is seen. Needs a decision about where, and about whether to register at all.
-- **[work] Reference format.** `references.bib` in BibLaTeX as the single source of truth, DOI as the key where one exists, reading level held in the evidence atom rather than in the bibliography. The current `references.md` would become generated output rather than a hand-maintained file.
+What remains:
+
+- **[work] `evidence/` is scaffolded and empty.** The claim atoms carry source strings copied from the old tables, not citation keys. Linking the 81 claims to `references.bib` keys, and creating an evidence atom per source with its reading level, is the one piece of the migration still outstanding. Until it is done, `tools/refs.py --check` reports zero citation keys because the manuscript uses prose citations rather than keys.
+- **[work] Only 19 of 177 bibliography entries carry a DOI**, and 40 carry a reading level. Both are fields the old Markdown list never had, so filling them is transcription against the sources.
+- **[decide] A DOI for the repository.** `CITATION.cff` is in place and costs nothing. A Zenodo deposit means making unpublished work publicly citable, which is a decision rather than a step.
+- **[decide] Preregistration of the Q-001 analysis.** It is specified enough to register before running, which is the one defence against criteria that move after the result is seen.
+- **[work] A per-claim `introduced` field.** Every atom says `status: recorded`; none records which version introduced it, so the manuscript cannot yet be reconstructed as it stood at an earlier tag.
 
 ## 4. Needs the author
 

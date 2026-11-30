@@ -1,0 +1,28 @@
+---
+id: "10.1"
+kind: clue
+thread: T-10
+certainty: A
+discriminates: 2
+strength: S2
+status: recorded
+sources:
+  - "Diener 2016"
+  - "Gago et al. 2009"
+---
+
+## What was observed
+
+The author of the proposal that viroids are relics of an RNA world later found no unequivocal evidence of ancient origin and suggested that they may have evolved de novo more recently. Their mutation rate is high enough to rewrite unconstrained positions within about a thousand rounds of copying (our estimate), so absence of similarity says nothing about age.
+
+## How it reads under the hypothesis
+
+The best-known candidates for young replicators have no demonstrated antiquity, on the testimony of the proposal's own author.
+
+## The standard explanation
+
+Structure is conserved by selection even when sequence is not; a recent origin is equally undemonstrated.
+
+## Grade
+
+Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
