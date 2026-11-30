@@ -96,3 +96,11 @@ Next: recover the missing SI/raw tables and choose one compatible mineral module
 | FM-Q07/Q08/Q12/Q13 | No chemically grounded initiation/partition mechanism, inherited variants, measured DHA enrichment or independent origin established. | Open, unchanged |
 
 Next concrete archive task: acquire Machatzke source XLSX, SI and code, evaluate censoring and independent preparations; do not treat static partition or OD as lineage. Compare with K02 natural microgels only after a source-grounded property audit. Preserve FM-A/B/C, K01 and mineral tasks; no main evidence regrade.
+
+## FM-005 conceptual supplement — variant map
+
+| ID | Closure condition | Status |
+| --- | --- | --- |
+| FM-Q22 | For each selected candidate or control, assign observations to the distinct axes of VARIANTS-PL.md, mark unknown and conditional exclusions, and identify a measurement distinguishing passive persistence, renewal, rare/conditional copying, acquisition and recovery. | Proposed; organisational, no new evidence; links FM-Q14–21 |
+
+Do not treat the variant catalogue as closure of the previous questions. FM-Q20 raw-data access and FM-Q09/Q16 remain open. No new experiment numbers needed: existing E01–E25 map onto the axes; new IDs only when a distinct test is specified.

@@ -14,6 +14,7 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
+| [VARIANTS-PL.md](VARIANTS-PL.md) | Polish taxonomy of precursor pathways, alternative explanations, rare/conditional propagation and testable scenarios. |
 | [FM-005-PL.md](FM-005-PL.md) | Polish synthesis: renewal, rare division, finite pools and functional noncopying carriers. |
 | [analysis/fm005/README.md](analysis/fm005/README.md) | Reproducible finite-state model, 10,000 stochastic paths, partition sensitivity and exact sequence motif arithmetic. |
 | [reports/maintenance_sources_fm005.md](reports/maintenance_sources_fm005.md) | Prior theory and source controls, nonreplicating carrier evidence, retrieval gaps. |
@@ -62,6 +63,8 @@ node research/functional-memory/analysis/fm005/model.js
 
 - FM-005 (2026-11-30): finite constituent-pool model, matched passive persistence control, rare imposed partition and repeated-cycle growth criterion; 10,000 stochastic paths and exact iid motif arithmetic. Chen et al. 2026 establishes prior theoretical precedent; Machatzke et al. 2026 provides a nonreplicating functional-carrier test system. No new empirical source data or independent-origin case. Earlier retrieval gaps remain open.
 
+- FM-005 conceptual supplement (2026-11-30): catalogued independent axes of precursor origin, form, maintenance, functional change, propagation, transmission and detectability, including failure/recovery alternatives. Planning only; no new empirical inference.
+
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 
 Preserve the accepted definitions and records on master. Do not count precursor observations as originations or merge them into the main evidence register without a separate author-reviewed decision. Record negative outcomes and reading levels. Preserve the earlier programme's unfinished comparisons; they remain open, not superseded. The branch can fail independently of the original thesis.
@@ -89,3 +92,7 @@ Do not infer absence from observation time alone, count particle units as descen
 ## FM-D006 — Persistence, renewal and reproduction are different mechanisms (2026-11-30)
 
 Distinguish old-carrier retention, newly regenerated active constituents, continuous function, resumed function, and independently functional descendants. Molecular autocatalytic renewal can be assumed without template replication or compartment division; do not represent it as absence of all molecular copying. FM-005 division is imposed and its growth threshold cannot establish acquisition or origin. Match passive and active persistence in controls, track the actual functional carrier, and require subsequent survival and transmission beyond fragmentation. Cite Chen et al. and related work as prior art, not novel discovery by the branch. Append all results, code, negative outcomes and unanswered tasks to this research branch in each completed iteration, as requested by the author in this conversation.
+
+## FM-D007 — Separate variant axes (2026-11-30; provisional branch-local organisation)
+
+Use the local catalogue in VARIANTS-PL.md to compare trajectories rather than assert one universal sequence. Record unknown separately from absent; distinguish renewal of constituents from replication of a unit, and frequency from acquisition or origin. Catalogue variants are neither independent evidence nor new life categories. Preserve previous FM-A/B/C tasks and FM-D001–006.

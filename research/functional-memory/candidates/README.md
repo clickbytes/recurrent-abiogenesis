@@ -43,3 +43,7 @@ The main-text audit of Wu 2016 establishes that the observed morphology and repe
 ## FM-005 — additional reference controls (not natural origin candidates)
 
 C06: Chen et al. 2026, theoretical formation/maintenance/dissolution thresholds. C07: Tena-Solsona et al. 2018, protection during starvation and growth on refeeding without increased droplet count in the reported regime. C08: active coacervates 2020, fragmentation on dissolution, negative division control. C09: Machatzke et al. 2026, noncopying supplied DNA affects longevity and recovery, carrier renewal and heredity not established. These are models or constructed systems, not cases of independently arising life in nature. K02 natural microgels are a plausible analog to investigate, without attributing synthetic-system behaviour to them. K01 remains the ordinary-chemistry control. Source links and limitations: [FM-005 audit](../reports/maintenance_sources_fm005.md).
+
+## Variant map for each candidate
+
+Use [VARIANTS-PL.md](../VARIANTS-PL.md) with the existing F/N/P/H/A/O contract. These local identifiers are descriptive hypotheses, not life-likelihood scores; mark unknown, measured, conditionally excluded or unidentifiable, and cite the source/assay for each. Existing classes and priorities unchanged pending evidence.
