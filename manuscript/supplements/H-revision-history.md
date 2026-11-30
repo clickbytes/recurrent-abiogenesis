@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.4.8
+
+| Change | Cut |
+| --- | --- |
+| **Version 5.4.1 translated three READMEs that already had English versions.** The `experiments/`, `candidates/` and `overlooked-evidence/` directories of the functional-memory track each hold a `README-EN.md`, the English version of the Polish `README.md` beside it, written on the track's own branch. Translating the Polish files in place made a second English copy of each and removed the Polish originals from the tree. The originals are restored as they stood at version 5.4, and the 5.4.1 row is struck through. The same mistake as the one corrected in 5.4.2: a claim that a file had no English version, made without listing its directory | against |
+
 #### Version 5.4.7
 
 | Change | Cut |
@@ -56,7 +62,7 @@ One subsection per pass. The thematic sections below, H.1 onwards, hold the same
 
 | Change | Cut |
 | --- | --- |
-| The last Polish prose outside `sources/` that had no English version is translated: the commissioned site-selection analysis `analysis/gdzie-szukac-poczatku-2026-11-30.md` (in place; the file name is kept because three records cite it), the Polish opening sections of the functional-memory track's `experiments/`, `candidates/` and `overlooked-evidence/` READMEs (their English appendices are unchanged), and the FM-007 report, which now has an English version `FM-007.md` beside the original, as FM-002 to FM-006 already did. Numbers, links, code spans, table rows and headings were compared with the originals and agree; the only difference is decimal notation | neutral |
+| The last Polish prose outside `sources/` that had no English version is translated: the commissioned site-selection analysis `analysis/gdzie-szukac-poczatku-2026-11-30.md` (in place; the file name is kept because three records cite it), ~~the Polish opening sections of the functional-memory track's `experiments/`, `candidates/` and `overlooked-evidence/` READMEs (their English appendices are unchanged),~~ **withdrawn in version 5.4.8: each already had an English version, `README-EN.md`, beside it**, and the FM-007 report, which now has an English version `FM-007.md` beside the original, as FM-002 to FM-006 already did. Numbers, links, code spans, table rows and headings were compared with the originals and agree; the only difference is decimal notation | neutral |
 | What stays in Polish, deliberately: the `*-PL.md` originals of the track, ~~each with an English counterpart~~, and the dossiers and audits under `sources/`, which are kept as received. **Corrected in version 5.4.2:** `FM-006-PL.md` had no English counterpart, because it and `FM-006.md` are two executions of one plan, not translations; the track's README says so | neutral |
 
 #### Version 5.4

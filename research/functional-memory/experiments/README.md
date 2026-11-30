@@ -1,46 +1,46 @@
-# Register of experiments E01–E12
+# Rejestr eksperymentów E01–E12
 
-30 November 2026. **All the entries below are proposed questions and comparisons.** This is not a list of new experiments that have certainly never been carried out. First an audit of publications and data (including experiments under other names), then modelling, and laboratory work only where a decisive observation is missing.
+30 listopada 2026. **Wszystkie poniższe wpisy są proponowanymi pytaniami i porównaniami.** Nie jest to lista nowych doświadczeń, które na pewno nigdy nie były wykonane. Najpierw audyt publikacji i danych (w tym eksperymentów pod innymi nazwami), potem modelowanie, a badania laboratoryjne tylko tam, gdzie brakuje rozstrzygającej obserwacji.
 
-| ID | Question in plain words | What to measure / supporting result | Control or narrowing result |
+| ID | Pytanie prostym językiem | Co mierzyć / wynik wspierający | Kontrola lub wynik zawężający |
 | --- | --- | --- | --- |
-| E01 | Does a seed arise by itself? | First appearance of a defined state, with a fixed initial state and time. | Initial seeding below detection, contamination, fine particles passing through the filter, influx. |
-| E02 | Does the structure only grow, or does it change? | Course of composition, structure and a predefined function of the same system. | Crystals, aggregation, maturation of a precipitate, change of size without function. |
-| E03 | Does it remember? | Different histories, the same later conditions, a different readout. | Passive residues, slow relaxation, adsorption, known stable states. |
-| E04 | Does it renew its function in new material? | Exchange of material measured independently (e.g. isotopic labelling); reconstitution of function in the new components. | Old reservoirs, preferential retention, mere dilution; the bistability of FM-001. |
-| E05 | Does it regenerate its activity? | Return of a defined function after perturbation, and identification of the causal coupling. | Re-formation by the environment; shape alone is not enough. |
-| E06 | Does it acquire a new capacity? | A defined function before/after reorganisation, in a comparable readout, with the detection threshold stated. | A ready-made catalyst or a function supplied from outside; increased concentration without a change of mechanism. |
-| E07 | Does function A open the way to function B? | Show causally that the product or organisation of A enables B; perturb A, check restoration of the effect. | Joint forcing of both functions by the environment, correlation without causation. |
-| E08 | Do functions accumulate? | Separate measurements of A and B; after B changes, A remains, with costs and losses taken into account. | Functions replace each other; a single measure of complexity does not prove progress. |
-| E09 | Does a new function help maintain its carrier? | Change in the flux of renewal, in losses or in the chance of establishment after a causal perturbation of the function. | Benefit dispersed through the environment, different exposure, retention without renewal. |
-| E10 | Does cooperation yield a new function? | Compare the systems separately and with exchange of products; mass balance, identification of the shared function. | More material or different conditions after joining, ordinary summation of effects. |
-| E11 | Does it acquire self-replication? | First self-propagating state, dynamics after initiation, survival despite losses. | A hidden seed, apparatus imposing division, the finite growth of FM-002. |
-| E12 | Does an acquired function pass on? | At least two distinguishable variants, transfer with documented provenance, reconstitution of the trait, controls for conditions. | A single attractor, passive carry-over, a shared environment; a transmission mechanism assumed in advance. |
+| E01 | Czy zalążek powstaje sam? | Pierwsze pojawienie się zdefiniowanego stanu przy ustalonym stanie początkowym i czasie. | Początkowy zasiew poniżej detekcji, skażenie, drobne cząstki przechodzące przez filtr, napływ. |
+| E02 | Czy struktura tylko rośnie, czy też się zmienia? | Przebieg składu, struktury i wcześniej określonej funkcji tego samego układu. | Kryształy, agregacja, dojrzewanie osadu, zmiana wielkości bez funkcji. |
+| E03 | Czy pamięta? | Różne historie, takie same późniejsze warunki, odmienny odczyt. | Bierne pozostałości, powolna relaksacja, adsorpcja, znane stany stabilne. |
+| E04 | Czy odnawia funkcję w nowym materiale? | Wymiana materiału mierzona niezależnie (np. znakowanie izotopowe); odtworzenie funkcji w nowych składnikach. | Stare rezerwuary, preferencyjna retencja, jedynie rozcieńczenie; bistabilność FM-001. |
+| E05 | Czy regeneruje działanie? | Powrót ustalonej funkcji po zaburzeniu i identyfikacja przyczynowego sprzężenia. | Ponowne utworzenie przez środowisko; sam kształt nie wystarcza. |
+| E06 | Czy nabywa nową zdolność? | Określona funkcja przed/po reorganizacji, w porównywalnym odczycie, z podanym progiem detekcji. | Gotowy katalizator lub funkcja dostarczona z zewnątrz; wzrost stężenia bez zmiany mechanizmu. |
+| E07 | Czy funkcja A otwiera drogę do funkcji B? | Wykazać przyczynowo, że produkt lub organizacja A umożliwia B; zaburzyć A, sprawdzić przywrócenie efektu. | Wspólne wymuszanie obu funkcji przez otoczenie, korelacja bez przyczynowości. |
+| E08 | Czy funkcje się kumulują? | Osobne pomiary A i B; po zmianie B pozostaje A, z uwzględnieniem kosztów i strat. | Funkcje zastępują się; jedna miara złożoności nie dowodzi progresu. |
+| E09 | Czy nowa funkcja pomaga utrzymać nosiciela? | Zmiana strumienia odnowy, strat lub szansy ustanowienia po przyczynowym zaburzeniu funkcji. | Korzyść rozproszona po środowisku, różna ekspozycja, retencja bez odnowy. |
+| E10 | Czy współdziałanie daje nową funkcję? | Porównać układy osobno i przy wymianie produktów; bilans, identyfikacja wspólnej funkcji. | Więcej materiału lub inne warunki po połączeniu, zwykłe sumowanie efektów. |
+| E11 | Czy nabywa samopowielanie? | Pierwszy stan propagujący się, dynamika po inicjacji, przetrwanie mimo strat. | Ukryty zalążek, aparatura narzucająca podział, skończony rozrost FM-002. |
+| E12 | Czy nabyta funkcja przechodzi dalej? | Co najmniej dwa odróżnialne warianty, transfer z udokumentowanym pochodzeniem, odtworzenie cechy, kontrole warunków. | Jedyny atraktor, bierne przenoszenie, wspólne środowisko; wcześniej założony mechanizm przekazu. |
 
-## Register of existing experiments — a starting point, not an audit of completeness
+## Rejestr już istniejących doświadczeń — punkt wyjścia, nie audyt kompletności
 
-| Source / earlier work | Questions whose parts it concerns | What we do not infer |
+| Źródło / wcześniejsza praca | Pytania, których fragmenty dotyczy | Czego nie wnioskujemy |
 | --- | --- | --- |
-| Wu 2016 (K01) | E01/E02: formation and changes of particles during incubation; E04 only as a question for a future test | Filtration does not remove all potential seeding; no evidence of renewal of function or of heredity. |
-| Chin 1998 (K02); Cosmidis 2016 (K03); McMahon 2019 (K04) | E01/E02 and a control on morphology | This is not a demonstration of accumulation of new functions. |
-| de Jong 2025, [DOI](https://doi.org/10.1002/anie.202504659) | E03: surface history and a retained catalyst | Self-renewing memory was not shown. |
-| Matreux 2024 (K06) | E07/E09 as a mechanism of physical concentration and reactivity | External forcing is not a self-sustaining function. |
-| Jin 2024, [DOI](https://doi.org/10.1021/jacs.4c09114) | E06/E11: switching between non-replicating and replicating states | Transmission of a foldamer variant was not shown; designed chemistry. |
-| Liu 2025, [DOI](https://doi.org/10.1038/s41929-025-01409-3) | E09: a local catalytic effect in already existing replicators | Enrichment of composition is not a rate of formation of life. |
-| Sokolskyi and Baum 2026, [data](https://doi.org/10.5061/dryad.fbg79cp99) | E12: non-genetic transmission of a trait of a vesicle population in a set protocol | New heritable variants were not shown; the raw XLSX files remain unrecomputed in the project. |
-| FM-001 and FM-002 | E03–E05, E11, theoretical controls | Simulations and counterexamples are not new environmental observations. |
+| Wu 2016 (K01) | E01/E02: powstawanie i zmiany cząstek w inkubacji; E04 tylko jako pytanie o przyszły test | Filtracja nie usuwa całego potencjalnego zasiewu; brak dowodu odnowy funkcji lub dziedziczenia. |
+| Chin 1998 (K02); Cosmidis 2016 (K03); McMahon 2019 (K04) | E01/E02 i kontrola morfologii | Nie jest to wykazanie kumulowania nowych funkcji. |
+| de Jong 2025, [DOI](https://doi.org/10.1002/anie.202504659) | E03: historia powierzchni i zatrzymany katalizator | Nie wykazano samoodnawianej pamięci. |
+| Matreux 2024 (K06) | E07/E09 jako mechanizm fizycznej koncentracji i reaktywności | Zewnętrzne wymuszanie nie jest funkcją samopodtrzymywaną. |
+| Jin 2024, [DOI](https://doi.org/10.1021/jacs.4c09114) | E06/E11: przełączanie stanów niereplikującego i replikującego | Nie wykazano przekazania wariantu foldameru; zaprojektowana chemia. |
+| Liu 2025, [DOI](https://doi.org/10.1038/s41929-025-01409-3) | E09: lokalny efekt katalizy w już istniejących replikatorach | Wzbogacenie składu nie jest szybkością powstawania życia. |
+| Sokolskyi i Baum 2026, [dane](https://doi.org/10.5061/dryad.fbg79cp99) | E12: nongenetyczny przekaz cechy populacji pęcherzyków w zadanym protokole | Nie wykazano nowych dziedzicznych wariantów; surowe XLSX pozostają nieprzeliczone w projekcie. |
+| FM-001 i FM-002 | E03–E05, E11, kontrole teoretyczne | Symulacje i kontrprzykłady nie są nowymi obserwacjami środowiskowymi. |
 
-The FM-002 entries are inherited from its report and register and do not mean a new full reading. See [sources](../SOURCES-FM003.md).
+Wpisy FM-002 są dziedziczone z jego raportu i rejestru, nie oznaczają nowej pełnej lektury. Zob. [źródła](../SOURCES-FM003.md).
 
-## Priorities of execution
+## Priorytety wykonania
 
-A. **Theory and existing data:** E03/E06/E07/E09 from FM-A, a model of initiation and losses, sensitivity to size and retention. K01: an audit of the cycles and measures so far; K06: real data on concentration. B. **Distinguishing the mechanism:** E04/E05/E08, comparisons with passive carry-over, renewal of ordinary attractors, external forcing. C. **Heredity:** E11/E12 from FM-B, only after units, transmission and independence are defined. E10 is a supporting study, not an assumption about a mandatory order.
+A. **Teoria i istniejące dane:** E03/E06/E07/E09 z FM-A, model inicjacji i strat, wrażliwość na rozmiar i retencję. K01: audyt dotychczasowych cykli i mierników; K06: rzeczywiste dane o zatężaniu. B. **Rozróżnienie mechanizmu:** E04/E05/E08, porównania z biernym przenoszeniem, odnową zwykłych atraktorów, zewnętrznym wymuszaniem. C. **Dziedziczenie:** E11/E12 z FM-B, dopiero po zdefiniowaniu jednostek, transmisji i niezależności. E10 jest badaniem wspomagającym, nie założeniem o obowiązkowej kolejności.
 
-For each specific experiment, before analysis: initial state, unit of independent replicate, function, threshold and observation window, null model, sources of energy and material, losses, seeding, detectability, criterion of positive and negative result. Do not choose the function after seeing the effect without separately marking the analysis as exploratory.
+Dla każdego konkretnego eksperymentu przed analizą: stan początkowy, jednostka niezależnej próby, funkcja, próg i okno obserwacji, model zerowy, źródła energii i materiału, straty, zasiew, wykrywalność, kryterium wyniku dodatniego i ujemnego. Nie wybierać funkcji po zobaczeniu efektu bez osobnego oznaczenia analizy eksploracyjnej.
 
-### Statuses for further use
+### Statusy do dalszego użycia
 
-proposed / prior-study-identified / data-available / data-unavailable / reanalysed / inconclusive / supported-in-specified-system / rejected-in-specified-system. Keep separate lists of earlier studies, computational projects, proposed laboratory tests and actual results. Record searches without hits as well, with database, date and query. As of today **no new experiments and no new FM-003 simulations have been carried out**.
+proposed / prior-study-identified / data-available / data-unavailable / reanalysed / inconclusive / supported-in-specified-system / rejected-in-specified-system. Prowadzić rozdzielnie listę dawnych badań, projektów obliczeniowych, proponowanych testów laboratoryjnych i faktycznych wyników. Rejestrować również wyszukiwania bez trafień wraz z bazą, datą i zapytaniem. Na dziś **nie wykonano nowych eksperymentów ani nowych symulacji FM-003**.
 
 ## FM-004 additions — proposed, not executed
 

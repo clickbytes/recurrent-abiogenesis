@@ -1,43 +1,43 @@
-# Archaeology of data and classification — FM-003
+# Archeologia danych i klasyfikacji — FM-003
 
-**Aim:** to find material suitable for re-examining function, not to announce classification errors or new organisms automatically. A lack of identification may result from image quality, absence of a reference, an inadequate method, decay or an artefact.
+**Cel:** znaleźć materiał nadający się do ponownego badania funkcji, nie automatycznie ogłaszać błędy klasyfikacji ani nowe organizmy. Brak identyfikacji może wynikać z jakości obrazu, braku wzorca, nieadekwatnej metody, rozkładu lub artefaktu.
 
-## Starting resources
+## Zasoby startowe
 
-| ID | Resource and access | First work | Limitations |
+| ID | Zasób i dostęp | Pierwsza praca | Ograniczenia |
 | --- | --- | --- | --- |
-| D01 | [WHOI/IFCB guide](https://whoigit.github.io/whoi-plankton/) and [IFCB dashboard](https://ifcb-data.whoi.edu/) | Check sizes, versions, access to the image set, classes unknown2, detritus, detritus_clear, fiber, mix, bad; select known controls. | The class guide is not itself the full dataset; the number of images and access to the 3.5 million+ mentioned in the conversation need to be pinned to a specific version. The optical range does not allow observation of the nanometre-scale particles of K01 to be assumed. |
-| D02 | [IODP Expedition 357](https://publications.iodp.org/proceedings/357/357title.html), [summary](https://doi.org/10.14379/iodp.proc.357.101.2017) | Identify images and maps of veins, fractures and cores, and associated chemical data; the expedition recovered about 57 m of core. | Preserved samples and photographs are snapshots, not a course of development; access to physical samples is governed by the repository's rules and was not obtained. |
-| D03 | [Matreux 2024](https://doi.org/10.1038/s41586-024-07193-7), data and code indicated with the publication | Download the version of the data on separation and concentration; reproduce the effect and its uncertainties, set them against losses and the FM-A threshold. | Model fractures; not a measurement of natural abiogenesis. |
-| D04 | [ChemOrigins](https://chemorigins.bact.wisc.edu/), [pinned data](https://github.com/brunocuevas/chemorigins-data/tree/a08a1bf72ef8ddd22ea0bb993bd75724fb27f769) | Fill in conditions for a small, source-justified module; use the FM-001/002 audits. | A reaction graph is not enough; absence of an entry is not chemical impossibility. |
-| D05 | [PANGAEA](https://www.pangaea.de/) | Find specific datasets on water and mineral chemistry, sediment samples and hydrothermal settings, then record DOIs and sample identifiers. | A portal, not a curated dataset; no specific records have been downloaded yet. |
-| D06 | [Wu 2016](https://doi.org/10.1038/srep28817) | First the full text, supplements, source data and a citation search. | Parts of the results and methods were checked; tables of raw measurements were not recovered; renewal of function was not shown. |
+| D01 | [WHOI/IFCB guide](https://whoigit.github.io/whoi-plankton/) i [IFCB dashboard](https://ifcb-data.whoi.edu/) | Sprawdzić rozmiary, wersje, dostęp do zbioru obrazów, klasy unknown2, detritus, detritus_clear, fiber, mix, bad; dobrać znane kontrole. | Przewodnik klas nie jest samym pełnym zbiorem; liczba obrazów i dostęp do 3,5 mln+ z rozmowy wymagają przypięcia do konkretnej wersji. Zakres optyki nie pozwala zakładać obserwacji cząstek nanometrowych K01. |
+| D02 | [IODP Expedition 357](https://publications.iodp.org/proceedings/357/357title.html), [summary](https://doi.org/10.14379/iodp.proc.357.101.2017) | Zidentyfikować obrazy i mapy żył, szczelin, rdzeni oraz powiązane dane chemiczne; ekspedycja pozyskała około 57 m rdzeni. | Utrwalone próbki i zdjęcia są migawkami, nie przebiegiem rozwoju; dostęp do fizycznych próbek podlega zasadom repozytorium i nie został uzyskany. |
+| D03 | [Matreux 2024](https://doi.org/10.1038/s41586-024-07193-7), dane i kod wskazane przy publikacji | Pobrać wersję danych o separacji i zatężaniu; odtworzyć efekt oraz niepewności, zestawić ze stratami i progiem FM-A. | Modelowe szczeliny; nie pomiar naturalnej abiogenezy. |
+| D04 | [ChemOrigins](https://chemorigins.bact.wisc.edu/), [pinned data](https://github.com/brunocuevas/chemorigins-data/tree/a08a1bf72ef8ddd22ea0bb993bd75724fb27f769) | Uzupełnić warunki dla małego źródłowo uzasadnionego modułu; wykorzystać audyty FM-001/002. | Graf reakcji nie wystarcza; brak wpisu nie jest chemiczną niemożliwością. |
+| D05 | [PANGAEA](https://www.pangaea.de/) | Odnaleźć konkretne zbiory o chemii wody i minerałów, próbkach osadów i środowiskach hydrotermalnych, następnie zapisać DOI i identyfikatory próbek. | Portal, nie wyselekcjonowany zbiór; nie pobrano jeszcze konkretnych rekordów. |
+| D06 | [Wu 2016](https://doi.org/10.1038/srep28817) | Najpierw pełny tekst, suplementy, źródłowe dane i kwerenda cytowań. | Sprawdzono fragmenty wyników i metodyki, nie odzyskano tabel surowych pomiarów; nie wykazano odnowy funkcji. |
 
-## Search terms and areas
+## Hasła i obszary szukania
 
 unknown particles, unclassified objects, unidentified structures, detritus, abiotic aggregates, unassigned peaks, artifacts, biomorphs, mineral-organic particles, colloids, chemical gardens, self-assembly, history dependence, functional memory, autocatalysis, adsorption, nucleation, phase separation, templating, chemical heredity, nanoparticle growth, serial filtration, vesicle selection.
 
-Search sources in colloid chemistry, mineralogy, geochemistry, microscopy, oceanography, systems chemistry, astrobiology and origin-of-life research. For each query: database, date, exact words, range of years and language, inclusion/exclusion rule, deduplication, number of results and stage of reading. Do not infer the novelty of the project from the absence of a result in a single search engine.
+Przeszukiwać źródła z chemii koloidów, mineralogii, geochemii, mikroskopii, oceanografii, chemii układów, astrobiologii i badań pochodzenia życia. Dla każdej kwerendy: baza, data, dokładne słowa, zakres lat i język, reguła włączenia/wyłączenia, deduplikacja, liczba wyników i etap odczytu. Nie wnioskować o nowości projektu z braku wyniku w pojedynczej wyszukiwarce.
 
-## Blind image pilot (plan, not carried out)
+## Ślepy pilotaż obrazów (plan, nie wykonano)
 
-After confirming availability and optics, preselect 200 images from each of five predefined classes: two types of uncertain/debris, non-biological material, a known biological object, and a fifth control class matched to the instrument. The proposal of five classes and 1000 images is a pilot budget, not a computed statistical power. The final classes and counts must be frozen before evaluation, after availability is checked; avoid changing criteria after the results.
+Po potwierdzeniu dostępności i optyki wybrać wstępnie 200 obrazów z każdej z pięciu wcześniej zdefiniowanych klas: dwa typy niepewnych/odpadów, materiał niebiologiczny, znany obiekt biologiczny i piąta klasa kontrolna dopasowana do urządzenia. Propozycja pięciu klas i 1000 obrazów to budżet pilotażu, nie obliczona moc statystyczna. Ostateczne klasy i liczebności należy zamrozić przed oceną, po sprawdzeniu dostępności; unikać zmiany kryteriów po wynikach.
 
-1. Record sample identifiers, instrument, settings, resolution, field of view, trigger thresholds, range of detectable sizes and sample preparation.
-2. Randomise within classes with a fixed seed; keep cruise, time, sample and batch identifiers. Do not split linked images of the same sample between training and test sets.
-3. Hide the classes from the evaluation (keep the original labels in a separate table). Fix the morphological criteria before review: size, shape, boundaries, repeatability, possible artefact; use known controls and an assessment of uncertainty. Do not assign the label “life” on the basis of an image.
-4. If algorithmic clustering is used, freeze the method and validate it on separate samples. Report assignment errors and an unresolved class, not a ranking of biological unusualness.
-5. Reveal the labels and compare the results. A repeatable object recognised in different independent samples justifies checking data on composition and time; it does not prove the formation of new life.
-6. If there are no dynamic data, record that function and origin cannot be resolved, rather than inferring them from the image. If the instrument does not cover the sizes of the objects sought, close this application and look for suitable archives.
+1. Zapisać identyfikatory próbek, urządzenie, ustawienia, rozdzielczość, pole widzenia, progi wyzwolenia, zakres wykrywalnych rozmiarów i przygotowanie materiału.
+2. Losować w ramach klas z ustalonym seedem; zachować identyfikatory rejsu, czasu, próbki i partii. Nie dzielić powiązanych obrazów tej samej próbki między zbiory uczenia i testu.
+3. Ukryć klasy przed oceną (oryginalne etykiety zachować w osobnej tabeli). Ustalić kryteria morfologiczne przed przeglądem: rozmiar, kształt, granice, powtarzalność, możliwy artefakt; użyć znanych kontroli i oceny niepewności. Nie nadawać etykiety „życie” na podstawie obrazu.
+4. W razie stosowania grupowania algorytmicznego zamrozić metodę i walidować na odrębnych próbkach. Raportować błędy przypisania i klasę nierozstrzygniętą, nie ranking biologicznej niezwykłości.
+5. Odsłonić etykiety i porównać wyniki. Powtarzalny obiekt rozpoznawany w różnych niezależnych próbkach uzasadnia sprawdzenie danych o składzie i czasie; nie dowodzi powstawania nowego życia.
+6. Jeśli nie ma danych dynamicznych, zapisać nierozstrzygalność funkcji i pochodzenia, zamiast wnioskować je z obrazu. Jeżeli aparatura nie obejmuje rozmiarów poszukiwanych obiektów, zamknąć to zastosowanie i szukać odpowiednich archiwów.
 
-### Recording format for each observation
+### Format zapisu każdej obserwacji
 
 ID | dataset/version | sample/event | original_label | blind_label | detector/size_range | image_or_signal_ref | conventional_explanation | unresolved_reason | available_time_series/composition | proposed_test | source_read_level | status.
 
-Keep positive results, ordinary explanations and all exclusions. Do not collect only suspicious examples. Do not replace source documentation with illustrative images from a search engine.
+Przechowywać wyniki dodatnie, zwykłe wyjaśnienia i wszystkie wykluczenia. Nie zbierać wyłącznie podejrzanych przykładów. Nie zastępować źródłowej dokumentacji obrazami ilustracyjnymi z wyszukiwarki.
 
-## Current state and next actions
+## Stan obecny i kolejne działania
 
-The register is open; no dataset download, image labelling, digitisation of plots or request for samples was carried out in FM-003. Priority: D06/K01 and D03/K06; D01 is a separate pilot at optical scale; D02/D05 help select samples and link them to natural conditions. D04 remains a mechanistic resource.
+Rejestr otwarty; nie wykonano pobierania zbiorów, oznaczania obrazów, digitalizacji wykresów ani wniosku o próbki w FM-003. Priorytet: D06/K01 oraz D03/K06; D01 jest osobnym pilotażem na skalę optyczną, D02/D05 pomagają wybrać próbki i powiązać je z warunkami naturalnymi. D04 pozostaje zasobem mechanistycznym.
 
-See [candidates](../candidates/README.md), [experiments](../experiments/README.md), [source register](../SOURCES-FM003.md).
+Zob. [kandydaci](../candidates/README.md), [eksperymenty](../experiments/README.md), [rejestr źródeł](../SOURCES-FM003.md).
