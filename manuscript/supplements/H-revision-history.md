@@ -8,6 +8,18 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 4.3
+
+The author said they had no idea how to answer the question version 4.2 had put to them. They were right not to: it should never have been put. **The criterion Q-029 asked for was already written in Section 1.4 and had been wired to nothing**, for longer than any other defect this project has found in itself.
+
+| Change | Cut |
+| --- | --- |
+| **Section 1.4's four meanings of *new* existed in exactly one file: the one defining them.** Not in the three-part test, not in a claim, not in a register record, not in a decision. The section names the four, says the evidence levels do not catch the difference between them, and says conflating them is the commonest way a claim in this field is overstated — and then nothing could compute it, so the conflation it warns about went uncaught in the paper's own material. Its third meaning covers **both** of the cases that prompted Q-029, in one sentence: pre-existing material transmitting its variants a different way, *or several partners forming one reproducing organisation*. Conditional replication and the composite case, both already named | against |
+| **Joined up, as D-0022.** Every register record carries a `novelty` field; the validator requires it and refuses the strong sense; the test of Section 4.3 gains a fourth part requiring any origin claim to state which meaning it reaches. Parts 1 to 3 are satisfiable by an event in which nothing began, which version 4.2 established — part 4 is what stops such an event being read as abiogenesis | neutral |
+| **The distribution, computed rather than asserted: one record new to science, one a new heritable state, five new units of propagation, fourteen undetermined, and none in the strong sense.** It is the clearest statement of the paper's position it has. The title claims the fourth meaning; the entire evidence base sits at the second and third, which Section 1.4 says are not the beginning of a living system | against |
+| **The paper's only properly measured rate is of something its own definitions exclude from being an origin.** Section 4.1 called the yeast prion figure heredity coming into existence, repeatedly, under measurement. Section 1.4 defines that as its second meaning and says it is not the beginning of a living system. Two sections had been saying opposite things about the same number since an early version; corrected in 4.1's text, with what the figure does establish stated instead | against |
+| Q-029 reduced from a question the author could not answer to one they can, with a table of costs: **third meaning or fourth.** Nothing else in that question can be settled first. The misfiled item in `TODO.md` is replaced and the misfiling recorded — `[decide]` is for scope and variant, not for inventing criteria, which is analysis and was mine | neutral |
+
 #### Version 4.2
 
 The author asked whether anything sometimes replicates and sometimes does not. It does, in quantity, and **the record contained nothing about it**: no mention of defective interfering genomes, lysogeny, prophages or virophages anywhere in the claims, conjectures, register, questions, threads or manuscript, and one incidental use of the word *helper*. The class is the largest thing this project has overlooked, and it makes the central category harder to state rather than easier.

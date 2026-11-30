@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-32 of 103 steps complete across 29 questions.
+34 of 108 steps complete across 29 questions.
 
 ## The dependency graph
 
@@ -72,10 +72,15 @@ Full entry: [`questions/Q-001.md`](questions/Q-001.md)
 Closes when: - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part…
 
 - [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
-- [ ] Decide whether the test of Section 4.3 gains a fourth part [decide]
-- [ ] Record, per register record, what replication is conditional on
+- [x] The test of Section 4.3 gains a fourth part (D-0022)
+- [x] Record, per register record, which of the four meanings of *new* it reaches (D-0022)
+- [ ] Record, per register record, what its replication is conditional on
 - [ ] Establish whether any measured rate of appearance of conditionally competent replicons exists, in units with a denominator
 - [ ] State the consequence for V12 in Supplement F, as a decision if it changes the variant's standing
+- [ ] [decide] Third meaning or fourth: see the table above
+- [ ] Obtain Miller, Ingmer and Cohen 1995 in full
+- [ ] Record what each record's replication is conditional on
+- [ ] Build the negative control set: things that pass parts 1 to 3 and are known not to be beginnings
 
 Full entry: [`questions/Q-029.md`](questions/Q-029.md)
 

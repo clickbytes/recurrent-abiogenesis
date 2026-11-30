@@ -91,15 +91,28 @@ CASES = [
          rel="questions/Q-004.md",
          find="status: open", repl="status: closed",
          says="Q-004.md"),
-    # This case sets a record TO level 4 as well as removing its source, so
-    # that it exercises the rule rather than a fact about the register. The
-    # first version only deleted the source, and stopped testing anything the
-    # moment v3.9 left the paper with no record at level 4 at all.
+    # The levels cases have broken twice, both times because the edit depended
+    # on the shape of the lines around it: once when v3.9 left the paper with
+    # no record at level 4, and again when v4.3 inserted a field between the
+    # two lines being matched. Every case below changes ONE token and depends
+    # on nothing else in the file. M2 is a record with no source, so raising
+    # its level is enough to fire the rule.
     dict(check="levels",
-         rel="register/L3.md",
-         find="level: 3\nsignatures: []\ncites: [jain2020]",
-         repl="level: 4\nsignatures: []",
-         says="L3.md"),
+         rel="register/M2.md",
+         find="level: 3", repl="level: 4",
+         says="M2.md"),
+    dict(check="levels",
+         rel="register/M2.md",
+         find="level: 3", repl="level: four",
+         says="not one of"),
+    dict(check="levels",
+         rel="register/M2.md",
+         find="novelty: undetermined", repl="novelty: strong",
+         says="strong sense"),
+    dict(check="levels",
+         rel="register/M2.md",
+         find="novelty: undetermined", repl="novelty: brand-new",
+         says="brand-new"),
     # Two cases for the text check, one per defect it exists for. Both defects
     # reached a tagged version in v3.6 and stayed for three.
     dict(check="text",

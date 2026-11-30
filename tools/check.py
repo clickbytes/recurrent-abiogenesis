@@ -50,7 +50,7 @@ REQUIRED = {
     "decision": ["id", "kind", "title", "status", "introduced"],
     "question": ["id", "kind", "title", "status", "threads"],
     "conjecture": ["id", "kind", "clues"],
-    "record": ["id", "kind", "entity", "origin", "level", "signatures"],
+    "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty"],
 }
 RETIRED = ["paper.md", "supplements.md", "references.md"]
 SCAN_SKIP = ("build", "sources", ".git")
@@ -254,6 +254,11 @@ def main():
     # D as no sequence ever obtained, listed but never ranked. A plain integer
     # is the ordinary case. A typo here used to pass silently.
     LEVELS = {"1": 1, "2": 2, "2-3": 3, "3": 3, "4": 4, "N": None}
+    # Section 1.4 names four meanings of "new" and says the evidence levels do
+    # not catch the difference between them. From v4.3 every record states
+    # which it reaches, so a level can no longer be read as a claim about
+    # origination. "undetermined" is the register's own reason for existing.
+    NOVELTY = ("science", "state", "unit", "strong", "undetermined")
     for path, fm, _ in records:
         if not fm:
             continue
@@ -271,13 +276,23 @@ def main():
         if top == 4 and not atoms.aslist(fm, "cites"):
             fail("levels", "%s claims evidentiary level 4 and names no source in "
                            "its frontmatter" % path)
+        nov = str(fm.get("novelty", ""))
+        if nov not in NOVELTY:
+            fail("levels", "%s has novelty %r, which is not one of %s"
+                 % (path, nov, ", ".join(NOVELTY)))
+        elif nov == "strong":
+            fail("levels", "%s claims abiogenesis in the strong sense; no record "
+                           "in this paper may, and Section 1.4 says why" % path)
     if not failed("levels"):
         at4 = sum(1 for _, fm, _ in records
                   if fm and LEVELS.get(str(fm.get("level"))) == 4)
         sourced = sum(1 for _, fm, _ in records if fm and atoms.aslist(fm, "cites"))
+        from collections import Counter as _C
+        nov = _C(str(fm.get("novelty")) for _, fm, _ in records if fm)
         ok("levels", "%d records use the level vocabulary; %d at level 4, each "
-                     "naming its source; %d of %d name any source"
-           % (len(records), at4, sourced, len(records)))
+                     "naming its source; %d of %d name any source; novelty %s"
+           % (len(records), at4, sourced, len(records),
+              ", ".join("%s=%d" % kv for kv in sorted(nov.items()))))
 
     # text
     # Two defects that reached a tagged version in v3.6 and stayed for three:
