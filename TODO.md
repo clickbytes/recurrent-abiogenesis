@@ -41,7 +41,13 @@ Recorded on 30 November 2026 at the `premerge-*` tags, before any branch is merg
 - All seven reproduction commands of the track ran and passed. `analysis/fm007/reanalyse_chung2020.py` writes its JSON output with the platform's line endings, so running it on Windows marks the file as changed with no number different.
 - ~~The merged directories are outside the validator except for the track's questions.~~ **Zamknięte w wersji 5.1.1.** Sprawdzenie `research` obejmuje 77 plików metod: 349 lokalnych odnośników i 49 odwołań do głównego rejestru, bez żadnego zepsutego w chwili dodania. To pierwszy z pięciu warunków D-0024.
 - **Tagi `v5.1.1` i `en-final` stoją na niepełnym commicie.** Stan jest poprawny, ale jego linia wersji mówi 5.1 i nie ma w nim wiersza historii; oba braki uzupełnia wersja 5.1.2. Tagów nie przesunięto. Przyczyna: commit, tag i wypchnięcie połączone średnikiem z krokiem, który się nie powiódł.
-- **Tłumaczenie jeszcze się nie zaczęło.** D-0025 ustala język, `SLOWNIK.md` terminy. Kolejność: najpierw narzędzia (mapa nagłówków sekcji, komunikaty, narzędzie porównujące z `en-final`), potem rekordy, potem manuskrypt po wyborze osi hipotezy, na końcu dokumentacja i tor pamięci funkcjonalnej. Ten plik też jest jeszcze po angielsku.
+- **Tłumaczenie: narzędzia gotowe (wersja 5.2), treść jeszcze nie.** Stan mierzy `python tools/translation_check.py en-final`. Znalezione przy tłumaczeniu narzędzi i nienaprawiane w tym przebiegu:
+  - Cztery wzorce w narzędziach czytają angielski tekst z plików, które są jeszcze po angielsku, i muszą zmienić się razem z nimi: nagłówek wersji i wiersz nagłówka tabeli w Suplemencie H, linia wersji w `manuscript/00-front.md` (wszystkie w `tools/compile.py`) oraz słowa „not yet” w `sources/audit/README.md`.
+  - Brief ma w stałym tekście liczby wpisane ręcznie (zakres od 5,5 do 219 i „pięć rzeczy”). Reguła mówi, że liczba wpisana dwa razy się rozjeżdża; powinny być obliczane albo związane w `manuscript/EXPECT.json`.
+  - Opis poleceń drukowany przez `life.py` bez argumentów jest docstringiem modułu i jest po angielsku; tak samo docstringi i komentarze wszystkich narzędzi oraz `analysis/`.
+  - Ryciny generowane (`figures/*.svg`) mają angielskie etykiety, a `analysis/make_figures.py` angielskie komunikaty.
+  - Kierunki zmian w historii (`against`, `for`, `neutral`, `mixed`) i nagłówek `| Change | Cut |` zostają po angielsku jako wartości słownikowe, dopóki czytają je narzędzia.
+- **Dalszy porządek tłumaczenia.** D-0025 ustala język, `SLOWNIK.md` terminy. Kolejność: najpierw narzędzia (mapa nagłówków sekcji, komunikaty, narzędzie porównujące z `en-final`), potem rekordy, potem manuskrypt po wyborze osi hipotezy, na końcu dokumentacja i tor pamięci funkcjonalnej. Ten plik też jest jeszcze po angielsku.
 
 **On `master` itself (`premerge-master`, v5.0).**
 

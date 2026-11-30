@@ -50,6 +50,11 @@ URL = re.compile(r"https?://[^\s|)\]}>\"']+")
 CODE = re.compile(r"`[^`\n]+`")
 IDENT = re.compile(r"(?<![\w-])(?:FM-)?(?:Q-?\d{2,3}|D-?\d{3,4}|T-\d{2}|W-?\d{1,2}|ENT-\d{3})\b")
 NUMBER = re.compile(r"\d+")
+# Jedyna liczba, która ma prawo różnić się od odniesienia: bieżący numer
+# wersji pracy, podany raz, w jednym pliku. Każda zamknięta wersja go zmienia,
+# więc bez tego wyjątku narzędzie zgłaszałoby brak po każdym podbiciu wersji.
+VERSION_FILE = "manuscript/00-front.md"
+VERSION_LINE = re.compile(r"(?:Version|Wersja) \d+(?:\.\d+)*\.")
 
 
 def git_show(ref, rel):
@@ -117,8 +122,11 @@ def invariants(text):
     return inv
 
 
-def compare(reference, current):
+def compare(reference, current, rel=""):
     """Zwraca (braki, przybytki) jako listy opisów."""
+    if rel == VERSION_FILE:
+        reference = VERSION_LINE.sub("", reference, count=1)
+        current = VERSION_LINE.sub("", current, count=1)
     ref = invariants(reference)
     cur = invariants(current)
     missing, added = [], []
@@ -156,6 +164,7 @@ def self_test():
         ("zmieniony DOI", pl.replace("abc.1", "abc.2"), True),
         ("zgubiony wiersz tabeli", pl.replace("| 1 | 2 |\n", ""), True),
         ("przetłumaczony kod", pl.replace("`life stat`", "`life stan`"), True),
+        ("numer wersji poza plikiem wersji", pl + "Wersja 9.9.\n", False),
     ]
     bad = 0
     for name, text, should_fail in cases:
@@ -192,7 +201,7 @@ def main(argv):
         if reference == current:
             untouched.append(rel)
             continue
-        missing, added = compare(reference, current)
+        missing, added = compare(reference, current, rel)
         if missing or (strict and added):
             failed.append((rel, missing, added))
         elif added:

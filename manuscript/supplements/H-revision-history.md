@@ -8,6 +8,20 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.2
+
+Pierwszy przebieg tłumaczenia: narzędzia. Żaden rekord i żadna sekcja manuskryptu nie zmieniły się; zmienił się język, w którym narzędzia mówią, i powstało sprawdzenie, którym będzie mierzone tłumaczenie treści.
+
+| Change | Cut |
+| --- | --- |
+| **Narzędzie porównujące z `en-final` istnieje i zostało zobaczone, jak zawodzi** (D-0025, punkt 7). `tools/translation_check.py` tylko czyta i porównuje plik po pliku to, co nie zależy od języka: ciągi cyfr, DOI, adresy, identyfikatory rekordów, fragmenty kodu, pola rekordu poza prozą oraz liczbę przekreśleń, wierszy tabel, nagłówków i kroków. Autotest na sztucznych przykładach: wierne tłumaczenie przechodzi, siedem rodzajów zgubienia jest wykrywanych | neutral |
+| **Pierwsza wersja tego narzędzia zawiodła na prawdziwych danych, zanim cokolwiek sprawdziła.** Zgadywała język pliku po polskich znakach, żeby wiedzieć, czy przecinek jest dziesiętny, i w pliku mieszanym odczytała sto tysięcy jako ułamek, zgłaszając dwa braki, których nie było. Liczby są teraz porównywane jako ciągi cyfr bez separatorów. Cena jest zapisana w narzędziu: zapis z przecinkiem i zapis z kropką tej samej grupy cyfr są nieodróżnialne | against |
+| **Konsola tej maszyny przerywała program na pierwszym polskim znaku.** Wyjście było kodowane w cp1252. Wszystkie narzędzia piszą teraz w UTF-8, a te, które czytają wyjście innych — testy negatywne, bramka commitu i jej test — czytają je w UTF-8; inaczej znacznik niepowodzenia dochodziłby do nich zniekształcony i bramka przestałaby cokolwiek cytować | neutral |
+| Jedna mapa nagłówków sekcji w `tools/atoms.py`, zgodna ze `SLOWNIK.md`. Narzędzia pytają o sekcję nadal nazwą angielską i znajdują ją pod nagłówkiem angielskim albo polskim, więc rekordy można tłumaczyć rodzaj po rodzaju bez chwili, w której przestają być czytane | neutral |
+| Walidator, jego testy, bramka commitu, `build.py`, `life.py`, generatory i brief mówią po polsku. Trzydzieści przypadków negatywnych nadal pokazuje swoje sprawdzenie, osiem ścieżek bramki zachowuje się jak przedtem, każde z trzynastu poleceń `life` zostało uruchomione. Wartości słownikowe — statusy, rodzaje rekordów, kierunki zmian — drukują się tak, jak są zapisane | neutral |
+| **Zbudowane dokumenty są od tej wersji mieszane językowo**: nagłówki tabel i stałe zdania po polsku, wiersze z rekordów po angielsku. To stan przejściowy przewidziany w D-0025; kończy go tłumaczenie rekordów | neutral |
+| Brief ma w stałym tekście trzy liczby wpisane ręcznie: zakres wymaganego prawdopodobieństwa wykrycia i słowo „pięć” przed listą pięciu wniosków. Zostały przetłumaczone bez zmiany, bo tłumaczenie nie jest redakcją; to, że nie są obliczane, jest zapisane w `TODO.md` | neutral |
+
 #### Version 5.1.2
 
 Decyzja o języku i naprawa księgowości poprzedniej wersji. Od tego wpisu historia jest pisana po polsku. Kierunek zmiany w ostatniej kolumnie zostaje na razie w dotychczasowym zapisie, bo odczytują go narzędzia.
