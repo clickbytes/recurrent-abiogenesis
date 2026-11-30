@@ -1,6 +1,6 @@
 # Functional memory before template replication
 
-**Branch research programme, current iteration FM-006 — 2026-11-30. Research notes and reproducible analyses. No peer review of the branch results.**
+**Branch research programme, current iteration FM-007 — 2026-11-30. Research notes and reproducible analyses. No peer review of the branch results.**
 
 This programme develops the original question of [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis/tree/master): is life still arising, and did it ever stop? It moves the search upstream, to processes that may precede hereditary propagation. It does not redefine ordinary chemistry as life or replace H0a, H0b, S1–S3, or the main manuscript's origination-rate question.
 
@@ -14,6 +14,11 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
+| [FM-007-PL.md](FM-007-PL.md) | Same-object/material/function audit, original isotope-workbook reanalysis and a carrier-specific next step. |
+| [FM-007 methodological report](reports/fm007-linked-renewal.md) | Separates co-observed exchange/function from excluding the residual-old-material explanation; minimum linked record. |
+| [SOURCES-FM007.md](SOURCES-FM007.md) | Natural, synthetic, biological and inorganic comparisons, reading levels, archive limits and supplement corrections. |
+| [analysis/fm007/README.md](analysis/fm007/README.md) | Original Chung Fig. 2 XLSX, checksummed reanalysis, conditional identifiability illustration and retrieval record. |
+| [FM-007-PLAN.md](FM-007-PLAN.md) | Search protocol recorded after initial discovery and before quantitative reanalysis. |
 | [FM-006-PL.md](FM-006-PL.md) | Empirical transfer and pre-feed contrasts, threshold sensitivity, natural gel and mineral-source audits. |
 | [K02 follow-up on individual marine gels](reports/k02-single-gel-renewal.md) | Natural gel attachment, repeated recovery of one fibre, and a nine-particle time-series comparison. Identifies the missing measurement of active polymer replacement. |
 | [FM-006-PLAN.md](FM-006-PLAN.md) | Original candidate search plan and closure conditions. |
@@ -54,6 +59,7 @@ node research/functional-memory/analysis/fm004/model.js
 node research/functional-memory/analysis/fm005/model.js
 python research/functional-memory/analysis/fm006/audit.py --check
 python research/functional-memory/analysis/fm006/vesicles.py --check
+python research/functional-memory/analysis/fm007/reanalyse_chung2020.py
 python life.py work --fm
 ```
 
@@ -79,6 +85,8 @@ python life.py work --fm
 - FM-006 results (2026-11-30). Incorporated the parent v4.8 question rules. Recovered original droplet and vesicle workbooks. In one vesicle run a selection contrast was present before feeding in every generation with an unambiguous pair of readings. The published droplet assays distinguish two optical thresholds. K02 supplies a measured control for objects leaving and returning to the detection window. The tested archives leave functional renewal and independent origin unresolved. [Report](FM-006-PL.md).
 
 - K02 verification (2026-11-30). Independently checked the reported attachment and fibre observations and reproduced all nine values in the Alcolombri comparison from the original workbook. Clarified that the repeated fibre response does not itself measure material age. The current publisher and PMC workbooks have identical checksums; the depth correction does not change this time-based comparison. The next archive must link the same organisation, function and old/new active material. FM-Q10 remains open. Direction: against the sufficiency of functional recovery as evidence of renewal; neutral on independent origins. [Verification](reports/k02-single-gel-renewal.md#independent-verification-and-next-comparison--2026-11-30).
+
+- FM-007 (2026-11-30): audited linked object identity, active-material age and function. Reproduced an original isotope/functional comparator, identified tracer and sample-linkage limits in close gel systems, and defined the residual-material test without requiring complete replacement. Natural-gel renewal, historical memory and independent origin remain unestablished by these data. [Results](FM-007-PL.md). No main-register regrading follows from this work.
 
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 

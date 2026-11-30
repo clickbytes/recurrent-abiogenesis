@@ -63,3 +63,7 @@ With a filled table, `python analysis/error_load.py path/to/table.csv` prints th
 ## Functional-memory K02 verification
 
 The [K02 report](../research/functional-memory/reports/k02-single-gel-renewal.md) compares relative sinking speed at the last hourly midpoint shared by nine particle trajectories. Run `python research/functional-memory/analysis/fm006/biogel_sinking.py <source-workbook.xlsx>` on the original Alcolombri Source Data 1 linked in that report. The script checks the input checksum. The [independent rerun](../research/functional-memory/analysis/fm006/biogel-sinking-verification.txt) records the source version, command, output and publisher-correction check. It verifies the descriptive comparison, not renewal of a gel's active material. The workbook is downloaded separately and is not modified by the script.
+
+## Functional-memory FM-007 material/function audit
+
+The [FM-007 calculation](../research/functional-memory/analysis/fm007/README.md) reads the original, committed Chung Fig. 2 workbook. Run `python research/functional-memory/analysis/fm007/reanalyse_chung2020.py`. It checks the source hash, recomputes group-level isotope and activity ratios, records the source's dispersion formulas and evaluates a separately labelled conditional old-material illustration. It does not infer a paired trajectory, whole-carrier replacement fraction or natural origin. [Polish results](../research/functional-memory/FM-007-PL.md) and [source audit](../research/functional-memory/SOURCES-FM007.md).

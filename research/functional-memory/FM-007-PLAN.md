@@ -31,3 +31,7 @@ Reanalysis is conditional on obtaining original source values and adequate metad
 Search primary studies and linked archives in four bounded areas: natural microgels and extracellular matrices; synthetic gels and active compartments; inorganic catalyst exchange controls; and, if useful, reconstituted biological networks as a positive measurement reference. Keep query strings, reading levels, access failures and close alternatives in the source ledger. Reviews may locate originals but cannot establish a primary result.
 
 Complete the iteration with a source-by-observation comparison, reproducible calculations where informative, a plain-language synthesis and one prioritised next measurement or archive. If no source links the three observations, specify which link is missing in each close case. Do not convert a bounded search into a universal absence claim. Keep the results on the existing research branch and verify the remote commit after publication.
+
+## Completion record — 2026-11-30
+
+Executed in [FM-007-PL.md](FM-007-PL.md), with the [source-by-observation audit](SOURCES-FM007.md), [linked-record method](reports/fm007-linked-renewal.md) and [original-workbook calculation](analysis/fm007/README.md). Only Chung Fig. 2 received numerical reanalysis. Close gel records remain partial; the search does not establish a natural case or a universal absence. This completion note does not retroactively change the above plan or its timing.

@@ -35,7 +35,7 @@ The main manuscript and validated record remain on `master`. Separate research b
 
 | Branch | Scope | Status |
 | --- | --- | --- |
-| [Functional memory before template replication](research/functional-memory/README.md) | History-dependent chemical organisation, material renewal and acquisition of transmission capacity. | [FM-006 results](research/functional-memory/FM-006-PL.md). Optical persistence, well-to-well transfer and the limits of evidence for renewal. |
+| [Functional memory before template replication](research/functional-memory/README.md) | History-dependent chemical organisation, material renewal and acquisition of transmission capacity. | [FM-007 results](research/functional-memory/FM-007-PL.md). Same-object/material/function audit, original isotope data and the next carrier-specific test. |
 
 Each track preserves its assumptions, negative results, provenance and unresolved questions. Results return to the main record only after review against the original hypothesis and its evidentiary criteria. Opening a track does not close any outstanding main-programme work.
 
