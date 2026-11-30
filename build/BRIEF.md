@@ -118,30 +118,30 @@ Który z nich jest pracą, to otwarta decyzja, w `questions/Q-029.md`. **Żaden 
 
 Datowane, numerowane, nigdy nieusuwane. Przeformułowanie sprzeczne z którąś z nich wymaga własnej decyzji.
 
-- **D-0001** Split the claim into three strengths
-- **D-0002** Grade clues on two axes, not one
-- **D-0003** Trace the ancestry of the capacity to replicate, not of the sequence
-- **D-0004** Require a three-part test of any claimed origin
-- **D-0005** Pose the question as a bound on a rate
-- **D-0006** Demote the classes and strengths from gates to axes
-- **D-0007** Demote H0b to one explanation among several
-- **D-0008** Bar the counting of entities as evidence about origins
-- **D-0009** Withdraw the cluster-count criterion *(superseded)*
-- **D-0010** Reclassify the retrozyme count as not reproducible
-- **D-0011** Admit no new record while a named comparison stands undone
-- **D-0012** Narrow Line 14 to its descriptive form
-- **D-0013** Track three histories, not two
-- **D-0014** Admit a known DNA counterpart as an asset, on a separate track
-- **D-0015** Calibrate detection before estimating any rate
-- **D-0016** Treat replication as a relation, not a property
-- **D-0017** Make the discriminating quantity rate and repeatability, not provenance
-- **D-0018** A closed vessel converts influx into a measurable background, and does not remove it
-- **D-0019** Name what Q-022 measures, and make cis against trans its primary axis
-- **D-0020** Record that the rate model forbids S2 wherever S3 fails, and do not repair it in the same version
-- **D-0021** Variant V12 cannot support V10: acquisitions of competence and independent origins are different counts
-- **D-0022** Join the four meanings of new to the test and the records, and require every record to state which it reaches
-- **D-0023** Split the output and not the record: two documents, one register, one validator
-- **D-0024** Bring the research branches into master as method directories, not as evidence, and do not call the integration finished until the whole is consistent
+- **D-0001** Rozdzielić twierdzenie na trzy siły
+- **D-0002** Oceniać przesłanki na dwóch osiach, nie na jednej
+- **D-0003** Śledzić rodowód zdolności do replikacji, a nie sekwencji
+- **D-0004** Wymagać trzyczęściowego testu każdego zgłaszanego początku
+- **D-0005** Postawić pytanie jako ograniczenie tempa
+- **D-0006** Zdegradować klasy i siły z bramek do osi
+- **D-0007** Zdegradować H0b do jednego wyjaśnienia spośród kilku
+- **D-0008** Zakazać liczenia obiektów jako dowodu o początkach
+- **D-0009** Wycofać kryterium liczby klastrów *(superseded)*
+- **D-0010** Przeklasyfikować liczbę retrozymów jako nieodtwarzalną
+- **D-0011** Nie przyjmować nowego wpisu, dopóki nazwane porównanie stoi niewykonane
+- **D-0012** Zawęzić Linię 14 do jej postaci opisowej
+- **D-0013** Śledzić trzy historie, nie dwie
+- **D-0014** Dopuścić znany odpowiednik DNA jako atut, na osobnym torze
+- **D-0015** Skalibrować wykrywanie przed oszacowaniem jakiegokolwiek tempa
+- **D-0016** Traktować replikację jako relację, a nie właściwość
+- **D-0017** Uczynić wielkością rozróżniającą tempo i powtarzalność, a nie pochodzenie
+- **D-0018** Naczynie zamknięte zamienia napływ w mierzalne tło i go nie usuwa
+- **D-0019** Nazwać to, co mierzy Q-022, i uczynić cis wobec trans jego główną osią
+- **D-0020** Zapisać, że model tempa zakazuje S2 wszędzie tam, gdzie zawodzi S3, i nie naprawiać go w tej samej wersji
+- **D-0021** Wariant V12 nie może wspierać V10: nabycia kompetencji i niezależne początki to różne liczby
+- **D-0022** Połączyć cztery znaczenia słowa „nowy” z testem i z rekordami oraz wymagać, by każdy wpis podawał, które osiąga
+- **D-0023** Rozdzielić wynik, a nie zapis: dwa dokumenty, jeden rejestr, jeden walidator
+- **D-0024** Wprowadzić gałęzie badawcze do master jako katalogi metod, a nie jako dowody, i nie nazywać integracji zakończoną, dopóki całość nie jest spójna
 - **D-0025** Językiem repozytorium jest polski; wersja angielska istnieje tylko w tagach
 
 ## 5. Rejestr
