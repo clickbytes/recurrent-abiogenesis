@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.6**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.6.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -80,15 +80,11 @@ The hypothesis is neither refuted nor supported. The work below is ordered by wh
 
 ## 1. Needs the author first
 
-**[decide] Clues 6.1, 6.4 and 6.6: a source, or a lower certainty.** Found while translating, recorded in 5.4, put here in 5.4.7. Each carries certainty A ("undisputed in the literature") or B ("published and not contradicted") with `cites: []`, and each says its source is this paper's own reasoning or a property of the method. Certainty C is defined as "disputed, or our own inference", which is what the fields say. 6.1 (A2) and 6.6 (B2) are two of the nine discriminating clues; 6.4 is B1, and its standard explanation begins "Our inference".
+**Clues 6.1, 6.4 and 6.6: resolved in version 5.6.1 by citing a source for each** (option A of the `[decide]` put in 5.4.7, taken under the author's general approval of 1 December 2026). Each clue now cites one publication, and none of the three grades changed. What is left open, and is weaker than it looks:
 
-| Option | What changes | Cost |
-| --- | --- | --- |
-| **A. Find and cite a published source for each** | `cites` and `sources` of three clues; grades unchanged if the source supports the sentence as written | Reading, not tools; each source enters `references.bib` with its reading level. The sentences are ordinary facts (enzyme handedness, the prion's discovery through disease, marker-gene filters in genome pipelines), so sources should exist. If one does not support the sentence as written, that clue falls to option B |
-| **B. Lower to C** | 6.1 A2→C2, 6.6 B2→C2, 6.4 B1→C1; three edits in data each (skill `regrade`): the atom, `manuscript/EXPECT.json`, and the sentences "seven A2, one B2 and one C2" and the Section 6 prose | The count of discriminating clues at A2 falls from seven to six and B2 from one to none; the abstract's description of the discriminating evidence changes |
-| **C. Leave as is, with the inconsistency stated** | One sentence in each clue's Grade saying the certainty is assigned without a citable source | A grade that contradicts its own definition stays on two of the nine clues that carry the argument |
-
-Recommendation: **A**, falling back to B clue by clue. A is the only option that can keep the grades honestly, and the validator already refuses a claim that cites nothing without saying why.
+- All three sources were reached as **search extracts**, not read. The annotations in `references.bib` quote what each extract supports and nothing more.
+- **Clue 6.6 is only half sourced.** Bowers et al. 2017 supports that assemblies are judged by expected marker genes. Nothing cited supports its second half, that sequences with no database match are set aside.
+- In 6.1 and 6.4 the source supports the observation; the sentence that turns it into an argument (every survey is a survey of two polymers; a harmless prion would never have been noticed) is this paper's inference. If the certainty grade is meant to cover the inference, C is still the honest grade, and that remains the author's call.
 
 
 These block more than any item of work does.
@@ -215,7 +211,7 @@ Kept here so that this file is not read as the whole picture.
 
 The translation was reverted, but these concern the records themselves, not the translation.
 
-- Clues 6.1, 6.4 and 6.6 carry certainty A or B (put to the author as a `[decide]` in section 1, version 5.4.7) ("uncontested in the literature", "published") with an empty `cites` field and a source described as a property of the method or as our own inference.
+- Clues 6.1, 6.4 and 6.6 carry certainty A or B (put to the author as a `[decide]` in 5.4.7; sources cited in 5.6.1, see section 1) ("uncontested in the literature", "published") with an empty `cites` field and a source described as a property of the method or as our own inference.
 - ~~Clue 11.1 cites Li et al. 2010 in its text; that work is in neither its `cites` nor its `sources`.~~ **Fixed in 5.4.6:** `li2010` was already in `references.bib`.
 - ~~Q-024: the status line in the body says `proposed`, the field says `answered`; all three steps are unchecked, and the last section says the question was refuted in version 4.0.~~ **Fixed in 5.4.6:** the field `answered` was right; the body line and the refuted claim are struck.
 - ~~Q-021: "Where it stands" gives L4 at level 3; the record has been at level 2 since version 3.6. A table row says Chetverin 1997 supplied the rate; the correction is several sections later and the row is not struck through.~~ **Fixed in 5.4.6.**

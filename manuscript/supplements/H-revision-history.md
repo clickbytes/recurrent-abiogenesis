@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.6.1
+
+| Change | Cut |
+| --- | --- |
+| **Clues 6.1, 6.4 and 6.6 cite a publication each**, where they had carried certainty A or B with no source. Two of them, 6.1 and 6.6, are among the nine discriminating clues. No grade changed. The sources: a paper on mirror-image PCR for the strict chiral specificity of polymerases, Prusiner 1982 for the prion's discovery through disease, and the MIMAG standard for judging assemblies by marker genes | neutral |
+| **All three were reached as search extracts, not read, and one clue is only half sourced.** Nothing cited supports the second half of 6.6, that sequences with no database match are set aside. In 6.1 and 6.4 the source supports the observation and not the inference drawn from it. Recorded in the annotations and in `TODO.md`, because a citation added to keep a grade is exactly where this project has overstated before | against |
+
 #### Version 5.6
 
 | Change | Cut |

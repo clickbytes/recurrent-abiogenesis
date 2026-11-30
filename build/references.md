@@ -18,6 +18,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`satelliterecords`** — GenBank and ENA records DQ975201.1, M30588.1, D10037.1, D10038.1 and Z75876.1
 - **`prjna1129866`** — ENA study PRJNA1129866: 41 runs, 27 RNA-seq, 8 whole-genome and 6 amplicon, for positive and negative derivatives of Streptococcus sanguinis with medium controls `[search-extract]`
 - **`ictvcode`** — International Committee on Taxonomy of Viruses: the International Code of Virus Classification and Nomenclature `[search-extract]`
+- **`mirrorimagepcr`** — Mirror-image polymerase chain reaction `[search extract]`
 - **`krakow1969`** —  `[secondary]`
 - **`wassenegger1994`** —  `[secondary]`
 - **`altmann1994`** —  `[secondary]`
@@ -67,6 +68,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`blount2018`** — Contingency and determinism in evolution: replaying life's tape
 - **`borges2022`** — Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes
 - **`bos2014`** — Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis
+- **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[search extract]`
 - **`caetanoanolles2023`** — A critical analysis of the current state of virus taxonomy `[abstract]`
 - **`catalan2019`** — Parsimonious scenario for the emergence of viroid-like replicons de novo
 - **`cervera2016`** — Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs `[abstract]`
@@ -176,6 +178,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`ochman1999`** — Calibrating bacterial evolution
 - **`perezalvarez2003`** — A new satellite RNA variant in cucumber mosaic virus isolate P1 `[abstract]`
 - **`pinheiro2012`** — Synthetic genetic polymers capable of heredity and evolution `[abstract]`
+- **`prusiner1982`** — Novel proteinaceous infectious particles cause scrapie `[search extract]`
 - **`randau2005`** — Nanoarchaeum equitans creates functional tRNAs from separate genes for their 5'- and 3'-halves
 - **`raoult2008`** — Nanobacteria are mineralo fetuin complexes
 - **`ratcliff2012`** — Experimental evolution of multicellularity

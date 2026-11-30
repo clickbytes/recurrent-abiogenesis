@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.6. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.6.1. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -619,12 +619,12 @@ A second lineage built on DNA would show up in shotgun sequencing as abundant se
 
 | No. | Clue | Reading under the hypothesis | Standard explanation | Grade | Tag | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 6.1 | Sequencing enzymes are specific to natural DNA and RNA of one handedness. Every survey of the biosphere is a survey of those two polymers. | For most conceivable kinds of new life the search effort so far is close to zero, so absence of detection carries almost no information. | Nothing suggests such kinds exist, and a method cannot be faulted for not finding what may not be there. | A2 | S2 | Method property |
+| 6.1 | Sequencing enzymes are specific to natural DNA and RNA of one handedness. Every survey of the biosphere is a survey of those two polymers. | For most conceivable kinds of new life the search effort so far is close to zero, so absence of detection carries almost no information. | Nothing suggests such kinds exist, and a method cannot be faulted for not finding what may not be there. | A2 | S2 | Method property; Mirror-image polymerase chain reaction (PMC5643884) |
 | 6.2 | Obelisks are present in about 7% of human stool and half of oral samples analysed, and were unknown until 2024. Inocles occur in 74% of people and were unseen before long-read sequencing. | Common hereditary entities stay hidden for decades in the most studied habitat on Earth. | Technical limits, now overcome. | A1 | S2 | Zheludev et al. 2024; Kiguchi et al. 2025 |
 | 6.3 | A structure-aware search found 161,979 putative RNA virus species, most of them already present in public databases. | The data we hold contain life-like entities that nobody recognised. | All of them share one polymerase gene and belong to known viruses, which is the opposite of an unplaceable find. | A1 | S2 | Hou et al. 2024 |
-| 6.4 | The one known heredity without nucleic acid, the prion, was discovered through disease. | A harmless equivalent would never have been noticed. | Our inference; no harmless equivalent outside cells is known. | B1 | S2 | Section 6 |
+| 6.4 | The one known heredity without nucleic acid, the prion, was discovered through disease. | A harmless equivalent would never have been noticed. | Our inference; no harmless equivalent outside cells is known. | B1 | S2 | Section 6; Prusiner 1982 |
 | 6.5 | A bacterium engineered with a swapped genetic code resists all tested viruses and exchanges no genes. | A natural system with another code would be isolated from the biosphere, neither eaten nor infected, and invisible through gene exchange. | An engineered case with no natural counterpart. | A2 | S2 | Nyerges et al. 2023 |
-| 6.6 | Genome pipelines reject assemblies that lack expected marker genes and set aside sequences with no database match. | The filter removes exactly what a new origin would look like. | Most rejected material is artefact, and treating it otherwise would flood every study with noise. | B2 | S2 | Method property |
+| 6.6 | Genome pipelines reject assemblies that lack expected marker genes and set aside sequences with no database match. | The filter removes exactly what a new origin would look like. | Most rejected material is artefact, and treating it otherwise would flood every study with noise. | B2 | S2 | Method property; Bowers et al. 2017 |
 
 **Upgrade test.** Add a defined artificial entity, for example vesicles containing mirror-image nucleic acid, to a real sample and record at which stage of a standard pipeline it disappears. Count labelled particles and compare with particles that yield assignable reads; the labelling and sorting methods for this are established and the comparison has not been reported in this form (Supplement G.2). This is step 8 of the programme and the only step that could convert this whole line from argument into measurement.
 

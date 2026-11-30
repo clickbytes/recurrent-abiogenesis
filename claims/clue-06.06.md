@@ -7,10 +7,10 @@ discriminates: 2
 strength: S2
 status: recorded
 introduced: v1.7-or-earlier
-cites: []
-uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
+cites: [bowers2017]
 sources:
   - "Method property"
+  - "Bowers et al. 2017"
 ---
 
 ## What was observed

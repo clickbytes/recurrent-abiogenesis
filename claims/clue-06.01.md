@@ -7,10 +7,10 @@ discriminates: 2
 strength: S2
 status: recorded
 introduced: v1.7-or-earlier
-cites: []
-uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
+cites: [mirrorimagepcr]
 sources:
   - "Method property"
+  - "Mirror-image polymerase chain reaction (PMC5643884)"
 ---
 
 ## What was observed

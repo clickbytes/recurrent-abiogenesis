@@ -7,10 +7,10 @@ discriminates: 1
 strength: S2
 status: recorded
 introduced: v1.7-or-earlier
-cites: []
-uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
+cites: [prusiner1982]
 sources:
   - "Section 6"
+  - "Prusiner 1982"
 ---
 
 ## What was observed
