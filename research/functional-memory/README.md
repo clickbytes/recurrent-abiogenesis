@@ -15,6 +15,7 @@ The working candidate is **functional memory**: a history-dependent organisation
 | File | Purpose |
 | --- | --- |
 | [FM-006-PL.md](FM-006-PL.md) | Empirical transfer and pre-feed contrasts, threshold sensitivity, natural gel and mineral-source audits. |
+| [K02 follow-up on individual marine gels](reports/k02-single-gel-renewal.md) | Natural gel attachment, repeated recovery of one fibre, and a nine-particle time-series comparison. Identifies the missing measurement of active polymer replacement. |
 | [FM-006-PLAN.md](FM-006-PLAN.md) | Original candidate search plan and closure conditions. |
 | [Master v4.5–4.8 cross-audit](reports/master-cross-audit-2026-11-30.md) | Review of field setting, transfer null, lineage pruning and exposure; arithmetic checks, no merge. |
 | [VARIANTS-PL.md](VARIANTS-PL.md) | Polish taxonomy of precursor pathways, alternative explanations, rare/conditional propagation and testable scenarios. |
