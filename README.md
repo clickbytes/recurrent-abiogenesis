@@ -23,6 +23,16 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 
 Start with the abstract. It states the claim, then the six results that run against it.
 
+## Research branches
+
+The main manuscript and validated record remain on `master`. Separate research branches develop and test auxiliary mechanisms without silently changing the central hypothesis or its standards of evidence.
+
+| Branch | Scope | Status |
+| --- | --- | --- |
+| [Functional memory before template replication](research/functional-memory/README.md) | Theory-first study of history-dependent chemical organisation, material renewal and possible transitions to heredity. | FM-001: theoretical counterexample and research questions; no natural origin established. |
+
+See the [main branch](https://github.com/clickbytes/recurrent-abiogenesis/tree/master) for the canonical compendium. This branch's provisional results are not merged into the manuscript; positive and negative outcomes are recorded equally.
+
 ## Asking the repository about itself
 
 173 records across six kinds, and `git diff` shows text where the question is usually about meaning. `python life.py` answers that:

@@ -1,0 +1,16 @@
+Toy model; dimensionless; no empirical parameters.
+b = 1/14; g = 250/63
+x* = 1/10; derivative = -0.396825; stable; flux J = 1/10
+x* = 3/10; derivative = 0.238095; unstable; flux J = 3/10
+x* = 3/5; derivative = -0.595238; stable; flux J = 3/5
+High/low flux ratio = 6
+Turnover time | original material (%) | active-fraction gap (feedback on) | gap (feedback off)
+ 0.000000 |  100.000000 | 0.500000 | 0.500000
+ 1.000000 |   36.787944 | 0.500000 | 0.171259
+ 3.000000 |    4.978707 | 0.500000 | 0.020092
+ 5.000000 |    0.673795 | 0.500000 | 0.002357
+ 4.605170 |    1.000000 | 0.500000 | 0.003598
+ 6.907755 |    0.100000 | 0.500000 | 0.000305
+Feedback-off equilibrium = 1/15
+After 5 units with feedback off: low history 0.066824; high history 0.069181
+Checks passed: exact roots, stability, bounded dynamics, integration, passive-relaxation law.
