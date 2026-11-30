@@ -1,0 +1,70 @@
+<EXPERIMENT_SET>
+<EXPERIMENT accession="SRX6793896" alias="AF_SOL_895_12" center_name="SUB6219242" broker_name="NCBI">
+  <IDENTIFIERS>
+    <PRIMARY_ID>SRX6793896</PRIMARY_ID>
+    <SUBMITTER_ID namespace="SUB6219242">AF_SOL_895_12</SUBMITTER_ID>
+  </IDENTIFIERS>
+  <TITLE>RNA-Seq of T7 RNAP reactions seeded with a predefined DNA pool that had been treated with hot alkali (Experiment/Result: RNAs replicated by T7 RNAP can originate through partial instruction from DNA seeds), Reaction in tube format</TITLE>
+  <STUDY_REF accession="SRP220140">
+    <IDENTIFIERS>
+      <PRIMARY_ID>SRP220140</PRIMARY_ID>
+      <SUBMITTER_ID namespace="SUB6219242">bp0</SUBMITTER_ID>
+    </IDENTIFIERS>
+  </STUDY_REF>
+  <DESIGN>
+    <DESIGN_DESCRIPTION>library_source= in vitro RNA population; For RNA-seq library preparation, there are four main molecular biology steps: 1) 3 ligation of ssDNA adapter to RNA, 2) Reverse transcription (using a primer that is complementary to the ssDNA adapter used in step 1), 3) Circularization of cDNA and 4) PCR. For each sample we sequenced, we used gel electrophoresis to visualize and extract intermediate products during library preparation following each of the steps of 3 ligation, reverse transcription and PCR; fastq data uploaded corresponds to raw data after demultiplexing (adapters not trimmed in uploaded data); further details on library preparation, data processing, size selection of RNAs for sequencing, and adapter sequences including molecular barcode sequences and positions,  can be found in the associated manuscript; this sample was initially sequenced as part of MiSeq run AF_SOL_895 and subsequently re-sequenced as part of MiSeq runs AF_SOL_897, AF_SOL_898, AF_SOL_899, AF_SOL_903, AF_SOL_904 and AF_SOL_905 for greater sequencing depth--the uploaded data consists of a concatenation of reads from all the MiSeq runs</DESIGN_DESCRIPTION>
+    <SAMPLE_DESCRIPTOR accession="SRS5335823">
+      <IDENTIFIERS>
+        <PRIMARY_ID>SRS5335823</PRIMARY_ID>
+        <SUBMITTER_ID namespace="pda|nimit@stanford.edu">Seeded with hot alkali-treated DNA pool, Tube T7 RNAP Reaction, 1 day time point (Figure 5)</SUBMITTER_ID>
+      </IDENTIFIERS>
+    </SAMPLE_DESCRIPTOR>
+    <LIBRARY_DESCRIPTOR>
+      <LIBRARY_NAME>AF_SOL_895_12</LIBRARY_NAME>
+      <LIBRARY_STRATEGY>OTHER</LIBRARY_STRATEGY>
+      <LIBRARY_SOURCE>OTHER</LIBRARY_SOURCE>
+      <LIBRARY_SELECTION>size fractionation</LIBRARY_SELECTION>
+      <LIBRARY_LAYOUT>
+        <PAIRED/>
+      </LIBRARY_LAYOUT>
+    </LIBRARY_DESCRIPTOR>
+  </DESIGN>
+  <PLATFORM>
+    <ILLUMINA>
+      <INSTRUMENT_MODEL>Illumina MiSeq</INSTRUMENT_MODEL>
+    </ILLUMINA>
+  </PLATFORM>
+  <EXPERIMENT_LINKS>
+    <EXPERIMENT_LINK>
+      <XREF_LINK>
+        <DB>ENA-SAMPLE</DB>
+        <ID>SRS5335823</ID>
+      </XREF_LINK>
+    </EXPERIMENT_LINK>
+    <EXPERIMENT_LINK>
+      <XREF_LINK>
+        <DB>ENA-SUBMISSION</DB>
+        <ID>SRA955173</ID>
+      </XREF_LINK>
+    </EXPERIMENT_LINK>
+    <EXPERIMENT_LINK>
+      <XREF_LINK>
+        <DB>ENA-FASTQ-FILES</DB>
+        <ID><![CDATA[https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRX6793896&result=read_run&fields=run_accession,fastq_ftp,fastq_md5,fastq_bytes]]></ID>
+      </XREF_LINK>
+    </EXPERIMENT_LINK>
+    <EXPERIMENT_LINK>
+      <XREF_LINK>
+        <DB>ENA-SUBMITTED-FILES</DB>
+        <ID><![CDATA[https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRX6793896&result=read_run&fields=run_accession,submitted_ftp,submitted_md5,submitted_bytes,submitted_format]]></ID>
+      </XREF_LINK>
+    </EXPERIMENT_LINK>
+  </EXPERIMENT_LINKS>
+  <EXPERIMENT_ATTRIBUTES>
+    <EXPERIMENT_ATTRIBUTE>
+      <TAG>ENA-STATUS</TAG>
+      <VALUE>PUBLIC</VALUE>
+    </EXPERIMENT_ATTRIBUTE>
+  </EXPERIMENT_ATTRIBUTES>
+</EXPERIMENT>
+</EXPERIMENT_SET>

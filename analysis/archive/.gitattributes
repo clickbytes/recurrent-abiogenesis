@@ -1,0 +1,6 @@
+# Preserve the exact bytes in downloaded records, extracts and historical scripts.
+jain/*.xml -text
+jain/*.json -text
+tara/*.json -text
+mineral-function/iron-exchange/openalex.json -text
+literature/helpers/*.py -text -whitespace

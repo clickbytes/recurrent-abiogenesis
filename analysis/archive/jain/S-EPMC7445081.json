@@ -1,0 +1,378 @@
+{
+  "accno" : "S-EPMC7445081",
+  "attributes" : [ {
+    "name" : "DataSource",
+    "value" : "Europe PMC"
+  }, {
+    "name" : "Title",
+    "value" : "Transcription polymerase-catalyzed emergence of novel RNA replicons."
+  }, {
+    "name" : "ReleaseDate",
+    "value" : "2020-01-01"
+  }, {
+    "name" : "AttachTo",
+    "value" : "EuropePMC"
+  } ],
+  "section" : {
+    "type" : "Study",
+    "attributes" : [ {
+      "name" : "Title",
+      "value" : "Transcription polymerase-catalyzed emergence of novel RNA replicons."
+    }, {
+      "name" : "Abstract",
+      "value" : "Transcription polymerases can exhibit an unusual mode of regenerating certain RNA templates from RNA, yielding systems that can replicate and evolve with RNA as the information carrier. Two classes of pathogenic RNAs (hepatitis delta virus in animals and viroids in plants) are copied by host transcription polymerases. Using in vitro RNA replication by the transcription polymerase of T7 bacteriophage as an experimental model, we identify hundreds of new replicating RNAs, define three mechanistic hallmarks of replication (subterminal de novo initiation, RNA shape-shifting, and interrupted rolling-circle synthesis), and describe emergence from DNA seeds as a mechanism for the origin of novel RNA replicons. These results inform models for the origins and replication of naturally occurring RNA genetic elements and suggest a means by which diverse RNA populations could be propagated as hereditary material in cellular contexts."
+    } ],
+    "files" : [ {
+      "path" : "NIHMS1619025-supplement-Supplement.pdf",
+      "size" : 10741669,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S1.xlsx",
+      "size" : 10260,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S10.xlsx",
+      "size" : 36405,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S2.xlsx",
+      "size" : 8985,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S3.xlsx",
+      "size" : 10124,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S4.xlsx",
+      "size" : 9027,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S5.xlsx",
+      "size" : 29499,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S6.xlsx",
+      "size" : 11100,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S7.xlsx",
+      "size" : 10198,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S8.xlsx",
+      "size" : 13483,
+      "type" : "file"
+    }, {
+      "path" : "NIHMS1619025-supplement-Table_S9.xlsx",
+      "size" : 15254,
+      "type" : "file"
+    } ],
+    "subsections" : [ {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "NIGMS NIH HHS"
+      }, {
+        "name" : "grant_id",
+        "value" : "R01 GM037706"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "NIGMS NIH HHS"
+      }, {
+        "name" : "grant_id",
+        "value" : "T32 GM008412"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "National Science Centre, Poland"
+      }, {
+        "name" : "grant_id",
+        "value" : "UMO-2016/21/P/NZ1/01085"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "NIAID NIH HHS"
+      }, {
+        "name" : "grant_id",
+        "value" : "R01 AI134611"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "National Institutes of Health"
+      }, {
+        "name" : "grant_id",
+        "value" : "R01AI134611"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "NIGMS NIH HHS"
+      }, {
+        "name" : "grant_id",
+        "value" : "R35 GM122579"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "National Institutes of Health"
+      }, {
+        "name" : "grant_id",
+        "value" : "R35GM122579"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "National Science Foundation"
+      }, {
+        "name" : "grant_id",
+        "value" : "DBI-1548297"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "National Science Foundation"
+      }, {
+        "name" : "grant_id",
+        "value" : "ECCS-1542152"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "National Institutes of Health"
+      }, {
+        "name" : "grant_id",
+        "value" : "R01GM37706"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "Stanford University"
+      }, {
+        "name" : "grant_id",
+        "value" : "Stanford Graduate Fellowship"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "NIGMS NIH HHS"
+      }, {
+        "name" : "grant_id",
+        "value" : "R01 GM110591"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "Jane B. Kempner Postdoctoral Fellowship"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "NIGMS NIH HHS"
+      }, {
+        "name" : "grant_id",
+        "value" : "R35 GM130366"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "National Institutes of Health"
+      }, {
+        "name" : "grant_id",
+        "value" : "R35GM130366"
+      } ]
+    }, {
+      "type" : "Funding",
+      "attributes" : [ {
+        "name" : "Agency",
+        "value" : "National Institutes of Health"
+      }, {
+        "name" : "grant_id",
+        "value" : "T32GM008412"
+      } ]
+    }, {
+      "type" : "Publication",
+      "attributes" : [ {
+        "name" : "Journal",
+        "value" : "Science (New York, N.Y.)"
+      }, {
+        "name" : "Volume",
+        "value" : "368(6487)"
+      }, {
+        "name" : "Pages",
+        "value" : "eaay0688"
+      }, {
+        "name" : "Publication date",
+        "value" : "2020 Apr"
+      } ],
+      "links" : [ [ {
+        "url" : "10.1126/science.aay0688",
+        "attributes" : [ {
+          "name" : "Type",
+          "value" : "DOI"
+        } ]
+      }, {
+        "url" : "10.1126/science.aay0688",
+        "attributes" : [ {
+          "name" : "Type",
+          "value" : "DOI"
+        } ]
+      }, {
+        "url" : "PMC7445081",
+        "attributes" : [ {
+          "name" : "Type",
+          "value" : "PMC"
+        } ]
+      }, {
+        "url" : "32217750",
+        "attributes" : [ {
+          "name" : "Type",
+          "value" : "PMID"
+        } ]
+      } ] ]
+    }, {
+      "accno" : "a1",
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Jain N"
+      }, {
+        "name" : "affiliation",
+        "value" : "o1",
+        "reference" : true
+      } ]
+    }, {
+      "accno" : "a2",
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Blauch LR"
+      }, {
+        "name" : "affiliation",
+        "value" : "o2",
+        "reference" : true
+      } ]
+    }, {
+      "accno" : "a3",
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Szymanski MR"
+      }, {
+        "name" : "ORCID",
+        "value" : "0000-0001-9452-8508"
+      }, {
+        "name" : "affiliation",
+        "value" : "o3",
+        "reference" : true
+      } ]
+    }, {
+      "accno" : "a4",
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Das R"
+      }, {
+        "name" : "ORCID",
+        "value" : "0000-0001-7497-0972"
+      }, {
+        "name" : "affiliation",
+        "value" : "o4",
+        "reference" : true
+      } ]
+    }, {
+      "accno" : "a5",
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Tang SKY"
+      }, {
+        "name" : "ORCID",
+        "value" : "0000-0003-1465-2432"
+      }, {
+        "name" : "affiliation",
+        "value" : "o2",
+        "reference" : true
+      } ]
+    }, {
+      "accno" : "a6",
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Yin YW"
+      }, {
+        "name" : "affiliation",
+        "value" : "o3",
+        "reference" : true
+      } ]
+    }, {
+      "accno" : "a7",
+      "type" : "Author",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Fire AZ"
+      }, {
+        "name" : "ORCID",
+        "value" : "0000-0001-6217-8312"
+      }, {
+        "name" : "affiliation",
+        "value" : "o5",
+        "reference" : true
+      } ]
+    }, {
+      "accno" : "o4",
+      "type" : "Organization",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Department of Biochemistry, Stanford University School of Medicine, Stanford, CA 94305, USA."
+      } ]
+    }, {
+      "accno" : "o2",
+      "type" : "Organization",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Department of Mechanical Engineering, Stanford University, Stanford, CA 94305, USA."
+      } ]
+    }, {
+      "accno" : "o1",
+      "type" : "Organization",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Department of Pathology, Stanford University School of Medicine, Stanford, CA 94305, USA."
+      } ]
+    }, {
+      "accno" : "o5",
+      "type" : "Organization",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Department of Pathology, Stanford University School of Medicine, Stanford, CA 94305, USA. afire@stanford.edu."
+      } ]
+    }, {
+      "accno" : "o3",
+      "type" : "Organization",
+      "attributes" : [ {
+        "name" : "Name",
+        "value" : "Department of Pharmacology and Toxicology, University of Texas Medical Branch, Galveston, TX 77555, USA."
+      } ]
+    } ]
+  },
+  "type" : "submission"
+}
