@@ -14,6 +14,7 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
+| [Master v4.5–4.8 cross-audit](reports/master-cross-audit-2026-11-30.md) | Review of field setting, transfer null, lineage pruning and exposure; arithmetic checks, no merge. |
 | [FM-006-PLAN.md](FM-006-PLAN.md) | Next planned iteration: source-led candidate search and functional renewal tests; not executed. |
 | [VARIANTS-PL.md](VARIANTS-PL.md) | Polish taxonomy of precursor pathways, alternative explanations, rare/conditional propagation and testable scenarios. |
 | [FM-005-PL.md](FM-005-PL.md) | Polish synthesis: renewal, rare division, finite pools and functional noncopying carriers. |
@@ -67,6 +68,8 @@ node research/functional-memory/analysis/fm005/model.js
 - FM-005 conceptual supplement (2026-11-30): catalogued independent axes of precursor origin, form, maintenance, functional change, propagation, transmission and detectability, including failure/recovery alternatives. Planning only; no new empirical inference.
 
 - FM-006 plan (2026-11-30): systematic comparison of real systems against the variant catalogue; priorities K02, mineral chemistry and noncopying functional carriers. Planned only, no new results.
+
+- FM-006 preparatory cross-audit: reviewed master v4.5–4.8 (pinned `cd4fc58c84f6b367d4a3c669a988ee1436028f25`); verified transfer threshold, neutral founder-count distribution and prospective episode arithmetic, recorded Last Chance Lake as a setting to audit rather than an origin candidate. FM-006 remains planned; earlier source retrieval gaps open.
 
 ## Integration policy (branch-local decision FM-D001, 2026-11-30)
 

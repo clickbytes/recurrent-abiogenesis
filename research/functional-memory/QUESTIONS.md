@@ -108,3 +108,7 @@ Do not treat the variant catalogue as closure of the previous questions. FM-Q20 
 ## FM-006 planning note
 
 See [FM-006-PLAN.md](FM-006-PLAN.md) for the next source-led work order. FM-005 remains the last completed analytical iteration. No new question status or evidence grade is changed by recording this plan.
+
+## FM-006 preparatory cross-audit
+
+See [master cross-audit](reports/master-cross-audit-2026-11-30.md). Master Q-031 identifies a prospective field setting and a transition-specific denominator, not an origin observation. Preserve data-only scope and all open questions. Add near-threshold transient transmission and neutral genealogical pruning to controls for FM-Q05/Q08/Q19/Q21/Q22; use FM-Q15 measured opportunities. No status is closed and no new candidate life record is created. FM-006 is still planned. External raw tables and source supplements not retrieved here.
