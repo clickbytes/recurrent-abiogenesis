@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.6.4
+
+| Change | Cut |
+| --- | --- |
+| **Nine sources under the discriminating clues have a recorded reading level, and it is the lowest that is honest: search extract.** Before this, seven of the nine clues that carry the argument rested on sources with no reading level at all. None of the nine sources was read; each annotation quotes what the extract supports | neutral |
+| **Three wordings in discriminating clues were not confirmed by the extracts.** Clue 10.1 says Diener found no unequivocal evidence of ancient origin and suggested a recent de novo origin; the extract supports only that he no longer regards viroids as primordial fossils. Clue 3.3 says obelisks have no sequence or structural similarity to any known agent; the extract does not carry those words. Clue 9.1 says the cell came from a worm at 1,240 m; not in the extract. None is regraded: an extract that lacks a sentence does not show the paper lacks it. Recorded in `TODO.md` as needing the full text | against |
+| For clue 4.3, graded as undisputed, a later review calls the cited paper's argument contested. Recorded, not regraded | against |
+
 #### Version 5.6.3
 
 | Change | Cut |

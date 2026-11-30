@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.6.3**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.6.4**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -227,3 +227,13 @@ The translation was reverted, but these concern the records themselves, not the 
 ## Register records without a source, after version 5.6.2
 
 Nine records cited nothing. **Five now cite a source**: M2, M3, P3, P4 and X1. All the new sources are at search-extract level, and P3 and P4 rest on one 2026 preprint whose title and authors are not in hand. **Four still cite nothing, each with its attempt written in the record**: P5 (papers identified by author and year only), R4 (not found by name), R5 (a lead whose acronym is unconfirmed) and R3 (no name to search by).
+
+## The sources under the nine discriminating clues, after version 5.6.4
+
+Each of the nine now rests on at least one source with a recorded reading level. **The level is "search extract" for every one: none was read.** `python life.py provenance` still flags all nine, correctly. Three wordings in the clues were not confirmed by the extracts and need the full text before they are relied on:
+
+- **10.1**: that Diener "found no unequivocal evidence of ancient origin and suggested that they may have evolved de novo more recently". The extract supports only that he no longer regards viroids as primordial fossils and places them after LUCA.
+- **3.3**: "no sequence or structural similarity to any known agent", in those words. The second source of this clue, `obeliskhotspring2026`, was not looked up in this pass and has no reading level.
+- **9.1**: "collected from a worm at 1,240 m depth".
+
+Two are supported in nearly the clue's own words: 4.3 (Leipe et al. 1999) and 7.1 (Moody et al. 2024). For 4.3 a later review calls the paper's argument contested, which bears on a certainty of A.

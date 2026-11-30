@@ -631,8 +631,8 @@ def cmd_provenance(args):
     weak = sum(1 for r in disc if r[4] < 2)
     if weak:
         print()
-        print("  " + DIM + "%d of the %d discriminating clues rest on sources whose"
-              "\n  reading level is unrecorded or absent. That is the defect that"
+        print("  " + DIM + "%d of the %d discriminating clues rest on sources read no"
+              "\n  further than a search extract, or not at all. That is the defect that"
               "\n  cost the register three level 4 records in v3.6, in the place"
               "\n  where it carries the argument." % (weak, len(disc)) + OFF)
     return 0

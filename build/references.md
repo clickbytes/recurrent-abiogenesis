@@ -10,7 +10,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 | `abstract` | 32 |
 | `search-extract` | 5 |
 | `secondary` | 28 |
-| `unstated` | 123 |
+| `unstated` | 114 |
 
 ## Entries
 
@@ -85,7 +85,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`davies2009`** — Signatures of a shadow biosphere
 - **`dellanno2004`** —  `[full-text]`
 - **`digiulio2009`** — Formal proof that the split genes of tRNAs of Nanoarchaeum equitans are an ancestral character
-- **`diener2016`** — Viroids: "living fossils" of primordial RNAs? Biol
+- **`diener2016`** — Diener, T. O. (2016). Viroids: "living fossils" of primordial RNAs? Biol. Direct 11, 15. `[search extract]`
 - **`drake1991`** — A constant rate of spontaneous mutation in DNA-based microbes
 - **`duchene2016`** — Duchene, S. et al. (2016). Genome-scale rates of evolutionary change in bacteria. Microb. Genom. 2, e000094. (dagger) `[abstract]`
 - **`dvorak2014`** — Synechococcus: 3 billion years of global dominance
@@ -94,7 +94,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`endo2025`** — Cell-free RNA in seawater `[full-text]`
 - **`fontana1998`** — Continuity in evolution: on the nature of transitions
 - **`forgia2023`** — Hybrids of RNA viruses and viroid-like elements replicate in fungi
-- **`gago2009`** — Extremely high mutation rate of a hammerhead viroid
+- **`gago2009`** — Gago, S. et al. (2009). Extremely high mutation rate of a hammerhead viroid. Science 323, 1308. `[search extract]`
 - **`rnatemplated2025`** — A general RNA-templated RNA extension activity of {E. coli} RNA polymerase `[full text]`
 - **`ghafari2021`** — A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses
 - **`gianni2026`** — A self-replicating ribozyme of 45 nucleotides
@@ -138,7 +138,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`kretsch2025`** — Naturally ocurring large RNA nanostructures
 - **`krupovic2017`** — Multiple origins of viral capsid proteins from cellular ancestors
 - **`krupovic2019`** — Origin of viruses: primordial replicators recruiting capsids from hosts
-- **`kuo2009`** — Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria
+- **`kuo2009`** — Kuo, C.-H. and Ochman, H. (2009). Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria. Biol. Direct 4, 35. `[search extract]`
 - **`kvist2013`** — Barcoding in the dark? Mol `[abstract]`
 - **`lamarck1809`** — Philosophie zoologique
 - **`lamichhaney2018`** — Rapid hybrid speciation in Darwin's finches
@@ -148,7 +148,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`lee2023`** — Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs
 - **`viroiddb2022`** — {ViroidDB}: a database of viroids and viroid-like circular {RNAs} `[secondary]`
 - **`legendre2018`** — Pandoravirus celtis illustrates the microevolution processes at work in the giant Pandoraviridae genomes
-- **`leipe1999`** — Did DNA replication evolve twice independently? Nucleic Acids Res
+- **`leipe1999`** — Leipe, D. D., Aravind, L. and Koonin, E. V. (1999). Did DNA replication evolve twice independently? Nucleic Acids Res. 27, 3389-3401. `[search extract]`
 - **`lenski2023`** — Revisiting the design of the long-term evolution experiment with Escherichia coli
 - **`lezzhov2022`** — In-plant persistence and systemic transport of Nicotiana benthamiana retrozyme RNA `[abstract]`
 - **`lezzhov2025`** — Expression of the Nicotiana benthamiana retrozyme 1 (NbRZ1) genomic locus `[abstract]`
@@ -168,7 +168,7 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)
 - **`miller1995`** — Boundaries of the {pSC101} minimal replicon are conditional `[search extract]`
 - **`mizuuchi2022`** — Evolutionary transition from a single RNA replicator to a multiple replicator network
-- **`moody2024`** — The nature of the last universal common ancestor and its impact on the early Earth system
+- **`moody2024`** — Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nat. Ecol. Evol. 8, 1654-1666. `[search extract]`
 - **`moody1994`** — Evolution of host cell {RNA} into efficient template {RNA} by {Q}beta replicase: the origin of {RNA} in untemplated reactions `[abstract]`
 - **`moors2023`** — Survey of ten water bodies of the Dallol complex `[abstract]`
 - **`morris2012`** — The Black Queen Hypothesis: evolution of dependencies through adaptive gene loss
@@ -176,9 +176,9 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`naturecommunications2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily
 - **`neuman2025`** — Giant RNA genomes: roles of host, translation elongation, genome architecture, and proteome in nidoviruses
 - **`nowack2008`** — Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes
-- **`nyerges2023`** — A swapped genetic code prevents viral infections and gene transfer
+- **`nyerges2023`** — Nyerges, A. et al. (2023). A swapped genetic code prevents viral infections and gene transfer. Nature 615, 720-727. `[search extract]`
 - **`ohara2016`** — Dendrogramma is a siphonophore
-- **`ochman1999`** — Calibrating bacterial evolution
+- **`ochman1999`** — Ochman, H., Elwyn, S. and Moran, N. A. (1999). Calibrating bacterial evolution. Proc. Natl. Acad. Sci. USA 96, 12638-12643. `[search extract]`
 - **`perezalvarez2003`** — A new satellite RNA variant in cucumber mosaic virus isolate P1 `[abstract]`
 - **`pinheiro2012`** — Synthetic genetic polymers capable of heredity and evolution `[abstract]`
 - **`prusiner1982`** — Novel proteinaceous infectious particles cause scrapie `[search extract]`
@@ -225,13 +225,13 @@ Reading level is recorded for every entry: how far this work read the source, no
 - **`weisman2020`** — Many, but not all, lineage-specific genes can be explained by homology detection failure
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
 - **`woese2002`** — On the evolution of cells
-- **`yamaguchi2012`** — Prokaryote or eukaryote? A unique microorganism from the deep sea
+- **`yamaguchi2012`** — Yamaguchi, M. et al. (2012). Prokaryote or eukaryote? A unique microorganism from the deep sea. J. Electron Microsc. 61, 423-431. `[search extract]`
 - **`yarus2009`** — RNA-amino acid binding: a stereochemical era for the genetic code
 - **`yonezawa2010`** — Was the universal common ancestry proved? Nature 468, E9
 - **`yonezawa2012`** — Some problems in proving the existence of the universal common ancestor of life on Earth
 - **`yuan2017`** — A bacterial global regulator forms a prion
 - **`zahid2015`** — Nicotiana small RNA sequences support a host genome origin of cucumber mosaic virus satellite RNA
-- **`zheludev2024`** — Viroid-like colonists of human microbiomes
+- **`zheludev2024`** — Zheludev, I. N. et al. (2024). Viroid-like colonists of human microbiomes. Cell 187, 6521-6536. `[search extract]`
 - **`dafonseca2016`** — Unusual RNA plant virus integration in the soybean genome leads to the production of small RNAs `[abstract]`
 - **`deoliveiramartins2014`** — Testing for universal common ancestry
 - **`deoliveiramartins2016`** — Infinite-branch limits and permutation-based tests of common ancestry `[full-text]`
