@@ -1,6 +1,6 @@
 # Open questions and stopping rules
 
-Status at FM-001 (2026-11-30). These are local working questions, not entries in the generated master question graph.
+Snapshot at FM-001 (2026-11-30), retained below; the FM-002 update follows. These are local working questions, not entries in the generated master question graph.
 
 | ID | Question and what closes it | Status |
 | --- | --- | --- |
@@ -23,3 +23,25 @@ From the attached 30 November report: no raw vesicle XLSX, full messy-chemistry 
 - If the bridge is not identifiable with available data, state the missing intervention, not an inferred positive effect.
 - If a specified mechanism predicts a minimum rate or contrast, predefine the smallest relevant effect and an exposure/detection design. A sufficiently precise contrary result rejects that specified mechanism, not every possible chemistry.
 - A positive H-M result is a precursor result; even a positive theoretical H-B result establishes conditional possibility only. A negative H-B result can close this path without closing the main recurrent-abiogenesis hypothesis.
+
+## FM-002 update — 2026-11-30
+
+| ID | Progress and remaining closure condition | Current status |
+| --- | --- | --- |
+| FM-Q01 | Original logical counterexample retained. New source-grounded examples reinforce the need to distinguish history, renewal and transmission. | Answered as in FM-001 |
+| FM-Q02 | Foldamer/replicator switching supplies a structural analogue; local benefit retention supplies a separate functional mechanism. No demonstrated acquisition of new hereditary variants from a non-hereditary memory state. | Open; advanced, not closed |
+| FM-Q03 | Initiation and establishment decomposed; branching loss gates calculated. Common-final-environment contrast defined while preserving the proposed memory mediator. No empirical memory effect or identifiable natural hazard yet. | Open; theoretical decomposition completed |
+| FM-Q04 | SDAS topology reconstructed, dummy rates exposed; a 28-step computed-barrier formose module parsed. Compatible measured kinetics, 55/65 °C parameter distinction and environmental calibration remain unresolved. | Open; candidate and gap ledger obtained |
+| FM-Q05 | Coacervate source archive recovered and selected tables inspected; no parent–offspring genealogy. This does not close the separate inherited vesicle-XLSX gap. | Open |
+| FM-Q06 | No new natural trajectory, independence measurement or origin-rate estimate. | Deferred |
+| FM-Q07 | For a small source-grounded initiation module, find an establishment regime with losses, finite volume and material balance, or document its absence over an explicit parameter domain. Test history against passive retention and matched exposure. | New; FM-A, next priority |
+| FM-Q08 | Model local benefit capture in absolute abundances with defined zero state, then test transmission of at least two acquired functional variants through an explicit physical transfer. | New; FM-B |
+
+### Next work order and checkpoints
+
+1. Preserve the published SDAS table. Add candidate initiation edges only in separately labelled sensitivity models, with chemical conditions and evidence provenance. Reconcile the small formose module's temperature/barrier assumptions before treating its rates as compatible with any other module.
+2. Address FM-Q07 with first-event and loss-aware calculations. A positive graph closure or finite population threshold is insufficient. Carry forward the exact dilute-state certificate as a boundary, not a global extinction claim.
+3. Address FM-Q08 with explicit nucleation and absolute abundance; no `H_i/sum(H)` rule at an undefined zero. Separate total function from function retained by its carrier. Do not supply hereditary transfer and then report its acquisition.
+4. Return to the inherited vesicle, messy-chemistry and parent natural-lineage comparisons when their required source data are available. They are not closed by these new toy or computational models.
+
+The three detailed audit reports and four captured analysis outputs are checkpoints. Unexecuted original MATLAB/Rust simulations, unavailable supplements, unresolved metadata and unanalysed large datasets remain listed in the [FM-002 source ledger](SOURCES-FM002.md). The additional pruned microkinetic structural calculation was considered but is not part of the consolidated claim: deleting reverse initiation channels also removes leakage and changes the model boundary.

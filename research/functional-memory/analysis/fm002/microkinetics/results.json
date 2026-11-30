@@ -1,0 +1,495 @@
+{
+  "date": "2026-11-30",
+  "doi": "10.1021/jacsau.5c01359",
+  "repository": "https://github.com/MillenniumDream/Microkinetics",
+  "commit": "ef7a0950aadda73119715dacf45cad3d8aeada85",
+  "tree": "017b36abb72960a5b51bba424eb9a2fc1395ef90",
+  "input_git_blob": "4e5b4b835a92bcb9c83f22f2327603b9a79623fb",
+  "input_sha256": "f3bb5c7407bd5142d8805af973e754e492b1b4d52a48efdb44b38183cc9d5504",
+  "source_code_git_blob": "3b1945c71ce7aa8b61861da9096f5e469a82eb27",
+  "reaction_count": 28,
+  "directed_channels": 56,
+  "species_count": 28,
+  "initial_concentrations_M": {
+    "H2O": 55.5,
+    "OH": 0.06,
+    "IM1": 0.35,
+    "IM4": 0.05
+  },
+  "parameters": {
+    "T": 328.15,
+    "dt": 5e-12,
+    "max_step": 1000000000000.0,
+    "print_step": 100000000.0
+  },
+  "simulated_time_if_all_steps_run_s": 5.0,
+  "source_input_temperature_C": 55.0,
+  "paper_indexed_methods_temperature_C": 65.0,
+  "carbon_balance_all_28": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0,
+    "R5": 0,
+    "R6": 0,
+    "R7": 0,
+    "R8": 0,
+    "R9": 0,
+    "R10": 0,
+    "R11": 0,
+    "R12": 0,
+    "R13": 0,
+    "R14": 0,
+    "R15": 0,
+    "R16": 0,
+    "R17": 0,
+    "R18": 0,
+    "R19": 0,
+    "R20": 0,
+    "R21": 0,
+    "R22": 0,
+    "R23": 0,
+    "R24": 0,
+    "R25": 0,
+    "R26": 0,
+    "R27": 0,
+    "R28": 0
+  },
+  "initial_carbon_M": 0.44999999999999996,
+  "reaction_ledger": [
+    {
+      "id": "R1",
+      "reactants": {
+        "IM1": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM2": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 20.2,
+      "reverse_kcal_mol": 5.0
+    },
+    {
+      "id": "R2",
+      "reactants": {
+        "IM2": 1,
+        "IM1": 1
+      },
+      "products": {
+        "IM3": 1
+      },
+      "forward_kcal_mol": 11.7,
+      "reverse_kcal_mol": 48.0
+    },
+    {
+      "id": "R3",
+      "reactants": {
+        "IM3": 1,
+        "H2O": 1
+      },
+      "products": {
+        "IM4": 1,
+        "OH": 1
+      },
+      "forward_kcal_mol": 6.4,
+      "reverse_kcal_mol": 5.0
+    },
+    {
+      "id": "R4",
+      "reactants": {
+        "IM4": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM5": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 17.1,
+      "reverse_kcal_mol": 12.0
+    },
+    {
+      "id": "R5",
+      "reactants": {
+        "IM5": 1,
+        "IM1": 1
+      },
+      "products": {
+        "IM6": 1
+      },
+      "forward_kcal_mol": 5.0,
+      "reverse_kcal_mol": 20.3
+    },
+    {
+      "id": "R6",
+      "reactants": {
+        "IM6": 1,
+        "H2O": 1
+      },
+      "products": {
+        "IM7": 1,
+        "OH": 1
+      },
+      "forward_kcal_mol": 5.3,
+      "reverse_kcal_mol": 5.0
+    },
+    {
+      "id": "R7",
+      "reactants": {
+        "IM7": 1,
+        "IM5": 1
+      },
+      "products": {
+        "IM8": 1
+      },
+      "forward_kcal_mol": 15.2,
+      "reverse_kcal_mol": 12.7
+    },
+    {
+      "id": "R8",
+      "reactants": {
+        "IM8": 1
+      },
+      "products": {
+        "IM9": 1
+      },
+      "forward_kcal_mol": 7.0,
+      "reverse_kcal_mol": 9.3
+    },
+    {
+      "id": "R9",
+      "reactants": {
+        "IM9": 1
+      },
+      "products": {
+        "IM10": 1
+      },
+      "forward_kcal_mol": 5.0,
+      "reverse_kcal_mol": 9.8
+    },
+    {
+      "id": "R10",
+      "reactants": {
+        "IM10": 1,
+        "H2O": 1
+      },
+      "products": {
+        "IM11": 1,
+        "OH": 1
+      },
+      "forward_kcal_mol": 12.1,
+      "reverse_kcal_mol": 5.0
+    },
+    {
+      "id": "R11",
+      "reactants": {
+        "IM7": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM12": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 9.9,
+      "reverse_kcal_mol": 10.2
+    },
+    {
+      "id": "R12",
+      "reactants": {
+        "IM12": 1,
+        "H2O": 1
+      },
+      "products": {
+        "IM13": 1,
+        "OH": 1
+      },
+      "forward_kcal_mol": 12.6,
+      "reverse_kcal_mol": 4.6
+    },
+    {
+      "id": "R13",
+      "reactants": {
+        "IM13": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM14": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 4.5,
+      "reverse_kcal_mol": 9.1
+    },
+    {
+      "id": "R14",
+      "reactants": {
+        "IM7": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM15": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 5.7,
+      "reverse_kcal_mol": 8.7
+    },
+    {
+      "id": "R15",
+      "reactants": {
+        "IM15": 1
+      },
+      "products": {
+        "IM16": 1
+      },
+      "forward_kcal_mol": 14.8,
+      "reverse_kcal_mol": 18.4
+    },
+    {
+      "id": "R16",
+      "reactants": {
+        "IM16": 1,
+        "H2O": 1
+      },
+      "products": {
+        "IM17": 1,
+        "OH": 1
+      },
+      "forward_kcal_mol": 13.2,
+      "reverse_kcal_mol": 5.0
+    },
+    {
+      "id": "R17",
+      "reactants": {
+        "IM17": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM14": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 12.4,
+      "reverse_kcal_mol": 10.9
+    },
+    {
+      "id": "R18",
+      "reactants": {
+        "IM14": 1,
+        "IM1": 1
+      },
+      "products": {
+        "IM18": 1
+      },
+      "forward_kcal_mol": 5.0,
+      "reverse_kcal_mol": 13.0
+    },
+    {
+      "id": "R19",
+      "reactants": {
+        "IM18": 1,
+        "H2O": 1
+      },
+      "products": {
+        "IM19": 1,
+        "OH": 1
+      },
+      "forward_kcal_mol": 5.0,
+      "reverse_kcal_mol": 8.3
+    },
+    {
+      "id": "R20",
+      "reactants": {
+        "IM19": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM20": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 13.9,
+      "reverse_kcal_mol": 13.5
+    },
+    {
+      "id": "R21",
+      "reactants": {
+        "IM20": 1,
+        "H2O": 1
+      },
+      "products": {
+        "IM21": 1,
+        "OH": 1
+      },
+      "forward_kcal_mol": 5.3,
+      "reverse_kcal_mol": 5.0
+    },
+    {
+      "id": "R22",
+      "reactants": {
+        "IM21": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM22": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 6.4,
+      "reverse_kcal_mol": 5.0
+    },
+    {
+      "id": "R23",
+      "reactants": {
+        "IM22": 1,
+        "H2O": 1
+      },
+      "products": {
+        "IM23": 1,
+        "OH": 1
+      },
+      "forward_kcal_mol": 10.1,
+      "reverse_kcal_mol": 11.5
+    },
+    {
+      "id": "R24",
+      "reactants": {
+        "IM19": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM24": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 5.0,
+      "reverse_kcal_mol": 5.7
+    },
+    {
+      "id": "R25",
+      "reactants": {
+        "IM24": 1
+      },
+      "products": {
+        "IM25": 1
+      },
+      "forward_kcal_mol": 14.8,
+      "reverse_kcal_mol": 18.4
+    },
+    {
+      "id": "R26",
+      "reactants": {
+        "IM25": 1,
+        "H2O": 1
+      },
+      "products": {
+        "IM23": 1,
+        "OH": 1
+      },
+      "forward_kcal_mol": 10.0,
+      "reverse_kcal_mol": 5.0
+    },
+    {
+      "id": "R27",
+      "reactants": {
+        "IM23": 1,
+        "OH": 1
+      },
+      "products": {
+        "IM26": 1,
+        "H2O": 1
+      },
+      "forward_kcal_mol": 8.8,
+      "reverse_kcal_mol": 5.0
+    },
+    {
+      "id": "R28",
+      "reactants": {
+        "IM26": 1
+      },
+      "products": {
+        "IM4": 1,
+        "IM5": 1
+      },
+      "forward_kcal_mol": 13.5,
+      "reverse_kcal_mol": 4.5
+    }
+  ],
+  "first_C2_reduction": [
+    {
+      "temperature_K": 328.15,
+      "R2_transition_state_shift_kcal_mol": -2.0,
+      "activation_M_per_s": 0.005060014488969617,
+      "capture_per_s": 829621.0902073068,
+      "reset_per_s": 177521387395.61,
+      "I3_back_per_s": 1.5828111717570388e-18,
+      "finish_per_s": 20742771356.039345,
+      "first_C2_arrival_probability_per_activation": 4.673336690749311e-06,
+      "formal_first_C2_flux_M_per_s": 2.3647151367024837e-08,
+      "scope": "Initial quasi-steady first-passage approximation, with fixed substrate concentrations; model barriers, not measured kinetics."
+    },
+    {
+      "temperature_K": 328.15,
+      "R2_transition_state_shift_kcal_mol": 0.0,
+      "activation_M_per_s": 0.005060014488969617,
+      "capture_per_s": 38628.049510722645,
+      "reset_per_s": 177521387395.61,
+      "I3_back_per_s": 7.369738912191545e-20,
+      "finish_per_s": 20742771356.039345,
+      "first_C2_arrival_probability_per_activation": 2.175965480672424e-07,
+      "formal_first_C2_flux_M_per_s": 1.1010416859700203e-09,
+      "scope": "Initial quasi-steady first-passage approximation, with fixed substrate concentrations; model barriers, not measured kinetics."
+    },
+    {
+      "temperature_K": 328.15,
+      "R2_transition_state_shift_kcal_mol": 2.0,
+      "activation_M_per_s": 0.005060014488969617,
+      "capture_per_s": 1798.5634967765588,
+      "reset_per_s": 177521387395.61,
+      "I3_back_per_s": 3.431429636270426e-21,
+      "finish_per_s": 20742771356.039345,
+      "first_C2_arrival_probability_per_activation": 1.0131531219650857e-08,
+      "formal_first_C2_flux_M_per_s": 5.126569476688135e-11,
+      "scope": "Initial quasi-steady first-passage approximation, with fixed substrate concentrations; model barriers, not measured kinetics."
+    },
+    {
+      "temperature_K": 338.15,
+      "R2_transition_state_shift_kcal_mol": -2.0,
+      "activation_M_per_s": 0.013032537536990163,
+      "capture_per_s": 1327268.7309089054,
+      "reset_per_s": 229489581373.92868,
+      "I3_back_per_s": 1.3135267327004265e-17,
+      "finish_per_s": 28572757581.88659,
+      "first_C2_arrival_probability_per_activation": 5.783535124590039e-06,
+      "formal_first_C2_flux_M_per_s": 7.537413860772075e-08,
+      "scope": "Initial quasi-steady first-passage approximation, with fixed substrate concentrations; model barriers, not measured kinetics."
+    },
+    {
+      "temperature_K": 338.15,
+      "R2_transition_state_shift_kcal_mol": 0.0,
+      "activation_M_per_s": 0.013032537536990163,
+      "capture_per_s": 67666.23010815331,
+      "reset_per_s": 229489581373.92868,
+      "I3_back_per_s": 6.696564160541391e-19,
+      "finish_per_s": 28572757581.88659,
+      "first_C2_arrival_probability_per_activation": 2.948552598828206e-07,
+      "formal_first_C2_flux_M_per_s": 3.842712242401849e-09,
+      "scope": "Initial quasi-steady first-passage approximation, with fixed substrate concentrations; model barriers, not measured kinetics."
+    },
+    {
+      "temperature_K": 338.15,
+      "R2_transition_state_shift_kcal_mol": 2.0,
+      "activation_M_per_s": 0.013032537536990163,
+      "capture_per_s": 3449.7299532658194,
+      "reset_per_s": 229489581373.92868,
+      "I3_back_per_s": 3.4140128586537805e-20,
+      "finish_per_s": 28572757581.88659,
+      "first_C2_arrival_probability_per_activation": 1.5032185255451202e-08,
+      "formal_first_C2_flux_M_per_s": 1.9590751860465784e-10,
+      "scope": "Initial quasi-steady first-passage approximation, with fixed substrate concentrations; model barriers, not measured kinetics."
+    }
+  ],
+  "interpretation": [
+    "The archived input is a closed-batch concentration model; upstream code changes all species and contains no food clamp or dilution.",
+    "A 0.05 M glycolaldehyde pool (IM4) is supplied initially in this input.",
+    "R1-R3 nevertheless encode an explicit initiation route from formaldehyde, hydroxide and water; deleting initial IM4 alone does not delete that route.",
+    "Full Rust Euler integration, 10^12 steps, molecular dynamics and quantum-chemical calculations were not rerun.",
+    "55 C archived input versus 65 C in indexed main-methods text is a version/parameter distinction to resolve before figure reproduction; main energy-profile figure refers to 55 C.",
+    "Barriers are computed and some fast barriers adjusted by authors; the first-passage sensitivity is not experimental uncertainty quantification.",
+    "This supplies a concrete candidate kinetic module, not an established self-sustaining network, functional memory or heredity."
+  ]
+}

@@ -25,3 +25,7 @@ The prior report audited 380 condition annotations (121 empty conditions) at the
 ## FM-001 contribution
 
 New source: the branch's own derivation and tested Python code. Parameters are chosen to construct a counterexample; there are no measured rates or natural specimens. The counterexample does not discredit any of the cited experiments, but precludes treating renewal and output differences alone as sufficient proof of abiogenesis.
+
+## FM-002 addition — 2026-11-30
+
+Fresh primary-source reading, original-source downloads and independent numerical reanalyses are recorded in [SOURCES-FM002.md](SOURCES-FM002.md). The [current synthesis](FM-002.md) and [four executable modules](analysis/fm002/README.md) do not retroactively change the reading levels or execution claims of FM-001 above.

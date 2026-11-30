@@ -1,0 +1,51 @@
+// Chemical equations
+IM1 + OH -> IM2 + H2O (20.2, 5.0)
+IM2 + IM1 -> IM3 (11.7, 48.0)
+IM3 + H2O -> IM4 + OH (6.4, 5.0)
+IM4 + OH -> IM5 + H2O (17.1, 12.0)
+IM5 + IM1 -> IM6 (5.0, 20.3)
+IM6 + H2O -> IM7 + OH (5.3, 5.0)
+IM7 + IM5 -> IM8 (15.2, 12.7)
+IM8 -> IM9 (7.0, 9.3)
+IM9 -> IM10 (5.0, 9.8)
+IM10 + H2O -> IM11 + OH (12.1, 5.0)
+
+IM7 + OH -> IM12 + H2O (9.9, 10.2)
+IM12 + H2O -> IM13 + OH (12.6, 4.6)
+IM13 + OH -> IM14 + H2O (4.5, 9.1)
+IM7 + OH -> IM15 + H2O (5.7, 8.7)
+IM15 -> IM16 (14.8, 18.4)
+IM16 + H2O -> IM17 + OH (13.2, 5.0)
+IM17 + OH -> IM14 + H2O (12.4, 10.9)
+
+IM14 + IM1 -> IM18 (5.0, 13.0)
+IM18 + H2O -> IM19 + OH (5.0, 8.3)
+
+IM19 + OH -> IM20 + H2O (13.9, 13.5)
+IM20 + H2O -> IM21 + OH (5.3, 5.0)
+IM21 + OH -> IM22 + H2O (6.4, 5.0)
+IM22 + H2O -> IM23 + OH (10.1, 11.5)
+IM19 + OH -> IM24 + H2O (5.0, 5.7)
+IM24 -> IM25 (14.8, 18.4)
+IM25 + H2O -> IM23 + OH (10.0, 5.0)
+
+IM23 + OH -> IM26 + H2O (8.8, 5.0)
+IM26 -> IM4 + IM5 (13.5, 4.5)
+
+
+// Initial ratios
+H2O         55.5
+OH          0.06
+IM1         0.35
+IM4         0.05
+
+
+// Temperature (in K)
+T = 328.15
+dt = 5.0E-12
+max_step = 1000000000000
+print_step = 100000000
+
+
+
+

@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-30",
+  "selection_data": {
+    "figure4e": {
+      "treatment": {
+        "n": 6,
+        "values": [
+          1.0943562610229278,
+          0.966467958271237,
+          1.7117505995203834,
+          1.4763687412260178,
+          1.0177858439201453,
+          1.1416982152514872
+        ],
+        "mean": 1.2347379365353663,
+        "sd": 0.29438985128829787,
+        "minimum": 0.966467958271237,
+        "maximum": 1.7117505995203834
+      },
+      "control": {
+        "n": 6,
+        "values": [
+          0.6403538618577748,
+          0.5576230492196879,
+          0.4166666666666667,
+          0.4209544121567582,
+          0.5522584899439499,
+          0.4217877094972067
+        ],
+        "mean": 0.5016073648903406,
+        "sd": 0.09491562797270535,
+        "minimum": 0.4166666666666667,
+        "maximum": 0.6403538618577748
+      },
+      "mean_difference": 0.7331305716450257,
+      "ratio_of_means": 2.4615626144271223,
+      "ratio_of_geometric_means": 2.443588419507635,
+      "all_treatment_values_exceed_all_control_values": true,
+      "permutation_reference": {
+        "assumption": "Unpaired, independent, exchangeable experimental-run labels; not an assertion that allocation was randomized.",
+        "statistic": "two-sided absolute difference of means",
+        "extreme_assignments": 2,
+        "assignments": 924,
+        "p": 0.0021645021645021645
+      }
+    },
+    "figure5e": {
+      "treatment": {
+        "n": 3,
+        "values": [
+          0.6131889763779528,
+          0.4241156333206543,
+          0.35178306092124817
+        ],
+        "mean": 0.46302922353995174,
+        "sd": 0.13497764180321126,
+        "minimum": 0.35178306092124817,
+        "maximum": 0.6131889763779528
+      },
+      "control": {
+        "n": 3,
+        "values": [
+          0.21152228763666947,
+          0.25608536178726243,
+          0.24930264993026502
+        ],
+        "mean": 0.2389700997847323,
+        "sd": 0.02401120756688994,
+        "minimum": 0.21152228763666947,
+        "maximum": 0.25608536178726243
+      },
+      "mean_difference": 0.22405912375521944,
+      "ratio_of_means": 1.9376031727695437,
+      "ratio_of_geometric_means": 1.892177700017041,
+      "all_treatment_values_exceed_all_control_values": true,
+      "permutation_reference": {
+        "assumption": "Unpaired, independent, exchangeable experimental-run labels; not an assertion that allocation was randomized.",
+        "statistic": "two-sided absolute difference of means",
+        "extreme_assignments": 2,
+        "assignments": 20,
+        "p": 0.1
+      }
+    },
+    "figure5cd_composition": {
+      "fig 5c": {
+        "selected_hexamer_peak_area_total_percent": 68.06,
+        "building_block_1_fraction_within_selected_hexamers": 0.7569056714663532,
+        "building_block_4_fraction_within_selected_hexamers": 0.24309432853364676,
+        "1_to_4_ratio": 3.1136294953158057
+      },
+      "fig 5d": {
+        "selected_hexamer_peak_area_total_percent": 67.99,
+        "building_block_1_fraction_within_selected_hexamers": 0.6697308427709957,
+        "building_block_4_fraction_within_selected_hexamers": 0.3302691572290043,
+        "1_to_4_ratio": 2.027833444667112
+      },
+      "cofactor_to_control_1_to_4_ratio": 1.535446366911528
+    },
+    "file_sha256": {
+      "41929_2025_1409_MOESM9_ESM.xlsx": "24ba5549cbe97e6e43d4ac5d77aa9bad3c3ff1a18845999843ea66d52572c0af",
+      "41929_2025_1409_MOESM10_ESM.xlsx": "6c517d70dea874056c0ace34b486c1cf7966df16f914741d237662fce0c114fd"
+    },
+    "interpretation": "Published peak-area data, experimental-run unit; no raw chromatogram reprocessing. Ratios are compositional enrichment, not replication rates or origination probability."
+  },
+  "model_boundary": {
+    "file_sha256": "6c4cbf4a7c704e804c35e5bddbd100ede6db5a19b381bf89c18cbd7deecbab9a",
+    "scale_test": [
+      {
+        "all_replicator_scale": 1,
+        "total_hexamer_mM": 0.03333333333333333,
+        "relative_hexamers": [
+          0.09999999999999999,
+          0.7999999999999999,
+          0.09999999999999999
+        ],
+        "oxidation_coefficients": [
+          0.22000000000000003,
+          0.18,
+          0.11000000000000001
+        ],
+        "elongation_coefficients": [
+          99.99999999999999,
+          799.9999999999999,
+          99.99999999999999
+        ]
+      },
+      {
+        "all_replicator_scale": 0.001,
+        "total_hexamer_mM": 3.3333333333333335e-05,
+        "relative_hexamers": [
+          0.09999999999999999,
+          0.7999999999999999,
+          0.09999999999999999
+        ],
+        "oxidation_coefficients": [
+          0.22000000000000003,
+          0.18,
+          0.11000000000000001
+        ],
+        "elongation_coefficients": [
+          99.99999999999999,
+          799.9999999999999,
+          99.99999999999999
+        ]
+      },
+      {
+        "all_replicator_scale": 1e-06,
+        "total_hexamer_mM": 3.333333333333333e-08,
+        "relative_hexamers": [
+          0.1,
+          0.8,
+          0.1
+        ],
+        "oxidation_coefficients": [
+          0.22000000000000003,
+          0.18000000000000002,
+          0.11000000000000001
+        ],
+        "elongation_coefficients": [
+          100.0,
+          800.0,
+          100.0
+        ]
+      },
+      {
+        "all_replicator_scale": 1e-12,
+        "total_hexamer_mM": 3.3333333333333334e-14,
+        "relative_hexamers": [
+          0.09999999999999999,
+          0.7999999999999999,
+          0.09999999999999999
+        ],
+        "oxidation_coefficients": [
+          0.22000000000000003,
+          0.18,
+          0.11000000000000001
+        ],
+        "elongation_coefficients": [
+          99.99999999999999,
+          799.9999999999999,
+          99.99999999999999
+        ]
+      }
+    ],
+    "zero_seed": "Normalization is 0/0; MATLAB yields NaN. No origin-from-zero rule defined.",
+    "interpretation": "Algebraic boundary audit only. Nucleation deliberately omitted; tests a composition-selection model's extrapolation boundary, not the empirical selection result. Final SI Table2 writes concentration-based elongation laws while archived code uses normalized fractions."
+  }
+}
