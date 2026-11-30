@@ -80,25 +80,25 @@ def title_of(atom):
 def cmd_stat(args):
     index = atoms.load_all()
     by_kind = Counter(a["kind"] for a in index.values())
-    head("Records")
+    head("Rekordy")
     for kind, n in sorted(by_kind.items()):
         print("  %-12s %3d" % (kind, n))
-    print("  %-12s %3d" % ("total", len(index)))
+    print("  %-12s %3d" % ("razem", len(index)))
 
     claims = [a for a in index.values() if a["kind"] == "clue"]
     power = Counter(a["fields"]["discriminates"] for a in claims)
     cert2 = Counter(a["fields"]["certainty"] for a in claims
                     if a["fields"]["discriminates"] == "2")
-    head("Claims")
-    print("  discriminating power 2 / 1 / 0:  %d / %d / %d"
+    head("Przesłanki")
+    print("  moc rozróżniająca 2 / 1 / 0:     %d / %d / %d"
           % (power["2"], power["1"], power["0"]))
-    print("  at power 2, certainty:           %s"
+    print("  przy mocy 2, pewność:            %s"
           % ", ".join("%s=%d" % (k, cert2[k]) for k in "ABC" if cert2[k]))
-    print("  by strength:                     %s"
+    print("  według siły:                     %s"
           % ", ".join("%s=%d" % kv for kv in sorted(
               Counter(a["fields"]["strength"] for a in claims).items())))
 
-    head("Questions")
+    head("Pytania")
     for status, n in sorted(Counter(
             a["fields"]["status"] for a in index.values()
             if a["kind"] == "question").items()):
@@ -106,13 +106,13 @@ def cmd_stat(args):
     steps = [(a["body"].count("- [x]"), a["body"].count("- [ ]"))
              for a in index.values() if a["kind"] == "question"]
     done, left = sum(s[0] for s in steps), sum(s[1] for s in steps)
-    print("  steps      %d of %d complete" % (done, done + left))
+    print("  kroki      %d z %d wykonanych" % (done, done + left))
 
     records = [a for a in index.values() if a["kind"] == "record"]
     natural = [a for a in records if a["fields"].get("origin") != "laboratory"]
     hu = [a for a in natural if "HU" in atoms.aslist(a["fields"], "signatures")]
-    head("Register")
-    print("  %d records, %d natural, %d without a demonstrated host"
+    head("Rejestr")
+    print("  wpisów %d, naturalnych %d, bez wykazanego gospodarza %d"
           % (len(records), len(natural), len(hu)))
 
     bib = atoms.read_text(os.path.join(ROOT, "references.bib"))
@@ -122,14 +122,14 @@ def cmd_stat(args):
     cited = set()
     for a in index.values():
         cited |= set(atoms.aslist(a["fields"], "cites"))
-    head("Bibliography")
-    print("  %d entries, %d with a DOI, %d with a reading level, %d cited by a record"
+    head("Bibliografia")
+    print("  wpisów %d, z DOI %d, z poziomem odczytu %d, cytowanych przez rekord %d"
           % (len(entries), doi, lvl, len(cited)))
 
     decisions = [a for a in index.values() if a["kind"] == "decision"]
     sup = sum(1 for a in decisions if a["fields"].get("status") == "superseded")
-    head("Decisions")
-    print("  %d, of which %d superseded" % (len(decisions), sup))
+    head("Decyzje")
+    print("  %d, w tym zastąpionych %d" % (len(decisions), sup))
 
     # Supplement H marks every change with the direction it cut. The paper
     # tells a reader to weigh the authors' judgement by that ratio, so it is
@@ -140,8 +140,8 @@ def cmd_stat(args):
     rows = brief.read_history_rows()
     if rows:
         cuts = Counter(d for _, _, d, _ in rows)
-        head("History, by the direction each change cut")
-        print("  %d recorded changes: %s"
+        head("Historia, według kierunku każdej zmiany")
+        print("  zapisanych zmian %d: %s"
               % (len(rows), ", ".join("%s %d" % (k, cuts[k])
                                       for k in ("against", "for", "neutral", "mixed")
                                       if cuts[k])))
@@ -158,8 +158,8 @@ def cmd_show(args):
     atom = index.get(wanted)
     if not atom:
         close = [k for k in index if wanted.lower() in k.lower()]
-        print("No record %r.%s" % (wanted,
-              " Did you mean: %s" % ", ".join(sorted(close)[:8]) if close else ""))
+        print("Nie ma rekordu %r.%s" % (wanted,
+              " Może chodziło o: %s" % ", ".join(sorted(close)[:8]) if close else ""))
         return 1
     refs = atoms.back_references(index)
 
@@ -167,7 +167,7 @@ def cmd_show(args):
     print("  %s" % atoms.one_line(title_of(atom), 200))
     print(DIM + "  " + atom["path"] + OFF)
 
-    head("Fields")
+    head("Pola")
     for key, value in atom["fields"].items():
         if key in ("id", "kind"):
             continue
@@ -180,14 +180,14 @@ def cmd_show(args):
         for target in atoms.aslist(atom["fields"], field):
             outgoing.append((field, target))
     if outgoing:
-        head("Points at")
+        head("Wskazuje")
         for field, target in outgoing:
             other = index.get(target)
             print("  %-12s %-8s %s" % (field, target,
-                  atoms.one_line(title_of(other), 90) if other else DIM + "unresolved" + OFF))
+                  atoms.one_line(title_of(other), 90) if other else DIM + "nie ma takiego rekordu" + OFF))
 
     if refs.get(atom["id"]):
-        head("Pointed at by")
+        head("Wskazywany przez")
         for rid, field in sorted(refs[atom["id"]]):
             other = index.get(rid)
             print("  %-12s %-8s %s" % (field, rid,
@@ -195,16 +195,16 @@ def cmd_show(args):
 
     cites = atoms.aslist(atom["fields"], "cites")
     if cites or atom["fields"].get("uncited_because"):
-        head("Cites")
+        head("Cytuje")
         keys = atoms.bib_keys()
         for key in cites:
-            print("  %-26s %s" % (key, "" if key in keys else DIM + "NOT IN references.bib" + OFF))
+            print("  %-26s %s" % (key, "" if key in keys else DIM + "NIE MA W references.bib" + OFF))
         if not cites:
-            print("  " + DIM + "nothing: " + atom["fields"]["uncited_because"] + OFF)
+            print("  " + DIM + "nic: " + atom["fields"]["uncited_because"] + OFF)
 
     body = atom["body"].strip()
     if body:
-        head("Body")
+        head("Treść")
         for line in body.split("\n"):
             print("  " + line)
     return 0
@@ -221,7 +221,7 @@ def cmd_thread(args):
         tid = "T-%02d" % int(tid)
     thread = index.get(tid)
     if not thread:
-        print("No thread %r." % tid)
+        print("Nie ma wątku %r." % tid)
         return 1
     head("%s  %s" % (tid, thread["fields"].get("name", "")))
     print("  status: %s" % thread["fields"].get("status"))
@@ -231,20 +231,20 @@ def cmd_thread(args):
     claims.sort(key=lambda a: [int(x) for x in a["id"].split(".")])
     if claims:
         power = Counter(a["fields"]["discriminates"] for a in claims)
-        head("Claims (%d), power 2/1/0: %d/%d/%d"
+        head("Przesłanki (%d), moc 2/1/0: %d/%d/%d"
              % (len(claims), power["2"], power["1"], power["0"]))
         for a in claims:
             f = a["fields"]
             print("  %-6s %s%s  %-4s %s" % (a["id"], f["certainty"], f["discriminates"],
                   f["strength"], atoms.one_line(title_of(a), 86)))
     else:
-        head("Claims")
-        print("  " + DIM + "none: this thread is an argument, not a set of observations" + OFF)
+        head("Przesłanki")
+        print("  " + DIM + "brak: ten wątek jest argumentem, a nie zbiorem obserwacji" + OFF)
 
     qs = [a for a in index.values() if a["kind"] == "question"
           and tid in atoms.aslist(a["fields"], "threads")]
     if qs:
-        head("Questions (%d)" % len(qs))
+        head("Pytania (%d)" % len(qs))
         for a in sorted(qs, key=lambda a: a["id"]):
             print("  %-8s %-9s %s" % (a["id"], a["fields"]["status"],
                                       atoms.one_line(title_of(a), 86)))
@@ -253,10 +253,10 @@ def cmd_thread(args):
     cj = [a for a in index.values() if a["kind"] == "conjecture"
           and claim_ids & set(atoms.aslist(a["fields"], "clues"))]
     if cj:
-        head("Conjectures resting on this thread (%d)" % len(cj))
+        head("Przypuszczenia oparte na tym wątku (%d)" % len(cj))
         for a in sorted(cj, key=lambda a: int(a["id"][1:])):
             shared = sorted(claim_ids & set(atoms.aslist(a["fields"], "clues")))
-            print("  %-5s via %-18s %s" % (a["id"], ",".join(shared)[:18],
+            print("  %-5s przez %-18s %s" % (a["id"], ",".join(shared)[:18],
                                            atoms.one_line(title_of(a), 72)))
     return 0
 
@@ -269,12 +269,12 @@ def cmd_cites(args):
     key, index = args[0], atoms.load_all()
     hits = [a for a in index.values() if key in atoms.aslist(a["fields"], "cites")]
     if key not in atoms.bib_keys():
-        print(DIM + "note: %s is not an entry in references.bib" % key + OFF)
-    head("%s — cited by %d record(s)" % (key, len(hits)))
+        print(DIM + "uwaga: %s nie jest wpisem w references.bib" % key + OFF)
+    head("%s: rekordów, które go cytują: %d" % (key, len(hits)))
     for a in sorted(hits, key=lambda a: a["id"]):
         print("  %-8s %s" % (a["id"], atoms.one_line(title_of(a), 94)))
     if not hits:
-        print("  " + DIM + "nothing cites it" + OFF)
+        print("  " + DIM + "nic go nie cytuje" + OFF)
     return 0
 
 
@@ -285,9 +285,9 @@ def cmd_uncited(args):
         cited |= set(atoms.aslist(a["fields"], "cites"))
     keys = atoms.bib_keys()
     unused = sorted(keys - cited)
-    head("Bibliography entries no record cites: %d of %d" % (len(unused), len(keys)))
-    print("  " + DIM + "Many are cited in the prose rather than from a record; this is a\n"
-          "  list of candidates for linking, not of dead weight." + OFF)
+    head("Wpisy bibliografii niecytowane przez żaden rekord: %d z %d" % (len(unused), len(keys)))
+    print("  " + DIM + "Wiele z nich cytuje proza, a nie rekord; to lista kandydatów\n"
+          "  do powiązania, a nie martwego balastu." + OFF)
     for key in unused:
         print("  %s" % key)
     return 0
@@ -305,9 +305,9 @@ def cmd_orphans(args):
             in_conj |= set(atoms.aslist(a["fields"], "clues"))
     orphan_claims = sorted((a for a in claims if a["id"] not in in_conj),
                            key=lambda a: [int(x) for x in a["id"].split(".")])
-    head("Claims no conjecture rests on: %d of %d" % (len(orphan_claims), len(claims)))
-    print("  " + DIM + "Not a defect in itself — an observation can stand alone. It does\n"
-          "  mean the claim carries no weight in any argument as recorded." + OFF)
+    head("Przesłanki, na których nie opiera się żadne przypuszczenie: %d z %d" % (len(orphan_claims), len(claims)))
+    print("  " + DIM + "To samo w sobie nie jest wadą: obserwacja może stać osobno. Znaczy\n"
+          "  jednak, że przesłanka nie niesie żadnego zapisanego argumentu." + OFF)
     for a in orphan_claims:
         f = a["fields"]
         print("  %-6s %s%s %-4s %s" % (a["id"], f["certainty"], f["discriminates"],
@@ -319,14 +319,14 @@ def cmd_orphans(args):
         if a["kind"] == "question":
             with_q |= set(atoms.aslist(a["fields"], "threads"))
     bare = sorted(a["id"] for a in threads if a["id"] not in with_q)
-    head("Threads with no question attached: %d of %d" % (len(bare), len(threads)))
+    head("Wątki bez żadnego pytania: %d z %d" % (len(bare), len(threads)))
     for tid in bare:
         print("  %-6s %s" % (tid, index[tid]["fields"].get("name", "")))
 
     qs = [a for a in index.values() if a["kind"] == "question"]
     leaf = [a for a in qs if not atoms.aslist(a["fields"], "blocks")]
-    head("Questions that unblock nothing: %d of %d" % (len(leaf), len(qs)))
-    print("  " + DIM + "A shallow graph means the work order is mostly unconstrained." + OFF)
+    head("Pytania, które niczego nie odblokowują: %d z %d" % (len(leaf), len(qs)))
+    print("  " + DIM + "Płytki graf znaczy, że kolejność pracy jest w większości dowolna." + OFF)
     for a in sorted(leaf, key=lambda a: a["id"]):
         print("  %-8s %-9s %s" % (a["id"], a["fields"]["status"],
                                   atoms.one_line(title_of(a), 80)))
@@ -334,8 +334,8 @@ def cmd_orphans(args):
     unref = sorted(a["id"] for a in index.values()
                    if a["kind"] in ("record", "decision") and not refs.get(a["id"]))
     if unref:
-        head("Register records and decisions nothing points at: %d" % len(unref))
-        print("  " + DIM + "Expected: these are referred to from the prose, not from records." + OFF)
+        head("Wpisy rejestru i decyzje, których nic nie wskazuje: %d" % len(unref))
+        print("  " + DIM + "Oczekiwane: odwołuje się do nich proza, a nie rekordy." + OFF)
         print("  " + ", ".join(unref))
     return 0
 
@@ -358,11 +358,11 @@ def cmd_blocked(args):
             placed.add(q["id"])
             del remaining[q["id"]]
 
-    head("Questions in work order (%d)" % len(qs))
-    print("  " + DIM + "A question appears after everything it is blocked by." + OFF)
+    head("Pytania w kolejności pracy (%d)" % len(qs))
+    print("  " + DIM + "Pytanie stoi po wszystkim, co je blokuje." + OFF)
     for marker, q in order:
         if marker == "cycle":
-            print("  %sCYCLE%s %s" % (BOLD, OFF, q))
+            print("  %sCYKL%s %s" % (BOLD, OFF, q))
             continue
         f = q["fields"]
         left = q["body"].count("- [ ]")
@@ -370,10 +370,10 @@ def cmd_blocked(args):
         blocks = atoms.aslist(f, "blocks")
         bits = []
         if blocked_by:
-            bits.append("after " + ",".join(blocked_by))
+            bits.append("po " + ",".join(blocked_by))
         if blocks:
-            bits.append("unblocks " + ",".join(blocks))
-        print("  %-8s %-9s %2d open  %-28s %s"
+            bits.append("odblokowuje " + ",".join(blocks))
+        print("  %-8s %-9s %2d otwartych  %-28s %s"
               % (q["id"], f["status"], left, "; ".join(bits),
                  atoms.one_line(title_of(q), 60)))
     return 0
@@ -398,8 +398,8 @@ def cmd_grep(args):
             for n, line in lines[:6]:
                 print("  %4d  %s" % (n, atoms.one_line(line, 150)))
             if len(lines) > 6:
-                print("  " + DIM + "... %d more in this record" % (len(lines) - 6) + OFF)
-    print("\n%d match(es) in the records." % total)
+                print("  " + DIM + "... i %d dalszych w tym rekordzie" % (len(lines) - 6) + OFF)
+    print("\nTrafień w rekordach: %d." % total)
     return 0
 
 
@@ -424,11 +424,11 @@ def parse_frontmatter_text(text):
 
 def cmd_diff(args):
     if len(args) not in (1, 2) or (len(args) == 2 and args[1] != "--fm"):
-        print("life diff <tag-or-commit> [--fm]")
+        print("life diff <tag-albo-commit> [--fm]")
         return 2
     ref = args[0]
     if git_show(ref, "README.md") is None and git_show(ref, "build.py") is None:
-        print("Cannot read %r from git." % ref)
+        print("Nie da się odczytać %r z gita." % ref)
         return 1
     fm = args[1:] == ["--fm"]
     kinds = atoms.FM_KINDS if fm else atoms.KINDS
@@ -462,19 +462,19 @@ def cmd_diff(args):
             if (a or "") != (b or ""):
                 changed.append((aid, field, a or "-", b or "-"))
 
-    head(("Functional-memory records since %s" if fm else "Meaning changed since %s") % ref)
+    head(("Rekordy toru pamięci funkcjonalnej od %s" if fm else "Zmiany znaczenia od %s") % ref)
     if added:
-        print("\n  %sAdded (%d)%s" % (BOLD, len(added), OFF))
+        print("\n  %sDodane (%d)%s" % (BOLD, len(added), OFF))
         for aid in added:
             print("    %-8s %-11s %s" % (aid, index[aid]["kind"],
                                          atoms.one_line(title_of(index[aid]), 70)))
     if removed:
-        print("\n  %sRemoved (%d)%s" % (BOLD, len(removed), OFF))
+        print("\n  %sUsunięte (%d)%s" % (BOLD, len(removed), OFF))
         for aid in removed:
             print("    %-8s %s" % (aid, atoms.one_line(
                 old_by_id[aid][0].get("title", ""), 70)))
     if changed:
-        print("\n  %sFields changed (%d)%s" % (BOLD, len(changed), OFF))
+        print("\n  %sZmienione pola (%d)%s" % (BOLD, len(changed), OFF))
         for aid, field, a, b in changed:
             print("    %-8s %-14s %s -> %s" % (aid, field,
                   atoms.one_line(a, 30), atoms.one_line(b, 30)))
@@ -489,12 +489,12 @@ def cmd_diff(args):
             if o.get(block) != n.get(block):
                 ov = (o.get(block) or {}).get("total") if isinstance(o.get(block), dict) else None
                 nv = (n.get(block) or {}).get("total") if isinstance(n.get(block), dict) else None
-                print("    %-14s total %s -> %s" % (block, ov, nv))
+                print("    %-14s razem %s -> %s" % (block, ov, nv))
 
     if not (added or removed or changed):
-        print("  " + DIM + "nothing: no record changed in any tracked field" + OFF)
+        print("  " + DIM + "nic: żaden rekord nie zmienił się w żadnym śledzonym polu" + OFF)
     elif not fm:
-        print("\n  " + DIM + "Paste-ready for a row in the revision history, Supplement H." + OFF)
+        print("\n  " + DIM + "Gotowe do wklejenia jako wiersz historii zmian, Suplement H." + OFF)
     return 0
 
 
@@ -515,32 +515,32 @@ def cmd_levels(args):
         return (0 if top is None else 1, -(top or 0), a["id"])
 
     recs = sorted((a for a in index.values() if a["kind"] == "record"), key=sort_key)
-    head("%d register records, by evidentiary level" % len(recs))
-    print("  %-5s %-6s %-18s %s" % ("id", "level", "best source read", "sources"))
+    head("Wpisy rejestru (%d) według poziomu dowodowego" % len(recs))
+    print("  %-5s %-6s %-18s %s" % ("id", "poziom", "najlepszy odczyt", "źródła"))
     gaps = []
     for a in recs:
         fm = a["fields"]
         keys = atoms.aslist(fm, "cites")
         raw = str(fm.get("level", "?"))
         top = LEVELS.get(raw)
-        best, label = -2, DIM + "no source" + OFF
+        best, label = -2, DIM + "bez źródła" + OFF
         for k in keys:
-            lvl = (bib.get(k) or {}).get("readinglevel") or "unstated"
+            lvl = (bib.get(k) or {}).get("readinglevel") or "niepodany"
             if RANK.get(lvl, -1) > best:
                 best, label = RANK.get(lvl, -1), lvl
         if not keys:
             gaps.append(a["id"])
         flag = ""
         if keys and top == 4 and best < 3:
-            flag = "  <-- level 4 on a source not read in full"
+            flag = "  <-- poziom 4 na źródle nieprzeczytanym w całości"
         elif keys and top is not None and top >= 3 and best < 2:
-            flag = "  <-- level 3 on a secondary source"
+            flag = "  <-- poziom 3 na źródle wtórnym"
         print("  %-5s %-6s %-18s %s%s"
               % (a["id"], raw, label, ", ".join(keys) or "-", flag))
     if gaps:
         print()
-        print("  " + DIM + "%d records cite no source (%s). For these the paper is"
-              "\n  in no field, no prose and no rendered column. See life unsourced."
+        print("  " + DIM + "Wpisów bez źródła: %d (%s). Dla nich publikacji nie ma"
+              "\n  w żadnym polu, w prozie ani w kolumnie. Zobacz life unsourced."
               % (len(gaps), ", ".join(gaps)) + OFF)
     return 0
 
@@ -563,7 +563,7 @@ def cmd_unsourced(args):
     recs = [a for a in index.values()
             if a["kind"] == "record" and not atoms.aslist(a["fields"], "cites")]
     claims = [a for a in index.values() if a["kind"] == "clue"]
-    head("%d register records cite no source" % len(recs))
+    head("Wpisy rejestru bez żadnego źródła: %d" % len(recs))
     for a in sorted(recs, key=lambda a: a["id"]):
         entity = (a["fields"].get("entity") or "").strip()
         # match on the entity's distinctive words, not the whole string, and
@@ -579,12 +579,12 @@ def cmd_unsourced(args):
             if any(w in text for w in words):
                 keys |= set(atoms.aslist(c["fields"], "cites"))
         print("  %-4s %-30s %s" % (a["id"], atoms.one_line(entity, 30),
-                                   DIM + "no candidate found" + OFF if not keys
+                                   DIM + "nie znaleziono kandydata" + OFF if not keys
                                    else ", ".join(sorted(keys)[:6])
                                    + ("" if len(keys) <= 6 else " (+%d)" % (len(keys) - 6))))
     print()
-    print("  " + DIM + "Candidates are keys cited by claims naming the same entity."
-          "\n  They are leads to verify against the record, not citations to adopt."
+    print("  " + DIM + "Kandydaci to klucze cytowane przez przesłanki nazywające ten sam obiekt."
+          "\n  To tropy do sprawdzenia z wpisem, a nie cytowania do przyjęcia."
           + OFF)
     return 0
 
@@ -600,8 +600,8 @@ def cmd_provenance(args):
     import refs
     bib = refs.load_bib()
     RANK = {"full text": 3, "abstract": 2, "search extract": 1, "secondary": 0}
-    NAME = {3: "read in full", 2: "abstract only", 1: "search extract",
-            0: "secondary", -1: "no reading level recorded", -2: "no source cited"}
+    NAME = {3: "przeczytane w całości", 2: "tylko abstrakt", 1: "wyciąg z wyszukiwania",
+            0: "źródło wtórne", -1: "brak poziomu odczytu", -2: "brak źródła"}
     rows = []
     for _, fm, body in atoms.load("claims"):
         if not fm:
@@ -614,7 +614,7 @@ def cmd_provenance(args):
         rows.append((fm["id"], str(fm.get("certainty")), str(fm.get("discriminates")),
                      keys, best))
 
-    head("%d clues by how far their best source was read" % len(rows))
+    head("Przesłanki (%d) według tego, jak daleko przeczytano ich najlepsze źródło" % len(rows))
     tally = {}
     for _, _, _, _, best in rows:
         tally[best] = tally.get(best, 0) + 1
@@ -623,7 +623,7 @@ def cmd_provenance(args):
 
     disc = [r for r in rows if r[2] == "2"]
     print()
-    head("the %d clues that discriminate, in full" % len(disc))
+    head("Przesłanki rozróżniające (%d), w całości" % len(disc))
     for cid, cert, power, keys, best in sorted(disc):
         flag = "" if best >= 2 else "  <--"
         print("  %-6s %s%s  %-28s %s%s"
@@ -631,10 +631,10 @@ def cmd_provenance(args):
     weak = sum(1 for r in disc if r[4] < 2)
     if weak:
         print()
-        print("  " + DIM + "%d of the %d discriminating clues rest on sources whose"
-              "\n  reading level is unrecorded or absent. That is the defect that"
-              "\n  cost the register three level 4 records in v3.6, in the place"
-              "\n  where it carries the argument." % (weak, len(disc)) + OFF)
+        print("  " + DIM + "%d z %d przesłanek rozróżniających opiera się na źródłach bez"
+              "\n  zapisanego poziomu odczytu albo bez źródła. To ta sama wada,"
+              "\n  która w v3.6 kosztowała rejestr trzy wpisy na poziomie 4,"
+              "\n  tutaj w miejscu, które niesie argument." % (weak, len(disc)) + OFF)
     return 0
 
 
@@ -653,15 +653,15 @@ def cmd_work(args):
             if a["kind"] == "question"
             and a["fields"]["status"] in ("open", "proposed")]
     GLOSS = [
-        ("data", "public data, published literature, or this repository itself"),
-        ("access", "a full text, dataset or credential not open from here"),
-        ("laboratory", "bench work: enzymes, read-outs, controls"),
-        ("field", "travel and a season"),
-        ("author", "a decision about scope, or contact with other people"),
-        ("person", "a second assessor; self-assessment cannot close it"),
+        ("data", "dane publiczne, opublikowana literatura albo samo to repozytorium"),
+        ("access", "pełny tekst, zbiór danych albo uprawnienie niedostępne stąd"),
+        ("laboratory", "praca przy stole: enzymy, odczyty, kontrole"),
+        ("field", "wyjazd i sezon"),
+        ("author", "decyzja o zakresie albo kontakt z innymi ludźmi"),
+        ("person", "drugi oceniający; samoocena tego nie zamknie"),
     ]
-    scope = "functional-memory " if args else ""
-    head("%d live %squestions, by what each needs first" % (len(live), scope))
+    scope = " toru pamięci funkcjonalnej" if args else ""
+    head("Żywe pytania%s (%d) według tego, czego każde potrzebuje najpierw" % (scope, len(live)))
     for key, gloss in GLOSS:
         group = sorted((a for a in live if key in atoms.aslist(a["fields"], "needs")),
                        key=lambda a: a["id"])
@@ -671,16 +671,16 @@ def cmd_work(args):
         print("  %s — %s" % (key.upper(), gloss))
         for a in group:
             others = [w for w in atoms.aslist(a["fields"], "needs") if w != key]
-            tail = DIM + "  (also %s)" % ", ".join(others) + OFF if others else ""
+            tail = DIM + "  (także %s)" % ", ".join(others) + OFF if others else ""
             print("    %-6s %s%s"
                   % (a["id"], atoms.one_line(a["fields"]["title"].strip('"'), 76), tail))
 
     unaided = [a for a in live
                if atoms.aslist(a["fields"], "needs") == ["data"]]
     print()
-    print("  " + DIM + "%d of %d live questions need data alone, so %d cannot be "
-          "started\n  without a laboratory, a season, access, or a decision that is "
-          "not mine." % (len(unaided), len(live), len(live) - len(unaided)) + OFF)
+    print("  " + DIM + "%d z %d żywych pytań potrzebuje samych danych, więc %d nie da się "
+          "zacząć\n  bez laboratorium, sezonu, dostępu albo decyzji, która nie "
+          "należy do mnie." % (len(unaided), len(live), len(live) - len(unaided)) + OFF)
     return 0
 
 
@@ -697,7 +697,7 @@ def main(argv):
         return 0
     cmd = COMMANDS.get(argv[0])
     if not cmd:
-        print("Unknown command %r. One of: %s" % (argv[0], ", ".join(sorted(COMMANDS))))
+        print("Nieznane polecenie %r. Dostępne: %s" % (argv[0], ", ".join(sorted(COMMANDS))))
         return 2
     return cmd(argv[1:])
 
