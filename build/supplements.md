@@ -435,6 +435,13 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.11
+
+| Change | Cut |
+| --- | --- |
+| **Q-034 is raised**: whether prokaryotes and eukaryotes are two rungs, and in which sense. As a limit on heredity, the ladder of Section 3, they are on the same rung. As a step of integration, the third meaning of *new*, the eukaryotic cell is a different one, reached inside one lineage. Either way it concerns the second or third meaning and cannot count toward the paper's claim. Status proposed; the first step is the author saying which reading he means | neutral |
+| A further pass on the sources was begun in this version and stopped part-way by the model's safeguards. What it had found and not yet recorded is listed in `TODO.md`, so that it is not mistaken for work done | neutral |
+
 #### Version 5.10
 
 | Change | Cut |
@@ -1103,7 +1110,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-12 of the 25 live questions need data alone. The 10 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+12 of the 26 live questions need data alone. The 10 above need an instrument, a season or access. A further 4 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 

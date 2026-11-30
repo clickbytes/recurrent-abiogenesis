@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 19 | work can start now |
-| `proposed` | 6 | raised, not yet argued in the manuscript |
+| `proposed` | 7 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-35 of 126 steps complete across 33 questions.
+35 of 129 steps complete across 34 questions.
 
 ## The dependency graph
 
@@ -50,7 +50,7 @@ Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-027, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-027, Q-034, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -462,6 +462,22 @@ Closes when: A search of enzymology papers for reactions in which an RNA became 
 > ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
 
 Full entry: [`questions/Q-027.md`](questions/Q-027.md)
+
+### [ ] Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
+
+**proposed** · threads T-07, T-08
+
+Where it stands: Proposed, with no literature pass of its own. What the records already hold that bears on it, none of it read for this question: - clue 8.3: organelles arising a second time (Paulinella's chromatophore, the nitrogen-fixing UCYN-A), which is the integration step observed again in living lineages; - clue 9.1: Parakaryon myojinensis, one cell that fits neither plan; - the atlas's case 19, Lokiarchaeum, "innovation…
+
+Closes when: The author saying which reading is meant. If the first, the answer is already in Section 3 and the question closes as answered. If the second, it becomes a conjecture: that the transition to the eukaryotic cell is a case of the third meaning that this paper can study, because it is the…
+
+- [ ] [decide] The author states which reading of *rung* is meant
+- [ ] If integration: state what an observation of the step would look like under the test of Section 4.3, and which of its four parts the organelle cases of clue 8.3 meet
+- [ ] If integration: read the sources of clue 8.3 in full; they are held at abstract level only
+
+> ⚠ Under either reading this question concerns the second or third meaning of *new* and not the fourth. An integration of two existing lineages is a transition inside life; it cannot count toward the claim that life arises again from matter that was never alive.
+
+Full entry: [`questions/Q-034.md`](questions/Q-034.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 

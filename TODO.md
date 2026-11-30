@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.10**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.11**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -335,6 +335,17 @@ The Europe PMC open API returns abstracts and open full texts where page fetches
 - **64 sources under the weaker clues now have a reading level of abstract** (65 were matched; one, `legendre2018`, turned out on reading to be a later paper by the same group and was not adopted), retrieved and kept in `sources/abstracts/`. Their openings were read against the clues; details were not checked one by one, and that is what each annotation says. 19 entries were not found by title and 2 returned a record of the wrong year and were not adopted (ratcliff2012, vasas2015).
 - **A discrepancy found on the way:** clue 1.6 says RNA chains of 100 to 200 nucleotides; the abstract of its source says they average 100 to 300. Marked in the clue, not corrected.
 
-## A lead from the author, recorded and not yet a record (1 December 2026)
+## A lead from the author, recorded 1 December 2026; a question since version 5.11 (Q-034)
 
 *Prokaryotes and eukaryotes may be two different rungs of evolution.* Not entered as a conjecture in this pass, under the rule that a new record waits while work named earlier stands open. What the records already hold that bears on it: Section 1.4's third meaning of *new*, "several partners form one reproducing organisation", which is what the origin of the eukaryotic cell is on the standard account; the atlas's case 19 (Lokiarchaeum, "innovation within old lineage") and control cases of obligate partnership (TM7x, Nanoarchaeum); clue 9.1 (Parakaryon); and clue 8.3, organelles arising a second time. What would have to be decided before it becomes a conjecture: whether a rung means a step on the ladder of Section 3 (limits on heredity), in which case both kinds of cell sit on the same top rung, or a step of integration, in which case it is a transition inside one lineage and reaches the third meaning, not the fourth.
+
+## Stopped part-way in version 5.11: found, and not yet entered in the records
+
+A second pass on 1 December 2026 was interrupted by the model's safeguards before its results were written. They are recorded here as leads, at the level they were seen, and none is in `references.bib` or in a record yet.
+
+- **Register R4.** A full-text search of Europe PMC for the exact name `DmlaVdlRNA1` returns one paper: *Expanded virome analysis of metatranscriptomes from grapevine downy mildew lesions reveals novel viral segments, novel viruses and viroid-like RNAs*, Virus Research 2026, doi 10.1016/j.virusres.2026.199780. Not read. It would replace the record's `uncited_because`.
+- **Register R5.** A full-text search for `"CCAV" AND viroid` returns *Discovery of a novel viroid-like circular RNA in colorectal cancer* (doi 10.1002/cac2.12626), the paper already recorded as a lead. That the acronym occurs in its full text supports the identification. Not read.
+- **`legendre2018`.** My rejection of its abstract in version 5.10 was probably wrong: the entry's own title is the paper Europe PMC returned, and the entry's year field looks a year early. To be checked and reversed.
+- **Relaxed title searches** found records for `ghafari2021`, `sage2011` and `ratcliff2012`; `barrick2023` matched a different paper on the same experiment. Not adopted yet.
+- **Clue 9.1.** An encyclopedia entry, a secondary source, gives the sample as taken from the bristle of a scale worm at about 1,240 m and says the species is known from a single specimen. Not entered.
+- **Numbers.** Of 22 clues that quote numbers and whose sources' abstracts are held, 15 quote at least one number that is not in the abstract. That is expected of abstracts and shows nothing by itself; clue 1.6 is the one confirmed discrepancy. The list is in the scratch output of that pass and was not saved to the repository.
