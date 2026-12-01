@@ -17,7 +17,7 @@ sources:
 
 ## What was observed
 
-A dog tumour has lived as a free-spreading parasite for 4,000 to 8,500 years. Contagious cancers have arisen independently at least ten times in shellfish, by the count of the group that studies them, and cross between species.
+A dog tumour has lived as a free-spreading parasite for 4,000 to 8,500 years. ~~Contagious cancers have arisen independently at least ten times in shellfish, by the count of the group that studies them, and cross between species.~~ **Corrected in version 5.77** to the count of its source: contagious cancers have arisen independently several times in shellfish; in 2016 its source counted "five lineages circulating in four species of molluscs, including one example of cross-species transmission". The figure of *at least ten* was not in the source, the clue cited nothing later, and a web search on 1 December 2026 found no source giving it.
 
 ## How it reads under the hypothesis
 
@@ -32,6 +32,8 @@ Derived from their hosts; not new life by any definition.
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
 
 ## Against the source
+
+**Corrected in version 5.77.** The clue now gives its source's own count, five lineages in four species of molluscs in 2016, in place of *at least ten*; the comparison of version 5.76, below, is what found the difference. The clue stays found in part for the 4,000 to 8,500 years, which rest on `baezortega2019`, not open.
 
 Compared in version 5.76 with the open full text of `metzger2016`, held in `sources/fulltext/metzger2016-PMC4939143.xml`, and **still found in part, with a figure the source does not give.** The paper's own count, in 2016, is: "We now know of eight transmissible cancers in nature: one lineage in dogs, two lineages in devils, and five lineages circulating in four species of molluscs, including one example of cross-species transmission". The clue says *at least ten times in shellfish, by the count of the group that studies them*; this source says five, and the clue cites no later source for ten. The 4,000 to 8,500 years rest on `baezortega2019`, which is not open.
 

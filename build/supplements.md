@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.77
+
+| Change | Cut |
+| --- | --- |
+| **Two clues are corrected to what their sources say.** Clue 8.5 said contagious cancers arose *at least ten times in shellfish*; it now gives its source's count, five lineages in four species of molluscs in 2016, and no source for ten was found. Clue 12.6 said two unrelated marine lineages *independently converged on genomes below 1.5 megabases*; it now says that the SAR11 clade has genomes of 1.34 megabases on average, read as streamlining in a nutrient-poor habitat, and that its source names Prochlorococcus beside it; the size for both and the independent convergence are withdrawn. Both old statements are struck and dated in place. Counts of the mark: found 43 to 44, found in part 34 to 33 | against |
+
 #### Version 5.76
 
 | Change | Cut |

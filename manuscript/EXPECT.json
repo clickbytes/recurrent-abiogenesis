@@ -46,8 +46,8 @@
   "statement": {
     "by_state": {
       "clue": {
-        "found": 43,
-        "found in part": 34,
+        "found": 44,
+        "found in part": 33,
         "differs": 0,
         "not found": 0,
         "not compared": 4
@@ -68,7 +68,7 @@
       }
     },
     "phrases": [
-      "found for 43, found in part for 34 and not compared for 4",
+      "found for 44, found in part for 33 and not compared for 4",
       "Of the eight clues that discriminate, four are found and four found in part",
       "the statement is found for 5, found in part for 11, differs for 1, not found for 1 and not compared for 3",
       "the statement is found for 26, found in part for 8 and not compared for 18"
