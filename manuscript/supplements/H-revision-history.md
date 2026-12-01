@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.18
+
+| Change | Cut |
+| --- | --- |
+| **One of the two first detections was not one.** Counting the reads in the run itself found two fragments of the element in the sample before it, which the survey's table gives as zero. The element rose some twentyfold in that donor in eleven days from below what the table records; it did not arrive. Corrected: two appearances in 68.9 donor-years at risk, 0.029 per donor-year (0.004 to 0.105), one of them a first detection | against |
+| **The prediction written in version 5.16 before any read file was opened failed for one run of four.** Both controls held and one earlier sample is empty as predicted; the other was predicted empty and is not. The failure criterion did not name its unit, which is recorded as a defect | against |
+| The other first detection stands and is the one appearance whose earlier absence has been checked in the reads: none in 10.4 million, then eleven fragments in 4.9 million | neutral |
+| The cross-check of version 5.16 pointed at the wrong donor. It doubted the zeros of one donor and cleared those of another, and the reads say the opposite of the two samples tested | against |
+| Of the fifteen zeros in the survey's table three are now examined and two held reads. The remaining return and all three losses rest on unexamined zeros, and the next test is written in Q-001 with its prediction | neutral |
+
 #### Version 5.17
 
 | Change | Cut |

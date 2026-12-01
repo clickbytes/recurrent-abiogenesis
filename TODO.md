@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.17**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.18**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -413,11 +413,13 @@ Not decided by these answers: which claim the paper makes (Q-029).
 
 ## The first measurement from public data (version 5.16)
 
-Q-001 in its narrowed form is run: `python analysis/obelisk_appearance.py`. ~~Four appearances of one named element against calibrated prior negatives in 69.2 donor-years, two of them first detections; four losses.~~ **Corrected in version 5.17:** three appearances in 69.0 donor-years, two of them first detections; three losses. One of the survey's zeros holds reads in the survey's own variant file. The prediction written beforehand failed in its main part (the public data could answer), and two defects of the definition are recorded in Q-001.
+Q-001 in its narrowed form is run: `python analysis/obelisk_appearance.py`. ~~Four appearances of one named element against calibrated prior negatives in 69.2 donor-years, two of them first detections; four losses.~~ ~~**Corrected in version 5.17:** three appearances in 69.0 donor-years, two of them first detections; three losses. One of the survey's zeros holds reads in the survey's own variant file.~~ **Corrected again in version 5.18:** two appearances in 68.9 donor-years, one of them a first detection; three losses. Two of the three zeros examined so far held reads. The prediction written beforehand failed in its main part (the public data could answer), and two defects of the definition are recorded in Q-001.
 
 What it leaves open, in order of what would change the reading most:
 
-- **[work] Count the reads in the runs themselves.** The survey's per-donor summary does not confirm that a 0 in its per-sample table is zero reads, and both first detections rest on that. Four runs settle it, two earlier negatives and two positives as the control; the test and a dated prediction are in Q-001, written before any read file is opened.
+- ~~**[work] Count the reads in the runs themselves.** The survey's per-donor summary does not confirm that a 0 in its per-sample table is zero reads, and both first detections rest on that. Four runs settle it, two earlier negatives and two positives as the control; the test and a dated prediction are in Q-001, written before any read file is opened.~~ **Done in version 5.18:** one of the two earlier samples holds two fragments, so one first detection fell and the count is two appearances.
+- **[work] Count the reads in three more runs**, SRR5949284, SRR5949586 and SRR5950377, on which the one return and the three losses rest. About 1.6 GB. The prediction is in Q-001, dated before those files are opened.
+- **[work] The other nine zeros of the table, and a sample of the 97 donors reported as without the element.** Two of the three zeros examined so far held reads, so *never positive* means never above a level the table does not state. A count of reads in a random sample of those donors' runs would say how far the denominator can be trusted.
 - **[work] The sequencing batches** of the two single-sample first detections, to test the stray-read explanation. Not in either input; the cohort's own metadata may carry them.
 - **[work] The other elements and cohorts.** The deposit names eight more longitudinal BioProjects and gives content by sample only for this one. The same script would run on any table of the same shape.
 - **[laboratory] A measured detection floor**, Q-001's standing step.

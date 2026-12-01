@@ -109,6 +109,15 @@ def load():
         runs[run]["variant_sites"] = len([d for d in values if d > 0])
         runs[run]["variant_max"] = max(values) if values else 0
         runs[run]["variant_of"] = sites
+    # Four runs have had their reads counted (obelisk_read_count.py). A 0 of the
+    # table with fragments counted in the run is a presence; with none, it is the
+    # only kind of zero here that has been checked. Version 5.17 had neither.
+    if HERE not in sys.path:
+        sys.path.insert(0, HERE)
+    import obelisk_read_count
+    seeds = obelisk_read_count.seeds_of(obelisk_read_count.reference())
+    for run, _donor, _role, _implied in obelisk_read_count.RUNS:
+        runs[run]["pairs_counted"] = obelisk_read_count.count(run, seeds)[1]
     return runs, listed, unknown
 
 
@@ -167,10 +176,17 @@ def poisson_interval(k, level=0.95):
     return lo, (x + y) / 2
 
 
-def analyse(by, min_reads=0, trust_table=False):
-    """trust_table=True reads every 0 of the table as an absence, as version 5.16 did."""
+def analyse(by, min_reads=0, evidence=("variant", "reads")):
+    """evidence names what may contradict a 0 of the table.
+
+    () reads every 0 as an absence, as version 5.16 did; ("variant",) honours
+    the survey's variant file, as version 5.17 did; the default also honours
+    the reads counted in the runs themselves.
+    """
     def present(r):
-        return r["content"] > 0 or (not trust_table and r.get("variant_sites", 0) > 0)
+        return (r["content"] > 0
+                or ("variant" in evidence and r.get("variant_sites", 0) > 0)
+                or ("reads" in evidence and r.get("pairs_counted", 0) > 0))
 
     appear, lose, risk_n, risk_days, pairs = [], [], 0, 0, 0
     for donor, rows in by.items():
@@ -229,6 +245,10 @@ def cross_check(by):
     print("2071 it agrees with a single positive sample. For donor 3034 it gives a mean of 3")
     print("where one positive sample among six implies about 2: a 0 in the per-sample sheet")
     print("may be a small count and not an absence, and this script cannot tell.")
+    print("Version 5.16 read that as doubt about donor 3034 and none about donor 2071. The")
+    print("reads counted in version 5.18 say the opposite of the two earlier samples: none in")
+    print("donor 3034's, two fragments in donor 2071's. The summary does not tell which zeros")
+    print("are absences.")
 
 
 def report():
@@ -258,6 +278,23 @@ def report():
     print("The other %d runs the table gives as 0 are not in the variant file. What put a run "
           "into that file is not stated, so this does not show they held no reads."
           % (len(zeros) - len(contradicted)))
+    counted = sorted((r for r in zeros if "pairs_counted" in r), key=lambda r: r["run"])
+    print("Runs the table gives as 0 whose reads were counted in the run itself: %d." % len(counted))
+    for r in counted:
+        print("  %s  donor %s  %s  %d fragments of the element  -> %s"
+              % (r["run"], r["donor"], r["date"], r["pairs_counted"],
+                 "counted as present" if r["pairs_counted"] else "an absence, checked"))
+    examined = {r["run"] for r in contradicted} | {r["run"] for r in counted}
+    held = {r["run"] for r in contradicted} | {r["run"] for r in counted if r["pairs_counted"]}
+    print("Of the table's %d zeros, %d have been examined against other evidence and %d of those "
+          "held reads. The other %d are untested." % (len(zeros), len(examined), len(held),
+                                                      len(zeros) - len(examined)))
+
+    def basis(r):
+        if r.get("pairs_counted") == 0:
+            return "the zero was checked by counting reads"
+        return "the zero is the table's, untested"
+
     appear, lose, risk_n, risk_days, pairs = analyse(by)
     print("\nConsecutive sample pairs on different dates: %d." % pairs)
     print("At risk (earlier sample has no reads of the element): %d intervals, %.1f donor-years."
@@ -265,15 +302,16 @@ def report():
     print("\nAppearances against a calibrated prior negative: %d" % len(appear))
     for donor, a, b, expected, earlier in appear:
         print("  donor %s  %s (0 of %d reads) -> %s (content %.2e, about %d reads)  "
-              "expected in the earlier sample %.0f  %s"
+              "expected in the earlier sample %.0f  %s; %s"
               % (donor, a["date"], a["reads"], b["date"], b["content"],
                  round(b["content"] * b["reads"]), expected,
-                 "RE-DETECTION: positive before the gap" if earlier else "first detection in this donor"))
+                 "RE-DETECTION: positive before the gap" if earlier else "first detection in this donor",
+                 basis(a)))
     first = [x for x in appear if not x[4]]
     print("Losses against a calibrated later negative: %d" % len(lose))
     for donor, a, b, expected in lose:
-        print("  donor %s  %s (content %.2e) -> %s (0 of %d reads)  expected %.0f"
-              % (donor, a["date"], a["content"], b["date"], b["reads"], expected))
+        print("  donor %s  %s (content %.2e) -> %s (0 of %d reads)  expected %.0f; %s"
+              % (donor, a["date"], a["content"], b["date"], b["reads"], expected, basis(b)))
     years = risk_days / 365.25
     print("\nRate, per donor-year at risk (exact Poisson 95% interval):")
     for label, k in (("all appearances as defined", len(appear)),
@@ -281,10 +319,12 @@ def report():
         lo, hi = poisson_interval(k)
         print("  %-28s %d events / %.1f donor-years = %.3f  (%.3f to %.3f)"
               % (label, k, years, k / years, lo / years, hi / years))
-    ap, lo_, n, d, _ = analyse(by, trust_table=True)
-    print("\nReading every 0 of the table as an absence, which is what version 5.16 recorded:")
-    print("  %d appearances, %d losses, %d intervals at risk, %.1f donor-years."
-          % (len(ap), len(lo_), n, d / 365.25))
+    print("\nThe same count under what earlier versions knew:")
+    for label, evidence in (("every 0 of the table an absence (version 5.16)", ()),
+                            ("the variant file honoured (version 5.17)", ("variant",))):
+        ap, lo_, n, d, _ = analyse(by, evidence=evidence)
+        print("  %-48s %d appearances, %d losses, %d intervals at risk, %.1f donor-years."
+              % (label, len(ap), len(lo_), n, d / 365.25))
     print("\nSensitivity of the denominator to a minimum depth for the earlier sample")
     print("(the definition written beforehand gave no depth condition for a donor that")
     print("is never positive; these rows are added after seeing that, and say so):")
@@ -317,11 +357,17 @@ def self_test():
     gap = {"f": [r("f", 1, 10 ** 7, 1e-5), dict(r("f", 10, 10 ** 7, 0.0), variant_sites=5),
                  r("f", 20, 10 ** 7, 1e-5)]}
     held = analyse(gap)
-    trusted = analyse(gap, trust_table=True)
+    trusted = analyse(gap, evidence=())
+    # a 0 in the table with fragments counted in the run: the donor's first sample is positive
+    early = {"g": [dict(r("g", 1, 10 ** 7, 0.0), pairs_counted=2), r("g", 10, 10 ** 7, 1e-5)]}
     checks = [("a contradicted zero is neither a loss nor an appearance",
                held[0] == [] and held[1] == [] and held[2] == 0),
               ("the same zero, trusted, is one loss and one appearance",
                len(trusted[0]) == 1 and len(trusted[1]) == 1 and trusted[2] == 1),
+              ("a zero with fragments counted in the run is no appearance",
+               analyse(early)[0] == [] and analyse(early)[2] == 0),
+              ("without the count it would have been one",
+               len(analyse(early, evidence=("variant",))[0]) == 1),
               ("one appearance, in donor a", [x[0] for x in appear] == ["a"]),
               ("one loss, in donor d", [x[0] for x in lose] == ["d"]),
               ("two intervals at risk, a and b", risk_n == 2 and risk_days == 18),
