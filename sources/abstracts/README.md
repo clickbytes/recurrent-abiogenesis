@@ -30,4 +30,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `d5-2026-12-01.json` holds the seven queries of version 5.54, looking for the papers behind the closed cases of Supplement D.5 that cite nothing, and the records Europe PMC returned for them, abstracts as received. The papers are candidates found by search, not sources named by D.5.
 
+`identifiers-2026-12-01.json` holds the Crossref matches of version 5.57 for the cited entries that had no DOI (the three exact and the misses, with the nearest records) and the abstracts read for four of the nine entries that gained one, as received.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

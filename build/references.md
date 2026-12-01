@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 209 of the 255 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 212 of the 255 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 26 |
-| `abstract` | 145 |
-| `search extract` | 14 |
+| `abstract` | 149 |
+| `search extract` | 13 |
 | `secondary` | 24 |
-| `unstated` | 46 |
+| `unstated` | 43 |
 
 ## Entries
 
@@ -122,7 +122,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`hill1983`** — Hill, D. and Blumenthal, T. (1983). Does Qbeta replicase synthesize RNA in the absence of template? Nature 301, 350-352. (Abstract only.) `[abstract]`
 - **`ho2011`** — Ho, S. Y. W. et al. (2011). Time-dependent rates of molecular evolution. Mol. Ecol. 20, 3087-3101. `[abstract]`
 - **`hou2024`** — Hou, X. et al. (2024). Using artificial intelligence to document the hidden RNA virosphere. Cell 187, 6929-6942. `[abstract]`
-- **`hume2019`** — Hume, J. P. and Martill, D. (2019). Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll. Zool. J. Linn. Soc. 186, 666-672.
+- **`hume2019`** — Hume, J. P. and Martill, D. (2019). Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll. Zool. J. Linn. Soc. 186, 666-672. `[abstract]`
 - **`ictv2026`** — ICTV (2026). Master Species List and ratified taxonomy proposals. International Committee on Taxonomy of Viruses.
 - **`ictvmsl2025`** — ICTV (2026). ICTV 2025 Master Species List (MSL41), version 1. International Committee on Taxonomy of Viruses, ratified by email in February 2026. DOI 10.5281/zenodo.19154110. `[full text]`
 - **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`
@@ -219,7 +219,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`sadiq2022`** — Sadiq, S., Chen, Y.-M., Zhang, Y.-Z. and Holmes, E. C. (2022). Resolving deep evolutionary relationships within the RNA virus phylum Lenarviricota. Virus Evol. DOI 10.1093/ve/veac055. (Full text. 36 of 40 mitovirus representatives with a single reading frame; the source behind clue 3.4.) `[full text]`
 - **`sage2011`** — Sage, R. F. et al. (2011). The C4 plant lineages of planet Earth. J. Exp. Bot. 62, 3155-3169.
 - **`salehiashtiani2001`** — Salehi-Ashtiani, K. and Szostak, J. W. (2001). In vitro evolution suggests multiple origins for the hammerhead ribozyme. Nature 414, 82-84. `[abstract]`
-- **`salehiashtiani2006`** — A genome-wide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene `[search extract]`
+- **`salehiashtiani2006`** — A genome-wide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene `[abstract]`
 - **`sanjuan2010`** — Sanjuan, R. et al. (2010). Viral mutation rates. J. Virol. 84, 9733-9748. Data tables maintained by the author. `[abstract]`
 - **`sarcar2018`** — A specific, promoter-independent activity of T7 RNA polymerase suggests a general model for DNA/RNA editing in single subunit RNA Polymerases `[abstract]`
 - **`schaeffer2022`** — Schaeffer, G. et al. (2022). Reactive multi-component replicators. (dagger)
@@ -227,7 +227,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`scharf2016`** — Scharf, C. and Cronin, L. (2016). Quantifying the origins of life on a planetary scale. PNAS. DOI 10.1073/pnas.1523233113. (Full text. The one planetary-scale rate model with a building-block availability term; contemporary values are not estimated.) `[full text]`
 - **`schoelmerich2024`** — Schoelmerich, M. C. et al. (2024). Borg extrachromosomal elements of methane-oxidizing archaea have conserved and expressed genetic repertoires. Nat. Commun. 15, 5414. (Abstract only.) `[abstract]`
 - **`schopf1994`** — Schopf, J. W. (1994). Disparate rates, differing fates: tempo and mode of evolution changed from the Precambrian to the Phanerozoic. Proc. Natl. Acad. Sci. USA 91, 6735-6742. `[abstract]`
-- **`schopf2015`** — Schopf, J. W. et al. (2015). Sulfur-cycling fossil bacteria from the 1.8-Ga Duck Creek Formation provide promising evidence of evolution's null hypothesis. Proc. Natl. Acad. Sci. USA 112, 2087-2092.
+- **`schopf2015`** — Schopf, J. W. et al. (2015). Sulfur-cycling fossil bacteria from the 1.8-Ga Duck Creek Formation provide promising evidence of evolution's null hypothesis. Proc. Natl. Acad. Sci. USA 112, 2087-2092. `[abstract]`
 - **`schulz2017`** — Schulz, F. et al. (2017). Giant viruses with an expanded complement of translation system components. Science 356, 82-85.
 - **`schuster1994`** — Schuster, P., Fontana, W., Stadler, P. F. and Hofacker, I. L. (1994). From sequences to shapes and back: a case study in RNA secondary structures. Proc. R. Soc. B 255, 279-284. `[abstract]`
 - **`sherwoodlollar2021`** — Sherwood Lollar, B. et al. (2021). A window into the abiotic carbon cycle. Geochim. Cosmochim. Acta 294, 295-314. (dagger)
@@ -245,7 +245,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
 - **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger)
 - **`vasas2015`** — Vasas, V. et al. (2015). Evolution before genes. Biol. Direct 7, 1. (dagger) `[abstract]`
-- **`vasas2010`** — Vasas, V., Szathmary, E. and Santos, M. (2010). Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life. Proc. Natl. Acad. Sci. USA 107, 1470-1475.
+- **`vasas2010`** — Vasas, V., Szathmary, E. and Santos, M. (2010). Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life. Proc. Natl. Acad. Sci. USA 107, 1470-1475. `[abstract]`
 - **`vetsigian2006`** — Vetsigian, K., Woese, C. and Goldenfeld, N. (2006). Collective evolution and the genetic code. Proc. Natl. Acad. Sci. USA 103, 10696-10701. `[abstract]`
 - **`villanueva2021`** — Villanueva, L. et al. (2021). Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids. ISME J. 15, 168-182. `[abstract]`
 - **`webb2009`** — Widespread occurrence of self-cleaving ribozymes `[abstract]`

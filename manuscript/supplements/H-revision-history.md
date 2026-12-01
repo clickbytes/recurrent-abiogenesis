@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.57
+
+| Change | Cut |
+| --- | --- |
+| **For the HDV ribozyme, the one candidate source found states the direction as a postulate.** The identifier of `salehiashtiani2006` was found on Crossref (Europe PMC holds it under the DOI and not under the title) and its abstract read: the CPEB3 ribozyme "is structurally and biochemically related to the human hepatitis delta virus (HDV) ribozymes", it may have evolved "as recently as 200 million years ago", and "We postulate that HDV arose from the human transcriptome." Supplement D.5 states descent from a mammalian host ribozyme as a closure; the candidate gives a relatedness and a postulate, at 70 to 90 nucleotides. Q-045 says so and that the two HDV rows of D.5 are about different claims | for |
+| **Two clues are re-marked by sources whose identifiers were found, and one is annotated.** Clue 11.4 goes from found in part to **found**: the abstract of `vasas2010` says compositional genomes propagate compositional information and cannot depart from the steady state already built into the equations, both parts the clue asserts. Clue 8.1 goes from not compared to **found in part**: the abstract of `hume2019` has the fossil rail, the two localities before and after the inundation and the independent flightlessness, not the date of about 136,000 years and with Madagascar only as *most likely*. Clue 10.7 stays found in part, with the abstract of `schopf2015` now held and saying the stasis is conditional on the molecular biology, as the clue says, while naming habitat and organization beside morphology. This is the three edits of a regrading: the clue, `EXPECT.json` and the sentence of Section 19.2b, which now gives 30 found, 41 found in part and 10 not compared | neutral |
+| **Nine cited entries gain a DOI and four are read as abstracts.** Three DOIs were matched exactly by title and year, six where the held title is truncated and the record's begins with it, judged by eye and said so in each entry. Twelve cited entries still have neither identifier. Record M2 carries a dated note on the abstract that is now held | neutral |
+
 #### Version 5.56
 
 | Change | Cut |

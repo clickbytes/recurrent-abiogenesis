@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.56**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.57**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -850,3 +850,12 @@ What it leaves:
 
 - **[work] The record skill's table of required fields is typed twice,** in `.claude/skills/record/SKILL.md` and in `REQUIRED` in `tools/check.py`, and `life new` now carries a third copy of the question and decision skeletons. Reading the skill's table from `check.py`, or making the skeletons come from it, would make it one.
 - **[work] The skeletons say *To be written* in each section,** and a record made by the command renders those words into Section 22 and Supplement L until it is written. That is visible and not a silence, and the record is `proposed` until it has a step done.
+
+
+## Stage seven: identifiers found by Crossref (version 5.57)
+
+Twelve cited entries still have neither a DOI nor a PMID. What it leaves:
+
+- **[work] Twelve cited entries without an identifier:** `aguerayarcas2024`, `barrick2023`, `ghafari2021`, `gianni2026`, `ictv2026`, `katla2025`, `kiguchi2025`, `kretsch2025`, `ling2025`, `meng2025`, `schaeffer2022` and `vallejomarin2015`. Crossref returned a record for several, none that agrees with the held title and year: `ghafari2021` has a preprint of a different title, `ictv2026` the summaries of the taxonomy changes, `vallejomarin2015` a paper of another subject. A DOI pasted by the author, or the full reference, closes each.
+- **[work] The clue marks that can still move.** Clue 1.2 (`sherwoodlollar2021`) has its DOI and no abstract at either service, so stays *not compared*; ten clues are still not compared.
+- **[work] The nine new DOIs are not in the snapshot** of the bibliography check, which counts them as unseen; the snapshot is taken again when it is worth it.
