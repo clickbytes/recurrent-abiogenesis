@@ -1,0 +1,1262 @@
+{
+ "records": {
+  "10.1002/iub.146": {
+   "authors": "Koonin EV, Novozhilov AS.",
+   "journal": "IUBMB Life",
+   "pmid": "19117371",
+   "source": "MED",
+   "title": "Origin and evolution of the genetic code: the universal enigma.",
+   "year": "2009"
+  },
+  "10.1002/j.1460-2075.1994.tb06964.x": {
+   "authors": "Wassenegger M, Heimes S, Sänger HL.",
+   "journal": "EMBO J",
+   "pmid": "7813454",
+   "source": "MED",
+   "title": "An infectious viroid RNA replicon evolved from an in vitro-generated non-infectious viroid deletion mutant via a complementary deletion in vivo.",
+   "year": "1994"
+  },
+  "10.1002/j.1460-2075.1996.tb00712.x": {
+   "authors": "Biebricher CK, Luce R.",
+   "journal": "EMBO J",
+   "pmid": "8670848",
+   "source": "MED",
+   "title": "Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase.",
+   "year": "1996"
+  },
+  "10.1006/jtbi.1996.0389": {
+   "authors": "Szathmáry E, Maynard Smith J.",
+   "journal": "J Theor Biol",
+   "pmid": "9299299",
+   "source": "MED",
+   "title": "From replicators to reproducers: the first major transitions leading to life.",
+   "year": "1997"
+  },
+  "10.1006/jtbi.2002.3086": {
+   "authors": "Sober E, Steel M.",
+   "journal": "J Theor Biol",
+   "pmid": "12384044",
+   "source": "MED",
+   "title": "Testing the hypothesis of common ancestry.",
+   "year": "2002"
+  },
+  "10.1007/s00239-009-9270-1": {
+   "authors": "Yarus M, Widmann JJ, Knight R.",
+   "journal": "J Mol Evol",
+   "pmid": "19795157",
+   "source": "MED",
+   "title": "RNA-amino acid binding: a stereochemical era for the genetic code.",
+   "year": "2009"
+  },
+  "10.1007/s00239-009-9280-z": {
+   "authors": "Di Giulio M.",
+   "journal": "J Mol Evol",
+   "pmid": "19760446",
+   "source": "MED",
+   "title": "Formal proof that the split genes of tRNAs of Nanoarchaeum equitans are an ancestral character.",
+   "year": "2009"
+  },
+  "10.1007/s00239-023-10095-3": {
+   "authors": "Lenski RE.",
+   "journal": "J Mol Evol",
+   "pmid": "36790511",
+   "source": "MED",
+   "title": "Revisiting the Design of the Long-Term Evolution Experiment with Escherichia coli.",
+   "year": "2023"
+  },
+  "10.1007/s002390010203": {
+   "authors": "Elena SF, Dopazo J, de la Peña M, Flores R, Diener TO, Moya A.",
+   "journal": "J Mol Evol",
+   "pmid": "11479686",
+   "source": "MED",
+   "title": "Phylogenetic analysis of viroid and viroid-like satellite RNAs from plants: a reassessment.",
+   "year": "2001"
+  },
+  "10.1016/0022-2836(91)80067-5": {
+   "authors": "Munishkin AV, Voronin LA, Ugarov VI, Bondareva LA, Chetverina HV, Chetverin AB.",
+   "journal": "J Mol Biol",
+   "pmid": "1717699",
+   "source": "MED",
+   "title": "Efficient templates for Q beta replicase are formed by recombination from heterologous sequences.",
+   "year": "1991"
+  },
+  "10.1016/0092-8674(89)90917-3": {
+   "authors": "Konarska MM, Sharp PA.",
+   "journal": "Cell",
+   "pmid": "2720777",
+   "source": "MED",
+   "title": "Replication of RNA by the DNA-dependent RNA polymerase of phage T7.",
+   "year": "1989"
+  },
+  "10.1016/0092-8674(94)90314-x": {
+   "authors": "Johnson TL, Chamberlin MJ.",
+   "journal": "Cell",
+   "pmid": "7513257",
+   "source": "MED",
+   "title": "Complexes of yeast RNA polymerase II and RNA are substrates for TFIIS-induced RNA cleavage.",
+   "year": "1994"
+  },
+  "10.1016/j.cell.2013.01.043": {
+   "authors": "Mercier R, Kawai Y, Errington J.",
+   "journal": "Cell",
+   "pmid": "23452849",
+   "source": "MED",
+   "title": "Excess membrane synthesis drives a primitive mode of cell proliferation.",
+   "year": "2013"
+  },
+  "10.1016/j.cell.2022.12.039": {
+   "authors": "Lee BD, Neri U, Roux S, Wolf YI, Camargo AP, Krupovic M, RNA Virus Discovery Consortium, Simmonds P, Kyrpides N, Gophna U, Dolja VV, Koonin EV.",
+   "journal": "Cell",
+   "pmid": "36696902",
+   "source": "MED",
+   "title": "Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs.",
+   "year": "2023"
+  },
+  "10.1016/j.cell.2024.09.027": {
+   "authors": "Hou X, He Y, Fang P, Mei SQ, Xu Z, Wu WC, Tian JH, Zhang S, Zeng ZY, Gou QY, Xin GY, Le SJ, Xia YY, Zhou YL, Hui FM, Pan YF, Eden JS, Yang ZH, Han C, Shu YL, Guo D, Li J, Holmes EC, Li ZR, Shi M.",
+   "journal": "Cell",
+   "pmid": "39389057",
+   "source": "MED",
+   "title": "Using artificial intelligence to document the hidden RNA virosphere.",
+   "year": "2024"
+  },
+  "10.1016/j.cell.2024.09.033": {
+   "authors": "Zheludev IN, Edgar RC, Lopez-Galiano MJ, de la Peña M, Babaian A, Bhatt AS, Fire AZ.",
+   "journal": "Cell",
+   "pmid": "39481381",
+   "source": "MED",
+   "title": "Viroid-like colonists of human microbiomes.",
+   "year": "2024"
+  },
+  "10.1016/j.cub.2008.02.051": {
+   "authors": "Nowack EC, Melkonian M, Glöckner G.",
+   "journal": "Curr Biol",
+   "pmid": "18356055",
+   "source": "MED",
+   "title": "Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes.",
+   "year": "2008"
+  },
+  "10.1016/j.plantsci.2016.01.011": {
+   "authors": "da Fonseca GC, de Oliveira LFV, de Morais GL, Abdelnor RV, Nepomuceno AL, Waterhouse PM, Farinelli L, Margis R.",
+   "journal": "Plant Sci",
+   "pmid": "26993236",
+   "source": "MED",
+   "title": "Unusual RNA plant virus integration in the soybean genome leads to the production of small RNAs.",
+   "year": "2016"
+  },
+  "10.1016/j.plasmid.2013.02.005": {
+   "authors": "López-Aguilar C, del Solar G.",
+   "journal": "Plasmid",
+   "pmid": "23541653",
+   "source": "MED",
+   "title": "Probing the sequence and structure of in vitro synthesized antisense and target RNAs from the replication control system of plasmid pMV158.",
+   "year": "2013"
+  },
+  "10.1016/j.tig.2005.09.006": {
+   "authors": "Koonin EV, Martin W.",
+   "journal": "Trends Genet",
+   "pmid": "16223546",
+   "source": "MED",
+   "title": "On the origin of genomes and cells within inorganic compartments.",
+   "year": "2005"
+  },
+  "10.1016/j.ympev.2013.05.012": {
+   "authors": "Kvist S.",
+   "journal": "Mol Phylogenet Evol",
+   "pmid": "23721749",
+   "source": "MED",
+   "title": "Barcoding in the dark? A critical view of the sufficiency of zoological DNA barcoding databases and a plea for broader integration of taxonomic knowledge.",
+   "year": "2013"
+  },
+  "10.1016/s0092-8674(00)81890-5": {
+   "authors": "Chetverin AB, Chetverina HV, Demidenko AA, Ugarov VI.",
+   "journal": "Cell",
+   "pmid": "9038341",
+   "source": "MED",
+   "title": "Nonhomologous RNA recombination in a cell-free system: evidence for a transesterification mechanism guided by secondary structure.",
+   "year": "1997"
+  },
+  "10.1021/bi00250a038": {
+   "authors": "Moody MD, Burg JL, DiFrancesco R, Lovern D, Stanick W, Lin-Goerke J, Mahdavi K, Wu Y, Farrell MP.",
+   "journal": "Biochemistry",
+   "pmid": "7524666",
+   "source": "MED",
+   "title": "Evolution of host cell RNA into efficient template RNA by Q beta replicase: the origin of RNA in untemplated reactions.",
+   "year": "1994"
+  },
+  "10.1021/bi002756g": {
+   "authors": "Wettich A, Biebricher CK.",
+   "journal": "Biochemistry",
+   "pmid": "11258950",
+   "source": "MED",
+   "title": "RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli.",
+   "year": "2001"
+  },
+  "10.1021/bi0497300": {
+   "authors": "Zaher HS, Unrau PJ.",
+   "journal": "Biochemistry",
+   "pmid": "15196031",
+   "source": "MED",
+   "title": "T7 RNA polymerase mediates fast promoter-independent extension of unstable nucleic acid complexes.",
+   "year": "2004"
+  },
+  "10.1021/bi981371j": {
+   "authors": "Wilson C, Nix J, Szostak J.",
+   "journal": "Biochemistry",
+   "pmid": "9772167",
+   "source": "MED",
+   "title": "Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot.",
+   "year": "1998"
+  },
+  "10.1021/ja900919c": {
+   "authors": "Zhu TF, Szostak JW.",
+   "journal": "J Am Chem Soc",
+   "pmid": "19323552",
+   "source": "MED",
+   "title": "Coupled growth and division of model protocell membranes.",
+   "year": "2009"
+  },
+  "10.1021/jacs.9b10796": {
+   "authors": "Liu B, Pappas CG, Ottelé J, Schaeffer G, Jurissek C, Pieters PF, Altay M, Marić I, Stuart MCA, Otto S.",
+   "journal": "J Am Chem Soc",
+   "pmid": "32023041",
+   "source": "MED",
+   "title": "Spontaneous Emergence of Self-Replicating Molecules Containing Nucleobases and Amino Acids.",
+   "year": "2020"
+  },
+  "10.1038/35102081": {
+   "authors": "Salehi-Ashtiani K, Szostak JW.",
+   "journal": "Nature",
+   "pmid": "11689947",
+   "source": "MED",
+   "title": "In vitro evolution suggests multiple origins for the hammerhead ribozyme.",
+   "year": "2001"
+  },
+  "10.1038/celldisc.2017.37": {
+   "authors": "Jiang W, Zhang B, Fan C, Wang M, Wang J, Deng Q, Liu X, Chen J, Zheng J, Liu L, Zhu TF.",
+   "journal": "Cell Discov",
+   "pmid": "29051832",
+   "source": "MED",
+   "title": "Mirror-image polymerase chain reaction.",
+   "year": "2017"
+  },
+  "10.1038/emboj.2013.18": {
+   "authors": "Wagner SD, Yakovchuk P, Gilman B, Ponicsan SL, Drullinger LF, Kugel JF, Goodrich JA.",
+   "journal": "EMBO J",
+   "pmid": "23395899",
+   "source": "MED",
+   "title": "RNA polymerase II acts as an RNA-dependent RNA polymerase to extend and destabilize a non-coding RNA.",
+   "year": "2013"
+  },
+  "10.1038/nature03233": {
+   "authors": "Randau L, Münch R, Hohn MJ, Jahn D, Söll D.",
+   "journal": "Nature",
+   "pmid": "15690044",
+   "source": "MED",
+   "title": "Nanoarchaeum equitans creates functional tRNAs from separate genes for their 5'- and 3'-halves.",
+   "year": "2005"
+  },
+  "10.1038/nature06290": {
+   "authors": "Lehmann E, Brueckner F, Cramer P.",
+   "journal": "Nature",
+   "pmid": "18004386",
+   "source": "MED",
+   "title": "Molecular basis of RNA-dependent RNA polymerase II activity.",
+   "year": "2007"
+  },
+  "10.1038/nature10875": {
+   "authors": "Halfmann R, Jarosz DF, Jones SK, Chang A, Lancaster AK, Lindquist S.",
+   "journal": "Nature",
+   "pmid": "22337056",
+   "source": "MED",
+   "title": "Prions are a common mechanism for phenotypic inheritance in wild yeasts.",
+   "year": "2012"
+  },
+  "10.1038/nature10905": {
+   "authors": "Lomstein BA, Langerhuus AT, D'Hondt S, Jørgensen BB, Spivack AJ.",
+   "journal": "Nature",
+   "pmid": "22425999",
+   "source": "MED",
+   "title": "Endospore abundance, microbial growth and necromass turnover in deep sub-seafloor sediment.",
+   "year": "2012"
+  },
+  "10.1038/nature13591": {
+   "authors": "Bos KI, Harkins KM, Herbig A, Coscolla M, Weber N, Comas I, Forrest SA, Bryant JM, Harris SR, Schuenemann VJ, Campbell TJ, Majander K, Wilbur AK, Guichon RA, Wolfe Steadman DL, Cook DC, Niemann S, Behr MA, Zumarraga M, Bastida R, Huson D, Nieselt K, Young D, Parkhill J, Buikstra JE, Gagneux S, Stone AC, Krause J.",
+   "journal": "Nature",
+   "pmid": "25141181",
+   "source": "MED",
+   "title": "Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis.",
+   "year": "2014"
+  },
+  "10.1038/nature18599": {
+   "authors": "Metzger MJ, Villalba A, Carballal MJ, Iglesias D, Sherry J, Reinisch C, Muttray AF, Baldwin SA, Goff SP.",
+   "journal": "Nature",
+   "pmid": "27338791",
+   "source": "MED",
+   "title": "Widespread transmission of independent cancer lineages within multiple bivalve species.",
+   "year": "2016"
+  },
+  "10.1038/nbt.3893": {
+   "authors": "Bowers RM, Kyrpides NC, Stepanauskas R, Harmon-Smith M, Doud D, Reddy TBK, Schulz F, Jarett J, Rivers AR, Eloe-Fadrosh EA, Tringe SG, Ivanova NN, Copeland A, Clum A, Becraft ED, Malmstrom RR, Birren B, Podar M, Bork P, Weinstock GM, Garrity GM, Dodsworth JA, Yooseph S, Sutton G, Glöckner FO, Gilbert JA, Nelson WC, Hallam SJ, Jungbluth SP, Ettema TJG, Tighe S, Konstantinidis KT, Liu WT, Baker BJ, Rattei T, Eisen JA, Hedlund B, McMahon KD, Fierer N, Knight R, Finn R, Cochrane G, Karsch-Mizrachi I, Tyson GW, Rinke C, Genome Standards Consortium, Lapidus A, Meyer F, Yilmaz P, Parks DH, Eren AM, Schriml L, Banfield JF, Hugenholtz P, Woyke T.",
+   "journal": "Nat Biotechnol",
+   "pmid": "28787424",
+   "source": "MED",
+   "title": "Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea.",
+   "year": "2017"
+  },
+  "10.1038/nbt.4306": {
+   "authors": "Roux S, Adriaenssens EM, Dutilh BE, Koonin EV, Kropinski AM, Krupovic M, Kuhn JH, Lavigne R, Brister JR, Varsani A, Amid C, Aziz RK, Bordenstein SR, Bork P, Breitbart M, Cochrane GR, Daly RA, Desnues C, Duhaime MB, Emerson JB, Enault F, Fuhrman JA, Hingamp P, Hugenholtz P, Hurwitz BL, Ivanova NN, Labonté JM, Lee KB, Malmstrom RR, Martinez-Garcia M, Mizrachi IK, Ogata H, Páez-Espino D, Petit MA, Putonti C, Rattei T, Reyes A, Rodriguez-Valera F, Rosario K, Schriml L, Schulz F, Steward GF, Sullivan MB, Sunagawa S, Suttle CA, Temperton B, Tringe SG, Thurber RV, Webster NS, Whiteson KL, Wilhelm SW, Wommack KE, Woyke T, Wrighton KC, Yilmaz P, Yoshida T, Young MJ, Yutin N, Allen LZ, Kyrpides NC, Eloe-Fadrosh EA.",
+   "journal": "Nat Biotechnol",
+   "pmid": "30556814",
+   "source": "MED",
+   "title": "Minimum Information about an Uncultivated Virus Genome (MIUViG).",
+   "year": "2019"
+  },
+  "10.1038/s41396-020-00772-2": {
+   "authors": "Villanueva L, von Meijenfeldt FAB, Westbye AB, Yadav S, Hopmans EC, Dutilh BE, Damsté JSS.",
+   "journal": "ISME J",
+   "pmid": "32929208",
+   "source": "MED",
+   "title": "Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids.",
+   "year": "2021"
+  },
+  "10.1038/s41396-021-00965-3": {
+   "authors": "Becraft ED, Lau Vetter MCY, Bezuidt OKI, Brown JM, Labonté JM, Kauneckaite-Griguole K, Salkauskaite R, Alzbutas G, Sackett JD, Kruger BR, Kadnikov V, van Heerden E, Moser D, Ravin N, Onstott T, Stepanauskas R.",
+   "journal": "ISME J",
+   "pmid": "33824425",
+   "source": "MED",
+   "title": "Evolutionary stasis of a deep subsurface microbial lineage.",
+   "year": "2021"
+  },
+  "10.1038/s41467-018-03168-1": {
+   "authors": "Abrahão J, Silva L, Silva LS, Khalil JYB, Rodrigues R, Arantes T, Assis F, Boratto P, Andrade M, Kroon EG, Ribeiro B, Bergier I, Seligmann H, Ghigo E, Colson P, Levasseur A, Kroemer G, Raoult D, La Scola B.",
+   "journal": "Nat Commun",
+   "pmid": "29487281",
+   "source": "MED",
+   "title": "Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere.",
+   "year": "2018"
+  },
+  "10.1038/s41467-020-17330-1": {
+   "authors": "Morono Y, Ito M, Hoshino T, Terada T, Hori T, Ikehara M, D'Hondt S, Inagaki F.",
+   "journal": "Nat Commun",
+   "pmid": "32724059",
+   "source": "MED",
+   "title": "Aerobic microbial life persists in oxic marine sediment as old as 101.5 million years.",
+   "year": "2020"
+  },
+  "10.1038/s41467-021-21849-2": {
+   "authors": "Hess BL, Piazolo S, Harvey J.",
+   "journal": "Nat Commun",
+   "pmid": "33727565",
+   "source": "MED",
+   "title": "Lightning strikes as a major facilitator of prebiotic phosphorus reduction on early Earth.",
+   "year": "2021"
+  },
+  "10.1038/s41467-022-29113-x": {
+   "authors": "Mizuuchi R, Furubayashi T, Ichihashi N.",
+   "journal": "Nat Commun",
+   "pmid": "35304447",
+   "source": "MED",
+   "title": "Evolutionary transition from a single RNA replicator to a multiple replicator network.",
+   "year": "2022"
+  },
+  "10.1038/s41467-023-38301-2": {
+   "authors": "Forgia M, Navarro B, Daghino S, Cervera A, Gisel A, Perotto S, Aghayeva DN, Akinyuwa MF, Gobbi E, Zheludev IN, Edgar RC, Chikhi R, Turina M, Babaian A, Di Serio F, de la Peña M.",
+   "journal": "Nat Commun",
+   "pmid": "37147358",
+   "source": "MED",
+   "title": "Hybrids of RNA viruses and viroid-like elements replicate in fungi.",
+   "year": "2023"
+  },
+  "10.1038/s41467-026-70622-w": {
+   "authors": "Kashyap S, Caro TA, Templeton AS.",
+   "journal": "Nat Commun",
+   "pmid": "41851130",
+   "source": "MED",
+   "title": "Microbial growth rates captured using Raman-SIP reveal a highly active subsurface biosphere fueled by serpentinization.",
+   "year": "2026"
+  },
+  "10.1038/s41467-026-71024-8": {
+   "authors": "Machatzke C, Holtmannspötter AL, Mutschler H, Boekhoven J.",
+   "journal": "Nat Commun",
+   "pmid": "41888132",
+   "source": "MED",
+   "title": "DNA affects the phenotype of fuel-dependent coacervate droplets.",
+   "year": "2026"
+  },
+  "10.1038/s41467-026-71096-6": {
+   "authors": "Urayama SI, Fukudome A, Mutz P, Matsushita Y, Takaki Y, Nishimura Y, Medvedeva S, Krupovic M, Koonin EV, Nunoura T.",
+   "journal": "Nat Commun",
+   "pmid": "42010269",
+   "source": "MED",
+   "title": "Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily.",
+   "year": "2026"
+  },
+  "10.1038/s41550-024-02472-9": {
+   "authors": "Glavin DP, Dworkin JP, Alexander CMO, Aponte JC, Baczynski AA, Barnes JJ, Bechtel HA, Berger EL, Burton AS, Caselli P, Chung AH, Clemett SJ, Cody GD, Dominguez G, Elsila JE, Farnsworth KK, Foustoukos DI, Freeman KH, Furukawa Y, Gainsforth Z, Graham HV, Grassi T, Giuliano BM, Hamilton VE, Haenecour P, Heck PR, Hofmann AE, House CH, Huang Y, Kaplan HH, Keller LP, Kim B, Koga T, Liss M, McLain HL, Marcus MA, Matney M, McCoy TJ, McIntosh OM, Mojarro A, Naraoka H, Nguyen AN, Nuevo M, Nuth JA, Oba Y, Parker ET, Peretyazhko TS, Sandford SA, Santos E, Schmitt-Kopplin P, Seguin F, Simkus DN, Shahid A, Takano Y, Thomas-Keprta KL, Tripathi H, Weiss G, Zheng Y, Lunning NG, Righter K, Connolly HC, Lauretta DS.",
+   "journal": "Nat Astron",
+   "pmid": "39990238",
+   "source": "MED",
+   "title": "Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu.",
+   "year": "2025"
+  },
+  "10.1038/s41559-018-0467-9": {
+   "authors": "Gutekunst J, Andriantsoa R, Falckenhayn C, Hanna K, Stein W, Rasamy J, Lyko F.",
+   "journal": "Nat Ecol Evol",
+   "pmid": "29403072",
+   "source": "MED",
+   "title": "Clonal genome evolution and rapid invasive spread of the marbled crayfish.",
+   "year": "2018"
+  },
+  "10.1038/s41559-019-1005-0": {
+   "authors": "Belilla J, Moreira D, Jardillier L, Reboul G, Benzerara K, López-García JM, Bertolino P, López-Archilla AI, López-García P.",
+   "journal": "Nat Ecol Evol",
+   "pmid": "31666740",
+   "source": "MED",
+   "title": "Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area.",
+   "year": "2019"
+  },
+  "10.1038/s41559-024-02461-1": {
+   "authors": "Moody ERR, Álvarez-Carretero S, Mahendrarajah TA, Clark JW, Betts HC, Dombrowski N, Szánthó LL, Boyle RA, Daines S, Chen X, Lane N, Yang Z, Shields GA, Szöllősi GJ, Spang A, Pisani D, Williams TA, Lenton TM, Donoghue PCJ.",
+   "journal": "Nat Ecol Evol",
+   "pmid": "38997462",
+   "source": "MED",
+   "title": "The nature of the last universal common ancestor and its impact on the early Earth system.",
+   "year": "2024"
+  },
+  "10.1038/s41564-022-01128-6": {
+   "authors": "Borges AL, Lou YC, Sachdeva R, Al-Shayeb B, Penev PI, Jaffe AL, Lei S, Santini JM, Banfield JF.",
+   "journal": "Nat Microbiol",
+   "pmid": "35618772",
+   "source": "MED",
+   "title": "Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes.",
+   "year": "2022"
+  },
+  "10.1038/s41579-019-0205-6": {
+   "authors": "Krupovic M, Dolja VV, Koonin EV.",
+   "journal": "Nat Rev Microbiol",
+   "pmid": "31142823",
+   "source": "MED",
+   "title": "Origin of viruses: primordial replicators recruiting capsids from hosts.",
+   "year": "2019"
+  },
+  "10.1038/s41586-018-0684-z": {
+   "authors": "Ménez B, Pisapia C, Andreani M, Jamme F, Vanbellingen QP, Brunelle A, Richard L, Dumas P, Réfrégiers M.",
+   "journal": "Nature",
+   "pmid": "30405236",
+   "source": "MED",
+   "title": "Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere.",
+   "year": "2018"
+  },
+  "10.1038/s41586-019-1916-6": {
+   "authors": "Imachi H, Nobu MK, Nakahara N, Morono Y, Ogawara M, Takaki Y, Takano Y, Uematsu K, Ikuta T, Ito M, Matsui Y, Miyazaki M, Murata K, Saito Y, Sakai S, Song C, Tasumi E, Yamanaka Y, Yamaguchi T, Kamagata Y, Tamaki H, Takai K.",
+   "journal": "Nature",
+   "pmid": "31942073",
+   "source": "MED",
+   "title": "Isolation of an archaeon at the prokaryote-eukaryote interface.",
+   "year": "2020"
+  },
+  "10.1038/s41586-022-05256-1": {
+   "authors": "Al-Shayeb B, Schoelmerich MC, West-Roberts J, Valentin-Alvarado LE, Sachdeva R, Mullen S, Crits-Christoph A, Wilkins MJ, Williams KH, Doudna JA, Banfield JF.",
+   "journal": "Nature",
+   "pmid": "36261517",
+   "source": "MED",
+   "title": "Borgs are giant genetic elements with potential to expand metabolic capacity.",
+   "year": "2022"
+  },
+  "10.1038/s41586-022-05584-2": {
+   "authors": "Kachale A, Pavlíková Z, Nenarokova A, Roithová A, Durante IM, Miletínová P, Záhonová K, Nenarokov S, Votýpka J, Horáková E, Ross RL, Yurchenko V, Beznosková P, Paris Z, Valášek LS, Lukeš J.",
+   "journal": "Nature",
+   "pmid": "36631608",
+   "source": "MED",
+   "title": "Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment.",
+   "year": "2023"
+  },
+  "10.1038/s41586-023-05824-z": {
+   "authors": "Nyerges A, Vinke S, Flynn R, Owen SV, Rand EA, Budnik B, Keen E, Narasimhan K, Marchand JA, Baas-Thomas M, Liu M, Chen K, Chiappino-Pepe A, Hu F, Baym M, Church GM.",
+   "journal": "Nature",
+   "pmid": "36922599",
+   "source": "MED",
+   "title": "A swapped genetic code prevents viral infections and gene transfer.",
+   "year": "2023"
+  },
+  "10.1038/s41598-018-32231-6": {
+   "authors": "Sarcar SN, Miller DL.",
+   "journal": "Sci Rep",
+   "pmid": "30224735",
+   "source": "MED",
+   "title": "A specific, promoter-independent activity of T7 RNA polymerase suggests a general model for DNA/RNA editing in single subunit RNA Polymerases.",
+   "year": "2018"
+  },
+  "10.1038/s41598-019-39558-8": {
+   "authors": "Herron MD, Borin JM, Boswell JC, Walker J, Chen IK, Knox CA, Boyd M, Rosenzweig F, Ratcliff WC.",
+   "journal": "Sci Rep",
+   "pmid": "30787483",
+   "source": "MED",
+   "title": "De novo origins of multicellularity in response to predation.",
+   "year": "2019"
+  },
+  "10.1038/s42003-025-09044-1": {
+   "authors": "Hadland N, Hamilton CW, Björnsdóttir S, Duhamel S.",
+   "journal": "Commun Biol",
+   "pmid": "41286094",
+   "source": "MED",
+   "title": "Three eruptions at the Fagradalsfjall Volcano in Iceland show rapid and predictable microbial community establishment.",
+   "year": "2025"
+  },
+  "10.1073/pnas.0603780103": {
+   "authors": "Vetsigian K, Woese C, Goldenfeld N.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "16818880",
+   "source": "MED",
+   "title": "Collective evolution and the genetic code.",
+   "year": "2006"
+  },
+  "10.1073/pnas.0711744105": {
+   "authors": "Martel J, Young JD.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "18385376",
+   "source": "MED",
+   "title": "Purported nanobacteria in human blood as calcium carbonate nanoparticles.",
+   "year": "2008"
+  },
+  "10.1073/pnas.1506295112": {
+   "authors": "McDermott JM, Seewald JS, German CR, Sylva SP.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "26056279",
+   "source": "MED",
+   "title": "Pathways for abiotic organic synthesis at submarine hydrothermal fields.",
+   "year": "2015"
+  },
+  "10.1073/pnas.1523233113": {
+   "authors": "Scharf C, Cronin L.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "27382156",
+   "source": "MED",
+   "title": "Quantifying the origins of life on a planetary scale.",
+   "year": "2016"
+  },
+  "10.1073/pnas.1614190114": {
+   "authors": "Starnawski P, Bataillon T, Ettema TJ, Jochum LM, Schreiber L, Chen X, Lever MA, Polz MF, Jørgensen BB, Schramm A, Kjeldsen KU.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "28242677",
+   "source": "MED",
+   "title": "Microbial community assembly and evolution in subseafloor sediment.",
+   "year": "2017"
+  },
+  "10.1073/pnas.1621061114": {
+   "authors": "Krupovic M, Koonin EV.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "28265094",
+   "source": "MED",
+   "title": "Multiple origins of viral capsid proteins from cellular ancestors.",
+   "year": "2017"
+  },
+  "10.1073/pnas.1712321115": {
+   "authors": "Łukasik P, Nazario K, Van Leuven JT, Campbell MA, Meyer M, Michalik A, Pessacq P, Simon C, Veloso C, McCutcheon JP.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "29279407",
+   "source": "MED",
+   "title": "Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas.",
+   "year": "2018"
+  },
+  "10.1073/pnas.2019907118": {
+   "authors": "Bergner LM, Orton RJ, Broos A, Tello C, Becker DJ, Carrera JE, Patel AH, Biek R, Streicker DG.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "33397804",
+   "source": "MED",
+   "title": "Diversification of mammalian deltaviruses by host shifting.",
+   "year": "2021"
+  },
+  "10.1073/pnas.2304667120": {
+   "authors": "Aguilar Rangel M, Dolan PT, Taguwa S, Xiao Y, Andino R, Frydman J.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "37487061",
+   "source": "MED",
+   "title": "High-resolution mapping reveals the mechanism and contribution of genome insertions and deletions to RNA virus evolution.",
+   "year": "2023"
+  },
+  "10.1073/pnas.2413675122": {
+   "authors": "Neuman BW, Smart A, Gilmer O, Smyth RP, Vaas J, Böker N, Samborskiy DV, Bartenschlager R, Seitz S, Gorbalenya AE, Caliskan N, Lauber C.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "39928875",
+   "source": "MED",
+   "title": "Giant RNA genomes: Roles of host, translation elongation, genome architecture, and proteome in nidoviruses.",
+   "year": "2025"
+  },
+  "10.1073/pnas.62.2.432": {
+   "authors": "Krakow JS, Daley K, Karstadt M.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "5256222",
+   "source": "MED",
+   "title": "Azotobacter vinelandii RNA polymerase. VII. Enzyme transitions during unprimed r[I-C] synthesis.",
+   "year": "1969"
+  },
+  "10.1073/pnas.70.3.934": {
+   "authors": "Biebricher CK, Orgel LE.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "4577140",
+   "source": "MED",
+   "title": "An RNA that multiplies indefinitely with DNA-dependent RNA polymerase: selection from a random copolymer.",
+   "year": "1973"
+  },
+  "10.1073/pnas.80.10.2981": {
+   "authors": "Raup DM, Valentine JW.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "6574468",
+   "source": "MED",
+   "title": "Multiple origins of life.",
+   "year": "1983"
+  },
+  "10.1073/pnas.88.16.7160": {
+   "authors": "Drake JW.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "1831267",
+   "source": "MED",
+   "title": "A constant rate of spontaneous mutation in DNA-based microbes.",
+   "year": "1991"
+  },
+  "10.1073/pnas.91.15.6735": {
+   "authors": "Schopf JW.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "8041691",
+   "source": "MED",
+   "title": "Disparate rates, differing fates: tempo and mode of evolution changed from the Precambrian to the Phanerozoic.",
+   "year": "1994"
+  },
+  "10.1073/pnas.91.15.6972": {
+   "authors": "Cazenave C, Uhlenbeck OC.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "7518923",
+   "source": "MED",
+   "title": "RNA template-directed RNA synthesis by T7 RNA polymerase.",
+   "year": "1994"
+  },
+  "10.1073/pnas.91.9.3784": {
+   "authors": "Altmann CR, Solow-Cordero DE, Chamberlin MJ.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmid": "7513426",
+   "source": "MED",
+   "title": "RNA cleavage and chain elongation by Escherichia coli DNA-dependent RNA polymerase in a binary enzyme.RNA complex.",
+   "year": "1994"
+  },
+  "10.1074/jbc.273.41.27009": {
+   "authors": "Izban MG, Parsons MA, Sinden RR.",
+   "journal": "J Biol Chem",
+   "pmid": "9756951",
+   "source": "MED",
+   "title": "Template end-to-end transposition by RNA polymerase II.",
+   "year": "1998"
+  },
+  "10.1089/ast.2018.1836": {
+   "authors": "Chen J, Kipping D.",
+   "journal": "Astrobiology",
+   "pmid": "30383399",
+   "source": "MED",
+   "title": "On the Rate of Abiogenesis from a Bayesian Informatics Perspective.",
+   "year": "2018"
+  },
+  "10.1089/ast.2022.0027": {
+   "authors": "Jerome CA, Kim HJ, Mojzsis SJ, Benner SA, Biondi E.",
+   "journal": "Astrobiology",
+   "pmid": "35588195",
+   "source": "MED",
+   "title": "Catalytic Synthesis of Polyribonucleic Acid on Prebiotic Rock Glasses.",
+   "year": "2022"
+  },
+  "10.1093/clinchem/hvaa125": {
+   "authors": "dMIQE Group, Huggett JF.",
+   "journal": "Clin Chem",
+   "pmid": "32746458",
+   "source": "MED",
+   "title": "The Digital MIQE Guidelines Update: Minimum Information for Publication of Quantitative Digital PCR Experiments for 2020.",
+   "year": "2020"
+  },
+  "10.1093/ismejo/wraf033": {
+   "authors": "López-Simón J, de la Peña M, Martínez-García M.",
+   "journal": "ISME J",
+   "pmid": "39999371",
+   "source": "MED",
+   "title": "Viroid-like \"obelisk\" agents are widespread in the ocean and exceed the abundance of RNA viruses in the prokaryotic fraction.",
+   "year": "2025"
+  },
+  "10.1093/jmicro/dfs062": {
+   "authors": "Yamaguchi M, Mori Y, Kozuka Y, Okada H, Uematsu K, Tame A, Furukawa H, Maruyama T, Worman CO, Yokoyama K.",
+   "journal": "J Electron Microsc (Tokyo)",
+   "pmid": "23024290",
+   "source": "MED",
+   "title": "Prokaryote or eukaryote? A unique microorganism from the deep sea.",
+   "year": "2012"
+  },
+  "10.1093/nar/27.17.3389": {
+   "authors": "Leipe DD, Aravind L, Koonin EV.",
+   "journal": "Nucleic Acids Res",
+   "pmid": "10446225",
+   "source": "MED",
+   "title": "Did DNA replication evolve twice independently?",
+   "year": "1999"
+  },
+  "10.1093/nar/29.5.e29": {
+   "authors": "Baugh LR, Hill AA, Brown EL, Hunter CP.",
+   "journal": "Nucleic Acids Res",
+   "pmid": "11222780",
+   "source": "MED",
+   "title": "Quantitative analysis of mRNA amplification by in vitro transcription.",
+   "year": "2001"
+  },
+  "10.1093/nar/gkab974": {
+   "authors": "Lee BD, Neri U, Oh CJ, Simmonds P, Koonin EV.",
+   "journal": "Nucleic Acids Res",
+   "pmid": "34751403",
+   "source": "MED",
+   "title": "ViroidDB: a database of viroids and viroid-like circular RNAs.",
+   "year": "2022"
+  },
+  "10.1093/nar/gkac709": {
+   "authors": "Schroader JH, Jones LA, Meng R, Shorrock HK, Richardson JI, Shaughnessy SM, Lin Q, Begley TJ, Berglund JA, Fuchs G, Handley MT, Reddy K.",
+   "journal": "Nucleic Acids Res",
+   "pmid": "35979951",
+   "source": "MED",
+   "title": "Disease-associated inosine misincorporation into RNA hinders translation.",
+   "year": "2022"
+  },
+  "10.1093/nar/gkaf118": {
+   "authors": "Langenfeld K, Hegarty B, Vidaurri S, Crossette E, Duhaime MB, Wigginton KR.",
+   "journal": "Nucleic Acids Res",
+   "pmid": "40036505",
+   "source": "MED",
+   "title": "Development of a quantitative metagenomic approach to establish quantitative limits and its application to viruses.",
+   "year": "2025"
+  },
+  "10.1093/nar/gkag1106": {
+   "authors": "López-Galiano MJ, Rueda O, Chiba S, Forgia M, Navarro B, Cervera A, Babaian A, Di Serio F, Turina M, de la Peña M.",
+   "journal": "Nucleic Acids Res",
+   "pmid": "42969154",
+   "source": "MED",
+   "title": "RNA viruses can exploit self-cleaving ribozymes for translation initiation.",
+   "year": "2026"
+  },
+  "10.1093/nar/gkag864": {
+   "authors": "Nagpal N, Tai AK, Fong YW, Agarwal S.",
+   "journal": "Nucleic Acids Res",
+   "pmid": "42703972",
+   "source": "MED",
+   "title": "Primer- and template-independent RNA polymerization by terminal nucleotidyltransferase TENT4B.",
+   "year": "2026"
+  },
+  "10.1093/nar/gkj463": {
+   "authors": "Nehdi A, Perreault JP.",
+   "journal": "Nucleic Acids Res",
+   "pmid": "16432262",
+   "source": "MED",
+   "title": "Unbiased in vitro selection reveals the unique character of the self-cleaving antigenomic HDV RNA sequence.",
+   "year": "2006"
+  },
+  "10.1093/nar/gky796": {
+   "authors": "Gholamalipour Y, Karunanayake Mudiyanselage A, Martin CT.",
+   "journal": "Nucleic Acids Res",
+   "pmid": "30219859",
+   "source": "MED",
+   "title": "3' end additions by T7 RNA polymerase are RNA self-templated, distributive and diverse in character-RNA-Seq analyses.",
+   "year": "2018"
+  },
+  "10.1093/pnasnexus/pgae084": {
+   "authors": "Cohen ZR, Ding D, Zhou L, DasGupta S, Haas S, Sinclair KP, Todd ZR, Black RA, Szostak JW, Catling DC.",
+   "journal": "PNAS Nexus",
+   "pmid": "38505692",
+   "source": "MED",
+   "title": "Natural soda lakes provide compatible conditions for RNA and membrane function that could have enabled the origin of life.",
+   "year": "2024"
+  },
+  "10.1093/sysbio/syt003": {
+   "authors": "Szöllosi GJ, Tannier E, Lartillot N, Daubin V.",
+   "journal": "Syst Biol",
+   "pmid": "23355531",
+   "source": "MED",
+   "title": "Lateral gene transfer from the dead.",
+   "year": "2013"
+  },
+  "10.1093/ve/veac055": {
+   "authors": "Sadiq S, Chen YM, Zhang YZ, Holmes EC.",
+   "journal": "Virus Evol",
+   "pmid": "35795296",
+   "source": "MED",
+   "title": "Resolving deep evolutionary relationships within the RNA virus phylum <i>Lenarviricota</i>.",
+   "year": "2022"
+  },
+  "10.1098/rsos.260921": {
+   "authors": "MacKenzie LE, Black DJ, Pal R.",
+   "journal": "R Soc Open Sci",
+   "pmid": "42904271",
+   "source": "MED",
+   "title": "Circularly polarized luminescence as a contingency assay for 'mirror life' bio-hazards.",
+   "year": "2026"
+  },
+  "10.1098/rspb.1994.0040": {
+   "authors": "Schuster P, Fontana W, Stadler PF, Hofacker IL.",
+   "journal": "Proc Biol Sci",
+   "pmid": "7517565",
+   "source": "MED",
+   "title": "From sequences to shapes and back: a case study in RNA secondary structures.",
+   "year": "1994"
+  },
+  "10.1098/rstb.2006.1912": {
+   "authors": "Szathmáry E.",
+   "journal": "Philos Trans R Soc Lond B Biol Sci",
+   "pmid": "17008217",
+   "source": "MED",
+   "title": "The origin of replicators and reproducers.",
+   "year": "2006"
+  },
+  "10.1099/ijs.0.64857-0": {
+   "authors": "Abreu F, Martins JL, Silveira TS, Keim CN, de Barros HGPL, Filho FJG, Lins U.",
+   "journal": "Int J Syst Evol Microbiol",
+   "pmid": "17551050",
+   "source": "MED",
+   "title": "'Candidatus Magnetoglobus multicellularis', a multicellular, magnetotactic prokaryote from a hypersaline environment.",
+   "year": "2007"
+  },
+  "10.1099/mgen.0.000094": {
+   "authors": "Duchêne S, Holt KE, Weill FX, Le Hello S, Hawkey J, Edwards DJ, Fourment M, Holmes EC.",
+   "journal": "Microb Genom",
+   "pmid": "28348834",
+   "source": "MED",
+   "title": "Genome-scale rates of evolutionary change in bacteria.",
+   "year": "2016"
+  },
+  "10.1103/4dyc-z8zf": {
+   "authors": "Aalbers J, Akerib DS, Musalhi AKA, Alder F, Amarasinghe CS, Ames A, Anderson TJ, Angelides N, Araújo HM, Armstrong JE, Arthurs M, Baker A, Balashov S, Bang J, Bargemann JW, Barillier EE, Bauer D, Beattie K, Benson T, Bhatti A, Biekert A, Biesiadzinski TP, Birch HJ, Bishop E, Blockinger GM, Boxer B, Brew CAJ, Brás P, Burdin S, Buuck M, Carmona-Benitez MC, Carter M, Chawla A, Chen H, Cherwinka JJ, Chin YT, Chott NI, Converse MV, Coronel R, Cottle A, Cox G, Curran D, Dahl CE, Darlington I, Dave S, David A, Delgaudio J, Dey S, de Viveiros L, Di Felice L, Ding C, Dobson JEY, Druszkiewicz E, Dubey S, Eriksen SR, Fan A, Fayer S, Fearon NM, Fieldhouse N, Fiorucci S, Flaecher H, Fraser ED, Fruth TMA, Gaitskell RJ, Geffre A, Genovesi J, Ghag C, Ghosh A, Gibbons R, Gokhale S, Green J, van der Grinten MGD, Haiston JJ, Hall CR, Hall TJ, Han S, Hartigan-O'Connor E, Haselschwardt SJ, Hernandez MA, Hertel SA, Heuermann G, Homenides GJ, Horn M, Huang DQ, Hunt D, Jacquet E, James RS, Johnson J, Kaboth AC, Kamaha AC, K MK, Khaitan D, Khazov A, Khurana I, Kim J, Kim YD, Kingston J, Kirk R, Kodroff D, Korley L, Korolkova EV, Kraus H, Kravitz S, Kreczko L, Kudryavtsev VA, Lawes C, Leonard DS, Lesko KT, Levy C, Lin J, Lindote A, Lippincott WH, Lopes MI, Lorenzon W, Lu C, Luitz S, Majewski PA, Manalaysay A, Mannino RL, Maupin C, McCarthy ME, McDowell G, McKinsey DN, McLaughlin J, McLaughlin JB, McMonigle R, Mizrachi E, Monte A, Monzani ME, Mendoza JDM, Morrison E, Mount BJ, Murdy M, Murphy ASJ, Naylor A, Nelson HN, Neves F, Nguyen A, O'Brien CL, Olcina I, Oliver-Mallory KC, Orpwood J, Oyulmaz KY, Palladino KJ, Palmer J, Pannifer NJ, Parveen N, Patton SJ, Penning B, Pereira G, Perry E, Pershing T, Piepke A, Qie Y, Reichenbacher J, Rhyne CA, Richards A, Riffard Q, Rischbieter GRC, Ritchey E, Riyat HS, Rosero R, Rushton T, Rynders D, Santone D, Sazzad ABMR, Schnee RW, Sehr G, Shafer B, Shaw S, Shutt T, Silk JJ, Silva C, Sinev G, Siniscalco J, Smith R, Solovov VN, Sorensen P, Soria J, Stancu I, Stevens A, Stifter K, Suerfu B, Sumner TJ, Szydagis M, Tiedt DR, Timalsina M, Tong Z, Tovey DR, Tranter J, Trask M, Tripathi M, Usón A, Vacheret A, Vaitkus AC, Valentino O, Velan V, Wang A, Wang JJ, Wang Y, Watson JR, Weeldreyer L, Whitis TJ, Wild K, Williams M, Wisniewski WJ, Wolf L, Wolfs FLH, Woodford S, Woodward D, Wright CJ, Xia Q, Xu J, Xu Y, Yeh M, Yeum D, Zha W, Zweig EA, LZ Collaboration.",
+   "journal": "Phys Rev Lett",
+   "pmid": "40743074",
+   "source": "MED",
+   "title": "Dark Matter Search Results from 4.2  Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment.",
+   "year": "2025"
+  },
+  "10.1111/1462-2920.70164": {
+   "authors": "Endo H, Yamagishi Y, Nguyen TT, Ogata H.",
+   "journal": "Environ Microbiol",
+   "pmid": "40763915",
+   "source": "MED",
+   "title": "Extracellular rRNA Profiling Reveals the Sinking and Cell Lysis Dynamics of Marine Microeukaryotes.",
+   "year": "2025"
+  },
+  "10.1111/j.1365-294x.2011.05178.x": {
+   "authors": "Ho SY, Lanfear R, Bromham L, Phillips MJ, Soubrier J, Rodrigo AG, Cooper A.",
+   "journal": "Mol Ecol",
+   "pmid": "21740474",
+   "source": "MED",
+   "title": "Time-dependent rates of molecular evolution.",
+   "year": "2011"
+  },
+  "10.1111/mec.12948": {
+   "authors": "Dvořák P, Casamatta DA, Poulíčková A, Hašler P, Ondřej V, Sanges R.",
+   "journal": "Mol Ecol",
+   "pmid": "25283338",
+   "source": "MED",
+   "title": "Synechococcus: 3 billion years of global dominance.",
+   "year": "2014"
+  },
+  "10.1126/sciadv.1602285": {
+   "authors": "García-Ruiz JM, Nakouzi E, Kotopoulou E, Tamborrino L, Steinbock O.",
+   "journal": "Sci Adv",
+   "pmid": "28345049",
+   "source": "MED",
+   "title": "Biomimetic mineral self-organization from silica-rich spring waters.",
+   "year": "2017"
+  },
+  "10.1126/science.1070633": {
+   "authors": "Kaeberlein T, Lewis K, Epstein SS.",
+   "journal": "Science",
+   "pmid": "12004133",
+   "source": "MED",
+   "title": "Isolating \"uncultivable\" microorganisms in pure culture in a simulated natural environment.",
+   "year": "2002"
+  },
+  "10.1126/science.1114057": {
+   "authors": "Giovannoni SJ, Tripp HJ, Givan S, Podar M, Vergin KL, Baptista D, Bibbs L, Eads J, Richardson TH, Noordewier M, Rappé MS, Short JM, Carrington JC, Mathur EJ.",
+   "journal": "Science",
+   "pmid": "16109880",
+   "source": "MED",
+   "title": "Genome streamlining in a cosmopolitan oceanic bacterium.",
+   "year": "2005"
+  },
+  "10.1126/science.1178084": {
+   "authors": "Webb CH, Riccitelli NJ, Ruminski DJ, Lupták A.",
+   "journal": "Science",
+   "pmid": "19965505",
+   "source": "MED",
+   "title": "Widespread occurrence of self-cleaving ribozymes.",
+   "year": "2009"
+  },
+  "10.1126/science.1183218": {
+   "authors": "Li J, Browning S, Mahal SP, Oelschlegel AM, Weissmann C.",
+   "journal": "Science",
+   "pmid": "20044542",
+   "source": "MED",
+   "title": "Darwinian evolution of prions in cell culture.",
+   "year": "2010"
+  },
+  "10.1126/science.1243457": {
+   "authors": "Biller SJ, Schubotz F, Roggensack SE, Thompson AW, Summons RE, Chisholm SW.",
+   "journal": "Science",
+   "pmid": "24408433",
+   "source": "MED",
+   "title": "Bacterial vesicles in marine ecosystems.",
+   "year": "2014"
+  },
+  "10.1126/science.277.5331.1453": {
+   "authors": "Blattner FR, Plunkett G, Bloch CA, Perna NT, Burland V, Riley M, Collado-Vides J, Glasner JD, Rode CK, Mayhew GF, Gregor J, Davis NW, Kirkpatrick HA, Goeden MA, Rose DJ, Mau B, Shao Y.",
+   "journal": "Science",
+   "pmid": "9278503",
+   "source": "MED",
+   "title": "The complete genome sequence of Escherichia coli K-12.",
+   "year": "1997"
+  },
+  "10.1126/science.280.5368.1451": {
+   "authors": "Fontana W, Schuster P.",
+   "journal": "Science",
+   "pmid": "9603737",
+   "source": "MED",
+   "title": "Continuity in evolution: on the nature of transitions.",
+   "year": "1998"
+  },
+  "10.1126/science.6801762": {
+   "authors": "Prusiner SB.",
+   "journal": "Science",
+   "pmid": "6801762",
+   "source": "MED",
+   "title": "Novel proteinaceous infectious particles cause scrapie.",
+   "year": "1982"
+  },
+  "10.1126/science.aai7776": {
+   "authors": "Yuan AH, Hochschild A.",
+   "journal": "Science",
+   "pmid": "28082594",
+   "source": "MED",
+   "title": "A bacterial global regulator forms a prion.",
+   "year": "2017"
+  },
+  "10.1126/science.aam5979": {
+   "authors": "Blount ZD, Lenski RE, Losos JB.",
+   "journal": "Science",
+   "pmid": "30409860",
+   "source": "MED",
+   "title": "Contingency and determinism in evolution: Replaying life's tape.",
+   "year": "2018"
+  },
+  "10.1126/science.aao4593": {
+   "authors": "Lamichhaney S, Han F, Webster MT, Andersson L, Grant BR, Grant PR.",
+   "journal": "Science",
+   "pmid": "29170277",
+   "source": "MED",
+   "title": "Rapid hybrid speciation in Darwin's finches.",
+   "year": "2018"
+  },
+  "10.1126/science.aau9923": {
+   "authors": "Baez-Ortega A, Gori K, Strakova A, Allen JL, Allum KM, Bansse-Issa L, Bhutia TN, Bisson JL, Briceño C, Castillo Domracheva A, Corrigan AM, Cran HR, Crawford JT, Davis E, de Castro KF, B de Nardi A, de Vos AP, Delgadillo Keenan L, Donelan EM, Espinoza Huerta AR, Faramade IA, Fazil M, Fotopoulou E, Fruean SN, Gallardo-Arrieta F, Glebova O, Gouletsou PG, Häfelin Manrique RF, Henriques JJGP, Horta RS, Ignatenko N, Kane Y, King C, Koenig D, Krupa A, Kruzeniski SJ, Kwon YM, Lanza-Perea M, Lazyan M, Lopez Quintana AM, Losfelt T, Marino G, Martínez Castañeda S, Martínez-López MF, Meyer M, Migneco EJ, Nakanwagi B, Neal KB, Neunzig W, Ní Leathlobhair M, Nixon SJ, Ortega-Pacheco A, Pedraza-Ordoñez F, Peleteiro MC, Polak K, Pye RJ, Reece JF, Rojas Gutierrez J, Sadia H, Schmeling SK, Shamanova O, Sherlock AG, Stammnitz M, Steenland-Smit AE, Svitich A, Tapia Martínez LJ, Thoya Ngoka I, Torres CG, Tudor EM, van der Wel MG, Viţălaru BA, Vural SA, Walkinton O, Wang J, Wehrle-Martinez AS, Widdowson SAE, Stratton MR, Alexandrov LB, Martincorena I, Murchison EP.",
+   "journal": "Science",
+   "pmid": "31371581",
+   "source": "MED",
+   "title": "Somatic evolution and global expansion of an ancient transmissible cancer lineage.",
+   "year": "2019"
+  },
+  "10.1126/science.aay0688": {
+   "authors": "Jain N, Blauch LR, Szymanski MR, Das R, Tang SKY, Yin YW, Fire AZ.",
+   "journal": "Science",
+   "pmid": "32217750",
+   "source": "MED",
+   "title": "Transcription polymerase-catalyzed emergence of novel RNA replicons.",
+   "year": "2020"
+  },
+  "10.1126/science.abd7934": {
+   "authors": "Heuer VB, Inagaki F, Morono Y, Kubo Y, Spivack AJ, Viehweger B, Treude T, Beulig F, Schubotz F, Tonai S, Bowden SA, Cramm M, Henkel S, Hirose T, Homola K, Hoshino T, Ijiri A, Imachi H, Kamiya N, Kaneko M, Lagostina L, Manners H, McClelland HL, Metcalfe K, Okutsu N, Pan D, Raudsepp MJ, Sauvage J, Tsang MY, Wang DT, Whitaker E, Yamamoto Y, Yang K, Maeda L, Adhikari RR, Glombitza C, Hamada Y, Kallmeyer J, Wendt J, Wörmer L, Yamada Y, Kinoshita M, Hinrichs KU.",
+   "journal": "Science",
+   "pmid": "33273103",
+   "source": "MED",
+   "title": "Temperature limits to deep subseafloor life in the Nankai Trough subduction zone.",
+   "year": "2020"
+  },
+  "10.1126/science.adk1075": {
+   "authors": "Coale TH, Loconte V, Turk-Kubo KA, Vanslembrouck B, Mak WKE, Cheung S, Ekman A, Chen JH, Hagino K, Takano Y, Nishimura T, Adachi M, Le Gros M, Larabell C, Zehr JP.",
+   "journal": "Science",
+   "pmid": "38603509",
+   "source": "MED",
+   "title": "Nitrogen-fixing organelle in a marine alga.",
+   "year": "2024"
+  },
+  "10.1128/aem.70.7.4384-4386.2004": {
+   "authors": "Dell'Anno A, Corinaldesi C.",
+   "journal": "Appl Environ Microbiol",
+   "pmid": "15240325",
+   "source": "MED",
+   "title": "Degradation and turnover of extracellular DNA in marine sediments: ecological and methodological considerations.",
+   "year": "2004"
+  },
+  "10.1128/jvi.00593-16": {
+   "authors": "Aiewsakun P, Katzourakis A.",
+   "journal": "J Virol",
+   "pmid": "27252529",
+   "source": "MED",
+   "title": "Time-Dependent Rate Phenomenon in Viruses.",
+   "year": "2016"
+  },
+  "10.1128/jvi.00694-10": {
+   "authors": "Sanjuán R, Nebot MR, Chirico N, Mansky LM, Belshaw R.",
+   "journal": "J Virol",
+   "pmid": "20660197",
+   "source": "MED",
+   "title": "Viral mutation rates.",
+   "year": "2010"
+  },
+  "10.1128/mbio.00221-26": {
+   "authors": "Formiglia C, Forgia M, Navarro B, Di Serio F, Serale N, Oufensou S, Balmas V, Migheli Q, Miotti N, Rueda O, Bono F, de la Peña M, Turina M.",
+   "journal": "mBio",
+   "pmid": "42294678",
+   "source": "MED",
+   "title": "A viroid-like RNA can be transmitted among different &lt;i&gt;Trichoderma&lt;/i&gt; species affecting their antagonistic capacity.",
+   "year": "2026"
+  },
+  "10.1128/mbio.00252-12": {
+   "authors": "Grote J, Thrash JC, Huggett MJ, Landry ZC, Carini P, Giovannoni SJ, Rappé MS.",
+   "journal": "mBio",
+   "pmid": "22991429",
+   "source": "MED",
+   "title": "Streamlining and core genome conservation among highly divergent members of the SAR11 clade.",
+   "year": "2012"
+  },
+  "10.1128/msystems.00055-18": {
+   "authors": "Lloyd KG, Steen AD, Ladau J, Yin J, Crosby L.",
+   "journal": "mSystems",
+   "pmid": "30273414",
+   "source": "MED",
+   "title": "Phylogenetically Novel Uncultured Microbial Cells Dominate Earth Microbiomes.",
+   "year": "2018"
+  },
+  "10.1186/1745-6150-4-35": {
+   "authors": "Kuo CH, Ochman H.",
+   "journal": "Biol Direct",
+   "pmid": "19788732",
+   "source": "MED",
+   "title": "Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria.",
+   "year": "2009"
+  },
+  "10.1186/1745-6150-6-60": {
+   "authors": "Theobald DL.",
+   "journal": "Biol Direct",
+   "pmid": "22114984",
+   "source": "MED",
+   "title": "On universal common ancestry, sequence similarity, and phylogenetic structure: the sins of P-values and the virtues of Bayesian evidence.",
+   "year": "2011"
+  },
+  "10.1186/1745-6150-7-1": {
+   "authors": "Vasas V, Fernando C, Santos M, Kauffman S, Szathmáry E.",
+   "journal": "Biol Direct",
+   "pmid": "22221860",
+   "source": "MED",
+   "title": "Evolution before genes.",
+   "year": "2012"
+  },
+  "10.1186/s13059-016-1002-4": {
+   "authors": "Cervera A, Urbina D, de la Peña M.",
+   "journal": "Genome Biol",
+   "pmid": "27339130",
+   "source": "MED",
+   "title": "Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs.",
+   "year": "2016"
+  },
+  "10.1186/s13059-020-02112-1": {
+   "authors": "Sabin S, Herbig A, Vågene ÅJ, Ahlström T, Bozovic G, Arcini C, Kühnert D, Bos KI.",
+   "journal": "Genome Biol",
+   "pmid": "32778135",
+   "source": "MED",
+   "title": "A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex.",
+   "year": "2020"
+  },
+  "10.1186/s13062-016-0116-7": {
+   "authors": "Diener TO.",
+   "journal": "Biol Direct",
+   "pmid": "27016066",
+   "source": "MED",
+   "title": "Viroids: \"living fossils\" of primordial RNAs?",
+   "year": "2016"
+  },
+  "10.1186/s13062-016-0120-y": {
+   "authors": "de Oliveira Martins L, Posada D.",
+   "journal": "Biol Direct",
+   "pmid": "27055810",
+   "source": "MED",
+   "title": "Infinitely long branches and an informal test of common ancestry.",
+   "year": "2016"
+  },
+  "10.1261/rna.073106.119": {
+   "authors": "Mizuuchi R, Usui K, Ichihashi N.",
+   "journal": "RNA",
+   "pmid": "31690585",
+   "source": "MED",
+   "title": "Structural transition of replicable RNAs during in vitro evolution with Qβ replicase.",
+   "year": "2020"
+  },
+  "10.1261/rna.080238.124": {
+   "authors": "Galls D, Mueller AU, Greenwald E, Fire AZ.",
+   "journal": "RNA",
+   "pmid": "39965927",
+   "source": "MED",
+   "title": "A general RNA-templated RNA extension activity of &lt;i&gt;E. coli&lt;/i&gt; RNA polymerase.",
+   "year": "2025"
+  },
+  "10.1261/rna.2161305": {
+   "authors": "Legiewicz M, Lozupone C, Knight R, Yarus M.",
+   "journal": "RNA",
+   "pmid": "16177137",
+   "source": "MED",
+   "title": "Size, constant sequences, and optimal selection.",
+   "year": "2005"
+  },
+  "10.1261/rna.2328806": {
+   "authors": "Gudima SO, Chang J, Taylor JM.",
+   "journal": "RNA",
+   "pmid": "16618966",
+   "source": "MED",
+   "title": "Restoration in vivo of defective hepatitis delta virus RNA genomes.",
+   "year": "2006"
+  },
+  "10.1371/journal.pgen.1002297": {
+   "authors": "Lin JY, Liao TY, Lee HC, King CY.",
+   "journal": "PLoS Genet",
+   "pmid": "21980301",
+   "source": "MED",
+   "title": "Inter-allelic prion propagation reveals conformational relationships among a multitude of [PSI] strains.",
+   "year": "2011"
+  },
+  "10.1371/journal.pone.0008386": {
+   "authors": "Kawaguchi-Ito Y, Li SF, Tagawa M, Araki H, Goshono M, Yamamoto S, Tanaka M, Narita M, Tanaka K, Liu SX, Shikata E, Sano T.",
+   "journal": "PLoS One",
+   "pmid": "20041179",
+   "source": "MED",
+   "title": "Cultivated grapevines represent a symptomless reservoir for the transmission of hop stunt viroid to hop crops: 15 years of evolutionary analysis.",
+   "year": "2009"
+  },
+  "10.1371/journal.pone.0065808": {
+   "authors": "Miller DA, Nichols JD, Gude JA, Rich LN, Podruzny KM, Hines JE, Mitchell MS.",
+   "journal": "PLoS One",
+   "pmid": "23840372",
+   "source": "MED",
+   "title": "Determining Occurrence Dynamics when False Positives Occur: Estimating the Range Dynamics of Wolves from Public Survey Data.",
+   "year": "2013"
+  },
+  "10.1371/journal.pone.0158557": {
+   "authors": "Homs M, Rodriguez-Frias F, Gregori J, Ruiz A, Reimundo P, Casillas R, Tabernero D, Godoy C, Barakat S, Quer J, Riveiro-Barciela M, Roggendorf M, Esteban R, Buti M.",
+   "journal": "PLoS One",
+   "pmid": "27362848",
+   "source": "MED",
+   "title": "Evidence of an Exponential Decay Pattern of the Hepatitis Delta Virus Evolution Rate and Fluctuations in Quasispecies Complexity in Long-Term Studies of Chronic Delta Infection.",
+   "year": "2016"
+  },
+  "10.1371/journal.ppat.0040041": {
+   "authors": "Raoult D, Drancourt M, Azza S, Nappez C, Guieu R, Rolain JM, Fourquet P, Campagna B, La Scola B, Mege JL, Mansuelle P, Lechevalier E, Berland Y, Gorvel JP, Renesto P.",
+   "journal": "PLoS Pathog",
+   "pmid": "18282102",
+   "source": "MED",
+   "title": "Nanobacteria are mineralo fetuin complexes.",
+   "year": "2008"
+  },
+  "10.1371/journal.ppat.1003500": {
+   "authors": "Lauber C, Goeman JJ, Parquet Mdel C, Nga PT, Snijder EJ, Morita K, Gorbalenya AE.",
+   "journal": "PLoS Pathog",
+   "pmid": "23874204",
+   "source": "MED",
+   "title": "The footprint of genome architecture in the largest genome expansion in RNA viruses.",
+   "year": "2013"
+  },
+  "10.1371/journal.ppat.1012958": {
+   "authors": "Wu J, Bisaro DM.",
+   "journal": "PLoS Pathog",
+   "pmid": "40053519",
+   "source": "MED",
+   "title": "Five things to consider before proposing that a circular RNA is a viroid.",
+   "year": "2025"
+  },
+  "10.1371/journal.ppat.1014200": {
+   "authors": "Hao J, Qin Z, Ma J, Qu J, Wang Y, Folimonova SY, Liu B, Li W, Wang Y.",
+   "journal": "PLoS Pathog",
+   "pmid": "42060673",
+   "source": "MED",
+   "title": "Reorganizing the RNA polymerase II complex for replication of an infectious noncoding RNA in vivo.",
+   "year": "2026"
+  },
+  "10.1890/02-3090": {
+   "authors": "MacKenzie DI, Nichols JD, Hines JE, Knutson MG, Franklin AB.",
+   "journal": "Ecology",
+   "pmid": "",
+   "source": "AGR",
+   "title": "Estimating site occupancy, colonization, and local extinction when a species is detected imperfectly",
+   "year": "2003"
+  },
+  "10.3389/fmicb.2019.00430": {
+   "authors": "Legendre M, Alempic JM, Philippe N, Lartigue A, Jeudy S, Poirot O, Ta NT, Nin S, Couté Y, Abergel C, Claverie JM.",
+   "journal": "Front Microbiol",
+   "pmid": "30906288",
+   "source": "MED",
+   "title": "Pandoravirus Celtis Illustrates the Microevolution Processes at Work in the Giant <i>Pandoraviridae</i> Genomes.",
+   "year": "2019"
+  },
+  "10.3390/biology11020263": {
+   "authors": "Gauthier MA, Lelwala RV, Elliott CE, Windell C, Fiorito S, Dinsdale A, Whattam M, Pattemore J, Barrero RA.",
+   "journal": "Biology (Basel)",
+   "pmid": "35205129",
+   "source": "MED",
+   "title": "Side-by-Side Comparison of Post-Entry Quarantine and High Throughput Sequencing Methods for Virus and Viroid Diagnosis.",
+   "year": "2022"
+  },
+  "10.3390/life12010103": {
+   "authors": "Lee BD, Koonin EV.",
+   "journal": "Life (Basel)",
+   "pmid": "35054497",
+   "source": "MED",
+   "title": "Viroids and Viroid-like Circular RNAs: Do They Descend from Primordial Replicators?",
+   "year": "2022"
+  },
+  "10.3390/life14121624": {
+   "authors": "Tutolo BM, Perrin R, Lauer R, Bossaer S, Tosca NJ, Hutchings A, Sevgen S, Nightingale M, Ilg D, Mott EB, Wilson T.",
+   "journal": "Life (Basel)",
+   "pmid": "39768332",
+   "source": "MED",
+   "title": "Groundwater-Driven Evolution of Prebiotic Alkaline Lake Environments.",
+   "year": "2024"
+  },
+  "10.3390/v11050425": {
+   "authors": "Catalán P, Elena SF, Cuesta JA, Manrubia S.",
+   "journal": "Viruses",
+   "pmid": "31075860",
+   "source": "MED",
+   "title": "Parsimonious Scenario for the Emergence of Viroid-Like Replicons De Novo.",
+   "year": "2019"
+  },
+  "10.4161/pri.24845": {
+   "authors": "Kelly AC, Wickner RB.",
+   "journal": "Prion",
+   "pmid": "23764836",
+   "source": "MED",
+   "title": "Saccharomyces cerevisiae: a sexy yeast with a prion problem.",
+   "year": "2013"
+  },
+  "10.64898/2026.09.16.752053": {
+   "authors": "Serale N, Chiumenti M, Mussano P, Rotunno S, Venice F, Rocca GD, Turina M, Mello A, Miozzi L, Di Serio F, Navarro B.",
+   "journal": "",
+   "pmid": "",
+   "source": "PPR",
+   "title": "Experimental characterization of zeta viruses and discovery of betaviroid-like RNAs expand the diversity of coding circular RNA replicons",
+   "year": "2026"
+  },
+  "10.7554/elife.71402": {
+   "authors": "Shulgina Y, Eddy SR.",
+   "journal": "Elife",
+   "pmid": "34751130",
+   "source": "MED",
+   "title": "A computational screen for alternative genetic codes in over 250,000 genomes.",
+   "year": "2021"
+  }
+ },
+ "retrieved": "2026-12-01",
+ "service": "Europe PMC"
+}

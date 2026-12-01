@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.42**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.43**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -641,3 +641,14 @@ The keystone has its first table and no complete row. What it leaves:
 - **[work] The cells of links 2 and 3 for most records say *none* because nothing was looked for, not because it was looked for and not found.** Each is an absence without queries and is marked so by the word.
 - **[decide] Whether the keystone question stays blocked.** Q-039 declares six blockers; its first table was made without them, and four of the six have had a first pass (Q-042, Q-043, Q-044, Q-045). Whether it is to be re-blocked on Q-040 and Q-038 only, or left as it stands, is a decision about how the work order is read.
 - **[work] If no row is complete, the consequence is to be stated in Sections 13, 15 and 21,** each of which argues one link alone (the last step of the question). It is not written here: the pass that finds a gap does not fill it, and the table is a first table.
+
+
+## Stage seven: the instruments that kept a defect (version 5.43)
+
+What it leaves:
+
+- **[work] Twenty-one cited entries still have neither a DOI nor a PMID:** `aguerayarcas2024`, `barrick2023`, `ghafari2021`, `gianni2026`, `hume2019`, `ictv2026`, `johnson2003`, `katla2025`, `kiguchi2025`, `kretsch2025`, `lezzhov2025`, `ling2025`, `meng2025`, `sage2011`, `salehiashtiani2006`, `schaeffer2022`, `schopf2015`, `sherwoodlollar2021`, `vaitilingom2012`, `vallejomarin2015` and `vasas2010`. A title search found none; a search by author and journal, or the identifiers from a person with the papers, would. `ghafari2021` stands under clue 10.5, `schopf2015` under clue 10.7, `salehiashtiani2006` under register record M2, and for none can the statement be compared until its text is held.
+- **[work] Nine DOIs are not in the snapshot** and the entries added after it are not either; the snapshot is taken again when enough are, and the check counts them in the meantime.
+- **[work] The check compares year and title and nothing else.** It would not see an entry whose DOI points at the right title and the wrong journal or authors.
+- **[work] The register generator.** The level is now checked against its own section, which is a check and not the generator the review asked for; the level is still written twice.
+- **[work] `life new` and `life set`, mutation commands correct by construction, and tests for `assemble.py` of its own,** are not done; `tools/test_generators.py` compares the rendered tables with the records cell by cell and is what stands in for the second.

@@ -15,7 +15,7 @@ Records are the source of truth; the manuscript's tables are rendered from them.
 | thread | `threads/T-NN.md` | `id, kind, name, line, status` |
 | question | `questions/Q-NNN.md` | `id, kind, title, status, threads` |
 | conjecture | `conjectures/W-NN.md` | `id, kind, clues` |
-| register record | `register/<ID>.md` | `id, kind, entity, origin, level, signatures` |
+| register record | `register/<ID>.md` | `id, kind, entity, origin, level, signatures, novelty, statement` |
 | decision | `decisions/D-NNNN.md` | `id, kind, title, status, introduced` |
 
 Also set `introduced:` to the version that adds it, `cites:` on a clue, and `uncited_because:` whenever `cites` is empty. `tools/check.py` holds the authoritative list in its `REQUIRED` table.
@@ -23,6 +23,8 @@ Also set `introduced:` to the version that adds it, `cites:` on a clue, and `unc
 ## Body structure, because the renderer reads it by heading
 
 - **clue**: `## What was observed`, `## How it reads under the hypothesis`, `## The standard explanation`, `## Grade`, `## Against the source`
+
+**A clue, a register record and an entry of the index of objects are each compared with their source before they are recorded** (D-0032; a record with no source can only be `not compared`, and so can an entry known only from a register record; an entry placed on a step cannot be). The paragraph below is written for the clue and holds for the other two.
 
 **A clue is compared with its source before it is recorded** (D-0032). `statement:` is one of `found`, `found in part`, `differs`, `not found`, `not compared`, and `## Against the source` says what text the statement was compared with, in which version, and what in the statement is not in that text. A quotation there is the source's own words. `not compared` is an honest value and `found` on a guess is not: the validator refuses any value but `not compared` on a clue that cites no source read at least as a search extract. A clue that `differs` is not thereby corrected; the correction is its own pass.
 - **conjecture**: `## What if`, `## Rests on`, `## Test`, `## Standing today`

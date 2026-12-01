@@ -32,6 +32,8 @@ Checks:
   research     local links and main-record references in the merged method
                directories resolve
   paths        cited repository paths exist; retired file names do not appear
+  bibliography every DOI agrees with Europe PMC's record of it on year and title; no two
+               entries on one DOI unless one is marked the other's `sameas`
   build        the committed build is what the sources produce now
 
 Exit status is non-zero if any check fails.
@@ -401,6 +403,49 @@ def main():
     if not failed("refs"):
         ok("refs", "every thread, question, claim and decision reference resolves")
 
+    # The bibliography against what Europe PMC said of each DOI on 1 December 2026 (version 5.43). One DOI, one
+    # work: a year within one of the record's and a title that shares most of its words with the record's, and no
+    # two entries on one DOI unless one says it is the other (`sameas`). An entry whose DOI the snapshot does not
+    # hold is counted, not failed: that is what a new entry is until the snapshot is taken again.
+    snap_path = os.path.join(atoms.ROOT, "sources", "abstracts", "doi-check-2026-12-01.json")
+    if not os.path.exists(snap_path):
+        fail("bibliography", "sources/abstracts/doi-check-2026-12-01.json is missing")
+        snap = {}
+    else:
+        with open(snap_path, encoding="utf-8") as fh:
+            snap = json.load(fh)["records"]
+
+    def _words(t):
+        t = re.sub(r"</?[a-zA-Z][^>]*>", "", t or "")
+        return set(w for w in re.sub(r"[^a-z0-9]+", " ", t.lower()).split() if len(w) > 2)
+
+    on_doi, agree, unseen = {}, 0, 0
+    for key, rec in bib.items():
+        doi = (rec.get("doi") or "").strip().lower()
+        if not doi:
+            continue
+        if doi in on_doi and bib[key].get("sameas") != on_doi[doi] and bib[on_doi[doi]].get("sameas") != key:
+            fail("bibliography", "references.bib: %s and %s carry one DOI, %s; one needs sameas = {the other}"
+                 % (on_doi[doi], key, doi))
+        on_doi.setdefault(doi, key)
+        got = snap.get(doi)
+        if not got:
+            unseen += 1
+            continue
+        year, theirs = str(rec.get("year", "")).strip(), str(got.get("year", "")).strip()
+        if year.isdigit() and theirs.isdigit() and abs(int(year) - int(theirs)) > 1:
+            fail("bibliography", "references.bib: %s gives the year %s and Europe PMC gives %s for its DOI %s"
+                 % (key, year, theirs, doi))
+        mine, other = _words(rec.get("title")), _words(got.get("title"))
+        if mine and other and len(mine & other) < 0.6 * min(len(mine), len(other)):
+            fail("bibliography", "references.bib: the title of %s shares too few words with Europe PMC's title for "
+                                 "its DOI %s, which reads %r" % (key, doi, (got.get("title") or "")[:70]))
+        if not failed("bibliography"):
+            agree += 1
+    if not failed("bibliography"):
+        ok("bibliography", "%d DOIs agree with Europe PMC on year and title; %d not in the snapshot of 1 December 2026"
+           % (agree, unseen))
+
     # cites
     keys = atoms.bib_keys()
     # A duplicate key is two entries under one name, and whichever the parser
@@ -507,7 +552,7 @@ def main():
     # which it reaches, so a level can no longer be read as a claim about
     # origination. "undetermined" is the register's own reason for existing.
     NOVELTY = ("science", "state", "unit", "strong", "undetermined")
-    for path, fm, _ in records:
+    for path, fm, level_body in records:
         if not fm:
             continue
         raw = str(fm.get("level", ""))
@@ -516,6 +561,14 @@ def main():
                  % (path, raw, ", ".join(sorted(LEVELS))))
             continue
         top = LEVELS[raw]
+        # The level is written twice, in the field and at the head of the section the register table
+        # renders, and they diverged four times. The section must begin with the field's value once its
+        # struck passages and bold markers are taken out.
+        head = re.sub(r"~~.*?~~", "", atoms.section(level_body, "Level"), flags=re.S).replace("**", "")
+        m_head = re.match(r"\s*(N|[0-9](?:-[0-9])?)\b", head)
+        if not m_head or m_head.group(1) != raw:
+            fail("levels", "%s gives level %r in its field and its Level section begins %r"
+                 % (path, raw, m_head.group(1) if m_head else head.strip()[:12]))
         # Level 4 is a claim about a particular paper: that it meets the test
         # of Section 4.3, which is where the requirement is defined. A record
         # making it must name the paper. Three records carried it for four

@@ -24,4 +24,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `q042-2026-12-01.json` holds the six queries of the first pass of Q-042 (version 5.41), run on 1 December 2026, with their hit counts and the six records they returned, abstracts as received. Two of the six are known by title only and were not read.
 
+`doi-check-2026-12-01.json` holds, for 157 of the 166 DOIs of `references.bib`, the title, year, journal, authors and PMID that Europe PMC returned on 1 December 2026, as received (version 5.43). The validator compares every entry with it, offline. The nine DOIs it does not hold are `cleland2005`, `griesemer2000`, `haas2024`, `haasdata2023`, `ictvmsl2025`, `karl1989`, `kawakubo2025` and `pdg2024`, which Europe PMC did not answer, and the entries added since.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

@@ -74,7 +74,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`catalan2019`** — Catalan, P. et al. (2019). Parsimonious scenario for the emergence of viroid-like replicons de novo. Viruses 11, 425. `[abstract]`
 - **`cazenave1994`** — Cazenave, C. and Uhlenbeck, O. C. (1994). RNA template-directed RNA synthesis by T7 RNA polymerase. Proceedings of the National Academy of Sciences of the United States of America 91, 6972-6976. `[abstract]`
 - **`cervera2016`** — Cervera, A., Urbina, D. and de la Peña, M. (2016). Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs. Genome Biol. 17, 135. DOI 10.1186/s13059-016-1002-4. (Abstract only. The primary description of the class recorded as R2.) `[abstract]`
-- **`chao1994`** —  `[abstract]`
+- **`chao1994`** — Evolution rate of hepatitis delta virus RNA isolated in Taiwan `[abstract]`
 - **`chenkipping2018`** — On the rate of abiogenesis from a Bayesian informatics perspective `[secondary]`
 - **`chetverin1991`** — Chetverin, A. B., Chetverina, H. V. and Munishkin, A. V. (1991). On the nature of spontaneous RNA synthesis by Qbeta replicase. J. Mol. Biol. 222, 3-9. (Abstract only.) `[abstract]`
 - **`chetverin1997`** — Nonhomologous RNA recombination in a cell-free system: evidence for a transesterification mechanism guided by secondary structure `[full text]`
@@ -124,10 +124,10 @@ Reading level is how far this work read the source, not a property of the public
 - **`ictv2026`** — ICTV (2026). Master Species List and ratified taxonomy proposals. International Committee on Taxonomy of Viruses.
 - **`ictvmsl2025`** — ICTV (2026). ICTV 2025 Master Species List (MSL41), version 1. International Committee on Taxonomy of Viruses, ratified by email in February 2026. DOI 10.5281/zenodo.19154110. `[full text]`
 - **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`
-- **`ivan2026`** —  `[secondary]`
+- **`ivan2026`** — Bistability of compartmentalized autocatalytic systems at the dawn of hereditary variation `[secondary]`
 - **`izban1998`** — Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016. `[abstract]`
 - **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons `[full text]`
-- **`jenkins2000`** —  `[abstract]`
+- **`jenkins2000`** — Testing the extent of sequence similarity among viroids, satellite RNAs, and hepatitis delta virus `[abstract]`
 - **`jerome2022`** — Jerome, C. A. et al. (2022). Catalytic synthesis of polyribonucleic acid on prebiotic rock glasses. Astrobiology 22, 629-636. `[abstract]`
 - **`mirrorimagepcr`** — Mirror-image polymerase chain reaction `[full text]`
 - **`johnson2003`** — Johnson, H. P. and Pruis, M. J. (2003). Fluxes of fluid and heat from the oceanic crustal reservoir. Earth Planet. Sci. Lett. 216, 565-574.

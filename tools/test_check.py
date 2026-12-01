@@ -288,6 +288,22 @@ CASES = [
     dict(check="statement", rel="manuscript/EXPECT.json",
          find='"found in part": 8', repl='"found in part": 9',
          says="for the entries, EXPECT.json says"),
+    # Version 5.43: the bibliography is compared with what Europe PMC said of each DOI on 1 December 2026,
+    # and not tested once by a script, as in version 5.27. Each break is made on a real entry.
+    dict(check="bibliography", rel="references.bib",
+         find='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},\n  year         = {2018},', repl='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},\n  year         = {1901},',
+         says='abrahao2018 gives the year 1901 and Europe PMC gives'),
+    dict(check="bibliography", rel="references.bib",
+         find='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},', repl='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {A title of another publication altogether},',
+         says="the title of abrahao2018 shares too few words with Europe PMC's title"),
+    dict(check="bibliography", rel="references.bib",
+         find='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},\n  year         = {2018},\n  note         = {Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749.},\n  readinglevel = {abstract},\n  doi          = {10.1038/s41467-018-03168-1},', repl='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},\n  year         = {2018},\n  note         = {Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749.},\n  readinglevel = {abstract},\n  doi          = {10.1128/jvi.00593-16},',
+         says='carry one DOI'),
+    # Version 5.43: the level of a register record is written twice and the two may not differ. R2 carried
+    # 3 in its field and 2-3 in its section until version 5.21.
+    dict(check="levels", rel="register/R2.md",
+         find="level: 2-3", repl="level: 3",
+         says="R2.md gives level '3' in its field and its Level section begins '2-3'"),
     # Version 5.36: the questions may not wait on each other in a cycle. Q-017 stood in one with
     # Q-001 until this version; the case puts the edge back.
     dict(check="questions", rel="questions/Q-017.md",

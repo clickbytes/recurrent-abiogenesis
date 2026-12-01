@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.43
+
+| Change | Cut |
+| --- | --- |
+| **The agreement of every DOI with its entry is now a check and not a script run once.** In version 5.27 a script compared the DOIs of the bibliography with Europe PMC and nothing kept it true; the next entry could join the title of one publication to the DOI of another, as `hou2024` did. The record Europe PMC returns for each of the 166 DOIs was taken on 1 December 2026, 157 of them answered, and kept as received in `sources/abstracts/doi-check-2026-12-01.json`. The validator compares every entry with it offline: a year within one of the record's, a title that shares most of its words with the record's, and no two entries on one DOI unless one says it is the other's. **158 DOIs agree and none disagrees**, so the pass of 5.27 had not missed one. Three negative cases, built on a real entry, are seen to fail | neutral |
+| **The level of a register record is written twice, and the validator now says when the two differ.** The field and the head of the `## Level` section diverged four times, R2 the last, which carried 3 in its field until version 5.21 while its section said 2-3. All 21 records agree now; putting R2 back is seen to fail | neutral |
+| **Six cited entries that had no identifier have one, and four that had no title have one.** `biebricher1986`, `kipping2020`, `kipping2025`, `lancaster2010`, `lezzhov2022` and `ratcliff2012` were found by title, accepted only where the normalised title and the year agreed with the entry's. `chao1994`, `jenkins2000`, `ivan2026` and `karl1989` have their titles from the Europe PMC record of their PMID or DOI. Twenty-one cited entries still have neither a DOI nor a PMID, and the search for them said how it failed | neutral |
+| `CLAUDE.md` and the `record` skill say what is true: the statement mark covers clues, register records and index entries, and the numbers of three sections are listed in `manuscript/NUMBERS.json` | neutral |
+
 #### Version 5.42
 
 | Change | Cut |
