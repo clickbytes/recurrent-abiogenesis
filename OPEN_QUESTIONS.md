@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-52 of 211 steps complete across 48 questions.
+54 of 220 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -503,6 +503,10 @@ Closes when: A table, one row per lineage, with: - the **assumed** age in circul
 - [ ] Each calibration chain followed to its anchor, and the anchor's kind recorded; chains with no independent anchor counted
 - [ ] The ratio reported per lineage and as a distribution, with the direction of each
 - [ ] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it
+- [x] The set of lineages fixed in advance, from the record: one, the tuberculosis bacterium (clue 10.3)
+- [ ] For each, the assumed age and its publication read at least as an abstract (the abstracts of `bos2014` and `sabin2020` are held; the publication that gives *70,000 years* as an assumed age and not as an estimate of `bos2014` is not identified)
+- [ ] Each calibration chain followed to its anchor
+- [ ] The ratio per lineage and as a distribution (one lineage only so far)
 
 > ⚠ The set of lineages with a measured age is small and selected: material is dated where it survives and where someone looked, which is pathogens of humans and their hosts. A ratio measured on that set does not transfer to a viroid, and the entities this paper cares about are precisely those with neither an assumed nor a measured age. For them the answer is already known and is not a ratio: no age at all. And Section…
 
@@ -622,6 +626,11 @@ Closes when: For each of the seven, from the record of how it was closed: 1. **W
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
 - [ ] Any closure that no outcome could have failed marked as a decision rather than a test
 - [ ] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out
+- [x] The seven identified by name from Supplement D.5, with the year each closed
+- [ ] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two)
+- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
+- [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
+- [ ] The base rate restated in Section 19.2 (restated here, not in the section)
 
 > ⚠ This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases. And the asymmetry runs the other way too. Three of the seven…
 

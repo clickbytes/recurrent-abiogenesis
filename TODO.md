@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.38**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.39**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -599,3 +599,14 @@ Four predictions written in version 5.37 failed as worded and the answer is in Q
 - **[work] The species with no realm are mostly satellites and the Baculoviridae.** What the Baculoviridae, the Polydnaviriformidae and the satellites have in common as a residue was not examined, and it is the part of the result that bears on Section 21.1's list of categories defined by absence.
 - **[work] One catalogue, one domain.** The same count for other codes, if they publish a list, was not made.
 - **[work] The unplaced set at the family went up 100-fold in one revision and Section 21.1 does not say so.** Section 21 now says it, with the cause not read.
+
+
+## Stage five: the first passes of Q-044 and Q-045 (version 5.39)
+
+Both were filled from the record alone and say what it lacks. What they leave:
+
+- **[work] Read the five closing sources.** GFAJ-1, the fourth-domain claim from giant viruses, the fourth domain in metagenomes, the human origin of HDV and the HDV ribozyme: until each is held at some level that contains its closure, the base rate of Section 19.2 is a sentence per case. None has been looked for in this pass.
+- **[work] The HDV ribozyme is the case where the length can matter.** Its closure rests on a structure of 70 to 90 nucleotides, from the size of register record M2 and not from the closing paper, and Q-042's floor decides whether that distinguishes descent from convergence.
+- **[work] Identify the publication that gives 70,000 years for tuberculosis as an assumed age.** The abstract of `bos2014` states it as an estimate from modern genomes, and Q-044 asks for the assumed age *in circulation* and where it comes from.
+- **[work] Direction of the lentivirus case.** If the dated-sample age is the biased one there, clue 10.5's reading of it is wrong in direction and the clue is to be corrected in its own pass.
+- **[work] Section 19.2's base rate is not restated in the section.** It is restated in Q-045; the section stays as it is until a specific closure is shown to rest on evidence that cannot distinguish the two cases.

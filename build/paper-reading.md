@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.38. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.39. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -4962,6 +4962,31 @@ The set of lineages with a measured age is small and selected: material is dated
 
 And Section 13.1 stands over this question. None of it touches the common ancestry of sequenced organisms, whose depth rests on the differences between universal genes and on a fossil and isotopic record independent of any clock.
 
+#### First pass from the paper's own record (version 5.39, 1 December 2026)
+
+The table asked for was built from what the paper already holds, and **it cannot be built.** The seven clues of Line 10 (10.1 to 10.7) give one lineage with both an assumed and a measured age, and none with a calibration chain followed to its anchor. What each holds, with the mark of D-0032 for its statement:
+
+| Clue | What it holds | Assumed age | Measured age | Ratio | Calibration chain | Statement |
+| --- | --- | --- | --- | --- | --- | --- |
+| 10.3 | The tuberculosis bacterium, *Mycobacterium tuberculosis* complex | About 70,000 years, from modern genomes (`bos2014`) | Less than 6,000 years, from genomes of skeletons about 1,000 years old (`bos2014`); 2,190 to 4,501 years before present (`sabin2020`) | 12 to 32 times, assumed over measured | Not followed. Both numbers are molecular estimates; the second is calibrated on dated material | found |
+| 10.5 | Viruses, from dated samples against host co-divergence | Not given as a number in the clue | Not given as a number | None | Not followed | found in part |
+| 10.4 | Short-term against long-term rates, in viruses, bacteria and animals | Not an age | Not an age | An order of magnitude or more, in *rates* (`ho2011`) | Not applicable | found |
+| 10.2 | Bacterial molecular clocks | Rates assumed from eukaryotes or from geological events | None | None | Stated in words, to no anchor | found |
+| 10.1, 10.6, 10.7 | A viroid origin, a deep-subsurface bacterium, Precambrian microfossils | None | None | None | None | found, found, found in part |
+
+**What the record contains, then.** One pair of ages, twelve to thirty-two times apart; one ratio of rates, ten or more; no row for which an assumed age, its publication, its chain and its anchor are all written down. Of the lineages with a measured age from dated material, which is what the question's set is, the paper names one. The step that fixes the set in advance cannot be completed from here: the set is the limiting side, as the question says, and the record is its limit.
+
+**One direction is not what Line 10 says.** The abstract of `aiewsakun2016`, which clue 10.5 cites, says that standard analyses, which calibrate on dated samples, made the lentiviruses very young where other evidence makes them millions of years old, and attributes it to rates that depend on the timescale of measurement. That is the dated-sample age being the biased one, against the paper's reading in clue 10.5 that the host-split assumption is the one in doubt. Which of an assumed and a measured age is wrong is not decided by their ratio, and the ratio of the tuberculosis pair does not say which.
+
+**What the pass settles for the question's own test.** Whether assumed and measured ages agree wherever both exist cannot be answered from this record, because both exist for one lineage and there they do not agree, by an order of magnitude. That is a result about the record and not about lineages, and the fourth link of Q-039 does not fail on it.
+
+#### Steps taken
+
+- [x] The set of lineages fixed in advance, from the record: one, the tuberculosis bacterium (clue 10.3)
+- [ ] For each, the assumed age and its publication read at least as an abstract (the abstracts of `bos2014` and `sabin2020` are held; the publication that gives *70,000 years* as an assumed age and not as an estimate of `bos2014` is not identified)
+- [ ] Each calibration chain followed to its anchor
+- [ ] The ratio per lineage and as a distribution (one lineage only so far)
+
 ### Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
 
 **Status:** proposed · **Needs:** data · **Threads:** T-13, T-14
@@ -5004,6 +5029,34 @@ Q-039 asks whether any object satisfies all four links of invisibility. If the a
 This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases.
 
 And the asymmetry runs the other way too. Three of the seven closed because wider sampling found relatives, which is the fate this paper expects for its own best entries; nothing in this question makes that less likely.
+
+#### First pass from the record alone (version 5.39, 1 December 2026)
+
+The seven are the rows of Supplement D.5. What the table says of each is what D.5 says, and the column that matters first is whether the repository holds any source for the closure. The column *Kind* is this pass's reading of D.5's line and not the closing paper's statement.
+
+| Case | Closed | What closed it, as D.5 puts it | Kind | A source for the closure held here | Basis in sequence | Could an outcome have left it open? |
+| --- | --- | --- | --- | --- | --- | --- |
+| GFAJ-1 | 2025 | Did not incorporate arsenic and still required phosphorus; retracted | An experiment repeated; experimental error | **None** | None | The test has two outcomes by its design, incorporation or not; the closing paper is not held |
+| Nanobacteria | 2008-2009 | Amorphous calcium-carbonate-phosphate complexes converting to hydroxyapatite reproduce serial passage, apparent growth and budding shapes | A control that reproduces the result without life; artefact | `martel2008` and `raoult2008`, abstracts; clue 3.7 marks the statement *found* | None | Yes: had the mineral chemistry failed to reproduce them the case would have stayed open |
+| Giant viruses as a fourth domain | 2015 | The topology was artefactual; universal genes were acquired from eukaryotic hosts | A reanalysis of the original trees; artefact | **None** | Trees of universal genes; no length given | Not stated in D.5 |
+| Fourth domain in metagenomes | 2011 | Resolved as *likely* uncharacterised viruses or ancient paralogs | An inference to the better explanation | **None** | Two marker genes; no length given | **No: *likely* is the word; this is a closure by what is probable, not by a demonstration** |
+| HDV originated in humans | 2018-2021 | Dismantled by deltaviruses across vertebrates and invertebrates, and by envelope borrowing | Relatives found by sequence; descent | `bergner2021` is held, and its abstract does not hold the closure | Not given here | Not stated in D.5 |
+| HDV ribozyme as sui generis | 2006-2022 | Descent in the opposite direction, from a mammalian host ribozyme | A relative found, by sequence and structure; descent | The entry `salehiashtiani2006` has no abstract here | **About 70 to 90 nt, the size of register record M2** | Not stated in D.5 |
+| CMV satellite RNA | 2026 | 96.23 percent identity over 318 internal positions to the satellite WL, computed in Section 23.1 | A relative found, by sequence; descent | The deposited records, held in `analysis/data/` | **318 nt, 306 identical** | **Yes, and fixed beforehand in Section 18.1: a mosaic of host segments would have made it a candidate** |
+
+**What this shows, and it is a finding about the record before it is one about the cases.** For **five of the seven** the closing evidence is a sentence in Supplement D.5 and no source for it is held in this repository at any reading level that contains it. The base rate, *zero of seven*, which Section 19.2 and Section 26.3 lean on, rests for those five on one line each. For two, the nanobacteria and the satellite RNA, the closure can be checked here, and in both the evidence is of a kind that distinguishes descent from convergence: a control that reproduced the result without life, and a relative at 318 nucleotides and 96 percent. For the fourth domain in metagenomes the closing word is *likely*.
+
+**Where the length matters.** The closure of the HDV ribozyme by a relative rests, on the size of M2, on a structure of 70 to 90 nucleotides. Whether that length distinguishes descent from convergence depends on the floor of Q-042, which has not been measured, and **if the floor lies above it, a relative of that length is consistent with both**. This is the one case of the seven in which the question can bite, and it can be answered only from the closing paper and Q-042.
+
+**The base rate, restated in the form the evidence supports:** seven of seven closed; of the seven, two closed by evidence this repository holds and that distinguishes descent from convergence; four closed by evidence it does not hold and cannot check here (one by *likely*); one, the HDV ribozyme, closed at a length whose power depends on a number not yet measured. This does not move the paper's sentence, and it does say how much of it is checked.
+
+#### Steps taken
+
+- [x] The seven identified by name from Supplement D.5, with the year each closed
+- [ ] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two)
+- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
+- [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
+- [ ] The base rate restated in Section 19.2 (restated here, not in the section)
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

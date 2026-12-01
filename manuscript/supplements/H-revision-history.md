@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.39
+
+| Change | Cut |
+| --- | --- |
+| **The table Q-044 asks for cannot be built from the paper's record.** The seven clues of Line 10 give one lineage with both an assumed and a measured age, the tuberculosis bacterium, 70,000 years against less than 6,000 and 2,190 to 4,501, which is 12 to 32 times; one ratio of rates, ten or more; and no row with a calibration chain followed to its anchor. Both ages are molecular estimates | neutral |
+| **The one pair of ages points the other way for the lentiviruses.** The abstract of `aiewsakun2016`, which clue 10.5 cites, says that standard analyses calibrated on dated samples made the lentiviruses very young where other evidence makes them millions of years old, and attributes it to rates that depend on the timescale. The dated-sample age is the biased one there, against the reading in clue 10.5. A ratio of an assumed age to a measured age does not say which is wrong | against |
+| **The base rate "zero of seven" rests, for five of the seven, on one line each of Supplement D.5.** No source for the closure of GFAJ-1, the fourth-domain claim from giant viruses, the fourth domain in metagenomes, the human origin of HDV or the HDV ribozyme is held here at a level that contains it. Two, the nanobacteria and the satellite RNA, can be checked here and distinguish descent from convergence; one, the fourth domain in metagenomes, closed on the word *likely*; one, the HDV ribozyme, closed at a length of 70 to 90 nucleotides whose power depends on the floor of Q-042, which has not been measured. The paper's sentence is not moved, and how much of it is checked is said | against |
+| Both questions are filled as far as the repository's own records go and say in each cell what it rests on. No new source was read for either; the finding is what the record is made of | neutral |
+| The counting script of Q-016, `analysis/cis_extension_count.py`, is committed here with its self-test of nine constructed cases and its row in the analysis guide, as the instrument the prediction of version 5.37 specified. It had been run on the real reads when it was committed, and the result is in the next version | neutral |
+
 #### Version 5.38
 
 | Change | Cut |
