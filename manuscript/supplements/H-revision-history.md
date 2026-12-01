@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.89
+
+| Change | Cut |
+| --- | --- |
+| **A fifth pass over the table of candidates is predicted before its data are read.** The deposit holds a reading of every well before it is fed, which is the carried material measured, and a second property, a dye's emission. They bear on the claim withdrawn in version 5.86: whether the resemblance of a recipient to its donor runs through the carried material or through something it does not see. Five predictions are recorded, with what the failure of each would mean | neutral |
+
 #### Version 5.88
 
 | Change | Cut |

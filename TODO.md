@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.88**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.89**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1119,3 +1119,8 @@ The author asked that the table of Q-036 be gone over more than once. First pass
 - **[laboratory] The experiment the table asks for:** droplets maintained through the replacement of their material, as the fuel-fed ones are, that also divide, with what a daughter keeps of its parent's difference followed for more than two divisions. Both halves exist, in two different models; nobody has them in one.
 - **[work] The assumption under the droplets' number,** that every molecule of a droplet is as likely to leave as any other, is not tested by the paper. A source on exchange inside such droplets would settle whether the number holds for all of the material.
 - **[work] Further passes that remain open:** the eight natural objects against the entry rule one by one, with what each would need; and the rows of the table that rest on the other manuscript's text.
+
+
+## The fifth pass, predicted and not yet computed (version 5.89)
+
+- **[work, predicted and not yet computed]** The readings before feeding of series FR2 and the dye readings of series FR3. Five predictions are in Q-036 under version 5.89. **The result goes beside them, whichever way each comes out.**

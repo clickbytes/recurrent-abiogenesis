@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.88. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.89. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -4842,6 +4842,32 @@ The third pass left one number uncomputed: for the droplets fed with fuel (Tena-
 | Any natural object of the table | not measured | not measured |
 
 This is the paper's own rule turned on the candidates (*one experiment, not two*, Section 4.3): what would be a candidate for a beginning needs both in one object, and the two best-studied models each have one half and lack the other. **The experiment the table asks for is therefore specific:** droplets that are maintained through the replacement of their material, as these are, and that also divide, with what a daughter keeps of its parent's difference followed for more than two divisions.
+
+#### Version 5.89: the fifth pass, predicted before the data are read. What is carried, and whether a second property behaves like the first
+
+Version 5.86 had to withdraw a claim: the analysis shows that a difference between wells fades at every transfer, and does not show *what* is passed. The same deposit holds two kinds of reading that were not used and that bear on exactly that. Their column labels have been looked at and their values have not.
+
+**Series FR2 has a reading of every well after it receives its share and before it is fed** (columns ending PM). That reading is the carried material itself, measured. So the path from a donor to its recipient can be cut in two: what the donor's final reading puts into the recipient before feeding, and what that carried reading does to the recipient's own final reading a day later. If the resemblance of recipient to donor runs wholly through the carried reading, carriage of turbid material explains it. If a recipient still follows its donor once the carried reading is held fixed, the donor passes something that turbidity before feeding does not see, which is what the source argues.
+
+**Series FR3 has a second property of every well,** the emission of a dye, Nile Red, at three wavelengths. The ratio of two of them does not depend on how much material is there. Version 5.85 said that a difference carried in something turbidity does not see would not appear in its analysis; this is such a something.
+
+**What will be computed,** by `analysis/vesicle_memory.py`, in the drift arm:
+
+1. FR2, each transfer: the correlation of the donor's final reading with the mean reading of its two recipients before feeding.
+2. FR2, each plate: the correlation of a well's reading before feeding with its own final reading.
+3. FR2, each transfer, over the 96 recipients: the correlation of the donor's final reading with the recipient's final reading, raw, and the same with the recipient's reading before feeding held fixed (a partial correlation).
+4. FR2: the resemblance of sisters in the reading before feeding, beside their resemblance in the final reading.
+5. FR3: resemblance of two wells by transfers back to their common ancestor, as in version 5.85, for the ratio of the dye's emission at 610 and 660 nanometres.
+
+**The prediction, written on 1 December 2026 before any of these values is read.**
+
+- **Q1.** The donor's final reading is carried into what its recipients hold before feeding: mean correlation above 0.3.
+- **Q2.** What a well holds before feeding sets part of its final reading: mean correlation above 0.3.
+- **Q3. The resemblance of recipient to donor runs mostly through the carried reading:** with the reading before feeding held fixed, the correlation falls to less than half of its raw value, on the mean over the transfers. **If it does not fall by half, the donor passes something that the carried turbidity does not see,** and the correction of version 5.86 was right to withdraw the claim of carried material.
+- **Q4.** Sisters resemble each other more in the reading before feeding than in the final reading.
+- **Q5.** The dye ratio behaves as turbidity did: sisters resemble each other, above 0.1, and wells whose common ancestor lies two transfers back do not, below 0.1. **If resemblance in the dye ratio does not fall with depth, a property other than turbidity is inherited stably** and the result of version 5.85 was a result about turbidity only.
+
+**What this cannot show.** A partial correlation holds fixed a *reading*, not the material: a noisy reading before feeding leaves part of the carried material uncontrolled, and a residual resemblance could be that noise. One series each.
 
 ### Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
 
