@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.59
+
+| Change | Cut |
+| --- | --- |
+| The register generator that the plan of version 5.31 named, so that a record's level exists once, is put to the author as decision 23 with three options and their costs and not built: it would change 21 records whose Level sections hold struck earlier levels and the sentences that say why a level was lowered, which are evidence and are never rewritten, and the check of version 5.43 already makes the duplication fail loudly | neutral |
+
 #### Version 5.58
 
 | Change | Cut |
