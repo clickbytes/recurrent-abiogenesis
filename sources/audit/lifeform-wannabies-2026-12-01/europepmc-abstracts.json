@@ -1,0 +1,684 @@
+{
+ "alcolombri": {
+  "abstract": "One of Earth's largest carbon fluxes is driven by particles made from photosynthetically fixed matter, which aggregate and sink into the deep ocean. While biodegradation is known to reduce this vertical flux, the biophysical processes that control particle sinking speed are not well understood. Here, we use a vertical millifluidic column to video-track single particles and find that biogels scavenged by particles during sinking significantly reduce the particles' sinking speed, slowing them by up to 45% within one day. Combining observations with a mathematical model, we determine that the mechanism for this slowdown is a combination of increased drag due to the formation of biogel tendrils and increased buoyancy due to the biogel's low density. Because biogels are pervasive in the ocean, we propose that by slowing the sinking of organic particles they attenuate the vertical carbon flux in the ocean.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC11976954",
+  "title": "Biogel scavenging slows the sinking of organic particles to the ocean depths.",
+  "year": "2025"
+ },
+ "archivevol": {
+  "asked": true,
+  "found": false
+ },
+ "arcticgel": {
+  "abstract": "Marine microgels play an important role in regulating ocean basin-scale biogeochemical dynamics. In this paper, we demonstrate that, in the high Arctic, marine gels with unique physicochemical characteristics originate in the organic material produced by ice algae and/or phytoplankton in the surface water. The polymers in this dissolved organic pool assembled faster and with higher microgel yields than at other latitudes. The reversible phase transitions shown by these Arctic marine gels, as a function of pH, dimethylsulfide, and dimethylsulfoniopropionate concentrations, stimulate the gels to attain sizes below 1 μm in diameter. These marine gels were identified with an antibody probe specific toward material from the surface waters, sized, and quantified in airborne aerosol, fog, and cloud water, strongly suggesting that they dominate the available cloud condensation nuclei number population in the high Arctic (north of 80°N) during the summer season. Knowledge about emergent properties of marine gels provides important new insights into the processes controlling cloud formation and radiative forcing, and links the biology at the ocean surface with cloud properties and climate over the central Arctic Ocean and, probably, all oceans.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC3158224",
+  "title": "Marine microgels as a source of cloud condensation nuclei in the high Arctic.",
+  "year": "2011"
+ },
+ "asgard": {
+  "abstract": "The origin of eukaryotes remains unclear<sup>1-4</sup>. Current data suggest that eukaryotes may have emerged from an archaeal lineage known as 'Asgard' archaea<sup>5,6</sup>. Despite the eukaryote-like genomic features that are found in these archaea, the evolutionary transition from archaea to eukaryotes remains unclear, owing to the lack of cultured representatives and corresponding physiological insights. Here we report the decade-long isolation of an Asgard archaeon related to Lokiarchaeota from deep marine sediment. The archaeon-'Candidatus Prometheoarchaeum syntrophicum' strain MK-D1-is an anaerobic, extremely slow-growing, small coccus (around 550 nm in diameter) that degrades amino acids through syntrophy. Although eukaryote-like intracellular complexes have been proposed for Asgard archaea<sup>6</sup>, the isolate has no visible organelle-like structure. Instead, Ca. P. syntrophicum is morphologically complex and has unique protrusions that are long and often branching. On the basis of the available data obtained from cultivation and genomics, and reasoned interpretations of the existing literature, we propose a hypothetical model for eukaryogenesis, termed the entangle-engulf-endogenize (also known as E<sup>3</sup>) model.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC7015854",
+  "title": "Isolation of an archaeon at the prokaryote-eukaryote interface.",
+  "year": "2020"
+ },
+ "aspidella": {
+  "asked": true,
+  "found": false
+ },
+ "barzeev": {
+  "abstract": "Transparent exopolymer particles (TEPs) are planktonic, organic microgels that are ubiquitous in aqueous environments. Increasing evidence indicates that TEPs play an active role in the process of aquatic biofilm formation. Frequently, TEPs are intensely colonized by bacteria and other microorganisms, thus serving as hot spots of intense microbial activity. We introduce the term \"protobiofilm\" to refer to TEPs with extensive microbial outgrowth and colonization. Such particles display most of the characteristics of developing biofilm, with the exception of being attached to a surface. In this study, coastal seawater was passed through custom-designed flow cells that enabled direct observation of TEPs and protobiofilm in the feedwater stream by bright-field and epifluorescence microscopy. Additionally, we could follow biofilm development on immersed surfaces inside the flow cells. Within minutes, we observed TEP and protobiofilm patches adhering to these surfaces. By 30 min, confocal laser-scanning microscopy (CLSM) revealed numerous patches of Con A and SYTO 9 staining structures covering the surfaces. Atomic force microscopy showed details of a thin, highly sticky, organic conditioning layer between these patches. Bright-field and epifluorescence microscopy and CLSM showed that biofilm development (observed until 24 h) was profoundly inhibited in flow cells with seawater prefiltered to remove most large TEPs and protobiofilm. We propose a revised paradigm for aquatic biofilm development that emphasizes the critical role of microgel particles such as TEPs and protobiofilm in facilitating this process. Recognition of the role of planktonic microgels in aquatic biofilm formation can have applied importance for the water industry.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC3384133",
+  "title": "Revised paradigm of aquatic biofilm formation facilitated by microgel transparent exopolymer particles.",
+  "year": "2012"
+ },
+ "boom": {
+  "abstract": "The Boom Clay in Belgium is investigated in the context of geological nuclear waste disposal, making use of the High Activity Disposal Experimental Site (HADES) underground research facility. This facility, located in the Boom Clay at a depth of 225 m below the surface, offers a unique access to a microbial community in an environment, of which all geological and geochemical characteristics are being thoroughly studied. This study presents the first elaborate description of a microbial community in water samples retrieved from a Boom Clay piezometer (borehole water). Using an integrated approach of microscopy, metagenomics, activity screening and cultivation, the presence and activity of this community are disclosed. Despite the presumed low-energy environment, microscopy and molecular analyses show a large bacterial diversity and richness, tending to correlate positively with the organic matter content of the environment. Among 10 borehole water samples, a core bacterial community comprising seven bacterial phyla is defined, including both aerobic and anaerobic genera with a range of metabolic preferences. In addition, a corresponding large fraction of this community is found cultivable and active. In conclusion, this study shows the possibility of a microbial community of relative complexity to persist in subsurface Boom Clay borehole water.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Evidence and characteristics of a diverse and metabolically active microbial community in deep subsurface clay borehole water.",
+  "year": "2013"
+ },
+ "borg": {
+  "abstract": "Anaerobic methane oxidation exerts a key control on greenhouse gas emissions<sup>1</sup>, yet factors that modulate the activity of microorganisms performing this function remain poorly understood. Here we discovered extraordinarily large, diverse DNA sequences that primarily encode hypothetical proteins through studying groundwater, sediments and wetland soil where methane production and oxidation occur. Four curated, complete genomes are linear, up to approximately 1 Mb in length and share genome organization, including replichore structure, long inverted terminal repeats and genome-wide unique perfect tandem direct repeats that are intergenic or generate amino acid repeats. We infer that these are highly divergent archaeal extrachromosomal elements with a distinct evolutionary origin. Gene sequence similarity, phylogeny and local divergence of sequence composition indicate that many of their genes were assimilated from methane-oxidizing Methanoperedens archaea. We refer to these elements as 'Borgs'. We identified at least 19 different Borg types coexisting with Methanoperedens spp. in four distinct ecosystems. Borgs provide methane-oxidizing Methanoperedens archaea access to genes encoding proteins involved in redox reactions and energy conservation (for example, clusters of multihaem cytochromes and methyl coenzyme M reductase). These data suggest that Borgs might have previously unrecognized roles in the metabolism of this group of archaea, which are known to modulate greenhouse gas emissions, but further studies are now needed to establish their functional relevance.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC9605863",
+  "title": "Borgs are giant genetic elements with potential to expand metabolic capacity.",
+  "year": "2022"
+ },
+ "borgconvergence": {
+  "abstract": "Borgs are huge extrachromosomal elements of anaerobic methane-oxidizing archaea. They exist in exceedingly complex microbiomes, lack cultivated hosts and have few protein functional annotations, precluding their classification as plasmids, viruses or other. Here, we use in silico structure prediction methods to investigate potential roles for ~10,000 Borg proteins. Prioritizing analysis of multicopy genes that could signal importance for Borg lifestyles, we uncover highly represented de-ubiquitination-like Zn-metalloproteases that may counter host targeting of Borg proteins for proteolysis. Also prevalent are clusters of multicopy genes for production of diverse glycoconjugates that could contribute to decoration of the host cell surface, or of putative capsid proteins that we predict multimerize into pentagonal and hexagonal arrays. Features including megabase-scale linear genomes with inverted terminal repeats, genomic repertoires for energy metabolism, central carbon compound transformations and translation, and pervasive direct repeat regions are shared with giant viruses of eukaryotes, although analyses suggest that these parallels arose via convergent evolution. If Borgs are giant archaeal viruses they would fill the gap in the tri(um)virate of giant viruses of all three domains of life.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC12660748",
+  "title": "Convergent evolution of viral-like Borg archaeal extrachromosomal elements and giant eukaryotic viruses.",
+  "year": "2025"
+ },
+ "borgcore": {
+  "abstract": "Borgs are huge extrachromosomal elements (ECE) of anaerobic methane-consuming \"Candidatus Methanoperedens\" archaea. Here, we used nanopore sequencing to validate published complete genomes curated from short reads and to reconstruct new genomes. 13 complete and four near-complete linear genomes share 40 genes that define a largely syntenous genome backbone. We use these conserved genes to identify new Borgs from peatland soil and to delineate Borg phylogeny, revealing two major clades. Remarkably, Borg genes encoding nanowire-like electron-transferring cytochromes and cell surface proteins are more highly expressed than those of host Methanoperedens, indicating that Borgs augment the Methanoperedens activity in situ. We reconstructed the first complete 4.00 Mbp genome for a Methanoperedens that is inferred to be a Borg host and predicted its methylation motifs, which differ from pervasive TC and CC methylation motifs of the Borgs. Thus, methylation may enable Methanoperedens to distinguish their genomes from those of Borgs. Very high Borg to Methanoperedens ratios and structural predictions suggest that Borgs may be capable of encapsulation. The findings clearly define Borgs as a distinct class of ECE with shared genomic signatures, establish their diversification from a common ancestor with genetic inheritance, and raise the possibility of periodic existence outside of host cells.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC11208441",
+  "title": "Borg extrachromosomal elements of methane-oxidizing archaea have conserved and expressed genetic repertoires.",
+  "year": "2024"
+ },
+ "botryoid": {
+  "asked": true,
+  "found": false
+ },
+ "brasier02": {
+  "abstract": "Structures resembling remarkably preserved bacterial and cyanobacterial microfossils from about 3,465-million-year-old Apex cherts of the Warrawoona Group in Western Australia currently provide the oldest morphological evidence for life on Earth and have been taken to support an early beginning for oxygen-producing photosynthesis. Eleven species of filamentous prokaryote, distinguished by shape and geometry, have been put forward as meeting the criteria required of authentic Archaean microfossils, and contrast with other microfossils dismissed as either unreliable or unreproducible. These structures are nearly a billion years older than putative cyanobacterial biomarkers, genomic arguments for cyanobacteria, an oxygenic atmosphere and any comparably diverse suite of microfossils. Here we report new research on the type and re-collected material, involving mapping, optical and electron microscopy, digital image analysis, micro-Raman spectroscopy and other geochemical techniques. We reinterpret the purported microfossil-like structure as secondary artefacts formed from amorphous graphite within multiple generations of metalliferous hydrothermal vein chert and volcanic glass. Although there is no support for primary biological morphology, a Fischer--Tropsch-type synthesis of carbon compounds and carbon isotopic fractionation is inferred for one of the oldest known hydrothermal systems on Earth.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Questioning the evidence for Earth's oldest fossils.",
+  "year": "2002"
+ },
+ "brasier15": {
+  "abstract": "New analytical approaches and discoveries are demanding fresh thinking about the early fossil record. The 1.88-Ga Gunflint chert provides an important benchmark for the analysis of early fossil preservation. High-resolution analysis of Gunflintia shows that microtaphonomy can help to resolve long-standing paleobiological questions. Novel 3D nanoscale reconstructions of the most ancient complex fossil Eosphaera reveal features hitherto unmatched in any crown-group microbe. While Eosphaera may preserve a symbiotic consortium, a stronger conclusion is that multicellular morphospace was differently occupied in the Paleoproterozoic. The 3.46-Ga Apex chert provides a test bed for claims of biogenicity of cell-like structures. Mapping plus focused ion beam milling combined with transmission electron microscopy data demonstrate that microfossil-like taxa, including species of Archaeoscillatoriopsis and Primaevifilum, are pseudofossils formed from vermiform phyllosilicate grains during hydrothermal alteration events. The 3.43-Ga Strelley Pool Formation shows that plausible early fossil candidates are turning up in unexpected environmental settings. Our data reveal how cellular clusters of unexpectedly large coccoids and tubular sheath-like envelopes were trapped between sand grains and entombed within coatings of dripstone beach-rock silica cement. These fossils come from Earth's earliest known intertidal to supratidal shoreline deposit, accumulated under aerated but oxygen poor conditions.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC4413290",
+  "title": "Changing the picture of Earth's earliest fossils (3.5-1.9 Ga) with new approaches and new discoveries.",
+  "year": "2015"
+ },
+ "carbonsulfur": {
+  "abstract": "In natural and laboratory-based environments experiencing sustained counter fluxes of sulfide and oxidants, elemental sulfur (S(0))-a key intermediate in the sulfur cycle-can commonly accumulate. S(0) is frequently invoked as a biomineralization product generated by enzymatic oxidation of hydrogen sulfide and polysulfides. Here we show the formation of S(0) encapsulated in nanometre to micrometre-scale tubular and spherical organic structures that self-assemble in sulfide gradient environments in the absence of any direct biological activity. The morphology and composition of these carbon/sulfur microstructures so closely resemble microbial cellular and extracellular structures that new caution must be applied to the interpretation of putative microbial biosignatures in the fossil record. These reactions between sulfide and organic matter have important implications for our understanding of S(0) mineralization processes and sulfur interactions with organic carbon in the environment. They furthermore provide a new pathway for the synthesis of carbon-sulfur nanocomposites for energy storage technologies.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC5027620",
+  "title": "Self-assembly of biomorphic carbon/sulfur microstructures in sulfidic environments.",
+  "year": "2016"
+ },
+ "chin": {
+  "asked": true,
+  "found": false
+ },
+ "chinsecret": {
+  "abstract": "Almost half of the global photosynthetic activity is carried out in the ocean. During blooms, Phaeocystis can fix CO(2) at rates up to 40 g C m(-2) month(-1). Most of this carbon is released as polysaccharides. However, the cellular mechanism whereby this huge amount of organic material is exported into the seawater remains unknown. A vaguely defined process of \"exudation\" is believed responsible for the release of these biopolymers. Here we report the first demonstration that Phaeocystis globosa does not \"exude\", but secretes microscopic gels. Secretion is stimulated by blue light (lambda = 470+/-20 nm), and it is transduced by a characteristic intracellular Ca(2+) signal that precedes degranulation. The polysaccharides that form the matrix of these gels remain in condensed phase while stored in secretory vesicles. Upon exocytosis, the exopolymer matrix undergoes a characteristic phase transition accompanied by extensive swelling resulting in the formation of microscopic hydrated gels. Owing to their tangled topology, once released into the seawater, the polymers that make these gels can reptate (axially diffuse), interpenetrate neighboring gels, and anneal them together forming massive mucilage accumulations that are characteristic of Phaeocystis blooms. These gel masses can supply a rich source of microbial substrates, disperse in the seawater, and/or eventually sediment to the ocean floor.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Secretion in unicellular marine phytoplankton: demonstration of regulated exocytosis in Phaeocystis globosa.",
+  "year": "2004"
+ },
+ "cisar": {
+  "abstract": "The reported isolation of nanobacteria from human kidney stones raises the intriguing possibility that these microorganisms are etiological agents of pathological extraskeletal calcification [Kajander, E. O. & Ciftçioglu, N. (1998) Proc. Natl. Acad. Sci. USA 95, 8274-8279]. Nanobacteria were previously isolated from FBS after prolonged incubation in DMEM. These bacteria initiated biomineralization of the culture medium and were identified in calcified particles and biofilms by nucleic acid stains, 16S rDNA sequencing, electron microscopy, and the demonstration of a transferable biomineralization activity. We have now identified putative nanobacteria, not only from FBS, but also from human saliva and dental plaque after the incubation of 0.45-microm membrane-filtered samples in DMEM. Although biomineralization in our \"cultures\" was transferable to fresh DMEM, molecular examination of decalcified biofilms failed to detect nucleic acid or protein that would be expected from growth of a living entity. In addition, biomineralization was not inhibited by sodium azide. Furthermore, the 16S rDNA sequences previously ascribed to Nanobacterium sanguineum and Nanobacterium sp. were found to be indistinguishable from those of an environmental microorganism, Phyllobacterium mysinacearum, that has been previously detected as a contaminant in PCR. Thus, these data do not provide plausible support for the existence of a previously undiscovered bacterial genus. Instead, we provide evidence that biomineralization previously attributed to nanobacteria may be initiated by nonliving macromolecules and transferred on \"subculture\" by self-propagating microcrystalline apatite.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC17231",
+  "title": "An alternative interpretation of nanobacteria-induced biomineralization.",
+  "year": "2000"
+ },
+ "coutant": {
+  "abstract": "The morphogenesis of most carbonaceous microstructures that resemble microfossils in Archean (4-2.5 Ga old) rocks remains debated. The associated carbonaceous matter may even-in some cases-derive from abiotic organic molecules. Mineral growths associated with organic matter migration may mimic microbial cells, some anatomical features, and known microfossils-in particular those with simple spheroid shapes. Here, spheroid microstructures from a chert of the ca. 3.4 Ga Strelley Pool Formation (SPF) of the Pilbara Craton (Western Australia) were imaged and analyzed with a combination of high-resolution in situ techniques. This provides new insights into carbonaceous matter distributions and their relationships with the crystallographic textures of associated quartz. Thus, we describe five new types of spheroids and discuss their morphogenesis. In at least three types of microstructures, wall coalescence argues for migration of carbonaceous matter onto abiotic siliceous spherulites or diffusion in poorly crystalline silica. The nanoparticulate walls of these coalescent structures often cut across multiple quartz crystals, consistent with migration in/on silica prior to quartz recrystallization. Sub-continuous walls lying at quartz boundaries occur in some coalescent vesicles. This weakens the \"continuous carbonaceous wall\" criterion proposed to support cellular inferences. In contrast, some clustered spheroids display wrinkled sub-continuous double walls, and a large sphere shows a thick sub-continuous wall with pustules and depressions. These features appear consistent with post-mortem cell alteration, although abiotic morphogenesis remains difficult to rule out. We compared these siliceous and carbonaceous microstructures to coalescent pyritic spheroids from the same sample, which likely formed as \"colloidal\" structures in hydrothermal context. The pyrites display a smaller size and only limited carbonaceous coatings, arguing that they could not have acted as precursors to siliceous spheroids. This study revealed new textural features arguing for abiotic morphogenesis of some Archean spheroids. The absence of these features in distinct types of spheroids leaves open the microfossil hypothesis in the same rock. Distinction of such characteristics could help addressing further the origin of other candidate microfossils. This study calls for similar investigations of metamorphosed microfossiliferous rocks and of the products of in vitro growth of cell-mimicking structures in presence of organics and silica.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Distinguishing cellular from abiotic spheroidal microstructures in the ca. 3.4 Ga Strelley Pool Formation.",
+  "year": "2022"
+ },
+ "crustwet": {
+  "abstract": "Cyanobacteria are constructors of biological soil crusts (BSCs); their motility is thought to be crucial for surviving burial and BSC expansion. In this study, X-ray computed microtomography in combination with machine-learning-based image processing was employed to investigate cyanobacteria-dominated BSCs. The structural changes in these BSCs, as well as the behaviors of the dominant cyanobacterium <i>Microcoleus vaginatus</i> therein, in response to changes in water availability and particle burial were visualized and quantitatively analyzed. Hygroscopic swelling of cyanobacteria biomaterials increased pore-network complexity and reduced the porosity and hydraulic radius. Trichomes of <i>M. vaginatus</i> inside BSCs were connected to the surface by tunnel-like structures made of extracellular polymeric substances (EPSs), through which the trichomes migrated to and from the surface in bundles. Despite the generally negative effects of EPSs on hydraulic conductivity, EPS tunnels have the potential to enhance water transfer to the trichomes. Extensive hydration and particle burial led to the spreading migration of individual trichomes, forming net-like structures inside the newly deposited layer. The results highlight the significance of the structural organization of EPSs within BSCs and the importance of cyanobacterial migration in BSC expansion.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC12447652",
+  "title": "Migration and structural implication of cyanobacteria in biological soil crusts in response to water and particle burial.",
+  "year": "2025"
+ },
+ "csp": {
+  "asked": true,
+  "found": false
+ },
+ "diffusion": {
+  "abstract": "The majority (>99%) of microorganisms from the environment resist cultivation in the laboratory. Ribosomal RNA analysis suggests that uncultivated organisms are found in nearly every prokaryotic group, and several divisions have no known cultivable representatives. We designed a diffusion chamber that allowed the growth of previously uncultivated microorganisms in a simulated natural environment. Colonies of representative marine organisms were isolated in pure culture. These isolates did not grow on artificial media alone but formed colonies in the presence of other microorganisms. This observation may help explain the nature of microbial uncultivability.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Isolating \"uncultivable\" microorganisms in pure culture in a simulated natural environment.",
+  "year": "2002"
+ },
+ "dodd": {
+  "abstract": "Although it is not known when or where life on Earth began, some of the earliest habitable environments may have been submarine-hydrothermal vents. Here we describe putative fossilized microorganisms that are at least 3,770 million and possibly 4,280 million years old in ferruginous sedimentary rocks, interpreted as seafloor-hydrothermal vent-related precipitates, from the Nuvvuagittuq belt in Quebec, Canada. These structures occur as micrometre-scale haematite tubes and filaments with morphologies and mineral assemblages similar to those of filamentous microorganisms from modern hydrothermal vent precipitates and analogous microfossils in younger rocks. The Nuvvuagittuq rocks contain isotopically light carbon in carbonate and carbonaceous material, which occurs as graphitic inclusions in diagenetic carbonate rosettes, apatite blades intergrown among carbonate rosettes and magnetite-haematite granules, and is associated with carbonate in direct contact with the putative microfossils. Collectively, these observations are consistent with an oxidized biomass and provide evidence for biological activity in submarine-hydrothermal environments more than 3,770 million years ago.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Evidence for early life in Earth's oldest hydrothermal vent precipitates.",
+  "year": "2017"
+ },
+ "dresserland": {
+  "abstract": "The ca. 3.48 Ga Dresser Formation, Pilbara Craton, Western Australia, is well known for hosting some of Earth's earliest convincing evidence of life (stromatolites, fractionated sulfur/carbon isotopes, microfossils) within a dynamic, low-eruptive volcanic caldera affected by voluminous hydrothermal fluid circulation. However, missing from the caldera model were surface manifestations of the volcanic-hydrothermal system (hot springs, geysers) and their unequivocal link with life. Here we present new discoveries of hot spring deposits including geyserite, sinter terracettes and mineralized remnants of hot spring pools/vents, all of which preserve a suite of microbial biosignatures indicative of the earliest life on land. These include stromatolites, newly observed microbial palisade fabric and gas bubbles preserved in inferred mineralized, exopolymeric substance. These findings extend the known geological record of inhabited terrestrial hot springs on Earth by ∼3 billion years and offer an analogue in the search for potential fossil life in ancient Martian hot springs.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC5436104",
+  "title": "Earliest signs of life on land preserved in ca. 3.5 Ga hot spring deposits.",
+  "year": "2017"
+ },
+ "epsnano": {
+  "asked": true,
+  "found": false
+ },
+ "faresdry": {
+  "abstract": "Wet-dry cycling on the early Earth is thought to have facilitated production of molecular building blocks of life, but its impact on self-assembly and compartmentalization remains largely unexplored. Here, we investigate dehydration/rehydration of complex coacervates, which are membraneless compartments formed by phase separation of polyelectrolyte solutions. Solution compositions are identified for which tenfold water loss results in maintenance, disappearance, or appearance of coacervate droplets. Systems maintaining coacervates throughout the dehydration process are further evaluated to understand how their compartmentalization properties change with drying. Although added total RNA concentrations increase tenfold, RNA concentration within coacervates remains steady. Exterior RNA concentrations rise, and exchange rates for encapsulated versus free RNAs increase with dehydration. We explain these results in light of the phase diagram, with dehydration-driven ionic strength increase being particularly important in determining coacervate properties. This work shows that wet-dry cycling can alter the phase behavior and protocell-relevant functions of complex coacervates.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC7592044",
+  "title": "Impact of wet-dry cycling on the phase behavior and compartmentalization properties of complex coacervates.",
+  "year": "2020"
+ },
+ "formate": {
+  "abstract": "Arguments for an abiotic origin of low-molecular weight organic compounds in deep-sea hot springs are compelling owing to implications for the sustenance of deep biosphere microbial communities and their potential role in the origin of life. Theory predicts that warm H2-rich fluids, like those emanating from serpentinizing hydrothermal systems, create a favorable thermodynamic drive for the abiotic generation of organic compounds from inorganic precursors. Here, we constrain two distinct reaction pathways for abiotic organic synthesis in the natural environment at the Von Damm hydrothermal field and delineate spatially where inorganic carbon is converted into bioavailable reduced carbon. We reveal that carbon transformation reactions in a single system can progress over hours, days, and up to thousands of years. Previous studies have suggested that CH4 and higher hydrocarbons in ultramafic hydrothermal systems were dependent on H2 generation during active serpentinization. Rather, our results indicate that CH4 found in vent fluids is formed in H2-rich fluid inclusions, and higher n-alkanes may likely be derived from the same source. This finding implies that, in contrast with current paradigms, these compounds may form independently of actively circulating serpentinizing fluids in ultramafic-influenced systems. Conversely, widespread production of formate by ΣCO2 reduction at Von Damm occurs rapidly during shallow subsurface mixing of the same fluids, which may support anaerobic methanogenesis. Our finding of abiogenic formate in deep-sea hot springs has significant implications for microbial life strategies in the present-day deep biosphere as well as early life on Earth and beyond.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC4485091",
+  "title": "Pathways for abiotic organic synthesis at submarine hydrothermal fields.",
+  "year": "2015"
+ },
+ "garcia": {
+  "abstract": "Purely inorganic reactions of silica, metal carbonates, and metal hydroxides can produce self-organized complex structures that mimic the texture of biominerals, the morphology of primitive organisms, and that catalyze prebiotic reactions. To date, these fascinating structures have only been synthesized using model solutions. We report that mineral self-assembly can be also obtained from natural alkaline silica-rich water deriving from serpentinization. Specifically, we demonstrate three main types of mineral self-assembly: (i) nanocrystalline biomorphs of barium carbonate and silica, (ii) mesocrystals and crystal aggregates of calcium carbonate with complex biomimetic textures, and (iii) osmosis-driven metal silicate hydrate membranes that form compartmentalized, hollow structures. Our results suggest that silica-induced mineral self-assembly could have been a common phenomenon in alkaline environments of early Earth and Earth-like planets.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC5357132",
+  "title": "Biomimetic mineral self-organization from silica-rich spring waters.",
+  "year": "2017"
+ },
+ "gloves": {
+  "abstract": "Serpentinization of peridotite provides a significant source of energy for the subseafloor biosphere and abiotic organic synthesis. The presence of diverse micrometer-scale organic matter in serpentinites offers insights into deep carbon cycling and the origin of life on Earth. It is critical to maintain stringent lab protocols in analyzing serpentinite samples, limiting the contact with organic materials that could contaminate serpentinites and cause misinterpretations. However, the extent to which these organic materials (e.g. latex gloves or nylon polishing disc) can introduce contamination remains unclear. Here we subject serpentinite samples from the Yap Trench in the western Pacific Ocean to multi-stage cutting and polishing procedures prior to analysis. Our findings from electron microscopy reveal that micrometer-scale organic matter in serpentinites is randomly distributed either on the sample surface or within Cr-spinel fractures. Further analysis using Raman spectroscopy indicates that the organic matter contains several hydrogen bonding moieties, similar to those found in the latex gloves or nylon polishing disc used during the treatment of serpentinite samples. Our results suggest that the detected organic matter is likely due to contamination from the organic materials involved during sample processing. Thus, future studies need to carefully assess micrometer-scale organic contamination and limit the use of organic materials when analyzing organic compounds hosted in serpentinites, not only on Earth but also on other rocky planets.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Assessing micrometer-scale contamination from organic materials in serpentinite analysis.",
+  "year": "2023"
+ },
+ "gsc24380": {
+  "abstract": "Fossil evidence of eukaryotic life older than 1.8 Ga has long been debated because known fossils of that age usually lack cellular micro- and ultra-structures that bear strong affinities to eukaryotes. These include fossils of the ∼1.9 Ga Gunflint Chert microbiota that, despite being exceptionally well preserved, have suffered from cellular degradation, which poses challenges to studying their delicate cellular structures. In this study, we use an extended-focal-depth imaging technique, in combination with scanning electron microscopy, to document multiple types of large (10-35 μm diameter), cyst-like bodies based on distinctive details such as (1) radially arranged internal strands similar to those in some acritarchs and dinoflagellates; (2) regularly spaced long tubular processes, stubby pustules, and/or robust podia on the cell surface; (3) reticulate cell-wall sculpturing such as scale-like tubercles, pits, and ridges; and (4) internal bodies that may represent membrane-bound organelles. These micro- and ultra-structures provide strong morphological evidence for the presence of protists in the late Paleoproterozoic.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC9125578",
+  "title": "Acritarch-like Microorganisms from the 1.9 Ga Gunflint Chert, Canada.",
+  "year": "2022"
+ },
+ "gunflint": {
+  "abstract": "",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Microorganisms from the Gunflint Chert: These structurally preserved Precambrian fossils from Ontario are the most ancient organisms known.",
+  "year": "1965"
+ },
+ "heatflow": {
+  "abstract": "The emergence of biopolymer building blocks is a crucial step during the origins of life<sup>1-6</sup>. However, all known formation pathways rely on rare pure feedstocks and demand successive purification and mixing steps to suppress unwanted side reactions and enable high product yields. Here we show that heat flows through thin, crack-like geo-compartments could have provided a widely available yet selective mechanism that separates more than 50 prebiotically relevant building blocks from complex mixtures of amino acids, nucleobases, nucleotides, polyphosphates and 2-aminoazoles. Using measured thermophoretic properties<sup>7,8</sup>, we numerically model and experimentally prove the advantageous effect of geological networks of interconnected cracks<sup>9,10</sup> that purify the previously mixed compounds, boosting their concentration ratios by up to three orders of magnitude. The importance for prebiotic chemistry is shown by the dimerization of glycine<sup>11,12</sup>, in which the selective purification of trimetaphosphate (TMP)<sup>13,14</sup> increased reaction yields by five orders of magnitude. The observed effect is robust under various crack sizes, pH values, solvents and temperatures. Our results demonstrate how geologically driven non-equilibria could have explored highly parallelized reaction conditions to foster prebiotic chemistry.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC10990939",
+  "title": "Heat flows enrich prebiotic building blocks and enhance their reactivity.",
+  "year": "2024"
+ },
+ "huber": {
+  "abstract": "According to small subunit ribosomal RNA (ss rRNA) sequence comparisons all known Archaea belong to the phyla Crenarchaeota, Euryarchaeota, and--indicated only by environmental DNA sequences--to the 'Korarchaeota'. Here we report the cultivation of a new nanosized hyperthermophilic archaeon from a submarine hot vent. This archaeon cannot be attached to one of these groups and therefore must represent an unknown phylum which we name 'Nanoarchaeota' and species, which we name 'Nanoarchaeum equitans'. Cells of 'N. equitans' are spherical, and only about 400 nm in diameter. They grow attached to the surface of a specific archaeal host, a new member of the genus Ignicoccus. The distribution of the 'Nanoarchaeota' is so far unknown. Owing to their unusual ss rRNA sequence, members remained undetectable by commonly used ecological studies based on the polymerase chain reaction. 'N. equitans' harbours the smallest archaeal genome; it is only 0.5 megabases in size. This organism will provide insight into the evolution of thermophily, of tiny genomes and of interspecies communication.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "A new phylum of Archaea represented by a nanosized hyperthermophilic symbiont.",
+  "year": "2002"
+ },
+ "jahn": {
+  "abstract": "The contents and nature of the membrane lipids of Nanoarchaeum equitans and Ignicoccus sp. strain KIN4/I, grown at 90 degrees C, and Ignicoccus sp. strain KIN4/I, cultivated at its lowest and highest growth temperatures (75 degrees C and 95 degrees C) were analyzed. Both organisms contained very simple and qualitatively identical assemblages of glycerol ether lipids, showing only differences in the amounts of certain components. LC-MS analyses of the total lipid extracts revealed that archaeol and caldarchaeol were the main core lipids. The predominant polar headgroups consisted of one or more sugar residues attached either directly to the core lipid or via a phosphate group. GC-MS analyses of hydrolyzed total lipid extracts revealed that the co-culture of N. equitans and Ignicoccus sp. strain KIN4/I, as well as Ignicoccus sp. strain KIN4/I grown at 90 degrees C, contained phytane and biphytane in a ratio of approximately 4:1. Purified N. equitans cells and Ignicoccus sp. strain KIN4/I cultivated at 75 degrees C and 95 degrees C had a phytane to biphytane ratio of 10:1. Sugar residues were mainly mannose and small amounts of glucose. Consistent 13C fractionation patterns of isoprenoid chains of N. equitans and its host indicated that the N. equitans lipids were synthesized in the host cells.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Composition of the lipids of Nanoarchaeum equitans and their origin from its host Ignicoccus sp. strain KIN4/I.",
+  "year": "2004"
+ },
+ "jiadrops": {
+  "abstract": "Compartmentalization was likely essential for primitive chemical systems during the emergence of life, both for preventing leakage of important components, i.e., genetic materials, and for enhancing chemical reactions. Although life as we know it uses lipid bilayer-based compartments, the diversity of prebiotic chemistry may have enabled primitive living systems to start from other types of boundary systems. Here, we demonstrate membraneless compartmentalization based on prebiotically available organic compounds, α-hydroxy acids (αHAs), which are generally coproduced along with α-amino acids in prebiotic settings. Facile polymerization of αHAs provides a model pathway for the assembly of combinatorially diverse primitive compartments on early Earth. We characterized membraneless microdroplets generated from homo- and heteropolyesters synthesized from drying solutions of αHAs endowed with various side chains. These compartments can preferentially and differentially segregate and compartmentalize fluorescent dyes and fluorescently tagged RNA, providing readily available compartments that could have facilitated chemical evolution by protecting, exchanging, and encapsulating primitive components. Protein function within and RNA function in the presence of certain droplets is also preserved, suggesting the potential relevance of such droplets to various origins of life models. As a lipid amphiphile can also assemble around certain droplets, this further shows the droplets' potential compatibility with and scaffolding ability for nascent biomolecular systems that could have coexisted in complex chemical systems. These model compartments could have been more accessible in a \"messy\" prebiotic environment, enabling the localization of a variety of protometabolic and replication processes that could be subjected to further chemical evolution before the advent of the Last Universal Common Ancestor.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC6690027",
+  "title": "Membraneless polyester microdroplets as primordial compartments at the origins of life.",
+  "year": "2019"
+ },
+ "kashyap": {
+  "abstract": "Microbial productivity, metabolite fluxes, nutrient cycling and biosignatures are directly linked to microbial growth rates, which remain largely unknown in subsurface environments. Here, we apply Raman-stable isotope probing with deuterated water (Raman-<sup>2</sup>H-SIP) to measure single-cell microbial growth rates in three geochemically distinct fluids obtained at 250-270 m depth in serpentinite rocks in Oman. We observe wide distributions in growth that vary with fluid geochemistry, with inferred cell-specific microbial generation times ranging from days to years. The majority of measured generation times are faster than those previously reported in subsurface rock-hosted ecosystems, showing extensive microbial growth can be supported by actively serpentinizing systems. Amendment with bicarbonate stimulates some of the fastest growth and methane production rates, highlighting microbial preference to utilizing dissolved inorganic carbon, even in [hyper]alkaline groundwaters. Overall, our cell-specific rates of growth and methanogenesis provide quantitative insights into the habitability of continental serpentinizing ecosystems and their reservoir-scale biogeochemical dynamics.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC13150008",
+  "title": "Microbial growth rates captured using Raman-SIP reveal a highly active subsurface biosphere fueled by serpentinization.",
+  "year": "2026"
+ },
+ "kernerriver": {
+  "abstract": "In aquatic systems, the concept of the 'microbial loop' is invoked to describe the conversion of dissolved organic matter to particulate organic matter by bacteria. This process mediates the transfer of energy and matter from dissolved organic matter to higher trophic levels, and therefore controls (together with primary production) the productivity of aquatic systems. Here we report experiments on laboratory incubations of sterile filtered river water in which we find that up to 25% of the dissolved organic carbon (DOC) aggregates abiotically to particles of diameter 0.4-0.8 micrometres, at rates similar to bacterial growth. Diffusion drives aggregation of low- to high-molecular-mass DOC and further to larger micelle-like microparticles. The chemical composition of these microparticles suggests their potential use as food by planktonic bacterivores. This pathway is apparent from differences in the stable carbon isotope compositions of picoplankton and the microparticles. A large fraction of dissolved organic matter might therefore be channelled through microparticles directly to higher trophic levels--bypassing the microbial loop--suggesting that current concepts of carbon conversion in aquatic systems require revision.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Self-organization of dissolved organic matter to micelle-like microparticles in river water.",
+  "year": "2003"
+ },
+ "kurihara": {
+  "abstract": "The construction of a protocell from a materials point of view is important in understanding the origin of life. Both self-reproduction of a compartment and self-replication of an informational substance have been studied extensively, but these processes have typically been carried out independently, rather than linked to one another. Here, we demonstrate the amplification of DNA (encapsulated guest) within a self-reproducible cationic giant vesicle (host). With the addition of a vesicular membrane precursor, we observe the growth and spontaneous division of the giant vesicles, accompanied by distribution of the DNA to the daughter giant vesicles. In particular, amplification of the DNA accelerated the division of the giant vesicles. This means that self-replication of an informational substance has been linked to self-reproduction of a compartment through the interplay between polyanionic DNA and the cationic vesicular membrane. Our self-reproducing giant vesicle system therefore represents a step forward in the construction of an advanced model protocell.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Self-reproduction of supramolecular giant vesicles combined with the amplification of encapsulated DNA.",
+  "year": "2011"
+ },
+ "lakereche": {
+  "asked": true,
+  "found": false
+ },
+ "lincoln": {
+  "abstract": "An RNA enzyme that catalyzes the RNA-templated joining of RNA was converted to a format whereby two enzymes catalyze each other's synthesis from a total of four oligonucleotide substrates. These cross-replicating RNA enzymes undergo self-sustained exponential amplification in the absence of proteins or other biological materials. Amplification occurs with a doubling time of about 1 hour and can be continued indefinitely. Populations of various cross-replicating enzymes were constructed and allowed to compete for a common pool of substrates, during which recombinant replicators arose and grew to dominate the population. These replicating RNA enzymes can serve as an experimental model of a genetic system. Many such model systems could be constructed, allowing different selective outcomes to be related to the underlying properties of the genetic system.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC2652413",
+  "title": "Self-sustained replication of an RNA enzyme.",
+  "year": "2009"
+ },
+ "lomstein": {
+  "abstract": "Two decades of scientific ocean drilling have demonstrated widespread microbial life in deep sub-seafloor sediment, and surprisingly high microbial-cell numbers. Despite the ubiquity of life in the deep biosphere, the large community sizes and the low energy fluxes in this vast buried ecosystem are not yet understood. It is not known whether organisms of the deep biosphere are specifically adapted to extremely low energy fluxes or whether most of the observed cells are in a dormant, spore-like state. Here we apply a new approach--the D:L-amino-acid model--to quantify the distributions and turnover times of living microbial biomass, endospores and microbial necromass, as well as to determine their role in the sub-seafloor carbon budget. The approach combines sensitive analyses of unique bacterial markers (muramic acid and D-amino acids) and the bacterial endospore marker, dipicolinic acid, with racemization dynamics of stereo-isomeric amino acids. Endospores are as abundant as vegetative cells and microbial activity is extremely low, leading to microbial biomass turnover times of hundreds to thousands of years. We infer from model calculations that biomass production is sustained by organic carbon deposited from the surface photosynthetic world millions of years ago and that microbial necromass is recycled over timescales of hundreds of thousands of years.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Endospore abundance, microbial growth and necromass turnover in deep sub-seafloor sediment.",
+  "year": "2012"
+ },
+ "lost": {
+  "abstract": "Hydrothermal venting and the formation of carbonate chimneys in the Lost City hydrothermal field (LCHF) are driven predominantly by serpentinization reactions and cooling of mantle rocks, resulting in a highly reducing, high-pH environment with abundant dissolved hydrogen and methane. Phylogenetic and terminal restriction fragment length polymorphism analyses of 16S rRNA genes in fluids and carbonate material from this site indicate the presence of organisms similar to sulfur-oxidizing, sulfate-reducing, and methane-oxidizing Bacteria as well as methanogenic and anaerobic methane-oxidizing Archaea. The presence of these metabolic groups indicates that microbial cycling of sulfur and methane may be the dominant biogeochemical processes active within this ultramafic rock-hosted environment. 16S rRNA gene sequences grouping within the Methylobacter and Thiomicrospira clades were recovered from a chemically diverse suite of carbonate chimney and fluid samples. In contrast, 16S rRNA genes corresponding to the Lost City Methanosarcinales phylotype were found exclusively in high-temperature chimneys, while a phylotype of anaerobic methanotrophic Archaea (ANME-1) was restricted to lower-temperature, less vigorously venting sites. A hyperthermophilic habitat beneath the LCHF may be reflected by 16S rRNA gene sequences belonging to Thermococcales and uncultured Crenarchaeota identified in vent fluids. The finding of a diverse microbial ecosystem supported by the interaction of high-temperature, high-pH fluids resulting from serpentinization reactions in the subsurface provides insight into the biogeochemistry of what may be a pervasive process in ultramafic subseafloor environments.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC1563643",
+  "title": "Methane- and sulfur-metabolizing microbial communities dominate the Lost City hydrothermal field ecosystem.",
+  "year": "2006"
+ },
+ "luef": {
+  "abstract": "Bacteria from phyla lacking cultivated representatives are widespread in natural systems and some have very small genomes. Here we test the hypothesis that these cells are small and thus might be enriched by filtration for coupled genomic and ultrastructural characterization. Metagenomic analysis of groundwater that passed through a ~0.2-μm filter reveals a wide diversity of bacteria from the WWE3, OP11 and OD1 candidate phyla. Cryogenic transmission electron microscopy demonstrates that, despite morphological variation, cells consistently have small cell size (0.009±0.002 μm(3)). Ultrastructural features potentially related to cell and genome size minimization include tightly packed spirals inferred to be DNA, few densely packed ribosomes and a variety of pili-like structures that might enable inter-organism interactions that compensate for biosynthetic capacities inferred to be missing from genomic data. The results suggest that extremely small cell size is associated with these relatively common, yet little known organisms.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Diverse uncultivated ultra-small bacterial cells in groundwater.",
+  "year": "2015"
+ },
+ "martins": {
+  "abstract": "",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC5215821",
+  "title": "Testing for universal common ancestry.",
+  "year": "2014"
+ },
+ "mcmahon": {
+  "abstract": "Recognizing fossil microorganisms is essential to the study of life's origin and evolution and to the ongoing search for life on Mars. Purported fossil microbes in ancient rocks include common assemblages of iron-mineral filaments and tubes. Recently, such assemblages have been interpreted to represent Earth's oldest body fossils, Earth's oldest fossil fungi, and Earth's best analogues for fossils that might form in the basaltic Martian subsurface. Many of these putative fossils exhibit hollow circular cross-sections, lifelike (non-crystallographic, constant-thickness, and bifurcate) branching, anastomosis, nestedness within 'sheaths', and other features interpreted as strong evidence for a biological origin, since no abiotic process consistent with the composition of the filaments has been shown to produce these specific lifelike features either in nature or in the laboratory. Here, I show experimentally that abiotic chemical gardening can mimic such purported fossils in both morphology and composition. In particular, chemical gardens meet morphological criteria previously proposed to establish biogenicity, while also producing the precursors to the iron minerals most commonly constitutive of filaments in the rock record. Chemical gardening is likely to occur in nature. Such microstructures should therefore not be assumed to represent fossil microbes without independent corroborating evidence.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC6939263",
+  "title": "Earth's earliest and deepest purported fossils may be iron-mineralized chemical gardens.",
+  "year": "2019"
+ },
+ "micrograd": {
+  "abstract": "Microelectrode studies demonstrate the existence of persistent oxygen and pH gradients around flocculent, macroscopic marine particles known as marine snow. Oxygen is partially, but continuously, depleted within and around marine snow in the dark and can be completely depleted within large fecal pellets. Boundary layers hundreds of micrometers thick are maintained despite advection of fluid past the particles. The existence of chemical microhabitats on the scale of millimeters around macroscopic particles in the pelagic zone may significantly influence the distribution and activity of marine microorganisms and permit processes requiring low oxygen, including denitrification.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Can microscale chemical patches persist in the sea? Microelectrode study of marine snow, fecal pellets.",
+  "year": "1987"
+ },
+ "mink": {
+  "abstract": "Precambrian cellular remains frequently have simple morphologies, micrometric dimensions and are poorly preserved, imposing severe analytical and interpretational challenges, especially for irrefutable attestations of biogenicity. The 1.88 Ga Gunflint biota is a Precambrian microfossil assemblage with different types and qualities of preservation across its numerous geological localities and provides important insights into the Proterozoic biosphere and taphonomic processes. Here we use synchrotron-based ptychographic X-ray computed tomography to investigate well-preserved carbonaceous microfossils from the Schreiber Beach locality as well as poorly-preserved, iron-replaced fossil filaments from the Mink Mountain locality, Gunflint Formation. 3D nanoscale imaging with contrast based on electron density allowed us to assess the morphology and carbonaceous composition of different specimens and identify the minerals associated with their preservation based on retrieved mass densities. In the Mink Mountain filaments, the identification of mature kerogen and maghemite rather than the ubiquitously described hematite indicates an influence from biogenic organics on the local maturation of iron oxides through diagenesis. This non-destructive 3D approach to microfossil composition at the nanoscale within their geological context represents a powerful approach to assess the taphonomy and biogenicity of challenging or poorly preserved traces of early microbial life, and may be applied effectively to extraterrestrial samples returned from upcoming space missions.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC7235231",
+  "title": "Nanoscale 3D quantitative imaging of 1.88 Ga Gunflint microfossils reveals novel insights into taphonomic and biogenic characters.",
+  "year": "2020"
+ },
+ "moody": {
+  "abstract": "The nature of the last universal common ancestor (LUCA), its age and its impact on the Earth system have been the subject of vigorous debate across diverse disciplines, often based on disparate data and methods. Age estimates for LUCA are usually based on the fossil record, varying with every reinterpretation. The nature of LUCA's metabolism has proven equally contentious, with some attributing all core metabolisms to LUCA, whereas others reconstruct a simpler life form dependent on geochemistry. Here we infer that LUCA lived ~4.2 Ga (4.09-4.33 Ga) through divergence time analysis of pre-LUCA gene duplicates, calibrated using microbial fossils and isotope records under a new cross-bracing implementation. Phylogenetic reconciliation suggests that LUCA had a genome of at least 2.5 Mb (2.49-2.99 Mb), encoding around 2,600 proteins, comparable to modern prokaryotes. Our results suggest LUCA was a prokaryote-grade anaerobic acetogen that possessed an early immune system. Although LUCA is sometimes perceived as living in isolation, we infer LUCA to have been part of an established ecological system. The metabolism of LUCA would have provided a niche for other microbial community members and hydrogen recycling by atmospheric photochemistry could have supported a modestly productive early ecosystem.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC11383801",
+  "title": "The nature of the last universal common ancestor and its impact on the early Earth system.",
+  "year": "2024"
+ },
+ "morono": {
+  "abstract": "Sparse microbial populations persist from seafloor to basement in the slowly accumulating oxic sediment of the oligotrophic South Pacific Gyre (SPG). The physiological status of these communities, including their substrate metabolism, is previously unconstrained. Here we show that diverse aerobic members of communities in SPG sediments (4.3‒101.5 Ma) are capable of readily incorporating carbon and nitrogen substrates and dividing. Most of the 6986 individual cells analyzed with nanometer-scale secondary ion mass spectrometry (NanoSIMS) actively incorporated isotope-labeled substrates. Many cells responded rapidly to incubation conditions, increasing total numbers by 4 orders of magnitude and taking up labeled carbon and nitrogen within 68 days after incubation. The response was generally faster (on average, 3.09 times) for nitrogen incorporation than for carbon incorporation. In contrast, anaerobic microbes were only minimally revived from this oxic sediment. Our results suggest that microbial communities widely distributed in organic-poor abyssal sediment consist mainly of aerobes that retain their metabolic potential under extremely low-energy conditions for up to 101.5 Ma.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC7387439",
+  "title": "Aerobic microbial life persists in oxic marine sediment as old as 101.5 million years.",
+  "year": "2020"
+ },
+ "muchowska": {
+  "abstract": "Life builds its molecules from carbon dioxide (CO<sub>2</sub>) and breaks them back down again through the intermediacy of just five metabolites, which are the universal hubs of biochemistry<sup>1</sup>. However, it is unclear how core biological metabolism began and why it uses the intermediates, reactions and pathways that it does. Here we describe a purely chemical reaction network promoted by ferrous iron, in which aqueous pyruvate and glyoxylate-two products of abiotic CO<sub>2</sub> reduction<sup>2-4</sup>-build up 9 of the 11 intermediates of the biological Krebs (or tricarboxylic acid) cycle, including all 5 universal metabolic precursors. The intermediates simultaneously break down to CO<sub>2</sub> in a life-like regime that resembles biological anabolism and catabolism<sup>5</sup>. Adding hydroxylamine<sup>6-8</sup> and metallic iron into the system produces four biological amino acids in a manner that parallels biosynthesis. The observed network overlaps substantially with the Krebs and glyoxylate cycles<sup>9,10</sup>, and may represent a prebiotic precursor to these core metabolic pathways.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC6517266",
+  "title": "Synthesis and breakdown of universal metabolic precursors promoted by iron.",
+  "year": "2019"
+ },
+ "nanon": {
+  "abstract": "\"Nanobacteria\" are nanometer-scale spherical and ovoid particles which have spurred one of the biggest controversies in modern microbiology. Their biological nature has been severely challenged by both geologists and microbiologists, with opinions ranging from considering them crystal structures to new life forms. Although the nature of these autonomously replicating particles is still under debate, their role in several calcification-related diseases has been reported. In order to gain better insights on this calciferous agent, we performed a large-scale project, including the analysis of \"nanobacteria\" susceptibility to physical and chemical compounds as well as the comprehensive nucleotide, biochemical, proteomic, and antigenic analysis of these particles. Our results definitively ruled out the existence of \"nanobacteria\" as living organisms and pointed out the paradoxical role of fetuin (an anti-mineralization protein) in the formation of these self-propagating mineral complexes which we propose to call \"nanons.\" The presence of fetuin within renal calculi was also evidenced, suggesting its role as a hydroxyapatite nucleating factor.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC2242841",
+  "title": "Nanobacteria are mineralo fetuin complexes.",
+  "year": "2008"
+ },
+ "nims": {
+  "asked": true,
+  "found": false
+ },
+ "obelisk": {
+  "abstract": "Here, we describe \"obelisks,\" a class of heritable RNA elements sharing several properties: (1) apparently circular RNA ∼1 kb genome assemblies, (2) predicted rod-like genome-wide secondary structures, and (3) open reading frames encoding a novel \"Oblin\" protein superfamily. A subset of obelisks includes a variant hammerhead self-cleaving ribozyme. Obelisks form their own phylogenetic group without detectable similarity to known biological agents. Surveying globally, we identified 29,959 distinct obelisks (clustered at 90% sequence identity) from diverse ecological niches. Obelisks are prevalent in human microbiomes, with detection in ∼7% (29/440) and ∼50% (17/32) of queried stool and oral metatranscriptomes, respectively. We establish Streptococcus sanguinis as a cellular host of a specific obelisk and find that this obelisk's maintenance is not essential for bacterial growth. Our observations identify obelisks as a class of diverse RNAs of yet-to-be-determined impact that have colonized and gone unnoticed in human and global microbiomes.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC11949080",
+  "title": "Viroid-like colonists of human microbiomes.",
+  "year": "2024"
+ },
+ "oceanrna": {
+  "abstract": "\"Obelisks\" are recently discovered ribonucleic acid (RNA) viroid-like elements present in diverse environments with no phylogenetic similarity to any known biological agent. obelisks were first identified in the human gut and in a commensal bacterium acting as a replicative host. They have a circular ∼1 kb RNA genome, rod-like secondary structures, and the encoding of a protein superfamily called \"Oblins\". We performed a large-scale search of obelisks in the ocean using the Pebblescout program and the transcriptomic Sequence Archive Read databases, revealing the biogeography and abundance of these viroid-like RNA elements. We detected 55 obelisk genomes resulting in 35 marine clusters at the species level. These obelisks were detected in the prokaryotic fraction and to a lesser extent in the eukaryotic fraction, and distributed across all the oceans from surface to mesopelagic including the Arctic, and even in the coldest seawater of Earth beneath the Antarctic Ross Ice Shelf. The obelisk hallmark protein Oblin-1 confirmed by 3D models was found in various marine samples. Some of the detected marine obelisks harbor hammerhead self-cleaving ribozymes in both polarities. In the prokaryotic, but not the eukaryotic, fraction of the Tara Ocean dataset, relative abundance of obelisks calculated by transcriptomic fragment recruitment indicated that they are abundant in marine samples, reaching or even exceeding the relative abundance of the previously discovered uncultured RNA viruses. In conclusion, obelisks are abundant and widespread viroid-like elements that should be included in ocean biogeochemical models.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC11922315",
+  "title": "Viroid-like \"obelisk\" agents are widespread in the ocean and exceed the abundance of RNA viruses in the prokaryotic fraction.",
+  "year": "2025"
+ },
+ "omanarch": {
+  "asked": false
+ },
+ "papineau": {
+  "abstract": "The oldest putative fossils occur as hematite filaments and tubes in jasper-carbonate banded iron formations from the 4280- to 3750-Ma Nuvvuagittuq Supracrustal Belt, Québec. If biological in origin, these filaments might have affinities with modern descendants; however, if abiotic, they could indicate complex prebiotic forms on early Earth. Here, we report images of centimeter-size, autochthonous hematite filaments that are pectinate-branching, parallel-aligned, undulated, and containing Fe<sup>2+</sup>-oxides. These microstructures are considered microfossils because of their mineral associations and resemblance to younger microfossils, modern Fe-bacteria from hydrothermal environments, and the experimental products of heated Fe-oxidizing bacteria. Additional clusters of irregular hematite ellipsoids could reflect abiotic processes of silicification, producing similar structures and thus yielding an uncertain origin. Millimeter-sized chalcopyrite grains within the jasper-carbonate rocks have <sup>34</sup>S- and <sup>33</sup>S-enrichments consistent with microbial S-disproportionation and an O<sub>2</sub>-poor atmosphere. Collectively, the observations suggest a diverse microbial ecosystem on the primordial Earth that may be common on other planetary bodies, including Mars.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC9007518",
+  "title": "Metabolically diverse primordial microbial communities in Earth's oldest seafloor-hydrothermal jasper.",
+  "year": "2022"
+ },
+ "passowform": {
+  "asked": true,
+  "found": false
+ },
+ "pores": {
+  "abstract": "We simulate molecular transport in elongated hydrothermal pore systems influenced by a thermal gradient. We find extreme accumulation of molecules in a wide variety of plugged pores. The mechanism is able to provide highly concentrated single nucleotides, suitable for operations of an RNA world at the origin of life. It is driven solely by the thermal gradient across a pore. On the one hand, the fluid is shuttled by thermal convection along the pore, whereas on the other hand, the molecules drift across the pore, driven by thermodiffusion. As a result, millimeter-sized pores accumulate even single nucleotides more than 10(8)-fold into micrometer-sized regions. The enhanced concentration of molecules is found in the bulk water near the closed bottom end of the pore. Because the accumulation depends exponentially on the pore length and temperature difference, it is considerably robust with respect to changes in the cleft geometry and the molecular dimensions. Whereas thin pores can concentrate only long polynucleotides, thicker pores accumulate short and long polynucleotides equally well and allow various molecular compositions. This setting also provides a temperature oscillation, shown previously to exponentially replicate DNA in the protein-assisted PCR. Our results indicate that, for life to evolve, complicated active membrane transport is not required for the initial steps. We find that interlinked mineral pores in a thermal gradient provide a compelling high-concentration starting point for the molecular evolution of life.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC1890497",
+  "title": "Extreme accumulation of nucleotides in simulated hydrothermal pore systems.",
+  "year": "2007"
+ },
+ "prions": {
+  "abstract": "The self-templating conformations of yeast prion proteins act as epigenetic elements of inheritance. Yeast prions might provide a mechanism for generating heritable phenotypic diversity that promotes survival in fluctuating environments and the evolution of new traits. However, this hypothesis is highly controversial. Prions that create new traits have not been found in wild strains, leading to the perception that they are rare 'diseases' of laboratory cultivation. Here we biochemically test approximately 700 wild strains of Saccharomyces for [PSI(+)] or [MOT3(+)], and find these prions in many. They conferred diverse phenotypes that were frequently beneficial under selective conditions. Simple meiotic re-assortment of the variation harboured within a strain readily fixed one such trait, making it robust and prion-independent. Finally, we genetically screened for unknown prion elements. Fully one-third of wild strains harboured them. These, too, created diverse, often beneficial phenotypes. Thus, prions broadly govern heritable traits in nature, in a manner that could profoundly expand adaptive opportunities.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC3319070",
+  "title": "Prions are a common mechanism for phenotypic inheritance in wild yeasts.",
+  "year": "2012"
+ },
+ "raincoac": {
+  "abstract": "Membraneless coacervate microdroplets have long been proposed as model protocells as they can grow, divide, and concentrate RNA by natural partitioning. However, the rapid exchange of RNA between these compartments, along with their rapid fusion, both within minutes, means that individual droplets would be unable to maintain their separate genetic identities. Hence, Darwinian evolution would not be possible, and the population would be vulnerable to collapse due to the rapid spread of parasitic RNAs. In this study, we show that distilled water, mimicking rain/freshwater, leads to the formation of electrostatic crosslinks on the interface of coacervate droplets that not only suppress droplet fusion indefinitely but also allow the spatiotemporal compartmentalization of RNA on a timescale of days depending on the length and structure of RNA. We suggest that these nonfusing membraneless droplets could potentially act as protocells with the capacity to evolve compartmentalized ribozymes in prebiotic environments.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC11338219",
+  "title": "Did the exposure of coacervate droplets to rain make them the first stable protocells?",
+  "year": "2024"
+ },
+ "rockfission": {
+  "abstract": "Key requirements for the first cells on Earth include the ability to compartmentalize and evolve. Compartmentalization spatially localizes biomolecules from a dilute pool and an evolving cell, which, as it grows and divides, permits mixing and propagation of information to daughter cells. Complex coacervate microdroplets are excellent candidates as primordial cells with the ability to partition and concentrate molecules into their core and support primitive and complex biochemical reactions. However, the evolution of coacervate protocells by fusion, growth and fission has not yet been demonstrated. In this work, a primordial environment initiated the evolution of coacervate-based protocells. Gas bubbles inside heated rock pores perturb the coacervate protocell distribution and drive the growth, fusion, division and selection of coacervate microdroplets. Our findings provide a compelling scenario for the evolution of membrane-free coacervate microdroplets on the early Earth, induced by common gas bubbles within heated rock pores.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC8755537",
+  "title": "Non-equilibrium conditions inside rock pores drive fission, maintenance and selection of coacervate protocells.",
+  "year": "2022"
+ },
+ "romanruins": {
+  "abstract": "Biological activity at deep-sea hydrothermal chimneys is driven by chemotrophic microorganisms that metabolize chemicals from the venting high-temperature fluids. Understanding taphonomy and microbial microtextures in such environments is a necessity for micropaleontological and palaeoecological research. This study examines fossilized microorganisms and related microtextures in a recent black smoker from the Roman Ruins hydrothermal vent site, Eastern Manus Basin offshore of Papua New Guinea. Whereas the center of the examined sulfide chimney is dominated by high-temperature mineralogy (chalcopyrite and dendritic sphalerite), filamentous and coccoidal biomorphs occur in an outer, warm zone of mixing between hydrothermal fluids and seawater, which is indicated by their occurrence within colloform and botryoidal pyrite of barite-pyrite coprecipitates. Both morphotypes can be interpreted as thermophilic microorganisms based on their occurrence in a high-temperature habitat. Their separate (non-commensal) occurrence hints at sensitivities to microenvironmental conditions, which is expectable for strong temperature, pH, and redox gradients at the walls of deep-sea hydrothermal chimneys. Whereas both morphotypes experienced mild thermal overprint, taphonomic differences exist: (i) spaces left by cells in filamentous fossils are predominately filled by silica, whereas inter/extracellular features (crosswalls/septae and outer sheaths) are pyritized; (ii) coccoidal fossils show both silica- and pyrite-infilled interiors, and generally better preservation of cell walls. These different manifestations presumably relate to an interplay between microenvironmental and biological factors, potentially contrasting metabolisms, and differences in cell wall chemistries of distinct bacteria and/or archaea. A further hypothesis is that the coccoidal features represent biofilm-forming organisms, whose organic matter derivates contributed to the formation of intimately associated wavy and wrinkly carbonaceous laminations that are at least locally distinguishable from the texture of the surrounding pyrite. Hence, the presented data provide evidence that microtextures of microbiota from hydrothermal systems can have a similar significance for palaeobiological research as those from sedimentary environments.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC9310909",
+  "title": "Taphonomy of microorganisms and microbial microtextures at sulfidic hydrothermal vents: A case study from the Roman Ruins black smokers, Eastern Manus Basin.",
+  "year": "2022"
+ },
+ "schopf18": {
+  "abstract": "Analyses by secondary ion mass spectroscopy (SIMS) of 11 specimens of five taxa of prokaryotic filamentous kerogenous cellular microfossils permineralized in a petrographic thin section of the ∼3,465 Ma Apex chert of northwestern Western Australia, prepared from the same rock sample from which this earliest known assemblage of cellular fossils was described more than two decades ago, show their δ<sup>13</sup>C compositions to vary systematically taxon to taxon from -31‰ to -39‰. These morphospecies-correlated carbon isotope compositions confirm the biogenicity of the Apex fossils and validate their morphology-based taxonomic assignments. Perhaps most significantly, the δ<sup>13</sup>C values of each of the five taxa are lower than those of bulk samples of Apex kerogen (-27‰), those of SIMS-measured fossil-associated dispersed particulate kerogen (-27.6‰), and those typical of modern prokaryotic phototrophs (-25 ± 10‰). The SIMS data for the two highest δ<sup>13</sup>C Apex taxa are consistent with those of extant phototrophic bacteria; those for a somewhat lower δ<sup>13</sup>C taxon, with nonbacterial methane-producing Archaea; and those for the two lowest δ<sup>13</sup>C taxa, with methane-metabolizing γ-proteobacteria. Although the existence of both methanogens and methanotrophs has been inferred from bulk analyses of the carbon isotopic compositions of pre-2,500 Ma kerogens, these in situ SIMS analyses of individual microfossils present data interpretable as evidencing the cellular preservation of such microorganisms and are consistent with the near-basal position of the Archaea in rRNA phylogenies.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC5776830",
+  "title": "SIMS analyses of the oldest known assemblage of microfossils document their taxon-correlated carbon isotope compositions.",
+  "year": "2018"
+ },
+ "schopf93": {
+  "abstract": "Eleven taxa (including eight heretofore undescribed species) of cellularly preserved filamentous microbes, among the oldest fossils known, have been discovered in a bedded chert unit of the Early Archean Apex Basalt of northwestern Western Australia. This prokaryotic assemblage establishes that trichomic cyanobacterium-like microorganisms were extant and morphologically diverse at least as early as approximately 3465 million years ago and suggests that oxygen-producing photoautotrophy may have already evolved by this early stage in biotic history.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Microfossils of the Early Archean Apex chert:  new evidence of the antiquity of life.",
+  "year": "1993"
+ },
+ "segre": {
+  "abstract": "Mutually catalytic sets of simple organic molecules have been suggested to be capable of self-replication and rudimentary chemical evolution. Previous models for the behavior of such sets have analyzed the global properties of short biopolymer ensembles by using graph theory and a mean field approach. In parallel, experimental studies with the autocatalytic formation of amphiphilic assemblies (e.g., lipid vesicles or micelles) demonstrated self-replication properties resembling those of living cells. Combining these approaches, we analyze here the kinetic behavior of small heterogeneous assemblies of spontaneously aggregating molecules, of the type that could form readily under prebiotic conditions. A statistical formalism for mutual rate enhancement is used to numerically simulate the detailed chemical kinetics within such assemblies. We demonstrate that a straightforward set of assumptions about kinetically enhanced recruitment of simple amphiphilic molecules, as well as about the spontaneous growth and splitting of assemblies, results in a complex population behavior. The assemblies manifest a significant degree of homeostasis, resembling the previously predicted quasi-stationary states of biopolymer ensembles (Dyson, F. J. (1982) J. Mol. Evol. 18, 344-350). Such emergent catalysis-driven, compositionally biased entities may be viewed as having rudimentary \"compositional genomes.\" Our analysis addresses the question of how mutually catalytic metabolic networks, devoid of sequence-based biopolymers, could exhibit transfer of chemical information and might undergo selection and evolution. This computed behavior may constitute a demonstration of natural selection in populations of molecules without genetic apparatus, suggesting a pathway from random molecular assemblies to a minimal protocell.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC18166",
+  "title": "Compositional genomes: prebiotic information transfer in mutually catalytic noncovalent assemblies.",
+  "year": "2000"
+ },
+ "sforna": {
+  "abstract": "Thermodynamic modeling has recently suggested that condensed carbonaceous matter should be the dominant product of abiotic organic synthesis during serpentinization, although it has not yet been described in natural serpentinites. Here we report evidence for three distinct types of abiotic condensed carbonaceous matter in paragenetic equilibrium with low-temperature mineralogical assemblages hosted by magma-impregnated, mantle-derived, serpentinites of the Ligurian Tethyan ophiolite. The first type coats hydroandraditic garnets in bastitized pyroxenes and bears mainly aliphatic chains. The second type forms small aggregates (~2 µm) associated with the alteration rims of spinel and plagioclase. The third type appears as large aggregates (~100-200 µm), bearing aromatic carbon and short aliphatic chains associated with saponite and hematite assemblage after plagioclase. These assemblages result from successive alteration at decreasing temperature and increasing oxygen fugacity. They affect a hybrid mafic-ultramafic paragenesis commonly occurring in the lower oceanic crust, pointing to ubiquity of the highlighted process during serpentinization.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC6261978",
+  "title": "Abiotic formation of condensed carbonaceous matter in the hydrating oceanic crust.",
+  "year": "2018"
+ },
+ "shadow": {
+  "asked": true,
+  "found": false
+ },
+ "shiuestuary": {
+  "abstract": "We use riverine and marine dissolved organic carbon (DOC) polymers to examine their aggregation behavior, and to evaluate the roles of microgel formation in scavenging of chromophoric dissolved organic matter (CDOM) and heavy metals in a river-sea system. Our results indicate that riverine and marine microgels did not exhibit very much difference in size and self-assembly curve; however, the assembly effectiveness ([microgel]/DOC) of marine samples was much higher than riverine. Instead of concentration of DOC, other factors such as types and sources of DOC polymers may control the microgel abundance in aquatic environments. After filtering water samples (microgels removed), the CDOM and selected metals (Cu, Ni, Mn) in the filtrate were quantified. CDOM and metals were concurrently removed to an extent via DOC polymer re-aggregation, which also suggested that the microgels had sequestering capability in CDOM and metals. This finding provides an alternative route for CDOM and heavy metals removal from the water column. As such the process of re-aggregation into microgels should then be considered besides traditional phase partitioning in the assessment of the ecological risk and fate of hazardous materials.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Role of microgel formation in scavenging of chromophoric dissolved organic matter and heavy metals in a river-sea system.",
+  "year": "2017"
+ },
+ "sole": {
+  "abstract": "Many questions remain regarding Earth's earliest crust owing to the rarity of Hadean (>4.03 billion-year-old) rocks and minerals. The Nuvvuagittuq Greenstone Belt (NGB) in Canada may be the only known remnant of Hadean crust, although its age is debated, ranging from ≥3.75 to 4.3 billion years old. Mafic intrusions within this belt were specifically sampled and analyzed to investigate the timing of their magmatic differentiation. Correlations between samarium/neodymium (Sm/Nd) and <sup>143</sup>Nd/<sup>144</sup>Nd and <sup>142</sup>Nd/<sup>144</sup>Nd ratios correspond to ages of 4157 ± 174 and [Formula: see text] million years for the long-lived <sup>147</sup>Sm-<sup>143</sup>Nd and the short-lived <sup>146</sup>Sm-<sup>142</sup>Nd systems, respectively. The age agreement between both extant and extinct radiogenic systems, in rocks related through igneous fractionation, is compelling evidence for preservation of Hadean rocks in the NGB, opening a rare window into Earth's earliest times.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Evidence for Hadean mafic intrusions in the Nuvvuagittuq Greenstone Belt, Canada.",
+  "year": "2025"
+ },
+ "springs": {
+  "abstract": "There is a general assumption that amphiphilic compounds, such as fatty acids, readily form membranous vesicles when dispersed in aqueous phases. However, from earlier studies, it is known that vesicle stability depends strongly on pH, temperature, chain length, ionic concentration and the presence or absence of divalent cations. To test how robust simple amphiphilic compounds are in terms of their ability to assemble into stable vesicles, we chose to study 10- and 12-carbon monocarboxylic acids and a mixture of the latter with its monoglyceride. These were dispersed in hydrothermal water samples drawn directly from hot springs in Yellowstone National Park at two pH ranges, and the results were compared with sea water under the same conditions. We found that the pure acids could form membranous vesicles in hydrothermal pool water, but that a mixture of dodecanoic acid and glycerol monododecanoate was less temperature-sensitive and assembled into relatively stable membranes at both acidic and alkaline pH ranges. Furthermore, the vesicles were able to encapsulate nucleic acids and pyranine, a fluorescent anionic dye. None of the amphiphiles that were tested formed stable vesicles in sea water because the high ionic concentrations disrupted membrane stability.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC6027054",
+  "title": "Amphiphilic Compounds Assemble into Membranous Vesicles in Hydrothermal Hot Spring Water but Not in Seawater.",
+  "year": "2018"
+ },
+ "taylorc": {
+  "abstract": "Phytoplankton-derived polysaccharide microgels, including transparent exopolymer particles (TEP), are a major component of the marine organic carbon pool. Previous studies have made correlative links between phytoplankton material and bacterioplankton, and performed experiments that assess general responses to phytoplankton, yet there is a lack of direct empirical evidence of specific bacterioplankton responses to natural phytoplankton polysaccharide microgels. In this study, we used diatom produced TEP in controlled incubation experiments to determine the impact of polysaccharide microgels on a coastal bacterioplankton community. Quantification of bacterial 16S rRNA gene transcripts showed that the addition of TEP caused an increase in bacterioplankton activity. Similarly, high-throughput sequencing of RT-PCR amplified bacterial 16S rRNA gene transcripts showed that active bacterioplankton community structure and diversity also changed in response to microgels. Alteromonadales and Rhodobacterales increased in abundance in response to TEP, suggesting that both bacterioplankton taxa utilize diatom-derived microgels. However, through assessing <sup>13</sup> C-labelled TEP uptake via RNA Stable Isotope Probing, we show that only the Alteromonadales (genus Alteromonas) assimilated the TEP carbon. This study adds utilization of diatom-derived TEP to the metabolic repertoire of the archetypal copiotrophic bacterioplankton Alteromonas, and indicates that the Rhodobacterales may utilize TEP for other purposes (e.g. attachment sites).",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Coastal bacterioplankton community response to diatom-derived polysaccharide microgels.",
+  "year": "2017"
+ },
+ "tep": {
+  "asked": true,
+  "found": false
+ },
+ "theobald": {
+  "abstract": "Universal common ancestry (UCA) is a central pillar of modern evolutionary theory. As first suggested by Darwin, the theory of UCA posits that all extant terrestrial organisms share a common genetic heritage, each being the genealogical descendant of a single species from the distant past. The classic evidence for UCA, although massive, is largely restricted to 'local' common ancestry-for example, of specific phyla rather than the entirety of life-and has yet to fully integrate the recent advances from modern phylogenetics and probability theory. Although UCA is widely assumed, it has rarely been subjected to formal quantitative testing, and this has led to critical commentary emphasizing the intrinsic technical difficulties in empirically evaluating a theory of such broad scope. Furthermore, several researchers have proposed that early life was characterized by rampant horizontal gene transfer, leading some to question the monophyly of life. Here I provide the first, to my knowledge, formal, fundamental test of UCA, without assuming that sequence similarity implies genetic kinship. I test UCA by applying model selection theory to molecular phylogenies, focusing on a set of ubiquitously conserved proteins that are proposed to be orthologous. Among a wide range of biological models involving the independent ancestry of major taxonomic groups, the model selection tests are found to overwhelmingly support UCA irrespective of the presence of horizontal gene transfer and symbiotic fusion events. These results provide powerful statistical evidence corroborating the monophyly of all known life.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "A formal test of the theory of universal common ancestry.",
+  "year": "2010"
+ },
+ "tm7": {
+  "abstract": "The candidate phylum TM7 is globally distributed and often associated with human inflammatory mucosal diseases. Despite its prevalence, the TM7 phylum remains recalcitrant to cultivation, making it one of the most enigmatic phyla known. In this study, we cultivated a TM7 phylotype (TM7x) from the human oral cavity. This extremely small coccus (200-300 nm) has a distinctive lifestyle not previously observed in human-associated microbes. It is an obligate epibiont of an Actinomyces odontolyticus strain (XH001) yet also has a parasitic phase, thereby killing its host. This first completed genome (705 kb) for a human-associated TM7 phylotype revealed a complete lack of amino acid biosynthetic capacity. Comparative genomics analyses with uncultivated environmental TM7 assemblies show remarkable conserved gene synteny and only minimal gene loss/gain that may have occurred as TM7x adapted to conditions within the human host. Transcriptomic and metabolomic profiles provided the first indications, to our knowledge, that there is signaling interaction between TM7x and XH001. Furthermore, the induction of TNF-α production in macrophages by XH001 was repressed in the presence of TM7x, suggesting its potential immune suppression ability. Overall, our data provide intriguing insights into the uncultivability, pathogenicity, and unique lifestyle of this previously uncharacterized oral TM7 phylotype.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC4291631",
+  "title": "Cultivation of a human-associated TM7 phylotype reveals a reduced genome and epibiotic parasitic lifestyle.",
+  "year": "2015"
+ },
+ "uq": {
+  "asked": false
+ },
+ "uvgel": {
+  "asked": true,
+  "found": false
+ },
+ "uwins": {
+  "asked": true,
+  "found": false
+ },
+ "uwinsconf": {
+  "asked": false
+ },
+ "vasas": {
+  "abstract": "A basic property of life is its capacity to experience Darwinian evolution. The replicator concept is at the core of genetics-first theories of the origin of life, which suggest that self-replicating oligonucleotides or their similar ancestors may have been the first \"living\" systems and may have led to the evolution of an RNA world. But problems with the nonenzymatic synthesis of biopolymers and the origin of template replication have spurred the alternative metabolism-first scenario, where self-reproducing and evolving proto-metabolic networks are assumed to have predated self-replicating genes. Recent theoretical work shows that \"compositional genomes\" (i.e., the counts of different molecular species in an assembly) are able to propagate compositional information and can provide a setup on which natural selection acts. Accordingly, if we stick to the notion of replicator as an entity that passes on its structure largely intact in successive replications, those macromolecular aggregates could be dubbed \"ensemble replicators\" (composomes) and quite different from the more familiar genes and memes. In sharp contrast with template-dependent replication dynamics, we demonstrate here that replication of compositional information is so inaccurate that fitter compositional genomes cannot be maintained by selection and, therefore, the system lacks evolvability (i.e., it cannot substantially depart from the asymptotic steady-state solution already built-in in the dynamical equations). We conclude that this fundamental limitation of ensemble replicators cautions against metabolism-first theories of the origin of life, although ancient metabolic systems could have provided a stable habitat within which polymer replicators later evolved.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC2824406",
+  "title": "Lack of evolvability in self-sustaining autocatalytic networks constraints metabolism-first scenarios for the origin of life.",
+  "year": "2010"
+ },
+ "vent2d": {
+  "abstract": "Alkaline vents (AVs) are hypothesized to have been a setting for the emergence of life, by creating strong gradients across inorganic membranes within chimney structures. In the past, three-dimensional chimney structures were formed under laboratory conditions; however, no in situ visualization or testing of the gradients was possible. We develop a quasi-two-dimensional microfluidic model of AVs that allows spatiotemporal visualization of mineral precipitation in low-volume experiments. Upon injection of an alkaline fluid into an acidic, iron-rich solution, we observe a diverse set of precipitation morphologies, mainly controlled by flow rate and ion concentration. Using microscope imaging and pH-dependent dyes, we show that finger-like precipitates can facilitate formation and maintenance of microscale pH gradients and accumulation of dispersed particles in confined geometries. Our findings establish a model to investigate the potential of gradients across a semipermeable boundary for early compartmentalization, accumulation, and chemical reactions at the origins of life.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC10541008",
+  "title": "Alkaline vents recreated in two dimensions to study pH gradients, precipitation morphology, and molecule accumulation.",
+  "year": "2023"
+ },
+ "verdugo": {
+  "abstract": "Much like our own body, our planet is a macroscale dynamic system equipped with a complex set of compartmentalized controls that have made life and evolution possible on earth. Many of these global autoregulatory functions take place in the ocean; paramount among those is its role in global carbon cycling. Understanding the dynamics of organic carbon transport in the ocean remains among the most critical, urgent, and least acknowledged challenges to modern society. Dissolved in seawater is one of the earth's largest reservoirs of reduced organic carbon, reaching ~700 billion tons. It is composed of a polydisperse collection of marine biopolymers (MBP), that remain in reversible assembled↔dissolved equilibrium forming hydrated networks of marine gels (MG). MGs are among the least understood aspects of marine carbon dynamics. Despite the polymer nature of this gigantic pool of material, polymer physics theory has only recently been applied to study MBP dynamics and gel formation in the ocean. There is a great deal of descriptive phenomenology, rich in classifications, and significant correlations. Still missing, however, is the guide of robust physical theory to figure out the fundamental nature of the supramolecular interactions taking place in seawater that turn out to be critical to understanding carbon transport in the ocean.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC8482096",
+  "title": "Marine Biopolymer Dynamics, Gel Formation, and Carbon Cycling in the Ocean.",
+  "year": "2021"
+ },
+ "vesicles": {
+  "abstract": "Many heterotrophic bacteria are known to release extracellular vesicles, facilitating interactions between cells and their environment from a distance. Vesicle production has not been described in photoautotrophs, however, and the prevalence and characteristics of vesicles in natural ecosystems is unknown. Here, we report that cultures of Prochlorococcus, a numerically dominant marine cyanobacterium, continuously release lipid vesicles containing proteins, DNA, and RNA. We also show that vesicles carrying DNA from diverse bacteria are abundant in coastal and open-ocean seawater samples. Prochlorococcus vesicles can support the growth of heterotrophic bacterial cultures, which implicates these structures in marine carbon flux. The ability of vesicles to deliver diverse compounds in discrete packages adds another layer of complexity to the flow of information, energy, and biomolecules in marine microbial communities.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": null,
+  "title": "Bacterial vesicles in marine ecosystems.",
+  "year": "2014"
+ },
+ "vesinherit": {
+  "abstract": "The vesicles of short chain amphiphiles have been demonstrated to grow and divide. Here, we explored whether vesicle populations show evidence of heritability. We prepared 1:1 decanoic acid:decylamine vesicles with or without a detergent and in either water or prebiotic soup, a mixture of compounds that might have been present on early Earth. The mixtures were subjected to transfer with dilution, where, after 24 h of incubation (one generation), we transferred 10% of the mix into a 90% volume of a fresh vesicle-containing solution. This was continued for 30 generations. Samples with a history of transfers were compared to no-transfer controls (NTCs), initiated each generation using the same solutions but without 10% of the prior generation. We compared the vesicle size distribution and chemical composition of the transfer samples and NTCs and compared their fluorescence signals in the presence of Nile Red dye. We observe changes in the vesicle size but did not detect differences in the chemical composition. In the samples with detergent and soup, we observed irregular changes in the Nile Red fluorescence, with a tendency for parent and offspring samples to have correlated values, suggestive of heritability. This last result, combined with evidence of temporal autocorrelation across generations, suggests the possibility that vesicles could respond to selection.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC10971454",
+  "title": "Evidence of Heritability in Prebiotically Realistic Membrane-Bound Systems.",
+  "year": "2024"
+ },
+ "vesselect": {
+  "abstract": "Adaptive evolution has long been hypothesized to be possible in the absence of genetic molecules, but experimental evidence remains lacking. Fatty acid vesicles can spontaneously grow and divide and might therefore be capable of nongenetic inheritance, making them ideal for exploring the emergence of prebiotic evolution. In this study, we tested whether vesicle populations can respond to artificial selection for greater turbidity and, if so, whether that response can be tied to an inheritance-like mechanism. We prepared 192 independent vesicle populations, incubated them for 24 h, and then selected half of the populations to propagate into the next generation. The populations to propagate were picked either randomly, representing drift controls, or were those with the greatest turbidity, representing selection. Population propagation involved resuspension, transfer into fresh buffer, feeding with an amphiphile stock, and then incubating for the next 24 h. In three replicate experiments run for at least 10 generations, we observed consistently greater turbidity in selection compared with drift lineages. This was accompanied by a reduction in the heritability (the regression slope between parent and offspring turbidities) of the selected lineages. We conducted additional experiments to evaluate whether this response to selection is caused by a simple carryover effect or reflects cooperative dynamics where vesicles from a parental population affect newly formed vesicles in the next generation. The response to selection is much lower when the resuspension step was omitted and/or if new amphiphiles were provided as preformed vesicles. Combined with fluorescence analyses of the resuspension and feeding processes, these results suggest that cooperative vesicle dynamics occur in cases where a small number of intact vesicles from a parental generation interact with an excess of incorporated amphiphiles. Overall, this study represents the first experimental finding of a response to artificial selection in prebiotic chemistry.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC13325874",
+  "title": "Prebiotically Plausible Vesicle Populations Can Respond to Selection for Greater Turbidity via Emergent Cooperative Dynamics.",
+  "year": "2026"
+ },
+ "wacey": {
+  "abstract": "The 1.88-Ga Gunflint biota is one of the most famous Precambrian microfossil lagerstätten and provides a key record of the biosphere at a time of changing oceanic redox structure and chemistry. Here, we report on pyritized replicas of the iconic autotrophic Gunflintia-Huroniospora microfossil assemblage from the Schreiber Locality, Canada, that help capture a view through multiple trophic levels in a Paleoproterozoic ecosystem. Nanoscale analysis of pyritic Gunflintia (sheaths) and Huroniospora (cysts) reveals differing relic carbon and nitrogen distributions caused by contrasting spectra of decay and pyritization between taxa, reflecting in part their primary organic compositions. In situ sulfur isotope measurements from individual microfossils (δ(34)S(V-CDT) +6.7‰ to +21.5‰) show that pyritization was mediated by sulfate-reducing microbes within sediment pore waters whose sulfate ion concentrations rapidly became depleted, owing to occlusion of pore space by coeval silicification. Three-dimensional nanotomography reveals additional pyritized biomaterial, including hollow, cellular epibionts and extracellular polymeric substances, showing a preference for attachment to Gunflintia over Huroniospora and interpreted as components of a saprophytic heterotrophic, decomposing community. This work also extends the record of remarkable biological preservation in pyrite back to the Paleoproterozoic and provides criteria to assess the authenticity of even older pyritized microstructures that may represent some of the earliest evidence for life on our planet.",
+  "asked": true,
+  "found": true,
+  "open": "N",
+  "pmcid": "PMC3657779",
+  "title": "Nanoscale analysis of pyritized microfossils reveals differential heterotrophic consumption in the ~1.9-Ga Gunflint chert.",
+  "year": "2013"
+ },
+ "zhu": {
+  "abstract": "The generation of synthetic forms of cellular life requires solutions to the problem of how biological processes such as cyclic growth and division could emerge from purely physical and chemical systems. Small unilamellar fatty acid vesicles grow when fed with fatty acid micelles and can be forced to divide by extrusion, but this artificial division process results in significant loss of protocell contents during each division cycle. Here we describe a simple and efficient pathway for model protocell membrane growth and division. The growth of large multilamellar fatty acid vesicles fed with fatty acid micelles, in a solution where solute permeation across the membranes is slow, results in the transformation of initially spherical vesicles into long thread-like vesicles, a process driven by the transient imbalance between surface area and volume growth. Modest shear forces are then sufficient to cause the thread-like vesicles to divide into multiple daughter vesicles without loss of internal contents. In an environment of gentle shear, protocell growth and division are thus coupled processes. We show that model protocells can proceed through multiple cycles of reproduction. Encapsulated RNA molecules, representing a primitive genome, are distributed to the daughter vesicles. Our observations bring us closer to the laboratory synthesis of a complete protocell consisting of a self-replicating genome and a self-replicating membrane compartment. In addition, the robustness and simplicity of this pathway suggests that similar processes might have occurred under the prebiotic conditions of the early Earth.",
+  "asked": true,
+  "found": true,
+  "open": "Y",
+  "pmcid": "PMC2669828",
+  "title": "Coupled growth and division of model protocell membranes.",
+  "year": "2009"
+ }
+}

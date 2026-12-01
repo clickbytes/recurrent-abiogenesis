@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.82**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.83**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1043,3 +1043,40 @@ The author's second repository, `clickbytes/lifeform-wannabies` (public), holds 
 - **[work] Forty-six numbers of that manuscript are not in the source text that could be read** and remain to be read by hand (`sources/audit/lifeform-wannabies-2026-12-01/`).
 - **[work] Five rows of the table in Q-036 rest on that manuscript's text** and not on a source read here; one figure, the 192 seconds of a filmed division, was looked for in the full text held and not found.
 - **[work] The step no natural candidate has reached is the one Q-032 asks about:** a function kept while the object's own material is replaced. That is where a measurement would move the table.
+
+
+## Said to the author in conversation and written nowhere until now (version 5.83)
+
+On 1 December 2026 the author said: *save all of it*. Three things had been given in conversation and stood in no file. This repository has lost work that way twice.
+
+### When the document is fit to be sent anywhere
+
+Asked by the author, with the worry that too little is analysed and there is too little mathematics. The answer given:
+
+- **It analyses too little.** Almost all of versions 5.33 to 5.82 compared sentences with sources. Of fifteen programs in `analysis/`, one is a measurement on data, and it covers one element in one cohort (Q-001). The mathematics in the paper is one rate formula with a known defect (Section 25.2), the error-load calculation and one exact Poisson bound.
+- **To a specialist, for criticism: now.** The companion document (`build/companion.md`, about 3,700 words) states only what the records support, and `build/BRIEF.md` is generated.
+- **As a preprint: after four things.** The started step of Q-001 finished; the hits of steps 1 and 2 of Section 18.1 reworded; the register read by a second person; and an article of six to eight thousand words, because the main document is about 77,000 words and is an archive, not something a reviewer reads.
+- **To a journal: in addition, one analysis that could have come out against the hypothesis** and covers more than one element.
+
+### Five analyses proposed, none started
+
+| Analysis | What it would tell | Cost |
+| --- | --- | --- |
+| **A simulation of the two pictures**, *beginnings are frequent and get stuck* against *they were few and long ago* | Which measurements can tell the two apart at all, before any data are fetched. Version 5.64 found after the fact that two steps of the programme cannot | Small: computation only |
+| **Appearance and loss with imperfect detection**, for many elements at once | A rate with an interval, with *it appeared* kept apart from *we did not see it* | Large: hundreds of gigabytes, or a sample |
+| **Is likeness inside a group nested or flat** (Q-038) | Nested means descent, flat means convergence; it bears on the hypothesis directly | Medium: public sequences |
+| **How long a structure can arise twice independently** (Q-042) | Whether the length threshold of Sections 15.2, 15.3 and 16.5 follows from a probability | Small: published selections |
+| **What rate the searches so far would have detected** | The largest rate consistent with nobody having seen anything; `analysis/exposure.py` does part | Small |
+
+**The order recommended:** the simulation first, because it is cheap and says which of the others are worth their data; then the started step of Q-001; then the nested-or-flat test. **Not started: the author was asked whether to begin and has not answered.**
+
+### The recommendation on making the hypothesis broader
+
+The three options are in the section of version 5.81 above. The recommendation given to the author was the third: **make the classification of candidates the article**, in the second repository's manuscript, with this compendium as the archive and as the instrument that checks sentences against sources. The reasons given: that manuscript is the size of an article and has its own analyses of data; and the table of Q-036 points at one missing measurement, the following of a single natural gel through the replacement of its own material (Q-032). It is a recommendation and the decision is the author's.
+
+### Where things stand at this version, in one place
+
+- **Counts.** 81 clues: the statement is found for 46, found in part for 32, not compared for 3, and none differs. Nineteen clues rest on a source read in full, 58 on an abstract.
+- **Waiting for the author:** whether the hypothesis is made broader (three options); who reads the register a second time; whether D-0034 stands; a DOI on Zenodo and preregistration of Q-001; which paper `vallejomarin2015` and `barrick2023` mean; whether the simulation is begun; the dead link from the public repository to this private one; and who writes to the second repository.
+- **Started and stopped:** the next step of Q-001. Predicted in version 5.79, nothing counted. To complete: `python analysis/obelisk_fetch_count.py --work WORK SRR5950426 SRR5950375 SRR5950383 SRR5963925 SRR5950464 SRR5950281 SRR5950429 SRR5949267 SRR5950332 SRR5950460 SRR5950270 SRR5949424 SRR5950295 SRR5949484 SRR5949159 SRR5950289`. **The author was offered its resumption and has not answered; it is not to be started unasked,** since it was stopped on the author's word.
+- **Everything else** is in the section of version 5.80, *Where this pass stops*, as amended by versions 5.81 and 5.82.

@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.83
+
+| Change | Cut |
+| --- | --- |
+| **What had been said to the author in conversation and stood in no file is written down,** on the author's instruction to save all of it: when the document is fit to be sent anywhere and why it analyses too little; five analyses proposed and none started, with the order recommended; and the recommendation that the classification of candidates become the article, with this compendium as its archive. `TODO.md` also states in one place what waits for the author and what was started and stopped. The abstracts behind the first pass over the second repository's manuscript are kept, so that its list can be re-derived | neutral |
+
 #### Version 5.82
 
 | Change | Cut |
