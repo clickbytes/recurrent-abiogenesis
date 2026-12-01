@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.85**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.86**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1092,5 +1092,14 @@ The author asked that the table of Q-036 be gone over more than once. First pass
 
 ## The heredity column, computed (version 5.85)
 
-- **[work, predicted and not yet computed] The thirteen other series of the same deposit** (unfed, not resuspended, shorter generations). The prediction is in Q-036 at the end of the section of version 5.85. The program must first be made to read a series whose number of transfers is not ten.
+- **[done in version 5.86: all three parts of the prediction failed; see Q-036] The thirteen other series of the same deposit** (unfed, not resuspended, shorter generations). The prediction is in Q-036 at the end of the section of version 5.85. The program must first be made to read a series whose number of transfers is not ten.
 - **[work] What sisters share that the donor's reading does not capture.** Sisters resemble each other as much as a recipient resembles its donor; carriage of the measured turbidity alone would give about the square. The Nile Red readings of series FR3 and the readings before feeding of FR2 are in the deposit and were not used.
+
+
+## The heredity column, second pass (version 5.86)
+
+- **[decide] The rule proposed for the third column of the table of candidates** (Q-036, end of the section of version 5.86): an object is entered with the fraction of a difference that survives one generation and the number of generations back at which relatives still resemble each other, and passes the step only if resemblance does not fall with depth.
+- **[work] The series run at 30 minutes a transfer without resuspension** is the one place where resemblance did not fall with depth. Five transfers, one series, small correlations. Whether its material was replaced at all is the first thing to settle, from the source's methods.
+- **[work] Five series are read by position** because their sheets have no labels. The deposit says the columns run in order; nothing here checks it.
+- **[work] The ceiling formula over-predicts the unfed and resuspended series.** Either the slope of the drift arm is not the transmission in the selected arm there, or the model is too simple. Exploratory, and not to be quoted as a result.
+- **[work] The third pass intended:** the controls (which non-living thing passes each step alone), and a number for the second step, the time an object keeps a function over the residence time of its material.

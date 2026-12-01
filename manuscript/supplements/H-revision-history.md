@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.86
+
+| Change | Cut |
+| --- | --- |
+| **A claim of version 5.85 is corrected.** It said the resemblance between wells was *explained by material carried through one transfer*. The analysis shows a difference that decays at every transfer; it does not tell carried material from an influence of old vesicles on new, which the source argues for that protocol. Struck in place. What stands: no difference between wells is stable in any series of a day's generation | against |
+| **A prediction for the thirteen other series failed in all three of its parts.** Resemblance does not fall with depth in one series, run at 30 minutes a transfer, where the material may simply not have been replaced; the unfed series do not hold more memory, and *unfed* had been misread, since the source supplies new amphiphile as vesicles made beforehand; and sisters resemble each other only where wells are resuspended, which explains what version 5.85 could not, why sisters resemble each other more than the donor's reading allows | neutral |
+| **A reader that took columns in order gave two series a resemblance near zero** where the label-read report gives 0.37 and 0.36; caught by that comparison, and five series are still read by position and say so | neutral |
+| **A transmission below one puts a ceiling on the response to selection,** *D\* = S b / (1 - b)*, derived after the results were seen and so exploratory. For the three fed and resuspended series it gives 0.045, 0.041 and 0.099 absorbance units against an observed lead of 0.049, 0.031 and 0.070 with no trend; it does less well for the other protocols. A rule for the heredity column of the table of candidates is proposed from it and put to the author | neutral |
+
 #### Version 5.85
 
 | Change | Cut |

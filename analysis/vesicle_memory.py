@@ -34,6 +34,8 @@ of its lines is followed; pairs are not independent, since a well is in 95 of th
 attached to a correlation and the three series are shown side by side instead.
 
     python analysis/vesicle_memory.py DIR                the report, DIR holding the three files
+    python analysis/vesicle_memory.py --all DIR          one line for every series of the deposit
+    python analysis/vesicle_memory.py --plateau DIR      exploratory: the ceiling on the response to selection
     python analysis/vesicle_memory.py --self-test        constructed cases, labelled as such
 """
 import io
@@ -95,11 +97,19 @@ def sheets(path):
     return out
 
 
-def readings(rows, arm):
+def last_transfer(rows, arm):
+    """The highest transfer number that has a column of readings in this data sheet."""
+    header, g = rows[0], 0
+    while any(label is not None and str(label).endswith("G%d%s" % (g + 1, arm)) for label in header):
+        g += 1
+    return g
+
+
+def readings(rows, arm, last=10):
     """{transfer: {well: reading}} from a data sheet: the first 96 rows under the header."""
     header = rows[0]
     out = {}
-    for g in range(11):
+    for g in range(last + 1):
         cols = [i for i, label in enumerate(header) if label is not None and str(label).endswith("G%d%s" % (g, arm))]
         if len(cols) != 1:
             raise SystemExit("data sheet: %d columns for transfer %d of arm %s" % (len(cols), g, arm))
@@ -292,6 +302,163 @@ def report(folder):
     return 0
 
 
+def load_by_position(data_rows, code_rows):
+    """Readings and transfer maps of one arm read by the position of their columns, not by their labels.
+
+    The sixteen files of the deposit do not label alike: some data sheets have no header at all, some labels are
+    in lower case, one has a typing slip, and the unfed series interleave a column of readings of the food
+    vesicles (label ending -F) with each plate. The deposit's README gives the order: one column a transfer,
+    starting from transfer 0. So: a data column is kept unless its label ends in -F, and the kept columns are
+    transfers 0, 1, 2 ... in order; a pair of code columns is one transfer map. A series is read as far as both
+    a complete plate and a valid map exist. Returns (readings, maps, a note on labels that disagree)."""
+    header = data_rows[0]
+    body = [r for r in data_rows[1:] if r and r[0] in WELLS][:96]
+    if len({r[0] for r in body}) != 96:
+        raise SystemExit("data sheet: %d distinct wells in the first block" % len({r[0] for r in body}))
+    width = max(len(r) for r in body)
+    # A label that ends in G<number>D or G<number>S names a plate. Columns with any other ending (readings of the
+    # food vesicles, -F; readings before feeding, PM) are not plates. The first version of this reader took every
+    # column in order and gave series FR2 and FR3 a sister correlation near zero, where the label-read report of
+    # the same files gives 0.37 and 0.36: the extra columns had shifted every plate. Labels are used where they
+    # exist; position only where a sheet has none, or after the last label when the labels agree with position.
+    labelled = {}
+    for i in range(1, min(width, len(header))):
+        if header[i] is not None:
+            m = re.search(r"[gG](\d+)[dDsS]$", str(header[i]).strip())
+            if m:
+                labelled[int(m.group(1))] = i
+    any_label = any(h is not None for h in header[1:])
+    if not any_label:
+        column_of = {g: i for g, i in enumerate(range(1, width))}
+        how = "; read by position, the sheet has no labels"
+    else:
+        column_of = dict(labelled)
+        how = ""
+        if labelled and all(i == g + 1 for g, i in labelled.items()) and max(labelled.values()) < width - 1 and len(header) <= max(labelled.values()) + 1:
+            for i in range(max(labelled.values()) + 1, width):
+                column_of[i - 1] = i
+            how = "; labels end at transfer %d and the rest is read by position" % max(labelled)
+    data = {}
+    for g in sorted(column_of):
+        if g != len(data):
+            break
+        i = column_of[g]
+        plate = {}
+        for r in body:
+            v = r[i] if i < len(r) else None
+            if not isinstance(v, float):
+                plate = None
+                break
+            plate[r[0]] = v
+        if plate is None:
+            break
+        data[g] = plate
+    maps = []
+    for g in range(len(code_rows[0]) // 2):
+        parents, children, ok = {}, set(), True
+        for row in code_rows[1:]:
+            if len(row) <= 2 * g + 1 or not row[2 * g]:
+                continue
+            donor = re.findall(r"[A-H]\d{1,2}", str(row[2 * g]))
+            pair = re.findall(r"[A-H]\d{1,2}", str(row[2 * g + 1]))
+            if len(donor) != 1 or donor[0] in parents or len(pair) != 2 or pair[0] == pair[1] or set(pair) & children:
+                ok = False
+                break
+            parents[donor[0]] = tuple(pair)
+            children.update(pair)
+        if not ok or len(parents) != 48 or children != set(WELLS) or g + 1 not in data:
+            break
+        maps.append(parents)
+    return data, maps, how
+
+
+def summary_all(folder):
+    """One line for the drift arm of every series of the deposit, whatever its number of transfers.
+    The plates used for the pairs are those of the second half of the series."""
+    print("Every series of the deposit, drift arm: resemblance of two wells by transfers back to their common ancestor.")
+    print("Plates of the second half of each series. Dryad doi 10.5061/dryad.fbg79cp99, version 422652.")
+    print()
+    print("  series        transfers  donor-recipient r  sisters   two back  three back  four or more (pairs)  baseline  four or more over sisters")
+    rows_out = []
+    for name in sorted(f for f in os.listdir(folder) if f.endswith("_log.xlsx")):
+        label = name[:-len("_log.xlsx")]
+        try:
+            book = sheets(os.path.join(folder, name))
+            data, maps, note = load_by_position(book["drdata"], book["drcode"])
+            n = len(maps)
+        except (SystemExit, KeyError, ValueError, TypeError) as e:
+            print("  %-12s  NOT READ: %s" % (label, str(e)[:110]))
+            continue
+        if n < 4:
+            print("  %-12s  %d transfers with a complete plate and map: too few to follow a difference two transfers back%s" % (label, n, note))
+            continue
+        r1 = mean([pearson([data[g][d] for d in maps[g]], [mean([data[g + 1][k] for k in kids]) for kids in maps[g].values()])[0] for g in range(n)])
+        acc = {}
+        for g in range((n + 1) // 2, n + 1):
+            by, _ = pair_correlations(data[g], ancestors(maps, g))
+            for c, v in by.items():
+                acc.setdefault(c, []).append(v)
+        get = lambda c: pooled(acc[c])[1] if c in acc else float("nan")
+        far = pooled([v for c in acc if c is not None and c >= 4 for v in acc[c]])
+        ratio = far[1] / get(1) if far[0] and get(1) else float("nan")
+        rows_out.append((label, n, r1, get(1), get(2), get(3), far[1], far[0], get(None), ratio))
+        print("  %-12s  %-9d  %+.3f             %+.3f    %+.3f    %+.3f      %+.3f (%5d)       %+.3f    %+.2f%s"
+              % (label, n, r1, get(1), get(2), get(3), far[1], far[0], get(None), ratio, note))
+    print()
+    print("By kind of series, the mean over its series of the resemblance two transfers back:")
+    kinds = {}
+    for r in rows_out:
+        kinds.setdefault(re.sub(r"\d+$", "", r[0]), []).append(r)
+    for kind, rs in sorted(kinds.items()):
+        print("  %-10s series %d   sisters %+.3f   two back %+.3f   four or more %+.3f"
+              % (kind, len(rs), mean([r[3] for r in rs]), mean([r[4] for r in rs]), mean([r[6] for r in rs if r[7]]) if any(r[7] for r in rs) else float("nan")))
+    return 0
+
+
+def plateau(folder):
+    """EXPLORATORY, added in version 5.86 after the results of versions 5.85 were seen.
+
+    If a recipient keeps a fraction b of its donor's deviation and the rest is new at every transfer, then a line
+    selected by a differential S at every transfer cannot move away from an unselected line without limit. Its
+    lead obeys D(t+1) = b * (D(t) + S), which settles at
+                                D* = S * b / (1 - b).
+    With b = 1 the lead grows by S at every transfer and has no ceiling. So a transmission below one bounds
+    the response to selection, and the bound can be computed from two numbers measured in the drift arm and
+    the selection arm. This prints, for each series whose plates can be read in both arms: the mean slope b of
+    the drift arm, the mean selection differential S, the ceiling D*, the observed lead of the selected line
+    from the third transfer on, and the trend of that lead over the transfers."""
+    print("EXPLORATORY (version 5.86): the ceiling that a transmission below one puts on the response to selection.")
+    print("D* = S x b / (1 - b). Units: absorbance at 400 nm.")
+    print()
+    print("  series     plates  maps   slope b   differential S   ceiling D*   lead, transfers 3 on   trend of the lead per transfer (and its standard error)")
+    for name in sorted(f for f in os.listdir(folder) if f.endswith("_log.xlsx")):
+        label = name[:-len("_log.xlsx")]
+        try:
+            book = sheets(os.path.join(folder, name))
+            dr, drmaps, _ = load_by_position(book["drdata"], book["drcode"])
+            se, semaps, _ = load_by_position(book["seldata"], book["selcode"])
+        except (SystemExit, KeyError, ValueError, TypeError) as e:
+            print("  %-9s  NOT READ: %s" % (label, str(e)[:100]))
+            continue
+        last = min(max(dr), max(se))
+        if len(drmaps) < 4 or len(semaps) < 4 or last < 5:
+            continue
+        b = mean([pearson([dr[g][d] for d in drmaps[g]], [mean([dr[g + 1][k] for k in kids]) for kids in drmaps[g].values()])[1] for g in range(len(drmaps))])
+        s = mean([mean([se[g][d] for d in semaps[g]]) - mean(list(se[g].values())) for g in range(len(semaps))])
+        lead = [mean(list(se[g].values())) - mean(list(dr[g].values())) for g in range(last + 1)]
+        ts = list(range(3, last + 1))
+        ys = [lead[t] for t in ts]
+        mt, my = mean(ts), mean(ys)
+        sxx = sum((t - mt) ** 2 for t in ts)
+        slope = sum((t - mt) * (y - my) for t, y in zip(ts, ys)) / sxx
+        resid = [y - (my + slope * (t - mt)) for t, y in zip(ts, ys)]
+        se_slope = (sum(r * r for r in resid) / (len(ts) - 2) / sxx) ** 0.5 if len(ts) > 2 else float("nan")
+        ceiling = s * b / (1 - b) if b < 1 else float("inf")
+        print("  %-9s  %-6d  %-5d  %+.3f    %+.4f          %+.4f      %+.4f                %+.5f (%.5f)"
+              % (label, last + 1, len(semaps), b, s, ceiling, my, slope, se_slope))
+    return 0
+
+
 def self_test():
     """Constructed plates, not data."""
     import random
@@ -358,6 +525,10 @@ if __name__ == "__main__":
             pass
     if "--self-test" in sys.argv:
         sys.exit(self_test())
+    if len(sys.argv) == 3 and sys.argv[1] == "--all":
+        sys.exit(summary_all(sys.argv[2]))
+    if len(sys.argv) == 3 and sys.argv[1] == "--plateau":
+        sys.exit(plateau(sys.argv[2]))
     if len(sys.argv) != 2:
         raise SystemExit(__doc__)
     sys.exit(report(sys.argv[1]))
