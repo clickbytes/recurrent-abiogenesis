@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.44**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.45**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -10,9 +10,13 @@ Three kinds of item, marked throughout:
 
 ---
 
-## What is open now (version 5.12)
+## What is open now (version 5.45)
 
-The one current list. Everything below it is either the standing work list of earlier versions or, from "Log of passes" on, a dated log in which later sections supersede earlier ones.
+There is no longer one hand-kept list here, and the one that stood in this place was out of date by thirty-two versions. The live state is read from the records: `python life.py work` partitions the questions by what each needs, `python life.py blocked` prints the work order, `python life.py statements` lists what was not found in its source, and `python build.py --check` says what disagrees. The sections of this file from **"Left open by the assessment of seven claims (version 5.23)"** to the end are dated and live. The choices that need the author are put together, with their options and costs, in **"The author's decisions, put together (version 5.45)"**, the last section of this file.
+
+~~## What is open now (version 5.12)~~ **Superseded in version 5.45.** What follows under that heading is kept as it stood, because a wrong or stale statement is struck and dated and never deleted; several of its items are overtaken by the sections below it, which says so where it does.
+
+~~The one current list. Everything below it is either the standing work list of earlier versions or, from "Log of passes" on, a dated log in which later sections supersede earlier ones.~~
 
 **Needs the author.**
 
@@ -661,3 +665,54 @@ What it leaves:
 - **[work] The host half of Q-046 is not run.** The four tobacco assemblies are to be scanned for the 16-nucleotide words of the query; the sizes were not measured and Python does gigabases slowly, but the arithmetic is minutes to an hour. If it is run, Section 23.1 is extended with both halves.
 - **[work] The short similarity of the satellite's ends to the helper's** was predicted to be expected and is not checked: nothing read here says it, and the threshold of 40 would not show it. A source on how satellites of CMV are recognised by the helper's replicase would turn the prediction into a statement.
 - **[blocked] The second instance of step 2, GSE63586,** stays blocked by the depositors' contradiction in the metadata.
+
+
+## The author's decisions, put together (version 5.45)
+
+Twenty-two items marked `[decide]` stood in this file, filed over many versions, and most of them depend on one another; two pairs say the same thing, and one more is added from the figures item and the plan. They are put here once, as choices between options with their costs, in the order in which one settles another. **None is taken here.** Under each, what happens if it is left as it stands, because that is the state the repository is in now and it is not neutral.
+
+### A. What the paper is about
+
+Settle these first; the rest of the section depends on them.
+
+1. **V10 or V12, new units of propagation or abiogenesis in the strong sense** (two items in section 1 of this file, Supplement F.2, D-0021, D-0023, Q-029). The two are separate hypotheses, not two strengths of one. The evidence base sits at the second and third meanings of *new* and no record reaches the fourth, while the title claims the fourth.
+   - *Keep both and say which is which*: the present state; costs a paper whose title claims what its evidence does not reach.
+   - *V12 as the claim*: the title, the abstract and the fourteen lines are reorganised by the step of the axis; costs the title's reach and gains a paper whose every sentence has a measurement near it.
+   - *V10 as the claim, with the evidence base said to sit at levels two and three*: keeps the title; costs a paper that argues for what it has nothing toward.
+   - Left as it stands: every reader has to decide for themselves, and the companion document carries the claim the records support.
+2. **The title.** Section 26.3 records the alternative, *Is life still arising? A hypothesis and its case file*. Follows from 1. Left as it stands: the title asserts recurrence the paper states it has not shown.
+3. **Does Line 11 assert incapacity or removal** (Q-033). Seven clues hang there and none separates the two. If removal dominates, H0b changes, and the ladder with the fifty-estimate error-load compilation explains something that needs no explaining. The first measurement is a loss rate for sediment, for which no figure exists. Left as it stands: the paper's central mechanism rests on a distinction it has not made.
+4. **Do the ladder and H0b stay at all.** Section 16 already allows a reader to reject the ordering, Section 26.3 lists the ladder among the words to drop, and Figure 1 no longer draws it. *Keep*: Section 3 stays as it is; *drop*: Section 3 halves; *keep as one reading among two*: needs 3 decided first.
+5. **Is the Y-Sat line (Section 18.4) in scope**, and **is a field observation** (Q-031) **in scope.** Both are separate projects: the first is specified down to the dataset, the second needs travel, equipment and a season and concerns boundaries and not heredity. Left as it stands: both are carried in the paper as work nobody here will do.
+6. **Should the main text keep its memory of earlier versions.** Struck-through claims in place (Sections 4, 19 and the abstract) against one dated table with a clean text (Section 27's way). The first follows the rule that a wrong claim is never deleted and costs readability; the second keeps the record in one place and costs the rule's visibility. The reading edition already prints the second without touching the first.
+
+### B. How evidence is graded
+
+7. **Whether a mark moves a grade** (D-0032; section "Left open by the marking of version 5.24"). Certainty A means *undisputed in the literature*. Three options: *leave grades to the correction of each clue*, which costs nothing now and is the state; *cap certainty at B for any clue not found*, which is mechanical and regrades many clues on the strength of an abstract alone; or *show the mark beside the grade and add nothing to it*, which is what the tables now do. Left as it stands: the paper reports a grade and a mark that may disagree.
+8. **Whether a figure this paper computed itself should be marked as such in the clue.** The pass counts such figures as missing, which is correct and unhelpful (clue 10.1's thousand rounds of copying, clue 5.6's one droplet). A fifth word for the statement, or a flag, or nothing. Left as it stands: a computed figure and an unsourced one look alike.
+9. **An independent second grading of the register.** Recommended since version 1.7, never done. Needs a second person. Left as it stands: Figure 8 and every count derived from it are self-assessment.
+10. **Whether the findings of `life orphans` are defects** (28 of 81 claims underpin no conjecture, 19 of 28 questions unblock nothing). Left as it stands: they are counted and not acted on.
+
+### C. What the instruments should hold
+
+11. **Should what was never done be a kind of record** (Q-030). Three alternatives with costs are tabulated in the question, which states honestly that the remedy may not be worth its cost. The 81 clues also carry no falsifier and the twelve open threads record nothing about what would end them. Left as it stands: the two losses of work in this project's history were both unrecorded attempts, and nothing prevents a third.
+12. **Whether the decisions become a supplement of their own**, as the questions now are (Supplement L). Ninety-seven headings, 55 KB, of decisions, threads and entities are rendered by nothing. Left as it stands: the decisions are the part of the record that is read least.
+13. **Whether the construct is stated in the paper**, in Section 24.7 beside the two questions that would do most, and whether it has a conjecture of its own. After the first table of Q-039 (no complete row, link 4 empty for every record) it would be stated as *a conjunction of four links documented separately and not together, whose last link no question can yet fill*. Left as it stands: the paper's Sections 13, 15 and 21 argue one link each, and the keystone is in Section 22 only.
+14. **Whether Q-039 stays blocked by six questions.** Four have had a first pass. *Re-block on Q-040 and Q-038 only*, or leave as it stands.
+15. **Whether Q-042's quantity is a length or an abundance.** The abstracts hold two motifs of similar size reached with very different ease. *Keep the length as a ceiling on what is certain*; *replace it by a per-motif abundance*, a new question and a reformulation of a falsifier; or *hold both and say what each is for*. Left as it stands: Sections 15.2, 15.3 and 16.5 depend on a threshold in length that may be the wrong variable.
+16. **Whether the hits of steps 1 and 2 of the programme are the ones the paper wants.** Step 1's, a clade younger than 100,000 years, may be met by a rate alone; step 2's has the power of its threshold. Both are in Section 18.1 and neither has been reread against a number.
+17. **The two inputs Q-022 cannot be designed without**: what counts as one event (a first product capable of a second round, a first lineage persisting a stated time, or growth in the number of competent molecules), and which rate would change a decision of this project; and whether recombination of supplied RNAs is admissible. Without the second a zero bounds nothing anyone cares about.
+18. **Repairing the rate model** (D-0020). Section 25.2's biosphere-assisted rate is a multiple of the biosphere-free one and so forbids S2 wherever S3 fails. The repair is an additive term: a reformulation needing its own decision, a falsifier and a statement of what the new parameter is measured against.
+19. **Figures 2, 4 and 5.** Each lacks an input and not a design: the table of 50 published rates (Figure 2), seven counts of independent origins (Figure 5), and for Figure 4 a choice between supplying the 6 x 8 matrix it implies and dropping the figure. Left as it stands: the paper cites three figures that are placeholders.
+
+### D. Outward-facing
+
+20. **A DOI for the repository and preregistration of the Q-001 analysis.** `CITATION.cff` is in place; a Zenodo deposit makes the work citable and cannot be undone as to what was deposited. Q-001 is specified enough to register before it is run. This puts material in front of others and is the author's alone.
+
+### The order
+
+Items 1 and 2 first; 3 and 4 after them, since 3 decides what 4 may drop; 5 and 6 are independent. B is independent of A except 7, which should follow the first correction of a clue that carries certainty A. C follows A for 13 and 15, and 11 and 12 can be taken at any time. 20 is last.
+
+### What this pass found while collecting them
+
+Items 14, 15 and 16 were added in the stage of measurements, and item 13 was sharpened by the first table of Q-039. Two earlier items are overtaken and are not carried here. The question of which reading of *rung* is meant (Q-034) was answered on 1 December 2026, and the old item on the evidence layer was taken in its smallest form in version 5.24 and is carried as item 7 and the evidence-layer section above.

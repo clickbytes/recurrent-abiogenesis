@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.45
+
+| Change | Cut |
+| --- | --- |
+| **The choices that need the author are put together once, with their options and costs, and the top of `TODO.md` that stood thirty-two versions out of date is superseded.** Twenty-two items marked `[decide]` were spread through the file; the last section now holds them as twenty numbered choices in four groups, with what happens if each is left as it stands and the order in which one settles another. None is taken. The old heading, "What is open now (version 5.12)", is struck and dated, not deleted, and a new one says where the live state is read: `life work`, `life blocked`, `life statements`, `build.py --check` | neutral |
+
 #### Version 5.44
 
 | Change | Cut |
