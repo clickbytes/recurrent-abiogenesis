@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.29
+
+| Change | Cut |
+| --- | --- |
+| **The catalogue of viruses, asked directly, has only ever found that it joined too much at its highest rank.** Q-037, raised by the author on 1 December 2026 and answered from the twelve master species lists of 2015 to 2025, with a prediction written before any list was opened. Above the genus, revisions divide 49 taxa and join 17. At the rank of realm two were divided and none joined: nine species left Varidnaviria for a new realm in the list of 2024, and Monodnaviria was divided four ways in the list of 2025. Three of the four parts of the prediction held; the first failed, by one union | neutral |
+| **Nothing of this reaches the small replicators the paper relies on, and one line in the run cuts against the paper.** The catalogue does not over-join viroids: in the list of 2018b the 32 viroid species and the one *Deltavirus* species were placed in Riboviria, and in the list of 2019 all 33 were taken out of it and given no realm, which they still have not. The divisions at the realm are of DNA viruses, whose separate lineages the standard view already explains by separate recruitments of cellular genes | against |
+| **Clue 4.1 was compared with its source for the first time.** Of its four assertions the list holds two: ten realms, and three made in it by dividing one. It does not hold that no ancestry is established between realms, which is this paper's reading of the framework, nor that the divided realm's kingdoms proved unrelated, which is in a proposal nobody read. The list is entered as read in full; `ictv2026`, which the clue had cited alone, carries no reading level | against |
+| The rate at which placements are reopened, which Q-002 has recorded since version 2.3 as something nobody appears to report: 1.27 percent of virus species a release change placement above the genus, from 0 to 2.53 percent. Q-002's step is answered for viruses and left open for the other codes | neutral |
+| Q-038 raised, and it can fail either way: inside a group joined by a shared form, is the members' likeness nested, as descent leaves it, or flat, as convergence would? Nested likeness would withdraw this paper's own reading of a recurring form as a recurring origin, in clues 12.1, 12.2 and 12.7 | neutral |
+
 #### Version 5.28
 
 | Change | Cut |

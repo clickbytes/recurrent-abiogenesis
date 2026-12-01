@@ -1,0 +1,20 @@
+Extract of ICTV_Master_Species_List_2025_MSL41.v1.xlsx, as received, cells joined by " | ".
+
+Sheet "Version":
+ICTV 2025 Master Species List (MSL41)
+Version: | 1 | Version 1
+Date | 46101 | New MSL including all taxa updates since the 2024 release
+Change: | Original release | EC 57, Birmingham, Alabama, USA, August 2025
+DOI: | 10.5281/zenodo.19154110 | Email ratification February 2026 (MSL #41)
+For more information see: https://ictv.global/
+Version: | 1 | Version 1
+Date | 46309 | Updated the action change on the species Orthoflavivirus mediterranense from split to new.
+Change: | Minor error correction | No change in taxonomy
+DOI: | 10.5281/zenodo.23376199
+
+Sheet "Column Definitions", the rows for Realm and ICTV_ID:
+Realm | A 'Realm' is the highest taxonomic rank into which virus species can be classified.
+ICTV_ID | ICTV unique identifier for the species, across releases. The ICTV_ID for a taxon only changes if the taxon is split or merged. All other changes, including moves, renames and promotions and demotions (see Change Definitions, below), will not alter this identifier. This cell is linked to the taxon details and history page for that species, on the ICTV website.
+
+Sheet "Taxa Renamed or Abolished", rows at the rank of realm:
+ICTV201907161 | realm | Renamed | Monodnaviria | Floreoviria | 2025.002G.Monodnaviria_reorg_4nr.zip

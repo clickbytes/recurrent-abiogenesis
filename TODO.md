@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.28**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.29**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -468,7 +468,7 @@ Every clue now says how its statement stands against what was read of its source
 
 **Not yet compared.**
 
-- **[work] Twelve clues were compared with nothing**: 1.2, 1.4, 2.3, 2.4, 2.6, 4.1, 4.8, 5.1, 5.6, 5.7, 8.1 and 9.2. For ten the source carries no reading level and no identifier to retrieve it by; 5.7 cites two entries read as abstracts of which no text is held; 9.2 cites nothing by its nature. Twenty-three cited entries carry neither a DOI nor a PMID, and finding those is the first step.
+- **[work] Twelve clues were compared with nothing** (eleven from version 5.29, when 4.1 was compared with the virus species list of 2025): 1.2, 1.4, 2.3, 2.4, 2.6, ~~4.1,~~ 4.8, 5.1, 5.6, 5.7, 8.1 and 9.2. For ten the source carries no reading level and no identifier to retrieve it by; 5.7 cites two entries read as abstracts of which no text is held; 9.2 cites nothing by its nature. Twenty-three cited entries carry neither a DOI nor a PMID, and finding those is the first step.
 - **[work] Thirty-five clues are found in part.** Each says under `Against the source` which figure or detail is missing. Most are figures an abstract would not carry and a full text would; the list is the reading list.
 - **[work] Two abstracts are held under a key whose entry has not adopted them**: `legendre2018` (a paper of 2019) and `ratcliff2012` (a paper of 2024). Clues 4.9 and 8.4 are marked in part for that reason.
 

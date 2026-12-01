@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 21 | work can start now |
-| `proposed` | 7 | raised, not yet argued in the manuscript |
+| `open` | 22 | work can start now |
+| `proposed` | 8 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-42 of 149 steps complete across 36 questions.
+47 of 161 steps complete across 38 questions.
 
 ## The dependency graph
 
@@ -50,7 +50,7 @@ Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-014, Q-035, Q-036, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-014, Q-035, Q-036, Q-038, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -413,6 +413,23 @@ Closes when: The author saying which reading is meant. If the first, the answer 
 
 Full entry: [`questions/Q-034.md`](questions/Q-034.md)
 
+### [ ] Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
+
+**open** · threads T-13, T-04
+
+Closes when: For every pair of consecutive master species lists of the International Committee on Taxonomy of Viruses from 2015 to 2025, the species present in both whose placement at each rank above the genus changed, and for each change whether it was a division, a union, a first assignment to a rank that…
+
+- [x] The master species lists of 2015 to 2025 obtained, with their checksums, and the change in placement of every species present in two consecutive lists counted by rank and by kind (version 5.29; the section of that version below)
+- [x] The realm counted apart: every taxon that entered, left or divided a realm (version 5.29)
+- [ ] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read
+- [x] The groups this paper relies on reported on their own: viroids, deltaviruses, ambiviruses, narnaviruses and mitoviruses (version 5.29)
+- [x] The prediction scored, each part as held or failed (version 5.29: one failed, three held)
+- [ ] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted
+
+> ⚠ A revision of a catalogue measures the catalogue. A division may reflect a change of method or of committee as much as a change of knowledge, and the introduction of four new ranks in 2018 and 2019 will dominate any count that does not keep first assignments apart. And none of this reaches cells: the classification of prokaryotes is governed elsewhere, and the common descent of cells is not in question (Section…
+
+Full entry: [`questions/Q-037.md`](questions/Q-037.md)
+
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
 **proposed** · threads T-13 · unblocks Q-001
@@ -525,6 +542,22 @@ Closes when: - The table above completed from the records, each cell citing the 
 
 Full entry: [`questions/Q-036.md`](questions/Q-036.md)
 
+### [ ] Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
+
+**proposed** · threads T-12, T-13
+
+Closes when: For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that…
+
+- [ ] One group chosen and the comparison set specified, before any computation
+- [ ] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking
+- [ ] The test run on the chosen group, and the result recorded whichever way it comes out
+- [ ] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
+- [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
+
+> ⚠ Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a…
+
+Full entry: [`questions/Q-038.md`](questions/Q-038.md)
+
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 
 **answered** · threads T-02, T-11 · unblocks Q-022, Q-023 · blocked by Q-021
@@ -552,7 +585,8 @@ Closes when: A count by kingdom and year of description, which the dark-taxa lit
 
 - [x] Literature located (v2.3)
 - [x] Novelty claim withdrawn (v2.3)
-- [ ] Reopening rate of placements per year, which nobody appears to report
+- [x] Reopening rate of placements per year, which nobody appears to report: **for viruses, 1.27 percent of species a release** changed placement above the genus between 2015 and 2025, from 0 to 2.53 percent a release (version 5.29, Q-037, `analysis/ictv-revisions/results.txt`)
+- [ ] The same for prokaryotes and for eukaryotes, under their own codes
 
 > ⚠ The most quoted global figure, about 15 percent, traces to one marker at one historical database state and must not be extended to all data types or to the present.
 

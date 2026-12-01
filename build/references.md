@@ -2,11 +2,11 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 191 of the 240 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 192 of the 241 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 24 |
+| `full text` | 25 |
 | `abstract` | 123 |
 | `search extract` | 18 |
 | `secondary` | 26 |
@@ -122,6 +122,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`hou2024`** — Hou, X. et al. (2024). Using artificial intelligence to document the hidden RNA virosphere. Cell 187, 6929-6942. `[abstract]`
 - **`hume2019`** — Hume, J. P. and Martill, D. (2019). Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll. Zool. J. Linn. Soc. 186, 666-672.
 - **`ictv2026`** — ICTV (2026). Master Species List and ratified taxonomy proposals. International Committee on Taxonomy of Viruses.
+- **`ictvmsl2025`** — ICTV (2026). ICTV 2025 Master Species List (MSL41), version 1. International Committee on Taxonomy of Viruses, ratified by email in February 2026. DOI 10.5281/zenodo.19154110. `[full text]`
 - **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`
 - **`ivan2026`** —  `[secondary]`
 - **`izban1998`** — Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016. `[abstract]`
