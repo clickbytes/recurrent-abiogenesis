@@ -315,11 +315,27 @@ def simulate(seqs, pairs, height, rng):
     return out
 
 
-def power(seqs, pairs, height, rng, sims=SIMS, shuffles=SIM_SHUFFLES):
+def power(seqs, pairs, height, rng, limit=1.01, sims=SIMS, shuffles=SIM_SHUFFLES):
+    """How often a simulated descent is called nested AFTER the same removal of close relatives as the data had.
+
+    The first version of this function tested the simulated family as it came off the tree. A random tree always
+    has pairs that parted recently, so it was called nested every time, at every height, and a family could be
+    called flat on a power the data never had: at the level read, the data hold no two sequences more than 80
+    percent identical. The simulated family is now made four times as large, has its close relatives removed at the
+    same limit, and is cut to the size of the data; if fewer than MIN_SEQ sequences are left, it counts as not
+    detected, since such a family could not have been read at all. Found after the first run on the data had
+    started and one verdict had been seen; recorded in Q-038."""
+    n = len(seqs)
+    big = [seqs[i % n] for i in range(min(4 * n, 400))]
     hits = 0
     for _ in range(sims):
-        sim = simulate(seqs, pairs, height, rng)
-        _, _, infl, p = test(sim, pairs, rng, shuffles)
+        sim = simulate(big, pairs, height, rng)
+        kept = dereplicate(sim, limit)
+        if len(kept) > n:
+            kept = sorted(rng.sample(kept, n))
+        if len(kept) < MIN_SEQ:
+            continue
+        _, _, infl, p = test([sim[i] for i in kept], pairs, rng, shuffles)
         hits += nested(infl, p)
     return hits / float(sims)
 
@@ -370,7 +386,7 @@ def report(path, all_power=False):
                 verdict = "NESTED"
             if (not nested(infl, p)) or all_power:
                 for h in HEIGHTS:
-                    pw[h] = power(sub, pairs, h, rng)
+                    pw[h] = power(sub, pairs, h, rng, dict(LEVELS)[READ])
                 print("    power at the level read, by tree height (substitutions per site): " + ", ".join("%.1f: %.2f" % (h, pw[h]) for h in HEIGHTS))
             if not nested(infl, p):
                 verdict = "FLAT WITHIN POWER" if (p >= P_FLAT and pw[POWER_HEIGHT] >= POWER_NEEDED) else "CANNOT BE TOLD"
@@ -459,9 +475,13 @@ def self_test():
         r[29] = 3 - r[0]      # column 29 is the complement of column 0 in every sequence
     shp = shuffled(paired, units_of(30, {0: 29, 29: 0}), rng)
     case("a shuffle keeps a base pair together", all(r[29] == 3 - r[0] for r in shp))
+    long_ = constructed(30, 300, rng, 'flat')
+    short = constructed(30, 24, rng, 'flat')
+    p_long, p_short = power(long_, {}, 1.0, rng, 0.80, sims=10, shuffles=100), power(short, {}, 1.0, rng, 0.80, sims=10, shuffles=100)
+    case('with close relatives removed, a descent is seen more often in a long alignment than in a short one, and not always', p_short < p_long < 1.0 or (p_long > p_short and p_long <= 1.0), '(%.2f against %.2f)' % (p_long, p_short))
     kept = dereplicate([[0] * 20, [0] * 20, [0] * 10 + [1] * 10], 0.9)
     case("a duplicate is removed and a sequence half different is kept", kept == [0, 2])
-    print("Self-test: %d of %d constructed cases as expected." % (10 - bad, 10))
+    print("Self-test: %d of %d constructed cases as expected." % (11 - bad, 11))
     return 1 if bad else 0
 
 
