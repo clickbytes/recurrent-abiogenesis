@@ -158,6 +158,36 @@ def statement_tally(kind="clue"):
     return every, part
 
 
+# The numbers this paper states in its own sentences (D-0032 point 6, the third place). A sentence in a
+# section is no record, so no field reached them; manuscript/NUMBERS.json lists them for the sections it names.
+NUMBERS_PATH = os.path.join(ROOT, "manuscript", "NUMBERS.json")
+NUMBER_FIELDS = ("id", "file", "section", "text", "origin", "source", "read_by", "level", "state",
+                 "compared_with", "note")
+NUMBER_ORIGIN = ("source", "audit", "audit-derived")
+NUMBER_READ_BY = ("here", "audit")
+NUMBER_LEVEL = ("full text", "abstract", "search extract", "secondary", "not read")
+
+
+def load_numbers():
+    import json
+    with io.open(NUMBERS_PATH, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def squash_md(text):
+    """White space made single and bold markers taken out, so that a phrase can be found in prose."""
+    return " ".join(text.replace("**", "").split())
+
+
+def section_slice(body, number):
+    """The text of `### N.M ...` up to the next heading of any level, or None if there is no such heading."""
+    m = re.search(r"^### %s .*$" % re.escape(number), body, re.M)
+    if not m:
+        return None
+    nxt = re.search(r"^#{1,6} ", body[m.end():], re.M)
+    return body[m.start(): m.end() + (nxt.start() if nxt else len(body))]
+
+
 # Where each `## ` section of a record comes out, and nothing else does. One table, because
 # the renderers and the validator ask the same question of it, and two parsers of one fact is
 # the defect. A heading this table does not name reaches no reader at all: it stays in the

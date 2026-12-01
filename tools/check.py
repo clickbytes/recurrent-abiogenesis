@@ -11,6 +11,10 @@ Checks:
 
   frontmatter  every atom has the fields its kind requires
   sections     every `## ` heading of every record is read by a named renderer
+  statement    every clue, register record and index entry says whether its statement
+               was found in what was read (D-0032), and EXPECT.json counts them
+  numbers      every number listed in manuscript/NUMBERS.json stands in the section it
+               names, with where it comes from and whether it was found there
   grades       the claim distribution matches EXPECT.json
   counts       conjecture and register counts match EXPECT.json
   prose        every phrase EXPECT.json lists occurs in the manuscript
@@ -225,6 +229,70 @@ def main():
             "%d %s: %s" % (sum(c.values()), plural[kind], ", ".join(
                 "%d %s" % (c[s], s) for s in atoms.STATEMENT))
             for kind, c in by_kind.items()))
+
+    # The numbers in the paper's own sentences (D-0032 point 6, the third place). One direction only:
+    # every listed number stands in the section it names. A number added to the prose and left out of the
+    # file is not caught, and Section 19.2c says so.
+    if not os.path.exists(atoms.NUMBERS_PATH):
+        fail("numbers", "manuscript/NUMBERS.json is missing")
+        nums = []
+    else:
+        nums = atoms.load_numbers()
+    n_state, n_ids, n_files = Counter(), set(), {}
+    for n in nums:
+        nid = n.get("id", "(no id)")
+        absent = [f for f in atoms.NUMBER_FIELDS if f not in n]
+        if absent:
+            fail("numbers", "%s lacks %s" % (nid, ", ".join(absent)))
+            continue
+        if nid in n_ids:
+            fail("numbers", "%s is used twice" % nid)
+        n_ids.add(nid)
+        for field, vocab in (("origin", atoms.NUMBER_ORIGIN), ("read_by", atoms.NUMBER_READ_BY),
+                             ("level", atoms.NUMBER_LEVEL), ("state", atoms.STATEMENT)):
+            if n[field] not in vocab:
+                fail("numbers", "%s has %s %r; the values are %s" % (nid, field, n[field], ", ".join(vocab)))
+        if n["state"] in atoms.STATEMENT:
+            n_state[n["state"]] += 1
+        if not n["note"].strip():
+            fail("numbers", "%s says nothing of what it was compared with and what was not found" % nid)
+        if n["file"] not in n_files:
+            p = os.path.join(ROOT, n["file"])
+            n_files[n["file"]] = open(p, encoding="utf-8").read() if os.path.exists(p) else None
+        body = n_files[n["file"]]
+        if body is None:
+            fail("numbers", "%s names %s, which does not exist" % (nid, n["file"]))
+        else:
+            part = atoms.section_slice(body, n["section"])
+            if part is None:
+                fail("numbers", "%s names section %s of %s, which has no such heading"
+                     % (nid, n["section"], n["file"]))
+            elif atoms.squash_md(n["text"]) not in atoms.squash_md(part):
+                fail("numbers", "%s gives text that is not in section %s of %s: %r"
+                     % (nid, n["section"], n["file"], n["text"]))
+        if n["state"] != "not compared":
+            if not n["compared_with"]:
+                fail("numbers", "%s gives its state as %r and names nothing it was compared with"
+                     % (nid, n["state"]))
+            for c in n["compared_with"]:
+                if not os.path.exists(os.path.join(ROOT, c)):
+                    fail("numbers", "%s compares with %s, which does not exist" % (nid, c))
+            if n["read_by"] == "audit" and not any(c.startswith("sources/audit/") for c in n["compared_with"]):
+                fail("numbers", "%s was read by the audit and is not compared with the audit" % nid)
+    en = expect.get("numbers", {})
+    if not en:
+        fail("numbers", "manuscript/EXPECT.json has no numbers block")
+    else:
+        got_n = {s: n_state[s] for s in atoms.STATEMENT}
+        if got_n != en.get("by_state"):
+            fail("numbers", "by state the numbers give %s, EXPECT.json says %s" % (got_n, en.get("by_state")))
+        if sorted({n.get("section") for n in nums}) != sorted(en.get("sections", [])):
+            fail("numbers", "the numbers cover sections %s, EXPECT.json says the sections covered are %s"
+                 % (sorted({n.get("section") for n in nums}), en.get("sections")))
+    if not failed("numbers"):
+        ok("numbers", "%d numbers in sections %s: %s" % (
+            len(nums), ", ".join(sorted({n["section"] for n in nums})),
+            ", ".join("%d %s" % (n_state[s], s) for s in atoms.STATEMENT)))
 
     # counts for conjectures and the register
     if conjectures or records:

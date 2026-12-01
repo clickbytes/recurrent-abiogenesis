@@ -73,5 +73,18 @@
       "the statement is found for 5, found in part for 11, differs for 1, not found for 1 and not compared for 3",
       "the statement is found for 26, found in part for 8 and not compared for 18"
     ]
+  },
+  "numbers": {
+    "by_state": {
+      "found": 11,
+      "found in part": 5,
+      "differs": 1,
+      "not found": 1,
+      "not compared": 0
+    },
+    "sections": ["25.2", "3.5", "9.1"],
+    "phrases": [
+      "Of the 18 numbers, the statement is found for 11, found in part for 5, differs for 1 and not found for 1"
+    ]
   }
 }

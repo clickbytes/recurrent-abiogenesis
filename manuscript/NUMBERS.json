@@ -1,0 +1,277 @@
+[
+ {
+  "id": "N-01",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "138 pM in summer and 57 pM in winter",
+  "origin": "audit-derived",
+  "source": "dissolved ATP at the ALOHA station, doi 10.3354/ame039193",
+  "read_by": "audit",
+  "level": "full text",
+  "state": "found in part",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit of version 2.6. The audit reports the pools of dissolved ATP in the upper 100 m as 13.8 ± 1.1 and 5.7 ± 1.1 µmol per square metre and says that it divided them by the thickness of the layer: \"Dzieląc przez grubość warstwy, otrzymuję średnio\". **The concentrations of 138 and 57 pM are the audit's arithmetic and not a figure of the source,** which this section gives as a measurement. The source was read by the audit as a full text and is not held here."
+ },
+ {
+  "id": "N-02",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "pool turnover of one to two days",
+  "origin": "audit",
+  "source": "dissolved ATP at the ALOHA station, doi 10.3354/ame039193",
+  "read_by": "audit",
+  "level": "full text",
+  "state": "found",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: the turnover time of the pool at the station as about one to two days, from the full text of the source as the audit read it. The source is not held here."
+ },
+ {
+  "id": "N-03",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "free nucleosides in reef waters in the tens of picomolar",
+  "origin": "audit",
+  "source": "supplement S2 of the reef-water study, doi 10.3389/fmars.2020.582161.s001",
+  "read_by": "audit",
+  "level": "full text",
+  "state": "found in part",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit. Found for adenosine: 23.9 to 58.4 pM at the surface and 28.6 to 70.3 pM at reef depth. **Not for the others:** inosine at reef depth is 3.44 to 13.0 pM, thymidine 0 to 16.7 pM, xanthosine 0 to 6.33 pM and guanosine 0 to 39.0 pM, and the audit says a zero in a table that includes non-detections is not proof of chemical absence. The tens of picomolar hold for one nucleoside."
+ },
+ {
+  "id": "N-04",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "extracellular ATP in a granular biofilm at 0.48 µM, three orders of magnitude above seawater",
+  "origin": "audit",
+  "source": "granular biofilm in a phosphorus-removal reactor, doi 10.1002/hlca.70103",
+  "read_by": "audit",
+  "level": "full text",
+  "state": "found in part",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: extracellular ATP of 0.48 ± 0.06 µM. **The setting is not what the section says:** the audit gives it as a reactor for biological removal of phosphorus, with sludge inoculated with microbes, and says that it does \"Nie ustalają wartości dla naturalnego biofilmu morskiego.\" The section does not say it is a reactor. `Three orders of magnitude above seawater` is the section's own comparison with N-01, which is the audit's derived figure: 0.48 µM is about 3,500 times 138 pM."
+ },
+ {
+  "id": "N-05",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "dissolved RNA at 51 µg per litre in a bay and 54 to 193 µg per litre in the porewater of its sediment",
+  "origin": "audit",
+  "source": "Kahana Bay, doi 10.4319/lo.1989.34.3.0543",
+  "read_by": "audit",
+  "level": "search extract",
+  "state": "found",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit. All of it is there: 51.1 µg of RNA per litre in the water of Kahana Bay and 54.4 to 192.8 µg per litre in the porewater of the upper 15 cm of its sediment. The audit read it as a search extract of the authors' primary table, not as the paper."
+ },
+ {
+  "id": "N-06",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "cell-free ribosomal RNA at about 2 x 10^5 copies per millilitre in the euphotic zone",
+  "origin": "source",
+  "source": "Endo et al. 2025, doi 10.1111/1462-2920.70164",
+  "read_by": "here",
+  "level": "full text",
+  "state": "found",
+  "compared_with": [
+   "sources/audit/results_1.md",
+   "sources/abstracts/numbers-2026-12-01.json"
+  ],
+  "note": "Compared in version 5.35 with the audit and with the full text of `endo2025`, which is open and was retrieved for this pass. Found in both: \"Cell-free rRNA showed higher values in the euphotic layers\", at (2.20 ± 2.18) × 10^5 copies per ml. The standard deviation is as large as the mean, and the marker is 18S, which the section calls ribosomal RNA."
+ },
+ {
+  "id": "N-07",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "membrane vesicles at about 6 x 10^9 per litre in coastal water",
+  "origin": "audit",
+  "source": "Vineyard Sound, Biller et al. 2014, doi 10.1126/science.1243457",
+  "read_by": "audit",
+  "level": "full text",
+  "state": "found",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: about 6 × 10^9 per litre in surface coastal water of Vineyard Sound. The audit says the per-litre figure is its own conversion, \"Przeliczenie własne z liczby na ml\", from a count per millilitre, and that the authors treat their environmental counts as lower estimates."
+ },
+ {
+  "id": "N-08",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "extracellular DNA turning over in 29 to 93 days in sediment and under half a day in the water above it",
+  "origin": "audit",
+  "source": "three Adriatic sediments and their water, doi 10.1128/AEM.70.7.4384-4386.2004",
+  "read_by": "audit",
+  "level": "full text",
+  "state": "found",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: turnover of the pool in sediment of 93, 45 and 29 days, and 0.41 day in the water beside the first site. The audit says what these are: \"Nie jest to zmierzony czas połowicznego zaniku konkretnej cząsteczki.\" The section says turning over, which is what was computed from the pool and the rate of hydrolysis."
+ },
+ {
+  "id": "N-09",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "environmental DNA with a signal half-life near 26 hours",
+  "origin": "audit",
+  "source": "Collins et al., doi 10.1038/s42003-018-0192-6",
+  "read_by": "audit",
+  "level": "full text",
+  "state": "found",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: an overall signal half-life of 26.2 h for natural samples, in experiments with two animals. The audit adds that it is the decay of detectable eDNA in the conditions studied and that \"environmental\" includes DNA bound to particles."
+ },
+ {
+  "id": "N-10",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "added double-stranded RNA in soil with a half-life of 15 to 28 hours by chemical and biological readout alike",
+  "origin": "audit",
+  "source": "DvSnf7 dsRNA in three soils, doi 10.1371/journal.pone.0093155",
+  "read_by": "audit",
+  "level": "full text",
+  "state": "found in part",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: for added DvSnf7 dsRNA the molecular readout gave DT50 of 19, 28 and 15 h in soils of Illinois, Missouri and North Dakota, which is 15 to 28 h; the parallel biological readout gave 18, 29 and 14 h, which is 14 to 29. `Alike` is loose by an hour at each end. The audit adds that the function measured in that work was not the capacity to replicate."
+ },
+ {
+  "id": "N-11",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "5.72, 18.71 and 30.70 hours",
+  "origin": "source",
+  "source": "Endo et al. 2025, doi 10.1111/1462-2920.70164",
+  "read_by": "here",
+  "level": "full text",
+  "state": "found",
+  "compared_with": [
+   "sources/abstracts/numbers-2026-12-01.json",
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with Table 1 of the full text of `endo2025`, retrieved for this pass. All three are there, as half-lives of 5.72, 18.71 and 30.70 h for 50% natural seawater, 1% natural seawater and artificial seawater in the 22 °C incubation in the light. The same table gives 8.66, 47.46 and 62.07 h for the 10 °C incubation in the dark, which the section does not use."
+ },
+ {
+  "id": "N-12",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "followed in natural water, in a tenth of that water and in artificial water",
+  "origin": "source",
+  "source": "Endo et al. 2025, doi 10.1111/1462-2920.70164",
+  "read_by": "here",
+  "level": "full text",
+  "state": "differs",
+  "compared_with": [
+   "sources/abstracts/numbers-2026-12-01.json",
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with the full text of `endo2025`. **The treatments were not natural water and a tenth of it.** The seawater was \"subsequently diluted with artificial seawater\" \"to concentrations of 50% and 1%\", so the first value is for half-strength natural water and the second for one hundredth of it, not a tenth. And what was followed was not a native free marker: \"The purified ribosomes from E. coli strain B\" were added to every bottle, and the bottles were \"incubated for 24 h\". The audit gives the 50% and the 1%, and the section does not."
+ },
+ {
+  "id": "N-13",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "persisting at least ten days in it",
+  "origin": "audit",
+  "source": "RNA after lysis in whole water, filtrate and ultrapure water, doi 10.1038/s41396-022-01327-3",
+  "read_by": "audit",
+  "level": "full text",
+  "state": "found",
+  "compared_with": [
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: \"W warunkach badania sygnał utrzymywał się co najmniej 10 dni.\" The audit adds that this is a direct comparison for the persistence of that material, and not a measurement of the loss of a replicator before propagation."
+ },
+ {
+  "id": "N-14",
+  "file": "manuscript/25-a-model-of-the-rate.md",
+  "section": "25.2",
+  "text": "3.65 x 10^2 cells per millilitre",
+  "origin": "source",
+  "source": "Endo et al. 2025, doi 10.1111/1462-2920.70164",
+  "read_by": "here",
+  "level": "full text",
+  "state": "found",
+  "compared_with": [
+   "sources/abstracts/numbers-2026-12-01.json",
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with Table 1 of the full text of `endo2025`. Found: heterotrophic bacterial abundance of (3.65 ± 4.17) × 10^2 cells per ml in the artificial seawater. The standard deviation is larger than the mean, so the section's `some 3.65 x 10^2` is a mean whose spread does not exclude zero cells."
+ },
+ {
+  "id": "N-15",
+  "file": "manuscript/09-line-6-we-would-not-see-it.md",
+  "section": "9.1",
+  "text": "5.72 hours in natural water, 18.71 diluted and 30.70 artificial",
+  "origin": "source",
+  "source": "Endo et al. 2025, doi 10.1111/1462-2920.70164",
+  "read_by": "here",
+  "level": "full text",
+  "state": "found in part",
+  "compared_with": [
+   "sources/abstracts/numbers-2026-12-01.json",
+   "sources/audit/results_1.md"
+  ],
+  "note": "Compared in version 5.35 with Table 1 and the methods of `endo2025`. The three half-lives are there, and they are for 50% natural seawater, 1% natural seawater and artificial seawater, as N-12 says. **Two things the section does not say.** What decayed was spiked-in material, \"half-life ( T 1/2 , hour) of spike-in rRNA for each treatment\", which was purified E. coli ribosomes. And each half-life was derived from a ratio of concentrations after one day, d1/d0 of 0.055, 0.412 and 0.590 in bottles \"incubated for 24 h\", so the seven-day column of the table that follows extrapolates a single exponential to seven times the time that was measured, and the shortfall of about 4 × 10^9 that the section draws from it rests on that extrapolation."
+ },
+ {
+  "id": "N-16",
+  "file": "manuscript/03-the-privilege-of-evolution.md",
+  "section": "3.5",
+  "text": "generation times of tens to hundreds of years",
+  "origin": "source",
+  "source": "Starnawski et al. 2017",
+  "read_by": "here",
+  "level": "abstract",
+  "state": "not found",
+  "compared_with": [
+   "sources/abstracts/europepmc-2026-12-01.json"
+  ],
+  "note": "Compared in version 5.35 with the abstract of `starnawski2017`. Not found: no generation time, and no interval between divisions. The abstract says that the communities have \"growth rates that are orders of magnitude slower than laboratory-grown cultures\". The section already says this in the note it carries since version 5.23, and clue 11.6 is marked for it; the sentence above the note still states the interval."
+ },
+ {
+  "id": "N-17",
+  "file": "manuscript/03-the-privilege-of-evolution.md",
+  "section": "3.5",
+  "text": "more than 5,000 years",
+  "origin": "source",
+  "source": "Starnawski et al. 2017",
+  "read_by": "here",
+  "level": "abstract",
+  "state": "found",
+  "compared_with": [
+   "sources/abstracts/europepmc-2026-12-01.json"
+  ],
+  "note": "Compared in version 5.35 with the abstract of `starnawski2017`. Found: sediment of \">5,000-y-old\" and \"Nucleotide sequence diversity was uniformly low and did not change with age and depth of the sediment.\" The section says that diversification is minimal, which is a reading of low and unchanged."
+ },
+ {
+  "id": "N-18",
+  "file": "manuscript/03-the-privilege-of-evolution.md",
+  "section": "3.5",
+  "text": "microbial biomass turnover times of hundreds to thousands of years",
+  "origin": "source",
+  "source": "Lomstein et al. 2012",
+  "read_by": "here",
+  "level": "abstract",
+  "state": "found",
+  "compared_with": [
+   "sources/abstracts/assessment-2026-12-01.json"
+  ],
+  "note": "Compared in version 5.35 with the abstract of `lomstein2012`. All of it is there, in the same words: \"microbial biomass turnover times of hundreds to thousands of years\"."
+ }
+]

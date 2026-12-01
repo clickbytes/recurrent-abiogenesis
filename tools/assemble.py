@@ -13,6 +13,8 @@ does not need them. Sections are read in the order given by
                                    reaches, from the novelty field
     <!-- physical -->              the questions needing a laboratory, a season
                                    or access, from the needs field
+    <!-- numbers -->               the numbers in the paper's own sentences listed in
+                                   manuscript/NUMBERS.json, and whether each is in its source
     <!-- statements: kind=K -->    how the statement of each clue, record or entry stands
                                    against what was read of its sources (K is clue,
                                    record or entity), from the statement field
@@ -140,6 +142,35 @@ def render_statements(kind="clue"):
     for fm, body in rows:
         out.append("| %s %s | %s | %s |" % (kind, fm["id"], fm.get("statement", ""),
                                             atoms.section(body, atoms.STATEMENT_SECTION)))
+    return "\n".join(out)
+
+
+def render_numbers():
+    """The numbers in this paper's own sentences, and whether each is in its source (D-0032).
+
+    A sentence in a section is no record, so no field reached the figures it states. Two tables:
+    the tally, and every listed number with where it comes from, how far it was read and by whom,
+    and what it was compared with. Covers the sections of manuscript/NUMBERS.json and says so.
+    """
+    nums = atoms.load_numbers()
+    label = {"found": "found in what was read of its source",
+             "found in part": "found in part",
+             "differs": "different from what the source says",
+             "not found": "not found in what was read",
+             "not compared": "not compared with any text"}
+    secs = sorted({n["section"] for n in nums}, key=natural)
+    out = ["| Of %d numbers in sections %s, the statement is | Count |" % (len(nums), ", ".join(secs)),
+           "| --- | --- |"]
+    for state in atoms.STATEMENT:
+        out.append("| %s | %d |" % (label[state], sum(1 for n in nums if n["state"] == state)))
+    origin = {"source": "the cited source", "audit": "the audit of version 2.6",
+              "audit-derived": "derived by the audit"}
+    out += ["", "| Number | As the paper says it | Where it comes from, and how it was read | Statement "
+            "| What it was compared with, and what was not found |", "| --- | --- | --- | --- | --- |"]
+    for n in sorted(nums, key=lambda n: natural(n["id"])):
+        out.append("| %s (%s) | %s | %s: %s; %s, read %s | %s | %s |" % (
+            n["id"], n["section"], n["text"], origin[n["origin"]], n["source"], n["level"],
+            "here" if n["read_by"] == "here" else "by the audit", n["state"], n["note"]))
     return "\n".join(out)
 
 
@@ -442,7 +473,7 @@ def assemble(folder):
     parts, bare_parts, counts = [], [], {
         "claims": 0, "questions": 0, "questions_full": 0, "conjectures": 0,
         "register": 0, "novelty": 0, "physical": 0,
-        "entities": 0, "provenance": 0, "statements": 0}
+        "entities": 0, "provenance": 0, "statements": 0, "numbers": 0}
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
@@ -469,7 +500,8 @@ def assemble(folder):
                               ("novelty", "novelty", render_novelty),
                               ("physical", "physical", render_physical),
                               ("entities", "entities", render_entities),
-                              ("provenance", "provenance", render_provenance)):
+                              ("provenance", "provenance", render_provenance),
+                              ("numbers", "numbers", render_numbers)):
             pattern = marker_re(name)
             hits = len(pattern.findall(text))
             if hits:

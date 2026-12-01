@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.34**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.35**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -476,7 +476,7 @@ Every clue now says how its statement stands against what was read of its source
 
 - ~~**[work] Register records.** Twenty-one records, each with signatures and a level stated from sources; three name no source. No field says whether a record's own sentences were found in what was read.~~ **Done in version 5.33**: see the section at the end of this file.
 - ~~**[work] The index of objects.** A placement on the axis rests on *a statement of its source written in the entry*; whether that statement is the source's or the entry's is not marked.~~ **Done in version 5.34**: see the section at the end of this file.
-- **[work] Figures in the manuscript's own sentences.** Section 25.2 quotes supply and loss values taken from the audit of version 2.6; Section 9.1 builds a ceiling on three half-lives that Q-033 records as *held from an audit*; Section 3.5 and clue 11.6 were the case that started this. A sentence in a section is no record, so no field reaches it. The honest first step is a list, by section, of every figure with its source and the level it was read at.
+- ~~**[work] Figures in the manuscript's own sentences.** Section 25.2 quotes supply and loss values taken from the audit of version 2.6; Section 9.1 builds a ceiling on three half-lives that Q-033 records as *held from an audit*; Section 3.5 and clue 11.6 were the case that started this.~~ **Done for those three sections in version 5.35**: see the section at the end of this file.
 - **[work] Conjectures and questions** quote figures too, and Q-032 already says of two of its own that they are at second hand.
 
 **About the marking itself.**
@@ -559,3 +559,17 @@ Every one of the 52 entries says whether the statement written in it is in the s
 - **[work] Four entries give the atlas's downgrade criterion as its verdict** (ENT-025, ENT-027, ENT-028, ENT-029). A downgrade criterion is a condition, *if this holds, retire the case*, and the entry states it as a finding. The words are the atlas's and the entries are marked by whether they are; the difference between a condition and a finding is not a mark.
 - **[work] The track is partly in Polish.** The entries that name the track (ENT-041 to ENT-052) were compared with the English version of its candidate register, and ENT-046 also with the Polish original. The English version links the Polish file as its original, so the two are not independent.
 - **[work] Stage 3c, the figures in the paper's own sentences,** stands: a parsable file, a marker `<!-- figures -->`, a check that each number's text occurs in the section it names.
+
+
+## Stage three, part three, of the plan of version 5.31: the numbers in the paper's own sentences (version 5.35)
+
+`manuscript/NUMBERS.json` lists 18 numbers in Sections 3.5, 9.1 and 25.2: 11 found, 5 found in part, 1 differs, 1 not found. Section 19.2c renders it and the validator checks that each number stands in the section it names. The marking corrected nothing, by its own rule. What it leaves, in the order of what it costs the argument:
+
+- **[work] Section 9.1's ceiling extrapolates from one day to seven (N-15).** Each half-life comes from a ratio of concentrations after 24 hours, and the table of survival over seven days takes a single exponential to seven times the time measured. Whether RNA of that kind decays exponentially beyond the first day is not in the source. The ceiling is the section's strongest sentence, that for a transient product the published searches could not have worked, and it needs either a decay curve over days or a statement that the shortfall is a bound under one assumption. Q-033 records that the three figures are held from an audit and sets out the same table over 1 hour to 30 days; it does not record that the half-lives are one-day ratios or that a single exponential is assumed. A correction owed, in its own pass.
+- **[work] Section 25.2 says the treatments were natural water and a tenth of it (N-12).** They were 50% and 1%, with *E. coli* ribosomes added, over 24 hours. The paragraph goes on to call it "the *C* side of the curve, measured". A correction owed, in its own pass, and it touches Q-009 and Q-033, which repeat "natural, diluted and artificial".
+- **[work] Three figures in the same paragraph are not measurements of what the paragraph says (N-01, N-03, N-04).** The 138 and 57 pM are the audit's division; the reactor's 0.48 µM is not a natural biofilm; the tens of picomolar are adenosine's. The paragraph opens "The factors now have measured values, for the first time in this paper".
+- **[work] Section 3.5 states an interval its source does not give (N-16).** The note that says so has stood beside it since version 5.23, and the sentence has not been brought to what the abstract says.
+- **[work] Ten of the 18 rest on the audit's reading of a source this repository does not hold (N-01 to N-05, N-07 to N-10, N-13).** Their DOIs are in `sources/audit/results_1.md`; those open access can be read the way Endo et al. 2025 was in this pass, and each of those would move from *found* by the audit's word to found or not in the text. One of them, N-05, the audit read as a search extract of the authors' table and not as the paper.
+- **[work] The list covers three sections and says so.** Section 4.2's rates, Section 3.4's genome sizes, the figures of Section 9.1's table of required q and Section 16's numbers are not in it, and the check cannot say what is missing. The way to extend it is to add entries; the validator then holds each.
+- **[work] The listing is one direction.** A number added to the prose and left out of the file is not caught, which Section 19.2c says. A check in the other direction would have to find every numeral in a section and decide which are quoted from a source and which are the paper's own, and that is not a rule a script holds.
+- **[work] Conjectures and questions** quote figures too, and Q-032 already says of two of its own that they are at second hand. They are not in this list.

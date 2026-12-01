@@ -206,6 +206,10 @@ def main(argv):
         % (atoms.statement_tally("record")[0].get("found", 0), len(records)),
         "| ...differing from their source, or absent from it | **%d** |"
         % sum(atoms.statement_tally("record")[0].get(s, 0) for s in ("differs", "not found")),
+        "| Numbers in the paper's own sentences (sections 3.5, 9.1 and 25.2) whose statement was found | **%d of %d** |"
+        % (sum(1 for n in atoms.load_numbers() if n["state"] == "found"), len(atoms.load_numbers())),
+        "| ...differing from their source, or absent from it | **%d** |"
+        % sum(1 for n in atoms.load_numbers() if n["state"] in ("differs", "not found")),
         "| Entries of the index of objects whose statement was found in what was read | **%d of %d** |"
         % (atoms.statement_tally("entity")[0].get("found", 0), sum(atoms.statement_tally("entity")[0].values())),
         "| ...differing from their source, or absent from it | **%d** |"

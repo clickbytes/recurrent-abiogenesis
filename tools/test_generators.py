@@ -200,6 +200,31 @@ def test_statements_of_the_register():
     test_statements(kind="entity", folder="entities")
 
 
+def test_numbers():
+    """The two tables of Section 19.2c against NUMBERS.json, counted here again."""
+    nums = {n["id"]: n for n in atoms.load_numbers()}
+    tally, listing = assemble.render_numbers().split("\n\n")
+    rows = rows_of(tally)
+    expect("numbers table: counts add up to the numbers", sum(int(r[1]) for r in rows) == len(nums))
+    for r, state in zip(rows, atoms.STATEMENT):
+        expect("numbers table: %s recounted" % state,
+               int(r[1]) == sum(1 for n in nums.values() if n["state"] == state),
+               "rendered %s" % r[1])
+    listed = {r[0].split(" ")[0]: r for r in rows_of(listing)}
+    expect("numbers list: every number, and no other", set(listed) == set(nums),
+           "differ by %s" % sorted(set(listed) ^ set(nums))[:5])
+    for nid, r in sorted(listed.items()):
+        n = nums.get(nid)
+        if not n:
+            continue
+        expect("numbers list: state of %s" % nid, r[3] == n["state"],
+               "rendered %r, record %r" % (r[3], n["state"]))
+        expect("numbers list: %s says what the paper says" % nid, r[1] == n["text"])
+        expect("numbers list: %s says what it was compared with" % nid, r[4] == n["note"] and r[4] != "")
+        expect("numbers list: %s says who read it" % nid,
+               ("by the audit" in r[2]) == (n["read_by"] == "audit"))
+
+
 def test_physical():
     qs = records("questions")
     live = {q for q, (fm, _) in qs.items() if fm["status"] in ("open", "proposed")}
@@ -499,10 +524,33 @@ def test_the_tests_can_fail():
     del problems[before:]
     expect("the comparison notices an index that drops the mark from the Step cell", caught > 0)
 
+    # Version 5.35: the numbers. A listing that loses a number, and one that shows the wrong state.
+    before = len(problems)
+    keep = assemble.render_numbers
+    assemble.render_numbers = lambda: "\n".join(keep().split("\n")[:-1])
+    try:
+        test_numbers()
+    finally:
+        assemble.render_numbers = keep
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a listing that loses a number", caught > 0)
+
+    before = len(problems)
+    assemble.render_numbers = lambda: keep().replace("| differs |", "| found |", 1)
+    try:
+        test_numbers()
+    finally:
+        assemble.render_numbers = keep
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a listing that shows a different state", caught > 0)
+
 
 def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
-                 test_provenance, test_statements, test_statements_of_the_register, test_physical,
+                 test_provenance, test_statements, test_statements_of_the_register, test_numbers,
+                 test_physical,
                  test_questions_file,
                  test_questions_entries, test_questions_full, test_references_file,
                  test_bibliography_fields,
