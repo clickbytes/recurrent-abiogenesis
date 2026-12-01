@@ -1,0 +1,263 @@
+{
+ "dsrna_query": {
+  "hitCount": 26,
+  "query": "ABSTRACT:\"dsRNA\" AND ABSTRACT:\"in vitro transcription\" AND (ABSTRACT:\"contaminant\" OR ABSTRACT:\"byproduct\" OR ABSTRACT:\"by-product\")",
+  "records": {
+   "pmid16250007": {
+    "abstract": "RNA interference (RNAi) has become acknowledged as an effective and useful tool to study gene function in diverse groups of cells. We aimed to suppress the expression of the E-cadherin gene during in vitro development of bovine preimplantation embryos using RNAi approach. In this experiment the effect of microinjection of E-cadherin and Oct-4 (as control) double-stranded (ds) RNA on the mRNA and protein expression level of the target E-cadherin gene was investigated. For this, a 496 bp long bovine E-cadherin and 341 bp long Oct-4 dsRNA sample were prepared using in vitro transcription. In vitro produced bovine zygotes were categorized into four treatment groups including those injected with E-cadherin dsRNA, Oct-4 dsRNA, RNase-free water, and uninjected controls. While the injection of E-cadherin dsRNA resulted in the reduction of E-cadherin mRNA and protein levels at the morula and blastocyst stage, the transcript and protein product remained unaffected in the Oct-4 dsRNA, water injected and uninjected control groups. The relative abundance of E-cadherin mRNA in the E-cadherin dsRNA injected morula stage embryos was reduced by 80% compared to the control group (P < 0.05). The Western blot analysis also showed a significant decrease in the E-cadherin protein (119 kDa) in E-cadherin dsRNA injected embryos compared to the other three groups. Microinjection of E-cadherin dsRNA has resulted only 22% blastocyst rate compared to 38%-40% in water injected and uninjected controls. In conclusion, our results indicated the suppression of E-cadherin mRNA and protein has resulted in lower blastocyst rate and the RNAi technology is a promising approach to study the function of genes in early bovine embryogenesis.",
+    "doi": "10.1002/mrd.20406",
+    "id": "16250007",
+    "pmid": "16250007",
+    "source": "MED",
+    "title": "Targeted suppression of E-cadherin gene expression in bovine preimplantation embryo by RNA interference technology using double-stranded RNA.",
+    "year": "2006"
+   },
+   "pmid2728615": {
+    "abstract": "The P1 strain of the Ustilago maydis virus (UmV) is a segmented dsRNA virus with segments designated H1, H2, M1, M2, and L. Incubation of purified virus with a mixture of nucleotides containing 32P-UTP resulted in labeled dsRNA which was retained in the capsid and labeled ssRNA which was released from the capsid. This in vitro transcription reaction was dependent on Mg2+ ion and the optimum concentration for maximum incorporation was 10 mM. The pH and temperature optima were 8.0 and 30 degrees C, respectively. The ssRNA transcripts were precipitated from the supernatant solution of the reaction mixture after ultracentrifugation to separate the virus. Transcription products from supernatant solution hybridized with all five virion dsRNAs. Further studies of the M2 segment indicated that it was labeled within 2 h and the label was completely chased out in 2 h. Analysis of the labeled M2 dsRNA segment by strand-separation gel showed that only one strand (slow moving) was labeled. When both strands were tested in an in vitro translation system, only the slow-moving strand was translated to produce a 24 kDa product. Thus the M2 dsRNA segment of UmV P1 transcribes by a semiconservative strand-displacement mechanism.",
+    "doi": "10.1016/0168-1702(89)90041-5",
+    "id": "2728615",
+    "pmid": "2728615",
+    "source": "MED",
+    "title": "Semiconservative strand-displacement transcription of the M2 dsRNA segment of Ustilago maydis virus.",
+    "year": "1989"
+   },
+   "pmid29534222": {
+    "abstract": "The emergence of RNA-based therapeutics demands robust and economical methods to produce RNA with few byproducts from aberrant activity. While in vitro transcription using the bacteriophage T7 RNA polymerase is one such popular method, its transcripts are known to display an immune-stimulatory activity that is often undesirable and uncontrollable. We here showed that the immune-stimulatory activity of T7 transcript is contributed by its aberrant activity to initiate transcription from a promoter-less DNA end. This activity results in the production of an antisense RNA that is fully complementary to the intended sense RNA product, and consequently a long double-stranded RNA (dsRNA) that can robustly stimulate a cytosolic pattern recognition receptor, MDA5. This promoter-independent transcriptional activity of the T7 RNA polymerase was observed for a wide range of DNA sequences and lengths, but can be suppressed by altering the transcription reaction with modified nucleotides or by reducing the Mg2+ concentration. The current work thus not only offers a previously unappreciated mechanism by which T7 transcripts stimulate the innate immune system, but also shows that the immune-stimulatory activity can be readily regulated.",
+    "doi": "10.1093/nar/gky177",
+    "id": "29534222",
+    "pmid": "29534222",
+    "source": "MED",
+    "title": "An origin of the immunogenicity of in vitro transcribed RNA.",
+    "year": "2018"
+   },
+   "pmid31328735": {
+    "abstract": "Long double-stranded (ds) RNA is emerging as a novel alternative to chemical and genetically-modified insect and fungal management strategies. The ability to produce large quantities of dsRNA in either bacterial systems, by in vitro transcription, in cell-free systems or in planta for RNA interference applications has generated significant demand for the development and application of analytical tools for analysis of dsRNA. We have utilised atomic force microscopy (AFM) in conjunction with ion-pair reverse-phase high performance liquid chromatography (IP-RP-HPLC) to provide novel insight into dsRNA for RNAi applications. The AFM analysis enabled direct structural characterisation of the A-form duplex dsRNA and accurate determination of the dsRNA duplex length. Moreover, further analysis under non-denaturing conditions revealed the presence of heterogeneous dsRNA species. IP-RP-HPLC fractionation and AFM analysis revealed that these alternative RNA species do not arise from different lengths of individual dsRNA molecules in the product, but represent misannealed RNA species that present as larger assemblies or multimeric forms of the RNA. These results for the first time provide direct structural insight into dsRNA produced both in vivo in bacterial systems and in vitro, highlighting the structural heterogeneity of RNA produced. These results are the first example of detailed characterisation of the different forms of dsRNA from two production systems and establish atomic force microscopy as an important tool for the characterisation of long dsRNA.",
+    "doi": "10.1039/c9an00954j",
+    "id": "31328735",
+    "pmid": "31328735",
+    "source": "MED",
+    "title": "Analysis of long dsRNA produced in vitro and in vivo using atomic force microscopy in conjunction with ion-pair reverse-phase HPLC.",
+    "year": "2019"
+   },
+   "pmid31900329": {
+    "abstract": "The use of synthetic RNA for therapeutics requires that the in vitro synthesis process be robust and efficient. The technology used for the synthesis of these in vitro<i>-</i>transcribed RNAs, predominantly using phage RNA polymerases (RNAPs), is well established. However, transcripts synthesized with RNAPs are known to display an immune-stimulatory activity in vivo that is often undesirable. Previous studies have identified double-stranded RNA (dsRNA), a major by-product of the in vitro transcription (IVT) process, as a trigger of cellular immune responses. Here we describe the characterization of a high-temperature IVT process using thermostable T7 RNAPs to synthesize functional mRNAs that demonstrate reduced immunogenicity without the need for a post-synthesis purification step. We identify features that drive the production of two kinds of dsRNA by-products-one arising from 3' extension of the run-off product and one formed by the production of antisense RNAs-and demonstrate that at a high temperature, T7 RNAP has reduced 3'-extension of the run-off product. We show that template-encoded poly(A) tailing does not affect 3'-extension but reduces the formation of the antisense RNA by-products. Combining high-temperature IVT with template-encoded poly(A) tailing prevents the formation of both kinds of dsRNA by-products generating functional mRNAs with reduced immunogenicity.",
+    "doi": "10.1261/rna.073858.119",
+    "id": "31900329",
+    "pmid": "31900329",
+    "source": "MED",
+    "title": "Synthesis of low immunogenicity RNA with high-temperature in vitro transcription.",
+    "year": "2020"
+   },
+   "pmid38377434": {
+    "abstract": "In vitro transcription (IVT) of mRNA is a versatile platform for a broad range of biotechnological applications. Its rapid, scalable, and cost-effective production makes it a compelling choice for the development of mRNA-based cancer therapies and vaccines against infectious diseases. The impurities generated during mRNA production can potentially impact the safety and efficacy of mRNA therapeutics, but their structural complexity has not been investigated in detail yet. This study pioneers a comprehensive profiling of IVT mRNA impurities, integrating current technologies with innovative analytical tools. We have developed highly reproducible, efficient, and stability-indicating ion-pair reversed-phase liquid chromatography and capillary gel electrophoresis methods to determine the purity of mRNA from different suppliers. Furthermore, we introduced the applicability of microcapillary electrophoresis for high-throughput (<1.5 min analysis time per sample) mRNA impurity profiling. Our findings revealed that impurities are mainly attributed to mRNA variants with different poly(A) tail lengths due to aborted additions or partial hydrolysis and the presence of double-stranded mRNA (dsRNA) byproducts, particularly the dsRNA 3'-loop back form. We also implemented mass photometry and native mass spectrometry for the characterization of mRNA and its related product impurities. Mass photometry enabled the determination of the number of nucleotides of different mRNAs with high accuracy as well as the detection of their size variants [i.e., aggregates and partial and/or total absence of the poly(A) tail], thus providing valuable information on mRNA identity and integrity. In addition, native mass spectrometry provided insights into mRNA intact mass, heterogeneity, and important sequence features such as poly(A) tail length and distribution. This study highlights the existing bottlenecks and opportunities for improvement in the analytical characterization of IVT mRNA, thus contributing to the refinement and streamlining of mRNA production, paving the way for continued advancements in biotechnological applications.",
+    "doi": "10.1021/acs.analchem.3c05539",
+    "id": "38377434",
+    "pmid": "38377434",
+    "source": "MED",
+    "title": "Comprehensive Impurity Profiling of mRNA: Evaluating Current Technologies and Advanced Analytical Techniques.",
+    "year": "2024"
+   },
+   "pmid38462138": {
+    "abstract": "Messenger RNA (mRNA) and self-amplifying RNA (saRNA) vaccines against SARS-CoV-2 produced using in vitro transcription (IVT) were clinically approved in 2020 and 2022, respectively. While the industrial production of mRNA using IVT has been extensively optimized, the optimal conditions for saRNA have been explored to a lesser extent. Most T7 polymerase IVT protocols have been specifically optimized for mRNA which is ∼5-10-fold smaller than saRNA and may have profound effects on both the quality and yield of longer transcripts. Here, we optimized IVT conditions for simultaneously increasing the yield of full-length transcripts and reducing dsRNA formation through Design of Experiments. Using a definitive screening approach, we found that the key parameters are temperature and magnesium in the outcome of RNA quality (% full length transcript) and yield in small scale synthesis. The most important parameter for reducing dsRNA formation for both mRNA and saRNA was Mg<sup>2+</sup> concentration (10 mM). We observed that a lower temperature was vital for production of high quality saRNA transcripts. mRNA quality was optimal at higher Mg<sup>2+</sup> concentration (>40 mM). High quality transcripts correspond to significantly reduced product yield for saRNA, but not for mRNA. The differences between mRNA and saRNA requirements for high quality product and the relationship between high quality large saRNA molecules and low temperature synthesis have not been reported previously. These findings are key for informing future IVT parameters design and optimization for smaller and larger RNA transcripts.",
+    "doi": "10.1016/j.ejpb.2024.114247",
+    "id": "38462138",
+    "pmid": "38462138",
+    "source": "MED",
+    "title": "Effect of in vitro transcription conditions on yield of high quality messenger and self-amplifying RNA.",
+    "year": "2024"
+   },
+   "pmid38785136": {
+    "abstract": "Double-stranded RNA is an immunogenic byproduct present in RNA synthesized with in vitro transcription. dsRNA byproducts engage virus-sensing innate immunity receptors and cause inflammation. Removing dsRNA from in vitro transcribed messenger RNA (mRNA) reduces immunogenicity and improves protein translation. Levels of dsRNA are typically 0.1%-0.5% of total transcribed RNA. Because they form such a minor fraction of the total RNA in transcription reactions, it is difficult to confidently identify discrete bands on agarose gels that correspond to the dsRNA byproducts. Thus, the sizes of dsRNA byproducts are largely unknown. Total levels of dsRNA are typically assayed with dsRNA-specific antibodies in ELISA and immuno dot-blot assays. Here we report a dsRNA-specific immuno-northern blot technique that provides a clear picture of the dsRNA size distributions in transcribed RNA. This technique could complement existing dsRNA analytical methods in studies of dsRNA byproduct synthesis, dsRNA removal, and characterization of therapeutic RNA drug substances.",
+    "doi": "10.1002/elps.202400036",
+    "id": "38785136",
+    "pmid": "38785136",
+    "source": "MED",
+    "title": "An immuno-northern technique to measure the size of dsRNA byproducts in in vitro transcribed RNA.",
+    "year": "2024"
+   },
+   "pmid39204025": {
+    "abstract": "The rise of mRNA as a novel vaccination strategy presents new opportunities to confront global disease. Double-stranded RNA (dsRNA) is an impurity byproduct of the in vitro transcription reaction used to manufacture mRNA that may affect the potency and safety of the mRNA vaccine in patients. Careful quantitation of dsRNA during manufacturing is critical to ensure that residual dsRNA is minimized in purified mRNA drug substances. In this work, we describe the development and implementation of a sandwich Enzyme-Linked Immunosorbent Assay (ELISA) to quantitate nanogram quantities of residual dsRNA contaminants in mRNA process intermediates using readily available commercial reagents. This sandwich ELISA developed in this study follows a standard protocol and can be easily adapted to most research laboratory environments. Additionally, a liquid handler coupled with an automated robotics system was utilized to increase assay throughput, improve precision, and reduce the analyst time requirement. The final automated sandwich ELISA was able to measure <10 ng/mL of dsRNA with a specificity for dsRNA over 2000-fold higher than mRNA, a variability of <15%, and a throughput of 72 samples per day.",
+    "doi": "10.3390/vaccines12080899",
+    "id": "39204025",
+    "pmid": "39204025",
+    "source": "MED",
+    "title": "Development and Application of Automated Sandwich ELISA for Quantitating Residual dsRNA in mRNA Vaccines.",
+    "year": "2024"
+   },
+   "pmid39407643": {
+    "abstract": "The remarkable efficacy of COVID-19 vaccines has established mRNA as a highly promising biomedical technology. However, the adequate application of mRNA therapeutics necessitates additional measures to mitigate the inherent immunogenicity, which is predominantly caused by dsRNA. As a byproduct of the in vitro transcription of mRNA, dsRNA was reported to be originated through several distinct mechanisms, including the extension of 3' loop-back hairpins, the extension of hybridized abortive transcripts, and promoter-independent transcription. The intricate mechanisms involved pose a dilemma as the reduction in dsRNA results in a concomitant decrease in other critical quality attributes of mRNA. Here, we demonstrate that the promoter binding motifs of T7 RNA polymerase directly impact the production of promoter-independent transcription-based dsRNA. Specifically, the G753A mutation significantly reduces the formation of dsRNA byproducts, which can further combine with modified nucleotides to enhance the effectiveness of dsRNA mitigation and with previously reported high-integrity mutation K389A to minimize side effects. Accordingly, the present study reports a cost-effective approach to synthesize high-purity, less immunostimulatory mRNA by using an engineered T7 RNA polymerase mutant.",
+    "doi": "10.3390/molecules29194713",
+    "id": "39407643",
+    "pmid": "39407643",
+    "source": "MED",
+    "title": "Effective Synthesis of mRNA during In Vitro Transcription with Fewer Impurities Produced.",
+    "year": "2024"
+   },
+   "pmid39642661": {
+    "abstract": "Messenger RNA (mRNA) vaccines and therapeutics hold immense potential for a wide range of clinical applications. However, the in vitro transcription (IVT) process used to synthesize mRNA also results in the generation of a by-product, double-stranded RNA (dsRNA), which can trigger innate immune activation and reduce translation activity. Although various efforts have been made to optimize IVT synthesis to minimize dsRNA formation, dsRNA impurities still cannot be fully resolved. Therefore, the urgency and significance of a downstream purification strategy to tackle these unresolved dsRNA impurities cannot be overstated. In this review, we discuss in detail the use of non-enzymatic (reversed phase-ion pairing chromatography, hydrophobic interaction chromatography, cellulose, dsRNA-specific scavenger resin, hydroxyapatite chromatography, anion exchange chromatography, hydrogen bonding chromatography, asymmetric flow field-flow fractionation, salt precipitation, low pH denaturation) and RNase III enzymatic purification strategies aimed at dsRNA removal. We summarize key findings on the effectiveness of these approaches in removing dsRNA impurities, as well as their strengths and limitations. In addition, we also compile purification optimization strategies that can be performed after mRNA synthesis to improve the efficiency of dsRNA contaminant removal, enhance the recovery of mRNA products, preserve mRNA integrity, and augment translation activity. Other small-scale purification strategies and future outlooks are also presented. This review is intended to serve as a comprehensive reference guide for all personnel working on the production of mRNA therapeutics.",
+    "doi": "10.1016/j.chroma.2024.465576",
+    "id": "39642661",
+    "pmid": "39642661",
+    "source": "MED",
+    "title": "Removing immunogenic double-stranded RNA impurities post in vitro transcription synthesis for mRNA therapeutics production: A review of chromatography strategies.",
+    "year": "2025"
+   },
+   "pmid39952516": {
+    "abstract": "In vitro transcription (IVT) based on single-subunit RNA polymerase (ssRNAP) has enhanced the widespread application of RNA drugs in the biomedical field, showcasing unprecedented potential for disease prevention and treatment. While the classical enzyme T7 RNA polymerase (T7 RNAP) has driven significant progress in RNA production, several challenges persist. These challenges include the selectivity of the initiation nucleotide, low incorporation efficiency of modified nucleotides, limited processivity on certain templates, heterogeneity at the 3' end of RNA products, and high level of double-stranded RNA (dsRNA) byproducts. No review has systematically addressed the efforts to overcome these challenges. To fill this gap, we reviewed recent advances in engineering T7 RNAP variants and the discovery of novel ssRNAPs aimed at addressing the shortcomings of T7 RNAP. We also discussed the underlying mechanisms of ssRNAP-mediated byproduct formation, strategies to mitigate dsRNA production using modified nucleotides, and for the first time to sorted out the application of artificial intelligence in IVT. Overall, this review summarizes the advances in RNA synthesis via IVT and provides potential strategies for improving RNA products. We believe that ssRNAPs with more excellent performance will be on the stage of RNA synthesis in the near future to meet the growing demands of both scientific research and pharmaceutical industry.",
+    "doi": "10.1016/j.ijbiomac.2025.141002",
+    "id": "39952516",
+    "pmid": "39952516",
+    "source": "MED",
+    "title": "A review of advances in in vitro RNA preparation by ssRNAP.",
+    "year": "2025"
+   },
+   "pmid40029004": {
+    "abstract": "T7 RNA polymerase (RNAP), the preferred tool for in vitro transcription (IVT), can generate double-stranded RNA (dsRNA) by-products that elicit immune stress and pose safety concerns. By combining the molecular beacon-based fluorescence-activated droplet sorting (FADS) utilized for random library screening with site-directed mutagenesis aimed at facilitating conformational changes in T7 RNAP, we successfully identified four mutants that exhibit reduced dsRNA content: M1 (V214A), M7 (F162S/A247T), M11 (K180E) and M14 (A70Q). Furthermore, the combinatorial mutant M17 (A70Q/F162S/K180E) exhibited significantly reduced dsRNA production under various conditions. Cellular experiments confirm the application potential of the mutants, displaying mitigated immune stress responses and enhanced protein translation compared to the wild-type protein. We then observed a close correlation between the production of dsRNA and the terminal transferase and RNA-dependent RNAP (RDRP) activities of T7 RNAP. The terminal transferase activity adds several nucleotides to the terminus of RNAs, while the RDRP activity extends the complementary region formed by self-pairing. In summary, we developed a novel approach for engineering T7 RNAP and demonstrated its potential in screening for T7 RNAP variants with reduced dsRNA production or improved product integrity.",
+    "doi": "10.1111/febs.70051",
+    "id": "40029004",
+    "pmid": "40029004",
+    "source": "MED",
+    "title": "Engineered T7 RNA polymerase reduces dsRNA formation by lowering terminal transferase and RNA-dependent RNA polymerase activities.",
+    "year": "2025"
+   },
+   "pmid40645793": {
+    "abstract": "Double-stranded RNA plays a key role in various biological processes. The discovery of RNA interference, a gene-silencing mechanism, revolutionized the study of gene function. dsRNA has since been used in novel therapeutics and as an agricultural biocontrol alternative to chemical pesticides. Microbial production typically involves expression systems with convergent T7 promoters. However, convergent transcription from DNA-dependent RNA polymerases can lead to transcriptional interference. In this study, we designed multiple plasmid DNA constructs to investigate the effect of convergent and divergent T7 RNA polymerase production of dsRNA via in vitro transcription and in vivo in <i>Escherichia coli</i>, prior to dsRNA yield quantification and analysis of product quality. We demonstrate that higher yields of larger dsRNA are typically obtained using convergent promoters during in vivo production. A typical fold increase of 2.1 was obtained for dsRNAs >400 bp. However, production of smaller dsRNAs (<250 bp) by divergent promoters resulted in increased yields (2.2-fold). Furthermore, our data demonstrate that in vitro transcription production of dsRNA using divergent T7 promoters results in significantly higher yields of dsRNA, with a maximum fold increase of 6.46. Finally, independent of size, we demonstrate that dsRNA synthesized from DNA templates with multiple transcriptional terminators, compared to run-off transcription, improved the quality and purity of dsRNA due to decreased formation of dsRNA multimers or aggregates. This study demonstrates that optimal production of dsRNAs is not limited to a single method and can be optimized depending on the size of dsRNA, application, yield, and quality required.",
+    "doi": "10.1261/rna.080556.125",
+    "id": "40645793",
+    "pmid": "40645793",
+    "source": "MED",
+    "title": "Comparative analysis of convergent and divergent T7 RNA polymerase promoters for the synthesis of dsRNA in vivo and in vitro.",
+    "year": "2025"
+   },
+   "pmid40877504": {
+    "abstract": "Double-stranded RNA (dsRNA), often generated as a by-product during in vitro transcription, poses a significant challenge to therapeutic applications of mRNA. In this chapter, we present a rapid and sensitive lateral flow strip assay (LFSA) utilizing colloidal gold nanoparticles for detecting dsRNA contaminants in in vitro-transcribed mRNA. The assay delivers results within 15 min and achieves a limit of detection (LOD) of 69.32 ng/mL for N1-methyl-pseudouridine-containing dsRNA. This method provides a quick and efficient tool for ensuring mRNA purity, reducing the risk of dsRNA-induced immunogenicity, and facilitating large-scale mRNA production without the need for time-consuming traditional methods.",
+    "doi": "10.1007/978-1-0716-4742-4_7",
+    "id": "40877504",
+    "pmid": "40877504",
+    "source": "MED",
+    "title": "Lateral Flow Immunoassay for Rapid and Sensitive Detection of dsRNA Contaminants in In Vitro-Transcribed mRNA Products.",
+    "year": "2025"
+   },
+   "pmid41261859": {
+    "abstract": "Messenger RNA (mRNA) is typically produced enzymatically through in vitro transcription using wild-type T7 RNA polymerase; however, this enzyme is also known to generate double-stranded RNA (dsRNA) impurities during transcription. These impurities may evoke an immune response, potentially reducing the therapeutic index of the drug product. Upstream and downstream approaches may be used to mitigate the formation or removal of such dsRNA impurities. However, these processes can be costly, reduce yield, and be challenging to scale for clinical manufacturing. In this work, we engineered a chimeric T7 RNA polymerase by tethering a DNA-binding domain to increase the selectivity of the polymerase for DNA templates and found that it was capable of reducing dsRNA formation. The chimeric T7 RNA polymerase reduced dsRNA levels by three- to four-fold relative to wild-type T7 RNA polymerase with commensurate reduction in immune stimulation in vitro. Additionally, the chimeric T7 RNA polymerase showed improved salt tolerance and was active at NaCl concentrations up to 150 mM, which is otherwise a restrictive condition for wild-type T7 polymerase. These features make this novel enzyme an attractive option for addressing various challenges facing the field of mRNA manufacturing.",
+    "doi": "10.1093/nar/gkaf1124",
+    "id": "41261859",
+    "pmid": "41261859",
+    "source": "MED",
+    "title": "Engineered chimeric T7 RNA polymerase improves salt tolerance and reduces dsRNA impurity generation during in vitro transcription of mRNA.",
+    "year": "2025"
+   },
+   "pmid41389517": {
+    "abstract": "RNA is an emerging technology in the vaccine field due to its adaptability to new targets, and its flexibility and agnostic manufacturing process. The production process presents high yield at high speed. However, the downstream process is highly dependent on multiple purification steps, which to some extent hinders the flexibility and cost-effectiveness that is required for a manufacturing platform. In this contribution, we explore the use of multimodal chromatography to separate RNA from product and process-related impurities in a single purification step. In particular, we explore the use of Nuvia aPrime 4A, a multimodal resin that combines a strong anion exchanger with a phenyl group, to purify mRNA from in vitro transcription (IVT) samples, without resorting to the use of enzymes or pre-purification steps. By exploring the hydrophobic differences between the mRNA and its impurities, namely nucleotides, DNA template and dsRNA, a binding step was set to increase mRNA binding while flowing impurities. mRNA recovery was maximised by exploring the effect of the pH. This allows to achieve an RNA recovery yield of 81±5 %, with a purity of 88±2 % with no detectable amounts of DNA and a 65 % reduction in dsRNA. Using this simple single-step purification method, a high-quality mRNA product can be obtained without the need for a sequence of purification steps in the mRNA manufacturing platform. In the future, this has the potential to reduce process time, and ultimately lower the cost of RNA manufacturing.",
+    "doi": "10.1016/j.chroma.2025.466610",
+    "id": "41389517",
+    "pmid": "41389517",
+    "source": "MED",
+    "title": "Single-step recovery of mRNA via multimodal chromatography to advance vaccine manufacturing.",
+    "year": "2026"
+   },
+   "pmid41932467": {
+    "abstract": "The presence of dsRNA, a prominent pathogen-associated molecular pattern, poses a significant challenge for mRNA therapeutics due to its potent activation of innate immune responses. Extensive research has been conducted in the field in recent years, leading to the discovery of various strategies for dsRNA reduction. Among these approaches, T7 RNA polymerase (T7 RNAP) engineering stands out as the most efficacious method. However, comprehensive research elucidating the detailed mechanisms underlying the generation of dsRNA during in vitro transcription catalyzed by T7 RNAP remains lacking. The results of the present study reveal the crucial involvement of the RNA exit tunnel in both transcription termination and dsRNA byproduct formation. Based on this relationship, we engineered T7 RNAP using phage-assisted non-continuous evolution. The resulting engineered polymerases contain at least one mutation at the RNA exit tunnel, thereby providing additional validation. Moreover, we introduce a T7 RNAP harboring double mutations, M183E + I210V, minimizing the dsRNA content to an unprecedented level, with >99% of dsRNA eliminated, making it an ideal candidate for the development of next-generation mRNA therapeutics.",
+    "doi": "10.1016/j.ijbiomac.2026.151789",
+    "id": "41932467",
+    "pmid": "41932467",
+    "source": "MED",
+    "title": "Minimizing dsRNA impurity generation through structure-function-guided directed evolution of T7 RNA polymerase.",
+    "year": "2026"
+   },
+   "pmid42306876": {
+    "abstract": "dsRNA is a highly immunogenic byproduct generated during in vitro transcription of mRNA, leading to unwanted immunostimulatory responses and reduced vaccine efficacy. Removal of dsRNA impurities from mRNA is challenging, as they share similar physicochemical properties. Here, we present a lab-scale size-exclusion chromatography method that effectively separates dsRNA impurities from mRNA. This method achieves baseline resolution between dsRNA impurities and mRNA (resolution factor of 1.6) while maintaining high recovery of the target mRNA (81.8%). This work introduces a novel chromatographic strategy for the removal of dsRNA from mRNA therapeutics.",
+    "doi": "10.1002/bmc.70528",
+    "id": "42306876",
+    "pmid": "42306876",
+    "source": "MED",
+    "title": "Purification of Double-Stranded RNA Impurities From In Vitro-Transcribed mRNA Using Size-Exclusion Chromatography.",
+    "year": "2026"
+   },
+   "pmid42475319": {
+    "abstract": "Bacteriophage T7 RNA polymerase (T7 RNAP) is a key enzyme for in vitro transcription (IVT) and plays a central role in the production of synthetic mRNA for research and therapeutic applications. However, IVT frequently generates double-stranded RNA (dsRNA) as an undesired by-product, which can trigger innate immune responses and compromise mRNA quality. Increasing reaction temperatures reduces dsRNA formation, however, the wild-type T7 RNA polymerase exhibits limited stability under such conditions. Therefore, polymerase variants with enhanced thermotolerance enable more robust transcription at elevated temperatures while minimizing dsRNA generation. To address this limitation, we aimed at obtaining T7 RNA polymerase variants with increased thermotolerance using the Protein Repair One Stop Shop (PROSS) web server. Four crystal structures of T7 RNA polymerase, comprising a promoter complex, an initiation complex, and two elongation complexes were used as input for independent PROSS runs. Mutations shared across all four designs for each PROSS index were then combined to generate multi-structure PROSS Combined Designs (PCDs). In the subset evaluated experimentally, PCD9 retained full-length transcription activity at temperatures up to 48 °C, whereas wild-type T7 RNA polymerase showed strong loss of activity under the same buffer conditions. At 48 °C, PCD9 supported the synthesis of kilobase-length scale transcripts and produced no detectable dsRNA signal in a dot blot assay. In contrast, the wild-type enzyme generated strong dsRNA signals at 37 °C and failed to produce detectable RNA at 48 °C. Additional PROSS variants derived exclusively from the elongation complex structure were inactive at both 37 °C and 48 °C. Together, these results show that multi-structure PROSS design can yield a thermotolerant T7 RNA polymerase with improved performance at elevated temperature and reduced dsRNA byproduct formation. The findings also suggest that restricting stability design to a single structural state may not fully capture the requirements of a highly dynamic enzyme.",
+    "doi": "10.1371/journal.pone.0353775",
+    "id": "42475319",
+    "pmid": "42475319",
+    "source": "MED",
+    "title": "Engineering of T7 DNA-dependent RNA polymerase with activity at elevated temperature.",
+    "year": "2026"
+   },
+   "pmid43070101": {
+    "abstract": "The application of mRNA-based medicines, such as SARS-CoV-2 vaccines, has expanded to gene therapy and therapeutic protein delivery. RNA products by in vitro transcription (IVT) are intrinsically heterogeneous, comprising short, long, and incompletely processed transcripts. Because the 5' cap and 3' poly(A) tail act synergistically to support intracellular mRNA stability and efficient translation, preserving structural integrity across the entire transcript is a critical quality attribute for therapeutic mRNA manufacturing. Therefore, we established an integrated production workflow for producing structurally defined Cap2 mRNA while preserving structural integrity across the entire transcript. A 4.1-kb mRNA model is transcribed using a hydrophobic-tagged Cap2 analog. Ion-pair reversed-phase HPLC enriches the tagged Cap2 transcripts and purges any uncapped species and dsRNA impurities. An intermediate in-line UV-A photocleavage process is applied to photodecage and restore cap structure. Subsequent oligo(dT) affinity chromatography selectively isolates poly(A)-containing transcripts, enabling sequential enrichment of both terminal structural elements: the 5' cap and 3' poly(A) tail. The final product consisted almost entirely of capped transcripts, exhibited enhanced size uniformity, and contained dsRNA below the detection limit of the dot-blot assay. Spike protein expression was demonstrated, supporting the proposed production workflow as an effective strategy for generating structurally defined Cap2 mRNA.",
+    "doi": "10.1002/bit.70442",
+    "id": "43070101",
+    "pmid": "43070101",
+    "source": "MED",
+    "title": "Dual-Handle Purification for Structurally Defined Cap2 mRNA Using Hydrophobic Tag-Assisted Cap Chromatography and Oligo(dT) Affinity Chromatography.",
+    "year": "2026"
+   },
+   "pmid6175731": {
+    "abstract": "The presence of an RNA-dependent RNA polymerase was demonstrated in purified infectious pancreatic necrosis virus (IPNV). The enzyme was active in vitro without any pretreatment of the virus. Optimum activity was shown at 30 degrees C, pH 8 and in the presence of 6 mM-magnesium ions. Approx. 50% of the polymerase product remained associated with the dsRNA template of the virions. The remainder was found as extravirion ssRNA broken down to 5S to 7S fragments by virus-associated RNase(s). Although the addition of bentonite considerably reduced the amount of RNA synthesized, it protected the ssRNA product from degradation. This, in turn, permitted the synthesis of small amounts of ssRNA, which when analysed by sucrose gradient centrifugation or polyacrylamide gel electrophoresis behaved identically to the 24S single-stranded virus mRNA produced in infected cells. The virion polymerase was not stimulated by S-adenosyl-L-methionine or the addition of cellular or capped reovirus ssRNA. Several other modifications of the assay system were tried in an attempt to increase 24S RNA synthesis, but with little success. When [3H]uridine-labelled virus was used in the polymerase reaction, some labelled 24S ssRNA was obtained, indicating that in vitro transcription may proceed by a semi-conservative (displacement) mechanism.",
+    "doi": "10.1099/0022-1317-59-1-47",
+    "id": "6175731",
+    "pmid": "6175731",
+    "source": "MED",
+    "title": "In vitro RNA synthesis by infectious pancreatic necrosis virus-associated RNA polymerase.",
+    "year": "1982"
+   },
+   "pmidPPR1011754": {
+    "abstract": "Double-stranded RNA plays a key role in various biological processes. The discovery of RNA interference, a gene-silencing mechanism, revolutionised the study of gene function. dsRNA has since been used in novel therapeutics and as an agricultural biocontrol alternative to chemical pesticides. Microbial production typically involves expression systems with convergent T7 promoters. However, convergent transcription from DNA-dependent RNA polymerases can lead to transcriptional interference. In this study, we designed multiple plasmid DNA constructs to investigate the effect of convergent and divergent T7 RNA polymerase production of dsRNA via  in vitro transcription and  in vivo in  E. coli , prior to dsRNA yield quantification and analysis of product quality. We demonstrate that higher yields of larger dsRNA are typically obtained using convergent promoters during  in vivo production. A typical fold increase of 2.1 was obtained for dsRNA > 400 bp. However, production of smaller dsRNA (< 250 bp) by divergent promoters resulted in increased yields (2.2 fold). Furthermore, our data demonstrates that  in vitro transcription production of dsRNA using divergent T7 promoters results in significantly higher yields of dsRNA, with a maximum fold increase of 6.46. Finally, independent of size, we demonstrate that dsRNA synthesised from DNA templates with multiple transcriptional terminators, improved the quality and purity of dsRNA due to decreased formation of dsRNA multimers or aggregates, compared to run-off transcription. This study highlights alternative optimal strategies for the production of a wide range of different sized dsRNA both  in vitro and in microbial systems.",
+    "doi": "10.1101/2025.04.28.650997",
+    "id": "PPR1011754",
+    "pmid": "",
+    "source": "PPR",
+    "title": "Comparative analysis of convergent and divergent T7 RNA polymerase promoters for the synthesis of dsRNA  <i>in vivo</i>  and  <i>in vitro</i>",
+    "year": "2025"
+   },
+   "pmidPPR1209744": {
+    "abstract": "The rapid advancement of mRNA therapeutics has imposed stringent requirements on both the quality and scalability of in vitro transcription (IVT) products. However, the accumulation of double-stranded RNA (dsRNA) byproducts and 3’-terminal heterogeneity during T7 RNA polymerase (T7 RNAP)-mediated transcription can robustly trigger deleterious innate immune responses and compromise translation efficiency. Existing enzyme engineering strategies frequently struggle to reconcile the trade-offs between salt tolerance, volumetric productivity, and product purity. Here, we report a novel engineering strategy for halotolerant T7 RNAP by fusing optimized mutant polymerases with diverse DNA-binding domains (e.g., Sso7d, MC1). This approach orchestrated the development of a series of chimeric T7 RNAP mutants designed to bolster catalytic activity and template selectivity under high-salt conditions while concurrently suppressing RNA-dependent RNA polymerase (RdRP) activity. Our lead chimeric mutants exhibited exceptional salt tolerance and processivity in the presence of up to 270 mM NaCl. Notably, these mutants significantly diminished dsRNA formation to less than 0.001%, while markedly improving transcript integrity and 3’ homogeneity, thereby facilitating superior translation efficiency for both linear mRNA and circular RNA (circRNA). Crucially, this heightened salt tolerance does not necessitate a trade-off in RNA yield, affording broader flexibility for downstream process optimization. In an enzymatic circRNA synthesis system, these mutants enabled a non-fed-batch configuration with high initial rNTP concentrations (15 mM each), resulting in a 50% increase in yield and achieving an unprecedented titer of 15 mg/mL. This research provides a robust enzymological solution that harmonizes quality and productivity for the industrial-scale manufacturing of high-concentration, low-immunogenicity RNA.",
+    "doi": "10.64898/2026.05.13.724829",
+    "id": "PPR1209744",
+    "pmid": "",
+    "source": "PPR",
+    "title": "An Engineered Halotolerant Chimeric T7 RNA Polymerase for High-Yield, Low-Immunogenicity Synthesis of RNA via Simple Batch Transcription",
+    "year": "2026"
+   },
+   "pmidPPR15600": {
+    "abstract": "<h4>ABSTRACT</h4>  The emergence of RNA-based therapeutics demands robust and economical methods to produce RNA with few byproducts from aberrant activity. While  in vitro transcription using the bacteriophage T7 RNA polymerase is one such popular method, its transcripts are known to display an immune-stimulatory activity that is often undesirable and uncontrollable. We here showed that the immune-stimulatory activity of T7 transcript is contributed by its aberrant activity to initiate transcription from a promoter-less DNA end. This activity results in the production of an antisense RNA that is fully complementary to the intended sense RNA product, and consequently a long double-stranded RNA (dsRNA) that can robustly stimulate a cytosolic pattern recognition receptor, MDA5. This promoter-independent transcriptional activity of the T7 RNA polymerase was observed for a wide range of DNA sequences and lengths, but can be suppressed by altering the transcription reaction with modified nucleotides or by reducing the Mg concentration. The current work thus not only offers a previously unappreciated mechanism by which T7 transcripts stimulate the innate immune system, but also shows that the immune-stimulatory activity can be readily regulated.",
+    "doi": "10.1101/249714",
+    "id": "PPR15600",
+    "pmid": "",
+    "source": "PPR",
+    "title": "An origin of the immunogenicity of  <i>in vitro</i>  transcribed RNA",
+    "year": "2018"
+   },
+   "pmidPPR99634": {
+    "abstract": "<h4>ABSTRACT</h4>  The use of synthetic RNA for therapeutics requires that the  in vitro synthesis process be robust and efficient. The technology used for the synthesis of these  in vitro- transcribed mRNAs, predominantly using phage RNA polymerases (RNAPs), is well established. However, transcripts synthesized with RNAPs are known to display an immune-stimulatory activity  in vivo, that is often undesirable. Previous studies have identified double-stranded RNA (dsRNA), a major by-product of the  in vitro transcription (IVT) process, as a trigger of cellular immune responses. Here we describe the characterization of a high-temperature IVT process using thermostable T7 RNAPs to synthesize functional mRNAs that demonstrate reduced immunogenicity without the need for a post-synthesis purification step. We identify features that drive the production of two kinds of dsRNA by-products—one arising from 3’ extension of the run-off product and one formed by the production of antisense RNAs—and demonstrate that at a high temperature, T7 RNAP has reduced 3’-self extension of the run-off product. We show that template-encoded poly-A tailing does not affect 3’-self extension but reduces the formation of the antisense RNA by-products and that combining high-temperature IVT with template-encoded poly-A tailing prevents formation of both kinds of by-products.",
+    "doi": "10.1101/815092",
+    "id": "PPR99634",
+    "pmid": "",
+    "source": "PPR",
+    "title": "Synthesis of low immunogenicity RNA with high-temperature  <i>in vitro</i>  transcription",
+    "year": "2019"
+   }
+  },
+  "retrieved": "2026-12-01"
+ },
+ "pmid23541653": {
+  "abstractText": "Antisense RNAII is a replication control element encoded by promiscuous plasmid pMV158. RNAII binds to its complementary sequence in the copG-repB mRNA, thus inhibiting translation of the replication initiator repB gene. In order to initiate the biochemical characterization of the pMV158 antisense RNA-mediated control system, conditions for in vitro transcription by T7RNA polymerase were set up that yielded large amounts of antisense and target run-off products able to bind to each other. The run-off antisense transcript was expected, and confirmed, to span the entire RNAII as synthesized by the bacterial RNA polymerase, including the intrinsic transcription terminator at its 3'-terminus. On the other hand, two different target transcripts, mRNA₆₀ and mRNA₈₀, were produced, characterized and tested for efficient binding to the antisense product. The mRNA₆₀ and mRNA₈₀ run-off transcripts supposedly spanned 60 and 80 nucleotides, respectively, on the copG-repB mRNA and lacked terminator-like structures at their 3'-termini. Probing of the sequence and conformation of the main products, along with modeling of their secondary structures, showed that both target transcripts were actually longer-than-expected, and contained a 3'-terminal hairpin wherein the extra nucleotides base-paired to the expected 3'-terminus of the corresponding run-off transcript. These longer products were proposed to arise from the RNA-dependent polymerizing activity of T7RNA polymerase on correct run-off transcripts primed by extremely short 3'-selfcomplementarity. Seizing of the target mRNA sequence complementary to the 5'-terminus of RNAII in a stable 3'-terminal hairpin generated by this activity seemed to cause a 3-fold decrease in the efficiency of binding to the antisense RNA.",
+  "authorString": "López-Aguilar C, del Solar G.",
+  "doi": "10.1016/j.plasmid.2013.02.005",
+  "isOpenAccess": "N",
+  "pmcid": "",
+  "pmid": "23541653",
+  "pubYear": "2013",
+  "title": "Probing the sequence and structure of in vitro synthesized antisense and target RNAs from the replication control system of plasmid pMV158."
+ },
+ "pmid30224735": {
+  "abstractText": "Insertional RNA editing has been observed and characterized in mitochondria of myxomycetes. The single subunit mitochondrial RNA polymerase adds nontemplated nucleotides co-transcriptionally to produce functional tRNA, rRNA and mRNAs with full genetic information. Addition of nontemplated nucleotides to the 3' ends of RNAs have been observed in polymerases related to the mitochondrial RNA polymerase. This activity has been observed with T7 RNA polymerase (T7 RNAP), the well characterized prototype of the single subunit polymerases, as a nonspecific addition of nucleotides to the 3' end of T7 RNAP transcripts in vitro. Here we show that this novel activity is an editing activity that can add specific ribonucleotides to 3' ends of RNA or DNA when oligonucleotides, able to form intramolecular or intermolecular hairpin loops with recessed 3' ends, are added to T7 RNA polymerase in the presence of at least one ribonucleotide triphosphate. Specific ribonucleotides are added to the recessed 3' ends through Watson-Crick base pairing with the non-base paired nucleotide adjacent to the 3' end. Optimization of this activity is obtained through alteration of the lengths of the 5'-extension, hairpin loop, and hairpin duplex. These properties define a T7 RNAP activity different from either transcriptional elongation or initiation.",
+  "authorString": "Sarcar SN, Miller DL.",
+  "doi": "10.1038/s41598-018-32231-6",
+  "isOpenAccess": "Y",
+  "pmcid": "PMC6141538",
+  "pmid": "30224735",
+  "pubYear": "2018",
+  "title": "A specific, promoter-independent activity of T7 RNA polymerase suggests a general model for DNA/RNA editing in single subunit RNA Polymerases."
+ }
+}

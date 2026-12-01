@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.40
+
+| Change | Cut |
+| --- | --- |
+| **The two reports the first pass of Q-027 knew only by their titles are read, as abstracts, and the count of twelve has its zero.** `lopezaguilar2013` found run-off transcripts "longer-than-expected" with a 3'-terminal hairpin and proposed the RNA-dependent activity of T7 RNA polymerase, an anomaly traced to a template; `sarcar2018` describes an activity that adds specific ribonucleotides to recessed 3' ends and calls it editing, which is something else than copying. Four reports recognised as copying, four met as an anomaly, four read as something else, **and none an origin that went unrecognised**, between 1973 and 2018 | neutral |
+| **The literature of the byproduct does not say that it is copied again, and does not know how long it is.** Of 26 records, 23 distinct works, a scan of the abstracts for *replicat* finds no match and for *amplif* one, on a designed replicon; the four that bear most on it say that dsRNA is 0.1 to 0.5 percent of transcribed RNA, that one of its two kinds arises from 3' extension of the run-off product, that the RNA-dependent activity "extends the complementary region formed by self-pairing", and that "the sizes of dsRNA byproducts are largely unknown". The measurement Q-027 needs is the one the people who handle the material say is not made. It does not show that none can be copied again | neutral |
+| Two bibliography entries at reading level abstract; the two abstracts and the 26 records of the query kept as received in `sources/abstracts/q027-second-2026-12-01.json`. Only four of the 26 were read through; the rest were scanned for words, and the pass says so | neutral |
+
 #### Version 5.39
 
 | Change | Cut |

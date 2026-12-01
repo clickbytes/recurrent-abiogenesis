@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 193 of the 241 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 195 of the 243 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 26 |
-| `abstract` | 128 |
+| `abstract` | 130 |
 | `search extract` | 14 |
 | `secondary` | 25 |
 | `unstated` | 48 |
@@ -170,6 +170,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lloyd2018`** — Lloyd, K. G. et al. (2018). Phylogenetically Novel Uncultured Microbial Cells Dominate Earth Microbiomes. mSystems 3, e00055-18. `[abstract]`
 - **`lomstein2012`** — Lomstein, B. A. et al. (2012). Endospore abundance, microbial growth and necromass turnover in deep sub-seafloor sediment. Nature 484, 101-104. `[abstract]`
 - **`lukasik2018`** — Lukasik, P. et al. (2018). Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas. Proc. Natl. Acad. Sci. USA 115, E226-E235. `[abstract]`
+- **`lopezaguilar2013`** — Probing the sequence and structure of in vitro synthesized antisense and target RNAs from the replication control system of plasmid pMV158 `[abstract]`
 - **`mackenzie2003`** — MacKenzie, D. I. et al. (2003). Estimating site occupancy, colonization, and local extinction when a species is detected imperfectly. Ecology. DOI 10.1890/02-3090. (Abstract. The multi-season occupancy model recommended for Q1, with detection probability as a separate parameter.) `[abstract]`
 - **`mackenzie2026`** — MacKenzie, L. E., Black, D. J. and Pal, R. (2026). Circularly polarized luminescence as a contingency assay for 'mirror life' bio-hazards. R. Soc. Open Sci. DOI 10.1098/rsos.260921. (Abstract, with an earlier author version in full. The primary reference the paper lacked; it proposes a screen and reports no detection.) `[abstract]`
 - **`machatzke2026`** — DNA affects the phenotype of fuel-dependent coacervate droplets `[full text]`
@@ -211,6 +212,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`salehiashtiani2001`** — Salehi-Ashtiani, K. and Szostak, J. W. (2001). In vitro evolution suggests multiple origins for the hammerhead ribozyme. Nature 414, 82-84. `[abstract]`
 - **`salehiashtiani2006`** — A genome-wide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene `[search extract]`
 - **`sanjuan2010`** — Sanjuan, R. et al. (2010). Viral mutation rates. J. Virol. 84, 9733-9748. Data tables maintained by the author. `[abstract]`
+- **`sarcar2018`** — A specific, promoter-independent activity of T7 RNA polymerase suggests a general model for DNA/RNA editing in single subunit RNA Polymerases `[abstract]`
 - **`schaeffer2022`** — Schaeffer, G. et al. (2022). Reactive multi-component replicators. (dagger)
 - **`schaible2024`** — Schaible, G. A. et al. (2024). Multicellular magnetotactic bacteria are genetically heterogeneous consortia with metabolically differentiated cells. PLoS Biol. 22, e3002638. (Abstract only.) `[abstract]`
 - **`scharf2016`** — Scharf, C. and Cronin, L. (2016). Quantifying the origins of life on a planetary scale. PNAS. DOI 10.1073/pnas.1523233113. (Full text. The one planetary-scale rate model with a building-block availability term; contemporary values are not estimated.) `[full text]`

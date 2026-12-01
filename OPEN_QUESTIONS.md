@@ -430,7 +430,7 @@ Closes when: A search of enzymology papers for reactions in which an RNA became 
 
 - [ ] Search terms designed around the words enzymologists would have used
 - [ ] Candidate reports collected with what their authors concluded
-- [ ] Count reported, including zero
+- [ ] Count reported, including zero (twelve reports and a zero, as abstracts; version 5.40)
 - [x] A first pass from the reference list of `rnatemplated2025`: ten reports, seven read as abstracts, and a count with its zero (version 5.25; the section of that version below)
 
 > ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.

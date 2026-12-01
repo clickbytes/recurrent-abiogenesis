@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.39**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.40**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -610,3 +610,13 @@ Both were filled from the record alone and say what it lacks. What they leave:
 - **[work] Identify the publication that gives 70,000 years for tuberculosis as an assumed age.** The abstract of `bos2014` states it as an estimate from modern genomes, and Q-044 asks for the assumed age *in circulation* and where it comes from.
 - **[work] Direction of the lentivirus case.** If the dated-sample age is the biased one there, clue 10.5's reading of it is wrong in direction and the clue is to be corrected in its own pass.
 - **[work] Section 19.2's base rate is not restated in the section.** It is restated in Q-045; the section stays as it is until a specific closure is shown to rest on evidence that cannot distinguish the two cases.
+
+
+## Stage five: the second pass of Q-027 (version 5.40)
+
+The two unread candidates are read and the impurity literature is scanned. What it leaves:
+
+- **[work] Only four of the 26 abstracts of the impurity literature were read through,** the others scanned for *replicat* and *amplif*. A reading of the rest is a few hours and could change what is said of how often the byproduct is described as copied.
+- **[work] The sizes of the byproducts are the measurement Q-027 and Q-016 both need.** The 2024 paper says they are largely unknown; the immuno-northern it describes would give a size distribution of the product that a hairpin could be copied from, in someone's laboratory.
+- **[work] `sarcar2018` is open access and was read as an abstract.** Its full text would say whether the additions it calls editing follow the hairpin's own sequence, which is what separates it from the templated extension of the first group.
+- **[work] The table of the first pass says ten reports in the text that follows it and the pass now says twelve.** The first pass is left as it was, and the second restates the count.

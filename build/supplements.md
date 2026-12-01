@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.40
+
+| Change | Cut |
+| --- | --- |
+| **The two reports the first pass of Q-027 knew only by their titles are read, as abstracts, and the count of twelve has its zero.** `lopezaguilar2013` found run-off transcripts "longer-than-expected" with a 3'-terminal hairpin and proposed the RNA-dependent activity of T7 RNA polymerase, an anomaly traced to a template; `sarcar2018` describes an activity that adds specific ribonucleotides to recessed 3' ends and calls it editing, which is something else than copying. Four reports recognised as copying, four met as an anomaly, four read as something else, **and none an origin that went unrecognised**, between 1973 and 2018 | neutral |
+| **The literature of the byproduct does not say that it is copied again, and does not know how long it is.** Of 26 records, 23 distinct works, a scan of the abstracts for *replicat* finds no match and for *amplif* one, on a designed replicon; the four that bear most on it say that dsRNA is 0.1 to 0.5 percent of transcribed RNA, that one of its two kinds arises from 3' extension of the run-off product, that the RNA-dependent activity "extends the complementary region formed by self-pairing", and that "the sizes of dsRNA byproducts are largely unknown". The measurement Q-027 needs is the one the people who handle the material say is not made. It does not show that none can be copied again | neutral |
+| Two bibliography entries at reading level abstract; the two abstracts and the 26 records of the query kept as received in `sources/abstracts/q027-second-2026-12-01.json`. Only four of the 26 were read through; the rest were scanned for words, and the pass says so | neutral |
+
 #### Version 5.39
 
 | Change | Cut |
@@ -2642,7 +2650,7 @@ Cheap, and it tests the second of the audit's three challenges: that the boundar
 
 - [ ] Search terms designed around the words enzymologists would have used
 - [ ] Candidate reports collected with what their authors concluded
-- [ ] Count reported, including zero
+- [ ] Count reported, including zero (twelve reports and a zero, as abstracts; version 5.40)
 - [x] A first pass from the reference list of `rnatemplated2025`: ten reports, seven read as abstracts, and a count with its zero (version 5.25; the section of that version below)
 
 #### Caveat
@@ -2704,6 +2712,27 @@ Two candidates that the reference list did not hold, each known by its title alo
 **What the search adds is the size of the drawer.** One narrow phrase returns 26 papers, most of them recent, about getting rid of RNA that a polymerase made on RNA while it was meant to be copying DNA, and patents exist for reducing *aberrant products*. The product this question looks for is not hidden in that literature: it is named in titles, as an impurity. What that literature does not ask is whether any of it goes on to be copied again, and nothing read here says that it does.
 
 It is no evidence about what was thrown away before a paper was written, which is where an event filed as an artefact would be.
+
+#### Second pass, version 5.40 (1 December 2026): the two reports read, and the impurity literature read as abstracts
+
+**The two reports that the search of version 5.25 knew only by their titles are now read, as abstracts** (`lopezaguilar2013` and `sarcar2018`, kept in `sources/abstracts/q027-second-2026-12-01.json`, the second open access).
+
+| Group | Report | Polymerase | In its authors' words | Read here as |
+| --- | --- | --- | --- | --- |
+| Met as an anomaly and traced to a template | `lopezaguilar2013` | phage T7 | the target transcripts "were actually longer-than-expected, and contained a 3'-terminal hairpin wherein the extra nucleotides base-paired to the expected 3'-terminus"; the longer products "were proposed to arise from the RNA-dependent polymerizing activity of T7RNA polymerase" | abstract |
+| Read as something else | `sarcar2018` | phage T7 | an activity that "can add specific ribonucleotides to 3' ends of RNA or DNA" through "Watson-Crick base pairing with the non-base paired nucleotide adjacent to the 3' end", which the authors call editing and which "define a T7 RNAP activity different from either transcriptional elongation or initiation" | abstract |
+
+**The count, with its zero, restated.** Twelve reports between 1973 and 2018, before the paper of 2025: four recognised as copying when published, four met as an anomaly and traced to a template, four read as something else. **None is an origin that went unrecognised.** The two added do not change what the first pass said: an extension on the RNA's own end, seen on benches and given another name. Both are 3' extensions on a transcript's own end, the first of the three achievements Q-016 keeps apart.
+
+**The impurity literature, read as abstracts.** The query of 26 records, which the first pass had read by title, returns 26 records that are 23 distinct works, since three are preprints of papers that are also in the list. A scan of all 26 abstracts for *replicat* finds no match, and for *amplif* one, an abstract about self-amplifying messenger RNA, which is a designed replicon; the four that bear most on the route were read. **None says that an RNA made by this route was copied again.** What they say of the route:
+
+- two kinds of by-product, in the words of `pmid31900329`, "one arising from 3' extension of the run-off product and one formed by the production of antisense RNAs", the second by a promoter-independent initiation at a DNA end (`pmid29534222`);
+- of the RNA-dependent activity, in `pmid40029004` (2025), "The terminal transferase activity adds several nucleotides to the terminus of RNAs, while the RDRP activity extends the complementary region formed by self-pairing", and engineered polymerases that lower both;
+- of how much, in `pmid38785136`, "Levels of dsRNA are typically 0.1%-0.5% of total transcribed RNA", and **"the sizes of dsRNA byproducts are largely unknown"**.
+
+**What it adds.** The thing Q-027 looks for is named, measured as a fraction of product, and engineered away, in a literature of dozens of papers written to get rid of it; and the one fact about it that the question needs, how long those products are, is what the 2024 paper says is largely unknown. This does not show that none can be copied again. It shows where the measurement would be taken, and that the people who handle the material have not taken it.
+
+**What this pass is not.** All of it is read at the level of abstracts, and only four of the 26 were read through; the rest were scanned for words. It is one query of one service, and the product that an event filed as an artefact leaves behind is the product that is discarded.
 
 ### Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 
