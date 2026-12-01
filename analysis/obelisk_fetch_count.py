@@ -127,9 +127,18 @@ def fetch(url, path, md5_archive, log):
     return None, None
 
 
+def inside(path, folder):
+    """Is `path` the folder or within it? Two paths on different drives share nothing, which os.path.commonpath
+    reports by raising: the first run of this script with a work folder on another drive stopped on that."""
+    try:
+        return os.path.commonpath([os.path.abspath(path), os.path.abspath(folder)]) == os.path.abspath(folder)
+    except ValueError:
+        return False
+
+
 def run_all(work, runs):
     work = os.path.abspath(work)
-    if os.path.commonpath([work, os.path.dirname(HERE)]) == os.path.dirname(HERE):
+    if inside(work, os.path.dirname(HERE)):
         raise SystemExit("WORK must be outside the repository: the read files are large and are not kept")
     os.makedirs(work, exist_ok=True)
     seeds_path = os.path.join(work, "seeds.txt")
@@ -202,7 +211,10 @@ def self_test():
               ("the kept file has no carriage returns", "\r" not in text),
               ("a file with no matching read gives an empty file and grep's exit 1", rcs_empty == (0, 1) and empty_size == 0),
               ("a run with one read file is mate 1 and has no mate 2", [j[1] for j in single] == ["1"]),
-              ("a run with a pair is mates 1 and 2", [j[1] for j in pair] == ["1", "2"])]
+              ("a run with a pair is mates 1 and 2", [j[1] for j in pair] == ["1", "2"]),
+              ("a folder within the repository is inside it", inside(os.path.join(os.path.dirname(HERE), "analysis", "x"), os.path.dirname(HERE))),
+              ("a folder beside the repository is not", not inside(os.path.join(os.path.dirname(os.path.dirname(HERE)), "elsewhere"), os.path.dirname(HERE))),
+              ("a folder on another drive is not, and does not stop the run", not inside(("C:" if os.path.splitdrive(HERE)[0].upper() != "C:" else "E:") + os.sep + "work", os.path.dirname(HERE)))]
     for name, good in checks:
         print("  %s %s" % ("ok  " if good else "FAIL", name))
         bad += not good
