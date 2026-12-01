@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.64
+
+| Change | Cut |
+| --- | --- |
+| **Step 1 of the programme can be met by the rate alone.** Read against the rates the paper holds, every clade whose sequences are not saturated is younger than 100,000 years, since a clade would fail only at a rate 179 to 1,213 times lower. The hit as Section 18.1 words it separates the clades that can be dated from those that cannot and says nothing about an origin; stated for viroid-like RNAs only, as no rate is held for obelisks or mycoviroids. A prediction recorded before any clade is assembled | against |
+| **A negative at the threshold of step 2 can speak only for an origin within about two centuries.** At 40 columns and 85 percent identity a precursor held fixed is found only within 33 to 224 years of the replicon's origin at the rates held. The absence in the helper and four assemblies stays as written; for an older origin it was expected | against |
+| Q-033 is left open to the measurement (decision 3); the rate model of Section 25.2 stays as a known defect, not repaired (decision 18). Neither changes the paper. The wording of the hits in Section 18.1 is not changed, being a decision of its own | neutral |
+
 #### Version 5.63
 
 | Change | Cut |

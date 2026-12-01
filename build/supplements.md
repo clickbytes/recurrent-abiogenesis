@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.64
+
+| Change | Cut |
+| --- | --- |
+| **Step 1 of the programme can be met by the rate alone.** Read against the rates the paper holds, every clade whose sequences are not saturated is younger than 100,000 years, since a clade would fail only at a rate 179 to 1,213 times lower. The hit as Section 18.1 words it separates the clades that can be dated from those that cannot and says nothing about an origin; stated for viroid-like RNAs only, as no rate is held for obelisks or mycoviroids. A prediction recorded before any clade is assembled | against |
+| **A negative at the threshold of step 2 can speak only for an origin within about two centuries.** At 40 columns and 85 percent identity a precursor held fixed is found only within 33 to 224 years of the replicon's origin at the rates held. The absence in the helper and four assemblies stays as written; for an older origin it was expected | against |
+| Q-033 is left open to the measurement (decision 3); the rate model of Section 25.2 stays as a known defect, not repaired (decision 18). Neither changes the paper. The wording of the hits in Section 18.1 is not changed, being a decision of its own | neutral |
+
 #### Version 5.63
 
 | Change | Cut |
@@ -3368,6 +3376,10 @@ The author's claim that some systems reproduce very rarely is therefore not free
 
 Raised in version 5.0 from the author's observation that something recorded as extinct may have been eaten before it could evolve further. Consumption was already in the rate model and in a variant; what was missing was the same term acting after propagation, and what it does to detectability.
 
+#### Left open to the measurement, version 5.64
+
+The author decided on 1 December 2026 to leave open whether Line 11 asserts incapacity or removal until it is measured. The paper says so already (Section 3, version 5.61): it does not choose between the two readings and says which depends on this question. The first measurement is a loss rate for sediment, for which no figure exists.
+
 ### Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
 
 **Status:** open · **Needs:** data · **Threads:** T-07, T-08
@@ -4213,6 +4225,14 @@ The second instance of step 2, the series GSE63586, is not in this question: it 
 
 **What it does not say.** The cultivar of the experiment, Ky 14, is none of these assemblies, so this is an absence in other cultivars of the same species and not in the host. A screen on words of 16 nucleotides finds only alignments that contain an exact run of 16, and a precursor diverged below the threshold, or by more than about 15 percent over 40 nucleotides, is not seen by it. The helper half (version 5.44) and this half together say that no stretch of 40 nucleotides at 85 percent was found in the three RNAs of the helper or in the assemblies screened, and **that is not a statement that the satellite has no precursor.** Section 23.1 is extended by what both halves say, in its own pass.
 
+#### What a negative can say, read against a number, version 5.64 (1 December 2026)
+
+The author asked on 1 December 2026 whether the hit that Section 18.1 names for step 2 is the one the paper wants. The hit is *a replicon with no precursor that replicated, where the method would have found one*, and the second half is the power of the threshold. `analysis/programme_steps.py` reads it. A replicon that arose from a precursor held fixed in the host still shares at least 85 percent identity with it only until it has changed at 15 percent of its sites, which at the rates held takes **156 to 224 years at the viroid rates and 33 to 135 years at the hepatitis delta rates.** Beyond that the 40-column, 85-percent threshold of this question cannot find the precursor, however real it was.
+
+**What it means for the result of this question.** The absence found in the helper and in the four assemblies (versions 5.44 and 5.52) can speak only for an origin within about two centuries, and only if the satellite changed at a rate like these, which is assumed, since a satellite has its own rate and none is held here. For an older origin the absence was expected. The result stays as it was written, a stretch not found and not a statement that the satellite has no precursor, and the hit of step 2 is **met by the age of the replicon alone** for any replicon older than that window.
+
+**What this pass does not do.** It does not change the wording of the hit in Section 18.1 or the thresholds, which were fixed before the comparison and stay as they were.
+
 ### Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
 
 **Status:** proposed · **Needs:** data · **Threads:** T-03, T-10
@@ -4247,6 +4267,18 @@ Not run. The obelisk sequences are public (Zheludev et al. 2024); sequence sets 
 #### Caveat
 
 A within-host rate applied to a lineage is an assumption, and a molecular clock for a recombining or host-switching RNA may not exist at all. Nothing in this question dates an origin: it dates, or fails to date, a clade, and a clade is what is left of descent after the horizon.
+
+#### Read against a number, version 5.64 (1 December 2026)
+
+The author asked on 1 December 2026 whether the hit that Section 18.1 names for step 1 is the one the paper wants, and to read it against a number. `analysis/programme_steps.py` does the arithmetic, from the rates the paper already holds and from nothing else (its header gives the assumptions).
+
+**Result.** At the rates held, the hit is met by the rate alone. A clade whose sequences are not saturated has an age bound of at most 560 years at the slowest viroid rate held, 391 at the fastest, 338 and 82 for the two ends of the hepatitis delta rates, so it is younger than 100,000 years whatever its origin. For a clade to fail the hit, its rate would have to lie below 3.75 x 10^-6 per site per year for the largest possible distance, which is **179 to 1,213 times lower than the rates held.** So the step as written separates the clades that can be dated from the ones that cannot, and says nothing about an origin.
+
+**What this settles of the question's last-but-one step, and what it does not.** It is stated for the one class that has a rate, the viroid-like RNAs, and only if a within-host rate may be applied to a lineage, which the caveat below says is an assumption. For the obelisks and the mycoviroids no rate is held, so the step is not answered for them.
+
+**A prediction, written before any clade is assembled.** Every clade of viroid-like RNAs that this question assembles, and whose sequences are not saturated, will be bounded below 1,000 years. A clade bounded above 100,000 years would need a rate below 3.75 x 10^-6, and would be a result about the rate and not about the origin. The prediction is dated 1 December 2026; no clade has been assembled.
+
+**What this pass does not do.** It does not change the wording of the hit in Section 18.1, which is a reformulation of a criterion and a decision of its own, and it does not date any clade.
 
 ### Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
 

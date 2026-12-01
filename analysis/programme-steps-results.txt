@@ -1,0 +1,18 @@
+Step 1: a clade younger than 100000 years
+  the rate below which a clade would NOT be younger than that, per largest distance d:
+    d = 0.05  ->  rate below 2.50e-07 per site per year
+    d = 0.10  ->  rate below 5.00e-07 per site per year
+    d = 0.25  ->  rate below 1.25e-06 per site per year
+    d = 0.75  ->  rate below 3.75e-06 per site per year
+  the horizon at each rate held (largest distance 0.75, age bound d / 2r), and how many times the rate exceeds
+  the slowest rate at which a saturated clade would still be younger than the hit:
+    viroid, within host, low         rate 6.70e-04  horizon     560 years     179 times the floor 3.75e-06
+    viroid, within host, high        rate 9.60e-04  horizon     391 years     256 times the floor 3.75e-06
+    hepatitis delta, region, low     rate 1.11e-03  horizon     338 years     296 times the floor 3.75e-06
+    hepatitis delta, region, high    rate 4.55e-03  horizon      82 years    1213 times the floor 3.75e-06
+
+Step 2: the time in which a replicon still shares at least 85 percent identity with a precursor held fixed
+    viroid, within host, low         rate 6.70e-04  window    224 years
+    viroid, within host, high        rate 9.60e-04  window    156 years
+    hepatitis delta, region, low     rate 1.11e-03  window    135 years
+    hepatitis delta, region, high    rate 4.55e-03  window     33 years

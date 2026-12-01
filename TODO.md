@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.63**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.64**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -912,3 +912,12 @@ What remains for the author, of the 23 items of the list: 3, 5, 8, 9, 10, 15 to 
 - **Item 19, Figures 2, 4 and 5: Figure 4 withdrawn; 2 and 5 stay as missing data.** The table of 50 rates and the seven counts are what would let them be drawn.
 
 What remains for the author, of the 23 items of the list: 3, 9, 10, 16 to 18 and 20, the twelve cited entries without an identifier, and the full texts.
+
+
+## Taken by the author on 1 December 2026, fifth set (version 5.64)
+
+- **Item 3, incapacity or removal (Q-033): left open to the measurement.** A note in the question.
+- **Item 16, the hits of steps 1 and 2 of the programme: read against numbers.** Both are met by the rate or the age alone; see Q-047 and Q-046 and `analysis/programme_steps.py`.
+- **Item 18, the rate model: left as a known defect.** Section 25.2 already says it is not repaired.
+- **[work] The wording of the hits of steps 1 and 2 in Section 18.1 is owed** in its own pass, since changing a criterion is a decision; this pass found the gap and did not fill it.
+- **Item 10, the 28 clues that no conjecture rests on: the author said yes, each is to get a conjecture or a written reason.** Done in the next version.
