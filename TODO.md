@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.61**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.62**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -892,3 +892,13 @@ What remains for the author: items 3 to 20 and 22 of the list, the twelve cited 
 - **Item 13, the construct: stated in Section 24.7, without a conjecture of its own.**
 
 What remains for the author, of the 23 items of the list: 3, 5, 6, 8, 9, 10, 12, 14 to 20 and 22, the twelve cited entries without an identifier, and the full texts.
+
+
+## Taken by the author on 1 December 2026, third set (version 5.62)
+
+- **Item 6, the memory of earlier versions in the main text: keep the struck-through claims in place.** The rule that a wrong claim is never deleted stands in its visible form; the reading edition already prints the clean text.
+- **Item 12, a supplement for decisions: no.** The 97 headings and 55 KB of decisions, threads and entries stay rendered by nothing, a declared gap.
+- **Item 14, the blocks of Q-039: Q-040 and Q-038 only.** Edges cut in Q-042, Q-043, Q-044, Q-045 and Q-039; Q-038 gains the edge to Q-039.
+- **Item 22, the word *stage*: leave both, defined separately.** One sentence in Section 27.3.
+
+What remains for the author, of the 23 items of the list: 3, 5, 8, 9, 10, 15 to 20, the twelve cited entries without an identifier, and the full texts.

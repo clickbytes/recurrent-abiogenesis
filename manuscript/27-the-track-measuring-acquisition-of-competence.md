@@ -49,6 +49,8 @@ The primary axis of the measurement is *cis* against *trans*: whether the produc
 
 ### 27.3 Four stages, in order of cost
 
+*Stage* in this section means a stage of this measurement programme, numbered 0 to 3 in order of cost. It is not a step of the axis of D-0030 (formation, maintenance, heredity, lineage), for which the field of the index of objects is also named `stage`; each use is defined where it is introduced, and the two are not the same ladder (added in version 5.62, on the author's decision, D-0027).
+
 **Stage 0 — archaeology. Done as far as this project can reach.** It was meant to establish what two papers from 1973 and 2001 had shown. Their abstracts were obtained and settled that the project's measurement was not made in 2001; three further reports were read in full for the *cis* and *trans* question (Q-028). The full texts of the 1973, 1991, 1994 and 2001 papers remain unreachable without a browser session or institutional access, which is recorded in Q-021 with every route tried.
 
 **Stage 1 — the rate, in vitro. A first measurement, and it has not been made.** No measured rate of acquisition exists in this literature from anyone. The closest precedent reports a frequency with no time in it:

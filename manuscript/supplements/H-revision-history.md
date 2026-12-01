@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.62
+
+| Change | Cut |
+| --- | --- |
+| **Q-039 is blocked by Q-040 and Q-038 only,** and not by six questions. The author's answer to decision 14: four of the six have had a first pass and the table is made; their edges are cut in the five files, Q-042 still reaching Q-039 through Q-038. The table is not made complete by it | neutral |
+| **The word *stage* is defined in Section 27.3 as a stage of the measurement programme and said not to be a step of the axis of D-0030,** the field of the index being named `stage` as well (decision 22, D-0027). Both uses stay | neutral |
+| **The main text keeps its struck-through claims in place, and the decisions, threads and index of objects get no supplement** (decisions 6 and 12). Nothing changes; the 97 headings and 55 KB of those kinds stay rendered by nothing, a declared gap | neutral |
+
 #### Version 5.61
 
 | Change | Cut |

@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.62
+
+| Change | Cut |
+| --- | --- |
+| **Q-039 is blocked by Q-040 and Q-038 only,** and not by six questions. The author's answer to decision 14: four of the six have had a first pass and the table is made; their edges are cut in the five files, Q-042 still reaching Q-039 through Q-038. The table is not made complete by it | neutral |
+| **The word *stage* is defined in Section 27.3 as a stage of the measurement programme and said not to be a step of the axis of D-0030,** the field of the index being named `stage` as well (decision 22, D-0027). Both uses stay | neutral |
+| **The main text keeps its struck-through claims in place, and the decisions, threads and index of objects get no supplement** (decisions 6 and 12). Nothing changes; the 97 headings and 55 KB of those kinds stay rendered by nothing, a declared gap | neutral |
+
 #### Version 5.61
 
 | Change | Cut |
@@ -3692,6 +3700,10 @@ Made before the six questions that block this one are closed, and from what the 
 #### Stated in the paper, version 5.61
 
 The author decided on 1 December 2026 that the construct is stated in Section 24.7 beside the two questions that would do most, **as a conjunction of four links documented separately and not together, whose last link no question can yet fill, and without a conjecture of its own.** The paragraph is in the section. This question stays where it stands: the table for the candidates of the index and the carrying of any complete row to step 2 are still to do, and no row is complete.
+
+#### Re-blocked in version 5.61, on the author's decision
+
+Q-039 was blocked by six questions, Q-040, Q-042, Q-043, Q-044, Q-045 and Q-038, and four of them (Q-042, Q-043, Q-044, Q-045) have had a first pass and its table is made. The author decided on 1 December 2026 that it is blocked by **Q-040 and Q-038 only.** The other four stay what they were, questions whose results the table uses, and their edges to this question are cut. Q-042 still blocks Q-038, so that its result reaches this question through that one. **What this does not do:** it does not make the table complete or any of the four answered; it makes the graph say what the question actually waits for.
 
 ### Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 

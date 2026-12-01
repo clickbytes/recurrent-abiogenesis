@@ -40,14 +40,6 @@ Q-023  Do the laboratory products share a recognisable property?
   └─ unblocks Q-024  Does the density of a competence signature predict where…
 Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-020  Which presences and absences in the public data can be…
-Q-043  Is being left unplaced a property of the object or of the effort…
-  └─ unblocks Q-039  Is there one object for which all four links of the…
-Q-042  What is the longest functional structure recoverable twice from…
-  └─ unblocks Q-038  Inside a group joined by its form, is the members'…
-  └─ unblocks Q-039  Is there one object for which all four links of the…
-Q-044  For every lineage with both an assumed and a measured age, what is…
-  └─ unblocks Q-008  Has the rate ever been zero?
-  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
@@ -56,17 +48,21 @@ Q-031  On a soda lake shore watched through one re-flooding, does a…
   └─ unblocks Q-026  What is the effective exposure of every search ever run?
 Q-032  Has any single particle or microgel been watched keeping an activity…
   └─ unblocks Q-029  Does conditional replication make this paper's category of…
+Q-038  Inside a group joined by its form, is the members' likeness nested,…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-040  Which features shared by all known life follow from chemistry, and…
   └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
-Q-045  Of the candidates closed against a separate origin, what closed…
-  └─ unblocks Q-039  Is there one object for which all four links of the…
+Q-042  What is the longest functional structure recoverable twice from…
+  └─ unblocks Q-038  Inside a group joined by its form, is the members'…
+Q-044  For every lineage with both an assumed and a measured age, what is…
+  └─ unblocks Q-008  Has the rate ever been zero?
 Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-014, Q-035, Q-036, Q-038, Q-046, Q-047, Q-048, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-043, Q-014, Q-035, Q-036, Q-045, Q-046, Q-047, Q-048, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -254,24 +250,6 @@ Closes when: E in litre-years, or an equivalent unit, for each published search 
 > ⚠ Exposure is not volume: it needs the suitable fraction and the detection floor, and both are the subject of other questions (Q-020, Section 25.1). An exposure computed from volume alone would reproduce the error of the scale argument, which Section 8.1 already concedes.
 
 Full entry: [`questions/Q-026.md`](questions/Q-026.md)
-
-### [ ] Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
-
-**open** · threads T-13, T-04 · unblocks Q-039
-
-The question: The run of Q-037 in version 5.29 produced a result nobody had predicted, and it is the reason for this question. The catalogue of viruses does not file the small replicators this paper relies on into a wrong group. **It declines to file them at all.** In the list of 2018b the 32 viroid species and the one species of the genus *Deltavirus* were placed in Riboviria, the realm of RNA viruses that encode their own…
-
-Closes when: From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. **The unplaced set per release**, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. **Its fate**: of the species…
-
-- [x] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated (version 5.38, `--unplaced`)
-- [x] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated (absent: between revisions almost nothing moves, at them almost everything does)
-- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; not listed by species, no proposal read)
-- [x] Whether the unplaced set is concentrated in small replicators or spread across the catalogue (enriched thirty-four times, and not the main residue)
-- [x] The consequence written into Section 21, including the case where the set empties steadily (version 5.38)
-
-> ⚠ One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge. And an object's placement is not a claim about its origin, which D-0008…
-
-Full entry: [`questions/Q-043.md`](questions/Q-043.md)
 
 ### [ ] Q-004 · Does protein-state heredity occur outside cells?
 
@@ -473,47 +451,23 @@ Closes when: For every pair of consecutive master species lists of the Internati
 
 Full entry: [`questions/Q-037.md`](questions/Q-037.md)
 
-### [ ] Q-042 · What is the longest functional structure recoverable twice from independent random pools?
+### [ ] Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
 
-**proposed** · threads T-12 · unblocks Q-038, Q-039
+**open** · threads T-13, T-04
 
-The question: Line 12 turns on a length. At the scale of a short motif, independent selections arrive at the same structure, demonstrated in a test tube. At the scale of a ribosomal RNA, about 1,500 nucleotides, they cannot: the number of sequences of that length is beyond any pool. Between the two lies a threshold, and **the objects this paper relies on sit in the unmeasured interval**: a viroid at 399 nucleotides, an obelisk…
+The question: The run of Q-037 in version 5.29 produced a result nobody had predicted, and it is the reason for this question. The catalogue of viruses does not file the small replicators this paper relies on into a wrong group. **It declines to file them at all.** In the list of 2018b the 32 viroid species and the one species of the genus *Deltavirus* were placed in Riboviria, the realm of RNA viruses that encode their own…
 
-Closes when: Independent in vitro selections from separate random pools, run for a defined activity, with the longest structure recovered more than once reported as a length. Published selections may already supply part of it: every selection that recovered a known motif from a random pool is one trial, and…
+Closes when: From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. **The unplaced set per release**, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. **Its fate**: of the species…
 
-- [ ] The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one
-- [ ] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion
-- [ ] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly
-- [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
-- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
-- [x] A first search for published selections, with its queries, kept as received
-- [ ] The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
+- [x] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated (version 5.38, `--unplaced`)
+- [x] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated (absent: between revisions almost nothing moves, at them almost everything does)
+- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; not listed by species, no proposal read)
+- [x] Whether the unplaced set is concentrated in small replicators or spread across the catalogue (enriched thirty-four times, and not the main residue)
+- [x] The consequence written into Section 21, including the case where the set empties steadily (version 5.38)
 
-> ⚠ A structure recovered twice from random pools under selection is recovered under conditions chosen to recover it. Nature has no experimenter, and a threshold measured this way is an upper bound on what convergence can reach, not a statement that it reaches it anywhere. And a length is not a diagnosis. Even above the threshold, a shared structure at 400 nucleotides is consistent with descent as well as with…
+> ⚠ One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge. And an object's placement is not a claim about its origin, which D-0008…
 
-Full entry: [`questions/Q-042.md`](questions/Q-042.md)
-
-### [ ] Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
-
-**proposed** · threads T-10 · unblocks Q-008, Q-039
-
-The question: Line 10 says that age is assumed more often than measured. Section 13.2 gives the strong form of the argument, which survived review: a molecular clock needs a calibration, bacteria have almost none of their own, and for most microbial and replicator lineages **no number of years has ever been measured**. The sources are read in full or at abstract level and say it in their own words: "Because bacteria do not have…
-
-Closes when: A table, one row per lineage, with: - the **assumed** age in circulation and the publication it comes from; - the **calibration chain** behind it, to its anchor: a fossil of a host, a geological event, a rate borrowed from another domain of life, or another molecular estimate. Section 13.2 already…
-
-- [ ] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side
-- [ ] For each, the assumed age and its publication, read at least as an abstract
-- [ ] Each calibration chain followed to its anchor, and the anchor's kind recorded; chains with no independent anchor counted
-- [ ] The ratio reported per lineage and as a distribution, with the direction of each
-- [ ] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it
-- [x] The set of lineages fixed in advance, from the record: one, the tuberculosis bacterium (clue 10.3)
-- [ ] For each, the assumed age and its publication read at least as an abstract (the abstracts of `bos2014` and `sabin2020` are held; the publication that gives *70,000 years* as an assumed age and not as an estimate of `bos2014` is not identified)
-- [ ] Each calibration chain followed to its anchor
-- [ ] The ratio per lineage and as a distribution (one lineage only so far)
-
-> ⚠ The set of lineages with a measured age is small and selected: material is dated where it survives and where someone looked, which is pathogens of humans and their hosts. A ratio measured on that set does not transfer to a viroid, and the entities this paper cares about are precisely those with neither an assumed nor a measured age. For them the answer is already known and is not a ratio: no age at all. And Section…
-
-Full entry: [`questions/Q-044.md`](questions/Q-044.md)
+Full entry: [`questions/Q-043.md`](questions/Q-043.md)
 
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
@@ -582,6 +536,24 @@ Closes when: - A published single-object time series with activity and compositi
 
 Full entry: [`questions/Q-032.md`](questions/Q-032.md)
 
+### [ ] Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
+
+**proposed** · threads T-12, T-13 · unblocks Q-039
+
+The question: The first link of the hypothesis the author put on 1 December 2026: new beginnings come to look like what already exists, because few forms are possible (Line 12). If that happens, somewhere a group of small replicators is held together by a shared form, a rod-like fold or a self-cleaving motif, while its members do not descend from one another. There is a way to tell the two apart that does not need a date.…
+
+Closes when: For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that…
+
+- [ ] One group chosen and the comparison set specified, before any computation
+- [ ] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking
+- [ ] The test run on the chosen group, and the result recorded whichever way it comes out
+- [ ] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
+- [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
+
+> ⚠ Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a…
+
+Full entry: [`questions/Q-038.md`](questions/Q-038.md)
+
 ### [ ] Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 
 **proposed** · threads T-12, T-07 · unblocks Q-039 · blocked by Q-041
@@ -617,28 +589,47 @@ Closes when: For the methods that have surveyed codes at scale, taken from their
 
 Full entry: [`questions/Q-041.md`](questions/Q-041.md)
 
-### [ ] Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
+### [ ] Q-042 · What is the longest functional structure recoverable twice from independent random pools?
 
-**proposed** · threads T-13, T-14 · unblocks Q-039
+**proposed** · threads T-12 · unblocks Q-038
 
-The question: The strongest single statement against this paper is its own: **zero of seven.** Of seven candidates for an independent or non-canonical origin examined historically, none resolved in favour of independent origin. Two closed as artefact, one as experimental error, four as descent, and three of the four closed because wider sampling found the missing relatives (Section 19.2). The paper states it as a prior and tells…
+The question: Line 12 turns on a length. At the scale of a short motif, independent selections arrive at the same structure, demonstrated in a test tube. At the scale of a ribosomal RNA, about 1,500 nucleotides, they cannot: the number of sequences of that length is beyond any pool. Between the two lies a threshold, and **the objects this paper relies on sit in the unmeasured interval**: a viroid at 399 nucleotides, an obelisk…
 
-Closes when: For each of the seven, from the record of how it was closed: 1. **What closed it**: a relative found by sequence, a relative found by structure, a control that reproduced the result without life, a reanalysis of the original data, or a direct observation of descent. 2. **Whether the method…
+Closes when: Independent in vitro selections from separate random pools, run for a defined activity, with the longest structure recovered more than once reported as a length. Published selections may already supply part of it: every selection that recovered a known motif from a random pool is one trial, and…
 
-- [ ] The seven identified by name from Supplement D.5 and Section 19.2, with the version that closed each
-- [ ] For each, the four points above filled from the record and from the source that closed it
-- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
-- [ ] Any closure that no outcome could have failed marked as a decision rather than a test
-- [x] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out (version 5.60)
-- [x] The seven identified by name from Supplement D.5, with the year each closed
-- [ ] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two)
-- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
-- [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
-- [x] The base rate restated in Section 19.2 (version 5.60: zero of six closed, one open, in the section too)
+- [ ] The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one
+- [ ] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion
+- [ ] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly
+- [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
+- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
+- [x] A first search for published selections, with its queries, kept as received
+- [ ] The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
 
-> ⚠ This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases. And the asymmetry runs the other way too. Three of the seven…
+> ⚠ A structure recovered twice from random pools under selection is recovered under conditions chosen to recover it. Nature has no experimenter, and a threshold measured this way is an upper bound on what convergence can reach, not a statement that it reaches it anywhere. And a length is not a diagnosis. Even above the threshold, a shared structure at 400 nucleotides is consistent with descent as well as with…
 
-Full entry: [`questions/Q-045.md`](questions/Q-045.md)
+Full entry: [`questions/Q-042.md`](questions/Q-042.md)
+
+### [ ] Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
+
+**proposed** · threads T-10 · unblocks Q-008
+
+The question: Line 10 says that age is assumed more often than measured. Section 13.2 gives the strong form of the argument, which survived review: a molecular clock needs a calibration, bacteria have almost none of their own, and for most microbial and replicator lineages **no number of years has ever been measured**. The sources are read in full or at abstract level and say it in their own words: "Because bacteria do not have…
+
+Closes when: A table, one row per lineage, with: - the **assumed** age in circulation and the publication it comes from; - the **calibration chain** behind it, to its anchor: a fossil of a host, a geological event, a rate borrowed from another domain of life, or another molecular estimate. Section 13.2 already…
+
+- [ ] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side
+- [ ] For each, the assumed age and its publication, read at least as an abstract
+- [ ] Each calibration chain followed to its anchor, and the anchor's kind recorded; chains with no independent anchor counted
+- [ ] The ratio reported per lineage and as a distribution, with the direction of each
+- [ ] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it
+- [x] The set of lineages fixed in advance, from the record: one, the tuberculosis bacterium (clue 10.3)
+- [ ] For each, the assumed age and its publication read at least as an abstract (the abstracts of `bos2014` and `sabin2020` are held; the publication that gives *70,000 years* as an assumed age and not as an estimate of `bos2014` is not identified)
+- [ ] Each calibration chain followed to its anchor
+- [ ] The ratio per lineage and as a distribution (one lineage only so far)
+
+> ⚠ The set of lineages with a measured age is small and selected: material is dated where it survives and where someone looked, which is pathogens of humans and their hosts. A ratio measured on that set does not transfer to a viroid, and the entities this paper cares about are precisely those with neither an assumed nor a measured age. For them the answer is already known and is not a ratio: no age at all. And Section…
+
+Full entry: [`questions/Q-044.md`](questions/Q-044.md)
 
 ### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 
@@ -690,27 +681,9 @@ Closes when: - The table above completed from the records, each cell citing the 
 
 Full entry: [`questions/Q-036.md`](questions/Q-036.md)
 
-### [ ] Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
-
-**proposed** · threads T-12, T-13
-
-The question: The first link of the hypothesis the author put on 1 December 2026: new beginnings come to look like what already exists, because few forms are possible (Line 12). If that happens, somewhere a group of small replicators is held together by a shared form, a rod-like fold or a self-cleaving motif, while its members do not descend from one another. There is a way to tell the two apart that does not need a date.…
-
-Closes when: For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that…
-
-- [ ] One group chosen and the comparison set specified, before any computation
-- [ ] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking
-- [ ] The test run on the chosen group, and the result recorded whichever way it comes out
-- [ ] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
-- [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
-
-> ⚠ Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a…
-
-Full entry: [`questions/Q-038.md`](questions/Q-038.md)
-
 ### [ ] Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 
-**proposed** · threads T-13, T-12 · blocked by Q-040, Q-042, Q-043, Q-044, Q-045, Q-038
+**proposed** · threads T-13, T-12 · blocked by Q-040, Q-038
 
 Where it stands: Proposed, with no pass of its own. The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037. The obelisks are the obvious first row, and the run of Q-037 shows the second link does not hold for the viroids: the catalogue…
 
@@ -725,6 +698,29 @@ Closes when: A table of the objects in the register and the index, each against 
 > ⚠ This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning.…
 
 Full entry: [`questions/Q-039.md`](questions/Q-039.md)
+
+### [ ] Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
+
+**proposed** · threads T-13, T-14
+
+The question: The strongest single statement against this paper is its own: **zero of seven.** Of seven candidates for an independent or non-canonical origin examined historically, none resolved in favour of independent origin. Two closed as artefact, one as experimental error, four as descent, and three of the four closed because wider sampling found the missing relatives (Section 19.2). The paper states it as a prior and tells…
+
+Closes when: For each of the seven, from the record of how it was closed: 1. **What closed it**: a relative found by sequence, a relative found by structure, a control that reproduced the result without life, a reanalysis of the original data, or a direct observation of descent. 2. **Whether the method…
+
+- [ ] The seven identified by name from Supplement D.5 and Section 19.2, with the version that closed each
+- [ ] For each, the four points above filled from the record and from the source that closed it
+- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
+- [ ] Any closure that no outcome could have failed marked as a decision rather than a test
+- [x] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out (version 5.60)
+- [x] The seven identified by name from Supplement D.5, with the year each closed
+- [ ] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two)
+- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
+- [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
+- [x] The base rate restated in Section 19.2 (version 5.60: zero of six closed, one open, in the section too)
+
+> ⚠ This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases. And the asymmetry runs the other way too. Three of the seven…
+
+Full entry: [`questions/Q-045.md`](questions/Q-045.md)
 
 ### [ ] Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

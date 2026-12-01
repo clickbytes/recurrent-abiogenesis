@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.61. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.62. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -2113,6 +2113,8 @@ The last is why even a clean result on this track would not carry the paper's ma
 The primary axis of the measurement is *cis* against *trans*: whether the product templates the synthesis of a separate molecule or only elongates itself. Nothing else in the design matters until a read-out that tells them apart has been validated.
 
 ### 27.3 Four stages, in order of cost
+
+*Stage* in this section means a stage of this measurement programme, numbered 0 to 3 in order of cost. It is not a step of the axis of D-0030 (formation, maintenance, heredity, lineage), for which the field of the index of objects is also named `stage`; each use is defined where it is introduced, and the two are not the same ladder (added in version 5.62, on the author's decision, D-0027).
 
 **Stage 0 — archaeology. Done as far as this project can reach.** It was meant to establish what two papers from 1973 and 2001 had shown. Their abstracts were obtained and settled that the project's measurement was not made in 2001; three further reports were read in full for the *cis* and *trans* question (Q-028). The full texts of the 1973, 1991, 1994 and 2001 papers remain unreachable without a browser session or institutional access, which is recorded in Q-021 with every route tried.
 
@@ -4826,6 +4828,10 @@ Made before the six questions that block this one are closed, and from what the 
 #### Stated in the paper, version 5.61
 
 The author decided on 1 December 2026 that the construct is stated in Section 24.7 beside the two questions that would do most, **as a conjunction of four links documented separately and not together, whose last link no question can yet fill, and without a conjecture of its own.** The paragraph is in the section. This question stays where it stands: the table for the candidates of the index and the carrying of any complete row to step 2 are still to do, and no row is complete.
+
+#### Re-blocked in version 5.61, on the author's decision
+
+Q-039 was blocked by six questions, Q-040, Q-042, Q-043, Q-044, Q-045 and Q-038, and four of them (Q-042, Q-043, Q-044, Q-045) have had a first pass and its table is made. The author decided on 1 December 2026 that it is blocked by **Q-040 and Q-038 only.** The other four stay what they were, questions whose results the table uses, and their edges to this question are cut. Q-042 still blocks Q-038, so that its result reaches this question through that one. **What this does not do:** it does not make the table complete or any of the four answered; it makes the graph say what the question actually waits for.
 
 ### Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 

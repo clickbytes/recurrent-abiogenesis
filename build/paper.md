@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.61. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.62. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -2141,6 +2141,8 @@ The last is why even a clean result on this track would not carry the paper's ma
 The primary axis of the measurement is *cis* against *trans*: whether the product templates the synthesis of a separate molecule or only elongates itself. Nothing else in the design matters until a read-out that tells them apart has been validated.
 
 ### 27.3 Four stages, in order of cost
+
+*Stage* in this section means a stage of this measurement programme, numbered 0 to 3 in order of cost. It is not a step of the axis of D-0030 (formation, maintenance, heredity, lineage), for which the field of the index of objects is also named `stage`; each use is defined where it is introduced, and the two are not the same ladder (added in version 5.62, on the author's decision, D-0027).
 
 **Stage 0 — archaeology. Done as far as this project can reach.** It was meant to establish what two papers from 1973 and 2001 had shown. Their abstracts were obtained and settled that the project's measurement was not made in 2001; three further reports were read in full for the *cis* and *trans* question (Q-028). The full texts of the 1973, 1991, 1994 and 2001 papers remain unreachable without a browser session or institutional access, which is recorded in Q-021 with every route tried.
 
