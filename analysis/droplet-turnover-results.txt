@@ -1,0 +1,12 @@
+Fuel-driven droplets (Tena-Solsona et al. 2018), anhydride C5C5 in competition with C3.
+  loss while droplets exist: k5 x s = 1.8e-03 per s x 0.8 mM = 5.18 mM per hour, whatever the pool
+  a molecule in solution, with no droplet: mean life 1/k5 = 9.3 minutes
+  check against the text: from a peak of 7 mM, after one hour 1.8 mM is left (the text: 'more than 2 mM')
+
+  pool at peak   mean pool over the hour   time a molecule stays   replacements in the 3 hours watched
+     7 mM        4.4 mM                   0.85 hours              3.5
+    10 mM        7.4 mM                   1.43 hours              2.1
+
+  The droplets are there at the end, so the number of the second step is AT LEAST these: about two to three and a half.
+  Material lost in the three hours: 15.6 mM, against a pool of 7 to 10 mM at its peaks.
+  The same molecule outside a droplet lasts 9 minutes; in the droplet phase it stays 51 to 86 minutes.

@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.88
+
+| Change | Cut |
+| --- | --- |
+| **One model does outlast its own material, and it is the first strong form in the table of candidates.** Fourth pass. From the constants of the paper on fuel-fed droplets, the anhydride is lost at 5.2 mM an hour whatever the pool, a molecule stays 51 to 86 minutes in the droplet phase against 9 in solution, and the material was replaced about two to three and a half times in the three hours the droplets were watched, without their number rising. A lower bound, on the assumption that every molecule of a droplet is as likely to leave as any other | for |
+| **The two halves are in two different objects.** The droplets are maintained and do not divide; the vesicle populations carry a difference for one transfer and their maintenance is not measured; no natural object has either measured. The experiment the table asks for is specific: maintained droplets that also divide, with a daughter's share of its parent's difference followed for more than two divisions | neutral |
+
 #### Version 5.87
 
 | Change | Cut |

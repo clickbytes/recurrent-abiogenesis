@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.88
+
+| Change | Cut |
+| --- | --- |
+| **One model does outlast its own material, and it is the first strong form in the table of candidates.** Fourth pass. From the constants of the paper on fuel-fed droplets, the anhydride is lost at 5.2 mM an hour whatever the pool, a molecule stays 51 to 86 minutes in the droplet phase against 9 in solution, and the material was replaced about two to three and a half times in the three hours the droplets were watched, without their number rising. A lower bound, on the assumption that every molecule of a droplet is as likely to leave as any other | for |
+| **The two halves are in two different objects.** The droplets are maintained and do not divide; the vesicle populations carry a difference for one transfer and their maintenance is not measured; no natural object has either measured. The experiment the table asks for is specific: maintained droplets that also divide, with a daughter's share of its parent's difference followed for more than two divisions | neutral |
+
 #### Version 5.87
 
 | Change | Cut |
@@ -3838,7 +3845,7 @@ The second pass gave the third step a number. This pass asks the same of the sec
 
 - **Droplets in rainwater.** Their source says that without the treatment exchange and fusion within minutes mean that "individual droplets would be unable to maintain their separate genetic identities", and that the treatment can "allow the spatiotemporal compartmentalization of RNA on a timescale of days depending on the length and structure of RNA". The identity lasts as long as the RNA stays. That is retention, and the number is one by construction.
 - **Droplets through five cycles of drying.** A fresh mixture of the same composition does as well, and no droplet is followed from one cycle to the next: the property belongs to the composition, and the number is not defined for an object.
-- **Droplets protected during starvation.** The open full text (doi 10.1038/s41467-018-04488-y, held in `sources/fulltext/tenasolsona2018-PMC5966463.xml`) gives the mechanism in its own words: "the key mechanism of product selection is the protection by the product-specific formation of a droplet population, which survives the starvation periods", and "Refueling the experiment did not increase the number of droplets". The droplet persists because its material is protected from hydrolysis. Whether a droplet outlives its own molecules over many refuellings follows from the paper's kinetic model and **is not computed here.**
+- **Droplets protected during starvation.** The open full text (doi 10.1038/s41467-018-04488-y, held in `sources/fulltext/tenasolsona2018-PMC5966463.xml`) gives the mechanism in its own words: "the key mechanism of product selection is the protection by the product-specific formation of a droplet population, which survives the starvation periods", and "Refueling the experiment did not increase the number of droplets". The droplet persists because its material is protected from hydrolysis. Whether a droplet outlives its own molecules over many refuellings follows from the paper's kinetic model and ~~**is not computed here.**~~ **was computed in version 5.88, below: it does, about two to three and a half times in the three hours it was watched.**
 - **Marine gels.** Their polymers "remain in reversible assembled↔dissolved equilibrium forming hydrated networks of marine gels": the material does exchange, by the nature of the gel. Whether any property of one gel persists through that exchange is the thing nobody has measured (Q-032).
 
 **So each of the two middle steps has a weak form and a strong form,** and the table had been reading the weak one as if it were the strong.
@@ -3871,6 +3878,28 @@ The second pass gave the third step a number. This pass asks the same of the sec
 On this rule the classification today has listed objects and no candidate. That is a statement about measurements not made, and it names the two that would make one.
 
 **What this pass does not do.** It measures nothing. Its controls are examples and three of them have no source. And it does not show that the two strong forms are the right pair: it shows only that each of the others is passed by things nobody would count.
+
+#### Version 5.88: the fourth pass. One model does outlast its material, about two to three and a half times
+
+The third pass left one number uncomputed: for the droplets fed with fuel (Tena-Solsona and others 2018), does a droplet outlive its own molecules? `analysis/droplet_turnover.py` computes it from the paper's own constants (saved run in `analysis/droplet-turnover-results.txt`).
+
+**The inputs.** In the paper's model the anhydride inside a droplet is out of reach of water, and hydrolysis acts only on the part in solution, which sits at the solubility. For the anhydride that wins the competition its Supplementary Table 3 gives a hydrolysis constant of 1.8 x 10^-3 per second and a solubility of 0.8 mM (the lines of that table, as the PDF gives them, are in `sources/fulltext/tenasolsona2018-supplementary-table-3.txt`; the supplement was fetched from Europe PMC, after two addresses of the PubMed Central service returned HTTP 404). The main text gives the pool: the anhydrides "both peaked at close to 7 mM" at the first addition of fuel, and the winner "now peaked at around 10 mM" at the next. Fuel was added every hour for three hours; "some droplets persisted before addition of new fuel", and "Refueling the experiment did not increase the number of droplets".
+
+**The arithmetic.** While droplets exist the anhydride is lost at a constant 1.8 x 10^-3 per second times 0.8 mM, which is **5.2 mM an hour**, whatever the size of the pool. From a peak of 7 mM that leaves 1.8 mM after an hour, where the text says "more than 2 mM": the constants and the text agree to within what *close to 7* allows. A molecule in solution with no droplet lasts 9 minutes on average. In the droplet phase it stays **51 to 86 minutes**, the pool over the loss. In the three hours watched, 15.6 mM was lost from a pool that peaked at 7 to 10 mM: **the material was replaced about two to three and a half times while the droplets stayed and did not grow in number.**
+
+**What it says.** This is the first row of the table that holds the strong form of the second step, with its number: at least two to three and a half, a lower bound because the experiment ended with the droplets still there. It is a model made by an experimenter and fed by hand every hour.
+
+**What it does not say.** It rests on one assumption that the paper does not test: that a molecule in a droplet is as likely to leave as any other. A droplet with a core that never exchanges would keep part of its first material throughout, and the number would be lower for that part. And the property that persists is the droplet's being there. A flame does as much.
+
+**The two halves are in two different objects.** After four passes the table holds one strong form and one weak one, and they are not in the same thing:
+
+| | Second step | Third step |
+| --- | --- | --- |
+| Fuel-fed droplets | **maintenance, number at least 2 to 3.5** | nothing: their number does not rise and none divides |
+| Vesicle populations in wells | not measured | **carriage:** a third to a half of a difference survives one transfer, and none survives two |
+| Any natural object of the table | not measured | not measured |
+
+This is the paper's own rule turned on the candidates (*one experiment, not two*, Section 4.3): what would be a candidate for a beginning needs both in one object, and the two best-studied models each have one half and lack the other. **The experiment the table asks for is therefore specific:** droplets that are maintained through the replacement of their material, as these are, and that also divide, with what a daughter keeps of its parent's difference followed for more than two divisions.
 
 ### Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
 
