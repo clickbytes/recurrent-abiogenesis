@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.55
+
+| Change | Cut |
+| --- | --- |
+| **`life new`, given a kind (question or decision), an identifier, a title and `--threads`, makes a new record that cannot leave the repository failing.** It writes the record with the fields its kind requires and the headings its renderer reads, the version of the paper as `introduced`, and a body in which every section says it is to be written; runs the validator on the sources; and removes the file if the validator fails. A retired identifier (D-0025 is one), an identifier in use and a question with no thread are refused. A clue, a register record, an entry of the index and a conjecture are not made by it: each changes a count the manuscript quotes, which is edits to the record, `EXPECT.json` and the sentence that quotes it, made by hand with the record skill. Five cases are added to `tools/test_life_set.py`, which now has sixteen checks | neutral |
+| The plan's last open instrument items are closed or declared: `life set` and `life new` exist; the register level, written twice, is checked against its own section (version 5.43) and not generated; the helpers of `assemble.py` have tests of their own (version 5.51) | neutral |
+
 #### Version 5.54
 
 | Change | Cut |

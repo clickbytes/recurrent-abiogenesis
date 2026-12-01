@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.54**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.55**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -840,3 +840,11 @@ What it leaves:
 - **[work] The year of the giant-virus row (2015 in D.5, 2014 in the candidate) and the phrase that the topology was artefactual** are not in the abstract; the full text of `yutin2014` would say.
 - **[work] The two HDV cases still have no source held that contains the closure.** The search found the CPEB3 ribozyme literature of 2010 to 2022 and not the genome search of 2006; the author may know the paper, or a list of DOIs would settle it.
 - **[decide] Whether the candidates are what D.5 means.** Only the author, or the version that wrote D.5, knows which paper each line summarises; until then they are candidates.
+
+
+## Stage seven: `life new` (version 5.55)
+
+What it leaves:
+
+- **[work] The record skill's table of required fields is typed twice,** in `.claude/skills/record/SKILL.md` and in `REQUIRED` in `tools/check.py`, and `life new` now carries a third copy of the question and decision skeletons. Reading the skill's table from `check.py`, or making the skeletons come from it, would make it one.
+- **[work] The skeletons say *To be written* in each section,** and a record made by the command renders those words into Section 22 and Supplement L until it is written. That is visible and not a silence, and the record is `proposed` until it has a step done.

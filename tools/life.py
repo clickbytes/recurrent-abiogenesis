@@ -19,6 +19,8 @@ Reads through tools/atoms.py. No second parser, no dependencies.
     life grep <pattern>       search the records, not the assembled text
     life diff <ref> [--fm]    what changed in meaning since a tag or commit
     life work [--fm]          group live questions by their first requirement
+    life new question|decision <id> "<title>" [--threads T-03] [--needs data]
+                              a new question or decision, or nothing if the validator fails
     life set <id> <field> <value>    change one existing field of one record; the
                               validator runs, and the file is put back if it fails
     life statements [kind] [state]   whether the statement of each clue, register
@@ -798,10 +800,79 @@ def cmd_set(args):
     print("%s %s: %s -> %s. The validator passes on the sources; the build is now behind them: python build.py." % (rid, field, old, new))
     return 0
 
+
+def cmd_new(args):
+    """life new question|decision ID "TITLE" [--threads T-03,T-06] [--needs data]: a new record, or nothing.
+
+    Writes the record with the fields its kind requires and the headings its renderer reads, the version of the
+    paper as `introduced`, and a body that says in each section that it is to be written; runs the validator on the
+    sources; and removes the file if the validator fails, printing what failed. A retired identifier (D-0027), an
+    identifier in use and a question with no thread all fail there and are refused. A clue, a register record, an
+    entry of the index and a conjecture are not made here: each changes a count the manuscript quotes, which is a
+    regrading's worth of edits (`EXPECT.json`, the sentence that quotes it) and is made by hand with the record skill.
+    """
+    flags, rest, i = {}, [], 0
+    while i < len(args):
+        if args[i] in ("--threads", "--needs") and i + 1 < len(args):
+            flags[args[i][2:]] = args[i + 1]
+            i += 2
+        else:
+            rest.append(args[i])
+            i += 1
+    if len(rest) < 3:
+        print('life new question|decision <id> "<title>" [--threads T-03,T-06] [--needs data]')
+        return 2
+    kind, rid, title = rest[0], rest[1], " ".join(rest[2:]).replace('"', "'")
+    if kind not in ("question", "decision"):
+        print("A %s is not made here: it changes a count that the manuscript quotes, so a new one is edits to the record, "
+              "EXPECT.json and the sentence that quotes the count, made by hand with the record skill." % kind)
+        return 2
+    folder, pattern = {"question": ("questions", r"Q-\d{3}"), "decision": ("decisions", r"D-\d{4}")}[kind]
+    if not re.fullmatch(pattern, rid):
+        print("A %s identifier looks like %s." % (kind, {"question": "Q-049", "decision": "D-0033"}[kind]))
+        return 2
+    path = os.path.join(ROOT, folder, rid + ".md")
+    if os.path.exists(path) or rid in atoms.load_all():
+        print("%s exists. An identifier is never reused (D-0027)." % rid)
+        return 2
+    with open(os.path.join(ROOT, "manuscript", "00-front.md"), encoding="utf-8") as fh:
+        m = re.search(r"^Version (\d+(?:\.\d+)+)\.", fh.read(), re.M)
+    version = "v" + m.group(1) if m else "v?"
+    if kind == "question":
+        threads = flags.get("threads", "")
+        if not threads:
+            print("A question belongs to a thread: --threads T-03,T-06 (`life thread T-03` shows one).")
+            return 2
+        text = ("---\nid: %s\nkind: question\ntitle: \"%s\"\nintroduced: %s\nstatus: proposed\nneeds: [%s]\nthreads: [%s]\n"
+                "blocks: []\nblocked_by: []\n---\n\n# %s · %s\n\n**Status:** proposed · **Needs:** %s · **Threads:** %s\n\n"
+                "## The question\n\nTo be written.\n\n## What would close it\n\nTo be written.\n\n## Where it stands\n\n"
+                "Proposed, with no pass of its own.\n\n## Steps\n\n- [ ] To be written\n\n## Caveat\n\nTo be written.\n"
+                % (rid, title, version, flags.get("needs", "data"), threads.replace(",", ", "), rid, title,
+                   flags.get("needs", "data"), threads))
+    else:
+        text = ("---\nid: %s\nkind: decision\ntitle: \"%s\"\nstatus: proposed\nintroduced: %s\n---\n\n# %s · %s\n\n"
+                "## Context\n\nTo be written.\n\n## Decision\n\nTo be written.\n\n## Consequence\n\nTo be written.\n"
+                % (rid, title, version, rid, title))
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+    run = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "check.py"), "--sources-only", "--quiet"],
+                         cwd=ROOT, capture_output=True)
+    out = run.stdout.decode("utf-8", "replace") + run.stderr.decode("utf-8", "replace")
+    if run.returncode != 0:
+        os.remove(path)
+        print("Not made. The validator fails with %s:" % rid)
+        for line in out.splitlines():
+            if "FAIL" in line:
+                print("  " + line.strip()[:220])
+        return 1
+    print("%s made at %s/%s.md, every section marked to be written. The validator passes on the sources; the build is "
+          "now behind them: python build.py." % (rid, folder, rid))
+    return 0
+
 COMMANDS = {
     "stat": cmd_stat, "show": cmd_show, "thread": cmd_thread,
     "cites": cmd_cites, "uncited": cmd_uncited, "orphans": cmd_orphans,
-    "set": cmd_set, "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "statements": cmd_statements, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
+    "set": cmd_set, "new": cmd_new, "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "statements": cmd_statements, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
 }
 
 

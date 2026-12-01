@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""`life set` seen to refuse, to change, and to put a file back.
+"""`life set` and `life new` seen to refuse, to change, and to put a file back or take it away.
 
 A command that edits records is a check on nothing until it has been seen to leave a record alone when it must. Each case
 touches a real record and restores it to the byte, whatever happens. Run after touching tools/life.py:
@@ -80,6 +80,32 @@ def regrade(before):
     expect("and the message names the check that counts it", "grades" in out, out)
 
 case("claims/clue-03.03.md", regrade)
+
+# `life new`: a record that passes is kept, one the validator rejects is removed, and nothing is made that should not be
+def run_new(*args):
+    p = subprocess.run([PY, "-I", LIFE, "new"] + list(args), cwd=ROOT, capture_output=True)
+    return p.returncode, p.stdout.decode("utf-8", "replace") + p.stderr.decode("utf-8", "replace")
+
+
+made = os.path.join(ROOT, "questions", "Q-900.md")
+retired = os.path.join(ROOT, "decisions", "D-0025.md")
+try:
+    code, out = run_new("question", "Q-900", "A question made by the test", "--threads", "T-03")
+    expect("a new question is made when the validator passes", code == 0 and os.path.exists(made), out)
+    code, out = run_new("question", "Q-900", "again", "--threads", "T-03")
+    expect("an identifier in use is refused", code == 2 and "never reused" in out, out)
+    code, out = run_new("question", "Q-901", "no thread")
+    expect("a question with no thread is refused",
+           code == 2 and "thread" in out and not os.path.exists(os.path.join(ROOT, "questions", "Q-901.md")), out)
+    code, out = run_new("clue", "1.1", "x")
+    expect("a clue is not made here", code == 2 and "by hand" in out, out)
+    code, out = run_new("decision", "D-0025", "A retired identifier")
+    expect("a retired identifier is refused by the validator and the file is removed",
+           code == 1 and "retired" in out and not os.path.exists(retired), out)
+finally:
+    for f in (made, retired):
+        if os.path.exists(f):
+            os.remove(f)
 
 print("\n%d failed." % len(failures))
 sys.exit(1 if failures else 0)
