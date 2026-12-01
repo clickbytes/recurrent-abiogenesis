@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.86**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.87**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1102,4 +1102,13 @@ The author asked that the table of Q-036 be gone over more than once. First pass
 - **[work] The series run at 30 minutes a transfer without resuspension** is the one place where resemblance did not fall with depth. Five transfers, one series, small correlations. Whether its material was replaced at all is the first thing to settle, from the source's methods.
 - **[work] Five series are read by position** because their sheets have no labels. The deposit says the columns run in order; nothing here checks it.
 - **[work] The ceiling formula over-predicts the unfed and resuspended series.** Either the slope of the drift arm is not the transmission in the selected arm there, or the model is too simple. Exploratory, and not to be quoted as a result.
-- **[work] The third pass intended:** the controls (which non-living thing passes each step alone), and a number for the second step, the time an object keeps a function over the residence time of its material.
+- ~~**[work] The third pass intended:** the controls (which non-living thing passes each step alone), and a number for the second step, the time an object keeps a function over the residence time of its material.~~ **Done in version 5.87.**
+
+
+## The table of candidates after three passes (version 5.87)
+
+- **[decide] The entry rule in four parts** (Q-036, end of the section of version 5.87): *listed* when it forms with no parent of its kind; *candidate* when one strong form is measured with its number; *candidate for a beginning* when both are measured in the same object in one experiment; independence from known life reported beside. On it the classification has listed objects and no candidate today. It replaces the narrower rule proposed in version 5.86, which it contains.
+- **[work] The number for the fuel-driven droplets** is computable from the kinetic model of their paper (held in `sources/fulltext/`) and is not computed: does a droplet outlive its own molecules over many refuellings?
+- **[work] Three of the four controls cite no source** (a bottle, a diluted dye, a flame). If the entry rule is adopted they need one each, or to be said as the paper's own reasoning where they stand.
+- **[work] The working definition named at the end of the pass is not sourced in this repository.**
+- **[laboratory] The two measurements that would make a candidate:** one natural gel followed through the replacement of its polymers with a property read before and after (Q-032), and a genealogy of natural objects on which resemblance can be set against generations back.

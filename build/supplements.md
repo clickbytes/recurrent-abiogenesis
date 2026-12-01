@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.87
+
+| Change | Cut |
+| --- | --- |
+| **The table of candidates had been reading a weak form of each middle step as the strong one.** Third pass. Keeping a property because the material is kept is retention; keeping it while the material is replaced is maintenance, and the two are told apart by the time the property lasts over the time the material stays. Of the droplet models that read *measured* for the second step, one is retention by its own source's account, one belongs to the composition and not to an object, and one is not computed. With the second pass on the third step, no object in either repository, natural or made, holds a strong form of either step outside a living cell | against |
+| **Each form alone is passed by something that is not a candidate,** a bottle, a diluted dye, a flame, a prion strain; three of those examples are this paper's own and cite nothing, and are marked so. Only the two strong forms in one object are passed by none of them. An entry rule in four parts follows and is put to the author: listed, candidate, candidate for a beginning, and independence reported beside | neutral |
+
 #### Version 5.86
 
 | Change | Cut |
@@ -3822,6 +3829,48 @@ With *b* = 1 the lead grows by *S* at every transfer and has no ceiling; with an
 **The rule this suggests for the third column of the table,** for the author to accept or not: an object is not entered as *passing a difference to descendants* on a resemblance between parent and offspring. It is entered with two numbers, the fraction of a difference that survives one generation and the number of generations back at which relatives still resemble each other; and it passes the step only if that resemblance does not fall with depth. The program is run first on plates constructed with each kind of inheritance, where the ratio of distant to sister resemblance is minus 0.05 and 0.83.
 
 **What no natural candidate offers.** The instrument needs a genealogy: which object came from which. None of the eight natural objects of the table has one recorded. That, and not a better image, is the measurement missing for them, which is also where the other manuscript ends.
+
+#### Version 5.87: the third pass. Each step in a weak and a strong form, what passes each alone, and an entry rule
+
+The second pass gave the third step a number. This pass asks the same of the second step, and asks of every step what passes it without being a candidate for anything. It is reasoning over the records and three texts; nothing is measured in it.
+
+**The second step, made exact.** *Keeps a function while its material is replaced* has a number: the time over which an object keeps the measured property, over the time its material stays in it. If the number is about one, the object keeps the property because it keeps the material, and that is **retention**. Only where it is well above one, with the property measured before and after the replacement in the same object, is it **maintenance**. Read with that distinction, the rows of the table that said *measured in a model* for the second step say less than they seemed to:
+
+- **Droplets in rainwater.** Their source says that without the treatment exchange and fusion within minutes mean that "individual droplets would be unable to maintain their separate genetic identities", and that the treatment can "allow the spatiotemporal compartmentalization of RNA on a timescale of days depending on the length and structure of RNA". The identity lasts as long as the RNA stays. That is retention, and the number is one by construction.
+- **Droplets through five cycles of drying.** A fresh mixture of the same composition does as well, and no droplet is followed from one cycle to the next: the property belongs to the composition, and the number is not defined for an object.
+- **Droplets protected during starvation.** The open full text (doi 10.1038/s41467-018-04488-y, held in `sources/fulltext/tenasolsona2018-PMC5966463.xml`) gives the mechanism in its own words: "the key mechanism of product selection is the protection by the product-specific formation of a droplet population, which survives the starvation periods", and "Refueling the experiment did not increase the number of droplets". The droplet persists because its material is protected from hydrolysis. Whether a droplet outlives its own molecules over many refuellings follows from the paper's kinetic model and **is not computed here.**
+- **Marine gels.** Their polymers "remain in reversible assembled↔dissolved equilibrium forming hydrated networks of marine gels": the material does exchange, by the nature of the gel. Whether any property of one gel persists through that exchange is the thing nobody has measured (Q-032).
+
+**So each of the two middle steps has a weak form and a strong form,** and the table had been reading the weak one as if it were the strong.
+
+| Step | Weak form | Strong form | The number that tells them apart |
+| --- | --- | --- | --- |
+| Second | **retention:** the object keeps its material | **maintenance:** the object keeps a property while its material is replaced | time the property lasts, over the time the material stays: about one, or well above |
+| Third | **carriage:** a difference is passed and fades | **heredity:** a difference is made again in new material | resemblance of relatives against generations back: falling, or flat |
+
+**What passes each form alone, without being a candidate.** A stoppered bottle retains. A dye diluted from tube to tube carries a difference for a few transfers. A flame or a convection cell keeps its form while its matter passes through it. A prion strain is made again in new protein, and has evolved in cell culture (Section 3.1), with no upkeep of its own. **The first three examples are this section's own and cite no source; the fourth is the paper's.** The weak forms are passed by anything. Each strong form alone is passed by something that is not on the way to life. What no control here passes is **the two strong forms in the same object**: something that keeps itself going through the replacement of its material and makes its differences again in its descendants. That conjunction is what a working definition in common use in astrobiology asks for, a self-sustaining chemical system capable of Darwinian evolution; **that definition is not sourced in this repository** and is named only to say where the two numbers lead.
+
+**The table of version 5.81, read again after three passes.**
+
+| | Retention | Maintenance | Carriage | Heredity |
+| --- | --- | --- | --- | --- |
+| Natural objects (eight) | not the mode of a gel, whose material exchanges; not measured for the rest | **measured for none** | not measured: none has a genealogy recorded | not measured |
+| Droplet models (four rows) | measured | not shown: one is retention by construction, one belongs to the composition, one is not computed | one division filmed, nothing measured of what it passed | not measured |
+| Vesicle populations in wells | not at issue | not measured | **measured:** a recipient keeps roughly a third to a half of its donor's deviation | **measured and absent** in twelve series of a day's generation: resemblance falls with every transfer |
+| A prion-like state of yeast | kept by the cell | by the cell, not its own | measured | **measured**, inside a living cell |
+
+**What the three passes together say.** No object in either repository, natural or made, holds a strong form of either step outside a living cell. The natural ones have not been asked: nobody has followed one gel through the replacement of its polymers, and none has a genealogy. The models have been asked, and what they show is the weak form, which a bottle and a dye would show too.
+
+**The entry rule this suggests, for the author to accept, change or refuse.** If the hypothesis is made broader (the decision of version 5.81), it needs a rule for what counts, or anything organised counts:
+
+1. An object is **listed** when it forms with no parent of its kind. That is the first step and says nothing more.
+2. It is a **candidate** when one strong form is measured in it, with its number: maintenance, by the time a property lasts over the time the material stays; or heredity, by resemblance that does not fall with the generations back.
+3. It is a candidate **for a beginning** only when both strong forms are measured in the same object in one experiment, which is the rule this paper already applies to copying and precursor (Section 4.3).
+4. Whether it is built from the products of known life is reported beside it and decides nothing about its place.
+
+On this rule the classification today has listed objects and no candidate. That is a statement about measurements not made, and it names the two that would make one.
+
+**What this pass does not do.** It measures nothing. Its controls are examples and three of them have no source. And it does not show that the two strong forms are the right pair: it shows only that each of the others is passed by things nobody would count.
 
 ### Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
 

@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.87
+
+| Change | Cut |
+| --- | --- |
+| **The table of candidates had been reading a weak form of each middle step as the strong one.** Third pass. Keeping a property because the material is kept is retention; keeping it while the material is replaced is maintenance, and the two are told apart by the time the property lasts over the time the material stays. Of the droplet models that read *measured* for the second step, one is retention by its own source's account, one belongs to the composition and not to an object, and one is not computed. With the second pass on the third step, no object in either repository, natural or made, holds a strong form of either step outside a living cell | against |
+| **Each form alone is passed by something that is not a candidate,** a bottle, a diluted dye, a flame, a prion strain; three of those examples are this paper's own and cite nothing, and are marked so. Only the two strong forms in one object are passed by none of them. An entry rule in four parts follows and is put to the author: listed, candidate, candidate for a beginning, and independence reported beside | neutral |
+
 #### Version 5.86
 
 | Change | Cut |
