@@ -14,4 +14,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `doi-titles-2026-12-01.json` holds, for the 29 entries whose title was set in version 5.27, the record Europe PMC returned for the entry's DOI on 1 December 2026: title, authors, journal, year and PMID, as received. The DOIs were asked for fifteen at a time, joined by OR. No abstract is in it.
 
+`stage1-2026-12-01.json` holds three abstracts retrieved on 1 December 2026 for the corrections of version 5.31: `krupovic2019` and `gutekunst2018`, both closed, so their abstracts are all that can be read of them here; and `schuster1994`, whose entry carried no identifier, which is why version 5.24 could not compare clue 12.3 with it.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

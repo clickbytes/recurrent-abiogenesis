@@ -6,7 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
-statement: not found
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [krupovic2019]
 sources:
@@ -15,7 +15,7 @@ sources:
 
 ## What was observed
 
-The replication genes that define viral realms have no counterparts in cells.
+~~The replication genes that define viral realms have no counterparts in cells.~~ **Narrowed in version 5.31 to what the source states.** Its scenario is that "different types of primordial, selfish replicons gave rise to viruses by recruiting host proteins for virion formation": the module that builds the particle came from hosts, and the module that replicates the genome descends from pre-cellular replicons. The source presents this as a scenario it outlines, not as an observation that the replication genes have no cellular counterpart, and this clue had stated it as the observation.
 
 ## How it reads under the hypothesis
 
@@ -31,4 +31,4 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `krupovic2019`. It outlines a scenario in which primordial replicons became viruses by recruiting host proteins for the particle. That the replication genes which define viral realms have no counterparts in cells is not in the abstract.
+Compared in version 5.24 with the abstract of `krupovic2019` and narrowed in version 5.31 to what that abstract states. Found: the scenario quoted in the clue, and that the classical scenarios "do not explain the provenance of the two key functional modules that are responsible, respectively, for viral genome replication and virion morphogenesis". Not in the abstract, and no longer claimed: that the replication genes which define viral realms have no counterparts in cells, as an observation. The source is closed to this machine, so whether its text reports such a search is unknown and recorded in `TODO.md`.

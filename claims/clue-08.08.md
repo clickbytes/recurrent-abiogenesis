@@ -17,7 +17,7 @@ sources:
 
 ## What was observed
 
-New species have formed within living memory or recorded history: a clonal crayfish first seen in 1995, ~~a finch lineage isolated in two generations~~ a finch lineage reproductively isolated within three generations, polyploid plants about 140 years old. **[Corrected in version 5.26** against the abstract of the source, which says isolation "can be established in only three" generations, the lineage breeding within itself from the second.**]**
+New species have formed within living memory or recorded history: a clonal crayfish first seen in 1995 **[not in the abstract of its source, which gives only "their genetic identity with the oldest known stock from the German aquarium trade"; marked in version 5.31, and the paper is closed to this machine]**, ~~a finch lineage isolated in two generations~~ a finch lineage reproductively isolated within three generations, polyploid plants about 140 years old. **[Corrected in version 5.26** against the abstract of the source, which says isolation "can be established in only three" generations, the lineage breeding within itself from the second.**]**
 
 ## How it reads under the hypothesis
 

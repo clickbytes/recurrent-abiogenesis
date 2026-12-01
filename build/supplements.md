@@ -502,6 +502,18 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.31
+
+| Change | Cut |
+| --- | --- |
+| **Clue 6.6, one of the nine that discriminate, asserted two things its source does not say, and the source made its full text open.** It says that genome pipelines reject assemblies lacking expected marker genes and set aside sequences with no database match. The paper is a standards paper, not a pipeline: it grades an assembly into four tiers and everything less complete "should be reported as 'low-quality drafts'", so **nothing is rejected**; and its decontamination tools "remove contaminant sequences from query genomes based on user-defined contaminant databases", which keys on matching a database and not on failing to match one. Both halves struck, the clue rewritten to the source's own words, and its reading under the hypothesis narrowed: a hereditary entity that is not a cell has no rRNA genes and no tRNAs, so this framework cannot grade it rather than removing it | against |
+| **Clue 6.6 regraded from C2 to C1, which takes the discriminating clues from nine to eight.** The corrected observation, that standards for cell genomes grade by cell markers, is predicted by both views; what they predict differently is whether the archives under-represent what falls outside the framework, and that is power 1. Line 6 now carries two of the eight, not three of the nine, and the counts follow in Sections 1.5, 9.1, 19.1, 19.2, 19.2b, in W13, in the brief and in the repository's own description of itself | against |
+| **Clue 12.3 was right and our mark on it was wrong.** Version 5.24 marked it `not found` against the abstract of `fontana1998`, because `schuster1994`, which carries the three properties the clue states, had no identifier and no text of it was held. Found by its title, its abstract holds all three in its own words. The entry gains its DOI and its reading level. **This is the second such case after clue 6.3 in version 5.26, and both for the same reason: the source read was not the source cited** | for |
+| **Clue 4.2 states as an observation what its source presents as a scenario**, that the replication genes defining viral realms have no counterparts in cells. Narrowed to the source's own words. Clue 6.3's second half, that most of the species found were already in public databases, is in the abstract of the paper it cites and is struck; clue 8.8's date of 1995 is in no text held and says so where it stands | against |
+| **No clue now differs from its source or asserts what is absent from it.** Of 81 the statement is found for 29, found in part for 41 and not compared for 11. That is the first version in which none does, and it took seven versions after the marking of 5.24 | neutral |
+| A pass that compares every figure a clue quotes with the text held of its sources is written down as `analysis/clue_numbers.py`, with eight constructed cases and a saved run. A pass of this kind was run in version 5.11, found that most clues quoting figures quote one that is in no abstract held, and its output was left in a scratch directory and lost. The saved run: 35 of 81 clues quote a figure, and 22 of those quote at least one that is in no text held | neutral |
+| **One error of this pass, caught before anything was committed.** Its first attempt at clue 6.3 replaced the struck half with a sentence quoted from the preprint's abstract, which is the very error version 5.26 corrected in that clue. The script that checks each quotation against the text it names caught it | against |
+
 #### Version 5.30
 
 | Change | Cut |

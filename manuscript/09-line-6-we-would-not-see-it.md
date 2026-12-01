@@ -55,7 +55,7 @@ One priority claim is also withdrawn. Version 3.4 presented the rate framing as 
 
 For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. For the lower rows of Figure 4, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.
 
-This line carries three of the nine clues with discriminating power 2, and it is where the case is strongest. It is also the line that proves the least: showing that a search would have missed something is not evidence that the something is there.
+This line carries ~~three of the nine~~ two of the eight clues with discriminating power 2, and it is where the case is strongest. **Version 5.31: clue 6.6 was the third, and its source read in full supports neither half of what it asserted.** It is also the line that proves the least: showing that a search would have missed something is not evidence that the something is there.
 
 ### 9.2 The ceiling and the blind spot are the same fact twice
 

@@ -1,0 +1,50 @@
+{
+ "gutekunst2018": {
+  "abstract": "The marbled crayfish Procambarus virginalis is a unique freshwater crayfish characterized by very recent speciation and parthenogenetic reproduction. Marbled crayfish also represent an emerging invasive species and have formed wild populations in diverse freshwater habitats. However, our understanding of marbled crayfish biology, evolution and invasive spread has been hampered by the lack of freshwater crayfish genome sequences. We have now established a de novo draft assembly of the marbled crayfish genome. We determined the genome size at approximately 3.5 gigabase pairs and identified >21,000 genes. Further analysis confirmed the close relationship to the genome of the slough crayfish, Procambarus fallax, and also established a triploid AA'B genotype with a high level of heterozygosity. Systematic fieldwork and genotyping demonstrated the rapid expansion of marbled crayfish on Madagascar and established the marbled crayfish as a potent invader of freshwater ecosystems. Furthermore, comparative whole-genome sequencing demonstrated the clonality of the population and their genetic identity with the oldest known stock from the German aquarium trade. Our study closes an important gap in the phylogenetic analysis of animal genomes and uncovers the unique evolutionary history of an emerging invasive species.",
+  "authors": "Gutekunst J, Andriantsoa R, Falckenhayn C, Hanna K, Stein W, Rasamy J, Lyko F.",
+  "doi": "10.1038/s41559-018-0467-9",
+  "journal": "Nature ecology & evolution",
+  "open": "N",
+  "pages": "567-573",
+  "pmcid": "",
+  "pmid": "29403072",
+  "query": "EXT_ID:29403072 AND SRC:MED",
+  "service": "Europe PMC",
+  "status": "found",
+  "title": "Clonal genome evolution and rapid invasive spread of the marbled crayfish.",
+  "volume": "2",
+  "year": "2018"
+ },
+ "krupovic2019": {
+  "abstract": "Viruses are ubiquitous parasites of cellular life and the most abundant biological entities on Earth. It is widely accepted that viruses are polyphyletic, but a consensus scenario for their ultimate origin is still lacking. Traditionally, three scenarios for the origin of viruses have been considered: descent from primordial, precellular genetic elements, reductive evolution from cellular ancestors and escape of genes from cellular hosts, achieving partial replicative autonomy and becoming parasitic genetic elements. These classical scenarios give different timelines for the origin(s) of viruses and do not explain the provenance of the two key functional modules that are responsible, respectively, for viral genome replication and virion morphogenesis. Here, we outline a 'chimeric' scenario under which different types of primordial, selfish replicons gave rise to viruses by recruiting host proteins for virion formation. We also propose that new groups of viruses have repeatedly emerged at all stages of the evolution of life, often through the displacement of ancestral structural and genome replication genes.",
+  "authors": "Krupovic M, Dolja VV, Koonin EV.",
+  "doi": "10.1038/s41579-019-0205-6",
+  "journal": "Nature reviews. Microbiology",
+  "open": "N",
+  "pages": "449-458",
+  "pmcid": "",
+  "pmid": "31142823",
+  "query": "EXT_ID:31142823 AND SRC:MED",
+  "service": "Europe PMC",
+  "status": "found",
+  "title": "Origin of viruses: primordial replicators recruiting capsids from hosts.",
+  "volume": "17",
+  "year": "2019"
+ },
+ "schuster1994": {
+  "abstract": "RNA folding is viewed here as a map assigning secondary structures to sequences. At fixed chain length the number of sequences far exceeds the number of structures. Frequencies of structures are highly non-uniform and follow a generalized form of Zipf's law: we find relatively few common and many rare ones. By using an algorithm for inverse folding, we show that sequences sharing the same structure are distributed randomly over sequence space. All common structures can be accessed from an arbitrary sequence by a number of mutations much smaller than the chain length. The sequence space is percolated by extensive neutral networks connecting nearest neighbours folding into identical structures. Implications for evolutionary adaptation and for applied molecular evolution are evident: finding a particular structure by mutation and selection is much simpler than expected and, even if catalytic activity should turn out to be sparse of RNA structures, it can hardly be missed by evolutionary processes.",
+  "authors": "Schuster P, Fontana W, Stadler PF, Hofacker IL.",
+  "doi": "10.1098/rspb.1994.0040",
+  "journal": "Proceedings. Biological sciences",
+  "open": "N",
+  "pages": "279-284",
+  "pmcid": "",
+  "pmid": "7517565",
+  "query": "TITLE:\"From sequences to shapes and back\"",
+  "service": "Europe PMC",
+  "status": "found",
+  "title": "From sequences to shapes and back: a case study in RNA secondary structures.",
+  "volume": "255",
+  "year": "1994"
+ }
+}

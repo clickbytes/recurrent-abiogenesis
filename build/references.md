@@ -6,10 +6,10 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 25 |
+| `full text` | 26 |
 | `abstract` | 123 |
 | `search extract` | 18 |
-| `secondary` | 26 |
+| `secondary` | 25 |
 | `unstated` | 49 |
 
 ## Entries
@@ -69,7 +69,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`blount2018`** — Blount, Z. D., Lenski, R. E. and Losos, J. B. (2018). Contingency and determinism in evolution: replaying life's tape. Science 362, eaam5979. `[abstract]`
 - **`borges2022`** — Borges, A. L. et al. (2022). Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes. Nat. Microbiol. 7, 918-927. `[abstract]`
 - **`bos2014`** — Bos, K. I. et al. (2014). Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis. Nature 514, 494-497. `[abstract]`
-- **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[abstract]`
+- **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[full text]`
 - **`caetanoanolles2023`** — Caetano-Anolles, G., Claverie, J.-M. and Nasir, A. (2023). A critical analysis of the current state of virus taxonomy. Front. Microbiol. 14, 1240993. (Abstract only.) `[abstract]`
 - **`catalan2019`** — Catalan, P. et al. (2019). Parsimonious scenario for the emergence of viroid-like replicons de novo. Viruses 11, 425. `[abstract]`
 - **`cazenave1994`** — Cazenave, C. and Uhlenbeck, O. C. (1994). RNA template-directed RNA synthesis by T7 RNA polymerase. Proceedings of the National Academy of Sciences of the United States of America 91, 6972-6976. `[abstract]`
@@ -218,7 +218,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`schopf1994`** — Schopf, J. W. (1994). Disparate rates, differing fates: tempo and mode of evolution changed from the Precambrian to the Phanerozoic. Proc. Natl. Acad. Sci. USA 91, 6735-6742. `[abstract]`
 - **`schopf2015`** — Schopf, J. W. et al. (2015). Sulfur-cycling fossil bacteria from the 1.8-Ga Duck Creek Formation provide promising evidence of evolution's null hypothesis. Proc. Natl. Acad. Sci. USA 112, 2087-2092.
 - **`schulz2017`** — Schulz, F. et al. (2017). Giant viruses with an expanded complement of translation system components. Science 356, 82-85.
-- **`schuster1994`** — Schuster, P., Fontana, W., Stadler, P. F. and Hofacker, I. L. (1994). From sequences to shapes and back: a case study in RNA secondary structures. Proc. R. Soc. B 255, 279-284. `[secondary]`
+- **`schuster1994`** — Schuster, P., Fontana, W., Stadler, P. F. and Hofacker, I. L. (1994). From sequences to shapes and back: a case study in RNA secondary structures. Proc. R. Soc. B 255, 279-284. `[abstract]`
 - **`sherwoodlollar2021`** — Sherwood Lollar, B. et al. (2021). A window into the abiotic carbon cycle. Geochim. Cosmochim. Acta 294, 295-314. (dagger)
 - **`shulgina2021`** — Shulgina, Y. and Eddy, S. R. (2021). A computational screen for alternative genetic codes in over 250,000 genomes. eLife 10, e71402. `[abstract]`
 - **`sober2002`** — Sober, E. and Steel, M. (2002). Testing the hypothesis of common ancestry. J. Theor. Biol. DOI 10.1006/jtbi.2002.3086. (Abstract. Likelihood of common against separate ancestry and the loss of information with time.) `[abstract]`

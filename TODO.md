@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.30**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.31**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -506,3 +506,20 @@ The author asked on 1 December 2026 to extend the thesis as a construct of about
 - **[work] Q-045 has a first pass available from the records alone**: the seven closed candidates are in Supplement D.5 and Section 19.2, and what closed each is recorded. The length each sequence-based closure rested on is the one figure that needs the sources.
 - **[work] Seven questions were added and no clue, record or conjecture.** If any of these questions is answered in a way that bears on the hypothesis, the conjecture it supports or withdraws is W6, W7, W15, W17 or W21, and none of those was touched. Whether the construct needs a conjecture of its own, for the conjunction itself, is not decided.
 
+
+## Stage one of the plan of version 5.31: the corrections owed, and what they left
+
+The plan of 1 December 2026 put the corrections first, by this project's own rule that a pass which finds a gap does not fill it and that corrections come before additions. All five are made. What they left:
+
+- ~~**[work] Clue 6.6, one of the nine that discriminate, is not in its source's abstract.**~~ **Done in version 5.31** from the full text, which the source makes open. The clue is corrected and regraded C2 to C1.
+- ~~**[work] Clue 6.3's second half** — that most species were already in public databases.~~ **Done in version 5.31**: struck, and the paper's own framing put in its place.
+- ~~**[work] Clue 8.8: 1995 is not in the abstract of `gutekunst2018`.~~** **Marked in version 5.31** where it stands. The paper is closed to this machine, so the date stays unsourced.
+- ~~**[work] Clues 4.2 and 12.3 assert what their sources' abstracts do not contain.**~~ **Settled in version 5.31, and one of the two the other way:** 12.3 was right and our mark was wrong, because `schuster1994` had no identifier; 4.2 is narrowed to what its source states.
+
+Left open by it:
+
+- **[blocked] The full text of `krupovic2019`** (closed to this machine). Clue 4.2 now states the scenario the abstract gives. Whether the paper's text also reports a search that found no cellular counterpart to the replication genes is unknown, and that is the stronger claim the clue used to make.
+- **[blocked] The date of 1995 in clue 8.8** and the 140 years of its polyploid plants: `gutekunst2018` is closed and `vallejomarin2015` carries no identifier at all.
+- **[work] Twenty-two of the thirty-five clues that quote a figure quote at least one that is in no text held.** The list is `analysis/clue-numbers/results.txt`, saved this time. Four of the twenty-two are false positives of a kind the pass cannot avoid, because a source read in full is not held here as a file: 3.3, 3.4, 6.2 and 6.6. The remaining eighteen are the reading list, and most of them need a full text.
+- **[work] The pass sees only `What was observed`.** A figure stated in a clue's `Grade` or `Against the source` section is not scanned, and neither is a figure in a register record, a conjecture or a question. Widening it is cheap and was not done here.
+- **[decide] Whether a figure this paper computed itself should be marked as such in the clue.** The pass counts such figures as missing, which is correct and unhelpful: clue 10.1's thousand rounds of copying and clue 5.6's one droplet in 20,000 are this paper's own arithmetic and say so in prose, which nothing parses. A field would make them countable; it is the same choice as the one D-0032 took for statements.

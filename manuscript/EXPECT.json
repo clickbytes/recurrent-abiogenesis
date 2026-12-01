@@ -3,18 +3,18 @@
   "claims": {
     "total": 81,
     "by_power": {
-      "2": 9,
-      "1": 43,
+      "2": 8,
+      "1": 44,
       "0": 29
     },
     "certainty_at_power_2": {
       "A": 7,
-      "C": 2
+      "C": 1
     },
     "phrases": [
       "The register holds 81 clues",
-      "2 for 9 of them, 1 for 43, and 0 for 29",
-      "seven A2 and two C2",
+      "2 for 8 of them, 1 for 44, and 0 for 29",
+      "seven A2 and one C2",
       "29 of 81 clues have no discriminating power"
     ]
   },
@@ -45,15 +45,15 @@
   },
   "statement": {
     "by_state": {
-      "found": 27,
-      "found in part": 40,
+      "found": 29,
+      "found in part": 41,
       "differs": 0,
-      "not found": 3,
+      "not found": 0,
       "not compared": 11
     },
     "phrases": [
-      "found for 27, found in part for 40, not found for 3, and not compared for 11, and none differs from its source",
-      "Of the nine clues that discriminate, four are found, four found in part and one is not found"
+      "found for 29, found in part for 41 and not compared for 11",
+      "Of the eight clues that discriminate, four are found and four found in part"
     ]
   }
 }
