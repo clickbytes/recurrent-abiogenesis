@@ -1,0 +1,3679 @@
+{
+ "gianni2026": {
+  "crossref": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       29
+      ]
+     ],
+     "date-time": "2026-11-29T03:07:39Z",
+     "timestamp": 1795921659683,
+     "version": "4.11.3"
+    },
+    "reference-count": 77,
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "issue": "6789",
+    "funder": [
+     {
+      "DOI": "10.13039/501100000265",
+      "name": "Medical Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "MC_U105178804"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "MC_U105178804"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000265",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100000265",
+      "name": "Medical Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "MC_U105178804"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "MC_U105178804"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000265",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100000265",
+      "name": "Medical Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "MC_U105178804"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "MC_U105178804"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000265",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100000265",
+      "name": "Medical Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "MC_U105178804"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "MC_U105178804"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000265",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100000265",
+      "name": "Medical Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "MC_U105178804"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "MC_U105178804"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000265",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100000265",
+      "name": "Medical Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "MC_U105178804"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "MC_U105178804"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000265",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100000265",
+      "name": "Medical Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "MC_U105178804"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "MC_U105178804"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000265",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001663",
+      "name": "Volkswagen Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "96 755"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "96 755"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001663",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001663",
+      "name": "Volkswagen Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "96 755"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "96 755"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001663",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100000288",
+      "name": "Royal Society",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "201271"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "201271"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000288",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "name": "Cambridge trust PhD fellowship"
+     },
+     {
+      "name": "Inria Centre de Lyon"
+     },
+     {
+      "name": "Herchel Smith studentship"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "www.science.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Science"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       5
+      ]
+     ]
+    },
+    "abstract": "<jats:p>The emergence of a chemical system capable of self-replication and evolution is a critical event in the origin of life. RNA polymerase ribozymes can replicate RNA, but their large size and structural complexity impede self-replication and preclude their spontaneous emergence. Here, we describe QT45, a 45-nucleotide polymerase ribozyme, discovered from random sequence pools, that catalyzes general RNA-templated RNA synthesis using trinucleotide triphosphate (triplet) substrates in mildly alkaline eutectic ice. QT45 can synthesize both its complementary strand using a random triplet pool at 94.1% per-nucleotide fidelity and a copy of itself using defined substrates, both with yields of ~0.2% in 72 days. The discovery of polymerase activity in a small RNA motif suggests that polymerase ribozymes are more abundant in RNA sequence space than previously thought.</jats:p>",
+    "DOI": "10.1126/science.adt2760",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       12
+      ]
+     ],
+     "date-time": "2026-02-12T19:00:36Z",
+     "timestamp": 1770922836000
+    },
+    "page": "1022-1028",
+    "update-policy": "https://doi.org/10.34133/aaas_crossmark",
+    "source": "Crossref",
+    "is-referenced-by-count": 35,
+    "title": [
+     "A small polymerase ribozyme that can synthesize itself and its complementary strand"
+    ],
+    "prefix": "10.1126",
+    "volume": "391",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-5484-2989",
+      "authenticated-orcid": true,
+      "given": "Edoardo",
+      "family": "Gianni",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0009-2632-172X",
+      "authenticated-orcid": true,
+      "given": "Samantha L. Y.",
+      "family": "Kwok",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Christopher J. K.",
+      "family": "Wan",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0006-1237-2073",
+      "authenticated-orcid": true,
+      "given": "Kevin",
+      "family": "Goeij",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-4683-1427",
+      "authenticated-orcid": true,
+      "given": "Bryce E.",
+      "family": "Clifton",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-1709-4499",
+      "authenticated-orcid": true,
+      "given": "Enrico S.",
+      "family": "Colizzi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Inria Centre de Lyon, Team Biotic, Villeurbanne, France."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-7244-9910",
+      "authenticated-orcid": true,
+      "given": "James",
+      "family": "Attwater",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-3440-9854",
+      "authenticated-orcid": true,
+      "given": "Philipp",
+      "family": "Holliger",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "221",
+    "reference": [
+     {
+      "key": "e_1_3_2_2_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1006/jtbi.1996.0389"
+     },
+     {
+      "key": "e_1_3_2_3_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0022-2836(68)90393-8"
+     },
+     {
+      "key": "e_1_3_2_4_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.59.1.110"
+     },
+     {
+      "key": "e_1_3_2_5_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0022-2836(68)90392-6"
+     },
+     {
+      "key": "e_1_3_2_6_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/cshperspect.a003608"
+     },
+     {
+      "key": "e_1_3_2_7_2",
+      "unstructured": "G. F. Joyce L. E. Orgel \u201cProspects for understanding the origin of the RNA world\u201d in The RNA World: The Nature of Modern RNA Suggests a Prebiotic RNA World Cold Spring Harbor Monograph Series 24 R. F. Gesteland J. F. Atkins Eds. (Cold Spring Harbor Laboratory Press 1993)."
+     },
+     {
+      "key": "e_1_3_2_8_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0022-5193(86)80149-7"
+     },
+     {
+      "key": "e_1_3_2_9_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1098/rstb.2011.0140"
+     },
+     {
+      "key": "e_1_3_2_10_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/BF00623322"
+     },
+     {
+      "key": "e_1_3_2_11_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/382373a0"
+     },
+     {
+      "key": "e_1_3_2_12_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.1060786"
+     },
+     {
+      "key": "e_1_3_2_13_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.1200752"
+     },
+     {
+      "key": "e_1_3_2_14_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.7554/eLife.35255"
+     },
+     {
+      "key": "e_1_3_2_15_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.1610103113"
+     },
+     {
+      "key": "e_1_3_2_16_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1261/rna.548807"
+     },
+     {
+      "key": "e_1_3_2_17_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/syst.201900004"
+     },
+     {
+      "key": "e_1_3_2_18_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.abd9191"
+     },
+     {
+      "key": "e_1_3_2_19_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.7554/eLife.71557"
+     },
+     {
+      "key": "e_1_3_2_20_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S1074-5521(97)90315-X"
+     },
+     {
+      "key": "e_1_3_2_21_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.7618102"
+     },
+     {
+      "key": "e_1_3_2_22_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/ja031504a"
+     },
+     {
+      "key": "e_1_3_2_23_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1042/ETLS20190024"
+     },
+     {
+      "key": "e_1_3_2_24_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/418214a"
+     },
+     {
+      "key": "e_1_3_2_25_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/1745-6150-7-23"
+     },
+     {
+      "key": "e_1_3_2_26_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1098/rstb.2006.1903"
+     },
+     {
+      "key": "e_1_3_2_27_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/ja036465h"
+     },
+     {
+      "key": "e_1_3_2_28_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/381059a0"
+     },
+     {
+      "key": "e_1_3_2_29_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/BF01796557"
+     },
+     {
+      "key": "e_1_3_2_30_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nchem.2878"
+     },
+     {
+      "key": "e_1_3_2_31_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ncomms1076"
+     },
+     {
+      "key": "e_1_3_2_32_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.2313332121"
+     },
+     {
+      "key": "e_1_3_2_33_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41557-025-01830-y"
+     },
+     {
+      "key": "e_1_3_2_34_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.7690155"
+     },
+     {
+      "key": "e_1_3_2_35_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/jacs.8b05189"
+     },
+     {
+      "key": "e_1_3_2_36_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1261/rna.052696.115"
+     },
+     {
+      "key": "e_1_3_2_37_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.1704006114"
+     },
+     {
+      "key": "e_1_3_2_38_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/acs.chemrev.9b00620"
+     },
+     {
+      "key": "e_1_3_2_39_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/acs.biochem.3c00091"
+     },
+     {
+      "key": "e_1_3_2_40_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.2321592121"
+     },
+     {
+      "key": "e_1_3_2_41_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature13900"
+     },
+     {
+      "key": "e_1_3_2_42_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/jacs.0c05635"
+     },
+     {
+      "key": "e_1_3_2_43_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S1074-5521(03)00171-6"
+     },
+     {
+      "key": "e_1_3_2_44_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nsb959"
+     },
+     {
+      "key": "e_1_3_2_45_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jmb.2015.05.005"
+     },
+     {
+      "key": "e_1_3_2_46_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/ja100780p"
+     },
+     {
+      "key": "e_1_3_2_47_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/bi00499a018"
+     },
+     {
+      "key": "e_1_3_2_48_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng1621"
+     },
+     {
+      "key": "e_1_3_2_49_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.1257755"
+     },
+     {
+      "key": "e_1_3_2_50_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1261/rna.068908.118"
+     },
+     {
+      "key": "e_1_3_2_51_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.7554/eLife.43022"
+     },
+     {
+      "key": "e_1_3_2_52_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/cbdv.200790062"
+     },
+     {
+      "key": "e_1_3_2_53_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0027-5107(64)90047-8"
+     },
+     {
+      "key": "e_1_3_2_54_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/genetics/78.2.737"
+     },
+     {
+      "key": "e_1_3_2_55_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1098/rstb.2015.0529"
+     },
+     {
+      "key": "e_1_3_2_56_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-023-37206-4"
+     },
+     {
+      "key": "e_1_3_2_57_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/cbic.202100495"
+     },
+     {
+      "key": "e_1_3_2_58_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nchem.2628"
+     },
+     {
+      "key": "e_1_3_2_59_2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "E. Gianni S. L. Y. Kwok C. J. K. Wan K. Goeij B. E. Clifton E. S. Colizzi J. Attwater P. Holliger Data and code from: A small polymerase ribozyme that can synthesize itself and its complementary strand. Dryad (2026); https://doi.org/10.5061/dryad.6hdr7sr9n.",
+      "DOI": "10.1126/science.adt2760"
+     },
+     {
+      "key": "e_1_3_2_60_2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "E. Gianni S. L. Y. Kwok C. J. K. Wan K. Goeij B. E. Clifton E. S. Colizzi J. Attwater P. Holliger Data and code from: A small polymerase ribozyme that can synthesize itself and its complementary strand. Zenodo (2026); https://doi.org/10.5281/zenodo.13891380.",
+      "DOI": "10.1126/science.adt2760"
+     },
+     {
+      "key": "e_1_3_2_61_2",
+      "unstructured": "S. C. Milburn M. Goldrick M. Winkler \u201cCompositions and methods for increasing the yields of in vitro RNA transcription and other polynucleotide synthetic reactions \u201d US Patent US5256555A (1991)."
+     },
+     {
+      "key": "e_1_3_2_62_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkm234"
+     },
+     {
+      "key": "e_1_3_2_63_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.1120964109"
+     },
+     {
+      "key": "e_1_3_2_64_2",
+      "volume-title": "Freeze-Drying of Pharmaceuticals and Biopharmaceuticals",
+      "author": "Franks F.",
+      "year": "2008",
+      "unstructured": "F. Franks, T. Auffret, Freeze-Drying of Pharmaceuticals and Biopharmaceuticals (RSC Publishing, 2008)."
+     },
+     {
+      "key": "e_1_3_2_65_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btt593"
+     },
+     {
+      "key": "e_1_3_2_66_2",
+      "unstructured": "B. Bushnell BBtools; https://github.com/bbushnell/BBTools."
+     },
+     {
+      "key": "e_1_3_2_67_2",
+      "unstructured": "G. Hannon FASTX-Toolkit; http://hannonlab.cshl.edu/fastx_toolkit/index.html."
+     },
+     {
+      "key": "e_1_3_2_68_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14806/ej.17.1.200"
+     },
+     {
+      "key": "e_1_3_2_69_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/imt2.70078"
+     },
+     {
+      "key": "e_1_3_2_70_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gki198"
+     },
+     {
+      "key": "e_1_3_2_71_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btu531"
+     },
+     {
+      "key": "e_1_3_2_72_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S1074-5521(97)90246-5"
+     },
+     {
+      "key": "e_1_3_2_73_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkae982"
+     },
+     {
+      "key": "e_1_3_2_74_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13059-017-1272-5"
+     },
+     {
+      "key": "e_1_3_2_75_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/j.2517-6161.1995.tb02031.x"
+     },
+     {
+      "key": "e_1_3_2_76_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature05451"
+     },
+     {
+      "key": "e_1_3_2_77_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nchem.1781"
+     },
+     {
+      "key": "e_1_3_2_78_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/ja953712b"
+     }
+    ],
+    "container-title": [
+     "Science"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.science.org/doi/pdf/10.1126/science.adt2760",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       20
+      ]
+     ],
+     "date-time": "2026-03-20T18:02:20Z",
+     "timestamp": 1774029740000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.science.org/doi/10.1126/science.adt2760"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       5
+      ]
+     ]
+    },
+    "references-count": 77,
+    "journal-issue": {
+     "issue": "6789",
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        5
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1126/science.adt2760"
+    ],
+    "URL": "https://doi.org/10.1126/science.adt2760",
+    "relation": {
+     "is-supplemented-by": [
+      {
+       "id-type": "doi",
+       "id": "10.1126/science.aeg5832",
+       "asserted-by": "subject"
+      }
+     ]
+    },
+    "ISSN": [
+     "0036-8075",
+     "1095-9203"
+    ],
+    "issn-type": [
+     {
+      "value": "0036-8075",
+      "type": "print"
+     },
+     {
+      "value": "1095-9203",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       5
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2024-10-04",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2025-10-10",
+      "order": 1,
+      "name": "revised",
+      "label": "Revised",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2025-12-14",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2026-02-12",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  },
+  "europepmc": {
+   "version": "6.9",
+   "hitCount": 1,
+   "request": {
+    "queryString": "DOI:\"10.1126/science.adt2760\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+   },
+   "resultList": {
+    "result": [
+     {
+      "id": "41678588",
+      "source": "MED",
+      "pmid": "41678588",
+      "pmcid": "PMC7618777",
+      "fullTextIdList": {
+       "fullTextId": [
+        "PMC7618777"
+       ]
+      },
+      "doi": "10.1126/science.adt2760",
+      "title": "A small polymerase ribozyme that can synthesize itself and its complementary strand.",
+      "authorString": "Gianni E, Kwok SLY, Wan CJK, Goeij K, Clifton BE, Colizzi ES, Attwater J, Holliger P.",
+      "authorList": {
+       "author": [
+        {
+         "fullName": "Gianni E",
+         "lastName": "Gianni",
+         "firstName": "Edoardo",
+         "initials": "E",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5484-2989"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Kwok SLY",
+         "lastName": "Kwok",
+         "firstName": "Samantha L Y",
+         "initials": "SLY",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0009-0009-2632-172X"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Wan CJK",
+         "lastName": "Wan",
+         "firstName": "Christopher J K",
+         "initials": "CJK",
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Goeij K",
+         "lastName": "Goeij",
+         "firstName": "Kevin",
+         "initials": "K",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0009-0006-1237-2073"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Clifton BE",
+         "lastName": "Clifton",
+         "firstName": "Bryce E",
+         "initials": "BE",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4683-1427"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Colizzi ES",
+         "lastName": "Colizzi",
+         "firstName": "Enrico S",
+         "initials": "ES",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1709-4499"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Inria Centre de Lyon, Team Biotic, Villeurbanne, France."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Attwater J",
+         "lastName": "Attwater",
+         "firstName": "James",
+         "initials": "J",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7244-9910"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Holliger P",
+         "lastName": "Holliger",
+         "firstName": "Philipp",
+         "initials": "P",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3440-9854"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "MRC Laboratory of Molecular Biology, Cambridge, UK."
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "authorIdList": {
+       "authorId": [
+        {
+         "type": "ORCID",
+         "value": "0000-0002-3440-9854"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0002-5484-2989"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0002-7244-9910"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0003-1709-4499"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0003-4683-1427"
+        },
+        {
+         "type": "ORCID",
+         "value": "0009-0006-1237-2073"
+        },
+        {
+         "type": "ORCID",
+         "value": "0009-0009-2632-172X"
+        }
+       ]
+      },
+      "dataLinksTagsList": {
+       "dataLinkstag": [
+        "altmetrics",
+        "supporting_data",
+        "related_data"
+       ]
+      },
+      "journalInfo": {
+       "issue": "6789",
+       "volume": "391",
+       "journalIssueId": 4142819,
+       "dateOfPublication": "2026 Mar",
+       "monthOfPublication": 3,
+       "yearOfPublication": 2026,
+       "journal": {
+        "medlineAbbreviation": "Science",
+        "title": "Science (New York, N.Y.)",
+        "essn": "1095-9203",
+        "issn": "0036-8075",
+        "nlmid": "0404511",
+        "isoabbreviation": "Science"
+       },
+       "printPublicationDate": "2026-03-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1022-1028",
+      "abstractText": "The emergence of a chemical system capable of self-replication and evolution is a critical event in the origin of life. RNA polymerase ribozymes can replicate RNA, but their large size and structural complexity impede self-replication and preclude their spontaneous emergence. Here, we describe QT45, a 45-nucleotide polymerase ribozyme, discovered from random sequence pools, that catalyzes general RNA-templated RNA synthesis using trinucleotide triphosphate (triplet) substrates in mildly alkaline eutectic ice. QT45 can synthesize both its complementary strand using a random triplet pool at 94.1% per-nucleotide fidelity and a copy of itself using defined substrates, both with yields of ~0.2% in 72 days. The discovery of polymerase activity in a small RNA motif suggests that polymerase ribozymes are more abundant in RNA sequence space than previously thought.",
+      "affiliation": "MRC Laboratory of Molecular Biology, Cambridge, UK.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+       "pubType": [
+        "research-article",
+        "Journal Article"
+       ]
+      },
+      "grantsList": {
+       "grant": [
+        {
+         "agency": "Inria Centre de Lyon",
+         "orderIn": 0
+        },
+        {
+         "agency": "Royal Society",
+         "grantId": "201271",
+         "orderIn": 0
+        },
+        {
+         "agency": "Volkswagen Foundation",
+         "grantId": "96 755",
+         "orderIn": 0
+        },
+        {
+         "agency": "Cambridge trust PhD fellowship",
+         "orderIn": 0
+        },
+        {
+         "agency": "Herchel Smith studentship",
+         "orderIn": 0
+        },
+        {
+         "agency": "Medical Research Council",
+         "acronym": "MRC_",
+         "grantId": "MC_U105178804",
+         "orderIn": 0
+        }
+       ]
+      },
+      "meshHeadingList": {
+       "meshHeading": [
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "RNA, Catalytic",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "GE",
+            "qualifierName": "genetics"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "ME",
+            "qualifierName": "metabolism"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "DNA-Directed RNA Polymerases",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "ME",
+            "qualifierName": "metabolism"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "RNA",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "BI",
+            "qualifierName": "biosynthesis"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Nucleic Acid Conformation"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Templates, Genetic"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Origin of Life"
+        }
+       ]
+      },
+      "chemicalList": {
+       "chemical": [
+        {
+         "name": "RNA",
+         "registryNumber": "63231-63-0"
+        },
+        {
+         "name": "DNA-Directed RNA Polymerases",
+         "registryNumber": "EC 2.7.7.6"
+        },
+        {
+         "name": "RNA, Catalytic",
+         "registryNumber": "0"
+        }
+       ]
+      },
+      "subsetList": {
+       "subset": [
+        {
+         "code": "IM",
+         "name": "Index Medicus"
+        }
+       ]
+      },
+      "fullTextUrlList": {
+       "fullTextUrl": [
+        {
+         "availability": "Subscription required",
+         "availabilityCode": "S",
+         "documentStyle": "doi",
+         "site": "DOI",
+         "url": "https://doi.org/10.1126/science.adt2760"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "html",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC7618777"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "pdf",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC7618777?pdf=render"
+        }
+       ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 19,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "Y",
+      "epmcAuthMan": "Y",
+      "nihAuthMan": "N",
+      "manuscriptId": "EMS212593",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+       "accessionType": [
+        "doi"
+       ]
+      },
+      "dateOfCompletion": "2026-03-07",
+      "dateOfCreation": "2026-02-12",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-02-12",
+      "firstPublicationDate": "2026-02-12",
+      "firstIndexDate": "2026-02-13",
+      "fullTextReceivedDate": "2026-02-24",
+      "hasEvaluations": "N"
+     }
+    ]
+   }
+  }
+ },
+ "schaeffer2022": {
+  "crossref": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       29
+      ]
+     ],
+     "date-time": "2026-09-29T22:44:18Z",
+     "timestamp": 1790721858289,
+     "version": "4.1.0"
+    },
+    "reference-count": 36,
+    "publisher": "American Chemical Society (ACS)",
+    "issue": "14",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         3,
+         31
+        ]
+       ],
+       "date-time": "2022-03-31T00:00:00Z",
+       "timestamp": 1648684800000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100003245",
+      "name": "Ministerie van Onderwijs, Cultuur en Wetenschap",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "024.001.035"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "024.001.035"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100003245",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100004543",
+      "name": "China Scholarship Council",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100004543",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/100010663",
+      "name": "H2020 European Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "741774"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "741774"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100010663",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "J. Am. Chem. Soc."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2022,
+       4,
+       13
+      ]
+     ]
+    },
+    "DOI": "10.1021/jacs.1c12591",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       31
+      ]
+     ],
+     "date-time": "2022-03-31T14:36:09Z",
+     "timestamp": 1648737369000
+    },
+    "page": "6291-6297",
+    "source": "Crossref",
+    "is-referenced-by-count": 13,
+    "title": [
+     "Stochastic Emergence of Two Distinct Self-Replicators from a Dynamic Combinatorial Library"
+    ],
+    "prefix": "10.1021",
+    "volume": "144",
+    "author": [
+     {
+      "given": "Ga\u00ebl",
+      "family": "Schaeffer",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-6388-0461",
+      "authenticated-orcid": true,
+      "given": "Marcel J.",
+      "family": "Eleveld",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-9875-2320",
+      "authenticated-orcid": true,
+      "given": "Jim",
+      "family": "Ottel\u00e9",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-9273-4850",
+      "authenticated-orcid": true,
+      "given": "Peter C.",
+      "family": "Kroon",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands"
+       },
+       {
+        "name": "Groningen Biomolecular Sciences and Biotechnology Institute & Zernike Institute for Advanced Materials, University of Groningen, Groningen 9747 AG, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-6892-5611",
+      "authenticated-orcid": true,
+      "given": "Pim W. J. M.",
+      "family": "Frederix",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands"
+       },
+       {
+        "name": "Groningen Biomolecular Sciences and Biotechnology Institute & Zernike Institute for Advanced Materials, University of Groningen, Groningen 9747 AG, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Shuo",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-0259-5637",
+      "authenticated-orcid": true,
+      "given": "Sijbren",
+      "family": "Otto",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "316",
+    "published-online": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       31
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "ref1/cit1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/j.0021-8790.2004.00874.x"
+     },
+     {
+      "key": "ref2/cit2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng1807"
+     },
+     {
+      "key": "ref3/cit3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-018-06912-9"
+     },
+     {
+      "key": "ref4/cit4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1039/C4FD00255E"
+     },
+     {
+      "key": "ref5/cit5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1063/1.4758454"
+     },
+     {
+      "key": "ref6/cit6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.250.4983.975"
+     },
+     {
+      "key": "ref7/cit7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/ja7106349"
+     },
+     {
+      "key": "ref8/cit8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1039/C5CS00196J"
+     },
+     {
+      "key": "ref9/cit9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1103/PhysRevLett.94.065504"
+     },
+     {
+      "key": "ref10/cit10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1098/rsif.2017.0699"
+     },
+     {
+      "key": "ref11/cit11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/chir.5"
+     },
+     {
+      "key": "ref12/cit12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/chir.20440"
+     },
+     {
+      "key": "ref13/cit13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/cr900181u"
+     },
+     {
+      "key": "ref14/cit14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1063/1.4953850"
+     },
+     {
+      "key": "ref15/cit15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41570-020-0196-x"
+     },
+     {
+      "key": "ref16/cit16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1039/C7CS00123A"
+     },
+     {
+      "key": "ref17/cit17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/369221a0"
+     },
+     {
+      "key": "ref18/cit18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.202471099"
+     },
+     {
+      "key": "ref19/cit19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chembiol.2006.06.014"
+     },
+     {
+      "key": "ref20/cit20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/382525a0"
+     },
+     {
+      "key": "ref21/cit21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/anie.200902790"
+     },
+     {
+      "key": "ref22/cit22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/ja00159a057"
+     },
+     {
+      "key": "ref23/cit23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0040-4039(02)01613-1"
+     },
+     {
+      "key": "ref24/cit24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/nn302223v"
+     },
+     {
+      "key": "ref25/cit25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/jacs.5b04380"
+     },
+     {
+      "key": "ref26/cit26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.1182767"
+     },
+     {
+      "key": "ref27/cit27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1039/C5CC07596C"
+     },
+     {
+      "key": "ref28/cit28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/jacs.0c02635"
+     },
+     {
+      "key": "ref29/cit29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ncomms8427"
+     },
+     {
+      "key": "ref30/cit30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/ja4067805"
+     },
+     {
+      "key": "ref31/cit31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/ja512644f"
+     },
+     {
+      "key": "ref32/cit32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nchem.2419"
+     },
+     {
+      "key": "ref33/cit33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1039/C8CC06253F"
+     },
+     {
+      "key": "ref34/cit34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/chem.201803027"
+     },
+     {
+      "key": "ref35/cit35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1055/s-0036-1589709"
+     },
+     {
+      "key": "ref36/cit36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/ange.202016196"
+     }
+    ],
+    "container-title": [
+     "Journal of the American Chemical Society"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://pubs.acs.org/doi/pdf/10.1021/jacs.1c12591",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "unspecified"
+     },
+     {
+      "URL": "https://pubs.acs.org/doi/pdf/10.1021/jacs.1c12591",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       28
+      ]
+     ],
+     "date-time": "2023-04-28T00:36:26Z",
+     "timestamp": 1682642186000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://pubs.acs.org/doi/10.1021/jacs.1c12591"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       31
+      ]
+     ]
+    },
+    "references-count": 36,
+    "journal-issue": {
+     "issue": "14",
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        4,
+        13
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1021/jacs.1c12591"
+    ],
+    "URL": "https://doi.org/10.1021/jacs.1c12591",
+    "relation": {},
+    "ISSN": [
+     "0002-7863",
+     "1520-5126"
+    ],
+    "issn-type": [
+     {
+      "value": "0002-7863",
+      "type": "print"
+     },
+     {
+      "value": "1520-5126",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       31
+      ]
+     ]
+    }
+   }
+  },
+  "europepmc": {
+   "version": "6.9",
+   "hitCount": 1,
+   "request": {
+    "queryString": "DOI:\"10.1021/jacs.1c12591\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+   },
+   "resultList": {
+    "result": [
+     {
+      "id": "35357150",
+      "source": "MED",
+      "pmid": "35357150",
+      "pmcid": "PMC9011346",
+      "fullTextIdList": {
+       "fullTextId": [
+        "PMC9011346"
+       ]
+      },
+      "doi": "10.1021/jacs.1c12591",
+      "title": "Stochastic Emergence of Two Distinct Self-Replicators from a Dynamic Combinatorial Library.",
+      "authorString": "Schaeffer G, Eleveld MJ, Ottel\u00e9 J, Kroon PC, Frederix PWJM, Yang S, Otto S.",
+      "authorList": {
+       "author": [
+        {
+         "fullName": "Schaeffer G",
+         "lastName": "Schaeffer",
+         "firstName": "Ga\u00ebl",
+         "initials": "G",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9375-399X"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Eleveld MJ",
+         "lastName": "Eleveld",
+         "firstName": "Marcel J",
+         "initials": "MJ",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6388-0461"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Ottel\u00e9 J",
+         "lastName": "Ottel\u00e9",
+         "firstName": "Jim",
+         "initials": "J",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9875-2320"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Kroon PC",
+         "lastName": "Kroon",
+         "firstName": "Peter C",
+         "initials": "PC",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9273-4850"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands."
+           },
+           {
+            "affiliation": "Groningen Biomolecular Sciences and Biotechnology Institute & Zernike Institute for Advanced Materials, University of Groningen, Groningen 9747 AG, The Netherlands."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Frederix PWJM",
+         "lastName": "Frederix",
+         "firstName": "Pim W J M",
+         "initials": "PWJM",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6892-5611"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands."
+           },
+           {
+            "affiliation": "Groningen Biomolecular Sciences and Biotechnology Institute & Zernike Institute for Advanced Materials, University of Groningen, Groningen 9747 AG, The Netherlands."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Yang S",
+         "lastName": "Yang",
+         "firstName": "Shuo",
+         "initials": "S",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0009-0001-0963-5737"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Otto S",
+         "lastName": "Otto",
+         "firstName": "Sijbren",
+         "initials": "S",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0259-5637"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands."
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "authorIdList": {
+       "authorId": [
+        {
+         "type": "ORCID",
+         "value": "0000-0001-6388-0461"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0001-9273-4850"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0001-9375-399X"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0001-9875-2320"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0002-6892-5611"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0003-0259-5637"
+        },
+        {
+         "type": "ORCID",
+         "value": "0009-0001-0963-5737"
+        }
+       ]
+      },
+      "dataLinksTagsList": {
+       "dataLinkstag": [
+        "altmetrics",
+        "supporting_data"
+       ]
+      },
+      "journalInfo": {
+       "issue": "14",
+       "volume": "144",
+       "journalIssueId": 3343055,
+       "dateOfPublication": "2022 Apr",
+       "monthOfPublication": 4,
+       "yearOfPublication": 2022,
+       "journal": {
+        "medlineAbbreviation": "J Am Chem Soc",
+        "title": "Journal of the American Chemical Society",
+        "essn": "1520-5126",
+        "issn": "0002-7863",
+        "nlmid": "7503056",
+        "isoabbreviation": "J Am Chem Soc"
+       },
+       "printPublicationDate": "2022-04-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "6291-6297",
+      "abstractText": "Unraveling how chemistry can give rise to biology is one of the greatest challenges of contemporary science. Achieving life-like properties in chemical systems is therefore a popular topic of research. Synthetic chemical systems are usually deterministic: the outcome is determined by the experimental conditions. In contrast, many phenomena that occur in nature are not deterministic but caused by random fluctuations (stochastic). Here, we report on how, from a mixture of two synthetic molecules, two different self-replicators emerge in a stochastic fashion. Under the same experimental conditions, the two self-replicators are formed in various ratios over several repeats of the experiment. We show that this variation is caused by a stochastic nucleation process and that this stochasticity is more pronounced close to a phase boundary. While stochastic nucleation processes are common in crystal growth and chiral symmetry breaking, it is unprecedented for systems of synthetic self-replicators.",
+      "affiliation": "Centre for Systems Chemistry, Stratingh Institute, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+       "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Journal Article"
+       ]
+      },
+      "grantsList": {
+       "grant": [
+        {
+         "agency": "China Scholarship Council",
+         "orderIn": 0
+        },
+        {
+         "agency": "European Research Council",
+         "grantId": "741774",
+         "orderIn": 0
+        },
+        {
+         "agency": "Ministerie van Onderwijs, Cultuur en Wetenschap",
+         "grantId": "024.001.035",
+         "orderIn": 0
+        }
+       ]
+      },
+      "meshHeadingList": {
+       "meshHeading": [
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "Stochastic Processes"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Gene Library"
+        }
+       ]
+      },
+      "subsetList": {
+       "subset": [
+        {
+         "code": "IM",
+         "name": "Index Medicus"
+        }
+       ]
+      },
+      "fullTextUrlList": {
+       "fullTextUrl": [
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "doi",
+         "site": "Unpaywall",
+         "url": "https://doi.org/10.1021/jacs.1c12591"
+        },
+        {
+         "availability": "Subscription required",
+         "availabilityCode": "S",
+         "documentStyle": "doi",
+         "site": "DOI",
+         "url": "https://doi.org/10.1021/jacs.1c12591"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "html",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC9011346"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "pdf",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC9011346?pdf=render"
+        }
+       ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 7,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2022-04-14",
+      "dateOfCreation": "2022-03-31",
+      "dateOfRevision": "2024-08-26",
+      "electronicPublicationDate": "2022-03-31",
+      "firstPublicationDate": "2022-03-31",
+      "firstIndexDate": "2022-04-01",
+      "fullTextReceivedDate": "2022-04-20",
+      "hasEvaluations": "N"
+     }
+    ]
+   }
+  }
+ },
+ "vallejomarin2015": {
+  "crossref": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       27
+      ]
+     ],
+     "date-time": "2026-09-27T15:21:29Z",
+     "timestamp": 1790522489077,
+     "version": "4.1.0"
+    },
+    "reference-count": 78,
+    "publisher": "Oxford University Press (OUP)",
+    "issue": "6",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         5,
+         27
+        ]
+       ],
+       "date-time": "2015-05-27T00:00:00Z",
+       "timestamp": 1432684800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         5,
+         27
+        ]
+       ],
+       "date-time": "2015-05-27T00:00:00Z",
+       "timestamp": 1432684800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100000270",
+      "name": "Natural Environment Research Council",
+      "doi-asserted-by": "crossref",
+      "award": [
+       "NE/J012645/1"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "NE/J012645/1"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000270",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Evolution"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1111/evo.12678",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2015-05-01T05:49:29Z",
+     "timestamp": 1430459369000
+    },
+    "page": "1487-1500",
+    "source": "Crossref",
+    "is-referenced-by-count": 73,
+    "title": [
+     "Speciation by genome duplication: Repeated origins and genomic composition of the recently formed allopolyploid species<i>Mimulus peregrinus</i>"
+    ],
+    "prefix": "10.1093",
+    "volume": "69",
+    "author": [
+     {
+      "given": "Mario",
+      "family": "Vallejo-Mar\u00edn",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Biological and Environmental Sciences; University of Stirling; Stirling FK9 4LA United Kingdom"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Richard J. A.",
+      "family": "Buggs",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "School of Biological and Chemical Sciences; Queen Mary University of London; London E1 4NS United Kingdom"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Arielle M.",
+      "family": "Cooley",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Biology Department; Whitman College; Walla Walla Washington 99362"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Joshua R.",
+      "family": "Puzey",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Department of Biology; College of William and Mary; Williamsburg Virginia 23185"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "286",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       27
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "10.1111/evo.12678-BIB0001|evo12678-cit-0001",
+      "doi-asserted-by": "crossref",
+      "first-page": "467",
+      "DOI": "10.1111/j.1095-8312.2004.00333.x",
+      "article-title": "Origins, establishment and evolution of new polyploid species: Senecio cambrensis and S. eboracensis in the British Isles",
+      "volume": "82",
+      "author": "Abbott",
+      "year": "2004",
+      "journal-title": "Biol. J. Linn. Soc."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0002|evo12678-cit-0002",
+      "doi-asserted-by": "crossref",
+      "first-page": "229",
+      "DOI": "10.1111/j.1420-9101.2012.02599.x",
+      "article-title": "Hybridization and speciation",
+      "volume": "26",
+      "author": "Abbott",
+      "year": "2013",
+      "journal-title": "J. Evol. Biol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0003|evo12678-cit-0003",
+      "doi-asserted-by": "crossref",
+      "first-page": "165",
+      "DOI": "10.1046/j.1469-8137.2003.00926.x",
+      "article-title": "Hybridization, polyploidy and speciation in Spartina (Poaceae)",
+      "volume": "161",
+      "author": "Ainouche",
+      "year": "2004",
+      "journal-title": "New Phytol"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0004|evo12678-cit-0004",
+      "doi-asserted-by": "crossref",
+      "first-page": "1159",
+      "DOI": "10.1007/s10530-008-9383-2",
+      "article-title": "Hybridization, polyploidy and invasion: lessons from Spartina (Poaceae)",
+      "volume": "11",
+      "author": "Ainouche",
+      "year": "2009",
+      "journal-title": "Biol. Invasions"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0005|evo12678-cit-0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "25",
+      "DOI": "10.1038/hdy.1992.3",
+      "article-title": "Multiple origins and genetic diversity in the newly arisen allopolyploid species, Senecio cambrensis Rosser (Compositae)",
+      "volume": "68",
+      "author": "Ashton",
+      "year": "1992",
+      "journal-title": "Heredity"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0006|evo12678-cit-0006",
+      "doi-asserted-by": "crossref",
+      "first-page": "1175",
+      "DOI": "10.1007/s10530-008-9380-5",
+      "article-title": "Tumbleweed (Salsola, section Kali) species and speciation in California",
+      "volume": "11",
+      "author": "Ayres",
+      "year": "2009",
+      "journal-title": "Biol. Invasions"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0007|evo12678-cit-0007",
+      "doi-asserted-by": "crossref",
+      "first-page": "1218",
+      "DOI": "10.1093/oxfordjournals.molbev.a004182",
+      "article-title": "Retrotransposons and genomic stability in populations of the young allopolyploid species Spartina anglica CE Hubbard (Poaceae)",
+      "volume": "19",
+      "author": "Baumel",
+      "year": "2002",
+      "journal-title": "Mol. Biol. Evol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0008|evo12678-cit-0008",
+      "doi-asserted-by": "crossref",
+      "first-page": "1093",
+      "DOI": "10.3732/ajb.89.7.1093",
+      "article-title": "Redefining Phrymaceae: the placement of Mimulus, tribe Mimuleae and Phryma",
+      "volume": "89",
+      "author": "Beardsley",
+      "year": "2002",
+      "journal-title": "Am. J. Bot."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0009|evo12678-cit-0009",
+      "doi-asserted-by": "crossref",
+      "first-page": "474",
+      "DOI": "10.3732/ajb.91.3.474",
+      "article-title": "Patterns of evolution in Western North American Mimulus (Phrymaceae)",
+      "volume": "91",
+      "author": "Beardsley",
+      "year": "2004",
+      "journal-title": "Am. J. Bot."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0010|evo12678-cit-0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "29",
+      "DOI": "10.3120/0024-9637-59.1.29",
+      "article-title": "Mimulus sookensis (Phrymaceae), a new allotetraploid species derived from Mimulus guttatus and Mimulus nasutus",
+      "volume": "59",
+      "author": "Benedict",
+      "year": "2012",
+      "journal-title": "Madro\u00f1o"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0011|evo12678-cit-0011",
+      "doi-asserted-by": "crossref",
+      "first-page": "176",
+      "DOI": "10.1038/nature02106",
+      "article-title": "Allele substitution at a flower colour locus produces a pollinator shift in monkeyflowers",
+      "volume": "426",
+      "author": "Bradshaw",
+      "year": "2003",
+      "journal-title": "Nature"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0012|evo12678-cit-0012",
+      "unstructured": "BSBI 2013 http://www.bsbi.org.uk"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0013|evo12678-cit-0013",
+      "doi-asserted-by": "crossref",
+      "first-page": "5159",
+      "DOI": "10.1111/mec.12005",
+      "article-title": "Monkeying around with ploidy",
+      "volume": "21",
+      "author": "Buggs",
+      "year": "2012",
+      "journal-title": "Mol. Ecol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0014|evo12678-cit-0014",
+      "doi-asserted-by": "crossref",
+      "first-page": "73",
+      "DOI": "10.1038/hdy.2009.24",
+      "article-title": "Gene loss and silencing in Tragopogon miscellus (Asteraceae): comparison of natural and synthetic allotetraploids",
+      "volume": "103",
+      "author": "Buggs",
+      "year": "2009",
+      "journal-title": "Heredity"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0015|evo12678-cit-0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "248",
+      "DOI": "10.1016/j.cub.2011.12.027",
+      "article-title": "Rapid, repeated, and clustered loss of duplicate genes in allopolyploid plant populations of independent origin",
+      "volume": "22",
+      "author": "Buggs",
+      "year": "2012a",
+      "journal-title": "Curr. Biol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0016|evo12678-cit-0016",
+      "doi-asserted-by": "crossref",
+      "first-page": "372",
+      "DOI": "10.3732/ajb.1100395",
+      "article-title": "Next-generation sequencing and genome evolution in allopolyploids",
+      "volume": "99",
+      "author": "Buggs",
+      "year": "2012b",
+      "journal-title": "Am. J. Bot."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0017|evo12678-cit-0017",
+      "doi-asserted-by": "crossref",
+      "first-page": "658",
+      "DOI": "10.1126/science.1240561",
+      "article-title": "Polyploids exhibit higher potassium uptake and salinity tolerance in Arabidopsis",
+      "volume": "341",
+      "author": "Chao",
+      "year": "2013",
+      "journal-title": "Science"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0018|evo12678-cit-0018",
+      "doi-asserted-by": "crossref",
+      "first-page": "309",
+      "DOI": "10.1038/hdy.2014.101",
+      "article-title": "Patterns of chromosomal variation in natural populations of the neoallotetraploid Tragopogon mirus (Asteraceae)",
+      "volume": "114",
+      "author": "Chester",
+      "year": "2014",
+      "journal-title": "Heredity"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0019|evo12678-cit-0019",
+      "doi-asserted-by": "crossref",
+      "first-page": "1176",
+      "DOI": "10.1073/pnas.1112041109",
+      "article-title": "Extensive chromosomal variation in a recently formed natural allopolyploid species, Tragopogon miscellus (Asteraceae)",
+      "volume": "109",
+      "author": "Chester",
+      "year": "2012",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0020|evo12678-cit-0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "75",
+      "DOI": "10.1007/s10577-013-9339-y",
+      "article-title": "An assessment of karyotype restructuring in the neoallotetraploid Tragopogon miscellus (Asteraceae)",
+      "volume": "21",
+      "author": "Chester",
+      "year": "2013",
+      "journal-title": "Chrom. Res."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0021|evo12678-cit-0021",
+      "doi-asserted-by": "crossref",
+      "first-page": "91",
+      "DOI": "10.1016/j.pbi.2014.05.008",
+      "article-title": "Dosage, duplication, and diploidization: clarifying the interplay of multiple models for duplicate gene evolution over time",
+      "volume": "19",
+      "author": "Conant",
+      "year": "2014",
+      "journal-title": "Curr. Opin. Plant Biol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0022|evo12678-cit-0022",
+      "doi-asserted-by": "crossref",
+      "first-page": "729",
+      "DOI": "10.1111/j.1469-8137.2009.02858.x",
+      "article-title": "Genetic divergence causes parallel evolution of flower color in Chilean Mimulus",
+      "volume": "183",
+      "author": "Cooley",
+      "year": "2009",
+      "journal-title": "New Phytol"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0023|evo12678-cit-0023",
+      "doi-asserted-by": "crossref",
+      "first-page": "641",
+      "DOI": "10.1093/aob/mcn014",
+      "article-title": "Is floral diversification associated with pollinator divergence? Flower shape, flower colour and pollinator preference in Chilean Mimulus",
+      "volume": "101",
+      "author": "Cooley",
+      "year": "2008",
+      "journal-title": "Ann. Bot."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0024|evo12678-cit-0024",
+      "doi-asserted-by": "crossref",
+      "first-page": "738",
+      "DOI": "10.1101/gr.4825606",
+      "article-title": "Widespread genome duplications throughout the history of flowering plants",
+      "volume": "16",
+      "author": "Cui",
+      "year": "2006",
+      "journal-title": "Genome Res."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0025|evo12678-cit-0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "562",
+      "DOI": "10.1038/hdy.2013.143",
+      "article-title": "Comparative linkage maps suggest that fission, not polyploidy, underlies near-doubling of chromosome number within monkeyflowers (Mimulus; Phrymaceae)",
+      "volume": "112",
+      "author": "Fishman",
+      "year": "2014",
+      "journal-title": "Heredity"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0026|evo12678-cit-0026",
+      "doi-asserted-by": "crossref",
+      "first-page": "99",
+      "DOI": "10.2307/2394024",
+      "article-title": "A monograph of the genus Mimulus",
+      "volume": "11",
+      "author": "Grant",
+      "year": "1924",
+      "journal-title": "Ann. Mo. Bot. Gard."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0027|evo12678-cit-0027",
+      "doi-asserted-by": "crossref",
+      "first-page": "2493",
+      "DOI": "10.1111/j.1365-294x.2005.02608.x",
+      "article-title": "Development of anonymous cDNA microarrays to study changes to the Senecio floral transcriptome during hybrid speciation",
+      "volume": "14",
+      "author": "Hegarty",
+      "year": "2005",
+      "journal-title": "Mol. Ecol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0028|evo12678-cit-0028",
+      "doi-asserted-by": "crossref",
+      "first-page": "245",
+      "DOI": "10.1007/978-3-642-31442-1_13",
+      "volume-title": "Polyploidy and genome evolution",
+      "author": "Hegarty",
+      "year": "2012"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0029|evo12678-cit-0029",
+      "doi-asserted-by": "crossref",
+      "first-page": "204",
+      "DOI": "10.1159/000353361",
+      "article-title": "Lessons from natural and artificial polyploids in higher plants",
+      "volume": "140",
+      "author": "Hegarty",
+      "year": "2013",
+      "journal-title": "Cytogenet. Genome Res."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0030|evo12678-cit-0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "537",
+      "DOI": "10.1111/j.1095-8312.2004.00339.x",
+      "article-title": "The role of triploid hybrids in the evolutionary dynamics of mixed-ploidy populations",
+      "volume": "82",
+      "author": "Husband",
+      "year": "2004",
+      "journal-title": "Biol. J. Linn. Soc."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0031|evo12678-cit-0031",
+      "doi-asserted-by": "crossref",
+      "first-page": "97",
+      "DOI": "10.1038/nature09916",
+      "article-title": "Ancestral polyploidy in seed plants and angiosperms",
+      "volume": "473",
+      "author": "Jiao",
+      "year": "2011",
+      "journal-title": "Nature"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0032|evo12678-cit-0032",
+      "doi-asserted-by": "crossref",
+      "first-page": "3070",
+      "DOI": "10.1093/bioinformatics/btr521",
+      "article-title": "adegenet 1.3-1: new tools for the analysis of genome-wide SNP data",
+      "volume": "27",
+      "author": "Jombart",
+      "year": "2011",
+      "journal-title": "Bioinformatics"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0033|evo12678-cit-0033",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1086/284115",
+      "article-title": "Polyploidy and novelty in flowering plants",
+      "volume": "122",
+      "author": "Levin",
+      "year": "1983",
+      "journal-title": "Am. Nat."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0034|evo12678-cit-0034",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1093/oso/9780195138597.001.0001",
+      "volume-title": "The role of chromosomal change in plant evolution",
+      "author": "Levin",
+      "year": "2002"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0035|evo12678-cit-0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "2078",
+      "DOI": "10.1093/bioinformatics/btp352",
+      "article-title": "The sequence alignment/map format and SAMtools",
+      "volume": "25",
+      "author": "Li",
+      "year": "2009",
+      "journal-title": "Bioinformatics"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0036|evo12678-cit-0036",
+      "doi-asserted-by": "crossref",
+      "first-page": "321",
+      "DOI": "10.1139/g01-011",
+      "article-title": "Polyploid formation in cotton is not accompanied by rapid genomic changes",
+      "volume": "44",
+      "author": "Liu",
+      "year": "2001",
+      "journal-title": "Genome"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0037|evo12678-cit-0037",
+      "doi-asserted-by": "crossref",
+      "first-page": "386",
+      "DOI": "10.1038/sj.hdy.6800432",
+      "article-title": "Reproductive isolation of a new hybrid species, Senecio eboracensis Abbott & Lowe (Asteraceae)",
+      "volume": "92",
+      "author": "Lowe",
+      "year": "2004",
+      "journal-title": "Heredity"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0038|evo12678-cit-0038",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1000500",
+      "DOI": "10.1371/journal.pbio.1000500",
+      "article-title": "A Widespread chromosomal inversion polymorphism contributes to a major life-history transition, local adaptation, and reproductive isolation",
+      "volume": "8",
+      "author": "Lowry",
+      "year": "2010",
+      "journal-title": "PLoS Biol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0039|evo12678-cit-0039",
+      "doi-asserted-by": "crossref",
+      "first-page": "582",
+      "DOI": "10.1016/j.tplants.2003.10.006",
+      "article-title": "Breaking down taxonomic barriers in polyploidy research",
+      "volume": "8",
+      "author": "Mable",
+      "year": "2003",
+      "journal-title": "Trends Plant Sci"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0040|evo12678-cit-0040",
+      "doi-asserted-by": "crossref",
+      "first-page": "3280",
+      "DOI": "10.1105/tpc.113.114405",
+      "article-title": "The more the merrier: recent hybridization and polyploidy in Cardamine",
+      "volume": "25",
+      "author": "Mandakova",
+      "year": "2013",
+      "journal-title": "Plant Cell"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0041|evo12678-cit-0041",
+      "doi-asserted-by": "crossref",
+      "first-page": "982",
+      "DOI": "10.1111/nph.12567",
+      "article-title": "The widespread crucifer species Cardamine flexuosa is an allotetraploid with a conserved subgenomic structure",
+      "volume": "201",
+      "author": "Mand\u00e1kov\u00e1",
+      "year": "2014",
+      "journal-title": "New Phytol"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0042|evo12678-cit-0042",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.1016/j.tig.2014.09.011",
+      "article-title": "Unreduced gametes: meiotic mishap or evolutionary mechanism?",
+      "volume": "31",
+      "author": "Mason",
+      "year": "2015",
+      "journal-title": "Trends Genet."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0043|evo12678-cit-0043",
+      "doi-asserted-by": "crossref",
+      "first-page": "5280",
+      "DOI": "10.1111/j.1365-294X.2012.05706.x",
+      "article-title": "Allotetraploid Mimulus sookensis are highly interfertile despite independent origins",
+      "volume": "21",
+      "author": "Modliszewski",
+      "year": "2012",
+      "journal-title": "Mol. Ecol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0044|evo12678-cit-0044",
+      "doi-asserted-by": "crossref",
+      "first-page": "509",
+      "DOI": "10.1534/g3.113.008441",
+      "article-title": "Near-absent levels of segregational variation suggest limited opportunities for the introduction of genetic variation via homeologous chromosome pairing in synthetic neoallotetraploid Mimulus",
+      "volume": "4",
+      "author": "Modliszewski",
+      "year": "2014",
+      "journal-title": "G3"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0045|evo12678-cit-0045",
+      "first-page": "141",
+      "article-title": "Chromosome counts in the section Simiolus of the genus Mimulus (Scrophulariaceae). V. The chromosomal homologies of M. guttatus and its allied species and varieties",
+      "volume": "16",
+      "author": "Mukherjee",
+      "year": "1962",
+      "journal-title": "Madro\u00f1o"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0046|evo12678-cit-0046",
+      "doi-asserted-by": "crossref",
+      "first-page": "691",
+      "DOI": "10.1111/j.1469-8137.2009.02928.x",
+      "article-title": "Patterns of selection of two North American native and nonnative populations of monkeyflower (Phrymaceae)",
+      "volume": "183",
+      "author": "Murren",
+      "year": "2009",
+      "journal-title": "New Phytol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0047|evo12678-cit-0047",
+      "doi-asserted-by": "crossref",
+      "first-page": "141",
+      "DOI": "10.1016/S0168-9525(03)00015-5",
+      "article-title": "Understanding mechanisms of novel gene expression in polyploids",
+      "volume": "19",
+      "author": "Osborn",
+      "year": "2003",
+      "journal-title": "Trends Gen"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0048|evo12678-cit-0048",
+      "doi-asserted-by": "crossref",
+      "first-page": "401",
+      "DOI": "10.1146/annurev.genet.34.1.401",
+      "article-title": "Polyploid incidence and evolution",
+      "volume": "34",
+      "author": "Otto",
+      "year": "2000",
+      "journal-title": "Annu. Rev. Genet."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0049|evo12678-cit-0049",
+      "doi-asserted-by": "crossref",
+      "first-page": "289",
+      "DOI": "10.1093/bioinformatics/btg412",
+      "article-title": "APE: analyses of phylogenetics and evolution in R language",
+      "volume": "20",
+      "author": "Paradis",
+      "year": "2004",
+      "journal-title": "Bioinformatics"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0050|evo12678-cit-0050",
+      "doi-asserted-by": "crossref",
+      "first-page": "155",
+      "DOI": "10.1111/j.1469-8137.1975.tb01348.x",
+      "article-title": "Mimulus in Great Britain: a cytotaxonomic note",
+      "volume": "74",
+      "author": "Parker",
+      "year": "1975",
+      "journal-title": "New Phytol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0051|evo12678-cit-0051",
+      "volume-title": "New Atlas of the British and Irish Flora",
+      "year": "2002"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0052|evo12678-cit-0052",
+      "doi-asserted-by": "crossref",
+      "first-page": "4472",
+      "DOI": "10.1111/mec.12875",
+      "article-title": "Genomics of invasion: diversity and selection in introduced populations of monkeyflowers (Mimulus guttatus)",
+      "volume": "23",
+      "author": "Puzey",
+      "year": "2014",
+      "journal-title": "Mol. Ecol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0053|evo12678-cit-0053",
+      "volume-title": "R. A language and environment for statistical computing",
+      "author": "R Development Core Team",
+      "year": "2014"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0054|evo12678-cit-0054",
+      "doi-asserted-by": "crossref",
+      "first-page": "467",
+      "DOI": "10.1146/annurev.ecolsys.29.1.467",
+      "article-title": "Pathways, mechanisms, and rates of polyploid formation in flowering plants",
+      "volume": "29",
+      "author": "Ramsey",
+      "year": "1998",
+      "journal-title": "Annu. Rev. Ecol. Syst."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0055|evo12678-cit-0055",
+      "first-page": "70",
+      "article-title": "Mimulus hybrids in Britain",
+      "volume": "6",
+      "author": "Roberts",
+      "year": "1964",
+      "journal-title": "Watsonia"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0056|evo12678-cit-0056",
+      "first-page": "210",
+      "article-title": "A new binomial in Mimulus",
+      "volume": "18",
+      "author": "Silverside",
+      "year": "1990",
+      "journal-title": "Watsonia"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0057|evo12678-cit-0057",
+      "first-page": "259",
+      "volume-title": "Mimulus section Simiolus",
+      "author": "Silverside",
+      "year": "1998"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0058|evo12678-cit-0058",
+      "doi-asserted-by": "crossref",
+      "first-page": "348",
+      "DOI": "10.1016/S0169-5347(99)01638-9",
+      "article-title": "Polyploidy: recurrent formation and genome evolution",
+      "volume": "14",
+      "author": "Soltis",
+      "year": "1999",
+      "journal-title": "Trends Ecol. Evol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0059|evo12678-cit-0059",
+      "doi-asserted-by": "crossref",
+      "first-page": "485",
+      "DOI": "10.1111/j.1095-8312.2004.00335.x",
+      "article-title": "Recent and recurrent polyploidy in Tragopogon (Asteraceae): cytogenetic, genomic and genetic comparisons",
+      "volume": "82",
+      "author": "Soltis",
+      "year": "2004",
+      "journal-title": "Biol. J. Linn. Soc."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0060|evo12678-cit-0060",
+      "first-page": "215",
+      "article-title": "On the origins of species: does evolution repeat itself in polyploid populations of independent origin? Cold Spring Harb",
+      "volume": "74",
+      "author": "Soltis",
+      "year": "2009",
+      "journal-title": "Symp. Quant. Biol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0061|evo12678-cit-0061",
+      "doi-asserted-by": "crossref",
+      "first-page": "1387",
+      "DOI": "10.1002/tax.595006",
+      "article-title": "What we still don't know about polyploidy",
+      "volume": "59",
+      "author": "Soltis",
+      "year": "2010",
+      "journal-title": "Taxon"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0062|evo12678-cit-0062",
+      "doi-asserted-by": "crossref",
+      "first-page": "271",
+      "DOI": "10.1007/978-3-642-31442-1_14",
+      "volume-title": "Polyploidy and genome evolution",
+      "author": "Soltis",
+      "year": "2012"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0063|evo12678-cit-0063",
+      "doi-asserted-by": "crossref",
+      "first-page": "1057",
+      "DOI": "10.3732/ajb.1400178",
+      "article-title": "The polyploidy revolution then\u2026and now: Stebbins revisited",
+      "volume": "101",
+      "author": "Soltis",
+      "year": "2014",
+      "journal-title": "Am. J. Bot."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0064|evo12678-cit-0064",
+      "doi-asserted-by": "crossref",
+      "first-page": "7719",
+      "DOI": "10.1073/pnas.92.17.7719",
+      "article-title": "Rapid genome change in synthetic polyploids of Brassica and its implications for polyploid evolution",
+      "volume": "92",
+      "author": "Song",
+      "year": "1995",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0065|evo12678-cit-0065",
+      "volume-title": "New flora of the British Isles",
+      "author": "Stace",
+      "year": "2010"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0066|evo12678-cit-0066",
+      "first-page": "1984",
+      "article-title": "Dynamics of polyploid formation in Tragopogon (Asteraceae): Rrecurrent formation, gene flow, and population structure",
+      "volume": "64",
+      "author": "Symonds",
+      "year": "2010",
+      "journal-title": "Evolution"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0067|evo12678-cit-0067",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1186/1471-2229-9-80",
+      "article-title": "On the road to diploidization? Homoeolog loss in independently formed populations of the allopolyploid Tragopogon miscellus (Asteraceae)",
+      "volume": "9",
+      "author": "Tate",
+      "year": "2009",
+      "journal-title": "BMC Plant Biol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0068|evo12678-cit-0068",
+      "unstructured": "Tokarska-Guzik , B. Z. Dajdok 2010 NOBANIS. Invasive alien species fact sheet: Mimulus guttatus www.nobanis.org"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0069|evo12678-cit-0069",
+      "doi-asserted-by": "crossref",
+      "first-page": "231",
+      "DOI": "10.1016/j.ppees.2008.04.001",
+      "article-title": "Consequences of invasion by the alien plant Mimulus guttatus on the species composition and soil properties of riparian plant communities in Scotland",
+      "volume": "10",
+      "author": "Truscott",
+      "year": "2008",
+      "journal-title": "Persp. Plant Ecol. Evol. Syst."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0070|evo12678-cit-0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.3897/phytokeys.14.3305",
+      "article-title": "Mimulus peregrinus (Phrymaceae): a new British allopolyploid species",
+      "volume": "14",
+      "author": "Vallejo-Mar\u00edn",
+      "year": "2012",
+      "journal-title": "PhytoKeys"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0071|evo12678-cit-0071",
+      "doi-asserted-by": "crossref",
+      "first-page": "111",
+      "DOI": "10.1038/hdy.2012.91",
+      "article-title": "Hybridisation and genetic diversity in introduced Mimulus (Phrymaceae)",
+      "volume": "110",
+      "author": "Vallejo-Mar\u00edn",
+      "year": "2013",
+      "journal-title": "Heredity"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0072|evo12678-cit-0072",
+      "doi-asserted-by": "crossref",
+      "first-page": "185",
+      "DOI": "10.1007/s10682-006-0019-7",
+      "article-title": "Adaptive genetic differentiation in life-history traits between populations of Mimulus guttatus with annual and perennial life-cycles",
+      "volume": "21",
+      "author": "Kleunen",
+      "year": "2007",
+      "journal-title": "Evol. Ecol."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0073|evo12678-cit-0073",
+      "doi-asserted-by": "crossref",
+      "first-page": "300",
+      "DOI": "10.1111/j.1558-5646.1959.tb03017.x",
+      "article-title": "Barriers to gene exchange within Mimulus guttatus (Scrophulariaceae)",
+      "volume": "13",
+      "author": "Vickery",
+      "year": "1959",
+      "journal-title": "Evolution"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0074|evo12678-cit-0074",
+      "first-page": "174",
+      "article-title": "Speciation by aneuploidy and polyploidy in Mimulus (Scrophulariaceae)",
+      "volume": "55",
+      "author": "Vickery",
+      "year": "1995",
+      "journal-title": "Great Basin Nat."
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0075|evo12678-cit-0075",
+      "doi-asserted-by": "crossref",
+      "first-page": "145",
+      "DOI": "10.1038/hdy.1993.118",
+      "article-title": "Partial self-fertilization and inbreeding depression in two populations of Mimulus guttatus",
+      "volume": "71",
+      "author": "Willis",
+      "year": "1993",
+      "journal-title": "Heredity"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0076|evo12678-cit-0076",
+      "doi-asserted-by": "crossref",
+      "first-page": "13875",
+      "DOI": "10.1073/pnas.0811575106",
+      "article-title": "The frequency of polyploid speciation in vascular plants",
+      "volume": "106",
+      "author": "Wood",
+      "year": "2009",
+      "journal-title": "Proc. Natl. Acad. Sci. USA"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0077|evo12678-cit-0077",
+      "doi-asserted-by": "crossref",
+      "first-page": "1987",
+      "DOI": "10.1093/genetics/149.4.1987",
+      "article-title": "D-subgenome bias of Xcm resistance genes in tetraploid Gossypium (cotton) suggests that polyploid formation has created novel avenues for evolution",
+      "volume": "149",
+      "author": "Wright",
+      "year": "1998",
+      "journal-title": "Genetics"
+     },
+     {
+      "key": "10.1111/evo.12678-BIB0078|evo12678-cit-0078",
+      "doi-asserted-by": "crossref",
+      "first-page": "220",
+      "DOI": "10.1038/sj.hdy.6801018",
+      "article-title": "Mimulus is an emerging model system for the integration of ecological and genomic studies",
+      "volume": "100",
+      "author": "Wu",
+      "year": "2007",
+      "journal-title": "Heredity"
+     }
+    ],
+    "container-title": [
+     "Evolution"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fevo.12678",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fevo.12678",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://onlinelibrary.wiley.com/wol1/doi/10.1111/evo.12678/fullpdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       3
+      ]
+     ],
+     "date-time": "2025-10-03T20:43:32Z",
+     "timestamp": 1759524212000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://academic.oup.com/evolut/article/69/6/1487/6851826"
+     }
+    },
+    "subtitle": [
+     "SPECIATION BY GENOME DUPLICATION IN MONKEYFLOWERS"
+    ],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       27
+      ]
+     ]
+    },
+    "references-count": 78,
+    "journal-issue": {
+     "issue": "6",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        6
+       ]
+      ]
+     }
+    },
+    "URL": "https://doi.org/10.1111/evo.12678",
+    "archive": [
+     "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+     "0014-3820"
+    ],
+    "issn-type": [
+     {
+      "value": "0014-3820",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       27
+      ]
+     ]
+    }
+   }
+  },
+  "europepmc": {
+   "version": "6.9",
+   "hitCount": 1,
+   "request": {
+    "queryString": "DOI:\"10.1111/evo.12678\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+   },
+   "resultList": {
+    "result": [
+     {
+      "id": "25929999",
+      "source": "MED",
+      "pmid": "25929999",
+      "pmcid": "PMC5033005",
+      "fullTextIdList": {
+       "fullTextId": [
+        "PMC5033005"
+       ]
+      },
+      "doi": "10.1111/evo.12678",
+      "title": "Speciation by genome duplication: Repeated origins and genomic composition of the recently formed allopolyploid species Mimulus peregrinus.",
+      "authorString": "Vallejo-Mar\u00edn M, Buggs RJA, Cooley AM, Puzey JR.",
+      "authorList": {
+       "author": [
+        {
+         "fullName": "Vallejo-Mar\u00edn M",
+         "lastName": "Vallejo-Mar\u00edn",
+         "firstName": "Mario",
+         "initials": "M",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5663-8025"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Biological and Environmental Sciences, University of Stirling, Stirling, FK9 4LA, United Kingdom."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Buggs RJA",
+         "lastName": "Buggs",
+         "firstName": "Richard J A",
+         "initials": "RJA",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4495-3738"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "School of Biological and Chemical Sciences, Queen Mary University of London, London, E1 4NS, United Kingdom."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Cooley AM",
+         "lastName": "Cooley",
+         "firstName": "Arielle M",
+         "initials": "AM",
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Biology Department, Whitman College, Walla Walla, Washington, 99362."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Puzey JR",
+         "lastName": "Puzey",
+         "firstName": "Joshua R",
+         "initials": "JR",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8019-9993"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Department of Biology, College of William and Mary, Williamsburg, Virginia, 23185."
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "authorIdList": {
+       "authorId": [
+        {
+         "type": "ORCID",
+         "value": "0000-0001-8019-9993"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0002-5663-8025"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0003-4495-3738"
+        }
+       ]
+      },
+      "dataLinksTagsList": {
+       "dataLinkstag": [
+        "altmetrics",
+        "supporting_data",
+        "full_text",
+        "related_data",
+        "wikipedia"
+       ]
+      },
+      "journalInfo": {
+       "issue": "6",
+       "volume": "69",
+       "journalIssueId": 2296663,
+       "dateOfPublication": "2015 Jun",
+       "monthOfPublication": 6,
+       "yearOfPublication": 2015,
+       "journal": {
+        "medlineAbbreviation": "Evolution",
+        "title": "Evolution; international journal of organic evolution",
+        "essn": "1558-5646",
+        "issn": "0014-3820",
+        "nlmid": "0373224",
+        "isoabbreviation": "Evolution"
+       },
+       "printPublicationDate": "2015-06-01"
+      },
+      "pubYear": "2015",
+      "pageInfo": "1487-1500",
+      "abstractText": "Whole genome duplication (polyploidization) is a mechanism of \"instantaneous\" species formation that has played a major role in the evolutionary history of plants. Much of what we know about the early evolution of polyploids is based upon studies of a handful of recently formed species. A new polyploid hybrid (allopolyploid) species Mimulus peregrinus, formed within the last 140 years, was recently discovered on the Scottish mainland and corroborated by chromosome counts. Here, using targeted, high-depth sequencing of 1200 genic regions, we confirm the parental origins of this new species from M. x robertsii, a sterile triploid hybrid between the two introduced species M. guttatus and M. luteus that are naturalized and widespread in the United Kingdom. We also report a new population of M. peregrinus on the Orkney Islands and demonstrate that populations on the Scottish mainland and Orkney Islands arose independently via genome duplication from local populations of M. x robertsii. Our data raise the possibility that some alleles are already being lost in the evolving M. peregrinus genomes. The recent origins of a new species of the ecological model genus Mimulus via allopolyploidization provide a powerful opportunity to explore the early stages of hybridization and genome duplication in naturally evolved lineages.",
+      "affiliation": "Biological and Environmental Sciences, University of Stirling, Stirling, FK9 4LA, United Kingdom.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+       "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+       ]
+      },
+      "grantsList": {
+       "grant": [
+        {
+         "agency": "Biotechnology and Biological Sciences Research Council",
+         "acronym": "BB_",
+         "grantId": "BBS/E/D/20310000",
+         "orderIn": 0
+        },
+        {
+         "agency": "Natural Environment Research Council",
+         "grantId": "NE/J012645/1",
+         "orderIn": 0
+        },
+        {
+         "agency": "Medical Research Council",
+         "acronym": "MRC_",
+         "grantId": "G0900740",
+         "orderIn": 0
+        },
+        {
+         "agency": "Medical Research Council",
+         "acronym": "MRC_",
+         "grantId": "MR/K001744/1",
+         "orderIn": 0
+        },
+        {
+         "agency": "Natural Environment Research Council",
+         "grantId": "NBAF010003",
+         "orderIn": 0
+        },
+        {
+         "agency": "Natural Environment Research Council",
+         "grantId": "NE/G01504X/1",
+         "orderIn": 0
+        }
+       ]
+      },
+      "meshHeadingList": {
+       "meshHeading": [
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Chromosomes, Plant"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Mimulus",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "Y",
+            "abbreviation": "GE",
+            "qualifierName": "genetics"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Hybridization, Genetic"
+        },
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "Gene Duplication"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Polyploidy"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Genome, Plant"
+        },
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "Genetic Speciation"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Introduced Species"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "United Kingdom"
+        }
+       ]
+      },
+      "keywordList": {
+       "keyword": [
+        "Hybridization",
+        "Polyploidy",
+        "Invasive species",
+        "Whole Genome Duplication",
+        "Plant Speciation"
+       ]
+      },
+      "subsetList": {
+       "subset": [
+        {
+         "code": "IM",
+         "name": "Index Medicus"
+        }
+       ]
+      },
+      "fullTextUrlList": {
+       "fullTextUrl": [
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "pdf",
+         "site": "Unpaywall",
+         "url": "https://academic.oup.com/evolut/article-pdf/69/6/1487/49966882/evolut1487.pdf"
+        },
+        {
+         "availability": "Subscription required",
+         "availabilityCode": "S",
+         "documentStyle": "doi",
+         "site": "DOI",
+         "url": "https://doi.org/10.1111/evo.12678"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "html",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC5033005"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "pdf",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC5033005?pdf=render"
+        }
+       ]
+      },
+      "commentCorrectionList": {
+       "commentCorrection": [
+        {
+         "source": "MED",
+         "id": "26995339",
+         "reference": "Evolution. 2016 Mar;70(3):740-1. doi: 10.1111/evo.12777.",
+         "type": "Erratum in",
+         "orderIn": 1
+        }
+       ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 48,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+       "accessionType": [
+        "doi"
+       ]
+      },
+      "dateOfCompletion": "2016-05-30",
+      "dateOfCreation": "2015-05-02",
+      "dateOfRevision": "2026-01-28",
+      "electronicPublicationDate": "2015-05-27",
+      "firstPublicationDate": "2015-05-27",
+      "firstIndexDate": "2015-05-02",
+      "fullTextReceivedDate": "2020-07-08",
+      "hasEvaluations": "N"
+     }
+    ]
+   }
+  }
+ }
+}

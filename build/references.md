@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 220 of the 258 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 223 of the 258 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 27 |
-| `abstract` | 156 |
+| `abstract` | 159 |
 | `search extract` | 13 |
 | `secondary` | 24 |
-| `unstated` | 38 |
+| `unstated` | 35 |
 
 ## Entries
 
@@ -103,7 +103,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`rnatemplated2025`** — A general RNA-templated RNA extension activity of {E. coli} RNA polymerase `[full text]`
 - **`garciaruiz2017`** — García-Ruiz, J. M. et al. (2017). Biomimetic mineral self-organization from silica-rich spring waters. Sci Adv 3, e1602285. `[abstract]`
 - **`ghafari2021`** — Ghafari, M. et al. (2021). A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses. Curr. Biol. 31, 4689-4696. `[abstract]`
-- **`gianni2026`** — Gianni, F. et al. (2026). A self-replicating ribozyme of 45 nucleotides. (dagger)
+- **`gianni2026`** — Gianni, F. et al. (2026). A self-replicating ribozyme of 45 nucleotides. (dagger) `[abstract]`
 - **`giovannoni2005`** — Giovannoni, S. J. et al. (2005). Genome streamlining in a cosmopolitan oceanic bacterium. Science 309, 1242-1245. `[abstract]`
 - **`glavin2025`** — Glavin, D. P. et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nat. Astron. 9, 199-213. `[abstract]`
 - **`griesemer2000`** — The units of evolutionary transition `[secondary]`
@@ -224,7 +224,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`salehiashtiani2006`** — A genome-wide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene `[abstract]`
 - **`sanjuan2010`** — Sanjuan, R. et al. (2010). Viral mutation rates. J. Virol. 84, 9733-9748. Data tables maintained by the author. `[abstract]`
 - **`sarcar2018`** — A specific, promoter-independent activity of T7 RNA polymerase suggests a general model for DNA/RNA editing in single subunit RNA Polymerases `[abstract]`
-- **`schaeffer2022`** — Schaeffer, G. et al. (2022). Reactive multi-component replicators. (dagger)
+- **`schaeffer2022`** — Schaeffer, G. et al. (2022). Reactive multi-component replicators. (dagger) `[abstract]`
 - **`schaible2024`** — Schaible, G. A. et al. (2024). Multicellular magnetotactic bacteria are genetically heterogeneous consortia with metabolically differentiated cells. PLoS Biol. 22, e3002638. (Abstract only.) `[abstract]`
 - **`scharf2016`** — Scharf, C. and Cronin, L. (2016). Quantifying the origins of life on a planetary scale. PNAS. DOI 10.1073/pnas.1523233113. (Full text. The one planetary-scale rate model with a building-block availability term; contemporary values are not estimated.) `[full text]`
 - **`schoelmerich2024`** — Schoelmerich, M. C. et al. (2024). Borg extrachromosomal elements of methane-oxidizing archaea have conserved and expressed genetic repertoires. Nat. Commun. 15, 5414. (Abstract only.) `[abstract]`
@@ -245,7 +245,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`theobald2011`** — Theobald, D. L. (2011). On universal common ancestry, sequence similarity, and phylogenetic structure: the sins of P-values and the virtues of Bayesian evidence. Biol Direct 6, 60. `[abstract]`
 - **`tutolo2024`** — Groundwater-Driven Evolution of Prebiotic Alkaline Lake Environments `[search extract]`
 - **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
-- **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger)
+- **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger) `[abstract]`
 - **`vasas2015`** — Vasas, V. et al. (2015). Evolution before genes. Biol. Direct 7, 1. (dagger) `[abstract]`
 - **`vasas2010`** — Vasas, V., Szathmary, E. and Santos, M. (2010). Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life. Proc. Natl. Acad. Sci. USA 107, 1470-1475. `[abstract]`
 - **`vetsigian2006`** — Vetsigian, K., Woese, C. and Goldenfeld, N. (2006). Collective evolution and the genetic code. Proc. Natl. Acad. Sci. USA 103, 10696-10701. `[abstract]`

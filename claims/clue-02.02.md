@@ -6,7 +6,7 @@ certainty: A
 discriminates: 0
 strength: S1
 status: recorded
-statement: found in part
+statement: found
 no_conjecture_because: "A laboratory demonstration that replicators arise from mixtures. Evidence of the kind the paper labels S1, a step done in a flask, which Line 2 reports as measurement; no what-if takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [liu2020, schaeffer2022]
@@ -33,4 +33,4 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `liu2020`. Found: new self-replicating molecules arising in a dynamic combinatorial mixture. Not compared: that two different replicators can arise by chance from the same building blocks, which rests on `schaeffer2022`; it carries no reading level and no text of it is held.
+Compared in version 5.24 with the abstract of `liu2020`. Found: new self-replicating molecules arising in a dynamic combinatorial mixture. Compared in version 5.73 with the abstract of `schaeffer2022`, which is open (PMC9011346). Found: that "from a mixture of two synthetic molecules, two different self-replicators emerge in a stochastic fashion", and that "Under the same experimental conditions, the two self-replicators are formed in various ratios over several repeats of the experiment". Both halves of the clue are now compared and found.

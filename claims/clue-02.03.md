@@ -6,7 +6,7 @@ certainty: B
 discriminates: 0
 strength: S1
 status: recorded
-statement: not compared
+statement: found
 no_conjecture_because: "A laboratory demonstration that a ribozyme copies itself and its complement. Evidence of the kind the paper labels S1, a step done in a flask, which Line 2 reports as measurement; no what-if takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [gianni2026]
@@ -32,4 +32,4 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 
 ## Against the source
 
-Not compared: `gianni2026` carries no reading level and no text of it is held.
+Compared in version 5.73 with the abstract of `gianni2026`, which is open (PMC7618777) and held in `sources/abstracts/identifiers-12-2026-12-01/third-pass-web-search-candidates.json`. Found: "QT45, a 45-nucleotide polymerase ribozyme", and that "QT45 can synthesize both its complementary strand using a random triplet pool at 94.1% per-nucleotide fidelity and a copy of itself using defined substrates, both with yields of ~0.2% in 72 days". Nothing of the clue is left out. What the clue does not say: the two reactions are separate, with different substrates, and the yields are about 0.2 percent over 72 days; the abstract does not claim a self-replication cycle.

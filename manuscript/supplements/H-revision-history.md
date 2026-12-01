@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.73
+
+| Change | Cut |
+| --- | --- |
+| **Three more cited entries gain an identifier and two clues move.** A web search named the polymerase-ribozyme paper (QT45, Science 2026), the stochastic self-replicators paper (JACS 2022) and the allopolyploid *Mimulus peregrinus* paper (Evolution 2015); Crossref and Europe PMC confirmed each by DOI. Clue 2.3 is found: a 45-nucleotide polymerase ribozyme synthesises its complement and a copy of itself, in two separate reactions with yields of about 0.2 percent over 72 days. Clue 2.2 is found: two different replicators emerge stochastically from a mixture. Clue 8.8 stays found in part, its polyploid plants now compared and its crayfish year still not in its abstract. Counts of the mark: found 33 to 35, found in part 42 to 41, not compared 6 to 5, none differs. Four entries remain without an identifier | neutral |
+
 #### Version 5.72
 
 | Change | Cut |
