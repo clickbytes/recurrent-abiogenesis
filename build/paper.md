@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.60. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.61. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -286,6 +286,8 @@ We arrange what is known as a ladder.
 Two features of the drawing carry the argument. Nothing joins a row across the columns, because the axes are not ordered and an entity's position on one does not predict its position on another. And **every mark on the openness axis is hollow**: no bound on the number of reachable states has been measured for any entity, including the prions, for which the paper's own text says the size of the bounded set is unknown. The rung language survives in the text because the distinction it rests on is published and the argument refers to it throughout; what the figure no longer asserts is that the four properties form one sequence through which systems pass.
 
 **Why this replaces a ladder.** Earlier versions of this figure drew four rungs and one crossing. Section 26.3 states the objection: a ladder asserts that heredity, autonomy, carrier and capacity for innovation form one ordered sequence through which systems pass, and nothing establishes that. The rung language is kept in the text below because the published distinction it rests on is real and because the paper's argument refers to it throughout, but the figure no longer asserts the ordering, and a reader who rejects the ordering loses one of the six answers in Section 16 and keeps the rest.
+
+**One reading among two (added in version 5.61, on the author's decision).** The ladder and H0b stay in the paper as one reading of the four properties, the one in which they are ordered, and the other reading, in which they are not, is the one Figure 1 draws. The paper does not choose between them. Which of the two the evidence favours depends on whether Line 11 asserts incapacity or removal (Q-033), which no clue now separates and which this paragraph does not decide.
 
 ### 3.2 The four rungs
 
@@ -1953,6 +1955,8 @@ Of everything above, two would change the paper's standing more than the rest to
 **The first is Q1 as written in Section 22.3**, because it converts the central claim from an argument about what has not been excluded into a number with an interval, and it does so with data that already exist. Every other item on this list improves a part of the case. This one measures the thing the case is about.
 
 **The second is a question the paper cannot answer about itself: what would someone who wanted this hypothesis to be false do next?** Version 2.2 has an answer, and it is uncomfortable enough to belong here. They would run Q1, find a rate indistinguishable from zero with a floor stated, and publish the first upper bound on origination in the present. That is the same experiment. A hypothesis whose best friend and worst enemy would run the identical measurement is in the healthiest state this subject allows, and getting there is the only thing the twenty-four sections above have actually achieved.
+
+**A third thing, which is a construct and not a question (added in version 5.61, on the author's decision).** The route by which a recent beginning could sit in data already held and be invisible as a beginning is a conjunction of four links: it would be built of the same molecules as everything else, it would converge on a familiar form, it would be filed into a group by that form, and it would inherit that group's assumed age. Each link is documented somewhere in known biology and no object is known for which all four hold together; the sections above argue the links one at a time. In the first table of Q-039 no one of the 21 records of the register has the conjunction, and the link that is missing for every one of them is the age. **It has no conjecture of its own,** because it is a conjunction of arguments already made and not a further claim, and D-0011 does not admit a new record while a comparison named in the programme stands undone. The conjunction fails first at link 4, which no question yet has the means to fill.
 
 ## 25. A model of the rate
 

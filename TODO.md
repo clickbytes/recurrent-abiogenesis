@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.60**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.61**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -882,3 +882,13 @@ Put as questions with options and answered in the session; the options and their
 - **Item 23, the register level: keep the check of version 5.43.**
 
 What remains for the author: items 3 to 20 and 22 of the list, the twelve cited entries without an identifier, and the full texts. Which three cases the sentence "Three of the seven closed because wider sampling found the missing relatives" counted was never recorded and is not recoverable from the records.
+
+
+## Taken by the author on 1 December 2026, second set (version 5.61)
+
+- **Item 4, the ladder and H0b: keep them as one reading among two.** A paragraph in Section 3 says so and says that the choice depends on item 3 (Q-033), which stays open.
+- **Item 7, whether a mark moves a grade: the mark is shown beside the grade and moves nothing.** Dated note on D-0032.
+- **Item 11, what was never done as a kind of record: no.** The three obligations of `CLAUDE.md` stand; Q-030 stays open for the falsifiers of the 81 clues and the twelve open threads.
+- **Item 13, the construct: stated in Section 24.7, without a conjecture of its own.**
+
+What remains for the author, of the 23 items of the list: 3, 5, 6, 8, 9, 10, 12, 14 to 20 and 22, the twelve cited entries without an identifier, and the full texts.
