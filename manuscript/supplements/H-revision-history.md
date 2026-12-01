@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.53
+
+| Change | Cut |
+| --- | --- |
+| **The second run of Q-016 is counted, and the 3' excess of the first does not reproduce.** On the first mate of the paired run, 286 of 18.4 million reads carry the 3' mark and 695 the 5' control: both predictions of version 5.37 held as worded, and the ratio is 0.41, the 5' end carrying more where the first run had the 3' end carrying more (2.27). By the bar written beforehand neither run has the 3' mark standing clear of its control, and the authors' figure stays an upper bound. The tails counted are of the order of 1 to 8 in 100,000 reads at either end and their excess changes sign between library layouts, which is what a step of the library could make | neutral |
+| This closes the measurement the prediction of version 5.37 set out: both runs counted, both predictions scored, neither bar met. It leaves a bound and not a finding of absence, since a rate far below 1 in 100,000 would not show against this background | neutral |
+
 #### Version 5.52
 
 | Change | Cut |

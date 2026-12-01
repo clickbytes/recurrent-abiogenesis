@@ -399,7 +399,7 @@ Closes when: A demonstration, for one specified RNA in one specified setting, th
 - [ ] Products shown to act as templates, with continued transcription from DNA excluded
 - [ ] The result placed against W24, which it tests directly
 - [x] What the full text of `rnatemplated2025` says of where the cycle stops, taken into the record (version 5.25; the section of that version below)
-- [ ] The count of reads carrying the mark of an extension in cis repeated on the public data the authors used, PRJNA640168, with a control for extensions made while the library is prepared, and on any public data from cells lacking the Gre factors (one run of two counted in version 5.49, with the 5' control; the paired run, a control that covers the 3' end, and data lacking the Gre factors remain)
+- [ ] The count of reads carrying the mark of an extension in cis repeated on the public data the authors used, PRJNA640168, with a control for extensions made while the library is prepared, and on any public data from cells lacking the Gre factors (both runs counted, in versions 5.49 and 5.53, with the 5' control; a control that covers the 3' end, and data lacking the Gre factors, remain)
 
 > ⚠ An increase in the amount of an RNA has several possible causes, and the quantity alone does not separate them. This question replaces a general one — are such beginnings possible — with a specific one that a negative answer also settles: which step forbids them.
 

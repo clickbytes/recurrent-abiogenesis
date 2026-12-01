@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.52. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.53. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -3507,7 +3507,7 @@ A demonstration, for one specified RNA in one specified setting, that products o
 - [ ] Products shown to act as templates, with continued transcription from DNA excluded
 - [ ] The result placed against W24, which it tests directly
 - [x] What the full text of `rnatemplated2025` says of where the cycle stops, taken into the record (version 5.25; the section of that version below)
-- [ ] The count of reads carrying the mark of an extension in cis repeated on the public data the authors used, PRJNA640168, with a control for extensions made while the library is prepared, and on any public data from cells lacking the Gre factors (one run of two counted in version 5.49, with the 5' control; the paired run, a control that covers the 3' end, and data lacking the Gre factors remain)
+- [ ] The count of reads carrying the mark of an extension in cis repeated on the public data the authors used, PRJNA640168, with a control for extensions made while the library is prepared, and on any public data from cells lacking the Gre factors (both runs counted, in versions 5.49 and 5.53, with the 5' control; a control that covers the 3' end, and data lacking the Gre factors, remain)
 
 #### Added in version 5.25: the first numbers on where the cycle stops
 
@@ -3556,6 +3556,21 @@ An increase in the amount of an RNA has several possible causes, and the quantit
 **Descriptive, added after scoring, and not part of the prediction.** The 3' end carries more of these tails than the 5' end, and not by chance: 621 against 273 is not consistent with equal rates (p of the order of 10^-32 by an exact binomial test), and 273 is also too many for a ratio of three (p about 10^-4 if the true ratio were 3). So there is a 3'-specific excess of about 350 reads in 8.1 million, 4.3 in a million, and the ratio is about 2.3 and not 1 and not 3. **What these data cannot tell is whether that excess is an extension in cis made in the cell or a step specific to the 3' end of the library**, which is the limit of the control written into the prediction; a library made by another method, or a spike-in of a known RNA, is what would. The count of the mark's candidates, 130,490 3' and 81,147 5', shows that the cheap condition on the read alone passes for about 1.6 percent of reads and is mostly chance, so everything rests on the placement on the genome and on the rule that the genome does not continue as the tail does.
 
 **Limits of this count, fixed with the definition.** Reads of about 30 nucleotides, so a match of 18 to 24; an exact match, so a read with a sequencing error in it is not counted at either end; the first genomic occurrence only; a quarter of true extensions discarded by the rule that the first nucleotide of the tail must differ from the genome's. The authors' count was made with a different pipeline on total RNA and on data on 3' ends, and their figure is quoted from the paper as it was read in version 5.25.
+
+#### Result for the second run, version 5.53 (1 December 2026)
+
+`python analysis/cis_extension_count.py DIR SRR12047167_1` was run on the first mate of the paired run, reads of about 83 nucleotides, 18,443,211 of them (18,423,232 usable). The output is the last section of `analysis/cis-extension-count-results.txt`.
+
+| Prediction as written in version 5.37 | What the run gives | Held? |
+| --- | --- | --- |
+| 1. The 3' mark is found in between 1 in 1,000,000 and 1 in 10,000 of the reads of each run | 286 reads, 1.55 in 100,000 usable. Within a factor of ten of the authors' 1 in 100,000 | Yes |
+| 2. The 5' control is at least a third as frequent as the 3' mark | 695 reads, 3.77 in 100,000, which is **243 percent** of the 3' count | Yes |
+
+**The ratio is 0.41, the other way round from the first run.** By the bar written before either run, a ratio above three, the 3' mark does not stand clear of the control in this run either, and the authors' figure stays an upper bound. The first run (single-end, reads of 30 nucleotides) gave 2.27, a 3' excess of about 350 reads in 8.1 million; this one gives a 5' excess, 695 against 286. **The 3'-specific excess of the first run is not a property of PRJNA640168 as a whole:** it was not reproduced in the second library, and where the second library differs from the first the 5' end carries more of these tails, which is what a library step at the 5' end could make and not what extension in a cell makes. Both runs are of one project, two library layouts, and the tails the screen counts are made at the ends of reads by steps that differ between layouts.
+
+**What the two runs say together.** The mark the authors count is of the order of 1 to 8 in 100,000 reads at either end, its frequency at the end where a polymerase cannot extend an RNA is as high as at the end where it can, and the sign of the difference between the ends is reversed between the two layouts. **No excess at the 3' end that belongs to the molecule and not to the library has been shown by a public control, and the figure of version 5.25 stays an upper bound.** That is a bound and not a finding of absence: an extension at a rate far below 1 in 100,000 would be invisible against this background, and the control does not cover a step that is specific to the 3' end of a library.
+
+**Limits, as for the first run.** Reads of 83 nucleotides give a longer head to match, so the two layouts are not counted at the same sensitivity; an exact match, the first genomic occurrence only, and the quarter of true extensions discarded by the rule that the first nucleotide of the tail differ from the genome's. One mate of one paired run: the second mate was not counted. The authors' pipeline is theirs and not this one.
 
 ### Q-017 · Is an RNA appearing, or is its host?
 
