@@ -32,4 +32,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `identifiers-2026-12-01.json` holds the Crossref matches of version 5.57 for the cited entries that had no DOI (the three exact and the misses, with the nearest records) and the abstracts read for four of the nine entries that gained one, as received.
 
+`hdv-2026-12-01.json` holds the four queries of version 5.58, looking for the papers behind the first HDV row of Supplement D.5, and the records Europe PMC returned for them, abstracts as received. The papers are candidates found by search, not sources named by D.5.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

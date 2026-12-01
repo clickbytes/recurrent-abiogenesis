@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.58
+
+| Change | Cut |
+| --- | --- |
+| **For the human origin of HDV, four candidate sources are found and none says it was refuted.** Wille and others (2018, ducks), Bergner and others (2021, bats, rodents and an artiodactyl; emergence of the lifestyle "unknown"), Barreat and others (2025, termites; deltaviruses coexisting with them since about 141 million years ago) and McKellar and others (2026, helpers of three virus families). Together they hold the substance of the line of Supplement D.5, deltaviruses across vertebrates and invertebrates and helpers beyond hepatitis B; the two that bear on invertebrates and on helpers are later than the years the row gives, and the closest to a refutation is an age. Marked found in part. Candidates, identified by search and not by D.5 | neutral |
+| Three bibliography entries at reading level abstract (`wille2018`, `barreat2025`, `mckellar2026`); the queries and records kept as received in `sources/abstracts/hdv-2026-12-01.json` | neutral |
+
 #### Version 5.57
 
 | Change | Cut |

@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.57. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.58. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -5206,6 +5206,19 @@ Supplement D.5 gives each closed case one line and no citation. For three of the
 #### Added in version 5.57: a candidate source for the HDV ribozyme, and what it says
 
 The identifier of `salehiashtiani2006` was found and its abstract read. It is the genome-wide search that found the CPEB3 ribozyme, and it is a candidate for what Supplement D.5 means by *descent in the opposite direction, from a mammalian host ribozyme*. Its abstract says that the ribozyme "is structurally and biochemically related to the human hepatitis delta virus (HDV) ribozymes", that its "occurrence ... exclusively in mammals suggests that it may have evolved as recently as 200 million years ago", and: "We postulate that HDV arose from the human transcriptome." **The direction is a postulate in the source, and D.5 states it as a closure.** It is also in tension with the first HDV row of D.5, which says the human origin of HDV was dismantled by deltaviruses across vertebrates and invertebrates; the two rows are not about the same claim, the origin of the agent and the origin of its ribozyme, and the candidate source for the first is still not found. Whether this is the paper D.5 means is for the author to say. The closure of the HDV ribozyme by a relative therefore rests, in the one candidate found, on a relatedness and a postulate, at a size of 70 to 90 nucleotides.
+
+#### Added in version 5.58: candidate sources for the human origin of HDV
+
+The first HDV row of Supplement D.5 says that the claim that HDV originated in humans was "dismantled by deltaviruses across vertebrates and invertebrates, and by envelope borrowing from unrelated viruses", closed in 2018 to 2021. A search of Europe PMC (queries and records in `sources/abstracts/hdv-2026-12-01.json`) found four papers whose abstracts bear on it. **They are candidates, identified by search and not by D.5.** Read as abstracts.
+
+| Candidate | What its abstract says | What it bears on |
+| --- | --- | --- |
+| `wille2018`, Viruses, 2018 | "Using meta-transcriptomics, we identified the genome of a novel HDV-like agent in ducks." "The discovery of an avian HDV-like agent has important implications for the understanding of the origins of HDV and sub-viral agents." | A vertebrate other than a mammal; it says *implications for origins*, not that the human origin is refuted |
+| `bergner2021`, PNAS, 2021 | "Among 96,695 RNA sequence datasets, deltaviruses infected bats, rodents, and an artiodactyl from the Americas", "suggesting a relatively recent diversification within the Americas"; "How this seemingly improbable hyperparasitic lifestyle emerged is unknown" | Deltaviruses in several mammals, diversifying by host shifting; the emergence of the lifestyle stated as unknown |
+| `barreat2025`, Cell Reports, 2025 | "Our analyses reveal that deltaviruses have stably coexisted with termites since their origin (~141 million years ago [mya])" | An invertebrate host and an age of about 141 million years, which is the strongest of the four against a human origin; **a paper of 2025, after the years D.5 gives** |
+| `mckellar2026`, Cell, 2026 | "deltaviruses are packaged within helper virus particles, using them as viral Trojan Horses for cell entry", in "rhabdo-, herpes-, and arenavirus families" | The use of helper viruses other than hepatitis B, which is the envelope-borrowing half of the line; **a paper of 2026** |
+
+**State.** The substance of the line is in these abstracts in part: deltaviruses outside humans, in birds, in several mammals and in termites, and helpers other than hepatitis B. **None of them says that the human origin of HDV was refuted,** the closest being the age of the termite deltaviruses; and the two that bear on invertebrates and on envelope borrowing are of 2025 and 2026, after the years of the row. Marked *found in part*. Whether these are the papers D.5 means, and whether its range of years is of the closure or of the discovery, is for the author to say. The first HDV row of D.5 and the second, the ribozyme, now each have one or more candidates, and neither has a source that is established as the one meant.
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

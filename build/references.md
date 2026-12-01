@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 212 of the 255 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 215 of the 258 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 26 |
-| `abstract` | 149 |
+| `abstract` | 152 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 43 |
@@ -56,6 +56,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`alshayeb2022`** — Al-Shayeb, B. et al. (2022). Borgs are giant genetic elements with potential to expand metabolic capacity. Nature 610, 731-736. `[abstract]`
 - **`altmann1994`** — RNA cleavage and chain elongation by Escherichia coli DNA-dependent RNA polymerase in a binary enzyme.RNA complex `[abstract]`
 - **`baezortega2019`** — Baez-Ortega, A. et al. (2019). Somatic evolution and global expansion of an ancient transmissible cancer lineage. Science 365, eaau9923. `[abstract]`
+- **`barreat2025`** — Endogenous viral elements in termite genomes reveal extensive diversity of deltaviruses and provide insights into their origins `[abstract]`
 - **`barrick2023`** — Barrick, J. E. et al. (2023). Fitness in the long-term evolution experiment with Escherichia coli. J. Vis. Exp. 198, e65342.
 - **`becraft2021`** — Becraft, E. D. et al. (2021). Evolutionary stasis of a deep subsurface microbial lineage. ISME J. 15, 2830-2842. `[abstract]`
 - **`belilla2019`** — Belilla, J. et al. (2019). Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area. Nat. Ecol. Evol. 3, 1552-1561. `[abstract]`
@@ -184,6 +185,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`matsubara2022`** —  `[secondary]`
 - **`matsuo2021`** — Proliferating coacervate droplets as the missing link between chemistry and biology in the origins of life `[abstract]`
 - **`mcdermott2015`** — McDermott, J. M. et al. (2015). Pathways for abiotic organic synthesis at submarine hydrothermal fields. Proc Natl Acad Sci U S A 112, 7668-7672. `[abstract]`
+- **`mckellar2026`** — Deltaviruses spread through a viral Trojan Horse `[abstract]`
 - **`menez2018`** — Menez, B. et al. (2018). Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere. Nature 564, 59-63. `[abstract]`
 - **`meng2025`** — Meng, Y. et al. (2025). Prebiotic synthesis of organic molecules by microlightning in water microdroplets. Sci. Adv. 11, eadt8979. (dagger)
 - **`mercier2013`** — Mercier, R. et al. (2013). Excess membrane synthesis drives a primitive mode of cell proliferation. Cell 152, 997-1007. `[abstract]`
@@ -252,6 +254,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[abstract]`
 - **`weisman2020`** — Weisman, C. M., Murray, A. W. and Eddy, S. R. (2020). Many, but not all, lineage-specific genes can be explained by homology detection failure. PLoS Biol. 18, e3000862. (Read in part, through a summarising tool.)
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
+- **`wille2018`** — A Divergent Hepatitis D-Like Agent in Birds `[abstract]`
 - **`wilson1998`** — Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot `[abstract]`
 - **`woese2002`** — Woese, C. R. (2002). On the evolution of cells. Proc. Natl. Acad. Sci. USA 99, 8742-8747.
 - **`wu2011`** — Stalking the fourth domain in metagenomic data: searching for, discovering, and interpreting novel, deep branches in marker gene phylogenetic trees `[abstract]`

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.57**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.58**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -859,3 +859,12 @@ Twelve cited entries still have neither a DOI nor a PMID. What it leaves:
 - **[work] Twelve cited entries without an identifier:** `aguerayarcas2024`, `barrick2023`, `ghafari2021`, `gianni2026`, `ictv2026`, `katla2025`, `kiguchi2025`, `kretsch2025`, `ling2025`, `meng2025`, `schaeffer2022` and `vallejomarin2015`. Crossref returned a record for several, none that agrees with the held title and year: `ghafari2021` has a preprint of a different title, `ictv2026` the summaries of the taxonomy changes, `vallejomarin2015` a paper of another subject. A DOI pasted by the author, or the full reference, closes each.
 - **[work] The clue marks that can still move.** Clue 1.2 (`sherwoodlollar2021`) has its DOI and no abstract at either service, so stays *not compared*; ten clues are still not compared.
 - **[work] The nine new DOIs are not in the snapshot** of the bibliography check, which counts them as unseen; the snapshot is taken again when it is worth it.
+
+
+## Stage five: candidate sources for the first HDV row (version 5.58)
+
+Both HDV rows of Supplement D.5 now have candidates and neither has an established source. What it leaves:
+
+- **[decide] Whether the candidates are what D.5 means,** for the rows of GFAJ-1, the giant viruses, the fourth domain in metagenomes and the two HDV rows. Only the author, or the version that wrote D.5, knows which paper each line summarises.
+- **[work] The years of the HDV row (2018 to 2021)** are of the closure or of the discovery; two of the four candidates are of 2025 and 2026.
+- **[work] The full texts** of the candidates would say whether any states that the human origin was refuted, which no abstract does.
