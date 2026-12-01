@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.96
+
+| Change | Cut |
+| --- | --- |
+| **The test of nested or flat likeness fails its own gate, and nothing is read from it** (Q-038). Of four RNAs inherited with the cell, two are called nested once sequences more than 80 percent identical are removed; the small SRP RNA and transfer-messenger RNA are not. The design said that in that case no verdict is drawn about the ribozyme families, and none is. Four of fourteen cross the threshold, the hammerhead family of clue 12.7 among them, and that is recorded as seen and not read | against |
+| **What the failure shows is against this paper's Line 12:** where descent is known, the likeness it leaves is carried by close relatives and is not found among distant members. So the absence of nested likeness among the distant members of a family is no evidence that they reached the form independently | against |
+| Four amendments to the design are on record, two made before the data were opened and two after. The third repaired a power that had been overstated: the simulated family kept its close relatives while the data's had been removed, found when one verdict of *flat* came with a power of 1.00 at every depth; the repair could only turn flat into cannot be told. Of the four predictions one held, two failed and one could not be tested | neutral |
+
 #### Version 5.95
 
 | Change | Cut |

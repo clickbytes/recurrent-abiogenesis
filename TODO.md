@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.95**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.96**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1208,4 +1208,13 @@ On 1 December 2026 the author asked for the probability of every standing questi
 
 ## Q-038, nested or flat: designed and predicted, not yet computed (version 5.95)
 
-- **[work, predicted and not yet computed]** `analysis/nested_or_flat.py` on the seed alignments of Rfam 15.1. The design, the rule, the power it must show and four predictions are in Q-038 under version 5.95. **The result goes beside them, whichever way each comes out; a flat result is not written unless the power is shown.**
+- **[done in version 5.96: the method failed its control gate and nothing is read from it; see Q-038]** `analysis/nested_or_flat.py` on the seed alignments of Rfam 15.1. The design, the rule, the power it must show and four predictions are in Q-038 under version 5.95. **The result goes beside them, whichever way each comes out; a flat result is not written unless the power is shown.**
+
+
+## Q-038 after the first method (version 5.96)
+
+The variance test called two of four known cases of descent nested, so by its own rule it gives no verdict.
+
+- **[work] A method that passes the gate.** What failed is sensitivity among distant members. Candidates, none tried: a null that keeps column and pair composition and not the composition of sequences, read beside this one; the count restricted to slowly changing columns; the agreement of the tree from one half of the columns with the tree from the other; and the full alignments in place of the curated seeds. Each is to be tried on the four controls first, and on constructed alignments before that.
+- **[work] Line 12 and conjecture W7** lean on likeness without shared sequence as a sign of repeated arrival. This result says that such an absence is also what known descent looks like at a distance. The sections are not edited in this pass, which found the gap.
+- **[work] Seen and not read:** the hammerhead family of clue 12.7 crosses the threshold at the level read (1.52, 14 sequences).

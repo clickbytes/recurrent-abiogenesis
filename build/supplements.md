@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.96
+
+| Change | Cut |
+| --- | --- |
+| **The test of nested or flat likeness fails its own gate, and nothing is read from it** (Q-038). Of four RNAs inherited with the cell, two are called nested once sequences more than 80 percent identical are removed; the small SRP RNA and transfer-messenger RNA are not. The design said that in that case no verdict is drawn about the ribozyme families, and none is. Four of fourteen cross the threshold, the hammerhead family of clue 12.7 among them, and that is recorded as seen and not read | against |
+| **What the failure shows is against this paper's Line 12:** where descent is known, the likeness it leaves is carried by close relatives and is not found among distant members. So the absence of nested likeness among the distant members of a family is no evidence that they reached the form independently | against |
+| Four amendments to the design are on record, two made before the data were opened and two after. The third repaired a power that had been overstated: the simulated family kept its close relatives while the data's had been removed, found when one verdict of *flat* came with a power of 1.00 at every depth; the repair could only turn flat into cannot be told. Of the four predictions one held, two failed and one could not be tested | neutral |
+
 #### Version 5.95
 
 | Change | Cut |
@@ -4185,6 +4193,38 @@ The simulated family was being tested as it came off its tree. A random tree alw
 Written on 2 December 2026, before the second run. The repair of the third amendment showed something about the registered power itself. A tree of the kind first chosen, in which lineages join at random going back, has its joins crowded towards the tips: at a height of one substitution per site it keeps only about eight lineages older than the 80 percent limit, however many tips it has. Once close relatives are removed it can seldom yield a family of the size of the data, and its power says as much about that tree as about the test. **Under the registered rule, then, *flat within power* will rarely if ever be reachable.** That is accepted and the rule is not changed: the verdicts are *nested* or *cannot be told* unless the registered power is met.
 
 Beside it, and **for no verdict**, the program now prints one more figure for each family that is not called nested: on a tree whose splits are spread through its depth (every lineage splitting at the same rate), at the height at which the sequences left after the removal of close relatives differ from each other as the data's do, how often is a descent seen? It is exploratory: it was added after the data were opened, by the party that would like the answer, and it can only make a flat reading look better supported than the registered rule allows. It is printed so that a reader can see how much of *cannot be told* is the test and how much is the choice of tree.
+
+#### Version 5.96: the result. The test fails its own gate, and nothing is read from it
+
+Run on 2 December 2026 on the seed alignments of Rfam 15.1, after the design of version 5.95 and its four amendments; the saved run is `analysis/nested-or-flat-results.txt`.
+
+**The controls, at the level read.**
+
+| Family, inherited with the cell | Sequences left | Inflation | p | Called |
+| --- | --- | --- | --- | --- |
+| 5S ribosomal RNA | 150 | 2.21 | 0.0033 | nested |
+| Bacterial RNase P, class A | 150 | 1.68 | 0.0033 | nested |
+| Small bacterial SRP RNA | 58 | 1.17 | 0.0033 | not nested: below the inflation of 1.25 the rule asks |
+| Transfer-messenger RNA | 150 | 1.03 | 0.12 | not nested |
+
+**N1 failed: two of four.** The design said: *if the method does not call all four nested, it is not trusted and nothing else is read from it.* That holds. **No verdict is drawn here about any ribozyme family.**
+
+**What the failure is.** The two controls are missed, not mistaken: these are RNAs whose descent is not in doubt, and the test does not see it once sequences more than 80 percent identical are removed. Transfer-messenger RNA is called nested with nothing removed (inflation 1.78), barely at 90 percent (1.10) and not at all at 80 (1.03) or 70 (0.98). The likeness that history leaves is carried by the close relatives; among the distant ones it is below what this statistic can find. Two things probably add to it and neither is shown: the composition that the null keeps is itself inherited in bacteria, so keeping it keeps part of the history; and sites that change fast are saturated between distant members.
+
+**The other predictions, for the record and not as findings.**
+
+- **N2 failed as a prediction:** 4 of the 14 ribozyme families readable at the level cross the threshold, not more than half. Twenty families were taken by the rule; six had fewer than twelve sequences left.
+- **N3 could not be tested** as it was put: no hammerhead family has twelve sequences left at 70 percent. What can be seen is that the inflation falls as close relatives are removed in one of them (1.97, 1.41, 1.16) and not steadily in another (1.86, 2.09, 1.52).
+- **N4 held:** ten families cannot be told.
+- **No family was flat within power,** as the fourth amendment expected. The exploratory figure on the second kind of tree is zero for every family it was computed for: at the differences the distant members actually show, a simulated descent is not seen either.
+
+**What this is worth, which is not nothing.** It is the horizon of Section 14.1 met in a measurement, on families whose descent is known. **The absence of nested likeness among the distant members of a family is not evidence that they arrived at the form independently**: the same absence is found where the members are known to share an ancestor. An argument from *they share nothing but the form* to *independent origins*, which is the direction Line 12 and conjecture W7 lean, gets no support from a test of this kind, and would have got none whichever way the ribozyme families came out. That cuts against this paper.
+
+**What it does not say.** That the ribozyme families are nested, or flat. That no test could tell: this one uses one number, the variance of a count, and a null that may be too strict. And it says nothing of how any family came to be scattered among hosts.
+
+**Seen and not read.** Four ribozyme families cross the threshold at the level, among them the hammerhead family of clue 12.7 (inflation 1.52 on 14 sequences). The gate forbids reading that, and the gate was written for exactly this case: a method that misses half of what it should find has not earned a positive either.
+
+**The forecast of version 5.92** gave *cannot be told* 0.20 for this question. The question is not closed, so it is not scored; what has happened is that one method has returned that branch.
 
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 

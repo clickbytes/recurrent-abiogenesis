@@ -1,0 +1,224 @@
+Nested or flat (Q-038). Rfam seed alignments. Level read: no two sequences more than 80 percent identical.
+Nested: p < 0.01 and inflation >= 1.25. Flat within power: p >= 0.05 and a simulated descent of tree height 1 detected in >= 80% of 20.
+Composition kept within blocks of 6 neighbours in G+C content; 300 shuffles.
+
+RF04191 Hairpin-meta2  [Gene; ribozyme;]  48 seed sequences, 330 columns, 48 base pairs
+    all   48 sequences  mean differing columns 56.3  variance 573.0 against 220.0 shuffled  inflation 2.60  p 0.0033  NESTED
+    90    14 sequences  mean differing columns 62.5  variance 463.3 against 87.6 shuffled  inflation 5.29  p 0.0033  NESTED
+    80     5 sequences: too few to read
+    70     2 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF04190 Hairpin-meta1  [Gene; ribozyme;]  84 seed sequences, 474 columns, 27 base pairs
+    all   84 sequences  mean differing columns 40.8  variance 177.8 against 165.4 shuffled  inflation 1.07  p 0.0033  
+    90    65 sequences  mean differing columns 40.9  variance 163.3 against 160.3 shuffled  inflation 1.02  p 0.3256  
+    80    62 sequences  mean differing columns 40.7  variance 153.9 against 151.5 shuffled  inflation 1.02  p 0.2957  
+    70    46 sequences  mean differing columns 42.3  variance 145.1 against 144.0 shuffled  inflation 1.01  p 0.4252  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.50, 3.0: 0.20
+    exploratory, not used for the verdict: on a pure-birth tree of height 1.70, whose remaining sequences differ at 41.6 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF00169 Bacteria_small_SRP  [Gene;]  261 seed sequences, 127 columns, 33 base pairs  CONTROL
+    all  150 sequences  mean differing columns 34.3  variance 225.5 against 188.3 shuffled  inflation 1.20  p 0.0033  
+    90   102 sequences  mean differing columns 40.3  variance 159.0 against 134.9 shuffled  inflation 1.18  p 0.0033  
+    80    58 sequences  mean differing columns 43.3  variance 140.6 against 119.8 shuffled  inflation 1.17  p 0.0033  
+    70    36 sequences  mean differing columns 45.6  variance 115.9 against 107.5 shuffled  inflation 1.08  p 0.0930  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.25, 3.0: 0.30
+    exploratory, not used for the verdict: on a pure-birth tree of height 3.00, whose remaining sequences differ at 43.3 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF00001 5S_rRNA  [Gene; rRNA;]  712 seed sequences, 230 columns, 34 base pairs  CONTROL
+    all  150 sequences  mean differing columns 49.2  variance 126.6 against 43.5 shuffled  inflation 2.91  p 0.0033  NESTED
+    90   150 sequences  mean differing columns 49.5  variance 99.1 against 41.5 shuffled  inflation 2.39  p 0.0033  NESTED
+    80   150 sequences  mean differing columns 51.3  variance 88.0 against 39.9 shuffled  inflation 2.21  p 0.0033  NESTED
+    70    73 sequences  mean differing columns 54.5  variance 65.2 against 37.7 shuffled  inflation 1.73  p 0.0033  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF00008 Hammerhead_3  [Gene; ribozyme;]  85 seed sequences, 85 columns, 17 base pairs
+    all   85 sequences  mean differing columns 15.5  variance 61.5 against 33.1 shuffled  inflation 1.86  p 0.0033  NESTED
+    90    21 sequences  mean differing columns 18.7  variance 34.0 against 16.3 shuffled  inflation 2.09  p 0.0033  NESTED
+    80    14 sequences  mean differing columns 19.4  variance 27.7 against 18.2 shuffled  inflation 1.52  p 0.0033  NESTED
+    70     8 sequences: too few to read
+    verdict at the 80 percent level: NESTED
+
+RF00163 Hammerhead_1  [Gene; ribozyme;]  29 seed sequences, 124 columns, 14 base pairs
+    all   29 sequences  mean differing columns 15.1  variance 41.7 against 33.8 shuffled  inflation 1.23  p 0.0066  
+    90    29 sequences  mean differing columns 15.1  variance 41.7 against 33.9 shuffled  inflation 1.23  p 0.0033  
+    80    10 sequences: too few to read
+    70     5 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF02276 Hammerhead_II  [Gene; ribozyme;]  24 seed sequences, 81 columns, 17 base pairs
+    all   24 sequences  mean differing columns 23.0  variance 42.7 against 21.7 shuffled  inflation 1.97  p 0.0033  NESTED
+    90    20 sequences  mean differing columns 23.0  variance 30.8 against 21.8 shuffled  inflation 1.41  p 0.0066  NESTED
+    80    14 sequences  mean differing columns 23.8  variance 22.9 against 19.7 shuffled  inflation 1.16  p 0.1495  
+    70     5 sequences: too few to read
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.00, 3.0: 0.00
+    exploratory, not used for the verdict: on a pure-birth tree of height 1.70, whose remaining sequences differ at 22.3 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF02275 Hammerhead_HH9  [Gene; ribozyme;]  33 seed sequences, 85 columns, 18 base pairs
+    all   33 sequences  mean differing columns 7.8  variance 26.9 against 15.7 shuffled  inflation 1.72  p 0.0033  NESTED
+    90    12 sequences  mean differing columns 14.5  variance 10.9 against 7.5 shuffled  inflation 1.46  p 0.0266  
+    80     3 sequences: too few to read
+    70     1 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF00009 RNaseP_nuc  [Gene; ribozyme;]  116 seed sequences, 845 columns, 62 base pairs
+    all  116 sequences  mean differing columns 125.5  variance 810.5 against 705.5 shuffled  inflation 1.15  p 0.0033  
+    90    91 sequences  mean differing columns 128.0  variance 649.9 against 604.9 shuffled  inflation 1.07  p 0.0100  
+    80    70 sequences  mean differing columns 129.9  variance 552.3 against 575.1 shuffled  inflation 0.96  p 0.8538  
+    70    43 sequences  mean differing columns 128.6  variance 538.9 against 671.1 shuffled  inflation 0.80  p 1.0000  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.65, 3.0: 0.90
+    exploratory, not used for the verdict: on a pure-birth tree of height 3.00, whose remaining sequences differ at 129.1 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF00023 tmRNA  [Gene;]  477 seed sequences, 954 columns, 119 base pairs  CONTROL
+    all  150 sequences  mean differing columns 156.0  variance 1236.7 against 695.1 shuffled  inflation 1.78  p 0.0033  NESTED
+    90   150 sequences  mean differing columns 162.5  variance 781.3 against 707.1 shuffled  inflation 1.10  p 0.0033  
+    80   150 sequences  mean differing columns 165.2  variance 659.2 against 643.0 shuffled  inflation 1.03  p 0.1196  
+    70   143 sequences  mean differing columns 165.1  variance 776.0 against 789.3 shuffled  inflation 0.98  p 0.8505  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.75, 3.0: 0.95
+    exploratory, not used for the verdict: on a pure-birth tree of height 3.00, whose remaining sequences differ at 165.0 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF00030 RNase_MRP  [Gene; ribozyme;]  66 seed sequences, 1213 columns, 74 base pairs
+    all   66 sequences  mean differing columns 121.5  variance 1272.2 against 977.6 shuffled  inflation 1.30  p 0.0033  NESTED
+    90    57 sequences  mean differing columns 123.0  variance 1200.0 against 964.6 shuffled  inflation 1.24  p 0.0033  
+    80    41 sequences  mean differing columns 132.4  variance 839.8 against 807.4 shuffled  inflation 1.04  p 0.1296  
+    70    33 sequences  mean differing columns 137.6  variance 855.1 against 967.1 shuffled  inflation 0.88  p 1.0000  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.45, 3.0: 0.95
+    exploratory, not used for the verdict: on a pure-birth tree of height 3.00, whose remaining sequences differ at 127.7 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF00094 HDV_ribozyme  [Gene; ribozyme;]  33 seed sequences, 115 columns, 31 base pairs
+    all   33 sequences  mean differing columns 21.0  variance 195.0 against 98.4 shuffled  inflation 1.98  p 0.0033  NESTED
+    90     4 sequences: too few to read
+    80     2 sequences: too few to read
+    70     2 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF02682 HDV-F-prausnitzii  [Gene; ribozyme;]  48 seed sequences, 99 columns, 15 base pairs
+    all   48 sequences  mean differing columns 23.0  variance 57.7 against 25.6 shuffled  inflation 2.25  p 0.0033  NESTED
+    90    34 sequences  mean differing columns 24.1  variance 50.2 against 22.5 shuffled  inflation 2.23  p 0.0033  NESTED
+    80    15 sequences  mean differing columns 27.2  variance 29.8 against 18.4 shuffled  inflation 1.62  p 0.0033  NESTED
+    70     8 sequences: too few to read
+    verdict at the 80 percent level: NESTED
+
+RF02688 RAGATH-13  [Gene; ribozyme;]  20 seed sequences, 98 columns, 23 base pairs
+    all   20 sequences  mean differing columns 24.2  variance 81.8 against 18.3 shuffled  inflation 4.47  p 0.0033  NESTED
+    90    11 sequences: too few to read
+    80     6 sequences: too few to read
+    70     4 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF00011 RNaseP_bact_b  [Gene; ribozyme;]  114 seed sequences, 604 columns, 105 base pairs
+    all  114 sequences  mean differing columns 111.6  variance 822.8 against 416.9 shuffled  inflation 1.97  p 0.0033  NESTED
+    90    72 sequences  mean differing columns 116.5  variance 533.5 against 318.9 shuffled  inflation 1.67  p 0.0033  NESTED
+    80    44 sequences  mean differing columns 121.3  variance 344.1 against 344.4 shuffled  inflation 1.00  p 0.4850  
+    70    24 sequences  mean differing columns 121.3  variance 365.2 against 371.0 shuffled  inflation 0.98  p 0.5515  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.10, 3.0: 0.50
+    exploratory, not used for the verdict: on a pure-birth tree of height 1.70, whose remaining sequences differ at 119.7 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF00373 RNaseP_arch  [Gene; ribozyme;]  70 seed sequences, 721 columns, 82 base pairs
+    all   70 sequences  mean differing columns 118.9  variance 593.2 against 247.3 shuffled  inflation 2.40  p 0.0033  NESTED
+    90    58 sequences  mean differing columns 119.0  variance 520.8 against 265.5 shuffled  inflation 1.96  p 0.0033  NESTED
+    80    38 sequences  mean differing columns 122.1  variance 425.5 against 292.4 shuffled  inflation 1.46  p 0.0033  NESTED
+    70    22 sequences  mean differing columns 126.1  variance 332.6 against 342.6 shuffled  inflation 0.97  p 0.6312  
+    verdict at the 80 percent level: NESTED
+
+RF00010 RNaseP_bact_a  [Gene; ribozyme;]  458 seed sequences, 996 columns, 114 base pairs  CONTROL
+    all  150 sequences  mean differing columns 131.7  variance 497.8 against 365.5 shuffled  inflation 1.36  p 0.0033  NESTED
+    90   150 sequences  mean differing columns 135.3  variance 781.4 against 471.0 shuffled  inflation 1.66  p 0.0033  NESTED
+    80   150 sequences  mean differing columns 135.2  variance 599.0 against 355.7 shuffled  inflation 1.68  p 0.0033  NESTED
+    70    66 sequences  mean differing columns 144.7  variance 962.3 against 401.0 shuffled  inflation 2.40  p 0.0033  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF02678 Hatchet  [Gene; ribozyme;]  155 seed sequences, 228 columns, 26 base pairs
+    all  150 sequences  mean differing columns 49.2  variance 270.2 against 194.2 shuffled  inflation 1.39  p 0.0033  NESTED
+    90    68 sequences  mean differing columns 52.1  variance 221.6 against 186.4 shuffled  inflation 1.19  p 0.0033  
+    80    60 sequences  mean differing columns 53.9  variance 190.3 against 161.7 shuffled  inflation 1.18  p 0.0033  
+    70    46 sequences  mean differing columns 58.7  variance 121.8 against 100.1 shuffled  inflation 1.22  p 0.0033  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.05, 1.0: 0.30, 3.0: 0.40
+    exploratory, not used for the verdict: on a pure-birth tree of height 1.70, whose remaining sequences differ at 53.4 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF02679 Pistol  [Gene; ribozyme;]  47 seed sequences, 89 columns, 23 base pairs
+    all   47 sequences  mean differing columns 24.3  variance 57.7 against 39.0 shuffled  inflation 1.48  p 0.0033  NESTED
+    90    40 sequences  mean differing columns 25.6  variance 42.5 against 27.2 shuffled  inflation 1.56  p 0.0033  NESTED
+    80    32 sequences  mean differing columns 25.8  variance 39.6 against 29.4 shuffled  inflation 1.35  p 0.0066  NESTED
+    70    20 sequences  mean differing columns 27.2  variance 32.7 against 29.7 shuffled  inflation 1.10  p 0.2326  
+    verdict at the 80 percent level: NESTED
+
+RF02681 Twister-sister  [Gene; ribozyme;]  113 seed sequences, 158 columns, 21 base pairs
+    all  113 sequences  mean differing columns 23.9  variance 114.2 against 86.2 shuffled  inflation 1.33  p 0.0033  NESTED
+    90    51 sequences  mean differing columns 28.4  variance 81.7 against 69.4 shuffled  inflation 1.18  p 0.0033  
+    80    25 sequences  mean differing columns 32.6  variance 52.5 against 50.9 shuffled  inflation 1.03  p 0.3090  
+    70    17 sequences  mean differing columns 34.9  variance 34.5 against 42.0 shuffled  inflation 0.82  p 0.9502  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.35, 3.0: 0.30
+    exploratory, not used for the verdict: on a pure-birth tree of height 3.00, whose remaining sequences differ at 30.3 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF02684 Twister-P5  [Gene; ribozyme;]  215 seed sequences, 171 columns, 20 base pairs
+    all  150 sequences  mean differing columns 25.5  variance 47.6 against 31.3 shuffled  inflation 1.52  p 0.0033  NESTED
+    90   150 sequences  mean differing columns 25.4  variance 36.0 against 28.2 shuffled  inflation 1.28  p 0.0033  NESTED
+    80   134 sequences  mean differing columns 26.4  variance 32.8 against 26.9 shuffled  inflation 1.22  p 0.0033  
+    70    71 sequences  mean differing columns 28.3  variance 32.2 against 30.5 shuffled  inflation 1.06  p 0.1163  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.45, 3.0: 0.55
+    exploratory, not used for the verdict: on a pure-birth tree of height 3.00, whose remaining sequences differ at 26.5 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF03160 twister-P1  [Gene; ribozyme;]  1613 seed sequences, 189 columns, 22 base pairs
+    all  150 sequences  mean differing columns 20.4  variance 104.0 against 63.9 shuffled  inflation 1.63  p 0.0033  NESTED
+    90   150 sequences  mean differing columns 24.5  variance 43.8 against 33.2 shuffled  inflation 1.32  p 0.0033  NESTED
+    80   150 sequences  mean differing columns 26.4  variance 34.2 against 32.7 shuffled  inflation 1.05  p 0.1229  
+    70   128 sequences  mean differing columns 28.3  variance 34.1 against 37.8 shuffled  inflation 0.90  p 0.9934  
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.30, 3.0: 0.25
+    exploratory, not used for the verdict: on a pure-birth tree of height 1.70, whose remaining sequences differ at 26.5 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF02685 RAGATH-5  [Gene; ribozyme;]  39 seed sequences, 59 columns, 12 base pairs
+    all   39 sequences  mean differing columns 13.0  variance 16.3 against 11.1 shuffled  inflation 1.47  p 0.0033  NESTED
+    90    23 sequences  mean differing columns 14.2  variance 11.2 against 9.4 shuffled  inflation 1.19  p 0.0631  
+    80    11 sequences: too few to read
+    70     5 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF04188 Hovlinc  [Gene; ribozyme;]  74 seed sequences, 194 columns, 47 base pairs
+    all   74 sequences  mean differing columns 42.4  variance 196.2 against 128.0 shuffled  inflation 1.53  p 0.0033  NESTED
+    90    32 sequences  mean differing columns 46.4  variance 89.0 against 67.5 shuffled  inflation 1.32  p 0.0033  NESTED
+    80    21 sequences  mean differing columns 49.0  variance 71.5 against 76.6 shuffled  inflation 0.93  p 0.6346  
+    70     9 sequences: too few to read
+    power at the level read, by tree height (substitutions per site): 0.1: 0.00, 0.3: 0.00, 1.0: 0.05, 3.0: 0.05
+    exploratory, not used for the verdict: on a pure-birth tree of height 1.70, whose remaining sequences differ at 47.4 columns on the mean, a descent is seen 0.00 of the time
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+=== Summary
+  RF04191 Hairpin-meta2                ribozyme too few sequences at the level read  
+  RF04190 Hairpin-meta1                ribozyme CANNOT BE TOLD                       inflation 1.02, p 0.2957
+  RF00169 Bacteria_small_SRP           control  CANNOT BE TOLD                       inflation 1.17, p 0.0033
+  RF00001 5S_rRNA                      control  NESTED                               inflation 2.21, p 0.0033
+  RF00008 Hammerhead_3                 ribozyme NESTED                               inflation 1.52, p 0.0033
+  RF00163 Hammerhead_1                 ribozyme too few sequences at the level read  
+  RF02276 Hammerhead_II                ribozyme CANNOT BE TOLD                       inflation 1.16, p 0.1495
+  RF02275 Hammerhead_HH9               ribozyme too few sequences at the level read  
+  RF00009 RNaseP_nuc                   ribozyme CANNOT BE TOLD                       inflation 0.96, p 0.8538
+  RF00023 tmRNA                        control  CANNOT BE TOLD                       inflation 1.03, p 0.1196
+  RF00030 RNase_MRP                    ribozyme CANNOT BE TOLD                       inflation 1.04, p 0.1296
+  RF00094 HDV_ribozyme                 ribozyme too few sequences at the level read  
+  RF02682 HDV-F-prausnitzii            ribozyme NESTED                               inflation 1.62, p 0.0033
+  RF02688 RAGATH-13                    ribozyme too few sequences at the level read  
+  RF00011 RNaseP_bact_b                ribozyme CANNOT BE TOLD                       inflation 1.00, p 0.4850
+  RF00373 RNaseP_arch                  ribozyme NESTED                               inflation 1.46, p 0.0033
+  RF00010 RNaseP_bact_a                control  NESTED                               inflation 1.68, p 0.0033
+  RF02678 Hatchet                      ribozyme CANNOT BE TOLD                       inflation 1.18, p 0.0033
+  RF02679 Pistol                       ribozyme NESTED                               inflation 1.35, p 0.0066
+  RF02681 Twister-sister               ribozyme CANNOT BE TOLD                       inflation 1.03, p 0.3090
+  RF02684 Twister-P5                   ribozyme CANNOT BE TOLD                       inflation 1.22, p 0.0033
+  RF03160 twister-P1                   ribozyme CANNOT BE TOLD                       inflation 1.05, p 0.1229
+  RF02685 RAGATH-5                     ribozyme too few sequences at the level read  
+  RF04188 Hovlinc                      ribozyme CANNOT BE TOLD                       inflation 0.93, p 0.6346
+
+Controls called nested: 2 of 4 found (of 4 named)
+Ribozyme families taken by the rule: 20; readable at the level: 14; nested 4, flat within power 0, cannot be told 10
