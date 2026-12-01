@@ -28,4 +28,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `outside-chat-2026-12-01.json` holds the queries of the verification of the outside conversation of 1 December 2026 (version 5.48) and every record Europe PMC returned for them, abstracts as received. Several records are unrelated to the question and are kept because they are what the query returned.
 
+`d5-2026-12-01.json` holds the seven queries of version 5.54, looking for the papers behind the closed cases of Supplement D.5 that cite nothing, and the records Europe PMC returned for them, abstracts as received. The papers are candidates found by search, not sources named by D.5.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

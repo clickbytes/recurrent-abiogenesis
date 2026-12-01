@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.53**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.54**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -830,3 +830,13 @@ Both runs are counted and neither bar was met. What it leaves:
 - **[work] A control that covers the 3' end** is still the one thing that would turn the bound into a finding either way; a library made by another method, or a spike-in of a known RNA. Neither is in the public data of this project.
 - **[work] The second mate of the paired run was not counted.** It would give the 3' and 5' ends of the other strand of the same library, and shows whether the 5' excess of this run follows the library or the read.
 - **[work] Data from cells lacking the Gre factors,** the authors' candidate for what suppresses the extension in cells, remain the direct test if any are public.
+
+
+## Stage five: candidate closing sources for Supplement D.5 (version 5.54)
+
+What it leaves:
+
+- **[work] A correction owed to Supplement D.5, in its own pass:** the row for the fourth domain in metagenomes says *resolved* where the only candidate source lists three possibilities and resolves none. If the author confirms the candidate is the source D.5 means, the row is struck and dated, the count of closed cases and the base rate in Sections 19.2 and 26.3 follow, and the sentence that three of the seven closed because wider sampling found the missing relatives is to be checked against it.
+- **[work] The year of the giant-virus row (2015 in D.5, 2014 in the candidate) and the phrase that the topology was artefactual** are not in the abstract; the full text of `yutin2014` would say.
+- **[work] The two HDV cases still have no source held that contains the closure.** The search found the CPEB3 ribozyme literature of 2010 to 2022 and not the genome search of 2006; the author may know the paper, or a list of DOIs would settle it.
+- **[decide] Whether the candidates are what D.5 means.** Only the author, or the version that wrote D.5, knows which paper each line summarises; until then they are candidates.

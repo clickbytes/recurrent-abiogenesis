@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 205 of the 252 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 209 of the 255 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 26 |
-| `abstract` | 141 |
+| `abstract` | 145 |
 | `search extract` | 14 |
 | `secondary` | 24 |
-| `unstated` | 47 |
+| `unstated` | 46 |
 
 ## Entries
 
@@ -95,6 +95,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`eigen1971`** — Eigen, M. (1971). Selforganization of matter and the evolution of biological macromolecules. Naturwissenschaften 58, 465-523.
 - **`elena2001`** — Phylogenetic analysis of viroid and viroid-like satellite RNAs from plants: a reassessment `[full text]`
 - **`endo2025`** — Endo, N. et al. (2025). Extracellular rRNA Profiling Reveals the Sinking and Cell Lysis Dynamics of Marine Microeukaryotes. Environ. Microbiol. DOI 10.1111/1462-2920.70164. (Full text. Source of the 83.1 ± 6.5 percent recovery in Section 20.2, of the cell-free 18S rRNA abundances, and of the ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours used in Section 25.2.) `[full text]`
+- **`erb2012`** — GFAJ-1 is an arsenate-resistant, phosphate-dependent organism `[abstract]`
 - **`fontana1998`** — Fontana, W. and Schuster, P. (1998). Continuity in evolution: on the nature of transitions. Science 280, 1451-1455. `[abstract]`
 - **`forgia2023`** — Forgia, M. et al. (2023). Hybrids of RNA viruses and viroid-like elements replicate in fungi. Nat. Commun. 14, 2591. `[abstract]`
 - **`gago2009`** — Gago, S. et al. (2009). Extremely high mutation rate of a hammerhead viroid. Science 323, 1308. `[abstract]`
@@ -212,7 +213,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`ratcliff2012`** — Ratcliff, W. C. et al. (2012). Experimental evolution of multicellularity. Proc. Natl. Acad. Sci. USA 109, 1595-1600.
 - **`raup1983`** — Raup, D. M. and Valentine, J. W. (1983). Multiple origins of life. Proc. Natl. Acad. Sci. USA 80, 2981-2984. `[abstract]`
 - **`raupvalentine1983`** — Multiple origins of life `[secondary]`
-- **`reaves2012`** — Reaves, M. L. et al. (2012). Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells. Science 337, 470-473.
+- **`reaves2012`** — Reaves, M. L. et al. (2012). Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells. Science 337, 470-473. `[abstract]`
 - **`roth2014`** — A widespread self-cleaving ribozyme class is revealed by bioinformatics `[abstract]`
 - **`sabin2020`** — Sabin, S. et al. (2020). A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex. Genome Biol. 21, 201. `[abstract]`
 - **`sadiq2022`** — Sadiq, S., Chen, Y.-M., Zhang, Y.-Z. and Holmes, E. C. (2022). Resolving deep evolutionary relationships within the RNA virus phylum Lenarviricota. Virus Evol. DOI 10.1093/ve/veac055. (Full text. 36 of 40 mitovirus representatives with a single reading frame; the source behind clue 3.4.) `[full text]`
@@ -253,12 +254,14 @@ Reading level is how far this work read the source, not a property of the public
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
 - **`wilson1998`** — Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot `[abstract]`
 - **`woese2002`** — Woese, C. R. (2002). On the evolution of cells. Proc. Natl. Acad. Sci. USA 99, 8742-8747.
+- **`wu2011`** — Stalking the fourth domain in metagenomic data: searching for, discovering, and interpreting novel, deep branches in marker gene phylogenetic trees `[abstract]`
 - **`wubisaro2025`** — Five things to consider before proposing that a circular RNA is a viroid `[full text]`
 - **`yamaguchi2012`** — Yamaguchi, M. et al. (2012). Prokaryote or eukaryote? A unique microorganism from the deep sea. J. Electron Microsc. 61, 423-431. `[abstract]`
 - **`yarus2009`** — Yarus, M. et al. (2009). RNA-amino acid binding: a stereochemical era for the genetic code. J. Mol. Evol. 69, 406-429. `[abstract]`
 - **`yonezawa2010`** — Yonezawa, T. and Hasegawa, M. (2010). Was the universal common ancestry proved? Nature 468, E9.
 - **`yonezawa2012`** — Yonezawa, T. and Hasegawa, M. (2012). Some problems in proving the existence of the universal common ancestor of life on Earth. Sci. World J. 2012, 479824.
 - **`yuan2017`** — Yuan, A. H. and Hochschild, A. (2017). A bacterial global regulator forms a prion. Science 355, 198-201. `[abstract]`
+- **`yutin2014`** — Origin of giant viruses from smaller DNA viruses not from a fourth domain of cellular life `[abstract]`
 - **`zaher2004`** — Zaher, H. S. and Unrau, P. J. (2004). T7 RNA polymerase mediates fast promoter-independent extension of unstable nucleic acid complexes. Biochemistry 43, 7873-7880. `[abstract]`
 - **`zahid2015`** — Zahid, K. et al. (2015). Nicotiana small RNA sequences support a host genome origin of cucumber mosaic virus satellite RNA. PLoS Genet. 11, e1004906. (Read through a summarising tool.) Not yet merged into the alphabetical list. The note after each says how much was read. These entries are not yet merged into the alphabetical list above. The note after each says how much of the source was read.
 - **`zheludev2024`** — Zheludev, I. N. et al. (2024). Viroid-like colonists of human microbiomes. Cell 187, 6521-6536. `[full text]`

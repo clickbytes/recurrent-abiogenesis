@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.54
+
+| Change | Cut |
+| --- | --- |
+| **For the fourth domain in metagenomes, the only candidate closing source leaves open what Supplement D.5 calls resolved.** D.5 says the case was "resolved as likely uncharacterised viruses or ancient paralogs". The abstract of the paper that searched for it says some homologs "likely come from uncharacterized viruses while others may represent ancient paralogs", and that "a third possibility is that some come from novel cellular lineages". It resolves none, and it is the paper that raised the question and not a later one that closed it. Marked `differs`, not corrected in D.5; if the case is open the base rate of *zero of seven* is zero of six closed and one open | for |
+| **For GFAJ-1 and the giant viruses the candidate abstracts say what D.5 says, in part.** Erb and others and Reaves and others for GFAJ-1 (the substance, not the retraction); Yutin, Wolf and Koonin for the giant viruses (the independent acquisition of universal genes from the eukaryotic hosts, in a paper of 2014 where D.5 has 2015, and without the phrase that the topology was artefactual). Candidates, identified by search and not by D.5 | neutral |
+| No candidate was found for the two HDV cases. Four bibliography entries at reading level abstract (`erb2012`, `yutin2014`, `wu2011`, and `reaves2012`, which had none); the queries and records kept as received in `sources/abstracts/d5-2026-12-01.json` | neutral |
+
 #### Version 5.53
 
 | Change | Cut |
@@ -4005,6 +4013,18 @@ The seven are the rows of Supplement D.5. What the table says of each is what D.
 #### Added in version 5.41: a selection that bears on the HDV ribozyme
 
 The abstract of `nehdi2006` reports a selection from a pool of the antigenomic HDV ribozyme randomized at 25 positions and reads the structure as rare in sequence space: "This supports the idea that the appearance of this catalytic RNA structure has a low probability (i.e. is a rare event)". That is evidence about the one case of the seven in which the length may matter, and it points toward the closure by descent and away from a reading in which a structure of 70 to 90 nucleotides is reached twice easily. It was not made for that purpose and is an abstract of one selection, so it does not close the question for that case; it says that length alone is the wrong measure, which Q-042 now records.
+
+#### Candidate closing sources for three of the five, version 5.54 (1 December 2026)
+
+Supplement D.5 gives each closed case one line and no citation. For three of the five that rest on one line each, a search of Europe PMC (queries and records kept as received in `sources/abstracts/d5-2026-12-01.json`) found papers whose abstracts bear on the line. **They are candidates, identified by search and not by D.5, and whether they are what D.5 means is for the author to say.** All are read as abstracts.
+
+| Case, as D.5 has it | Candidate | What its abstract says | State |
+| --- | --- | --- | --- |
+| GFAJ-1, 2025: "tolerated arsenic but did not incorporate it and still required phosphorus; retracted" | `erb2012` and `reaves2012` | Erb and others: "GFAJ-1 is an arsenate-resistant, but still a phosphate-dependent, bacterium". Reaves and others: "DNA purified from cells grown with limiting phosphate and abundant arsenate does not exhibit the spontaneous hydrolysis expected of arsenate ester bonds" and "no detectable covalently bound arsenate". Neither abstract mentions a retraction | found in part: the substance, not the retraction or the year 2025 |
+| Giant viruses as a fourth domain, 2015: "The topology was artefactual; universal genes were independently acquired from eukaryotic hosts" | `yutin2014` | "The results of our comprehensive phylogenomic analysis of giant viruses refute the fourth domain hypothesis and instead indicate that the universal genes have been independently acquired by different giant viruses from their eukaryotic hosts." The abstract does not say the topology was an artefact, and the paper is of 2014 and not 2015 | found in part |
+| Fourth domain in metagenomes, 2011: "Resolved as likely uncharacterised viruses or ancient paralogs" | `wu2011` | "Of the novel recA and rpoB homologs identified in the metagenomic data, some likely come from uncharacterized viruses while others may represent ancient paralogs not yet seen in any cultured organism. A third possibility is that some come from novel cellular lineages". **The abstract lists three possibilities and resolves none; the third is the one the line leaves out.** It is also the paper that searched for the fourth domain and not a later one that closed it | **differs** |
+
+**What it does to the base rate.** For GFAJ-1 the substance of the closure is in two abstracts. For the giant viruses it is in one, with a year and a phrase of D.5's that the abstract does not hold. **For the fourth domain in metagenomes the candidate says the opposite of *resolved*,** which makes this the third case, after P2 of the register and entry ENT-028 of the index, in which a line of this repository states more than its source: D.5 closes a case on *likely*, and the only source found leaves a third possibility open, novel cellular lineages. That is a correction owed to D.5, in its own pass, and it bears on *zero of seven*: if the case is not closed, the base rate is zero of six closed and one open, which is a weaker prior against the register's strongest entries and not a stronger one. The HDV cases (the human origin of HDV, and the HDV ribozyme) have no candidate found: the queries for the invertebrate and vertebrate relatives returned nothing, and for the HDV ribozyme the search returned the studies of the CPEB3 ribozyme of 2010 to 2022 and a review of 2011, not the genome search of 2006 whose entry `salehiashtiani2006` holds no abstract.
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

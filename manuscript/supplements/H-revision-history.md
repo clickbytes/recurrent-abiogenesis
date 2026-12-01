@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.54
+
+| Change | Cut |
+| --- | --- |
+| **For the fourth domain in metagenomes, the only candidate closing source leaves open what Supplement D.5 calls resolved.** D.5 says the case was "resolved as likely uncharacterised viruses or ancient paralogs". The abstract of the paper that searched for it says some homologs "likely come from uncharacterized viruses while others may represent ancient paralogs", and that "a third possibility is that some come from novel cellular lineages". It resolves none, and it is the paper that raised the question and not a later one that closed it. Marked `differs`, not corrected in D.5; if the case is open the base rate of *zero of seven* is zero of six closed and one open | for |
+| **For GFAJ-1 and the giant viruses the candidate abstracts say what D.5 says, in part.** Erb and others and Reaves and others for GFAJ-1 (the substance, not the retraction); Yutin, Wolf and Koonin for the giant viruses (the independent acquisition of universal genes from the eukaryotic hosts, in a paper of 2014 where D.5 has 2015, and without the phrase that the topology was artefactual). Candidates, identified by search and not by D.5 | neutral |
+| No candidate was found for the two HDV cases. Four bibliography entries at reading level abstract (`erb2012`, `yutin2014`, `wu2011`, and `reaves2012`, which had none); the queries and records kept as received in `sources/abstracts/d5-2026-12-01.json` | neutral |
+
 #### Version 5.53
 
 | Change | Cut |
