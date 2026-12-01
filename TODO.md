@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.48**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.49**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -784,3 +784,13 @@ Integrated as an outside assessment: `sources/audit/outside-chat-2026-12-01-prer
 - **[work] The abstract of Sokolskyi and Baum (2026) and of the full track's reading of it were not compared** with the conversation's claim of falling heritability. The track holds it at the level of indexed passages.
 - **[work] Q-032 and Q-005 each gained one step** (the persistence-time distribution; the audit of sampling steps). Neither is done.
 - **[work] The autopoiesis tradition is held as two abstracts** (`luisi2003`, `bitbol2004`). To argue the bridge in the paper, as item 21 requires if the third option is not taken, the primary texts of Maturana and Varela and of Luisi would be read, not their abstracts.
+
+
+## Stage five: the count of Q-016 (version 5.49)
+
+The first of the two runs is counted and scored; the prediction of version 5.37 held as worded and its bar was not met. What it leaves:
+
+- **[work] The paired run, `SRR12047167_1`, is downloaded in the scratch directory and not counted** (18.4 million reads of 83 nucleotides, about three hours). The directory does not survive the session; the command is `python analysis/cis_extension_count.py --fetch DIR`, then the count.
+- **[work] A control that covers the 3' end.** The 3'-specific excess of about 350 reads in 8.1 million cannot be called an extension in cis or a step of the library with the 5' end as the only control. A library made by another method, or a spike-in of a known RNA, would; neither is in the public data of this project.
+- **[work] Data from cells lacking the Gre factors,** the authors' own candidate for what suppresses the extension in cells. If any exist in public archives, the same count on them is the direct test, and a rise of the mark there would be the first evidence for the mechanism.
+- **[work] The authors' pipeline is not ours.** The figure of 1 in 100,000 is theirs and the count here is of a different definition on a different read length; the two are within a factor of ten and are not the same measurement.

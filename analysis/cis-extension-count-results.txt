@@ -1,0 +1,11 @@
+Run of analysis/cis_extension_count.py on 1 December 2026, Python 3.14.7, on the single-end run SRR12047715 of PRJNA640168, which took about 53 minutes. The self-test (nine constructed cases) was run before it and passed. The second run named in the script, SRR12047167_1, was downloaded and has NOT been counted.
+
+Sizes and checksums of what was read:
+NC_000913.3.fasta 4708035 bytes md5 182c4c48740aa62f1b6ca3c03afd663a
+SRR12047715 215377201 bytes md5 0de9fa6875ab0e6b22479cb0e884e0c3 (ENA announces 12008820 reads; single-end, about 30 nt)
+SRR12047167_1 392949196 bytes md5 ce01f159cb3f7eaeec8c13e6c5f882eb (ENA announces 18443211 reads; first mate of a paired run, about 83 nt)
+
+Genome NC_000913.3, 4641652 nt, md5 of the file 182c4c48740aa62f1b6ca3c03afd663a
+Mark: a tail of 6 to 20 nt past an exact genomic match of at least 18 nt, whose reverse complement lies inside the match, and which the genome does not continue
+run                 reads     usable   cand 3'   cand 5'  3' mark  5' mark 3' per 1e5 5' per 1e5   3'/5'
+SRR12047715      12008820    8103811    130490     81147      621      273       7.66       3.37    2.27

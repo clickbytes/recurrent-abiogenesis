@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.49
+
+| Change | Cut |
+| --- | --- |
+| **The count of Q-016 on the first of its two runs is made and scored against the prediction written before it.** On the single-end run SRR12047715 of PRJNA640168, 621 of 12,008,820 reads carry the 3' mark and 273 the 5' control: both predictions held as worded, the 3' mark within a factor of ten of the authors' 1 in 100,000 and the control at 44 percent of it. **By the bar written in version 5.37, a ratio above three, the 3' mark does not stand clear of the control (2.27), and the authors' figure stays an upper bound on the mark.** The paired run was downloaded and not counted | neutral |
+| **There is a 3'-specific excess all the same, of about 350 reads in 8.1 million, and these data cannot say what it is.** It is far from equal rates and also below a ratio of three. Whether it is an extension in cis in the cell or a step of the 3' end of the library is the limit of the only control that public data allow; a library by another method or a spike-in would tell. Reported as descriptive, after scoring | for |
+| The saved run, with the checksums of the genome and of both runs, is `analysis/cis-extension-count-results.txt` | neutral |
+
 #### Version 5.48
 
 | Change | Cut |

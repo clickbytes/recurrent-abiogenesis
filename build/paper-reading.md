@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.48. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.49. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -3507,7 +3507,7 @@ A demonstration, for one specified RNA in one specified setting, that products o
 - [ ] Products shown to act as templates, with continued transcription from DNA excluded
 - [ ] The result placed against W24, which it tests directly
 - [x] What the full text of `rnatemplated2025` says of where the cycle stops, taken into the record (version 5.25; the section of that version below)
-- [ ] The count of reads carrying the mark of an extension in cis repeated on the public data the authors used, PRJNA640168, with a control for extensions made while the library is prepared, and on any public data from cells lacking the Gre factors
+- [ ] The count of reads carrying the mark of an extension in cis repeated on the public data the authors used, PRJNA640168, with a control for extensions made while the library is prepared, and on any public data from cells lacking the Gre factors (one run of two counted in version 5.49, with the 5' control; the paired run, a control that covers the 3' end, and data lacking the Gre factors remain)
 
 #### Added in version 5.25: the first numbers on where the cycle stops
 
@@ -3541,6 +3541,21 @@ An increase in the amount of an RNA has several possible causes, and the quantit
 2. The 5' control will be found at **at least a third** of the frequency of the 3' mark. If so the 3' mark does not stand clear of what the library makes, and the authors' figure is an upper bound on the mark, as they say it may be, and not a rate.
 
 **What each outcome would mean.** If the 3' mark exceeds the 5' control by more than a factor of three at the depth of these runs, an extension in cis in a living cell is distinguishable from artefact at that depth, and its rate has a first lower bound. If it does not, the number of reads per cell and the artefact together cannot be told from no extension, and the figure of version 5.25, about 1 in 100,000, stays what it was written as: an upper bound.
+
+#### Result for the first run, version 5.49 (1 December 2026)
+
+`python analysis/cis_extension_count.py DIR SRR12047715` was run on the single-end run of PRJNA640168 after the prediction of version 5.37 and the script of version 5.39 were committed. The output is kept in `analysis/cis-extension-count-results.txt`. **Of the two runs named, one is counted.** The paired run, `SRR12047167_1`, was downloaded and not counted: at the measured speed it takes about three hours.
+
+| Prediction as written in version 5.37 | What the run gives | Held? |
+| --- | --- | --- |
+| 1. The 3' mark is found in between 1 in 1,000,000 and 1 in 10,000 of the reads of each run | 621 of 12,008,820 reads, 5.2 in 100,000; or 7.7 in 100,000 of the 8,103,811 usable reads (25 nt or more, no N). Within a factor of ten of the authors' 1 in 100,000 | Yes, for this run |
+| 2. The 5' control is at least a third as frequent as the 3' mark | 273 reads, 3.4 in 100,000 usable, which is 44 percent of the 3' count | Yes |
+
+**What the prediction said each outcome would mean.** If the 3' mark exceeded the 5' control by more than a factor of three, an extension in cis in a living cell would be distinguishable from artefact at this depth; if not, the authors' figure stays an upper bound on the mark. The ratio is **2.27**. By the bar written before the run, **the 3' mark does not stand clear of the control**, and the figure of version 5.25 stays what it was written as, an upper bound.
+
+**Descriptive, added after scoring, and not part of the prediction.** The 3' end carries more of these tails than the 5' end, and not by chance: 621 against 273 is not consistent with equal rates (p of the order of 10^-32 by an exact binomial test), and 273 is also too many for a ratio of three (p about 10^-4 if the true ratio were 3). So there is a 3'-specific excess of about 350 reads in 8.1 million, 4.3 in a million, and the ratio is about 2.3 and not 1 and not 3. **What these data cannot tell is whether that excess is an extension in cis made in the cell or a step specific to the 3' end of the library**, which is the limit of the control written into the prediction; a library made by another method, or a spike-in of a known RNA, is what would. The count of the mark's candidates, 130,490 3' and 81,147 5', shows that the cheap condition on the read alone passes for about 1.6 percent of reads and is mostly chance, so everything rests on the placement on the genome and on the rule that the genome does not continue as the tail does.
+
+**Limits of this count, fixed with the definition.** Reads of about 30 nucleotides, so a match of 18 to 24; an exact match, so a read with a sequencing error in it is not counted at either end; the first genomic occurrence only; a quarter of true extensions discarded by the rule that the first nucleotide of the tail must differ from the genome's. The authors' count was made with a different pipeline on total RNA and on data on 3' ends, and their figure is quoted from the paper as it was read in version 5.25.
 
 ### Q-017 · Is an RNA appearing, or is its host?
 
