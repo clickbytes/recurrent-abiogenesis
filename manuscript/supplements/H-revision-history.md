@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.91
+
+| Change | Cut |
+| --- | --- |
+| What is to be done now is written out in order, at the author's request: seven decisions that are the author's, six pieces of work this project does unaided, what needs other people, and when the document is fit to send. It supersedes the order of the closing list of version 5.80 and adds nothing to the record | neutral |
+
 #### Version 5.90
 
 | Change | Cut |

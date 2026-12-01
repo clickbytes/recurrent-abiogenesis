@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.90**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.91**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1134,3 +1134,37 @@ Five passes, in Q-036 under versions 5.84 to 5.90. What they leave:
 - **[work] The early plates of series FR3,** where resemblance two to four transfers back is about 0.2 on few pairs. One series; not explained.
 - **[work] What the carried material does in the recipient,** whether the old vesicles remain or shape the new ones. No reading in the deposit separates the two; a design that would is a recipient fed with and without the carried share, read alike.
 - **[laboratory] The experiment the table asks for** (version 5.88): droplets maintained through the replacement of their material that also divide, a daughter's share of its parent's difference followed for more than two divisions.
+
+
+## What is to be done now, in order (version 5.91)
+
+Written out on 1 December 2026 at the author's request. This section is the plan; the sections above are the record of how each item got here. **It supersedes the order of the section of version 5.80** and keeps its contents.
+
+### First: seven decisions that are the author's, each answerable in a line
+
+1. **Is the hypothesis made broader?** Leave it; broaden it to the steps before heredity; or make the classification of candidates the article, in the second repository, with this compendium as the archive (recommended). Everything in part two depends on this one.
+2. **The entry rule in four parts** (Q-036, version 5.87): listed, candidate, candidate for a beginning, independence reported beside. Accept, change or refuse.
+3. **Whether D-0034 stands:** one event in the closed-vessel experiment is a first product used as a template for a second round.
+4. **Who reads the register a second time,** or nobody. The sheet is printed by `python life.py grader`.
+5. **A DOI on Zenodo and preregistration of the Q-001 analysis:** yes, no, or not yet. It cannot be undone.
+6. **Two papers to identify:** which paper `vallejomarin2015` means, and which paper holds the 75,000 generations of clue 8.9.
+7. **The second repository:** its public README links to this private repository, a dead link for anyone else; and who writes there.
+
+### Second: what this project does unaided, in this order
+
+1. **Finish the step of the central measurement that was started and stopped** (Q-001). About three hours in the background, 14.5 GB; the prediction is committed. `python analysis/obelisk_fetch_count.py --work WORK SRR5950426 SRR5950375 SRR5950383 SRR5963925 SRR5950464 SRR5950281 SRR5950429 SRR5949267 SRR5950332 SRR5950460 SRR5950270 SRR5949424 SRR5950295 SRR5949484 SRR5949159 SRR5950289`. It is not started unasked, because it was stopped on the author's word.
+2. **Write the article,** six to eight thousand words, around what the five passes found: the table of candidates; resemblance fading with the transfers back; the material moved as the channel; the ceiling on selection; one model that outlasts its material and does not divide; and the one experiment that would join the two halves. Where it is written follows from decision 1.
+3. **Reword the hits of steps 1 and 2 of the search programme** (Section 18.1), which a rate or an age alone satisfies. A decision of its own, proposed by this project.
+4. **The simulation of the two pictures,** *beginnings are frequent and get stuck* against *they were few and long ago*: which measurements can tell them apart, before any more data are fetched.
+5. **Read by hand what still rests on the second manuscript's text:** forty-six of its numbers, and five rows of the table of candidates.
+6. **The open full texts** behind eighteen clues found on an abstract.
+
+### Third: what needs other people
+
+- **A laboratory.** Droplets that are maintained through the replacement of their material and that also divide, with a daughter's share of its parent's difference followed for more than two divisions (Q-036, version 5.88). One natural gel followed through the replacement of its polymers with a property read before and after (Q-032). A genealogy of natural objects.
+- **A second reader** of the register (decision 4).
+- **The depositors of GSE63586,** whose description contradicts itself.
+
+### When it is fit to send
+
+To a specialist for criticism, now. As a preprint, after items 1 to 3 of the second part, the second reading of the register, and the answers to decisions 1 and 2.
