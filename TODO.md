@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.55**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.56**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -717,6 +717,8 @@ Settle these first; the rest of the section depends on them.
    - *State it as a third object*, recurrent maintained systems with no lineage, with its own falsifier, the distribution of persistence times of Q-032. Costs a new variant in Supplement F, and D-0011 says no new record enters while a comparison named in the programme stands undone, which two do (the host half of Q-046, the count of Q-016).
    - *Fold it into V12 as its pre-heredity step*: no new variant; the abstract and Section 1 gain a sentence saying that the object of V12 may fail before heredity and that its failures are what step two sees.
    - Whichever is chosen, the definitional bridge from autopoiesis has to be argued in the paper and not cited, because the two abstracts held on it say that it is not an origin theory and not sufficient for life.
+
+22. **One word, `stage`, for two things.** The field of every entry of the index is `stage` and D-0030 calls the values the *steps* of an axis; Section 27.3 uses *Stages*, numbered 0 to 3, for the four stages of its measurement programme in order of cost. A reader meets two vocabularies for two different ladders under one word. Options: *rename the field to `step`*, which agrees with D-0030's own text and touches 52 entries, the validator, the renderers and their tests, and since decisions are never edited it needs a decision that supersedes D-0030's wording for the field; *rename Section 27.3's word*, which touches prose and every reference to its stages; or *leave both*, with each defined where it is introduced (D-0027 says a term is defined once). Left as it stands: the two are told apart by context only.
 
 ### The order
 

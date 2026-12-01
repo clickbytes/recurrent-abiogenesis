@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.56
+
+| Change | Cut |
+| --- | --- |
+| The last of the instrument items, one word used for two ladders (`stage` for the steps of the index's axis, *Stages* 0 to 3 in Section 27.3), is put to the author as decision 22 with its three options and their costs and not changed, since the two ways of changing it touch the entries, the validator and the renderers, or the prose of Section 27.3 and its references | neutral |
+
 #### Version 5.55
 
 | Change | Cut |
