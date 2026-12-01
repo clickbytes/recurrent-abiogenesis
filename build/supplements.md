@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.47
+
+| Change | Cut |
+| --- | --- |
+| The report given to the author at the end of versions 5.33 to 5.46 is entered in `TODO.md`: what each version did, what it overturned, what is unfinished and which data would move the work. Nothing in it is new; it is the stage's own record in one place, so that it can be resumed from the file and not from a conversation | neutral |
+
 #### Version 5.46
 
 | Change | Cut |

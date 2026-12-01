@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.46**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.47**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -735,3 +735,32 @@ Items 14, 15 and 16 were added in the stage of measurements, and item 13 was sha
 5. **A second reader of the register,** for the independent grading that has been recommended since version 1.7 (decision 9 of the section above).
 6. **Dated material for Q-044:** any lineage with an age in circulation and a measured age from dated samples, beyond the tuberculosis bacterium; the viroids first, because Q-039's nearest row stops there.
 7. **The decisions of the section above,** at least 1 and 2, since the rest follow from them.
+
+
+## The report of the stage, versions 5.33 to 5.46, entered at the author's request (version 5.47)
+
+Given on 1 December 2026 at a point where the author can supply new data; the detail of each item is in the section of its own version above and in the revision history.
+
+**What each version did.**
+
+| Version | What it did |
+| --- | --- |
+| 5.33 to 5.35 | The statement mark of D-0032 reaches the register (21 records), the index of objects (52 entries) and the numbers in the paper's own sentences (Sections 3.5, 9.1 and 25.2, in `manuscript/NUMBERS.json`). |
+| 5.36 | The cycle between Q-001 and Q-017 is cut, and the validator refuses any cycle. Q-046, Q-047 and Q-048 hold steps 2, 1 and 6 of the programme. |
+| 5.37 to 5.42 | Predictions written before the measurements (Q-043, Q-016); Q-043 measured; first passes of Q-044, Q-045, Q-027 and Q-042; the first table of Q-039. |
+| 5.43 | The agreement of every DOI with its entry is a check of the validator and not a script run once; the register level, written twice, is checked. |
+| 5.44 | The helper-virus half of step 2 is run at the thresholds fixed beforehand: no candidate precursor, as predicted. |
+| 5.45 and 5.46 | The decisions of the author put together once; the top of this file, 32 versions out of date, is superseded; this stopping point. |
+
+**What it overturned, and the passes that mark have not corrected any of it.**
+
+- Section 25.2 describes an experiment that was not done as described: the full text of Endo et al. 2025 says dilutions of 50 and 1 percent, purified *E. coli* ribosomes added, and 24 hours of incubation (N-12).
+- Section 9.1's table of survival over seven days extrapolates from a measurement at one day, and the shortfall of about 4 x 10^9 rests on that (N-15).
+- Q-043: all four predictions failed as worded. Unplaced does not mean not yet placed, and a placement is withdrawn as well as made; Section 21.1 called filing practically irreversible.
+- Q-039: no record of the register has the conjunction of the four links documented, and the link missing for all of them is the age.
+- The base rate *zero of seven* rests, for five of the seven cases of Supplement D.5, on one line each, with no source held that contains the closure.
+- Register record P2 differs from the abstract of its own source on whether a host is shown; record R1's source holds neither its size nor its level; entry ENT-028 stops a quotation before the condition it stands under.
+
+**Unfinished** (written down, with the commands, in the section "A stopping point" above): Q-016's count on the public reads, which needs about 90 minutes for one run and was not completed, so that no count is reported; the host half of Q-046; the register generator, `life new` and `life set`.
+
+**What the author's data would move**: the numbered list of seven in "A stopping point", beginning with the depositors' answer on GSE63586 and the full texts this machine cannot reach, and the decisions of the section "The author's decisions, put together", at least the first two.
