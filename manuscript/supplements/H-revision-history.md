@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.84
+
+| Change | Cut |
+| --- | --- |
+| **The table of candidates is taken up again, as the author asked, and its one measured cell of heredity outside a cell is put to the deposited data, with the prediction recorded first.** The spreadsheets of the vesicle selection experiment hold every transfer map, so the resemblance of two wells can be computed against the number of transfers back to their common ancestor: carried material dilutes and resemblance falls; something made again in the recipient does not. Predicted, before the files are opened: resemblance falls with every transfer back and is gone by the fourth; part of it is position on the plate; realised heritability between 0 and 0.2. What was already seen in the other manuscript is listed | neutral |
+
 #### Version 5.83
 
 | Change | Cut |

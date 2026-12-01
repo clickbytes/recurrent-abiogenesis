@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.83. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.84. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -4682,6 +4682,32 @@ Raised by the author on 1 December 2026: there are candidates that would compete
 **What it does not say.** That any object is on its way anywhere: the steps are a classification of what has been measured, and Section 3 says that nothing shows they are climbed in order. That the cells are complete: five rows rest on the other manuscript's text and not on a source read here. And that the two repositories agree in vocabulary: the other manuscript's first level, persistence, is this repository's second step, and it has no column for formation.
 
 **Whether the hypothesis is made broader is the author's decision** and is put in `TODO.md` with its options. This section lays out the table and decides nothing.
+
+#### Version 5.84: the table iterated, first pass. The heredity column put to deposited data, and a prediction written before the data are opened
+
+The author asked on 1 December 2026 that the table of version 5.81 be gone over carefully and more than once, to draw out what a single reading does not. This is the first pass, and it takes the one cell of the table where heredity outside a cell is *measured*: vesicle populations under selection for turbidity (Sokolskyi and Baum 2026; deposited spreadsheets at Dryad, doi 10.5061/dryad.fbg79cp99, version 422652). The second repository's manuscript reanalysed them for the means of plates and the number of founding families that survive. It also says what would matter most and did not compute it: whether a difference between families outlasts the material that first carried it. **That is computable from the same files,** because every transfer map is deposited.
+
+**The question, made exact.** A well passes part of its contents to two wells. If what is passed is only material, a difference between two wells is diluted at every transfer, and relatives resemble each other less the further back their common ancestor lies. If something is passed that is made again in the recipient, the difference does not dilute, and distant relatives resemble each other about as much as close ones. So the quantity is **the resemblance of two wells of the same plate as a function of the number of transfers back to their common ancestor.** Two wells of one plate are read at the same time, which removes the differences between plates and days.
+
+**What will be computed,** by `analysis/vesicle_memory.py`, on the three series and both arms (drift, where donors are taken at random, and selection):
+
+1. In the drift arm, the slope of the recipients' mean reading on the donor's reading at each of the ten transfers.
+2. For every pair of wells of a plate, the transfers back to their most recent common ancestor, *c*, and the correlation of readings among pairs of each *c*, on the plates of transfers five to ten of the drift arm. Pairs with no common ancestor in the record are the baseline.
+3. The same baseline split by whether the two wells are neighbours on the plate, because a plate has edges and gradients and sibling wells may sit side by side: resemblance by position is not heredity.
+4. The realised heritability of each series: the gain of the selected line over the drift line from the first plate to the last, divided by the summed selection differential.
+
+**What has already been seen, said so that the prediction is not passed off as blind.** From the other manuscript: the donor-to-recipient correlation at the last transfer is positive in the drift arm of all three series (0.73, 0.34 and 0.35), and the selected plates end above the drift plates by 0.0844, 0.0004 and 0.0756 absorbance units, from differences of 0.0170, minus 0.0091 and 0.0192 at the start. Nothing else of these files has been looked at here; the archive was downloaded and not opened.
+
+**The prediction, written on 1 December 2026 before the files are opened.**
+
+- **P1.** The slope of part 1 is positive at most transfers: a well's reading is carried into its recipients.
+- **P2. Resemblance falls with every transfer back, and is gone by the fourth.** The correlation among sister wells (*c* = 1) is clearly positive; among pairs with *c* of 4 or more it is not distinguishable from the baseline. That is the result of material carried and diluted. **The prediction fails, and the more interesting reading stands, if the correlation at *c* = 4 or more is still at least half of the correlation at *c* = 1** in at least two of the three series.
+- **P3.** Part of the resemblance of sisters is position: neighbours with no common ancestor are positively correlated too.
+- **P4.** The realised heritability lies between 0 and 0.2 in each series.
+
+**What each outcome would do to the table.** If P2 holds, the one cell that reads *measured* for heredity outside a cell becomes *measured, and explained by carried material*, and the step no model has passed moves from the second to the third. If P2 fails, the wells hold a difference that survives the replacement of their material, which is the thing both repositories say has not been shown, and the next question is what carries it.
+
+**What this cannot show, whichever way it comes out.** The unit is a population in a well and not a vesicle. A stable difference between wells could be a contaminant that grows, a difference in the plate, or a slow physical state, as readily as an inherited composition. And three series are three experiments.
 
 ### Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
 

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.83**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.84**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1080,3 +1080,11 @@ The three options are in the section of version 5.81 above. The recommendation g
 - **Waiting for the author:** whether the hypothesis is made broader (three options); who reads the register a second time; whether D-0034 stands; a DOI on Zenodo and preregistration of Q-001; which paper `vallejomarin2015` and `barrick2023` mean; whether the simulation is begun; the dead link from the public repository to this private one; and who writes to the second repository.
 - **Started and stopped:** the next step of Q-001. Predicted in version 5.79, nothing counted. To complete: `python analysis/obelisk_fetch_count.py --work WORK SRR5950426 SRR5950375 SRR5950383 SRR5963925 SRR5950464 SRR5950281 SRR5950429 SRR5949267 SRR5950332 SRR5950460 SRR5950270 SRR5949424 SRR5950295 SRR5949484 SRR5949159 SRR5950289`. **The author was offered its resumption and has not answered; it is not to be started unasked,** since it was stopped on the author's word.
 - **Everything else** is in the section of version 5.80, *Where this pass stops*, as amended by versions 5.81 and 5.82.
+
+
+## The table iterated, first pass (version 5.84)
+
+The author asked that the table of Q-036 be gone over more than once. First pass: the heredity column, on the deposited vesicle data.
+
+- **[work, predicted and not yet computed] `analysis/vesicle_memory.py`:** resemblance of wells against transfers back to their common ancestor. The prediction is in Q-036 under version 5.84. The archive (Dryad version 422652, 1.5 MB) is downloaded and unopened. **The result goes beside the four parts of the prediction, whichever way each comes out.**
+- **[work] Further passes, in the order intended:** the controls (which non-living thing passes each step alone, so that only the conjunction is informative); a number for the second step (the time an object keeps a function over the residence time of its material); and the rows that still rest on the other manuscript's text.
