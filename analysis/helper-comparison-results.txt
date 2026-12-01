@@ -1,0 +1,9 @@
+Query: DQ975201.1 positions 11 to 328, 318 nt. Thresholds: local alignment, match +2, mismatch -3, gap open -5, extend -2; candidate = at least 40 columns at at least 85% identity, or an ungapped window of 40 with at least 34 identical.
+D00356.1 RNA 1 (3357 nt) query strand +: best local alignment score  24,  31 columns,  25 identical (80.6%), query from 64, target from 3081; ungapped windows of 40 with >=34 identical: 0; candidate: no
+D00356.1 RNA 1 (3357 nt) query strand -: best local alignment score  21,  14 columns,  13 identical (92.9%), query from 52, target from 864; ungapped windows of 40 with >=34 identical: 0; candidate: no
+D00355.1 RNA 2 (3050 nt) query strand +: best local alignment score  22,  22 columns,  18 identical (81.8%), query from 154, target from 656; ungapped windows of 40 with >=34 identical: 0; candidate: no
+D00355.1 RNA 2 (3050 nt) query strand -: best local alignment score  23,  31 columns,  24 identical (77.4%), query from 103, target from 393; ungapped windows of 40 with >=34 identical: 0; candidate: no
+D10538.1 RNA 3 (2216 nt) query strand +: best local alignment score  18,  14 columns,  12 identical (85.7%), query from 5, target from 1241; ungapped windows of 40 with >=34 identical: 0; candidate: no
+D10538.1 RNA 3 (2216 nt) query strand -: best local alignment score  21,  13 columns,  12 identical (92.3%), query from 275, target from 1689; ungapped windows of 40 with >=34 identical: 0; candidate: no
+
+Candidate precursors in the helper at these thresholds: 0

@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.44
+
+| Change | Cut |
+| --- | --- |
+| **The helper-virus half of step 2 is done: no candidate precursor, as predicted.** The 318 internal positions of the satellite deposited as DQ975201.1 compared on both strands with the three genomic RNAs of its helper, CMV-Fny, at the thresholds written in Q-046 before the run: no local alignment of 40 columns at 85 percent, no ungapped window of 40 with 34 identical, best alignments of 13 to 31 columns scoring 18 to 24, which is what chance gives. The programme had named this comparison since version 2.1. It does not touch the host half, which has not been run, nor a short similarity at the ends that the prediction said was to be expected | neutral |
+| The three records of the helper are archived in `analysis/data/` beside the five of Section 23.1, and the script, with a self-test of six constructed cases of which one was seen to fail first, is in the analysis guide | neutral |
+
 #### Version 5.43
 
 | Change | Cut |
@@ -3937,7 +3944,7 @@ Not run. The thresholds and the prediction above were written on 1 December 2026
 #### Steps
 
 - [x] Thresholds, method and prediction recorded before the comparison
-- [ ] The query compared with the three genomic RNAs of CMV-Fny
+- [x] The query compared with the three genomic RNAs of CMV-Fny (version 5.44: none)
 - [ ] The query's 16-nucleotide words searched in the four assemblies
 - [ ] Each candidate examined for whether it is itself a replicator
 - [ ] The result entered in Section 23.1, whichever way it comes out
@@ -3945,6 +3952,16 @@ Not run. The thresholds and the prediction above were written on 1 December 2026
 #### Caveat
 
 The second instance of step 2, the series GSE63586, is not in this question: it is blocked by a contradiction in the depositors' metadata that only they can resolve, and `TODO.md` holds it. The paper's own helper was a molecularly cloned derivative of Fny and the public records may differ from it at some positions, so the identity of a hit has to be read with that in mind. A reference of another cultivar cannot show that a locus is absent from Ky 14. And the threshold has the limit of every threshold: a precursor diverged by more than 15 percent over 40 nucleotides is not seen by it, and that limit belongs to any negative result.
+
+#### Result for the helper virus, version 5.44 (1 December 2026)
+
+`python analysis/helper_comparison.py` was run at the thresholds above, which stood in this record before it was run, and its output is kept in `analysis/helper-comparison-results.txt`. Its self-test of six constructed cases runs first; one was seen to fail before the expectations were made robust to chance extension of the flanks.
+
+**No candidate precursor in the helper: zero, as predicted.** The 318 internal positions of DQ975201.1, on both strands, against the three genomic RNAs of CMV-Fny (D00356, D00355, D10538; 8,623 nucleotides). The best local alignment of any pair of query strand and RNA has a score of 18 to 24 and covers 13 to 31 columns, at 77 to 93 percent identity, and none reaches 40 columns at 85 percent; no ungapped window of 40 columns holds 34 identical positions in any of the six comparisons. These are the sizes of alignments that two unrelated sequences of this length make by chance.
+
+**What it does not say.** It says nothing about a short similarity at the ends of the satellite and the helper's, which the prediction said is to be expected of an RNA copied by the helper's replicase and which no source read here has been consulted for; the threshold of 40 would not count it. It says nothing about the host genome, which has not been run. The helper in the experiment was a molecularly cloned derivative of Fny and the public records may differ from it at some positions. And a precursor diverged by more than 15 percent over 40 nucleotides is not seen by this threshold, which belongs to the result.
+
+**The check, kept honest.** The comparison could have found something: the self-test plants a match of 60 nucleotides, and a match with a two-nucleotide deletion inside it, in random sequence and finds both, and finds none in two random sequences of 300 and 900 nucleotides.
 
 ### Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
 

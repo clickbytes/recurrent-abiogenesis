@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-57 of 222 steps complete across 48 questions.
+58 of 222 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -733,7 +733,7 @@ Where it stands: Not run. The thresholds and the prediction above were written o
 Closes when: The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as **"no stretch of 40 nucleotides at…
 
 - [x] Thresholds, method and prediction recorded before the comparison
-- [ ] The query compared with the three genomic RNAs of CMV-Fny
+- [x] The query compared with the three genomic RNAs of CMV-Fny (version 5.44: none)
 - [ ] The query's 16-nucleotide words searched in the four assemblies
 - [ ] Each candidate examined for whether it is itself a replicator
 - [ ] The result entered in Section 23.1, whichever way it comes out

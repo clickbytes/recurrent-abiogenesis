@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.43**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.44**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -652,3 +652,12 @@ What it leaves:
 - **[work] The check compares year and title and nothing else.** It would not see an entry whose DOI points at the right title and the wrong journal or authors.
 - **[work] The register generator.** The level is now checked against its own section, which is a check and not the generator the review asked for; the level is still written twice.
 - **[work] `life new` and `life set`, mutation commands correct by construction, and tests for `assemble.py` of its own,** are not done; `tools/test_generators.py` compares the rendered tables with the records cell by cell and is what stands in for the second.
+
+
+## Stage five: the helper half of step 2 (version 5.44)
+
+What it leaves:
+
+- **[work] The host half of Q-046 is not run.** The four tobacco assemblies are to be scanned for the 16-nucleotide words of the query; the sizes were not measured and Python does gigabases slowly, but the arithmetic is minutes to an hour. If it is run, Section 23.1 is extended with both halves.
+- **[work] The short similarity of the satellite's ends to the helper's** was predicted to be expected and is not checked: nothing read here says it, and the threshold of 40 would not show it. A source on how satellites of CMV are recognised by the helper's replicase would turn the prediction into a statement.
+- **[blocked] The second instance of step 2, GSE63586,** stays blocked by the depositors' contradiction in the metadata.

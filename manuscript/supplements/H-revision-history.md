@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.44
+
+| Change | Cut |
+| --- | --- |
+| **The helper-virus half of step 2 is done: no candidate precursor, as predicted.** The 318 internal positions of the satellite deposited as DQ975201.1 compared on both strands with the three genomic RNAs of its helper, CMV-Fny, at the thresholds written in Q-046 before the run: no local alignment of 40 columns at 85 percent, no ungapped window of 40 with 34 identical, best alignments of 13 to 31 columns scoring 18 to 24, which is what chance gives. The programme had named this comparison since version 2.1. It does not touch the host half, which has not been run, nor a short similarity at the ends that the prediction said was to be expected | neutral |
+| The three records of the helper are archived in `analysis/data/` beside the five of Section 23.1, and the script, with a self-test of six constructed cases of which one was seen to fail first, is in the analysis guide | neutral |
+
 #### Version 5.43
 
 | Change | Cut |
