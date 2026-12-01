@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.49**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.50**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -794,3 +794,13 @@ The first of the two runs is counted and scored; the prediction of version 5.37 
 - **[work] A control that covers the 3' end.** The 3'-specific excess of about 350 reads in 8.1 million cannot be called an extension in cis or a step of the library with the 5' end as the only control. A library made by another method, or a spike-in of a known RNA, would; neither is in the public data of this project.
 - **[work] Data from cells lacking the Gre factors,** the authors' own candidate for what suppresses the extension in cells. If any exist in public archives, the same count on them is the direct test, and a rise of the mark there would be the first evidence for the mechanism.
 - **[work] The authors' pipeline is not ours.** The figure of 1 in 100,000 is theirs and the count here is of a different definition on a different read length; the two are within a factor of ten and are not the same measurement.
+
+
+## Stage seven: `life set` (version 5.50)
+
+What it leaves:
+
+- **[work] `life new` is not written.** A new record needs its identifier chosen under D-0027, its required fields and its body headings, and the record skill says what they are; a command that makes one correct by construction would have to carry that table, and `tools/check.py` holds it already. The honest next step is for the skill's table to be read from `check.py` and not typed in both.
+- **[work] `life set` changes one field and not the three edits of a regrading.** Whether it should know the three (the atom, `EXPECT.json`, the sentence that quotes the count) is a design choice; as it stands the refusal names the check that disagrees and the regrade skill says the rest.
+- **[work] The register generator** that would make a record's level exist once is not written; the level is checked against its own section instead (version 5.43).
+- **[work] Tests of `assemble.py` of its own** are not written; `tools/test_generators.py` compares the rendered tables with the records cell by cell and stands in for them.

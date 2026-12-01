@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.50
+
+| Change | Cut |
+| --- | --- |
+| **`life set ID FIELD VALUE` changes one existing field of one record and changes nothing if the validator fails.** It writes the change, runs the validator on the sources and, if it fails, puts the file back to the byte and prints which check disagreed. It refuses `id` and `kind`, a field the record does not have (a new field changes the shape of the record and is added by hand, with the record skill) and a statement outside the five words. Hand-editing a record is how a regrade left three places disagreeing, a level was written twice and a statement was marked on a guess; this makes the common case one that cannot leave the repository failing | neutral |
+| **One third of a regrading is refused and undone, and the test found its own mistake first.** Changing the certainty of clue 3.3, which the paper counts, fails the `grades` check and the file comes back as it was. The first version of that case used clue 2.1, whose certainty the paper does not count, and the change passed, which is correct and showed that the case did not test what it said. `tools/test_life_set.py` has eleven checks, each touching a real record and restoring it whatever happens | neutral |
+
 #### Version 5.49
 
 | Change | Cut |
