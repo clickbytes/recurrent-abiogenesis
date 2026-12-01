@@ -1,0 +1,73 @@
+{
+ "queries": [
+  "ABSTRACT:\"in vitro selection\" AND ABSTRACT:\"independently\" AND ABSTRACT:\"random\" AND (ABSTRACT:\"ribozyme\" OR ABSTRACT:\"aptamer\")",
+  "ABSTRACT:\"isolated independently\" AND ABSTRACT:\"random sequence\" AND (ABSTRACT:\"RNA\" OR ABSTRACT:\"DNA\")",
+  "ABSTRACT:\"independent selections\" AND (ABSTRACT:\"ribozyme\" OR ABSTRACT:\"aptamer\" OR ABSTRACT:\"deoxyribozyme\")",
+  "ABSTRACT:\"same motif\" AND ABSTRACT:\"in vitro selection\" AND ABSTRACT:\"random\"",
+  "ABSTRACT:\"convergent evolution\" AND ABSTRACT:\"in vitro selection\" AND ABSTRACT:\"ribozyme\"",
+  "ABSTRACT:\"multiple origins\" AND ABSTRACT:\"ribozyme\" AND ABSTRACT:\"selection\""
+ ],
+ "records": {
+  "pmid11689947": {
+   "abstract": "The hammerhead ribozyme was originally discovered in a group of RNAs associated with plant viruses, and has subsequently been identified in the genome of the newt (Notophthalamus viridescens), in schistosomes and in cave crickets (Dolichopoda species). The sporadic occurrence of this self-cleaving RNA motif in highly divergent organisms could be a consequence of the very early evolution of the hammerhead ribozyme, with all extant examples being descended from a single ancestral progenitor. Alternatively, the hammerhead ribozyme may have evolved independently many times. To better understand the observed distribution of hammerhead ribozymes, we used in vitro selection to search an unbiased sample of random sequences for comparably active self-cleaving motifs. Here we show that, under near-physiological conditions, the hammerhead ribozyme motif is the most common (and thus the simplest) RNA structure capable of self-cleavage at biologically observed rates. Our results suggest that the evolutionary process may have been channelled, in nature as in the laboratory, towards repeated selection of the simplest solution to a biochemical problem.",
+   "doi": "10.1038/35102081",
+   "pmid": "11689947",
+   "queries": [
+    0
+   ],
+   "title": "In vitro evolution suggests multiple origins for the hammerhead ribozyme.",
+   "year": "2001"
+  },
+  "pmid16177137": {
+   "abstract": "Because the abundance of functional molecules in RNA sequence space has many unexplored aspects, we compared the outcome of 11 independent selections, performed using the same affinity selection protocol and contiguous randomized regions of 16, 22, 26, 50, 70, and 90 nucleotides. All affinity selections targeted the simplest isoleucine aptamer, an asymmetric internal loop. This loop should be abundant in all selections, so that it can be compared across all experiments. In some cases, two primer sets intended to favor selection of different structures have also been compared. The simplest isoleucine aptamer dominates all selections except with the shortest tract, 16 contiguous randomized nucleotides. Here the isoleucine aptamer cannot be accommodated and no other motif can be selected. Our results suggest an optimum length for selection; surprisingly, both the shortest and the longest randomized tracts make it more difficult to recover the motif. Estimated apparent initial abundances suggest that the simplest isoleucine motif was 20- to 40-fold more frequent in selection with 50- or 70-nucleotide randomized regions than with any other length. Considering primer sets, a pre-formed stable stem within fixed flanking sequences had a five-to 10-fold negative effect on apparent motif abundance at all lengths. Differing random tract lengths also determined the probable motif permutation and the most abundant helix lengths. These data support a significant but lesser role for primer sequences in the outcome of selections.",
+   "doi": "10.1261/rna.2161305",
+   "pmid": "16177137",
+   "queries": [
+    2
+   ],
+   "title": "Size, constant sequences, and optimal selection.",
+   "year": "2005"
+  },
+  "pmid16432262": {
+   "abstract": "In order to revisit the architecture of the catalytic center of the antigenomic hepatitis delta virus (HDV) ribozyme we developed an unbiased in vitro selection procedure that efficiently selected novel variants from a relatively small set of sequences. Using this procedure we examined all possible variants from a pool of HDV ribozymes that had been randomized at 25 positions (4(25)). The isolated set of sequences shows more variability than do the natural variants. Nucleotide variations were found at all randomized positions, even at positions when the general belief was that the specific base was absolutely required for catalytic activity. Covariation analysis supports the presence of several base pairs, although it failed to propose any new tertiary contacts. HDV ribozyme appears to possess a greater number of constraints, in terms of sequences capable of supporting the catalysed cleavage, than do other catalytic RNAs. This supports the idea that the appearance of this catalytic RNA structure has a low probability (i.e. is a rare event), which may explain why to date it has been found in nature only in the HDV. These contrasts with the hammerhead self-cleaving motif that is proposed to have multiple origins, and that is widespread among different organisms. Thus, just because a self-cleaving RNA motif is small does not imply that it occurs easily.",
+   "doi": "10.1093/nar/gkj463",
+   "pmid": "16432262",
+   "queries": [
+    5
+   ],
+   "title": "Unbiased in vitro selection reveals the unique character of the self-cleaving antigenomic HDV RNA sequence.",
+   "year": "2006"
+  },
+  "pmid42617631": {
+   "abstract": "Voriconazole is a broad-spectrum antifungal drug widely used to treat life-threatening fungal infections, including invasive aspergillosis and severe candidiasis. Despite its efficacy, large inter- and intra-patient pharmacokinetic variability and frequent drug-drug interactions can lead to subtherapeutic or toxic plasma concentrations, making therapeutic drug monitoring essential. Recently, several aptamer selections for voriconazole have been reported, including two independent selections from our laboratory that yielded multiple aptamer families. In this work, we systematically characterize these aptamers by measuring their binding affinities under various conditions using thioflavin T (ThT) fluorescence spectroscopy and evaluating their selectivity against structurally related antifungal drugs. A new aptamer named VO3 with a dissociation constant (<i>K</i><sub>D</sub>) value of 26<i>μ</i>M and high selectivity was identified. The effect of the buffer components such as NaCl and MgCl<sub>2</sub>was assessed, and VO3 maintained binding activity even in up to 1 M NaCl and in the absence of Mg<sup>2+</sup>ions. Furthermore, the interaction of<i>α</i>- and<i>β</i>- cyclodextrins with voriconazole was studied using a competitive titration method, and only<i>β</i>-cyclodextrin could compete with the aptamer for binding to voriconazole. This study shows that ThT fluorescence is a useful label-free method to study voriconazole aptamers and that aptamers can be used to probe target binding to nanoscale host molecules.",
+   "doi": "10.1088/1361-6528/ae9bcb",
+   "pmid": "42617631",
+   "queries": [
+    2
+   ],
+   "title": "Binding of voriconazole aptamers and modulation of binding by cyclodextrins.",
+   "year": "2026"
+  },
+  "pmid42905608": {
+   "abstract": "Aptamers have been reported for hundreds of targets, and for many important analytes, multiple independent selections have yielded distinct sequences. Subsequent truncation, mutation, and chemical modification have further generated numerous variants of the original aptamers. This rapidly expanding sequence space, however, has created a growing reproducibility challenge. Many reported aptamers remain insufficiently characterized or inadequately validated, and sequence modifications are often adopted without rigorous confirmation of target binding. Consequently, identifying a reliable aptamer for biosensor development has become increasingly difficult, particularly for researchers new to the field. In this Perspective, we present a practical, step-by-step framework for evaluating aptamers, beginning with critical assessment of the original aptamer selection experiment, including the extent of sequence enrichment and alignment, family assignment, secondary structural plausibility, and the quality of binding data. Candidates that pass this initial assessment should then undergo independent, in-house validation using rigorous binding assays and appropriate controls. Although our discussion focuses on small-molecule-binding aptamers, the same principles of sequence evaluation and independent binding validation are broadly applicable to protein-binding aptamers. Looking forward, we advocate for greater transparency, standardized validation practices, and community-driven benchmarks to improve the reliability of aptamer research. Adoption of these practices will strengthen the foundation of aptamer-based biosensing.",
+   "doi": "10.1021/acssensors.6c02357",
+   "pmid": "42905608",
+   "queries": [
+    2
+   ],
+   "title": "A Practical Guide of Choosing and Validating Aptamers for Biosensors.",
+   "year": "2026"
+  },
+  "pmid9772167": {
+   "abstract": "Ligand-binding RNAs and DNAs (aptamers) isolated by in vitro selection from random sequence pools provide convenient model systems for understanding the basic relationships between RNA structure and function. We describe a series of experiments that define the functional requirements for an RNA motif that specifies high-affinity binding to the carboxylation cofactor biotin. A simple pseudoknot containing an adenosine-rich loop accounts for binding in all independently derived aptamers selected to bind biotin, suggesting that it alone represents a global optimum for recognition of this particular nonaromatic, electrostatically neutral ligand. In contrast to virtually all previously identified aptamers, unpaired nucleotides make up a small fraction of the binding motif. Instead, the identity of 14 nucleotides involved in base pairing is highly conserved among functional clones and their substitution by nonidentical base pairs significantly reduces or eliminates binding. Chemical probing is consistent with the predicted pseudoknot motif and indicates that relatively little change in structure accompanies ligand binding, a strong contrast with results for other aptamers. Competition experiments suggest that the aptamer recognizes all parts of the biotin ligand, including its thiophane ring and fatty acid tail. Two alternative modes of binding are suggested by a three-dimensional model of the pseudoknot, both of which entail significant interactions with base-paired nucleotides.",
+   "doi": "10.1021/bi981371j",
+   "pmid": "9772167",
+   "queries": [
+    0
+   ],
+   "title": "Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot.",
+   "year": "1998"
+  }
+ },
+ "retrieved": "2026-12-01"
+}

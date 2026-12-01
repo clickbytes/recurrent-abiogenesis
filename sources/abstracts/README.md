@@ -22,4 +22,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `q027-second-2026-12-01.json` holds, for the second pass of Q-027 (version 5.40), the records Europe PMC returned on 1 December 2026 for PMID 23541653 and 30224735, with their abstracts as received, and under `dsrna_query` the 26 records of the query of version 5.25 on double-stranded RNA as a by-product of in vitro transcription, with the query, the date and the hit count. Three of the 26 are preprints of papers that are also in the list.
 
+`q042-2026-12-01.json` holds the six queries of the first pass of Q-042 (version 5.41), run on 1 December 2026, with their hit counts and the six records they returned, abstracts as received. Two of the six are known by title only and were not read.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

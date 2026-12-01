@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.40. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.41. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -4861,6 +4861,28 @@ A structure recovered twice from random pools under selection is recovered under
 
 And a length is not a diagnosis. Even above the threshold, a shared structure at 400 nucleotides is consistent with descent as well as with convergence, which is what Q-038 exists to separate and what Q-011 has already shown cannot be settled by counting.
 
+#### First pass, version 5.41 (1 December 2026): what the abstracts of published selections hold
+
+The question's smaller step is a floor, *the longest structure that any two independent selections have been reported to recover, with the pool size and the activity selected for*. It was searched for in Europe PMC under six sets of the words that would describe it (`sources/abstracts/q042-2026-12-01.json` holds the queries, the hit counts and every record). **The six returned six distinct works.** Four bear on the question and are read as abstracts; the other two, both of 2026, are by their titles about choosing and validating aptamers for biosensors and about aptamers for voriconazole, and were not read.
+
+| Work | What was selected, and how many times | A length in the abstract | Independent recovery of one structure |
+| --- | --- | --- | --- |
+| `salehiashtiani2001` (held) | Self-cleaving RNAs from an unbiased sample of random sequences | None | The hammerhead motif is "the most common (and thus the simplest) RNA structure capable of self-cleavage at biologically observed rates"; the number of independent selections is not stated |
+| `wilson1998` | Aptamers that bind biotin, from random pools | The motif has 14 highly conserved base-paired nucleotides; its total length is not given | "A simple pseudoknot containing an adenosine-rich loop accounts for binding in all independently derived aptamers selected to bind biotin" |
+| `legiewicz2005` | **Eleven independent selections** for the simplest isoleucine aptamer, with contiguous randomized tracts of 16, 22, 26, 50, 70 and 90 nucleotides | The tracts are given and the motif is "an asymmetric internal loop", which is shorter than any of them | The motif "dominates all selections except with the shortest tract, 16 contiguous randomized nucleotides" |
+| `nehdi2006` | Variants of the antigenomic HDV ribozyme, from a pool randomized at 25 positions | 25 positions randomized; the ribozyme's length is not in the abstract | **Not recovered from random sequence.** The authors read the structure as rare in sequence space |
+
+**What this gives, and it is not the floor.** No abstract states both that one structure was recovered from independent selections *and* how long that structure is. The independent recoveries reported are of motifs that are short by the abstract's own description, an internal loop and a pseudoknot with 14 conserved pairs, from pools of tracts up to 90 nucleotides. **No structure of the length of a viroid, 250 to 400 nucleotides, has been reported in any abstract found here as recovered twice,** and the paper's 399 is not placed against a floor by anything here. That is an absence with its queries, and it is the absence of an answer in abstracts and not of a result in the literature.
+
+**What it gives instead, and it bears on the form of the question.** The two structures of similar size that the abstracts hold are not alike in how easily they are reached. The hammerhead is the most common self-cleaving structure in a random sample; the HDV ribozyme, which the register puts at 70 to 90 nucleotides (record M2), is called by its own selection's authors a rare event, and they write that "just because a self-cleaving RNA motif is small does not imply that it occurs easily". **A threshold in length does not capture that.** What would is the abundance of a motif in random sequence, which differs by orders of magnitude between motifs of the same size, and which `legiewicz2005` measures by an estimated apparent initial abundance for one motif and finds depends on the length of the random tract, 20- to 40-fold more frequent at 50 or 70 nucleotides than at any other length. Whether the question's quantity should be a length or an abundance is a reformulation, and it is left for its own decision (`TODO.md`).
+
+**Caveats of the pass.** Four abstracts from six queries of one service; the lengths are in the full texts, which are closed or not read; and a search under the words one expects of the report is biased against the report that uses other words.
+
+#### Steps taken
+
+- [x] A first search for published selections, with its queries, kept as received
+- [ ] The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
+
 ### Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
 
 **Status:** open · **Needs:** data · **Threads:** T-13, T-04
@@ -5078,6 +5100,10 @@ The seven are the rows of Supplement D.5. What the table says of each is what D.
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
 - [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
 - [ ] The base rate restated in Section 19.2 (restated here, not in the section)
+
+#### Added in version 5.41: a selection that bears on the HDV ribozyme
+
+The abstract of `nehdi2006` reports a selection from a pool of the antigenomic HDV ribozyme randomized at 25 positions and reads the structure as rare in sequence space: "This supports the idea that the appearance of this catalytic RNA structure has a low probability (i.e. is a rare event)". That is evidence about the one case of the seven in which the length may matter, and it points toward the closure by descent and away from a reading in which a structure of 70 to 90 nucleotides is reached twice easily. It was not made for that purpose and is an abstract of one selection, so it does not close the question for that case; it says that length alone is the wrong measure, which Q-042 now records.
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

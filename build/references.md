@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 195 of the 243 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 198 of the 246 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 26 |
-| `abstract` | 130 |
+| `abstract` | 133 |
 | `search extract` | 14 |
 | `secondary` | 25 |
 | `unstated` | 48 |
@@ -159,6 +159,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lee2023`** — Lee, B. D. et al. (2023). Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs. Cell 186, 646-661. (Read through a summarising tool. The abstract gives 4,409 clusters and the results 4,823; both are above the figure quoted in clue 11.7.) `[abstract]`
 - **`viroiddb2022`** — {ViroidDB}: a database of viroids and viroid-like circular {RNAs} `[secondary]`
 - **`legendre2018`** — Legendre, M. et al. (2018). Pandoravirus celtis illustrates the microevolution processes at work in the giant Pandoraviridae genomes. Front. Microbiol. 10, 430. (dagger)
+- **`legiewicz2005`** — Size, constant sequences, and optimal selection `[abstract]`
 - **`leipe1999`** — Leipe, D. D., Aravind, L. and Koonin, E. V. (1999). Did DNA replication evolve twice independently?. 27, 3389-3401. `[abstract]`
 - **`lenski2023`** — Lenski, R. E. (2023). Revisiting the design of the long-term evolution experiment with Escherichia coli. J. Mol. Evol. 91, 241-253. `[abstract]`
 - **`lezzhov2022`** — Lezzhov, A. A. et al. (2022). In-plant persistence and systemic transport of Nicotiana benthamiana retrozyme RNA. Int. J. Mol. Sci. 23, 13890. (Abstract only.) `[abstract]`
@@ -191,6 +192,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`morris2012`** — Morris, J. J., Lenski, R. E. and Zinser, E. R. (2012). The Black Queen Hypothesis: evolution of dependencies through adaptive gene loss. mBio 3, e00036-12.
 - **`munishkin1991`** — Efficient templates for {Q}beta replicase are formed by recombination from heterologous sequences `[abstract]`
 - **`naturecommunications2026`** — Nature Communications (2026). Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily. Nat. Commun. 17, 3041. (dagger)
+- **`nehdi2006`** — Unbiased in vitro selection reveals the unique character of the self-cleaving antigenomic HDV RNA sequence `[abstract]`
 - **`neuman2025`** — Neuman, B. W. et al. (2025). Giant RNA genomes: roles of host, translation elongation, genome architecture, and proteome in nidoviruses. (dagger) `[abstract]`
 - **`nowack2008`** — Nowack, E. C. M. et al. (2008). Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes. Curr. Biol. 18, 410-418. `[abstract]`
 - **`nyerges2023`** — Nyerges, A. et al. (2023). A swapped genetic code prevents viral infections and gene transfer. Nature 615, 720-727. `[abstract]`
@@ -243,6 +245,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[abstract]`
 - **`weisman2020`** — Weisman, C. M., Murray, A. W. and Eddy, S. R. (2020). Many, but not all, lineage-specific genes can be explained by homology detection failure. PLoS Biol. 18, e3000862. (Read in part, through a summarising tool.)
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
+- **`wilson1998`** — Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot `[abstract]`
 - **`woese2002`** — Woese, C. R. (2002). On the evolution of cells. Proc. Natl. Acad. Sci. USA 99, 8742-8747.
 - **`wubisaro2025`** — Five things to consider before proposing that a circular RNA is a viroid `[full text]`
 - **`yamaguchi2012`** — Yamaguchi, M. et al. (2012). Prokaryote or eukaryote? A unique microorganism from the deep sea. J. Electron Microsc. 61, 423-431. `[abstract]`

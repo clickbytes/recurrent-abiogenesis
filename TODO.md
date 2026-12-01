@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.40**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.41**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -620,3 +620,13 @@ The two unread candidates are read and the impurity literature is scanned. What 
 - **[work] The sizes of the byproducts are the measurement Q-027 and Q-016 both need.** The 2024 paper says they are largely unknown; the immuno-northern it describes would give a size distribution of the product that a hairpin could be copied from, in someone's laboratory.
 - **[work] `sarcar2018` is open access and was read as an abstract.** Its full text would say whether the additions it calls editing follow the hairpin's own sequence, which is what separates it from the templated extension of the first group.
 - **[work] The table of the first pass says ten reports in the text that follows it and the pass now says twelve.** The first pass is left as it was, and the second restates the count.
+
+
+## Stage five: the first pass of Q-042 (version 5.41)
+
+An absence in abstracts, with its queries, and a doubt about the form of the question. What it leaves:
+
+- **[decide] Is Q-042's quantity a length or an abundance?** The question asks for the longest structure recoverable twice from independent random pools. The abstracts hold two motifs of similar size, the hammerhead and the HDV ribozyme, that are reached with very different ease, and one selection that measures the apparent abundance of a motif and finds it depends on the length of the random tract. If the quantity is an abundance per motif, the floor is a distribution and not a number, and Sections 15.2, 15.3 and 16.5, which the plan of version 5.31 named as depending on the threshold, would depend on a different variable. Options: keep the length and say that it is a ceiling on what is certain; replace it by an abundance with a per-motif estimate; or hold both and say which each is for. The cost of the second is a new question and a reformulation of a falsifier, which is a decision of its own.
+- **[work] The full texts of the hammerhead and biotin papers** would give the lengths and the number of independent selections, and are the next step toward the floor. Whether either is open was not looked up.
+- **[work] The search was six queries of one service, and the two papers of 2026 it returned were known by title only.** A search for the words that report independent recovery is biased against reports that use other words; searching by the activities, ligase, polymerase, aptamers for a named ligand, would reach more.
+- **[work] A selection that recovers a known motif from a random pool is one trial, as Q-042 says, and the count of trials has not been made.** Eleven for one motif in one paper is more than any other count held here.

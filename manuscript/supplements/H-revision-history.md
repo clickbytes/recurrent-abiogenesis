@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.41
+
+| Change | Cut |
+| --- | --- |
+| **No abstract found says that a structure of the length of a viroid was recovered twice, and none gives a length for a structure recovered by independent selections.** Six queries to Europe PMC for the words that would describe a floor for Q-042 returned six works, four of them bearing on it and read as abstracts. The independent recoveries they report are of short motifs: an internal loop recovered in the selections of 11 whose random tracts were 22 to 90 nucleotides, and a pseudoknot with 14 conserved base pairs, whose total length is not stated. This is an absence of an answer in abstracts, with its queries, and not a result in the literature | neutral |
+| **A threshold in length does not capture how easily a structure is reached.** The hammerhead is the most common self-cleaving structure in a random sample, and the HDV ribozyme, at a similar size, is called a rare event by the authors of a selection from its own pool: "just because a self-cleaving RNA motif is small does not imply that it occurs easily". The abundance of a motif in random sequence differs between motifs of one size and, for one motif, with the length of the random tract, 20- to 40-fold. Whether Q-042's quantity should be a length or an abundance is a reformulation and goes to `TODO.md` as a decision | against |
+| **The selection of the HDV ribozyme points toward descent for the case where length could have mattered.** Q-045's first pass noted that the closure of the HDV ribozyme by a relative rests on 70 to 90 nucleotides and that its power depends on a floor not yet measured. An abstract now says the structure has a low probability of appearing, which supports the closure by descent and does not settle it | against |
+| Three bibliography entries at reading level abstract; the six queries, their hits and every record kept as received in `sources/abstracts/q042-2026-12-01.json` | neutral |
+
 #### Version 5.40
 
 | Change | Cut |

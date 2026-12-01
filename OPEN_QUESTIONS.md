@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-54 of 220 steps complete across 48 questions.
+55 of 222 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -485,6 +485,8 @@ Closes when: Independent in vitro selections from separate random pools, run for
 - [ ] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly
 - [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
 - [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
+- [x] A first search for published selections, with its queries, kept as received
+- [ ] The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
 
 > ⚠ A structure recovered twice from random pools under selection is recovered under conditions chosen to recover it. Nature has no experimenter, and a threshold measured this way is an upper bound on what convergence can reach, not a statement that it reaches it anywhere. And a length is not a diagnosis. Even above the threshold, a shared structure at 400 nucleotides is consistent with descent as well as with…
 
