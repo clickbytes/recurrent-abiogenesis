@@ -124,8 +124,12 @@ def test_entities():
     expect("entities table: one row per entry", sorted(r[0] for r in rows) == sorted(ents))
     for r in rows:
         fm = ents.get(r[0], ({}, ""))[0]
-        expect("entities table: step of %s" % r[0], r[4] == fm.get("stage"),
+        expect("entities table: step of %s" % r[0], r[4].split(" · ")[0] == fm.get("stage"),
                "rendered %r, record %r" % (r[4], fm.get("stage")))
+        mark = atoms.STATEMENT_MARK.get(fm.get("statement"), "")
+        expect("entities table: mark of %s is %r" % (r[0], mark or "none"),
+               r[4].endswith(" · *%s*" % mark) if mark else " · *" not in r[4],
+               "rendered %r" % r[4][-40:])
         expect("entities table: role of %s" % r[0], r[3] == fm.get("role"))
         expect("entities table: aliases of %s" % r[0], r[2] == ", ".join(atoms.aslist(fm, "aliases")))
 
@@ -169,8 +173,11 @@ def test_statements(kind="clue", folder="claims", render=None):
            sum(int(r[1]) for r in rows) == len(claims))
     if kind == "clue":
         part = sum(1 for fm, _ in claims.values() if str(fm.get("discriminates")) == "2")
-    else:
+    elif kind == "record":
         part = sum(1 for fm, _ in claims.values() if str(fm.get("level")) == "3")
+    else:
+        part = sum(1 for fm, _ in claims.values()
+                   if fm.get("stage") in ("formation", "maintenance", "heredity", "lineage"))
     expect("statements table (%s): the second column adds up" % kind,
            sum(int(r[2]) for r in rows) == part)
     found = sum(1 for fm, _ in claims.values() if fm.get("statement") == "found")
@@ -190,6 +197,7 @@ def test_statements(kind="clue", folder="claims", render=None):
 
 def test_statements_of_the_register():
     test_statements(kind="record", folder="register")
+    test_statements(kind="entity", folder="entities")
 
 
 def test_physical():
@@ -478,6 +486,18 @@ def test_the_tests_can_fail():
     caught = len(problems) - before
     del problems[before:]
     expect("the comparison notices a listing that loses a record", caught > 0)
+
+    # Version 5.34: the index of objects carries the mark on its Step cell.
+    before = len(problems)
+    keep = assemble.render_entities
+    assemble.render_entities = lambda: re.sub(r" · \*[a-z ]+\*", "", keep())
+    try:
+        test_entities()
+    finally:
+        assemble.render_entities = keep
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices an index that drops the mark from the Step cell", caught > 0)
 
 
 def main():

@@ -206,6 +206,10 @@ def main(argv):
         % (atoms.statement_tally("record")[0].get("found", 0), len(records)),
         "| ...differing from their source, or absent from it | **%d** |"
         % sum(atoms.statement_tally("record")[0].get(s, 0) for s in ("differs", "not found")),
+        "| Entries of the index of objects whose statement was found in what was read | **%d of %d** |"
+        % (atoms.statement_tally("entity")[0].get("found", 0), sum(atoms.statement_tally("entity")[0].values())),
+        "| ...differing from their source, or absent from it | **%d** |"
+        % sum(atoms.statement_tally("entity")[0].get(s, 0) for s in ("differs", "not found")),
         "| Discriminating clues whose sources' reading level is unrecorded or absent | **%d of %d** |"
         % (disc_weak, len(disc)),
         "| Bibliography entries | %d, %d with a reading level |"

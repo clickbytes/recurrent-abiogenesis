@@ -8,6 +8,17 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.34
+
+| Change | Cut |
+| --- | --- |
+| **Every entry of the index of objects now says whether the statement written in it is in the source it names.** D-0032 reached the clues in version 5.24 and the register in 5.33; this is the third kind. Of 52 entries the statement is found for 26, found in part for 8 and not compared for 18. The 18 are the entries known here only from a register record, which quote nothing, and the validator refuses any other state for them, as it refuses *not compared* for an entry placed on a step. The mark follows the step in the table of Supplement K, and K.1 lists every entry not found in full | neutral |
+| **Eight entries are found in part, and each says where; none is corrected here.** The atlas's sentence for Nanoarchaeum, "Established archaeal ancestry and reproduction make this a control, absent extraordinary additional evidence of an independent origin.", is quoted up to "a control" and closed with a full stop, which makes the control firmer than the atlas does (ENT-028). An atlas phrase is attached to a list the atlas does not give it (ENT-002); one word is changed, estimated to reported, in a doubling time (ENT-029); a symbol is written as words inside quotation marks (ENT-038); a translation is given as a quotation (ENT-046); three entries describe a setting or a model in words the track does not use (ENT-045, ENT-047, ENT-048). The one with a direction is ENT-028: correcting it keeps open what the entry closed | neutral |
+| **The rule written in the plan, that an entry is unassessed exactly when it is not compared, was wrong.** Seven of the 25 unassessed entries quote the atlas or the track and can be compared, and are: six are found and one is found in part. What decides whether an entry can be compared is whether it names a source, an `atlas:` or `fm:` alias, and not the step it holds | neutral |
+| **The first comparison of the quotations was case-sensitive and reported nine as not found.** Six were the atlas's words with the first letter lowered by the entry, which is a change of print and not of wording; three were real, the truncation of ENT-028, the paraphrase of ENT-038 and the translation of ENT-046. The notes quote the source in its own case and say where an entry lowers a letter. The atlas was extracted twice, with its layout kept and in plain reading order, and a quotation has to be in one of them | neutral |
+| *Found* here means that the atlas or the track says it, and both are secondary to the papers they name. Several of the sentences the entries quote are the atlas's downgrade criteria, the conditions under which a case would be retired, and four entries give one as the atlas's verdict (ENT-025, ENT-027, ENT-028, ENT-029). The atlas states in its own README that nothing in it is entered as evidence, and K.1 says this again where the count is | neutral |
+| The mark is one mechanism for three kinds: `atoms.statement_tally(kind)`, `render_statements(kind)`, the marker `<!-- statements: kind=K -->` and the `statement` check, which for an entry asks for an alias that names a source, in place of a citation. Six negative cases on the index are seen to fail, and a renderer that drops the mark from the Step cell is noticed | neutral |
+
 #### Version 5.33
 
 | Change | Cut |

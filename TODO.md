@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.33**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.34**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -475,7 +475,7 @@ Every clue now says how its statement stands against what was read of its source
 **The rule is general and only the clues carry it.**
 
 - ~~**[work] Register records.** Twenty-one records, each with signatures and a level stated from sources; three name no source. No field says whether a record's own sentences were found in what was read.~~ **Done in version 5.33**: see the section at the end of this file.
-- **[work] The index of objects.** A placement on the axis rests on *a statement of its source written in the entry*; whether that statement is the source's or the entry's is not marked.
+- ~~**[work] The index of objects.** A placement on the axis rests on *a statement of its source written in the entry*; whether that statement is the source's or the entry's is not marked.~~ **Done in version 5.34**: see the section at the end of this file.
 - **[work] Figures in the manuscript's own sentences.** Section 25.2 quotes supply and loss values taken from the audit of version 2.6; Section 9.1 builds a ceiling on three half-lives that Q-033 records as *held from an audit*; Section 3.5 and clue 11.6 were the case that started this. A sentence in a section is no record, so no field reaches it. The honest first step is a list, by section, of every figure with its source and the level it was read at.
 - **[work] Conjectures and questions** quote figures too, and Q-032 already says of two of its own that they are at second hand.
 
@@ -548,3 +548,14 @@ Every one of the 21 records says how its level and its signatures stand against 
 - **[work] Record L3 is compared with a passage that an entry's annotation quotes from a full text read in version 3.9.** The full text is not held as a file, so the check of the quotation is against the annotation and not against the paper. The file is the first thing to hold if the paper is reachable.
 - **[work] The `Note` of 18 register records and of conjecture W21 is rendered by nothing.** 7,741 characters of the sources of an assignment and the queries that failed to find one. Declared in `atoms.SECTIONS` as NOWHERE, as the decisions are, and unlike them it can be rendered cheaply: a note below each record in Supplement D. `[decide]` together with the decisions.
 - **[work] Stages 3b and 3c** of the plan stand: the index of objects (52 entries; rule: a placement is *unassessed* exactly when the entry is *not compared*) and the figures in the paper's own sentences (a parsable file, `<!-- figures -->`, a check that each number's text occurs in the section it names).
+
+
+## Stage three, part two, of the plan of version 5.31: the index of objects carries the mark (version 5.34)
+
+Every one of the 52 entries says whether the statement written in it is in the source it names: 26 found, 8 found in part, 18 not compared. `python life.py statements entity` lists them and Supplement K.1 renders them. The marking corrected nothing, by its own rule. What it leaves:
+
+- **[work] Eight entries are found in part, each a correction owed in a pass of its own.** ENT-002 attaches "remain unresolved" to a list the atlas does not give it; ENT-028 stops a quotation before "absent extraordinary additional evidence of an independent origin" and closes it with a full stop; ENT-029 says *reported* where the atlas says *estimated*; ENT-038 writes a symbol as words inside quotation marks; ENT-046 gives its own translation as a quotation; ENT-045, ENT-047 and ENT-048 describe a setting or a model in words the track does not use. Each is a sentence of an entry. The most consequential is ENT-028, because it is the only one that changes how firm a control is.
+- **[work] The entries rest on the atlas and the track, and neither is a primary source.** `found` means the atlas says it. The atlas names primary sources by title for each case; an entry's statement has not been compared with any of them, and the atlas's own README says nothing in it is entered as evidence. Comparing an entry with its primary source would be a different and larger pass, and for the 12 entries at lineage it is the one that matters, because an entry placed at lineage says that no independent origin is shown for an organism whose ancestry the atlas asserts.
+- **[work] Four entries give the atlas's downgrade criterion as its verdict** (ENT-025, ENT-027, ENT-028, ENT-029). A downgrade criterion is a condition, *if this holds, retire the case*, and the entry states it as a finding. The words are the atlas's and the entries are marked by whether they are; the difference between a condition and a finding is not a mark.
+- **[work] The track is partly in Polish.** The entries that name the track (ENT-041 to ENT-052) were compared with the English version of its candidate register, and ENT-046 also with the Polish original. The English version links the Polish file as its original, so the two are not independent.
+- **[work] Stage 3c, the figures in the paper's own sentences,** stands: a parsable file, a marker `<!-- figures -->`, a check that each number's text occurs in the section it names.

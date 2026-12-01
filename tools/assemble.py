@@ -284,9 +284,12 @@ def render_entities():
     order = {s: n for n, s in enumerate(
         ("lineage", "heredity", "maintenance", "formation", "unassessed", "not-applicable"))}
     for fm in sorted(rows, key=lambda f: (order.get(f["stage"], 9), f["id"])):
+        # D-0032: the mark follows the step wherever the statement it rests on was not found
+        # in full, which is what the step is about
+        mark = atoms.STATEMENT_MARK.get(fm.get("statement"), "")
         out.append("| %s | %s | %s | %s | %s |" % (
             fm["id"], fm["name"].strip('"'), ", ".join(atoms.aslist(fm, "aliases")),
-            fm["role"], fm["stage"]))
+            fm["role"], fm["stage"] + (" · *%s*" % mark if mark else "")))
     return "\n".join(out)
 
 

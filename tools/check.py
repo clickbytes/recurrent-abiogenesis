@@ -62,7 +62,7 @@ REQUIRED = {
     "question": ["id", "kind", "title", "status", "threads", "needs"],
     "conjecture": ["id", "kind", "clues"],
     "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty", "statement"],
-    "entity": ["id", "kind", "name", "aliases", "role", "stage", "introduced"],
+    "entity": ["id", "kind", "name", "aliases", "role", "stage", "introduced", "statement"],
 }
 RETIRED = ["paper.md", "supplements.md", "references.md"]
 SCAN_SKIP = ("build", "sources", ".git")
@@ -171,8 +171,11 @@ def main():
     _bib = _refs.load_bib()
     read = ("full text", "abstract", "search extract")
     by_kind = {}
-    # D-0032 point 6: the rule is general. The clues from version 5.24, the register from 5.33.
-    for kind, group in (("clue", claims), ("record", records)):
+    plural = {"clue": "clues", "record": "records", "entity": "entries"}
+    steps_of_the_axis = ("formation", "maintenance", "heredity", "lineage")
+    # D-0032 point 6: the rule is general. The clues from version 5.24, the register from 5.33,
+    # the index of objects from 5.34.
+    for kind, group in (("clue", claims), ("record", records), ("entity", entities)):
         by_state = Counter()
         for path, fm, body in group:
             if not fm or "statement" not in fm:
@@ -187,7 +190,20 @@ def main():
                 fail("statement", "%s says nothing under '## %s': what the statement was "
                                   "compared with and what was not found"
                      % (path, atoms.STATEMENT_SECTION))
-            if state != "not compared" and not any(
+            if kind == "entity":
+                # An entry rests its step on a statement of the atlas or of the track, written
+                # in it. One known only from a register record quotes nothing, so it can only
+                # be not compared; one placed on a step cannot be, or the step rests on nothing.
+                named = any(a.startswith(("atlas:", "fm:")) for a in atoms.aslist(fm, "aliases"))
+                if state != "not compared" and not named:
+                    fail("statement", "%s gives %s as %r and names neither the atlas nor the "
+                                      "track, so there was nothing to compare it with"
+                         % (path, atoms.STATEMENT_OF[kind], state))
+                if state == "not compared" and fm.get("stage") in steps_of_the_axis:
+                    fail("statement", "%s is placed on a step and was compared with nothing: "
+                                      "a placement rests on a statement of its source "
+                                      "written in the entry" % path)
+            elif state != "not compared" and not any(
                     (_bib.get(k) or {}).get("readinglevel") in read
                     for k in atoms.aslist(fm, "cites")):
                 fail("statement", "%s gives %s as %r and cites no source read as far "
@@ -202,11 +218,11 @@ def main():
             got = {s: by_state[s] for s in atoms.STATEMENT}
             want = (es.get("by_state") or {}).get(kind)
             if got != want:
-                fail("statement", "by state the atoms give %s for the %ss, EXPECT.json says %s"
-                     % (got, kind, want))
+                fail("statement", "by state the atoms give %s for the %s, EXPECT.json says %s"
+                     % (got, plural[kind], want))
     if not failed("statement"):
         ok("statement", "; ".join(
-            "%d %ss: %s" % (sum(c.values()), kind, ", ".join(
+            "%d %s: %s" % (sum(c.values()), plural[kind], ", ".join(
                 "%d %s" % (c[s], s) for s in atoms.STATEMENT))
             for kind, c in by_kind.items()))
 

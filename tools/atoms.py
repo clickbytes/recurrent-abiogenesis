@@ -197,7 +197,7 @@ SECTIONS = {
     },
     "decision": {REST: NOWHERE},        # 97 headings, 55 KB, rendered by nothing: see TODO.md
     "thread": {REST: NOWHERE},
-    "entity": {REST: NOWHERE},
+    "entity": {STATEMENT_SECTION: "render_statements", REST: NOWHERE},
 }
 
 

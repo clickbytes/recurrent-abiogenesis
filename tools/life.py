@@ -101,7 +101,7 @@ def cmd_stat(args):
     print("  by strength:                     %s"
           % ", ".join("%s=%d" % kv for kv in sorted(
               Counter(a["fields"]["strength"] for a in claims).items())))
-    for kind in ("clue", "record"):
+    for kind in ("clue", "record", "entity"):
         every, _ = atoms.statement_tally(kind)
         print("  statement, the %-6s            %s"
               % (kind + "s:", ", ".join("%s %d" % (s, every.get(s, 0)) for s in atoms.STATEMENT)))
