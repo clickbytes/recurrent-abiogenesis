@@ -27,10 +27,10 @@ Also set `introduced:` to the version that adds it, `cites:` on a clue, and `unc
 **A clue is compared with its source before it is recorded** (D-0032). `statement:` is one of `found`, `found in part`, `differs`, `not found`, `not compared`, and `## Against the source` says what text the statement was compared with, in which version, and what in the statement is not in that text. A quotation there is the source's own words. `not compared` is an honest value and `found` on a guess is not: the validator refuses any value but `not compared` on a clue that cites no source read at least as a search extract. A clue that `differs` is not thereby corrected; the correction is its own pass.
 - **conjecture**: `## What if`, `## Rests on`, `## Test`, `## Standing today`
 - **register record**: `## Entity`, `## Size`, `## Signatures`, `## Level`, `## Kill criterion`
-- **question**: `## What would close it`, `## Where it stands`, `## Steps`, `## Caveat`, optionally `## Discussion` (used verbatim in Section 22) and `## Unblocks`
+- **question**: `## What would close it`, `## Where it stands`, `## Steps`, `## Caveat`, and an opening, either `## The question` or `## Discussion`. Section 22 gives the opening and the three sections that say where it stands; **Supplement L gives every `## ` section of the record whole, whatever it is called**, so a dated section or a note is rendered without being listed anywhere
 - **decision**: `## Context`, `## Decision`, `## Consequence`
 
-A heading the renderer does not know stays in the record and never reaches the manuscript, which is a silent loss. Check the marker handlers in `tools/assemble.py` before inventing one.
+**A heading no renderer reads is refused by the validator** (the `sections` check, from version 5.32): it would stay in the record and never reach the manuscript, which is a silent loss, and 25 of 45 question files held 103,322 characters of it before the check existed. `atoms.SECTIONS` is the one table of where each section of each kind comes out. Questions render every heading whole, so a new heading there needs nothing; for any other kind, add the heading to that table and to the renderer that reads it, in the same change. Decisions, threads and entities are declared as rendered by nothing, which is a gap and not a rule.
 
 ## Citations
 

@@ -8,6 +8,17 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.32
+
+| Change | Cut |
+| --- | --- |
+| **Section 22 had been dropping the sections that say what would close a question, for the twelve questions that have a discussion, and it had been dropping the opening of the other seventeen altogether.** The renderer was `if discussion: ... else: ...`, so an entry that had a discussion gave that and nothing else: what would close Q1, the central question of the paper, stood in its record and in no output. Measured from the built paper: 36 sections, 7,374 characters. Found by the design of this pass, not by any check, and the test written to see it fails 82 times on the old renderer | against |
+| **Twenty-five of 45 question files held 103,322 characters under headings that reached neither the paper nor the supplements**: the five dated measurement sections of Q-001, which hold five corrections of one count, the openings of seventeen questions, and the notes. CLAUDE.md had named this defect, a silent loss, and nothing checked for it. The records are now rendered, whole and in order, in a new Supplement L, and Section 22 gives each entry its opening and the three sections that say where it stands | against |
+| **The validator refuses a heading that no renderer reads.** `atoms.SECTIONS` is the one table of where each section of each kind comes out; the check `sections` fails on a heading it does not name and on a kind it does not describe, naming the file. Four ways of breaking it are seen to fail. Questions are rendered whole by design, so no question heading can be unread. Decisions, threads and entities are declared as rendered by nothing, 97 headings and 55 KB of them, which is a gap said in one place and not a silence | neutral |
+| The row count that checks every clue, conjecture and register record was rendered once now ignores the text of the questions, which may carry tables of their own: a row of one whose first cell was L3 would have been counted as a register record and failed the build with a message about the register | neutral |
+| Four lines of question records brought to a shape every renderer reads whole: Q-039's opening, spelt with extra words in its heading, and three `###` lines inside `##` sections of Q-001 and Q-027, now bold text. A renderer must not rewrite a line of a record, because the generator test compares each rendered block with the record's own | neutral |
+| The main text grows from 121 pages to 142, the supplements from 32 to 103 and the whole from 180 to 275, and every table still fits the page. The pages of Section 22 and Supplement L were looked at: a table of Q-001, its struck figures and its headings print as written | neutral |
+
 #### Version 5.31
 
 | Change | Cut |

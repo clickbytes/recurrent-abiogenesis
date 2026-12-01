@@ -7,7 +7,7 @@ Sections 18 and 20 give the programme and the one designed experiment. This sect
 
 ### 22.1 The questions
 
-The entries below are rendered from the question records under `questions/`, which also produce the dependency graph in the repository's open-questions file. Twelve were written for version 2.2 and carry the verdict of the search and audit passes; those raised since are marked *proposed* and have had neither.
+The entries below are rendered from the question records under `questions/`, which also produce the dependency graph in the repository's open-questions file. Twelve were written for version 2.2 and carry the verdict of the search and audit passes; those raised since are marked *proposed* and have had neither. **From version 5.32 each entry gives the opening of its record and the three sections that say where it stands, and Supplement L gives every record whole**, in the order its sections stand. Until then an entry that had a discussion gave that and nothing else, so what would close the central question, Q1, was in its record and in no output.
 
 <!-- questions -->
 

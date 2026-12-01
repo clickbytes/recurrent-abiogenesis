@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.31**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.32**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -523,3 +523,13 @@ Left open by it:
 - **[work] Twenty-two of the thirty-five clues that quote a figure quote at least one that is in no text held.** The list is `analysis/clue-numbers/results.txt`, saved this time. Four of the twenty-two are false positives of a kind the pass cannot avoid, because a source read in full is not held here as a file: 3.3, 3.4, 6.2 and 6.6. The remaining eighteen are the reading list, and most of them need a full text.
 - **[work] The pass sees only `What was observed`.** A figure stated in a clue's `Grade` or `Against the source` section is not scanned, and neither is a figure in a register record, a conjecture or a question. Widening it is cheap and was not done here.
 - **[decide] Whether a figure this paper computed itself should be marked as such in the clue.** The pass counts such figures as missing, which is correct and unhelpful: clue 10.1's thousand rounds of copying and clue 5.6's one droplet in 20,000 are this paper's own arithmetic and say so in prose, which nothing parses. A field would make them countable; it is the same choice as the one D-0032 took for statements.
+
+## Stage two of the plan of version 5.31: the silent loss, and what it leaves
+
+The records that were dropped are rendered, and the validator refuses a heading nothing reads. What it leaves:
+
+- **[decide] Whether the decisions become a supplement of their own, as the questions now are.** Ninety-seven headings, 55 KB, of decisions, threads and entities are rendered by nothing: `atoms.SECTIONS` declares it, which makes the gap visible and does not close it. The decisions are the part that matters, because a reformulation of the hypothesis is a decision and the paper cites them by number without reproducing them. Three options. A Supplement M that renders every decision whole, as L does for questions, at about 55 KB. Leave them where they are and say in the paper that decisions are read in the repository. Or render only the Decision and Consequence sections. The first is consistent with what was done for the questions and the plan does not include it.
+- **[work] Entries of Section 22 now repeat what Supplement L holds.** Both give the opening and the three sections, so the same sentences stand twice in the paper, once in each. That is by design and costs about 30 KB; if the paper's length matters more than the entry being self-contained, Section 22 could give the first paragraph only.
+- **[work] The question index gives an opening only where a question has no `Where it stands`.** Fourteen of the seventeen newer questions now show one. A fuller index is possible and would not be an index.
+- **[work] `to_html` has no case for a fenced block, a blockquote or an image inside a record body.** None exists today. The first one written into a question record will print its markup, and Supplement L now carries every body.
+- **[work] The print of the reading edition and the history were not looked at**, only the main text and the supplements. Their layout does not change with this pass beyond page counts.

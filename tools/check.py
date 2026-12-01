@@ -10,6 +10,7 @@ of them disagrees.
 Checks:
 
   frontmatter  every atom has the fields its kind requires
+  sections     every `## ` heading of every record is read by a named renderer
   grades       the claim distribution matches EXPECT.json
   counts       conjecture and register counts match EXPECT.json
   prose        every phrase EXPECT.json lists occurs in the manuscript
@@ -108,6 +109,34 @@ def main():
     if not failed("frontmatter"):
         ok("frontmatter", "%d atoms, all with the fields their kind requires"
            % (sum(len(g) for g in groups) + len(fm_questions) + len(entities)))
+
+    # sections
+    # A heading the renderers do not know stays in the record and reaches no output. In version
+    # 5.31, 25 of 45 question files held 103,322 characters under such headings. atoms.SECTIONS
+    # is the one table saying where each section of each kind comes out. A kind whose table
+    # holds the catch-all REST (questions, which render every section whole in Supplement L)
+    # cannot fail here by design; a kind marked NOWHERE is a declared gap, listed in TODO.md.
+    seen_sections, seen_records = 0, 0
+    for group in (claims, threads, decisions, questions, conjectures, records, entities,
+                  fm_questions):
+        for path, fm, body in group:
+            if not fm:
+                continue
+            kind = fm.get("kind")
+            if kind not in atoms.SECTIONS:
+                fail("sections", "%s is of kind %r, which atoms.SECTIONS does not describe: "
+                                 "nothing says where its sections come out" % (path, kind))
+                continue
+            seen_records += 1
+            seen_sections += len(atoms.section_names(body))
+            for heading in atoms.unread_sections(kind, body):
+                fail("sections", "%s carries '## %s', which no renderer reads: it stays in the "
+                                 "record and reaches neither build/paper.md nor "
+                                 "build/supplements.md. Either render it or name its reader "
+                                 "in atoms.SECTIONS" % (path, heading))
+    if not failed("sections"):
+        ok("sections", "%d `## ` headings across %d records, each read by a named renderer"
+           % (seen_sections, seen_records))
 
     # grades
     power, cert_at_2 = Counter(), Counter()

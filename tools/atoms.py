@@ -67,6 +67,11 @@ def section(body, name):
     return " ".join(m.group(1).split()) if m else ""
 
 
+def section_names(body):
+    """The `## ` headings of a record, in the order they stand in it."""
+    return [m.group(1).strip() for m in re.finditer(r"^## (.+?)[ \t]*$", body, re.M)]
+
+
 def load(folder):
     """All atoms in a folder, as (relative_path, fields, body), sorted by name."""
     d = os.path.join(ROOT, folder)
@@ -131,6 +136,54 @@ def statement_tally():
         if str(fm.get("discriminates")) == "2":
             disc[state] = disc.get(state, 0) + 1
     return every, disc
+
+
+# Where each `## ` section of a record comes out, and nothing else does. One table, because
+# the renderers and the validator ask the same question of it, and two parsers of one fact is
+# the defect. A heading this table does not name reaches no reader at all: it stays in the
+# record and never reaches the manuscript, which CLAUDE.md calls a silent loss. In version 5.31
+# 25 of 45 question files held 103,322 characters under such headings, and nothing could see it.
+REST = "*"                  # every other heading of this kind, rendered whole
+FIELD = "its fields"        # restates what the table already renders from the fields
+NOWHERE = "nothing"         # a declared gap: no renderer reads it (TODO.md says so)
+LEAD = ("Discussion", "The question")   # a question's own opening, in either spelling
+
+SECTIONS = {
+    "clue": {
+        "What was observed": "render_claims",
+        "How it reads under the hypothesis": "render_claims",
+        "The standard explanation": "render_claims",
+        "Grade": FIELD,         # 81 sections, 9 distinct texts, restating certainty and power
+        STATEMENT_SECTION: "render_statements",
+    },
+    "question": {
+        "Discussion": "render_questions", "The question": "render_questions",
+        "Where it stands": "render_questions", "What would close it": "render_questions",
+        "Caveat": "render_questions",
+        REST: "render_questions_full",   # Supplement L: every section of every question, whole
+    },
+    "record": {
+        "Entity": "render_register", "Size": "render_register", "Signatures": "render_register",
+        "Level": "render_register", "Kill criterion": "render_register",
+        "Note": "render_register",
+    },
+    "conjecture": {
+        "What if": "render_conjectures", "Rests on": "render_conjectures",
+        "Test": "render_conjectures", "Standing today": "render_conjectures",
+        "Note": "render_conjectures",
+    },
+    "decision": {REST: NOWHERE},        # 97 headings, 55 KB, rendered by nothing: see TODO.md
+    "thread": {REST: NOWHERE},
+    "entity": {REST: NOWHERE},
+}
+
+
+def unread_sections(kind, body):
+    """Headings of this record that SECTIONS names no reader for."""
+    known = SECTIONS.get(kind)
+    if known is None or REST in known:
+        return []
+    return [h for h in section_names(body) if h not in known]
 
 
 KINDS = {

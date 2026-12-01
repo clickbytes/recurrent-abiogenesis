@@ -196,6 +196,45 @@ def test_questions_file():
            len(re.findall(r"^- \[[ x]\] ", text, re.M)) == steps)
 
 
+def test_questions_entries(render=assemble.render_questions):
+    """Section 22 gives each question its opening and the three sections that say where it stands.
+
+    Until version 5.32 an entry that had a `## Discussion` gave that and nothing else, so the
+    `Where it stands`, `What would close it` and `Caveat` of those twelve questions, among them
+    the central one, reached no output; and the seventeen questions written under `## The question`
+    gave their opening to no output at all. The opening is looked up here by its two spellings
+    and not by the renderer's own helper, so that this is not the renderer agreeing with itself.
+    """
+    rendered = render()
+    for qid, (fm, body) in sorted(records("questions").items()):
+        number = int(qid.split("-")[1])
+        expect("Section 22: %s has an entry" % qid, ("**Q%d. " % number) in rendered)
+        lead = assemble.raw_section(body, "Discussion") or assemble.raw_section(body, "The question")
+        for block in assemble.paragraphs(lead):
+            expect("Section 22: %s renders its opening, block by block" % qid,
+                   block in rendered, block[:60])
+        for name in ("Where it stands", "What would close it", "Caveat"):
+            text = atoms.section(body, name)
+            expect("Section 22: %s renders '%s'" % (qid, name),
+                   not text or text in rendered, text[:60])
+
+
+def test_questions_full(render=assemble.render_questions_full):
+    """Supplement L carries every `## ` section of every question, block by block.
+
+    The headings are read here by a pattern of this function's own and not by atoms.section_names,
+    so that a renderer and the validator cannot agree about a section neither of them reads.
+    """
+    rendered = render()
+    for qid, (fm, body) in sorted(records("questions").items()):
+        expect("Supplement L: %s has its heading" % qid, ("### %s " % qid) in rendered)
+        for name in re.findall(r"^## (.+?)[ \t]*$", body, re.M):
+            expect("Supplement L: %s names '%s'" % (qid, name), ("#### " + name) in rendered)
+            for block in assemble.paragraphs(assemble.raw_section(body, name)):
+                expect("Supplement L: %s, '%s' is rendered whole" % (qid, name),
+                       block in rendered, block[:60])
+
+
 def test_references_file():
     bib = refs.load_bib()
     text = atoms.read_text(os.path.join(ROOT, "build", "references.md"))
@@ -375,11 +414,35 @@ def test_the_tests_can_fail():
     del problems[before:]
     expect("the comparison notices a renderer that drops the mark from the source", caught > 0)
 
+    # Version 5.32: a renderer that stops at the first dated section, and an entry without what
+    # would close it, must both be noticed. The second is the renderer as it stood in version 5.31.
+    before = len(problems)
+
+    def dropped():
+        text = assemble.render_questions_full()
+        return text[:text.find("#### Version")]
+
+    test_questions_full(render=dropped)
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a supplement that drops a dated section", caught > 0)
+
+    before = len(problems)
+
+    def without_closing():
+        return re.sub(r" \*What would close it:\*[^\n]*", "", assemble.render_questions())
+
+    test_questions_entries(render=without_closing)
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices an entry that gave what would close it up", caught > 0)
+
 
 def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
                  test_provenance, test_statements, test_physical, test_questions_file,
-                 test_references_file, test_bibliography_fields,
+                 test_questions_entries, test_questions_full, test_references_file,
+                 test_bibliography_fields,
                  test_brief, test_tables_are_whole, test_editions, test_figures,
                  test_the_tests_can_fail):
         test()

@@ -15,6 +15,8 @@ does not need them. Sections are read in the order given by
                                    or access, from the needs field
     <!-- statements -->            how each clue's statement stands against what
                                    was read of its sources, from the statement field
+    <!-- questions-full -->        every question record whole, section by section
+                                   (Supplement L)
 
 Output:
 
@@ -343,28 +345,65 @@ def render_physical():
     return "\n".join(out)
 
 
+def question_lead(body):
+    """A question's own opening, in whichever of its two spellings: (heading, raw text)."""
+    for name in atoms.LEAD:
+        raw = raw_section(body, name)
+        if raw:
+            return name, raw
+    return "", ""
+
+
 def render_questions():
+    """Section 22: one entry per question, from its opening and the sections that say where it stands.
+
+    Until version 5.32 an entry that had a `## Discussion` gave that and nothing else, so the
+    `Where it stands`, `What would close it` and `Caveat` of twelve questions, the central one
+    among them, reached no output; and a question written under `## The question` gave its
+    opening to none. The record in full, every section in the order it stands, is Supplement L.
+    """
     out = []
     for _, fm, body in atoms.load("questions"):
-        label = fm["id"].replace("Q-0", "Q").replace("Q0", "Q")
         number = int(fm["id"].split("-")[1])
-        head = "**Q%d. %s**" % (number, fm["title"])
-        discussion = raw_section(body, "Discussion")
-        if discussion:
-            out.append("%s %s" % (head, discussion))
+        head = "**Q%d. %s** *Status: %s.*" % (
+            number, fm["title"], STATUS_WORD.get(fm["status"], fm["status"]))
+        blocks = paragraphs(question_lead(body)[1])
+        if blocks and not re.match(r"^(\||[-*] |\d+\. )", blocks[0]):
+            out.append("%s %s" % (head, blocks.pop(0)))
         else:
-            parts = ["%s *Status: %s.*" % (head, STATUS_WORD.get(fm["status"], fm["status"]))]
-            stands = atoms.section(body, "Where it stands")
-            closes = atoms.section(body, "What would close it")
-            caveat = atoms.section(body, "Caveat")
-            if stands:
-                parts.append(stands)
-            if closes:
-                parts.append("*What would close it:* " + closes)
-            if caveat:
-                parts.append("*Caveat:* " + caveat)
-            out.append(" ".join(parts))
-        out.append("")
+            out.append(head)
+        for block in blocks:
+            out += ["", block]
+        tail = []
+        for label, name in (("Where it stands", "Where it stands"),
+                            ("What would close it", "What would close it"),
+                            ("Caveat", "Caveat")):
+            text = atoms.section(body, name)
+            if text:
+                tail.append("*%s:* %s" % (label, text))
+        tail.append("*Full record: Supplement L.*")
+        out += ["", " ".join(tail), ""]
+    return "\n".join(out).rstrip()
+
+
+def render_questions_full():
+    """Supplement L: every question record whole, each `## ` section in the order it stands.
+
+    Section 22 gives one entry per question. This is the record itself, and it exists because
+    25 of 45 question files held sections that reached no output at all: the dated measurement
+    sections of Q-001, the openings of the seventeen questions written as `## The question`,
+    and the notes.
+    """
+    out = []
+    for _, fm, body in atoms.load("questions"):
+        out += ["### %s · %s" % (fm["id"], fm["title"]), "",
+                "**Status:** %s · **Needs:** %s · **Threads:** %s"
+                % (fm["status"], ", ".join(atoms.aslist(fm, "needs")),
+                   ", ".join(atoms.aslist(fm, "threads"))), ""]
+        for name in atoms.section_names(body):
+            out += ["#### %s" % name, ""]
+            for block in paragraphs(raw_section(body, name)):
+                out += [block, ""]
     return "\n".join(out).rstrip()
 
 
@@ -377,10 +416,16 @@ def read_order(folder):
     return names
 
 
+# The two markers whose rendering is the text of the question records, which may carry tables
+# of their own. Rows are counted with these left out.
+QUESTION_MARKERS = ("questions", "questions-full")
+
+
 def assemble(folder):
-    parts, counts = [], {"claims": 0, "questions": 0, "conjectures": 0,
-                         "register": 0, "novelty": 0, "physical": 0,
-                         "entities": 0, "provenance": 0, "statements": 0}
+    parts, bare_parts, counts = [], [], {
+        "claims": 0, "questions": 0, "questions_full": 0, "conjectures": 0,
+        "register": 0, "novelty": 0, "physical": 0,
+        "entities": 0, "provenance": 0, "statements": 0}
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
@@ -393,7 +438,9 @@ def assemble(folder):
             return render_claims(m.group(1))
 
         text = CLAIMS_MARKER.sub(claims_sub, text)
+        bare = text
         for name, key, fn in (("questions", "questions", render_questions),
+                              ("questions-full", "questions_full", render_questions_full),
                               ("conjectures", "conjectures", render_conjectures),
                               ("register", "register", render_register),
                               ("novelty", "novelty", render_novelty),
@@ -406,8 +453,11 @@ def assemble(folder):
             if hits:
                 counts[key] += hits
                 text = pattern.sub(lambda m, fn=fn: fn(), text)
+                bare = pattern.sub(
+                    lambda m, fn=fn, name=name: "" if name in QUESTION_MARKERS else fn(), bare)
         parts.append(text.rstrip())
-    return "\n\n".join(parts) + "\n", counts
+        bare_parts.append(bare.rstrip())
+    return "\n\n".join(parts) + "\n", counts, "\n\n".join(bare_parts) + "\n"
 
 
 def strike_out(text):
@@ -643,9 +693,9 @@ def to_html(title, *docs):
 
 def main():
     os.makedirs(os.path.join(ROOT, "build"), exist_ok=True)
-    paper, c1 = assemble("manuscript")
-    sups, c2 = assemble(os.path.join("manuscript", "supplements"))
-    comp, c3 = assemble(os.path.join("manuscript", "companion"))
+    paper, c1, paper_bare = assemble("manuscript")
+    sups, c2, sups_bare = assemble(os.path.join("manuscript", "supplements"))
+    comp, c3, _ = assemble(os.path.join("manuscript", "companion"))
     atoms.write_text(os.path.join(ROOT, "build", "paper.md"), paper)
     atoms.write_text(os.path.join(ROOT, "build", "supplements.md"), sups)
     atoms.write_text(os.path.join(ROOT, "build", "companion.md"), comp)
@@ -683,9 +733,9 @@ def main():
     # supplements; the supplements also hold version tables whose first cell
     # looks like a clue number, so each kind is counted where it belongs.
     for label, pattern, folder, where in (
-            ("claim", r"^\| \d+\.\d+ \|", "claims", paper),
-            ("conjecture", r"^\| W\d+ \|", "conjectures", paper),
-            ("register record", r"^\| [%s]\d \|" % REGISTER_ORDER, "register", sups)):
+            ("claim", r"^\| \d+\.\d+ \|", "claims", paper_bare),
+            ("conjecture", r"^\| W\d+ \|", "conjectures", paper_bare),
+            ("register record", r"^\| [%s]\d \|" % REGISTER_ORDER, "register", sups_bare)):
         rendered = len(re.findall(pattern, where, re.M))
         have = len(atoms.load(folder))
         if rendered != have:

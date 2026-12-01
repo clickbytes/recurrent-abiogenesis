@@ -253,6 +253,21 @@ CASES = [
     dict(check="statement", rel="manuscript/EXPECT.json",
          find='"not compared": ', repl='"not compared": 1',
          says="by state the atoms give"),
+    # D-0032's neighbour, version 5.32: a heading no renderer reads stays in its record and reaches
+    # no output. Each case renames a heading, and the check must name the file and the heading.
+    # None is built on a question heading: those are rendered whole by design (atoms.SECTIONS).
+    dict(check="sections", rel="claims/clue-01.01.md",
+         find="## Grade", repl="## Grade note",
+         says="clue-01.01.md carries '## Grade note'"),
+    dict(check="sections", rel="register/M2.md",
+         find="## Kill criterion", repl="## Kill criteria",
+         says="M2.md carries '## Kill criteria'"),
+    dict(check="sections", rel="conjectures/W-01.md",
+         find="## Test\n", repl="## Testing\n",
+         says="W-01.md carries '## Testing'"),
+    dict(check="sections", rel="claims/clue-01.01.md",
+         find="kind: clue", repl="kind: claim",
+         says="clue-01.01.md is of kind 'claim', which atoms.SECTIONS does not describe"),
 ]
 
 # Three generated files the build check did not really compare until version
