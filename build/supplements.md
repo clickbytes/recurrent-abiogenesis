@@ -231,23 +231,23 @@ Two cautions belong with this class. Flightlessness evolved twice in the Aldabra
 
 The register's credibility rests on this section rather than on its candidates.
 
-| Case | Claim | How it closed | Closed |
-| --- | --- | --- | --- |
-| GFAJ-1 | A bacterium substituting arsenic for phosphorus in DNA | It tolerated arsenic but did not incorporate it and still required phosphorus; retracted | 2025 |
-| Nanobacteria | Self-replicating organisms below the accepted size limit | Amorphous calcium-carbonate-phosphate complexes converting to hydroxyapatite. Serial passage, apparent growth and budding shapes are all reproduced by autocatalytic mineral chemistry | 2008-2009 |
-| Giant viruses as a fourth domain | A domain ancestral to or parallel with the three known | The topology was artefactual; universal genes were independently acquired from eukaryotic hosts | 2015 |
-| Fourth domain in metagenomes | Novel deep branches in two marker genes | Resolved as likely uncharacterised viruses or ancient paralogs | 2011 |
-| HDV originated in humans | A replicator that arose within its host | Dismantled by deltaviruses across vertebrates and invertebrates, and by envelope borrowing from unrelated viruses | 2018-2021 |
-| HDV ribozyme as sui generis | A catalytic element without cellular counterpart | Descent in the opposite direction, from a mammalian host ribozyme | 2006-2022 |
-| CMV satellite RNA | A new hereditary system appearing de novo in serial passage | The appearance was real. The deposited sequence lies 11 substitutions and one single-nucleotide indel from the known satellite WL, with 96.23 percent identity across the internal region once primer-derived ends are excluded (Section 23.1). On this paper's own criterion in Section 18.1 that closes it as descent. The appearance itself is still unexplained, and contamination was neither shown nor excluded | 2026, by the comparison in Section 23.1 |
+| Case | Claim | How it closed | Closed | Source read, as an abstract (version 5.60) |
+| --- | --- | --- | --- | --- |
+| GFAJ-1 | A bacterium substituting arsenic for phosphorus in DNA | It tolerated arsenic but did not incorporate it and still required phosphorus; retracted | 2025 | `erb2012`, `reaves2012`: the substance, that it is arsenate-resistant and phosphate-dependent and that no covalently bound arsenate was found in its DNA. The retraction and the year 2025 are not in them |
+| Nanobacteria | Self-replicating organisms below the accepted size limit | Amorphous calcium-carbonate-phosphate complexes converting to hydroxyapatite. Serial passage, apparent growth and budding shapes are all reproduced by autocatalytic mineral chemistry | 2008-2009 | `martel2008`, `raoult2008` (clue 3.7, found) |
+| Giant viruses as a fourth domain | A domain ancestral to or parallel with the three known | The topology was artefactual; universal genes were independently acquired from eukaryotic hosts | ~~2015~~ 2014 (**corrected in version 5.60** to the year of the paper) | `yutin2014`: that the universal genes were independently acquired from the eukaryotic hosts, and that the analysis refutes the fourth-domain hypothesis; it does not say that the topology was artefactual |
+| Fourth domain in metagenomes | Novel deep branches in two marker genes | ~~Resolved as likely uncharacterised viruses or ancient paralogs~~ **Reopened in version 5.60:** the only source found lists three possibilities, likely uncharacterised viruses, ancient paralogs and novel cellular lineages, and resolves none | ~~2011~~ open | `wu2011`: **lists three possibilities and resolves none**, which is why this row is reopened |
+| HDV originated in humans | A replicator that arose within its host | Dismantled by deltaviruses across vertebrates and invertebrates, and by envelope borrowing from unrelated viruses | 2018-2021 | `wille2018`, `bergner2021`, `barreat2025`, `mckellar2026`: deltaviruses in birds, mammals and termites, and helpers beyond hepatitis B. None says the human origin was refuted, and the last two are of 2025 and 2026 |
+| HDV ribozyme as sui generis | A catalytic element without cellular counterpart | ~~Descent in the opposite direction, from a mammalian host ribozyme~~ **Corrected in version 5.60:** a cellular relative of the HDV ribozyme was found in the human genome (the CPEB3 ribozyme), which closes the claim of no cellular counterpart; the direction of descent is a postulate of its authors | 2006-2022 | `salehiashtiani2006`: the CPEB3 ribozyme "is structurally and biochemically related to the human hepatitis delta virus (HDV) ribozymes"; "We postulate that HDV arose from the human transcriptome." |
+| CMV satellite RNA | A new hereditary system appearing de novo in serial passage | The appearance was real. The deposited sequence lies 11 substitutions and one single-nucleotide indel from the known satellite WL, with 96.23 percent identity across the internal region once primer-derived ends are excluded (Section 23.1). On this paper's own criterion in Section 18.1 that closes it as descent. The appearance itself is still unexplained, and contamination was neither shown nor excluded | 2026, by the comparison in Section 23.1 | Section 23.1, on the deposited records; `hajimorad2009` |
 
-**Seven cases examined to a conclusion. None resolved in favour of independent origin.** Two closed as artefact, one as experimental error, four as descent. The satellite RNA of cucumber mosaic virus joined this set in version 2.2. Version 2.0 had reopened it on the strength of the abstract's word *unique*; version 2.1 corrected that to unresolved and leaning towards descent on the full text; version 2.2 closes it, because the comparison of the deposited records in Section 23.1 gives 96.23 percent identity to the satellite WL across the internal region, and Section 18.1 had set exactly that as the closing condition. The appearance in serial passage remains unexplained, and the work once cited as closing the case concerns a different satellite and reports no stretch longer than 20 base pairs, leaving the direction of transfer open (Zahid et al., 2015). The base rate is therefore **zero of seven.** This paper states that as an explicit prior against which every open record should be read, and notes that the one case it closed itself was closed against its own interest.
+~~**Seven cases examined to a conclusion.**~~ **Corrected in version 5.60: six cases examined to a conclusion, and one reopened.** **None resolved in favour of independent origin.** Two closed as artefact, one as experimental error, ~~four~~ three as descent, and the fourth domain in metagenomes, which was the fourth of them, is reopened (its row, above). The satellite RNA of cucumber mosaic virus joined this set in version 2.2. Version 2.0 had reopened it on the strength of the abstract's word *unique*; version 2.1 corrected that to unresolved and leaning towards descent on the full text; version 2.2 closes it, because the comparison of the deposited records in Section 23.1 gives 96.23 percent identity to the satellite WL across the internal region, and Section 18.1 had set exactly that as the closing condition. The appearance in serial passage remains unexplained, and the work once cited as closing the case concerns a different satellite and reports no stretch longer than 20 base pairs, leaving the direction of transfer open (Zahid et al., 2015). The base rate is therefore ~~**zero of seven.**~~ **zero of six closed, with one case open (corrected in version 5.60).** This paper states that as an explicit prior against which every open record should be read, and notes that the one case it closed itself was closed against its own interest.
 
-~~Three of the six~~ Three of the seven (**corrected in version 5.21**: the seventh case joined in version 2.2 and this sentence did not follow) closed not because anyone disproved the novelty claim directly, but because wider sampling found the missing relatives. That is the most likely fate of R3 and P1, which look exceptional partly because sampling around them is thin.
+~~Three of the six~~ Three of the seven (**corrected in version 5.21**: the seventh case joined in version 2.2 and this sentence did not follow) closed not because anyone disproved the novelty claim directly, but because wider sampling found the missing relatives. That is the most likely fate of R3 and P1, which look exceptional partly because sampling around them is thin. **Version 5.60:** which three cases this sentence counted was not recorded; if the fourth domain in metagenomes was one of them, it is two of the six.
 
 One counterweight belongs here. The Asgard archaea were attacked as an artefact of metagenomic assembly, with contamination estimates above 45 percent and a single chimeric protein sufficient to break the key affiliation, and better genomes then confirmed the original finding. Wider sampling does not only dissolve surprising results.
 
-Three further cases are suspended rather than closed: Salinella, Paleodictyon and Prototaxites, demoted in Section 12.1 for want of recoverable material.
+Three further cases are suspended rather than closed: Salinella, Paleodictyon and Prototaxites, demoted in Section 12.1 for want of recoverable material. **Version 5.60:** a fourth, the fourth domain in metagenomes, is suspended on the abstract of `wu2011`, which lists three possibilities and resolves none.
 
 ### D.6 Controls
 
@@ -403,7 +403,7 @@ Version 1.9 was preceded by an attempt to relax or replace the conditions of the
 
 | Variant | Claim | Standing against the evidence in this paper |
 | --- | --- | --- |
-| V1 | A second kind of life, of separate origin, lives beside us now | No record. All seven closed cases resolved the other way (D.5). |
+| V1 | A second kind of life, of separate origin, lives beside us now | No record. All ~~seven~~ six closed cases resolved the other way (D.5; one case reopened in version 5.60). |
 | V2 | The process still runs and its products are consumed | Cannot be tested where life is present. Testable in water without life (Section 20.6). |
 | V3 | Life began many times early, and the beginnings merged | W8 and W9. Hard to tell apart from one origin that diversified. |
 | V4 | Life began many times early, and one lineage survived | Supported as a probability (Section 2.5), and quantified long before this paper: one surviving genealogy is a weak constraint on the number of starts (Section 1.4a). Silent about the present. |
@@ -536,6 +536,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 ### H.0 Changes by version, newest first
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
+
+#### Version 5.60
+
+| Change | Cut |
+| --- | --- |
+| **The base rate is zero of six closed cases and one open, and no longer zero of seven.** The author confirmed the candidate sources as the sources of Supplement D.5. On them the fourth domain in metagenomes is reopened: its only source lists three possibilities, likely uncharacterised viruses, ancient paralogs and novel cellular lineages, and resolves none, where D.5 said *resolved*. Corrected, struck and dated, in D.5, Sections 19.2 and 23.1, the abstract and Supplement F | for |
+| **Supplement D.5 now names the source read for every row, and two rows are corrected.** The giant-virus row has the year of its paper, 2014 and not 2015; the HDV-ribozyme row says that the direction of descent is a postulate of its authors ("We postulate that HDV arose from the human transcriptome"), while the closure of the claim that the ribozyme had no cellular counterpart stands, since a cellular relative was found. The HDV human-origin row names four sources, none of which says the human origin was refuted | neutral |
+| **The object of V12 may fail before heredity (D-0033), and V10 and V12 stay side by side.** The author's answers: keep both, separated; fold the maintained, non-reproducing object into V12 as its pre-heredity step. The abstract and Section 1 each gain a sentence saying that such a system is at the second step of the axis, a failed beginning that step two can see, not a lineage and not a claim of life, and that whether it is called alive is not answered. No new variant and no new record (D-0011 not engaged) | for |
+| The register level stays written twice and checked, the author's answer to decision 23. D-0033 was made with `life new` and the answers are in the last section of `TODO.md` | neutral |
 
 #### Version 5.59
 
@@ -4008,7 +4017,7 @@ Q-039 asks whether any object satisfies all four links of invisibility. If the a
 - [ ] For each, the four points above filled from the record and from the source that closed it
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
 - [ ] Any closure that no outcome could have failed marked as a decision rather than a test
-- [ ] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out
+- [x] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out (version 5.60)
 
 #### Caveat
 
@@ -4042,7 +4051,7 @@ The seven are the rows of Supplement D.5. What the table says of each is what D.
 - [ ] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two)
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
 - [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
-- [ ] The base rate restated in Section 19.2 (restated here, not in the section)
+- [x] The base rate restated in Section 19.2 (version 5.60: zero of six closed, one open, in the section too)
 
 #### Added in version 5.41: a selection that bears on the HDV ribozyme
 
@@ -4076,6 +4085,10 @@ The first HDV row of Supplement D.5 says that the claim that HDV originated in h
 | `mckellar2026`, Cell, 2026 | "deltaviruses are packaged within helper virus particles, using them as viral Trojan Horses for cell entry", in "rhabdo-, herpes-, and arenavirus families" | The use of helper viruses other than hepatitis B, which is the envelope-borrowing half of the line; **a paper of 2026** |
 
 **State.** The substance of the line is in these abstracts in part: deltaviruses outside humans, in birds, in several mammals and in termites, and helpers other than hepatitis B. **None of them says that the human origin of HDV was refuted,** the closest being the age of the termite deltaviruses; and the two that bear on invertebrates and on envelope borrowing are of 2025 and 2026, after the years of the row. Marked *found in part*. Whether these are the papers D.5 means, and whether its range of years is of the closure or of the discovery, is for the author to say. The first HDV row of D.5 and the second, the ribozyme, now each have one or more candidates, and neither has a source that is established as the one meant.
+
+#### Resolved in version 5.60: the author confirmed the candidates, and Supplement D.5 is corrected
+
+On 1 December 2026 the author confirmed the candidate sources of versions 5.54, 5.57 and 5.58 as the sources of Supplement D.5. D.5 is corrected on them: every row gains the source read, as an abstract; the giant-virus row gets the year of its paper; the HDV-ribozyme row is corrected to say that the direction of descent is a postulate of its authors while the closure of the claim of no cellular counterpart stands; **the fourth domain in metagenomes is reopened**, because its source lists three possibilities and resolves none. The base rate is **zero of six closed, with one open**, in D.5, Sections 19.2 and 23.1, the abstract and Supplement F. What it does not do: it does not restate which three of the cases closed because wider sampling found relatives, which was never recorded, and it does not replace abstracts by full texts, which would say whether any source of the two HDV rows states that the human origin was refuted.
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

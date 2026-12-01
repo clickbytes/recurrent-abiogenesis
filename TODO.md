@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.59**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.60**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -669,7 +669,7 @@ What it leaves:
 
 ## The author's decisions, put together (version 5.45)
 
-Twenty-two items marked `[decide]` stood in this file, filed over many versions, and most of them depend on one another; two pairs say the same thing, and one more is added from the figures item and the plan. They are put here once, as choices between options with their costs, in the order in which one settles another. **None is taken here.** Under each, what happens if it is left as it stands, because that is the state the repository is in now and it is not neutral.
+Twenty-two items marked `[decide]` stood in this file, filed over many versions, and most of them depend on one another; two pairs say the same thing, and one more is added from the figures item and the plan. They are put here once, as choices between options with their costs, in the order in which one settles another. **None was taken in version 5.45; items 1, 2 (kept as it stands), 21 and 23 were taken by the author in version 5.60, see the last section of this file.** Under each, what happens if it is left as it stands, because that is the state the repository is in now and it is not neutral.
 
 ### A. What the paper is about
 
@@ -870,3 +870,15 @@ Both HDV rows of Supplement D.5 now have candidates and neither has an establish
 - **[decide] Whether the candidates are what D.5 means,** for the rows of GFAJ-1, the giant viruses, the fourth domain in metagenomes and the two HDV rows. Only the author, or the version that wrote D.5, knows which paper each line summarises.
 - **[work] The years of the HDV row (2018 to 2021)** are of the closure or of the discovery; two of the four candidates are of 2025 and 2026.
 - **[work] The full texts** of the candidates would say whether any states that the human origin was refuted, which no abstract does.
+
+
+## Taken by the author on 1 December 2026 (version 5.60)
+
+Put as questions with options and answered in the session; the options and their costs are in the section "The author's decisions, put together".
+
+- **Items 1 and 2, what the paper is about and its title: keep V10 and V12 side by side, separated.** The state of the paper; the title is left as it stands.
+- **Item 21, the maintained object without heredity: fold it into V12 as its pre-heredity step.** Recorded as D-0033; the abstract and Section 1 each gain a sentence.
+- **The candidate sources of Supplement D.5 are the sources D.5 means.** D.5 is corrected on them: the base rate is zero of six closed and one open.
+- **Item 23, the register level: keep the check of version 5.43.**
+
+What remains for the author: items 3 to 20 and 22 of the list, the twelve cited entries without an identifier, and the full texts. Which three cases the sentence "Three of the seven closed because wider sampling found the missing relatives" counted was never recorded and is not recoverable from the records.

@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.60
+
+| Change | Cut |
+| --- | --- |
+| **The base rate is zero of six closed cases and one open, and no longer zero of seven.** The author confirmed the candidate sources as the sources of Supplement D.5. On them the fourth domain in metagenomes is reopened: its only source lists three possibilities, likely uncharacterised viruses, ancient paralogs and novel cellular lineages, and resolves none, where D.5 said *resolved*. Corrected, struck and dated, in D.5, Sections 19.2 and 23.1, the abstract and Supplement F | for |
+| **Supplement D.5 now names the source read for every row, and two rows are corrected.** The giant-virus row has the year of its paper, 2014 and not 2015; the HDV-ribozyme row says that the direction of descent is a postulate of its authors ("We postulate that HDV arose from the human transcriptome"), while the closure of the claim that the ribozyme had no cellular counterpart stands, since a cellular relative was found. The HDV human-origin row names four sources, none of which says the human origin was refuted | neutral |
+| **The object of V12 may fail before heredity (D-0033), and V10 and V12 stay side by side.** The author's answers: keep both, separated; fold the maintained, non-reproducing object into V12 as its pre-heredity step. The abstract and Section 1 each gain a sentence saying that such a system is at the second step of the axis, a failed beginning that step two can see, not a lineage and not a claim of life, and that whether it is called alive is not answered. No new variant and no new record (D-0011 not engaged) | for |
+| The register level stays written twice and checked, the author's answer to decision 23. D-0033 was made with `life new` and the answers are in the last section of `TODO.md` | neutral |
+
 #### Version 5.59
 
 | Change | Cut |

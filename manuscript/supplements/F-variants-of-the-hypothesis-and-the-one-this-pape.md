@@ -7,7 +7,7 @@ Version 1.9 was preceded by an attempt to relax or replace the conditions of the
 
 | Variant | Claim | Standing against the evidence in this paper |
 | --- | --- | --- |
-| V1 | A second kind of life, of separate origin, lives beside us now | No record. All seven closed cases resolved the other way (D.5). |
+| V1 | A second kind of life, of separate origin, lives beside us now | No record. All ~~seven~~ six closed cases resolved the other way (D.5; one case reopened in version 5.60). |
 | V2 | The process still runs and its products are consumed | Cannot be tested where life is present. Testable in water without life (Section 20.6). |
 | V3 | Life began many times early, and the beginnings merged | W8 and W9. Hard to tell apart from one origin that diversified. |
 | V4 | Life began many times early, and one lineage survived | Supported as a probability (Section 2.5), and quantified long before this paper: one surviving genealogy is a weak constraint on the number of starts (Section 1.4a). Silent about the present. |

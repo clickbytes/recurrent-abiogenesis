@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-59 of 224 steps complete across 48 questions.
+61 of 224 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -629,12 +629,12 @@ Closes when: For each of the seven, from the record of how it was closed: 1. **W
 - [ ] For each, the four points above filled from the record and from the source that closed it
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
 - [ ] Any closure that no outcome could have failed marked as a decision rather than a test
-- [ ] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out
+- [x] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out (version 5.60)
 - [x] The seven identified by name from Supplement D.5, with the year each closed
 - [ ] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two)
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
 - [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
-- [ ] The base rate restated in Section 19.2 (restated here, not in the section)
+- [x] The base rate restated in Section 19.2 (version 5.60: zero of six closed, one open, in the section too)
 
 > ⚠ This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases. And the asymmetry runs the other way too. Three of the seven…
 
