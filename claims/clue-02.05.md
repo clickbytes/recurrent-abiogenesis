@@ -6,7 +6,7 @@ certainty: A
 discriminates: 0
 strength: S1
 status: recorded
-statement: found in part
+statement: found
 no_conjecture_because: "A laboratory demonstration that one RNA replicator diversified into a network of lineages. Evidence of the kind the paper labels S1, which Line 2 reports as measurement; no what-if takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [mizuuchi2022]
@@ -32,4 +32,6 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `mizuuchi2022`. Found: one RNA replicator diversifying into a network of five lineages. Not in the abstract: the 1,200 hours.
+Compared in version 5.76 with the open full text of `mizuuchi2022`, held in `sources/fulltext/mizuuchi2022-PMC8933500.xml`. Found, what the abstract does not hold: "we continued the serial transfer experiment up to 240 rounds (1200 h)".
+
+The earlier comparison, kept as it was written: Compared in version 5.24 with the abstract of `mizuuchi2022`. Found: one RNA replicator diversifying into a network of five lineages. Not in the abstract: the 1,200 hours.

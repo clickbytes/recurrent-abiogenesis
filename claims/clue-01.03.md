@@ -6,7 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
-statement: found in part
+statement: found
 no_conjecture_because: "Documents that a starting material, a reactive phosphorus mineral, forms today. A premise of Line 1 about supply, and no conjecture of Section 17 is a what-if about supply alone."
 introduced: v1.7-or-earlier
 cites: [hess2021]
@@ -32,4 +32,6 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `hess2021`. Found: lightning argued as a source of phosphides such as schreibersite on the early Earth. Not in the abstract: schreibersite found in a modern fulgurite, which is what the clue reports as observed.
+Compared in version 5.76 with the open full text of `hess2021`, held in `sources/fulltext/hess2021-PMC7966383.xml`. Found, what the abstract does not hold: "we identify abundant accessory schreibersite spherules in a fulgurite formed from clay-rich soil", the fulgurite "having formed in clay-rich soils in Glen Ellyn, Illinois, USA in 2016", which is the modern fulgurite of the clue.
+
+The earlier comparison, kept as it was written: Compared in version 5.24 with the abstract of `hess2021`. Found: lightning argued as a source of phosphides such as schreibersite on the early Earth. Not in the abstract: schreibersite found in a modern fulgurite, which is what the clue reports as observed.

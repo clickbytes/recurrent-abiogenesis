@@ -31,4 +31,6 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison. Found: the ancestor of all cells at about 4.2 billion years. Not in the abstract: that known life appeared soon after the Earth became habitable.
+Compared in version 5.76 with the open full text of `moody2024`, held in `sources/fulltext/moody2024-PMC11383801.xml`, and **still found in part.** The text was searched for *habitable*, *soon after* and *shortly after* and has none of them. What it holds is the bound from which the clue's first half is this paper's own inference: "the maximum-age bound based on the time of the Moon-forming impact (4,510 million years ago (Ma) ± 10 Myr)", against an ancestor of all cells at about 4.2 billion years.
+
+The earlier comparison, kept as it was written: Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison. Found: the ancestor of all cells at about 4.2 billion years. Not in the abstract: that known life appeared soon after the Earth became habitable.

@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.76
+
+| Change | Cut |
+| --- | --- |
+| **Six clues found in part are found, on open full texts.** What their abstracts lacked is in the articles: over 20,000 candidate viroid-like elements and the ambivirus by name (3.5); schreibersite in a fulgurite formed in 2016 (1.3); the smallest nidovirus family at 12.7 to 15.7 kb (11.5); 240 rounds, 1,200 hours (2.5); alternative genetic codes in over 30 lineages (4.4); rates from dated samples much greater than rates from the assumption of cospeciation (10.5). Counts of the mark: found 37 to 43, found in part 40 to 34, not compared 4, none differs | neutral |
+| **Two clues state a figure their source does not give.** Clue 8.5 says contagious cancers arose *at least ten times in shellfish*; its source, read in full, counts five lineages in four species of molluscs in 2016, and the clue cites nothing later. Clue 12.6 says two marine lineages converged on genomes *below 1.5 megabases*; its source gives that size for the SAR11 clade and no size for Prochlorococcus. Both stay found in part and both are corrections owed, in their own pass. Two more stay in part: basaltic glass is one of five glasses in its source (1.6), and *soon after the Earth became habitable* is this paper's inference from two dates (5.5) | against |
+| Eleven open full texts are held in `sources/fulltext/`, each quotation checked against them by script; seven entries are raised to full text on the passages read, and four are left as they were | neutral |
+
 #### Version 5.75
 
 | Change | Cut |

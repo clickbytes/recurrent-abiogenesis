@@ -6,7 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
-statement: found in part
+statement: found
 no_conjecture_because: "Documents that the genetic code varies across lineages. Line 4 uses it as a strain on the picture of one code; it is a fact about the code and no conjecture takes the variants as a premise."
 introduced: v1.7-or-earlier
 cites: [shulgina2021, kachale2023, borges2022]
@@ -34,4 +34,6 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstracts of `shulgina2021`, `kachale2023` and `borges2022`. Found: alternative codes; a protist with all three stop codons reassigned in which "UAA serves as the only termination codon"; phage codes "predicted to be incompatible with bacterial translation systems", such recoding having "evolved several times in closely related lineages". Not in the abstracts: the figure of over 30 lineages.
+Compared in version 5.76 with the open full text of `shulgina2021`, held in `sources/fulltext/shulgina2021-PMC8629427.xml`. Found, what the abstracts do not hold: "the discovery of alternative genetic codes in over 30 different lineages of bacteria, eukaryotes, and mitochondria over the past four decades".
+
+The earlier comparison, kept as it was written: Compared in version 5.24 with the abstracts of `shulgina2021`, `kachale2023` and `borges2022`. Found: alternative codes; a protist with all three stop codons reassigned in which "UAA serves as the only termination codon"; phage codes "predicted to be incompatible with bacterial translation systems", such recoding having "evolved several times in closely related lineages". Not in the abstracts: the figure of over 30 lineages.
