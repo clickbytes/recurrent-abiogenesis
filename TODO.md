@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.16**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.17**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -413,7 +413,7 @@ Not decided by these answers: which claim the paper makes (Q-029).
 
 ## The first measurement from public data (version 5.16)
 
-Q-001 in its narrowed form is run: `python analysis/obelisk_appearance.py`. Four appearances of one named element against calibrated prior negatives in 69.2 donor-years, two of them first detections; four losses. The prediction written beforehand failed in its main part (the public data could answer), and two defects of the definition are recorded in Q-001.
+Q-001 in its narrowed form is run: `python analysis/obelisk_appearance.py`. ~~Four appearances of one named element against calibrated prior negatives in 69.2 donor-years, two of them first detections; four losses.~~ **Corrected in version 5.17:** three appearances in 69.0 donor-years, two of them first detections; three losses. One of the survey's zeros holds reads in the survey's own variant file. The prediction written beforehand failed in its main part (the public data could answer), and two defects of the definition are recorded in Q-001.
 
 What it leaves open, in order of what would change the reading most:
 
@@ -421,4 +421,4 @@ What it leaves open, in order of what would change the reading most:
 - **[work] The sequencing batches** of the two single-sample first detections, to test the stray-read explanation. Not in either input; the cohort's own metadata may carry them.
 - **[work] The other elements and cohorts.** The deposit names eight more longitudinal BioProjects and gives content by sample only for this one. The same script would run on any table of the same shape.
 - **[laboratory] A measured detection floor**, Q-001's standing step.
-- **[work] Whether the survey searched all 762 runs.** The denominator rests on its statement that seven donors yielded reads; four runs of those donors are missing from its table, so the table is not a complete list of what was searched.
+- **[work] Whether the survey searched all 762 runs.** The denominator rests on its statement that seven donors yielded reads; four runs of those donors are missing from its table, so the table is not a complete list of what was searched. The files that would answer it are named in the deposit's small archive and are empty there, 5,867 placeholders of zero bytes; the full copies are inside an archive of 216 GB. **[decide]** Asking the depositor for the list of runs searched and the depth by run is the author's part: the options are to ask, to fetch the 216 GB, or to leave the denominator resting on the survey's sentence.

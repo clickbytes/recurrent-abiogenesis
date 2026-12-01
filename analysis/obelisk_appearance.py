@@ -18,6 +18,10 @@ that directory's README:
   reads_by_donor.tsv sheet 2 of the same supplementary table: per donor, the
                      mean and deviation of reads of the element and of all
                      reads. Used only for the cross-check at the end.
+  lp_SNPs.vcf        the survey's variant calls for the element in this
+                     cohort, with depth by run. A run the table gives as 0
+                     that has depth here held reads of the element, and is
+                     counted as present with its content unknown.
 
 What is computed, and its units:
 
@@ -97,7 +101,36 @@ def load():
     unknown = [r for r, v in runs.items() if v["donor"] in listed_donors and r not in listed]
     for r in unknown:
         del runs[r]
+    # A run the table gives as 0 that has depth in the survey's own variant
+    # file held reads of the element. Version 5.16 took every 0 for an absence
+    # and counted one appearance and one loss that were neither.
+    depth, sites = variant_file()
+    for run, values in depth.items():
+        runs[run]["variant_sites"] = len([d for d in values if d > 0])
+        runs[run]["variant_max"] = max(values) if values else 0
+        runs[run]["variant_of"] = sites
     return runs, listed, unknown
+
+
+def variant_file():
+    """Depth by run at each called site of the survey's variant file for this cohort."""
+    samples, depth, sites = [], {}, 0
+    with io.open(os.path.join(DATA, "lp_SNPs.vcf"), encoding="utf-8") as fh:
+        for line in fh:
+            if line.startswith("##") or not line.strip():
+                continue
+            cells = line.rstrip("\n").split("\t")
+            if line.startswith("#CHROM"):
+                samples = cells[9:]
+                depth = {s: [] for s in samples}
+                continue
+            sites += 1
+            at = cells[8].split(":").index("DP")
+            for s, cell in zip(samples, cells[9:]):
+                parts = cell.split(":")
+                if len(parts) > at and parts[at] not in (".", ""):
+                    depth[s].append(int(parts[at]))
+    return depth, sites
 
 
 def series(runs):
@@ -134,7 +167,11 @@ def poisson_interval(k, level=0.95):
     return lo, (x + y) / 2
 
 
-def analyse(by, min_reads=0):
+def analyse(by, min_reads=0, trust_table=False):
+    """trust_table=True reads every 0 of the table as an absence, as version 5.16 did."""
+    def present(r):
+        return r["content"] > 0 or (not trust_table and r.get("variant_sites", 0) > 0)
+
     appear, lose, risk_n, risk_days, pairs = [], [], 0, 0, 0
     for donor, rows in by.items():
         for a, b in zip(rows, rows[1:]):
@@ -142,17 +179,17 @@ def analyse(by, min_reads=0):
                 continue  # two libraries of one day are not an interval
             pairs += 1
             days = (b["date"] - a["date"]).days
-            if a["content"] == 0:
+            if not present(a):
                 if a["reads"] >= min_reads:
                     risk_n += 1
                     risk_days += days
                 if b["content"] > 0:
                     expected = b["content"] * a["reads"]
                     if expected >= THRESHOLD and a["reads"] >= min_reads:
-                        earlier_positive = any(r["content"] > 0 for r in rows
+                        earlier_positive = any(present(r) for r in rows
                                                if r["date"] < a["date"])
                         appear.append((donor, a, b, expected, earlier_positive))
-            elif b["content"] == 0:
+            elif not present(b) and a["content"] > 0:
                 expected = a["content"] * b["reads"]
                 if expected >= THRESHOLD:
                     lose.append((donor, a, b, expected))
@@ -207,6 +244,20 @@ def report():
                          ", ".join(sorted(unknown))))
     print("Donors with at least one positive sample: %d (%s)." % (len(positive), ", ".join(positive)))
     print("Positive samples: %d." % sum(1 for r in runs.values() if r["content"] > 0))
+    in_file = [r for r in runs.values() if "variant_sites" in r]
+    contradicted = sorted((r for r in in_file if r["content"] == 0 and r["variant_sites"] > 0),
+                          key=lambda r: r["run"])
+    print("Runs in the survey's variant file: %d. Runs the table gives as 0 that have depth "
+          "there: %d." % (len(in_file), len(contradicted)))
+    for r in contradicted:
+        print("  %s  donor %s  %s  depth at %d of %d called sites, at most %d  "
+              "-> counted as present, content unknown"
+              % (r["run"], r["donor"], r["date"], r["variant_sites"], r["variant_of"],
+                 r["variant_max"]))
+    zeros = [r for r in runs.values() if r["run"] in listed and r["content"] == 0]
+    print("The other %d runs the table gives as 0 are not in the variant file. What put a run "
+          "into that file is not stated, so this does not show they held no reads."
+          % (len(zeros) - len(contradicted)))
     appear, lose, risk_n, risk_days, pairs = analyse(by)
     print("\nConsecutive sample pairs on different dates: %d." % pairs)
     print("At risk (earlier sample has no reads of the element): %d intervals, %.1f donor-years."
@@ -230,6 +281,10 @@ def report():
         lo, hi = poisson_interval(k)
         print("  %-28s %d events / %.1f donor-years = %.3f  (%.3f to %.3f)"
               % (label, k, years, k / years, lo / years, hi / years))
+    ap, lo_, n, d, _ = analyse(by, trust_table=True)
+    print("\nReading every 0 of the table as an absence, which is what version 5.16 recorded:")
+    print("  %d appearances, %d losses, %d intervals at risk, %.1f donor-years."
+          % (len(ap), len(lo_), n, d / 365.25))
     print("\nSensitivity of the denominator to a minimum depth for the earlier sample")
     print("(the definition written beforehand gave no depth condition for a donor that")
     print("is never positive; these rows are added after seeing that, and say so):")
@@ -258,7 +313,16 @@ def self_test():
           "d": [r("d", 1, 10 ** 7, 1e-5), r("d", 10, 10 ** 7, 0.0)],      # loss
           "e": [r("e", 1, 10 ** 7, 0.0), r("e", 1, 10 ** 7, 1e-5)]}       # same day: not an interval
     appear, lose, risk_n, risk_days, pairs = analyse(by)
-    checks = [("one appearance, in donor a", [x[0] for x in appear] == ["a"]),
+    # a 0 in the table that the variant file contradicts: neither a loss nor an appearance
+    gap = {"f": [r("f", 1, 10 ** 7, 1e-5), dict(r("f", 10, 10 ** 7, 0.0), variant_sites=5),
+                 r("f", 20, 10 ** 7, 1e-5)]}
+    held = analyse(gap)
+    trusted = analyse(gap, trust_table=True)
+    checks = [("a contradicted zero is neither a loss nor an appearance",
+               held[0] == [] and held[1] == [] and held[2] == 0),
+              ("the same zero, trusted, is one loss and one appearance",
+               len(trusted[0]) == 1 and len(trusted[1]) == 1 and trusted[2] == 1),
+              ("one appearance, in donor a", [x[0] for x in appear] == ["a"]),
               ("one loss, in donor d", [x[0] for x in lose] == ["d"]),
               ("two intervals at risk, a and b", risk_n == 2 and risk_days == 18),
               ("four pairs on different dates", pairs == 4),

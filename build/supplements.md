@@ -435,6 +435,15 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.17
+
+| Change | Cut |
+| --- | --- |
+| **One appearance and one loss recorded in version 5.16 were neither.** A sample the survey's table gives as zero has reads of the element in the survey's own variant file, at 27 of 59 called sites. Corrected: three appearances and three losses in 69.0 donor-years at risk, 0.043 per donor-year (0.009 to 0.127). The two first detections and their rate are unchanged | against |
+| The count part of the prediction of version 5.15 held after all: it said zero to three, and the corrected count is three. Its main part, that the public data could not support the depth condition, stays failed | neutral |
+| A zero in the survey's table is now shown not to be a count of zero, where version 5.16 could only suspect it. The other fourteen zeros are untested, and the test that would settle the two the first detections rest on is the one already written in Q-001 | against |
+| The deposit's small archive of working files holds names and no content: 5,867 files of zero bytes and one with content. The files that would say which runs were searched are among the empty ones, and the route is recorded | neutral |
+
 #### Version 5.16
 
 | Change | Cut |

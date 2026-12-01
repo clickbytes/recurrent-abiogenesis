@@ -2,30 +2,34 @@ Cohort: 762 metatranscriptomes from 104 donors (PRJNA398089).
 Listed in the deposit's table: 43 runs of 7 donors. 4 further runs of those donors are in the archive and not in the table (SRR5949589, SRR5963920, SRR5963922, SRR5963923); their content is unknown and they are left out.
 Donors with at least one positive sample: 7 (2025, 2068, 2071, 2077, 3034, 5001, 6038).
 Positive samples: 28.
+Runs in the survey's variant file: 29. Runs the table gives as 0 that have depth there: 1.
+  SRR5950426  donor 2068  2015-10-05  depth at 27 of 59 called sites, at most 4  -> counted as present, content unknown
+The other 14 runs the table gives as 0 are not in the variant file. What put a run into that file is not stated, so this does not show they held no reads.
 
 Consecutive sample pairs on different dates: 640.
-At risk (earlier sample has no reads of the element): 617 intervals, 69.2 donor-years.
+At risk (earlier sample has no reads of the element): 616 intervals, 69.0 donor-years.
 
-Appearances against a calibrated prior negative: 4
+Appearances against a calibrated prior negative: 3
   donor 2025  2014-08-28 (0 of 8555596 reads) -> 2014-12-23 (content 4.24e-06, about 27 reads)  expected in the earlier sample 36  RE-DETECTION: positive before the gap
-  donor 2068  2015-10-05 (0 of 9885500 reads) -> 2015-12-15 (content 1.28e-05, about 53 reads)  expected in the earlier sample 127  RE-DETECTION: positive before the gap
   donor 2071  2015-06-15 (0 of 6864037 reads) -> 2015-06-26 (content 6.33e-06, about 49 reads)  expected in the earlier sample 43  first detection in this donor
   donor 3034  2015-07-08 (0 of 10366532 reads) -> 2015-08-04 (content 2.58e-06, about 13 reads)  expected in the earlier sample 27  first detection in this donor
-Losses against a calibrated later negative: 4
+Losses against a calibrated later negative: 3
   donor 2025  2014-08-13 (content 1.09e-06) -> 2014-08-28 (0 of 8555596 reads)  expected 9
-  donor 2068  2015-09-15 (content 4.46e-06) -> 2015-10-05 (0 of 9885500 reads)  expected 44
   donor 2071  2015-06-26 (content 6.33e-06) -> 2015-08-19 (0 of 8558161 reads)  expected 54
   donor 3034  2015-08-04 (content 2.58e-06) -> 2015-09-17 (0 of 15289941 reads)  expected 39
 
 Rate, per donor-year at risk (exact Poisson 95% interval):
-  all appearances as defined   4 events / 69.2 donor-years = 0.058  (0.016 to 0.148)
-  first detections only        2 events / 69.2 donor-years = 0.029  (0.004 to 0.104)
+  all appearances as defined   3 events / 69.0 donor-years = 0.043  (0.009 to 0.127)
+  first detections only        2 events / 69.0 donor-years = 0.029  (0.004 to 0.105)
+
+Reading every 0 of the table as an absence, which is what version 5.16 recorded:
+  4 appearances, 4 losses, 617 intervals at risk, 69.2 donor-years.
 
 Sensitivity of the denominator to a minimum depth for the earlier sample
 (the definition written beforehand gave no depth condition for a donor that
 is never positive; these rows are added after seeing that, and say so):
-  lowest positive content observed   1.09e-06 -> at least    2748624 reads: 546 intervals, 61.1 donor-years, 4 events, rate 0.065 (0.018 to 0.168)
-  median positive content observed   1.88e-05 -> at least     159362 reads: 612 intervals, 68.9 donor-years, 4 events, rate 0.058 (0.016 to 0.149)
+  lowest positive content observed   1.09e-06 -> at least    2748624 reads: 545 intervals, 60.9 donor-years, 3 events, rate 0.049 (0.010 to 0.144)
+  median positive content observed   1.88e-05 -> at least     159362 reads: 611 intervals, 68.7 donor-years, 3 events, rate 0.044 (0.009 to 0.128)
 
 Cross-check against the deposit's per-donor summary (sheet 2 of the same table).
 Reads of the element per sample: implied here as content x archive reads; the
