@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.90
+
+| Change | Cut |
+| --- | --- |
+| **What passes from a donor well to its recipient is the material moved.** Fifth pass. In the one series where every well is read before it is fed, a recipient resembles its donor at 0.29, and at 0.03 once what it was handed is held fixed. The claim withdrawn in version 5.86 is restated in the narrower form that the data show: the channel is the carried material; what that material then does in the recipient is not told apart. A second property, a dye ratio, is barely shared even by sisters and fades too | against |
+| **All five parts of the prediction held,** one of them on fewer plates than it assumed, because the dye was read only at the first four transfers. Seen on the way and not predicted: on the first plates of one series, resemblance two to four transfers back is about 0.2, on 72 to 124 pairs; it is absent from the other two series and from the later plates, and is recorded and not explained | neutral |
+
 #### Version 5.89
 
 | Change | Cut |

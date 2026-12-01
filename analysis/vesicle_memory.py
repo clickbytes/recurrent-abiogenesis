@@ -36,6 +36,7 @@ attached to a correlation and the three series are shown side by side instead.
     python analysis/vesicle_memory.py DIR                the report, DIR holding the three files
     python analysis/vesicle_memory.py --all DIR          one line for every series of the deposit
     python analysis/vesicle_memory.py --plateau DIR      exploratory: the ceiling on the response to selection
+    python analysis/vesicle_memory.py --fifth DIR        what is carried (FR2), and a second property (FR3)
     python analysis/vesicle_memory.py --self-test        constructed cases, labelled as such
 """
 import io
@@ -415,6 +416,119 @@ def summary_all(folder):
     return 0
 
 
+def labelled_columns(rows, pattern):
+    """{transfer: column index} for the columns of a data sheet whose label matches `pattern` (one group: the transfer)."""
+    out = {}
+    for i, label in enumerate(rows[0]):
+        if label is None:
+            continue
+        m = re.search(pattern, str(label).strip())
+        if m:
+            g = int(m.group(1))
+            if g in out:
+                raise SystemExit("two columns for transfer %d under %s" % (g, pattern))
+            out[g] = i
+    return out
+
+
+def plate(rows, column):
+    body = [r for r in rows[1:] if r and r[0] in WELLS][:96]
+    out = {r[0]: r[column] for r in body if column < len(r) and isinstance(r[column], float)}
+    if set(out) != set(WELLS):
+        raise SystemExit("column %d: %d wells with a reading" % (column, len(out)))
+    return out
+
+
+def partial(xs, ys, zs):
+    """Correlation of x and y with z held fixed."""
+    rxy, rxz, ryz = pearson(xs, ys)[0], pearson(xs, zs)[0], pearson(ys, zs)[0]
+    d = ((1 - rxz ** 2) * (1 - ryz ** 2)) ** 0.5
+    return (rxy - rxz * ryz) / d if d > 0 else float("nan")
+
+
+def fifth_pass(folder):
+    """What is carried, and whether a second property behaves like the first (Q-036, predicted in version 5.89)."""
+    print("Fifth pass (Q-036, the prediction of version 5.89). Drift arm. Dryad doi 10.5061/dryad.fbg79cp99, version 422652.")
+    print()
+    # ---- FR2: the reading of each well after it receives its share and before it is fed
+    book = sheets(os.path.join(folder, "FR2_log.xlsx"))
+    rows = book["drdata"]
+    final = {g: plate(rows, c) for g, c in labelled_columns(rows, r"[gG](\d+)[dD]$").items()}
+    # the label of transfer 7 is typed with S for D in this sheet; D or S is accepted before PM
+    before = {g: plate(rows, c) for g, c in labelled_columns(rows, r"[gG](\d+)[dDsS]PM$").items()}
+    maps = [transfer_map(book["drcode"], g, "D") for g in range(10)]
+    usable = [g for g in range(10) if g in final and g + 1 in final and g + 1 in before]
+    print("Series FR2: final reading F, and reading before feeding P, at transfers %s" % ", ".join(str(g + 1) for g in usable))
+    print("  transfer   Q1 r(donor F, recipients' mean P)   Q2 r(well P, well F)   Q3 r(donor F, recipient F): raw, and with P held fixed")
+    q1, q2, raw, held = [], [], [], []
+    for g in usable:
+        m = maps[g]
+        a = pearson([final[g][d] for d in m], [mean([before[g + 1][k] for k in kids]) for kids in m.values()])[0]
+        b = pearson([before[g + 1][w] for w in WELLS], [final[g + 1][w] for w in WELLS])[0]
+        donor_of = {k: d for d, kids in m.items() for k in kids}
+        xs = [final[g][donor_of[w]] for w in WELLS]
+        ys = [final[g + 1][w] for w in WELLS]
+        zs = [before[g + 1][w] for w in WELLS]
+        r_raw, r_held = pearson(xs, ys)[0], partial(xs, ys, zs)
+        q1.append(a); q2.append(b); raw.append(r_raw); held.append(r_held)
+        print("  %d -> %-2d    %+.3f                               %+.3f                  %+.3f      %+.3f" % (g, g + 1, a, b, r_raw, r_held))
+    print("  mean       %+.3f                               %+.3f                  %+.3f      %+.3f" % (mean(q1), mean(q2), mean(raw), mean(held)))
+    print("  Q3: with P held fixed the correlation is %.2f of its raw value on the mean" % (mean(held) / mean(raw) if mean(raw) else float("nan")))
+    sis_p, sis_f = [], []
+    for g in usable:
+        if g + 1 < 5:
+            continue
+        anc = ancestors(maps, g + 1)
+        sis_p.append(pair_correlations(before[g + 1], anc)[0][1])
+        sis_f.append(pair_correlations(final[g + 1], anc)[0][1])
+    print("  Q4: sisters on the plates of transfers 5 on: in P %+.3f, in F %+.3f" % (pooled(sis_p)[1], pooled(sis_f)[1]))
+    print()
+    # ---- FR3: a second property, the ratio of a dye's emission at two wavelengths
+    book = sheets(os.path.join(folder, "FR3_log.xlsx"))
+    rows = book["drNR"]
+    lo = labelled_columns(rows, r"[gG](\d+)[dD]610$")
+    hi = labelled_columns(rows, r"[gG](\d+)[dD]660$")
+    maps = [transfer_map(book["drcode"], g, "D") for g in range(10)]
+    ratio = {}
+    for g in sorted(set(lo) & set(hi)):
+        a, b = plate(rows, lo[g]), plate(rows, hi[g])
+        if all(b[w] != 0 for w in WELLS):
+            ratio[g] = {w: a[w] / b[w] for w in WELLS}
+    plates = [g for g in sorted(ratio) if 5 <= g <= 10]
+    if not plates:
+        # The prediction of version 5.89 said "as in version 5.85", the plates of transfers 5 to 10. The dye was read
+        # only at transfers 0 to 4, which was not known when the prediction was written. The plates of transfers
+        # 2 to 4 are used instead, the latest that exist, and at most four transfers back can be followed.
+        plates = [g for g in sorted(ratio) if g >= 2]
+        print("NOTE: the dye was read only at transfers %s, not at 5 to 10 as the prediction assumed; the plates of transfers %s are used."
+              % (", ".join(map(str, sorted(ratio))), ", ".join(map(str, plates))))
+    print("Series FR3: the ratio of the dye's emission at 610 and 660 nm; plates with a reading: %s; used: %s"
+          % (", ".join(map(str, sorted(ratio))), ", ".join(map(str, plates))))
+    acc = {}
+    for g in plates:
+        by, _ = pair_correlations(ratio[g], ancestors(maps, g))
+        for c, v in by.items():
+            acc.setdefault(c, []).append(v)
+    print("  Q5: transfers back   pairs    correlation")
+    for c in sorted([k for k in acc if k is not None]) + [None]:
+        n, r = pooled(acc[c])
+        print("      %-14s  %6d    %+.3f" % ("none (baseline)" if c is None else c, n, r))
+    # the same plates read for turbidity, so that the two properties are compared on the same wells
+    data = readings(book["drdata"], "D")
+    acc_t = {}
+    for g in plates:
+        by, _ = pair_correlations(data[g], ancestors(maps, g))
+        for c, v in by.items():
+            acc_t.setdefault(c, []).append(v)
+    print("      turbidity on the same plates, for comparison:")
+    for c in sorted([k for k in acc_t if k is not None]) + [None]:
+        n, r = pooled(acc_t[c])
+        print("      %-14s  %6d    %+.3f" % ("none (baseline)" if c is None else c, n, r))
+    print("      correlation of the dye ratio with turbidity, well by well, on those plates: %s"
+          % ", ".join("%+.3f" % pearson([ratio[g][w] for w in WELLS], [data[g][w] for w in WELLS])[0] for g in plates))
+    return 0
+
+
 def plateau(folder):
     """EXPLORATORY, added in version 5.86 after the results of versions 5.85 were seen.
 
@@ -529,6 +643,8 @@ if __name__ == "__main__":
         sys.exit(summary_all(sys.argv[2]))
     if len(sys.argv) == 3 and sys.argv[1] == "--plateau":
         sys.exit(plateau(sys.argv[2]))
+    if len(sys.argv) == 3 and sys.argv[1] == "--fifth":
+        sys.exit(fifth_pass(sys.argv[2]))
     if len(sys.argv) != 2:
         raise SystemExit(__doc__)
     sys.exit(report(sys.argv[1]))

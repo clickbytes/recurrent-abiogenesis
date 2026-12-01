@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.89**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.90**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1123,4 +1123,14 @@ The author asked that the table of Q-036 be gone over more than once. First pass
 
 ## The fifth pass, predicted and not yet computed (version 5.89)
 
-- **[work, predicted and not yet computed]** The readings before feeding of series FR2 and the dye readings of series FR3. Five predictions are in Q-036 under version 5.89. **The result goes beside them, whichever way each comes out.**
+- **[done in version 5.90: all five parts held; see Q-036]** The readings before feeding of series FR2 and the dye readings of series FR3. Five predictions are in Q-036 under version 5.89. **The result goes beside them, whichever way each comes out.**
+
+
+## The table of candidates after five passes (version 5.90)
+
+Five passes, in Q-036 under versions 5.84 to 5.90. What they leave:
+
+- **[decide] The entry rule in four parts** (version 5.87) and **whether the hypothesis is made broader** (version 5.81). Both still wait for the author.
+- **[work] The early plates of series FR3,** where resemblance two to four transfers back is about 0.2 on few pairs. One series; not explained.
+- **[work] What the carried material does in the recipient,** whether the old vesicles remain or shape the new ones. No reading in the deposit separates the two; a design that would is a recipient fed with and without the carried share, read alike.
+- **[laboratory] The experiment the table asks for** (version 5.88): droplets maintained through the replacement of their material that also divide, a daughter's share of its parent's difference followed for more than two divisions.

@@ -1,0 +1,32 @@
+Fifth pass (Q-036, the prediction of version 5.89). Drift arm. Dryad doi 10.5061/dryad.fbg79cp99, version 422652.
+
+Series FR2: final reading F, and reading before feeding P, at transfers 1, 2, 3, 4, 5, 6, 7, 8, 9
+  transfer   Q1 r(donor F, recipients' mean P)   Q2 r(well P, well F)   Q3 r(donor F, recipient F): raw, and with P held fixed
+  0 -> 1     -0.005                               +0.775                  +0.023      +0.042
+  1 -> 2     +0.467                               +0.755                  +0.539      +0.336
+  2 -> 3     +0.163                               +0.691                  +0.192      +0.133
+  3 -> 4     +0.699                               +0.792                  +0.461      -0.110
+  4 -> 5     +0.281                               +0.537                  +0.128      -0.001
+  5 -> 6     +0.102                               +0.778                  -0.010      -0.140
+  6 -> 7     +0.705                               +0.648                  +0.435      -0.011
+  7 -> 8     +0.514                               +0.597                  +0.420      +0.209
+  8 -> 9     +0.704                               +0.747                  +0.401      -0.173
+  mean       +0.404                               +0.702                  +0.288      +0.032
+  Q3: with P held fixed the correlation is 0.11 of its raw value on the mean
+  Q4: sisters on the plates of transfers 5 on: in P +0.700, in F +0.362
+
+NOTE: the dye was read only at transfers 0, 1, 2, 3, 4, not at 5 to 10 as the prediction assumed; the plates of transfers 2, 3, 4 are used.
+Series FR3: the ratio of the dye's emission at 610 and 660 nm; plates with a reading: 0, 1, 2, 3, 4; used: 2, 3, 4
+  Q5: transfers back   pairs    correlation
+      1                  144    +0.118
+      2                  124    +0.014
+      3                  100    +0.107
+      4                   72    +0.037
+      none (baseline)   13240    -0.013
+      turbidity on the same plates, for comparison:
+      1                  144    +0.662
+      2                  124    +0.226
+      3                  100    +0.189
+      4                   72    +0.185
+      none (baseline)   13240    -0.023
+      correlation of the dye ratio with turbidity, well by well, on those plates: -0.207, -0.110, +0.270
