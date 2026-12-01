@@ -176,17 +176,23 @@ def poisson_interval(k, level=0.95):
     return lo, (x + y) / 2
 
 
+FIRST_TEST = ("SRR5949120", "SRR5949435", "SRR5949222", "SRR5949148")
+
+
 def analyse(by, min_reads=0, evidence=("variant", "reads")):
     """evidence names what may contradict a 0 of the table.
 
     () reads every 0 as an absence, as version 5.16 did; ("variant",) honours
     the survey's variant file, as version 5.17 did; the default also honours
-    the reads counted in the runs themselves.
+    the reads counted in the runs themselves. "reads-first" honours only the
+    four runs counted in version 5.18.
     """
     def present(r):
         return (r["content"] > 0
                 or ("variant" in evidence and r.get("variant_sites", 0) > 0)
-                or ("reads" in evidence and r.get("pairs_counted", 0) > 0))
+                or ("reads" in evidence and r.get("pairs_counted", 0) > 0)
+                or ("reads-first" in evidence and r["run"] in FIRST_TEST
+                    and r.get("pairs_counted", 0) > 0))
 
     appear, lose, risk_n, risk_days, pairs = [], [], 0, 0, 0
     for donor, rows in by.items():
@@ -248,7 +254,8 @@ def cross_check(by):
     print("Version 5.16 read that as doubt about donor 3034 and none about donor 2071. The")
     print("reads counted in version 5.18 say the opposite of the two earlier samples: none in")
     print("donor 3034's, two fragments in donor 2071's. The summary does not tell which zeros")
-    print("are absences.")
+    print("are absences. Version 5.20 counted three more: nine fragments in donor 2025's zero,")
+    print("none in the two others.")
 
 
 def report():
@@ -321,7 +328,8 @@ def report():
               % (label, k, years, k / years, lo / years, hi / years))
     print("\nThe same count under what earlier versions knew:")
     for label, evidence in (("every 0 of the table an absence (version 5.16)", ()),
-                            ("the variant file honoured (version 5.17)", ("variant",))):
+                            ("the variant file honoured (version 5.17)", ("variant",)),
+                            ("and the reads of four runs (version 5.18)", ("variant", "reads-first"))):
         ap, lo_, n, d, _ = analyse(by, evidence=evidence)
         print("  %-48s %d appearances, %d losses, %d intervals at risk, %.1f donor-years."
               % (label, len(ap), len(lo_), n, d / 365.25))

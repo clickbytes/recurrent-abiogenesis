@@ -5,7 +5,8 @@ Question Q-001. The appearance count of analysis/obelisk_appearance.py rests on
 a 0 in the survey's per-sample table being an absence, and version 5.17 showed
 that one such 0 was not. This counts the reads themselves in the two runs the
 two first detections rest on, and in the two positive runs that follow them as
-the control.
+the control. A second test, in version 5.20, counts them in the three runs the
+remaining return and the losses rest on.
 
 Inputs, under analysis/obelisk-appearance/reads/, with sources and checksums
 in that directory's README:
@@ -44,7 +45,11 @@ COMPLEMENT = {"A": "T", "C": "G", "G": "C", "T": "A", "N": "N"}
 RUNS = [("SRR5949120", "2071", "positive, the control", 49),
         ("SRR5949435", "3034", "positive, the control", 13),
         ("SRR5949222", "2071", "the earlier sample, 0 in the table", 0),
-        ("SRR5949148", "3034", "the earlier sample, 0 in the table", 0)]
+        ("SRR5949148", "3034", "the earlier sample, 0 in the table", 0),
+        # the second test, version 5.20: the zeros the return and the losses rest on
+        ("SRR5949284", "2025", "0 in the table; loss and the return", 0),
+        ("SRR5949586", "2071", "0 in the table; a loss", 0),
+        ("SRR5950377", "3034", "0 in the table; a loss", 0)]
 
 
 def reverse_complement(s):
@@ -172,6 +177,13 @@ def report():
         print("  %-48s %s" % (text, "held" if held else "FAILED"))
     print("Counted in pairs, the unit in which the table's figure was implied. The")
     print("prediction did not name its unit; mates are shown beside it.")
+    print("\nThe prediction of version 5.18, written before the three further runs were opened:")
+    second = [("SRR5949284 holds at least one fragment", result["SRR5949284"] >= 1),
+              ("SRR5950377 holds none", result["SRR5950377"] == 0)]
+    for text, held in second:
+        print("  %-48s %s" % (text, "held" if held else "FAILED"))
+    print("  %-48s %d fragments" % ("SRR5949586, on which no prediction was made:",
+                                    result["SRR5949586"]))
     return 0
 
 

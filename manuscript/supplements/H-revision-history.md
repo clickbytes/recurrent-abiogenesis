@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.20
+
+| Change | Cut |
+| --- | --- |
+| **The return and one loss recorded in versions 5.16 to 5.18 were neither.** Reads counted in three more runs found nine fragments in the zero they both rested on; that donor carried the element in all three of its samples. Corrected: one appearance in 68.6 donor-years at risk and two losses, each resting on a zero counted in the reads and found empty | against |
+| **The figure is written as an upper bound and no longer as a rate**: at most 0.081 per donor-year at 95 percent, from one event. An outside review of version 5.18, received the same day, pointed out that a number which had fallen at every check was being quoted with a central value in three files | against |
+| The prediction written in version 5.18 before those read files were opened held in both of its parts | neutral |
+| The paragraph of Section 4.2 that carried three corrections one inside another is set out again: the present figure in plain words, and the three superseded ones struck beside it with their versions. Nothing struck was removed | neutral |
+| Six of the fifteen zeros in the survey's table are examined and three held reads. A resumed download gave a file of the right size and a wrong checksum five times in six; every file used was fetched whole and checked | neutral |
+
 #### Version 5.19
 
 | Change | Cut |

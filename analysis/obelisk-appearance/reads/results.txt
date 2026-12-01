@@ -1,11 +1,14 @@
 Reference: Obelisk-alpha, 1167 nt, 2334 distinct 31-mers on both strands of the circle.
-Read files fetched: 8; size and MD5 equal to the archive's for 8.
+Read files fetched: 14; size and MD5 equal to the archive's for 14.
 
   run         donor  role                                 table implies  mate 1  mate 2  pairs  fewest element 31-mers in a kept read
   SRR5949120  2071   positive, the control                           49      45      45     46  1
   SRR5949435  3034   positive, the control                           13      10       8     11  5
   SRR5949222  2071   the earlier sample, 0 in the table               0       2       2      2  19
   SRR5949148  3034   the earlier sample, 0 in the table               0       0       0      0  -
+  SRR5949284  2025   0 in the table; loss and the return              0       9       9      9  6
+  SRR5949586  2071   0 in the table; a loss                           0       0       0      0  -
+  SRR5950377  3034   0 in the table; a loss                           0       0       0      0  -
 
 The two fragments in SRR5949222, mate by mate: its 31-mers, how many are the
 reference's, and how many occur in the kept reads of the same donor's sample
@@ -25,3 +28,8 @@ The prediction, written in version 5.16 before any read file was opened:
   SRR5949148 shows none, or at most two            held
 Counted in pairs, the unit in which the table's figure was implied. The
 prediction did not name its unit; mates are shown beside it.
+
+The prediction of version 5.18, written before the three further runs were opened:
+  SRR5949284 holds at least one fragment           held
+  SRR5950377 holds none                            held
+  SRR5949586, on which no prediction was made:     0 fragments
