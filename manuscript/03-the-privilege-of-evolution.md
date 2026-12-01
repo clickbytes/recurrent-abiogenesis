@@ -69,7 +69,7 @@ That is falsifiable by a single counter-example, and it is the version carried f
 
 ### 3.5 A fifth way to lack the privilege
 
-A system on rung 4 can also be held still by lack of energy. Cells buried in sea-floor sediment have generation times of tens to hundreds of years, and their genetic diversification during burial over more than 5,000 years is minimal (Starnawski et al., 2017). Stasis is therefore not evidence of primitiveness or of great age.
+A system on rung 4 can also be held still by lack of energy. Cells buried in sea-floor sediment have generation times of tens to hundreds of years, and their genetic diversification during burial over more than 5,000 years is minimal (Starnawski et al., 2017). **[Version 5.23: the generation time is not in the abstract of that source, which is the level it was read at. The abstract says growth rates are "orders of magnitude slower than laboratory-grown cultures" and gives no interval, so whether the figure is an observed division or a turnover inferred through a model is not established here (clue 11.6). A neighbouring study gives "microbial biomass turnover times of hundreds to thousands of years" for deep sediment, from a model of amino-acid racemisation and not from cells seen to divide (Lomstein et al., 2012; read as an abstract).]** Stasis is therefore not evidence of primitiveness or of great age.
 
 ### 3.6 Where the candidates stand
 

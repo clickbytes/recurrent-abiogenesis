@@ -502,6 +502,19 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.23
+
+| Change | Cut |
+| --- | --- |
+| **An outside assessment of seven claims in the author's own words overturned nothing the paper claims.** It was written by another assistant without sight of this repository, and most of what it asks for was already a question here. Kept as `sources/audit/assessment-2026-12-01-seven-claims.md` and sorted point by point in the index beside it. The author asked for the gaps whose closing would establish the claims and then for all of them to be added; no gap establishes a claim, and the entries below say where a measurement could | neutral |
+| **Clue 11.6 and Section 3.5 give an interval between cell divisions that the source's abstract does not contain.** *Divide once in tens to hundreds of years* is this record's wording; the abstract of the source, which is the level it was read at, says growth is orders of magnitude slower than in culture and gives no interval. Marked in both and not struck, because the figure is not shown wrong, only not shown: seven routes to the full text failed and are recorded in the entry. A neighbouring study gives such times as turnover from a model, not as cells seen to divide | against |
+| **Sections 2.5 and 10.3 gave the criticism of the formal test of common ancestry without the published reply to it.** Section 2.5 said that any such test ends up measuring sequence similarity. The author of the test replied that for real proteins it is nested phylogenetic structure that decides it. Marked in both sections from the abstract of the reply. Neither section used the test as support, and neither does now | against |
+| **Rare reproduction is open only where loss is slower still.** A unit has to outlast the wait between its copies, so the rate of loss in a setting limits how rarely anything there can copy itself. The three half-lives this project holds are of hours, and it holds none for any setting where slow copying could be proposed. A step and a dated section in Q-033; nothing is computed yet | against |
+| **Q-005's count cannot show what the claims about slow or unfinished reproduction need.** Its figure is for the translationally active fraction, and what translates has a ribosome, so the count measures established cells that sequencing misses and not a system without the common machinery. A caveat, and a step for the same count on a label that does not presuppose translation | against |
+| Five further gaps entered as steps on questions that exist, with no new identifier: the transition named before an object is called a precursor, and what would tell three kinds of slowness apart, with a first proposal marked unchecked (Q-036); the control that separates being eaten from a changed chemistry (Q-009); whether a polymer of another kind is eaten at all (Q-006); mineral assemblies of living form as the negative for shape (Q-031) | neutral |
+| Eleven works the assessment uses are entered in the bibliography and read as abstracts against what it says of them. Nine support it. Two support the substance and not the figures, which stay the assessment's and unchecked. One of its citations is misplaced, and its verdict does not rest on it | neutral |
+| **The index of audits did not list the review of version 5.18**, so the brief of versions 5.21 and 5.22 said of it *nothing done with it* while the same file said what had been done. Listed | against |
+
 #### Version 5.22
 
 | Change | Cut |

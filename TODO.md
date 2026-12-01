@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.22**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.23**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -436,3 +436,18 @@ The review is `sources/audit/review-2026-12-01-v5.18.md`; `sources/audit/README.
 - **[work] Clues 3.3, 12.2 and 3.4 name a journal and a year as their source** where the entry they cite has authors.
 - **[work] The level of a register record is written twice**, in a field and in the prose of its row, and R2 is the fourth record on which the two parted. The review asks for a generator in which they cannot. Its own pass.
 - **[work] Check the review's reading of `rnatemplated2025`** on the 1973 and 2001 products against our copy; entered in Q-021 and Q-027 as unchecked.
+
+## Left open by the assessment of seven claims (version 5.23)
+
+The assessment is `sources/audit/assessment-2026-12-01-seven-claims.md`, and `sources/audit/README.md` sorts it point by point and says where each point went. The author asked for the gaps in research and in knowledge whose closing would establish the seven claims, and then for all of them to be added. Most were already questions here (`python life.py work`, Section 24). The six that were not are steps on Q-033, Q-036, Q-009, Q-006 and Q-031 from version 5.23, Q-005 gained a step and a caveat, and the eleven sources are in the bibliography, read as abstracts.
+
+No gap establishes a claim. A measurement that was never made counts for neither side; a step says where a measurement could.
+
+These are left:
+
+- **[blocked] The full text behind clue 11.6.** The clue says buried microbes *divide once in tens to hundreds of years* and Section 3.5 gives *generation times of tens to hundreds of years*; the abstract of `starnawski2017` holds no interval. Both are marked in version 5.23 and neither is struck, because the figure is not shown wrong, only not shown. Seven routes to the full text failed from this machine and are recorded in the entry; a browser session reaches PMC5358386. To be read for where the figure comes from, and whether the time in it is an observed division or a turnover inferred through a model, as `lomstein2012` gives for the same kind of sediment. Then the clue's certainty A is to be looked at again.
+- **[work] The slowest copying a setting allows, computed.** Q-033 states the relation in version 5.23 and nothing computes it. It belongs in `analysis/exposure.py` beside the ceiling on *q*, with its row in `analysis/README.md`.
+- **[work] The figures the assessment gives that its sources' abstracts do not hold**: for `imachi2020` the twelve years, the lag phases of 30 to 60 days and the doubling times of 14 to 25 days; for `kashyap2026` the 354 days and the cells labelled late. Both papers are in PMC and were not opened in full.
+- **[work] The first proposal for telling three kinds of slowness apart** (Q-036) is this project's own, made in version 5.23, and has had no literature pass.
+- **[work] ENT-029 names its organism from the atlas alone.** `imachi2020` is the paper that isolated it and is now in the bibliography; the entry of the index does not cite it.
+- **[work] The reply to the criticism of the formal test** (`theobald2011`) is marked in Sections 2.5 and 10.3 from its abstract. Whether the later criticism of `deoliveiramartins2014` and `deoliveiramartins2016` leaves anything of the reply standing has not been read for.

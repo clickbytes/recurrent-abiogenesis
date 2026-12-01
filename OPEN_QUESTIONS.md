@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-40 of 139 steps complete across 36 questions.
+40 of 146 steps complete across 36 questions.
 
 ## The dependency graph
 
@@ -123,6 +123,7 @@ Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a
 - [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
 - [ ] The *q* ceiling written into Q-026's statement of what a search can bound
+- [ ] The slowest copying a setting allows, computed from its loss rate by `analysis/exposure.py` for the three half-lives held and for any the literature pass finds (added in version 5.23; the section of that version below)
 
 > ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
 
@@ -242,8 +243,9 @@ Closes when: A count of labelled particles against particles yielding assignable
 
 - [x] Method located; the paper's standing complaint that none existed withdrawn (v2.3)
 - [ ] Re-analysis for labelled particles yielding no assignable reads
+- [ ] The same count on a label that does not presuppose translation, the uptake of an isotope into mass, wherever such data were collected with sorting and sequencing (added in version 5.23; the caveat below says why)
 
-> ⚠ Published studies compare activity with read abundance within known taxa. The quantity this line needs is the count that yields no assignable reads at all.
+> ⚠ Published studies compare activity with read abundance within known taxa. The quantity this line needs is the count that yields no assignable reads at all. **Added in version 5.23.** The figure this question quotes is for the *translationally* active fraction. A label that reads the making of protein marks only what translates, and what translates has a ribosome. So the count as posed measures established cells…
 
 Full entry: [`questions/Q-005.md`](questions/Q-005.md)
 
@@ -258,6 +260,7 @@ Closes when: A spike-in of a defined mirror-image polymer into a real sample, re
 - [x] Primary reference for the chiral-detection proposal identified (v2.6)
 - [ ] Spike-in through a standard pipeline
 - [ ] Chiral measurement on an environmental polymer fraction
+- [ ] The same added polymer followed in time in natural water, beside an ordinary polymer of the same length: whether what is not of the common chemistry is eaten at all. The reading of Q-033 by removal assumes that it is, and nothing held here has measured it (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
 
 > ⚠ The chiral half of this question duplicates a published proposal, which reports no detection and no validated field threshold. The spike-in half appears unreported.
 
@@ -306,6 +309,7 @@ Closes when: A curve of origination and establishment against biological density
 - [x] One measured gradient of loss against microbial density found (v2.6)
 - [ ] The supply side on the same gradient
 - [ ] The product measured against density
+- [ ] The comparison of whole water against filtrate specified so that it separates being eaten from a changed chemistry: taking the cells out also takes out what they supply, so the two differ in more than who eats. At the least a third arm with the cells returned inactivated, and the supply side measured in every arm (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
 
 > ⚠ **The two factors are not separable from their product**: every supply value has a loss value consistent with the same measurement. And if the rate in a lifeless setting is identically zero, no finite supply term describes a route that exists only because the biosphere does — which is the paper's own central claim. The multiplicative form cannot represent it.
 
@@ -428,6 +432,7 @@ Full entry: [`questions/Q-018.md`](questions/Q-018.md)
 
 - [ ] [decide] Whether a field observation is in this project's scope at all; it needs travel, equipment and a season
 - [ ] The blinded calibration set assembled, and the sensitivity of each read-out attributed to the phenomenon it detects
+- [ ] The calibration set to hold, as the negative for shape, mineral assemblies of living form made from natural alkaline silica-rich water with nothing living in the making (`garciaruiz2017`, named by the assessment of 1 December 2026 and read here as an abstract; added in version 5.23)
 - [ ] Local boundary-forming compounds and their concentration on the observed surface measured — **both quantities together**, before the site is credited with any particular capacity
 - [ ] One re-flooding episode recorded from before it began
 - [ ] The held-out episode, with the simple-process models fitted on independent data
@@ -510,6 +515,8 @@ Closes when: - The table above completed from the records, each cell citing the 
 - [ ] Complete the table from the index of objects, cell by cell, with the empty cells marked
 - [ ] For each neighbouring pair, search for one study that follows a single object across the step
 - [ ] Say what measurement on a natural gel would fill the first empty cell, in the terms of D-0031
+- [ ] For each object placed at formation or maintenance, the transition named before the object is called a precursor: the capacity it lacks, what would supply it, the observation that would show a state passed on under D-0031, and the result that ends the reading. Q-016 has this for one RNA and nothing has it for the rest (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
+- [ ] For each object that copies itself slowly or is not seen to, what would tell three kinds of slowness apart, stated before the object is examined: a way of copying not yet efficient, an adaptation to scarcity, and a missing partner. A first proposal, made in version 5.23 and unchecked: copying that resumes when the partner or what it supplies is given back shows the third; the common machinery of translation in an object that stays slow under every supply shows the second; only an object with neither is left for the first
 
 > ⚠ A table of counterparts invites the reading that the left column *becomes* the right one. Nothing in the records shows that. A living counterpart can be the producer of the non-living structure, its user, or merely something that looks alike, and the report cited above keeps those three apart.
 

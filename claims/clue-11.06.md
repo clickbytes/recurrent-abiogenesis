@@ -14,7 +14,7 @@ sources:
 
 ## What was observed
 
-Buried sea-floor microbes divide once in tens to hundreds of years and show minimal genetic diversification over millennia.
+Buried sea-floor microbes divide once in tens to hundreds of years and show minimal genetic diversification over millennia. **[Checked against the abstract in version 5.23.** It says these communities "have growth rates that are orders of magnitude slower than laboratory-grown cultures", and that down to sediment more than 5,000 years old "nucleotide sequence diversity was uniformly low and did not change with age and depth of the sediment". "Divide once in tens to hundreds of years" is this record's wording and is not in the abstract, which gives no interval. Whether the figure is an observed division or a turnover inferred through a model is not established here; the full text was not reachable.**]**
 
 ## How it reads under the hypothesis
 
