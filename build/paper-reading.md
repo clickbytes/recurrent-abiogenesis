@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.36. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.37. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -3519,6 +3519,21 @@ A demonstration, for one specified RNA in one specified setting, that products o
 
 An increase in the amount of an RNA has several possible causes, and the quantity alone does not separate them. This question replaces a general one — are such beginnings possible — with a specific one that a negative answer also settles: which step forbids them.
 
+#### Prediction for the repeat count, written before any read was opened (1 December 2026)
+
+**What was checked first, and what was not.** The run list of PRJNA640168 was read from the European Nucleotide Archive, as metadata only: one single-end run of 12.0 million reads of about 30 nucleotides (SRR12047715) and paired runs of 18 to 30 million reads of about 83 nucleotides. No read was opened.
+
+**The count.** Reads of one end of one run are screened for the mark the authors define, as stated in the section of version 5.25: a stretch of at least six nucleotides past the end of the exact genomic match whose reverse complement lies inside the match. Reads whose tail has a reverse complement inside the read are the candidates, and each candidate is then placed on the genome of *E. coli* K-12 MG1655 (NC_000913.3) by exact search on both strands, the tail counting only if the genome does not continue as the tail does.
+
+**The control that public data allow.** The same test applied to the *other* end of the read, the 5' end, where a polymerase cannot extend an RNA and a tail of this kind can only be made by library preparation, adapters, trimming or mapping. It controls for what does not depend on the polarity of the end. **It does not control for a step that is specific to the 3' end**, such as the ligation of the 3' adapter or a template switch in reverse transcription, and a comparison with libraries made by another method, or with a spike-in of a known RNA, is what would; neither is in these data.
+
+**The prediction.**
+
+1. The 3' mark will be found in between 1 in 1,000,000 and 1 in 10,000 of the reads of each run, that is, within a factor of ten of the authors' figure of about 1 in 100,000.
+2. The 5' control will be found at **at least a third** of the frequency of the 3' mark. If so the 3' mark does not stand clear of what the library makes, and the authors' figure is an upper bound on the mark, as they say it may be, and not a rate.
+
+**What each outcome would mean.** If the 3' mark exceeds the 5' control by more than a factor of three at the depth of these runs, an extension in cis in a living cell is distinguishable from artefact at that depth, and its rate has a first lower bound. If it does not, the number of reads per cell and the artefact together cannot be told from no extension, and the figure of version 5.25, about 1 in 100,000, stays what it was written as: an upper bound.
+
 ### Q-017 · Is an RNA appearing, or is its host?
 
 **Status:** open · **Needs:** data · **Threads:** T-03, T-06
@@ -4865,6 +4880,21 @@ The script of Q-037 already follows every species between lists and already coun
 One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge.
 
 And an object's placement is not a claim about its origin, which D-0008 already bars this project from counting. A viroid with no realm is a viroid nobody has placed, not a viroid shown to be unrelated to anything.
+
+#### Prediction and definitions, written before the unplaced report was run (1 December 2026)
+
+What had been seen before this was written: the totals of first assignments and unassignments per rank in `analysis/ictv-revisions/results.txt`, which are counts of events and not of the unplaced set. What had not been seen: the number of species unplaced at each rank in each release, their fate, and the share of them that are small replicators. The report is added to `analysis/ictv_revisions.py` and run after this record is committed.
+
+**Definitions, fixed now.** A species is *unplaced at a rank* when its cell at that rank is empty in a release in which at least one species has a taxon at that rank, so that a rank that does not yet exist is not counted as a gap. A species is *followed* from one release to the next by the rule the script already uses, by name or through the committee's table of renames, and a species that is not followed is reported as *not followed* and not as abolished, since the list of 2021 renamed 3,572 species with no table. **Small replicators** are the species of the families Pospiviroidae, Avsunviroidae and Kolmioviridae and of the genus *Deltavirus*, in whichever release they stand.
+
+**The predictions.**
+
+1. **The set is stable between rank-creating revisions.** For every pair of consecutive releases and every rank that existed in the earlier one, at least 90 percent of the species unplaced at that rank and followed into the later release are unplaced in it.
+2. **A fall in the unplaced share at a rank coincides with the revision in which the rank, or a taxon at it, is first given to many species** (a new realm, kingdom or phylum), and not with a gradual trend between such revisions.
+3. **In 2025 the only small replicators unplaced at the rank of realm are the 33 viroid species.**
+4. **Small replicators are under 5 percent of the species unplaced at the rank of realm in every release from 2018b.** That is, being unplaced is mostly a property of the catalogue as a whole and not of these objects.
+
+**What would count against the paper's reading.** If prediction 1 fails and the set empties steadily at the ranks above the family, being unplaced is a stage of work and Section 21's argument from empty categories is weaker than it reads. If prediction 4 fails, with small replicators a large share of the unplaced, the residue is where this paper should look.
 
 ### Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
 

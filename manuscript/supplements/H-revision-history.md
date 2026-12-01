@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.37
+
+| Change | Cut |
+| --- | --- |
+| **Two predictions are written down before the measurements that test them.** Q-043 gets definitions fixed in advance, of *unplaced*, of *followed* and of *small replicator*, and four predictions about the unplaced set of the virus catalogue; Q-016 gets the count it will make on the public reads of PRJNA640168, a control and the limit of that control, and two predictions with what each outcome would mean. Nothing else is in this version, so that the commit with the prediction precedes the commits with the results, which is the third obligation of the negative record and the one the history of this project says it has broken by moving criteria after the result | neutral |
+| What had been seen before the Q-043 prediction was written is said in it: the totals of events per rank in the saved run of Q-037, and not the unplaced set. For Q-016 only metadata was read, the run list and the size of each run | neutral |
+
 #### Version 5.36
 
 | Change | Cut |
