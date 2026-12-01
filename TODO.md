@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.74**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.75**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -969,3 +969,12 @@ Four entries remain without an identifier: `barrick2023`, `katla2025`, `ictv2026
 Two entries remain without an identifier: `barrick2023` and `ictv2026`. Four clues remain *not compared*: 1.2 (no abstract at either service), 5.1 and 5.6 (this paper's own estimates, the sources of `johnson2003` and `vaitilingom2012` unread) and 9.2 (this paper's own reasoning).
 
 - **[decide]** `barrick2023`: which paper does clue 8.9 mean, with a power-law fit for more than 75,000 generations of the long-term evolution experiment? A search found the earlier fits to 50,000 and to 60,000 generations and the 2023 methods paper, none with that figure.
+
+
+## What can be read in full from here (version 5.75)
+
+`python analysis/open_fulltext_survey.py` lists it: 51 of 125 cited sources are open in full, 42 of them read less far than that.
+
+- **[work] The fourteen clues found in part that cite an open full text:** 3.5, 4.4, 4.5, 4.9, 8.5, 10.5, 11.5, 1.3, 1.6, 2.5, 5.5, 8.4, 8.8, 12.6. For each, the part its abstract does not hold is named in its `## Against the source`; the full text is fetched by PMCID through NCBI E-utilities (`sources/abstracts/README.md`) and that part looked for. One pass per batch, each moving counts in `manuscript/EXPECT.json`.
+- **[work] The eighteen clues found on an abstract that cite an open full text** could be confirmed on the full text; lower priority, since nothing in them is missing.
+- **[blocked] The 31 sources in PubMed Central that are not open, and the 34 not there,** need a browser session or institutional access.

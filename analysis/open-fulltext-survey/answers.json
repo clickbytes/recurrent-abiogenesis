@@ -1,0 +1,1195 @@
+{
+ "answers": {
+  "abrahao2018": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC5829246",
+   "pmid": "29487281",
+   "pubYear": "2018",
+   "query": "DOI:\"10.1038/s41467-018-03168-1\"",
+   "title": "Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere."
+  },
+  "aguerayarcas2024": {
+   "found": false,
+   "query": "DOI:\"10.48550/arxiv.2406.19108\""
+  },
+  "aiewsakun2016": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC4984659",
+   "pmid": "27252529",
+   "pubYear": "2016",
+   "query": "DOI:\"10.1128/jvi.00593-16\"",
+   "title": "Time-Dependent Rate Phenomenon in Viruses."
+  },
+  "alshayeb2022": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC9605863",
+   "pmid": "36261517",
+   "pubYear": "2022",
+   "query": "DOI:\"10.1038/s41586-022-05256-1\"",
+   "title": "Borgs are giant genetic elements with potential to expand metabolic capacity."
+  },
+  "baezortega2019": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC7116271",
+   "pmid": "31371581",
+   "pubYear": "2019",
+   "query": "DOI:\"10.1126/science.aau9923\"",
+   "title": "Somatic evolution and global expansion of an ancient transmissible cancer lineage."
+  },
+  "barrick2023": null,
+  "becraft2021": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC8443664",
+   "pmid": "33824425",
+   "pubYear": "2021",
+   "query": "DOI:\"10.1038/s41396-021-00965-3\"",
+   "title": "Evolutionary stasis of a deep subsurface microbial lineage."
+  },
+  "belilla2019": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC6837875",
+   "pmid": "31666740",
+   "pubYear": "2019",
+   "query": "DOI:\"10.1038/s41559-019-1005-0\"",
+   "title": "Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area."
+  },
+  "bergner2021": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC7826387",
+   "pmid": "33397804",
+   "pubYear": "2021",
+   "query": "DOI:\"10.1073/pnas.2019907118\"",
+   "title": "Diversification of mammalian deltaviruses by host shifting."
+  },
+  "biebricher1973": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC433391",
+   "pmid": "4577140",
+   "pubYear": "1973",
+   "query": "DOI:\"10.1073/pnas.70.3.934\"",
+   "title": "An RNA that multiplies indefinitely with DNA-dependent RNA polymerase: selection from a random copolymer."
+  },
+  "biebricher1986": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "2422560",
+   "pubYear": "1986",
+   "query": "DOI:\"10.1038/321089a0\"",
+   "title": "Template-free RNA synthesis by Q beta replicase."
+  },
+  "biebricher1996": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC451910",
+   "pmid": "8670848",
+   "pubYear": "1996",
+   "query": "DOI:\"10.1002/j.1460-2075.1996.tb00712.x\"",
+   "title": "Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase."
+  },
+  "biller2014": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "24408433",
+   "pubYear": "2014",
+   "query": "DOI:\"10.1126/science.1243457\"",
+   "title": "Bacterial vesicles in marine ecosystems."
+  },
+  "blount2018": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "30409860",
+   "pubYear": "2018",
+   "query": "DOI:\"10.1126/science.aam5979\"",
+   "title": "Contingency and determinism in evolution: Replaying life's tape."
+  },
+  "borges2022": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC9197471",
+   "pmid": "35618772",
+   "pubYear": "2022",
+   "query": "DOI:\"10.1038/s41564-022-01128-6\"",
+   "title": "Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes."
+  },
+  "bos2014": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC4550673",
+   "pmid": "25141181",
+   "pubYear": "2014",
+   "query": "DOI:\"10.1038/nature13591\"",
+   "title": "Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis."
+  },
+  "bowers2017": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC6436528",
+   "pmid": "28787424",
+   "pubYear": "2017",
+   "query": "DOI:\"10.1038/nbt.3893\"",
+   "title": "Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea."
+  },
+  "catalan2019": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC6563258",
+   "pmid": "31075860",
+   "pubYear": "2019",
+   "query": "DOI:\"10.3390/v11050425\"",
+   "title": "Parsimonious Scenario for the Emergence of Viroid-Like Replicons De Novo."
+  },
+  "cervera2016": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC4918200",
+   "pmid": "27339130",
+   "pubYear": "2016",
+   "query": "DOI:\"10.1186/s13059-016-1002-4\"",
+   "title": "Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs."
+  },
+  "coale2024": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "38603509",
+   "pubYear": "2024",
+   "query": "DOI:\"10.1126/science.adk1075\"",
+   "title": "Nitrogen-fixing organelle in a marine alga."
+  },
+  "diener2016": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC4807594",
+   "pmid": "27016066",
+   "pubYear": "2016",
+   "query": "DOI:\"10.1186/s13062-016-0116-7\"",
+   "title": "Viroids: \"living fossils\" of primordial RNAs?"
+  },
+  "digiulio2009": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "19760446",
+   "pubYear": "2009",
+   "query": "DOI:\"10.1007/s00239-009-9280-z\"",
+   "title": "Formal proof that the split genes of tRNAs of Nanoarchaeum equitans are an ancestral character."
+  },
+  "drake1991": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC52253",
+   "pmid": "1831267",
+   "pubYear": "1991",
+   "query": "DOI:\"10.1073/pnas.88.16.7160\"",
+   "title": "A constant rate of spontaneous mutation in DNA-based microbes."
+  },
+  "duchene2016": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC5320706",
+   "pmid": "28348834",
+   "pubYear": "2016",
+   "query": "DOI:\"10.1099/mgen.0.000094\"",
+   "title": "Genome-scale rates of evolutionary change in bacteria."
+  },
+  "dvorak2014": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "25283338",
+   "pubYear": "2014",
+   "query": "DOI:\"10.1111/mec.12948\"",
+   "title": "Synechococcus: 3 billion years of global dominance."
+  },
+  "fontana1998": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "9603737",
+   "pubYear": "1998",
+   "query": "DOI:\"10.1126/science.280.5368.1451\"",
+   "title": "Continuity in evolution: on the nature of transitions."
+  },
+  "forgia2023": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC10162972",
+   "pmid": "37147358",
+   "pubYear": "2023",
+   "query": "DOI:\"10.1038/s41467-023-38301-2\"",
+   "title": "Hybrids of RNA viruses and viroid-like elements replicate in fungi."
+  },
+  "gago2009": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "19265013",
+   "pubYear": "2009",
+   "query": "EXT_ID:19265013 AND SRC:MED",
+   "title": "Extremely high mutation rate of a hammerhead viroid."
+  },
+  "ghafari2021": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC8585505",
+   "pmid": "34478645",
+   "pubYear": "2021",
+   "query": "DOI:\"10.1016/j.cub.2021.08.020\"",
+   "title": "A mechanistic evolutionary model explains the time-dependent pattern of substitution rates in viruses."
+  },
+  "gianni2026": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC7618777",
+   "pmid": "41678588",
+   "pubYear": "2026",
+   "query": "DOI:\"10.1126/science.adt2760\"",
+   "title": "A small polymerase ribozyme that can synthesize itself and its complementary strand."
+  },
+  "giovannoni2005": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "16109880",
+   "pubYear": "2005",
+   "query": "DOI:\"10.1126/science.1114057\"",
+   "title": "Genome streamlining in a cosmopolitan oceanic bacterium."
+  },
+  "glavin2025": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC11842271",
+   "pmid": "39990238",
+   "pubYear": "2025",
+   "query": "DOI:\"10.1038/s41550-024-02472-9\"",
+   "title": "Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu."
+  },
+  "grote2012": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC3448164",
+   "pmid": "22991429",
+   "pubYear": "2012",
+   "query": "DOI:\"10.1128/mbio.00252-12\"",
+   "title": "Streamlining and core genome conservation among highly divergent members of the SAR11 clade."
+  },
+  "gutekunst2018": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "29403072",
+   "pubYear": "2018",
+   "query": "DOI:\"10.1038/s41559-018-0467-9\"",
+   "title": "Clonal genome evolution and rapid invasive spread of the marbled crayfish."
+  },
+  "haas2024": {
+   "found": false,
+   "query": "DOI:\"10.1038/s43247-023-01192-8\""
+  },
+  "halfmann2012": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC3319070",
+   "pmid": "22337056",
+   "pubYear": "2012",
+   "query": "DOI:\"10.1038/nature10875\"",
+   "title": "Prions are a common mechanism for phenotypic inheritance in wild yeasts."
+  },
+  "herron2019": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC6382799",
+   "pmid": "30787483",
+   "pubYear": "2019",
+   "query": "DOI:\"10.1038/s41598-019-39558-8\"",
+   "title": "De novo origins of multicellularity in response to predation."
+  },
+  "hess2021": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC7966383",
+   "pmid": "33727565",
+   "pubYear": "2021",
+   "query": "DOI:\"10.1038/s41467-021-21849-2\"",
+   "title": "Lightning strikes as a major facilitator of prebiotic phosphorus reduction on early Earth."
+  },
+  "heuer2020": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "33273103",
+   "pubYear": "2020",
+   "query": "DOI:\"10.1126/science.abd7934\"",
+   "title": "Temperature limits to deep subseafloor life in the Nankai Trough subduction zone."
+  },
+  "ho2011": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "21740474",
+   "pubYear": "2011",
+   "query": "DOI:\"10.1111/j.1365-294x.2011.05178.x\"",
+   "title": "Time-dependent rates of molecular evolution."
+  },
+  "hou2024": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "39389057",
+   "pubYear": "2024",
+   "query": "DOI:\"10.1016/j.cell.2024.09.027\"",
+   "title": "Using artificial intelligence to document the hidden RNA virosphere."
+  },
+  "hume2019": {
+   "found": false,
+   "query": "DOI:\"10.1093/zoolinnean/zlz018\""
+  },
+  "ictv2026": null,
+  "ictvmsl2025": {
+   "found": false,
+   "query": "DOI:\"10.5281/zenodo.19154110\""
+  },
+  "jain2020": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC7445081",
+   "pmid": "32217750",
+   "pubYear": "2020",
+   "query": "DOI:\"10.1126/science.aay0688\"",
+   "title": "Transcription polymerase-catalyzed emergence of novel RNA replicons."
+  },
+  "jerome2022": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC9233534",
+   "pmid": "35588195",
+   "pubYear": "2022",
+   "query": "DOI:\"10.1089/ast.2022.0027\"",
+   "title": "Catalytic Synthesis of Polyribonucleic Acid on Prebiotic Rock Glasses."
+  },
+  "johnson2003": {
+   "found": false,
+   "query": "DOI:\"10.1016/s0012-821x(03)00545-4\""
+  },
+  "kachale2023": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "36631608",
+   "pubYear": "2023",
+   "query": "DOI:\"10.1038/s41586-022-05584-2\"",
+   "title": "Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment."
+  },
+  "katla2025": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC12146737",
+   "pmid": "40424147",
+   "pubYear": "2025",
+   "query": "DOI:\"10.1073/pnas.2412514122\"",
+   "title": "Self-reproduction as an autonomous process of growth and reorganization in fully abiotic, artificial and synthetic cells."
+  },
+  "kelly2013": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC3783106",
+   "pmid": "23764836",
+   "pubYear": "2013",
+   "query": "DOI:\"10.4161/pri.24845\"",
+   "title": "Saccharomyces cerevisiae: a sexy yeast with a prion problem."
+  },
+  "kiguchi2025": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC12340149",
+   "pmid": "40790024",
+   "pubYear": "2025",
+   "query": "DOI:\"10.1038/s41467-025-62406-5\"",
+   "title": "Giant extrachromosomal element \"Inocle\" potentially expands the adaptive capacity of the human oral microbiome."
+  },
+  "kipping2020": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC7275750",
+   "pmid": "32424083",
+   "pubYear": "2020",
+   "query": "DOI:\"10.1073/pnas.1921655117\"",
+   "title": "An objective Bayesian analysis of life's early start and our late arrival."
+  },
+  "kipping2025": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "40244826",
+   "pubYear": "2025",
+   "query": "DOI:\"10.1089/ast.2025.0009\"",
+   "title": "Strong Evidence that Abiogenesis Is a Rapid Process on Earth Analogs."
+  },
+  "koonin2005": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC7172762",
+   "pmid": "16223546",
+   "pubYear": "2005",
+   "query": "DOI:\"10.1016/j.tig.2005.09.006\"",
+   "title": "On the origin of genomes and cells within inorganic compartments."
+  },
+  "koonin2009": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC3293468",
+   "pmid": "19117371",
+   "pubYear": "2009",
+   "query": "DOI:\"10.1002/iub.146\"",
+   "title": "Origin and evolution of the genetic code: the universal enigma."
+  },
+  "kretsch2025": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC12286853",
+   "pmid": "40328315",
+   "pubYear": "2025",
+   "query": "DOI:\"10.1038/s41586-025-09073-0\"",
+   "title": "Naturally ornate RNA-only complexes revealed by cryo-EM."
+  },
+  "krupovic2017": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC5373398",
+   "pmid": "28265094",
+   "pubYear": "2017",
+   "query": "DOI:\"10.1073/pnas.1621061114\"",
+   "title": "Multiple origins of viral capsid proteins from cellular ancestors."
+  },
+  "krupovic2019": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "31142823",
+   "pubYear": "2019",
+   "query": "DOI:\"10.1038/s41579-019-0205-6\"",
+   "title": "Origin of viruses: primordial replicators recruiting capsids from hosts."
+  },
+  "kuo2009": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC2760517",
+   "pmid": "19788732",
+   "pubYear": "2009",
+   "query": "DOI:\"10.1186/1745-6150-4-35\"",
+   "title": "Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria."
+  },
+  "lamichhaney2018": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "29170277",
+   "pubYear": "2018",
+   "query": "DOI:\"10.1126/science.aao4593\"",
+   "title": "Rapid hybrid speciation in Darwin's finches."
+  },
+  "lancaster2010": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC2828720",
+   "pmid": "19917766",
+   "pubYear": "2010",
+   "query": "DOI:\"10.1534/genetics.109.110213\"",
+   "title": "The spontaneous appearance rate of the yeast prion [PSI+] and its implications for the evolution of the evolvability properties of the [PSI+] system."
+  },
+  "lauber2013": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC3715407",
+   "pmid": "23874204",
+   "pubYear": "2013",
+   "query": "DOI:\"10.1371/journal.ppat.1003500\"",
+   "title": "The footprint of genome architecture in the largest genome expansion in RNA viruses."
+  },
+  "lee2022": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC8781251",
+   "pmid": "35054497",
+   "pubYear": "2022",
+   "query": "DOI:\"10.3390/life12010103\"",
+   "title": "Viroids and Viroid-like Circular RNAs: Do They Descend from Primordial Replicators?"
+  },
+  "lee2023": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC9911046",
+   "pmid": "36696902",
+   "pubYear": "2023",
+   "query": "DOI:\"10.1016/j.cell.2022.12.039\"",
+   "title": "Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs."
+  },
+  "legendre2018": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC6418002",
+   "pmid": "30906288",
+   "pubYear": "2019",
+   "query": "DOI:\"10.3389/fmicb.2019.00430\"",
+   "title": "Pandoravirus Celtis Illustrates the Microevolution Processes at Work in the Giant <i>Pandoraviridae</i> Genomes."
+  },
+  "leipe1999": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC148579",
+   "pmid": "10446225",
+   "pubYear": "1999",
+   "query": "DOI:\"10.1093/nar/27.17.3389\"",
+   "title": "Did DNA replication evolve twice independently?"
+  },
+  "lenski2023": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "36790511",
+   "pubYear": "2023",
+   "query": "DOI:\"10.1007/s00239-023-10095-3\"",
+   "title": "Revisiting the Design of the Long-Term Evolution Experiment with Escherichia coli."
+  },
+  "lezzhov2022": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC9695139",
+   "pmid": "36430367",
+   "pubYear": "2022",
+   "query": "DOI:\"10.3390/ijms232213890\"",
+   "title": "In-Plant Persistence and Systemic Transport of <i>Nicotiana benthamiana</i> Retrozyme RNA."
+  },
+  "lezzhov2025": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC12029980",
+   "pmid": "40284093",
+   "pubYear": "2025",
+   "query": "DOI:\"10.3390/plants14081205\"",
+   "title": "Expression of the &lt;i&gt;Nicotiana benthamiana&lt;/i&gt; Retrozyme 1 (NbRZ1) Genomic Locus."
+  },
+  "li2010": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC2848070",
+   "pmid": "20044542",
+   "pubYear": "2010",
+   "query": "DOI:\"10.1126/science.1183218\"",
+   "title": "Darwinian evolution of prions in cell culture."
+  },
+  "lin2011": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC3183073",
+   "pmid": "21980301",
+   "pubYear": "2011",
+   "query": "DOI:\"10.1371/journal.pgen.1002297\"",
+   "title": "Inter-allelic prion propagation reveals conformational relationships among a multitude of [PSI] strains."
+  },
+  "ling2025": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC12509285",
+   "pmid": "40523399",
+   "pubYear": "2025",
+   "query": "DOI:\"10.1038/s41586-025-09262-x\"",
+   "title": "Cryo-EM structure of a natural RNA nanocage."
+  },
+  "liu2020": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC7059183",
+   "pmid": "32023041",
+   "pubYear": "2020",
+   "query": "DOI:\"10.1021/jacs.9b10796\"",
+   "title": "Spontaneous Emergence of Self-Replicating Molecules Containing Nucleobases and Amino Acids."
+  },
+  "lukasik2018": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC5777040",
+   "pmid": "29279407",
+   "pubYear": "2018",
+   "query": "DOI:\"10.1073/pnas.1712321115\"",
+   "title": "Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas."
+  },
+  "martel2008": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC2291092",
+   "pmid": "18385376",
+   "pubYear": "2008",
+   "query": "DOI:\"10.1073/pnas.0711744105\"",
+   "title": "Purported nanobacteria in human blood as calcium carbonate nanoparticles."
+  },
+  "menez2018": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "30405236",
+   "pubYear": "2018",
+   "query": "DOI:\"10.1038/s41586-018-0684-z\"",
+   "title": "Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere."
+  },
+  "meng2025": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC11908502",
+   "pmid": "40085708",
+   "pubYear": "2025",
+   "query": "DOI:\"10.1126/sciadv.adt8979\"",
+   "title": "Spraying of water microdroplets forms luminescence and causes chemical reactions in surrounding gas."
+  },
+  "mercier2013": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "23452849",
+   "pubYear": "2013",
+   "query": "DOI:\"10.1016/j.cell.2013.01.043\"",
+   "title": "Excess membrane synthesis drives a primitive mode of cell proliferation."
+  },
+  "metzger2016": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC4939143",
+   "pmid": "27338791",
+   "pubYear": "2016",
+   "query": "DOI:\"10.1038/nature18599\"",
+   "title": "Widespread transmission of independent cancer lineages within multiple bivalve species."
+  },
+  "mirrorimagepcr": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC5643884",
+   "pmid": "29051832",
+   "pubYear": "2017",
+   "query": "DOI:\"10.1038/celldisc.2017.37\"",
+   "title": "Mirror-image polymerase chain reaction."
+  },
+  "mizuuchi2022": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC8933500",
+   "pmid": "35304447",
+   "pubYear": "2022",
+   "query": "DOI:\"10.1038/s41467-022-29113-x\"",
+   "title": "Evolutionary transition from a single RNA replicator to a multiple replicator network."
+  },
+  "moody1994": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "7524666",
+   "pubYear": "1994",
+   "query": "DOI:\"10.1021/bi00250a038\"",
+   "title": "Evolution of host cell RNA into efficient template RNA by Q beta replicase: the origin of RNA in untemplated reactions."
+  },
+  "moody2024": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC11383801",
+   "pmid": "38997462",
+   "pubYear": "2024",
+   "query": "DOI:\"10.1038/s41559-024-02461-1\"",
+   "title": "The nature of the last universal common ancestor and its impact on the early Earth system."
+  },
+  "munishkin1991": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "1717699",
+   "pubYear": "1991",
+   "query": "DOI:\"10.1016/0022-2836(91)80067-5\"",
+   "title": "Efficient templates for Q beta replicase are formed by recombination from heterologous sequences."
+  },
+  "neuman2025": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC11848433",
+   "pmid": "39928875",
+   "pubYear": "2025",
+   "query": "DOI:\"10.1073/pnas.2413675122\"",
+   "title": "Giant RNA genomes: Roles of host, translation elongation, genome architecture, and proteome in nidoviruses."
+  },
+  "nowack2008": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "18356055",
+   "pubYear": "2008",
+   "query": "DOI:\"10.1016/j.cub.2008.02.051\"",
+   "title": "Chromatophore genome sequence of Paulinella sheds light on acquisition of photosynthesis by eukaryotes."
+  },
+  "nyerges2023": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC10151025",
+   "pmid": "36922599",
+   "pubYear": "2023",
+   "query": "DOI:\"10.1038/s41586-023-05824-z\"",
+   "title": "A swapped genetic code prevents viral infections and gene transfer."
+  },
+  "obeliskhotspring2026": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC13096302",
+   "pmid": "42010269",
+   "pubYear": "2026",
+   "query": "DOI:\"10.1038/s41467-026-71096-6\"",
+   "title": "Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily."
+  },
+  "ochman1999": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC23026",
+   "pmid": "10535975",
+   "pubYear": "1999",
+   "query": "EXT_ID:10535975 AND SRC:MED",
+   "title": "Calibrating bacterial evolution."
+  },
+  "prusiner1982": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "6801762",
+   "pubYear": "1982",
+   "query": "DOI:\"10.1126/science.6801762\"",
+   "title": "Novel proteinaceous infectious particles cause scrapie."
+  },
+  "randau2005": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "15690044",
+   "pubYear": "2005",
+   "query": "DOI:\"10.1038/nature03233\"",
+   "title": "Nanoarchaeum equitans creates functional tRNAs from separate genes for their 5'- and 3'-halves."
+  },
+  "raoult2008": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC2242841",
+   "pmid": "18282102",
+   "pubYear": "2008",
+   "query": "DOI:\"10.1371/journal.ppat.0040041\"",
+   "title": "Nanobacteria are mineralo fetuin complexes."
+  },
+  "ratcliff2012": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC3277146",
+   "pmid": "22307617",
+   "pubYear": "2012",
+   "query": "DOI:\"10.1073/pnas.1115323109\"",
+   "title": "Experimental evolution of multicellularity."
+  },
+  "raup1983": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC393957",
+   "pmid": "6574468",
+   "pubYear": "1983",
+   "query": "DOI:\"10.1073/pnas.80.10.2981\"",
+   "title": "Multiple origins of life."
+  },
+  "roth2014": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC3867598",
+   "pmid": "24240507",
+   "pubYear": "2014",
+   "query": "EXT_ID:24240507 AND SRC:MED",
+   "title": "A widespread self-cleaving ribozyme class is revealed by bioinformatics."
+  },
+  "sabin2020": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC7418204",
+   "pmid": "32778135",
+   "pubYear": "2020",
+   "query": "DOI:\"10.1186/s13059-020-02112-1\"",
+   "title": "A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex."
+  },
+  "sadiq2022": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC9252102",
+   "pmid": "35795296",
+   "pubYear": "2022",
+   "query": "DOI:\"10.1093/ve/veac055\"",
+   "title": "Resolving deep evolutionary relationships within the RNA virus phylum <i>Lenarviricota</i>."
+  },
+  "sage2011": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "21414957",
+   "pubYear": "2011",
+   "query": "DOI:\"10.1093/jxb/err048\"",
+   "title": "The C(4) plant lineages of planet Earth."
+  },
+  "salehiashtiani2001": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "11689947",
+   "pubYear": "2001",
+   "query": "DOI:\"10.1038/35102081\"",
+   "title": "In vitro evolution suggests multiple origins for the hammerhead ribozyme."
+  },
+  "salehiashtiani2006": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "16990549",
+   "pubYear": "2006",
+   "query": "DOI:\"10.1126/science.1129308\"",
+   "title": "A genomewide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene."
+  },
+  "sanjuan2010": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC2937809",
+   "pmid": "20660197",
+   "pubYear": "2010",
+   "query": "DOI:\"10.1128/jvi.00694-10\"",
+   "title": "Viral mutation rates."
+  },
+  "schaeffer2022": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC9011346",
+   "pmid": "35357150",
+   "pubYear": "2022",
+   "query": "DOI:\"10.1021/jacs.1c12591\"",
+   "title": "Stochastic Emergence of Two Distinct Self-Replicators from a Dynamic Combinatorial Library."
+  },
+  "schopf1994": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC44277",
+   "pmid": "8041691",
+   "pubYear": "1994",
+   "query": "DOI:\"10.1073/pnas.91.15.6735\"",
+   "title": "Disparate rates, differing fates: tempo and mode of evolution changed from the Precambrian to the Phanerozoic."
+  },
+  "schopf2015": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC4343172",
+   "pmid": "25646436",
+   "pubYear": "2015",
+   "query": "DOI:\"10.1073/pnas.1419241112\"",
+   "title": "Sulfur-cycling fossil bacteria from the 1.8-Ga Duck Creek Formation provide promising evidence of evolution's null hypothesis."
+  },
+  "schuster1994": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "7517565",
+   "pubYear": "1994",
+   "query": "DOI:\"10.1098/rspb.1994.0040\"",
+   "title": "From sequences to shapes and back: a case study in RNA secondary structures."
+  },
+  "sherwoodlollar2021": {
+   "found": false,
+   "query": "DOI:\"10.1016/j.gca.2020.11.026\""
+  },
+  "shulgina2021": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC8629427",
+   "pmid": "34751130",
+   "pubYear": "2021",
+   "query": "DOI:\"10.7554/elife.71402\"",
+   "title": "A computational screen for alternative genetic codes in over 250,000 genomes."
+  },
+  "starnawski2017": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC5358386",
+   "pmid": "28242677",
+   "pubYear": "2017",
+   "query": "DOI:\"10.1073/pnas.1614190114\"",
+   "title": "Microbial community assembly and evolution in subseafloor sediment."
+  },
+  "szathmary1997": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "9299299",
+   "pubYear": "1997",
+   "query": "DOI:\"10.1006/jtbi.1996.0389\"",
+   "title": "From replicators to reproducers: the first major transitions leading to life."
+  },
+  "szathmary2006": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC1664675",
+   "pmid": "17008217",
+   "pubYear": "2006",
+   "query": "DOI:\"10.1098/rstb.2006.1912\"",
+   "title": "The origin of replicators and reproducers."
+  },
+  "szollosi2013": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC3622898",
+   "pmid": "23355531",
+   "pubYear": "2013",
+   "query": "DOI:\"10.1093/sysbio/syt003\"",
+   "title": "Lateral gene transfer from the dead."
+  },
+  "vaitilingom2012": {
+   "found": false,
+   "query": "DOI:\"10.1016/j.atmosenv.2012.03.072\""
+  },
+  "vallejomarin2015": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC5033005",
+   "pmid": "25929999",
+   "pubYear": "2015",
+   "query": "DOI:\"10.1111/evo.12678\"",
+   "title": "Speciation by genome duplication: Repeated origins and genomic composition of the recently formed allopolyploid species Mimulus peregrinus."
+  },
+  "vasas2010": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC2824406",
+   "pmid": "20080693",
+   "pubYear": "2010",
+   "query": "DOI:\"10.1073/pnas.0912628107\"",
+   "title": "Lack of evolvability in self-sustaining autocatalytic networks constraints metabolism-first scenarios for the origin of life."
+  },
+  "vasas2015": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC3284417",
+   "pmid": "22221860",
+   "pubYear": "2012",
+   "query": "DOI:\"10.1186/1745-6150-7-1\"",
+   "title": "Evolution before genes."
+  },
+  "vetsigian2006": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC1502294",
+   "pmid": "16818880",
+   "pubYear": "2006",
+   "query": "DOI:\"10.1073/pnas.0603780103\"",
+   "title": "Collective evolution and the genetic code."
+  },
+  "villanueva2021": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC7852524",
+   "pmid": "32929208",
+   "pubYear": "2021",
+   "query": "DOI:\"10.1038/s41396-020-00772-2\"",
+   "title": "Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids."
+  },
+  "webb2009": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC3159031",
+   "pmid": "19965505",
+   "pubYear": "2009",
+   "query": "DOI:\"10.1126/science.1178084\"",
+   "title": "Widespread occurrence of self-cleaving ribozymes."
+  },
+  "weinberg2015": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "Y",
+   "pmcid": "PMC4509812",
+   "pmid": "26167874",
+   "pubYear": "2015",
+   "query": "EXT_ID:26167874 AND SRC:MED",
+   "title": "New classes of self-cleaving ribozymes revealed by comparative genomics analysis."
+  },
+  "wettich2001": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "11258950",
+   "pubYear": "2001",
+   "query": "DOI:\"10.1021/bi002756g\"",
+   "title": "RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli."
+  },
+  "yamaguchi2012": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "23024290",
+   "pubYear": "2012",
+   "query": "DOI:\"10.1093/jmicro/dfs062\"",
+   "title": "Prokaryote or eukaryote? A unique microorganism from the deep sea."
+  },
+  "yarus2009": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": "19795157",
+   "pubYear": "2009",
+   "query": "DOI:\"10.1007/s00239-009-9270-1\"",
+   "title": "RNA-amino acid binding: a stereochemical era for the genetic code."
+  },
+  "yuan2017": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC5460984",
+   "pmid": "28082594",
+   "pubYear": "2017",
+   "query": "DOI:\"10.1126/science.aai7776\"",
+   "title": "A bacterial global regulator forms a prion."
+  },
+  "zetabetaviroid2026": {
+   "found": true,
+   "inEPMC": "N",
+   "isOpenAccess": "N",
+   "pmcid": null,
+   "pmid": null,
+   "pubYear": "2026",
+   "query": "DOI:\"10.64898/2026.09.16.752053\"",
+   "title": "Experimental characterization of zeta viruses and discovery of betaviroid-like RNAs expand the diversity of coding circular RNA replicons"
+  },
+  "zheludev2024": {
+   "found": true,
+   "inEPMC": "Y",
+   "isOpenAccess": "N",
+   "pmcid": "PMC11949080",
+   "pmid": "39481381",
+   "pubYear": "2024",
+   "query": "DOI:\"10.1016/j.cell.2024.09.033\"",
+   "title": "Viroid-like colonists of human microbiomes."
+  }
+ },
+ "asked_on": "2026-12-01"
+}

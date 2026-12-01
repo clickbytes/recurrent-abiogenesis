@@ -1,0 +1,48 @@
+Sources cited by a clue or a register record: 125, asked of Europe PMC on 2026-12-01
+  open                51
+  in PMC, not open    31
+  not in PMC          34
+  no record            7
+  not asked            2
+  error                0
+  of the open ones, already read in full: 9; open and read less far: 42
+
+Clues whose best source is read less far than in full and that cite at least one open full text: 32 of 81
+  with the statement found          18
+  with the statement found in part  14
+  with the statement not compared   0
+  of them discriminating fully (power 2): 1
+
+  clue   grade  statement       open full texts not yet read in full
+  7.1    A2     found           moody2024
+  3.5    A1     found in part   forgia2023
+  3.6    B1     found           catalan2019, lee2022
+  4.4    A1     found in part   shulgina2021, borges2022
+  4.5    A1     found in part   alshayeb2022, kiguchi2025
+  4.9    A1     found in part   legendre2018, abrahao2018
+  7.2    A1     found           moody2024
+  7.3    B1     found           moody2024
+  7.5    A1     found           szollosi2013
+  8.5    A1     found in part   metzger2016
+  10.3   B1     found           sabin2020
+  10.4   A1     found           duchene2016
+  10.5   A1     found in part   aiewsakun2016, ghafari2021
+  10.6   B1     found           becraft2021
+  11.4   B1     found           vasas2015
+  11.5   A1     found in part   lauber2013, neuman2025
+  12.4   A1     found           glavin2025
+  1.3    A0     found in part   hess2021
+  1.6    C0     found in part   jerome2022
+  2.2    A0     found           liu2020, schaeffer2022
+  2.3    B0     found           gianni2026
+  2.5    A0     found in part   mizuuchi2022
+  3.7    C0     found           raoult2008
+  4.6    C0     found           villanueva2021, koonin2005
+  4.8    B0     found           kretsch2025
+  5.3    C0     found           belilla2019
+  5.5    A0     found in part   moody2024
+  5.7    B0     found           kipping2020
+  7.4    A0     found           moody2024
+  8.4    A0     found in part   herron2019
+  8.8    B0     found in part   vallejomarin2015
+  12.6   B0     found in part   grote2012

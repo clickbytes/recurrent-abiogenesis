@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.75
+
+| Change | Cut |
+| --- | --- |
+| **Forty-two cited sources are open in full and have been read less far.** Asked of Europe PMC for the 125 sources cited by a clue or a register record: 51 are open in full, 9 of them already read in full; 31 are in PubMed Central under a licence that does not give the body; 34 are not there; 7 have no record and 2 no identifier. So 32 of the 81 clues cite an open full text that has not been read in full, 18 with a statement found and 14 with a statement found in part, one of them discriminating fully. The survey reads and marks nothing; it turns *full texts unread* into a list (`analysis/open_fulltext_survey.py`) | neutral |
+
 #### Version 5.74
 
 | Change | Cut |
