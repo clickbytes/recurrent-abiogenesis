@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.68**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.69**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -948,3 +948,10 @@ Five of the twelve entries without an identifier have one now (`aguerayarcas2024
 - **[work] The pass that marks is owed for the five.** Their abstracts were seen and no reading level was changed. Clues 2.6, 4.8 and 1.4 are *not compared* and now have an abstract to be compared with (and 1.4 states *uracil*, which the abstract of `meng2025` does not hold); the change moves counts in `manuscript/EXPECT.json` and Section 19.2a and 19.2b, so it is its own version.
 - **[decide] `katla2025`:** is the paper of PNAS 2025 the one clue 2.4 means, or is there another with heritable variation? The held title says *heritable variation*; the abstract of that paper does not.
 - **[decide] The titles of the other six,** as the held ones may be paraphrases, as four of the five were.
+
+
+## The pass that marks, for three clues (version 5.69)
+
+- Clues 2.6 (found), 4.8 and 1.4 (found in part) are compared; seven clues remain *not compared*.
+- **[work] The abstracts of `ghafari2021` and `kiguchi2025` are held and their clues (10.5, and 4.5 and 6.2) are not re-compared.** Their marks stand as they were, found in part, on the ground they were given; their reading level is still unset for that reason.
+- **[work] Clue 1.4 states *uracil* and its source's abstract does not.** The full text, or a correction of the clue to what the abstract says, is a pass of its own.

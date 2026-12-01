@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 215 of the 258 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 218 of the 258 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 26 |
-| `abstract` | 152 |
+| `abstract` | 155 |
 | `search extract` | 13 |
 | `secondary` | 24 |
-| `unstated` | 43 |
+| `unstated` | 40 |
 
 ## Entries
 
@@ -50,7 +50,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`zetabetaviroid2026`** — Experimental characterization of zeta viruses and discovery of betaviroid-like RNAs expand the diversity of coding circular RNA replicons `[abstract]`
 - **`abrahao2018`** — Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749. `[abstract]`
 - **`abreu2007`** — Abreu, F. et al. (2007). Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment. Int. J. Syst. Evol. Microbiol. 57, 1318-1322. DOI 10.1099/ijs.0.64857-0. (Abstract only.) `[abstract]`
-- **`aguerayarcas2024`** — Aguera y Arcas, B. et al. (2024). Computational life: how well-formed, self-replicating programs emerge from simple interaction. Preprint.
+- **`aguerayarcas2024`** — Aguera y Arcas, B. et al. (2024). Computational life: how well-formed, self-replicating programs emerge from simple interaction. Preprint. `[abstract]`
 - **`aguilarrangel2023`** — High-resolution mapping reveals the mechanism and contribution of genome insertions and deletions to {RNA} virus evolution `[search extract]`
 - **`aiewsakun2016`** — Aiewsakun, P. and Katzourakis, A. (2016). Time-dependent rate phenomenon in viruses. J. Virol. 90, 7184-7195. `[abstract]`
 - **`alshayeb2022`** — Al-Shayeb, B. et al. (2022). Borgs are giant genetic elements with potential to expand metabolic capacity. Nature 610, 731-736. `[abstract]`
@@ -150,7 +150,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`koonin2005`** — Koonin, E. V. and Martin, W. (2005). On the origin of genomes and cells within inorganic compartments. Trends Genet. 21, 647-654. `[abstract]`
 - **`koonin2009`** — Koonin, E. V. and Novozhilov, A. S. (2009). Origin and evolution of the genetic code: the universal enigma. IUBMB Life 61, 99-111. `[abstract]`
 - **`koonin2010`** — Koonin, E. V. and Wolf, Y. I. (2010). The common ancestry of life. Biol. Direct 5, 64.
-- **`kretsch2025`** — Kretsch, R. C. et al. (2025). Naturally ocurring large RNA nanostructures. (dagger)
+- **`kretsch2025`** — Kretsch, R. C. et al. (2025). Naturally ocurring large RNA nanostructures. (dagger) `[abstract]`
 - **`krupovic2017`** — Krupovic, M. and Koonin, E. V. (2017). Multiple origins of viral capsid proteins from cellular ancestors. Proc. Natl. Acad. Sci. USA 114, E2401-E2410. (Read in part, through a summarising tool.) `[abstract]`
 - **`krupovic2019`** — Krupovic, M., Dolja, V. V. and Koonin, E. V. (2019). Origin of viruses: primordial replicators recruiting capsids from hosts. Nat. Rev. Microbiol. 17, 449-458. `[abstract]`
 - **`kuo2009`** — Kuo, C.-H. and Ochman, H. (2009). Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria. Biol. Direct 4, 35. `[full text]`
@@ -187,7 +187,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`mcdermott2015`** — McDermott, J. M. et al. (2015). Pathways for abiotic organic synthesis at submarine hydrothermal fields. Proc Natl Acad Sci U S A 112, 7668-7672. `[abstract]`
 - **`mckellar2026`** — Deltaviruses spread through a viral Trojan Horse `[abstract]`
 - **`menez2018`** — Menez, B. et al. (2018). Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere. Nature 564, 59-63. `[abstract]`
-- **`meng2025`** — Meng, Y. et al. (2025). Prebiotic synthesis of organic molecules by microlightning in water microdroplets. Sci. Adv. 11, eadt8979. (dagger)
+- **`meng2025`** — Meng, Y. et al. (2025). Prebiotic synthesis of organic molecules by microlightning in water microdroplets. Sci. Adv. 11, eadt8979. (dagger) `[abstract]`
 - **`mercier2013`** — Mercier, R. et al. (2013). Excess membrane synthesis drives a primitive mode of cell proliferation. Cell 152, 997-1007. `[abstract]`
 - **`metzger2016`** — Metzger, M. J. et al. (2016). Widespread transmission of independent cancer lineages within multiple bivalve species. Nature 534, 705-709. `[abstract]`
 - **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)

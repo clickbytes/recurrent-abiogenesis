@@ -6,7 +6,7 @@ certainty: C
 discriminates: 0
 strength: none
 status: recorded
-statement: not compared
+statement: found
 no_conjecture_because: "An analogy from artificial life, graded C with no discriminating power. It says only that self-replication is not peculiar to chemistry, and no conjecture rests on an analogy."
 introduced: v1.7-or-earlier
 cites: [aguerayarcas2024]
@@ -32,4 +32,4 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: 
 
 ## Against the source
 
-Not compared: `aguerayarcas2024` carries no reading level and no text of it is held; a search of Europe PMC in version 5.10 found no record.
+Compared in version 5.69 with the abstract of `aguerayarcas2024`, which is the arXiv abstract held in `sources/abstracts/identifiers-12-2026-12-01/datacite-arxiv-2406.19108.json`. Found: that "when random, non self-replicating programs are placed in an environment lacking any explicit fitness landscape, self-replicators tend to arise". Nothing of the clue is left out. The abstract also reports a limit the clue does not: "a counterexample of a minimalistic programming language where self-replicators are possible, but so far have not been observed to arise".

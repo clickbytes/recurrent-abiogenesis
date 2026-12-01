@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.69
+
+| Change | Cut |
+| --- | --- |
+| **Three clues that were not compared are compared, with the abstracts found in version 5.68.** Clue 2.6 is found: the abstract says that when random, non self-replicating programs are placed in an environment lacking any explicit fitness landscape, self-replicators tend to arise, and adds a counterexample the clue omits. Clue 4.8 is found in part: nanocages larger than the ribosome, assembling without proteins, in three bacterial RNAs; phages and unknown function are not in the abstract. Clue 1.4 is found in part: electrical discharge between charged droplets and carbon-nitrogen bonds in an early-atmosphere gas mixture; **uracil, which the clue names, is not in the abstract.** Counts of the statement mark, three edits in data: found 30 to 31, found in part 41 to 43, not compared 10 to 7, none differs. Reading level of `aguerayarcas2024`, `kretsch2025` and `meng2025` set to abstract | neutral |
+
 #### Version 5.68
 
 | Change | Cut |
