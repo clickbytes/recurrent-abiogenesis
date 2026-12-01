@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.9
 cites: [lee2023, gago2009]
 sources:
@@ -28,3 +29,7 @@ At about one error per 400 nucleotides per copy, similarity can be erased quickl
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built.

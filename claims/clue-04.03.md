@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S2
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [leipe1999]
 sources:
@@ -27,3 +28,7 @@ Two inventions after a common ancestor with an RNA or mixed genome.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `leipe1999`, retrieved for this comparison. It classes as "non-homologous" the "replicative polymerases and primases" of bacteria against those of archaea and eukaryotes.

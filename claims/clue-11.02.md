@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [gago2009, sanjuan2010, drake1991]
 sources:
@@ -30,3 +31,7 @@ The same pattern follows from selection for replication speed and from lineage h
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `gago2009`, retrieved for this comparison, `sanjuan2010` and `drake1991`. Found: a viroid mutation rate of "1/400 per site"; rates for 23 viruses; a rate per genome nearly constant across DNA-based microbes. Not comparable: the count of 50 estimates for 28 entities and their clustering are this paper's own compilation, and its table is not in this document set (Supplement B). Not in the abstract: the 399 nucleotides.

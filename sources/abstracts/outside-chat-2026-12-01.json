@@ -1,0 +1,299 @@
+{
+ "aggregates2022": {
+  "hitCount": 0,
+  "query": "ABSTRACT:\"aggregates\" AND (ABSTRACT:\"pump\" OR ABSTRACT:\"plankton net\") AND ABSTRACT:\"disrupt\" AND PUB_YEAR:2022",
+  "records": []
+ },
+ "aggregates_fragile": {
+  "hitCount": 0,
+  "query": "ABSTRACT:\"marine\" AND ABSTRACT:\"aggregates\" AND (ABSTRACT:\"fragile\" OR ABSTRACT:\"fragmentation\") AND (ABSTRACT:\"sampling\" OR ABSTRACT:\"collection\") AND (ABSTRACT:\"image\" OR ABSTRACT:\"imaging\")",
+  "records": []
+ },
+ "agnostic": {
+  "hitCount": 0,
+  "query": "TITLE:\"agnostic biosignatures\"",
+  "records": []
+ },
+ "agnostic_bio": {
+  "hitCount": 3,
+  "query": "ABSTRACT:\"agnostic biosignatures\"",
+  "records": [
+   {
+    "abstractText": "The pursuit of understanding the origins of life (OoL) on and off Earth and the search for extraterrestrial life (ET) are central aspects of astrobiology. Despite the considerable efforts in both areas, more novel and multifaceted approaches are needed to address these profound questions with greater detail and with certainty. The complexity of the chemical milieu within ancient geological environments presents a diverse landscape where biomolecules and non-biomolecules interact. This interaction could lead to life as we know it, dominated by biomolecules, or to alternative forms of life where non-biomolecules could play a pivotal role. Such alternative forms of life could be found beyond Earth, i.e., on exoplanets and the moons of Jupiter and Saturn. Challenging the notion that all life, including ET life, must use the same building blocks as life on Earth, the concept of contingency-when expanded beyond its macroevolution interpretation-suggests that non-biomolecules may have played essential roles at the OoL. Here, we review the possible role of contingency and non-biomolecules at the OoL and synthesize a conceptual model formally linking contingency with non-biomolecular OoL theories. This model emphasizes the significance of considering the role of non-biomolecules both at the OoL on Earth or beyond, as well as their potential as agnostic biosignatures indicative of ET Life.",
+    "authorString": "Chandru K, Potiszil C, Jia TZ.",
+    "doi": "10.3390/life14091069",
+    "journal": "Life (Basel, Switzerland)",
+    "pmid": "39337854",
+    "pubYear": "2024",
+    "title": "Alternative Pathways in Astrobiology: Reviewing and Synthesizing Contingency and Non-Biomolecular Origins of Terrestrial and Extraterrestrial Life."
+   },
+   {
+    "abstractText": "Reviewed are three decades of synthetic biology research in our laboratory that has generated alternatives to standard DNA and RNA as possible informational systems to support Darwinian evolution, and therefore life, and to understand their natural history, on Earth and throughout the cosmos. From this, we have learned that: • the core structure of nucleic acids appears to be a natural outcome of non-biological chemical processes probably in constrained, intermittently irrigated, sub-aerial aquifers on the surfaces of rocky planets like Earth and/or Mars approximately 4.36 ± 0.05 billion years ago; • however, this core is not unique. Synthetic biology has generated many different molecular systems able to support the evolution of molecular information; • these alternatives to standard DNA and RNA support biotechnology, including DNA synthesis, human diagnostics, biomedical research and medicine; • in particular, they support laboratory <i>in vitro</i> evolution (LIVE) with performance to generate catalysts at least 10<sup>4</sup>-10<sup>5</sup> fold better than standard DNA libraries, enhancing access to receptors and catalysts on demand. Coupling nanostructures to the products of LIVE with expanded DNA offers new approaches for disease therapy; and • nevertheless, a polyelectrolyte structure and size regular building blocks are required for <i>any</i> informational polymer to support Darwinian evolution. These features serve as universal and agnostic biosignatures, useful for seeking life throughout the Solar System. This article is part of the theme issue 'Reactivity and mechanism in chemical and synthetic biology'.",
+    "authorString": "Benner SA.",
+    "doi": "10.1098/rstb.2022.0027",
+    "journal": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
+    "pmid": "36633284",
+    "pubYear": "2023",
+    "title": "Rethinking nucleic acids from their origins to their applications."
+   },
+   {
+    "abstractText": "Most strategies for life detection rely upon finding features known to be associated with terran life, such as particular classes of molecules. But life may be vastly different on other planets and moons, particularly as we expand our efforts to explore ocean worlds like Europa and Enceladus. We propose a new concept for life detection that harnesses the power of DNA sequencing to yield intricate informatics fingerprints, even for life that is not nucleic acid-based. The concept is based on the fact that folded nucleic acid structures (aptamers) have been shown to be capable of binding a wide variety of compounds, whether inorganic, organic, or polymeric, and irrespective of being from a biotic or abiotic source. Each nucleic acid sequence can be thought of as a code, and a combination of codes as a \"fingerprint.\" Over multiple analytes, the \"fingerprint\" of a non-terran sample can be analyzed by chemometric protocols to provide a classifier of molecular patterns and complexity. Ultimately the chemometric fingerprints of living systems, which may differ significantly from nonliving systems, could provide an empirical, agnostic means of detecting life. Because nucleic acids are exponentially amplified by the polymerase chain reaction, even very small input signals could be translated into a robust readable output. The derived sequences could be identified by a small, portable sequencing device or by capture and optical imaging on a DNA microarray. Without presupposing any particular molecular framework, this agnostic approach to life detection could be used from Mars to the far reaches of the Solar System, all within the framework of an instrument drawing little heat and power. Key Words: Agnostic biosignatures-Astrobiology-Chemometrics-DNA sequencing-Life detection-Proximity ligation assay. Astrobiology 18, 915-922.",
+    "authorString": "Johnson SS, Anslyn EV, Graham HV, Mahaffy PR, Ellington AD.",
+    "doi": "10.1089/ast.2017.1712",
+    "journal": "Astrobiology",
+    "pmid": "29634318",
+    "pubYear": "2018",
+    "title": "Fingerprinting Non-Terran Biosignatures."
+   }
+  ]
+ },
+ "amphiphiles2019": {
+  "hitCount": 1,
+  "query": "TITLE:\"Promotion of protocell self-assembly from mixed amphiphiles at the origin of life\"",
+  "records": [
+   {
+    "abstractText": "Vesicles formed from single-chain amphiphiles (SCAs) such as fatty acids probably played an important role in the origin of life. A major criticism of the hypothesis that life arose in an early ocean hydrothermal environment is that hot temperatures, large pH gradients, high salinity and abundant divalent cations should preclude vesicle formation. However, these arguments are based on model vesicles using 1-3 SCAs, even though Fischer-Tropsch-type synthesis under hydrothermal conditions produces a wide array of fatty acids and 1-alkanols, including abundant C<sub>10</sub>-C<sub>15</sub> compounds. Here, we show that mixtures of these C<sub>10</sub>-C<sub>15</sub> SCAs form vesicles in aqueous solutions between pH ~6.5 and >12 at modern seawater concentrations of NaCl, Mg<sup>2+</sup> and Ca<sup>2+</sup>. Adding C<sub>10</sub> isoprenoids improves vesicle stability even further. Vesicles form most readily at temperatures of ~70 °C and require salinity and strongly alkaline conditions to self-assemble. Thus, alkaline hydrothermal conditions not only permit protocell formation at the origin of life but actively favour it.",
+    "authorString": "Jordan SF, Rammu H, Zheludev IN, Hartley AM, Maréchal A, Lane N.",
+    "doi": "10.1038/s41559-019-1015-y",
+    "journal": "Nature ecology & evolution",
+    "pmid": "31686020",
+    "pubYear": "2019",
+    "title": "Promotion of protocell self-assembly from mixed amphiphiles at the origin of life."
+   }
+  ]
+ },
+ "coacervate2021": {
+  "hitCount": 1,
+  "query": "TITLE:\"Proliferating coacervate droplets as the missing link between chemistry and biology\"",
+  "records": [
+   {
+    "abstractText": "The hypothesis that prebiotic molecules were transformed into polymers that evolved into proliferating molecular assemblages and eventually a primitive cell was first proposed about 100 years ago. To the best of our knowledge, however, no model of a proliferating prebiotic system has yet been realised because different conditions are required for polymer generation and self-assembly. In this study, we identify conditions suitable for concurrent peptide generation and self-assembly, and we show how a proliferating peptide-based droplet could be created by using synthesised amino acid thioesters as prebiotic monomers. Oligopeptides generated from the monomers spontaneously formed droplets through liquid-liquid phase separation in water. The droplets underwent a steady growth-division cycle by periodic addition of monomers through autocatalytic self-reproduction. Heterogeneous enrichment of RNA and lipids within droplets enabled RNA to protect the droplet from dissolution by lipids. These results provide experimental constructs for origins-of-life research and open up directions in the development of peptide-based materials.",
+    "authorString": "Matsuo M, Kurihara K.",
+    "doi": "10.1038/s41467-021-25530-6",
+    "journal": "Nature communications",
+    "pmid": "34561428",
+    "pubYear": "2021",
+    "title": "Proliferating coacervate droplets as the missing link between chemistry and biology in the origins of life."
+   }
+  ]
+ },
+ "davies2009": {
+  "hitCount": 1,
+  "query": "TITLE:\"Signatures of a shadow biosphere\"",
+  "records": [
+   {
+    "abstractText": "Astrobiologists are aware that extraterrestrial life might differ from known life, and considerable thought has been given to possible signatures associated with weird forms of life on other planets. So far, however, very little attention has been paid to the possibility that our own planet might also host communities of weird life. If life arises readily in Earth-like conditions, as many astrobiologists contend, then it may well have formed many times on Earth itself, which raises the question whether one or more shadow biospheres have existed in the past or still exist today. In this paper, we discuss possible signatures of weird life and outline some simple strategies for seeking evidence of a shadow biosphere.",
+    "authorString": "Davies PC, Benner SA, Cleland CE, Lineweaver CH, McKay CP, Wolfe-Simon F.",
+    "doi": "10.1089/ast.2008.0251",
+    "journal": "Astrobiology",
+    "pmid": "19292603",
+    "pubYear": "2009",
+    "title": "Signatures of a shadow biosphere."
+   }
+  ]
+ },
+ "ecosystems": {
+  "hitCount": 1,
+  "query": "TITLE:\"autocatalytic chemical ecosystems\"",
+  "records": [
+   {
+    "abstractText": "Autocatalysis is thought to have played an important role in the earliest stages of the origin of life. An autocatalytic cycle (AC) is a set of reactions that results in stoichiometric increase in its constituent chemicals. When the reactions of multiple interacting ACs are active in a region of space, they can have interactions analogous to those between species in biological ecosystems. Prior studies of autocatalytic chemical ecosystems (ACEs) have suggested avenues for accumulating complexity, such as ecological succession, as well as obstacles such as competitive exclusion. We extend this ecological framework to investigate the effects of surface adsorption, desorption, and diffusion on ACE ecology. Simulating ACEs as particle-based stochastic reaction-diffusion systems in spatial environments-including open, two-dimensional reaction-diffusion systems and adsorptive mineral surfaces-we demonstrate that spatial structure can enhance ACE diversity by (i) permitting otherwise mutually exclusive ACs to coexist and (ii) subjecting new AC traits to selection.",
+    "authorString": "Plum AM, Kempes CP, Peng Z, Baum DA.",
+    "doi": "10.1038/s44260-025-00045-z",
+    "journal": "Npj complexity",
+    "pmid": "40621055",
+    "pubYear": "2025",
+    "title": "Spatial structure supports diversity in prebiotic autocatalytic chemical ecosystems."
+   }
+  ]
+ },
+ "ivan2026": {
+  "hitCount": 1,
+  "query": "EXT_ID:42766742 AND SRC:MED",
+  "records": [
+   {
+    "abstractText": "Inheritance is central to life, but its first chemical basis may have preceded the complex molecules that store genetic information in modern organisms. Molecules in autocatalytic chemical networks facilitate the formation of more instances of the same molecules. They have long been proposed as simpler candidates for primitive heredity, yet it has remained unclear how such systems could show stable, selectable variation rather than mere short-term adjustment to changing conditions. Here we show that two mutually interacting autocatalytic networks can form alternative stable chemical states, maintained by weak cross-catalysis and switched by environmental change when enclosed in reproducing compartments. Rare compartments dominated by the previously unfavored autocatalyst arise through stochastic partitioning at division and are then amplified by selection in a changed environment, producing an analog of genetic adaptation before template-based replication. The results suggest that primitive inheritance could have been attractor-based, collective, and chemical, rather than sequence-based from the outset. They also identify a concrete dynamical signature to seek in experimental systems chemistry: compartmentalized autocatalytic networks that retain memory of past states while remaining able to switch under selection. Such behavior would extend evolutionary reasoning to a pregenetic stage of life's origin and clarify how protocell-level evolution could begin before modern genes existed.",
+    "authorString": "Iván A, Szilágyi A, Szathmáry E.",
+    "doi": "10.1073/pnas.2621400123",
+    "pmid": "42766742",
+    "pubYear": "2026",
+    "title": "Bistability of compartmentalized autocatalytic systems at the dawn of hereditary variation."
+   }
+  ]
+ },
+ "kamchatka": {
+  "hitCount": 1,
+  "query": "ABSTRACT:\"Kamchatka\" AND ABSTRACT:\"hot spring\" AND (ABSTRACT:\"origin of life\" OR ABSTRACT:\"prebiotic\")",
+  "records": [
+   {
+    "abstractText": "This article is a brief review of research in the Kamchatka geothermal region initiated by David Deamer and the author in 1999. Results obtained over the last 20 years are described, including a seminal experiment in which biologically important organic compounds were dispersed in a hot spring to determine their fate. Other investigations include ionic and organic composition of hydrothermal water, the source of hydrothermally generated oil, and pressure-temperature oscillations in hydrothermal systems. The relation of these results to research on the origin of life is discussed.",
+    "authorString": "Kompanichenko VN.",
+    "doi": "10.3390/life9020041",
+    "journal": "Life (Basel, Switzerland)",
+    "pmid": "31100955",
+    "pubYear": "2019",
+    "title": "Exploring the Kamchatka Geothermal Region in the Context of Life's Beginning."
+   }
+  ]
+ },
+ "kamchatka_exp": {
+  "hitCount": 0,
+  "query": "ABSTRACT:\"Kamchatka\" AND (ABSTRACT:\"organic compounds\" OR ABSTRACT:\"polymer\") AND ABSTRACT:\"hot spring\" AND PUB_YEAR:[2003 TO 2012]",
+  "records": []
+ },
+ "luisi": {
+  "hitCount": 0,
+  "query": "AUTH:\"Luisi PL\" AND (TITLE:\"autopoiesis\" OR TITLE:\"life\" OR TITLE:\"reproduction\") AND PUB_YEAR:[2015 TO 2023]",
+  "records": []
+ },
+ "luisi_autopoiesis": {
+  "hitCount": 4,
+  "query": "AUTH:\"Luisi\" AND ABSTRACT:\"autopoiesis\"",
+  "records": [
+   {
+    "abstractText": "It is argued that closed, cell-like compartments, may have existed in prebiotic time, showing a simplified metabolism which was bringing about a primitive form of stationary state- a kind of homeostasis. The autopoietic primitive cell can be taken as an example and there are preliminary experimental data supporting the possible existence of this primitive form of cell activity. The genetic code permits, among other things, the continuous self-reproduction of proteins; enzymic proteins permit the synthesis of nucleic acids, and in this way there is a perfect recycling between the two most important classes of biopolymers in our life. On the other hand, the genetic code is a complex machinery, which cannot be posed at the very early time of the origin of life. And the question then arises, whether some form of alternative beginning, prior to the genetic code, would have been possible: and this is the core of the question asked. Is something with the flavor of early life conceivable, prior to the genetic code? My answer is positive, although I am too well aware that the term \"conceivable\" does not mean that this something is easily to be performed experimentally. To illustrate my answer, I would first go back to the operational description of cellular life as given by the theory of autopoiesis. Accordingly, a living cell is an open system capable of self-maintenance, due to a process of internal self-regeneration of the components, all within a boundary which is itself product from within. This is a universal code, valid not only for a cell, but for any living macroscopic entity, as no living system exists on Earth which does not obey this principle. In this definition (or better operational description) there is no mention of DNA or genetic code. I added in that definition the term \"open system\"-which is not present in the primary literature (Varela, et al., 1974) to make clear that every living system is indeed an open system-without this addition, it may seem that with autopoiesis we are dealing with a perpetuum mobile, against the second principle of thermodynamics. Now consider the following figure (Fig. 1). It represents in a very schematic form a cell, as an open system, with a semipermeable membrane constituted by the chemical S, which permits the entrance of the nutrient A and the elimination of the decay product P. A is transformed inside the cell into S by a chemical reaction characterized by kgen, and S can be transformed into P by the reaction kdec. The two reactions actually may represent two entire families of reaction, in the sense that one can envisage several A and several S and several P.",
+    "authorString": "Luisi PL.",
+    "doi": "10.1007/s11084-014-9388-z",
+    "journal": "Origins of life and evolution of the biosphere : the journal of the International Society for the Study of the Origin of Life",
+    "pmid": "25585801",
+    "pubYear": "2014",
+    "title": "The minimal autopoietic unit."
+   },
+   {
+    "abstractText": "This paper examines two questions related to autopoiesis as a theory for minimal life: (i) the relation between autopoiesis and cognition; and (ii) the question as to whether autopoiesis is the necessary and sufficient condition for life. First, we consider the concept of cognition in the spirit of Maturana and Varela: in contradistinction to the representationalistic point of view, cognition is construed as interaction between and mutual definition of a living unit and its environment. The most direct form of cognition for a cell is thus metabolism itself, which necessarily implies exchange with the environment and therefore a simultaneous coming to being for the organism and for the environment. A second level of cognition is recognized in the adaptation of the living unit to new foreign molecules, by way of a change in its metabolic pattern. We draw here an analogy with the ideas developed by Piaget, who recognizes in cognition the two distinct steps of assimilation and accommodation. While assimilation is the equivalent of uptake and exchange of usual metabolites, accommodation corresponds to biological adaptation, which in turn is the basis for evolution. By comparing a micro-organism with a vesicle that uptakes a precursor for its own self-reproduction, we arrive at the conclusion that (a) the very lowest level of cognition is the condition for life, and (b) the lowest level of cognition does not reduce to the lowest level of autopoiesis. As a consequence, autopoiesis alone is only a necessary, but not sufficient, condition for life. The broader consequences of this analysis of cognition for minimal living systems are considered.",
+    "authorString": "Bitbol M, Luisi PL.",
+    "doi": "10.1098/rsif.2004.0012",
+    "journal": "Journal of the Royal Society, Interface",
+    "pmid": "16849156",
+    "pubYear": "2004",
+    "title": "Autopoiesis with or without cognition: defining life at its edge."
+   },
+   {
+    "abstractText": "The aim of the paper is to review critically the notion of autopoiesis as presented by Maturana and Varela. In particular, recognizing that there are difficulties in obtaining a complete and clear picture from the primary literature, an effort is made to present a coherent view-also based on many years of personal contact with Francisco Varela. The paper begins with a few historical notes to highlight the cultural background from which the notion of autopoiesis arose. The basic principles of autopoiesis as a theory of cellular life are then described, emphasizing also what autopoiesis is not: not an abstract theory, not a concept of artificial life, not a theory about the origin of life-but rather a pragmatic blueprint of life based on cellular life. It shown how this view leads to a conceptually clear definition of minimal life and to a logical link with related notions, such as self-organization, emergence, biological autonomy, auto-referentiality, and interactions with the environment. The perturbations brought about by the environment are seen as changes selected and triggered by the inner organization of the living. These selective coupling interactions impart meaning to the minimal life and are thus defined by Maturana and Varela with the arguable term of \"cognition\". This particular view on the mutual interactions between living organism and environment leads these authors to the notion of \"enaction\", and to the surprising view that autopoiesis and cognition are two complementary, and in a way equivalent, aspects of life. It is then shown how cognition, so defined, permits us to build a bridge between biology and cognitive science. Autopoiesis also allows one to conceive chemical models of minimal cellular life that can be implemented experimentally. The corresponding work on \"chemical autopoiesis\" is then reviewed. The surprising impact of autopoiesis in the social sciences (\"social autopoiesis\") is also briefly discussed. This review also comments on why the theory of autopoiesis had, and still has, a difficult time being accepted into the mainstream of life-science research. Finally, it is pointed out that the new interest in system biology and complexity theories may lead to a reappraisal of autopoiesis and related notions, as outlined also by other authors, such as Tibor Ganti and Stuart Kauffmann.",
+    "authorString": "Luisi PL.",
+    "doi": "10.1007/s00114-002-0389-9",
+    "journal": "Die Naturwissenschaften",
+    "pmid": "12590297",
+    "pubYear": "2003",
+    "title": "Autopoiesis: a review and a reappraisal."
+   },
+   {
+    "abstractText": "Spherical bounded structures such as those formed by surfactant aggregates (mostly micelles and vesicles), with an inside that is chemically and physically different from the outside medium, can be seen as primitive cell models. As such, they are fundamental structures for the theory of autopoiesis as originally formulated by Varela and Maturana. In particular, since self-reproduction is a very important feature of minimal cellular life, the study of self-reproduction of micelles and vesicles represents a quite challenging bio-mimetic approach. Our laboratory has put much effort in recent years into implementing self-reproduction of vesicles as models for self-reproduction of cellular bounded structures, and this article is a further contribution in this direction. In particular, we deal with the so-called matrix effect of vesicles, related to the fact that when fresh surfactant is added to an aqueous solution containing preformed vesicles of a very narrow size distribution, the newly formed vesicles (instead of being polydisperse, as is usually the case) have dimensions very close to those of the preformed ones. In practice, this corresponds to a mechanism of reproduction of vesicles of the same size. In this article, the matrix effect is re-elaborated in the perspective of the origin of life, and in particular in terms of the prebiotic mechanisms that might permit the growth and reproduction of vesicles. The data are analyzed by dynamic light scattering with a new program that permits the calculation of the number-weighted size distribution. It is shown that, on adding a stoichiometric amount of oleate micelles to preformed oleate vesicles extruded at 50 and 100 nm, the final distribution contains about twice the initial number of particles, centered around 50 and 100 nm. The same holds when oleate is added to preformed phospholipid liposomes. By contrast, when the same amount of oleate is added to an aqueous solution (as a control experiment), a very broad distribution ranging between 20 and 1000 nm is obtained. The data can then be seen as a kind of reproduction of the same size vesicles, and the argument is advanced that this may correspond to a simple prebiotic mechanism of vesicle multiplication in prebiotic times, when only physical forces might be responsible for the basic mechanisms of early protocell growth and division. Preliminary data also show that repeated addition of oleate maintains the same basic initial features, and that surfactants other than oleate also respect the reproductive mode of the matrix effect.",
+    "authorString": "Luisi PL, Rasi PS, Mavelli F.",
+    "doi": "10.1162/1064546041255601",
+    "journal": "Artificial life",
+    "pmid": "15245629",
+    "pubYear": "2004",
+    "title": "A possible route to prebiotic vesicle reproduction."
+   }
+  ]
+ },
+ "luisi_life": {
+  "hitCount": 11,
+  "query": "AUTH:\"Luisi\" AND ABSTRACT:\"reproduction\" AND ABSTRACT:\"life\"",
+  "records": [
+   {
+    "abstractText": "Adolescence is a critical period of physical, psychological, and social development that shapes health trajectories across the life course. Despite its importance, adolescent health remains insufficiently prioritized within healthcare systems, while young people face increasingly complex challenges, including mental health disorders, sexually transmitted infections, social inequalities, climate change, and the deep influence of digital technologies. Although technology offers unprecedented opportunities to improve access to health information and care, it also introduces new risks that require coordinated, evidence-based responses. This position statement and its accompanying recommendations draw on the proceedings of an international workshop held in Athens in November 2025, organized by the International Academy of Human Reproduction and endorsed by leading international scientific societies. The statement addresses the biological, psychological, social, and gynecological challenges affecting adolescents in an evolving technological landscape. Its recommendations emphasize adolescent-responsive health systems, meaningful youth engagement, equitable access to care, and multidisciplinary collaboration. Investing in adolescent health represents a strategic priority, generating immediate benefits during adolescence while improving adult health and promoting better outcomes for future generations.",
+    "authorString": "Genazzani AR, Fidecicchi T, Birkhaeuser M, Deligeoroglou E, Dural Ö, Kumari S, Labovsky M, Romano M, Bacopoulou F, Berga S, Bhutta ZA, Bitzer J, Bumbuliene Z, Caretto M, Chrousos GP, Dei M, Di Renzo G, Fisher AD, Flück CE, Fulghesu AM, Genazzani AD, Jorgensen MS, Lopez-Bermejo A, Luisi S, Meczekalski B, Mettler L, Nappi RE, Orwig K, Pkhaladze L, Schenker I, Schenker J, Stankovic Z, Sultan C, Tsitsika A, Vannuccini S, Vujovic S, Yoldemir T, Chedraui P, Kihara A.",
+    "doi": "10.1080/09513590.2026.2758440",
+    "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
+    "pmid": "43006798",
+    "pubYear": "2026",
+    "title": "Promoting physical, mental, and social health during adolescence: a position statement and recommendations."
+   },
+   {
+    "abstractText": "How did primitive living cells originate? The formation of early cells, which were probably solute-filled vesicles capable of performing a rudimentary metabolism (and possibly self-reproduction), is still one of the big unsolved questions in origin of life. We have recently used lipid vesicles (liposomes) as primitive cell models, aiming at the study of the physical mechanisms for macromolecules encapsulation. We have reported that proteins and ribosomes can be encapsulated very efficiently, against statistical expectations, inside a small number of liposomes. Moreover the transcription-translation mixture, which realistically mimics a sort of minimal metabolic network, can be functionally reconstituted in liposomes owing to a self-concentration mechanism. Here we firstly summarize the recent advancements in this research line, highlighting how these results open a new vista on the phenomena that could have been important for the formation of functional primitive cells. Then, we present new evidences on the non-random entrapment of macromolecules (proteins, dextrans) in phospholipid vesicle, and in particular we show how enzymatic reactions can be accelerated because of the enhancement of their concentration inside liposomes.",
+    "authorString": "D'Aguanno E, Altamura E, Mavelli F, Fahr A, Stano P, Luisi PL.",
+    "doi": "10.3390/life5010969",
+    "journal": "Life (Basel, Switzerland)",
+    "pmid": "25793278",
+    "pubYear": "2015",
+    "title": "Physical Routes to Primitive Cells: An Experimental Model Based on the Spontaneous Entrapment of Enzymes inside Micrometer-Sized Liposomes."
+   },
+   {
+    "abstractText": "It is argued that closed, cell-like compartments, may have existed in prebiotic time, showing a simplified metabolism which was bringing about a primitive form of stationary state- a kind of homeostasis. The autopoietic primitive cell can be taken as an example and there are preliminary experimental data supporting the possible existence of this primitive form of cell activity. The genetic code permits, among other things, the continuous self-reproduction of proteins; enzymic proteins permit the synthesis of nucleic acids, and in this way there is a perfect recycling between the two most important classes of biopolymers in our life. On the other hand, the genetic code is a complex machinery, which cannot be posed at the very early time of the origin of life. And the question then arises, whether some form of alternative beginning, prior to the genetic code, would have been possible: and this is the core of the question asked. Is something with the flavor of early life conceivable, prior to the genetic code? My answer is positive, although I am too well aware that the term \"conceivable\" does not mean that this something is easily to be performed experimentally. To illustrate my answer, I would first go back to the operational description of cellular life as given by the theory of autopoiesis. Accordingly, a living cell is an open system capable of self-maintenance, due to a process of internal self-regeneration of the components, all within a boundary which is itself product from within. This is a universal code, valid not only for a cell, but for any living macroscopic entity, as no living system exists on Earth which does not obey this principle. In this definition (or better operational description) there is no mention of DNA or genetic code. I added in that definition the term \"open system\"-which is not present in the primary literature (Varela, et al., 1974) to make clear that every living system is indeed an open system-without this addition, it may seem that with autopoiesis we are dealing with a perpetuum mobile, against the second principle of thermodynamics. Now consider the following figure (Fig. 1). It represents in a very schematic form a cell, as an open system, with a semipermeable membrane constituted by the chemical S, which permits the entrance of the nutrient A and the elimination of the decay product P. A is transformed inside the cell into S by a chemical reaction characterized by kgen, and S can be transformed into P by the reaction kdec. The two reactions actually may represent two entire families of reaction, in the sense that one can envisage several A and several S and several P.",
+    "authorString": "Luisi PL.",
+    "doi": "10.1007/s11084-014-9388-z",
+    "journal": "Origins of life and evolution of the biosphere : the journal of the International Society for the Study of the Origin of Life",
+    "pmid": "25585801",
+    "pubYear": "2014",
+    "title": "The minimal autopoietic unit."
+   },
+   {
+    "abstractText": "The spontaneous formation of lipid vesicles, in particular fatty acid vesicles, is considered an important physical process at the roots of cellular life. It has been demonstrated previously that the addition of fatty acid micelles to preformed vesicles induces vesicle self-reproduction by a growth-division mechanism. Despite multiple experimental efforts, it remains unresolved how vesicles rearrange upon the addition of fresh membrane-forming compounds, and whether solutes that are initially encapsulated inside the mother vesicles are evenly redistributed among the daughter ones. Here we investigate the growth-division of 1-palmitoyl-2-oleoyl-sn-glycero-3-phosphatidylcholine (POPC) vesicles, which, following the addition of oleate micelles, form mixed oleate/POPC vesicles. Our approach is based on free-flow electrophoresis (FFE) and cryogenic transmission electronmicroscopy (cryo-TEM). Two new features emerge from this study. FFE analysis unexpectedly reveals that the uptake of oleate micelles by POPC vesicles follows two different pathways depending on the micelles/vesicles ratio. At low oleate molar fractions (<0.35), plain incorporation of oleate into pre-existing POPC vesicles is our dominant observation. In contrast, oleate-rich and oleate-poor daughter vesicles are generated from parent POPC vesicles when the oleate molar fraction exceeds 0.35. Cryo-TEM reveals that when ferritin-filled vesicles grow and divide, some vesicles contain ferritin at increased concentrations, others are empty. Intriguingly, in some cases, ferritin appears to be highly concentrated inside the vesicles. These observations imply a specific redistribution (partitioning) of encapsulated solutes among nascent vesicles during the growth-division steps. We have interpreted our observations by assuming that freshly added oleate molecules are taken-up preferentially (cooperatively) by oleate-rich membrane regions that form spontaneously in POPC/oleate vesicles when a certain threshold (oleate molar fraction ca. 0.35) is surpassed. The proposed cooperative mechanism could be based on differential microscopic constants for oleate/oleic acid dynamics in oleate-rich and oleate-poor membrane regions, which eventually generate populations of oleate-rich and oleate-poor vesicles.",
+    "authorString": "Pereira de Souza T, Holzer M, Stano P, Steiniger F, May S, Schubert R, Fahr A, Luisi PL.",
+    "doi": "10.1021/acs.jpcb.5b05057",
+    "journal": "The journal of physical chemistry. B",
+    "pmid": "26340300",
+    "pubYear": "2015",
+    "title": "New Insights into the Growth and Transformation of Vesicles: A Free-Flow Electrophoresis Study."
+   },
+   {
+    "abstractText": "Menopause is defined by world health organization (WHO) as the permanent cessation of menstruating resulting from a loss of ovarian follicular activity, after one year of amenorrhea. It signifies the last menstrual cycle and the end of women's fertile and reproductive life. The average age for a women to undergo menopause is 51 years; unlike menarche, whose average age has decreased over the past decades, the age of menopause has remained unchanged. We can distinguish: 1) premenopause, the time interval leading up to menopause; 2) climacteric, the time interval between the reproductive e non-reproductive life; 3) premature menopause, that occurs in 1% of women. Menopause can also be induced iatrogenically as a result of surgery, medical therapy, chemotherapy and radiotherapy. Beyond the life the number of oocytes falls until there are no more suitable follicles for reproduction and the menopause ensues. At the same time, the ability of the ovary to produce hormones falls, leading to an increasing pulsatile release of FSH in order to stimulate the ovary to produce oestrogens. Menopause is characterized by different symptoms such as hot flushes, night sweats, dispareunia, prolapse, vulval itching due to vaginal atrophy and dryness, urinary incontinence, dysuria, and also the psychological aspects don't should be underestimated because of many women suffer of depression, mood instability, insomnia, fatigue and decreased libido. Long term symptoms include osteoporosis, cardiovascular and neuro-degenerative diseases. The main aim of different treatments was symptoms relief. Pharmacological agents and psychological support represent the goal for menopause treatment.",
+    "authorString": "Luisi S, Orlandini C, Biliotti G, Scolaro V, De Felice G, Regini C, Petraglia F.",
+    "doi": "",
+    "journal": "Minerva ginecologica",
+    "pmid": "24346249",
+    "pubYear": "2013",
+    "title": "Hormone replacement therapy in menopause and in premature ovarian insufficiency."
+   }
+  ]
+ },
+ "nchem2024": {
+  "hitCount": 1,
+  "query": "TITLE:\"Small-molecule autocatalysis drives compartment growth, competition and reproduction\"",
+  "records": [
+   {
+    "abstractText": "Sustained autocatalysis coupled to compartment growth and division is a key step in the origin of life, but an experimental demonstration of this phenomenon in an artificial system has previously proven elusive. We show that autocatalytic reactions within compartments-when autocatalysis, and reactant and solvent exchange outpace product exchange-drive osmosis and diffusion, resulting in compartment growth. We demonstrate, using the formose reaction compartmentalized in aqueous droplets in an emulsion, that compartment volume can more than double. Competition for a common reactant (formaldehyde) causes variation in droplet growth rate based on the composition of the surrounding droplets. These growth rate variations are partially transmitted after selective division of the largest droplets by shearing, which converts growth-rate differences into differences in droplet frequency. This shows how a combination of properties of living systems (growth, division, variation, competition, rudimentary heredity and selection) can arise from simple physical-chemical processes and may have paved the way for the emergence of evolution by natural selection.",
+    "authorString": "Lu H, Blokhuis A, Turk-MacLeod R, Karuppusamy J, Franconi A, Woronoff G, Jeancolas C, Abrishamkar A, Loire E, Ferrage F, Pelupessy P, Jullien L, Szathmary E, Nghe P, Griffiths AD.",
+    "doi": "10.1038/s41557-023-01276-0",
+    "journal": "Nature chemistry",
+    "pmid": "37550391",
+    "pubYear": "2024",
+    "title": "Small-molecule autocatalysis drives compartment growth, competition and reproduction."
+   }
+  ]
+ },
+ "prelife": {
+  "hitCount": 5,
+  "query": "TITLE:\"prelife\" OR TITLE:\"pre-life\" OR TITLE:\"prelife model\"",
+  "records": [
+   {
+    "abstractText": "<h4>Study question</h4>Can we develop a preconception lifestyle programme for couples undergoing IVF that is in line with their needs.<h4>Summary answer</h4>A mobile preconception lifestyle programme was systematically developed based on expert opinion, literature and needs of IVF-patients.<h4>What is known already</h4>A healthy lifestyle prior to conception is not only beneficial for the general health of couples, but evidence on its importance for their reproductive health and the health of their children is also emerging. So far, the vast majority of fertility clinics do not offer a lifestyle programme for couples undergoing IVF. Therefore, the present study aimed to develop a lifestyle programme for IVF-couples.<h4>Study design, size, duration</h4>The development of the PreLiFe-programme was guided by the steps of the Medical Research Council (MRC) framework for developing complex interventions, a systematic approach for developing theory- and evidence-based health promotion interventions.<h4>Participants/materials, settings, methods</h4>First, the evidence base on lifestyle programmes for IVF-couples was reviewed. Second, several iterations between an expert panel, the literature, and quantitative and qualitative data from IVF-patients identified the content, the format, behaviour change techniques and theory of the programme. Third, the PreLiFe-programme was produced and the expected process and outcomes of a randomized controlled trial assessing it were modelled. Finally, user tests among experts and patients and pilot tests among patients were conducted.<h4>Main results and role of chance</h4>The finally developed PreLiFe-programme is a mobile application to be used autonomously by both partners of IVF-couples during the first year of IVF, in combination with motivational interviewing over the telephone every three months (i.e. blended care). The PreLiFe-programme provides advice and skills training on physical activity, diet and mindfulness based stress reduction and is in part tailored based on monitoring and tracking the lifestyle of patients. Based on the literature the expert panel considers it plausible that all three components contribute to IVF-success rates. The PreLiFe-programme is likely to be acceptable to patients as it meets the need of patients for lifestyle advice and treatment information.<h4>Limitations, reason for caution</h4>The pilot in IVF-couples had a 3-month duration. The feasibility of the PreLiFe-programme in other infertile populations and/or upon longer use is yet to be examined. Whether the PreLiFe-programme effectively improves lifestyle and IVF-success rates is currently being examined in a trial randomizing heterosexual couples starting IVF to the PreLiFe-programme or an attention-control group for 12 months.<h4>Wider implications of the findings</h4>If the PreLiFe-programme improves lifestyle and the chance of IVF-success, it will be a powerful tool and provide guidance for implementing lifestyle programmes in fertility clinics.<h4>Study funding/competing interest(s)</h4>Funded by the Research Foundation Flanders (FWO-TBM (Applied Biomedical Research with a Primary Social finality); reference: T005417N). The authors have no conflict of interest to report.<h4>Trial registration number</h4>NCT03790449.",
+    "authorString": "Boedt T, Matthys C, Lie Fong S, De Neubourg D, Vereeck S, Seghers J, Van der Gucht K, Weyn B, Geerts D, Spiessens C, Dancet EAF.",
+    "doi": "10.1093/humrep/deab166",
+    "journal": "Human reproduction (Oxford, England)",
+    "pmid": "34379119",
+    "pubYear": "2021",
+    "title": "Systematic development of a mobile preconception lifestyle programme for couples undergoing IVF: the PreLiFe-programme."
+   },
+   {
+    "abstractText": "<h4>Introduction</h4>Infertility and in vitro fertilisation (IVF; with or without intracytoplasmic sperm injection) result in considerable emotional and financial burden. Increasing evidence suggests that lifestyle factors, including diet, physical activity and personal well-being, are associated with IVF-success rates. Currently, IVF is not routinely combined with a lifestyle programme. The preconception lifestyle (PreLiFe) randomised controlled trial (RCT) assesses the effects of a new mobile PreLiFe programme in couples undergoing IVF.<h4>Methods and analysis</h4>A multicentre RCT including 460 heterosexual couples starting IVF in Belgian fertility clinics. IVF couples are randomised between an attention control group or the PreLiFe programme for a period of 12 months or until an ongoing pregnancy is confirmed by ultrasound. The attention control programme includes a mobile application with treatment information (ie, appointments and medication instructions) in addition to standard care. The PreLiFe programme includes a mobile application with the same treatment information in combination with a lifestyle programme. This new lifestyle programme includes tailored advice and skills training on diet, physical activity and mindfulness in combination with text messages and telephone interaction with a healthcare professional trained in motivational interviewing. The primary outcome of this RCT is the cumulative ongoing pregnancy rate within 12 months after randomisation. Secondary outcomes include changes in diet, physical activity, emotional distress, body mass index, waist circumference, quality of life and other reproductive outcomes including IVF discontinuation, clinical pregnancy rate and time to pregnancy. Additionally, partner support and the feasibility (use and acceptability) of the PreLiFe programme will be evaluated in the intervention group. Analysis will be according to intention to treat.<h4>Ethics and dissemination</h4>This study has been approved by the Medical Ethical Committee of the Leuven University Hospital (Belgium) and the other recruiting clinics. The findings of this RCT will be disseminated through presentations at international scientific meetings and peer-reviewed publications.<h4>Trial registration number</h4>NCT03790449; Pre-results.",
+    "authorString": "Boedt T, Dancet E, Lie Fong S, Peeraer K, De Neubourg D, Pelckmans S, van de Vijver A, Seghers J, Van der Gucht K, Van Calster B, Spiessens C, Matthys C.",
+    "doi": "10.1136/bmjopen-2019-029665",
+    "journal": "BMJ open",
+    "pmid": "31366659",
+    "pubYear": "2019",
+    "title": "Effectiveness of a mobile preconception lifestyle programme in couples undergoing in vitro fertilisation (IVF): the protocol for the PreLiFe randomised controlled trial (PreLiFe-RCT)."
+   },
+   {
+    "abstractText": "Two studies investigated children's reasoning about their mental and bodily states during the time prior to biological conception-\"prelife.\" By exploring prelife beliefs in 5- to 12-year-olds (N = 283) from two distinct cultures (urban Ecuadorians, rural indigenous Shuar), the studies aimed to uncover children's untutored intuitions about the essential features of persons. Results showed that with age, children judged fewer mental and bodily states to be functional during prelife. However, children from both cultures continued to privilege the functionality of certain mental states (i.e., emotions, desires) relative to bodily states (i.e., biological, psychobiological, perceptual states). Results converge with afterlife research and suggest that there is an unlearned cognitive tendency to view emotions and desires as the eternal core of personhood.",
+    "authorString": "Emmons NA, Kelemen D.",
+    "doi": "10.1111/cdev.12220",
+    "journal": "Child development",
+    "pmid": "24433260",
+    "pubYear": "2014",
+    "title": "The development of children's prelife reasoning: evidence from two cultures."
+   },
+   {
+    "abstractText": "Life is based on replication and evolution. But replication cannot be taken for granted. We must ask what there was prior to replication and evolution. How does evolution begin? We have proposed prelife as a generative system that produces information and diversity in the absence of replication. We model prelife as a binary soup of active monomers that form random polymers. 'Prevolutionary' dynamics can have mutation and selection prior to replication. Some sequences might have catalytic activity, thereby enhancing the rates of certain prelife reactions. We study the selection criteria for these prelife catalysts. Their catalytic efficiency must be above certain critical values. We find a maintenance threshold and an initiation threshold. The former is a linear function of sequence length, and the latter is an exponential function of sequence length. Therefore, it is extremely hard to select for prelife catalysts that have long sequences. We compare prelife catalysis with a simple model for replication. Assuming fast template-based elongation reactions, we can show that replicators have selection thresholds that are independent of their sequence length. Our calculation demonstrates the efficiency of replication and provides an explanation of why replication was selected over other forms of prelife catalysis.",
+    "authorString": "Ohtsuki H, Nowak MA.",
+    "doi": "10.1098/rspb.2009.1136",
+    "journal": "Proceedings. Biological sciences",
+    "pmid": "19692408",
+    "pubYear": "2009",
+    "title": "Prelife catalysts and replicators."
+   }
+  ]
+ }
+}

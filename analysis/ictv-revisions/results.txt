@@ -1,0 +1,126 @@
+Run of analysis/ictv_revisions.py on 1 December 2026, Python 3.14.7, on the twelve lists whose SHA-256 sums are in the script and were checked by it before computing.
+
+Master species lists of the ICTV, 2015 to 2025; species per list: 2015 3704, 2016 4404, 2017 4853, 2018a 4958, 2018b 5560, 2019 6590, 2020 9110, 2021 10434, 2022 11273, 2023 14690, 2024 16213, 2025 17554
+
+Per pair: followed / species in the earlier list; then per rank division:union (taxa), first, unassigned, moved (species)
+2015 >2016   3512/ 3704 ( 95%) | rea 0:0 f0 u0 m0 | kin 0:0 f0 u0 m0 | phy 0:0 f0 u0 m0 | cla 0:0 f0 u0 m0 | ord 0:0 f58 u1 m0 | fam 2:0 f0 u0 m11
+2016 >2017   4319/ 4404 ( 98%) | rea 0:0 f0 u0 m0 | kin 0:0 f0 u0 m0 | phy 0:0 f0 u0 m0 | cla 0:0 f0 u0 m0 | ord 0:0 f179 u0 m0 | fam 2:0 f20 u0 m21
+2017 >2018a  4808/ 4853 ( 99%) | rea 0:0 f0 u0 m0 | kin 0:0 f0 u0 m0 | phy 0:0 f418 u0 m0 | cla 0:0 f418 u0 m0 | ord 0:0 f58 u0 m0 | fam 2:0 f4 u0 m9
+2018a>2018b  4891/ 4958 ( 99%) | rea 0:0 f1957 u0 m0 | kin 0:0 f0 u0 m0 | phy 0:0 f0 u0 m0 | cla 0:0 f0 u0 m0 | ord 0:0 f0 u0 m0 | fam 5:2 f11 u0 m71
+2018b>2019   5462/ 5560 ( 98%) | rea 0:0 f2930 u33 m0 | kin 0:0 f5044 u0 m0 | phy 0:0 f4453 u0 m0 | cla 0:0 f4453 u0 m0 | ord 0:0 f2251 u0 m0 | fam 5:2 f5 u1 m119
+2019 >2020   6337/ 6590 ( 96%) | rea 0:0 f11 u0 m0 | kin 0:0 f11 u0 m0 | phy 1:1 f11 u0 m38 | cla 1:1 f100 u0 m38 | ord 1:1 f88 u0 m38 | fam 5:4 f0 u0 m73
+2020 >2021   5734/ 9110 ( 63%) | rea 0:0 f0 u0 m0 | kin 0:0 f0 u0 m0 | phy 0:0 f0 u0 m0 | cla 0:0 f0 u0 m0 | ord 0:0 f0 u106 m0 | fam 2:0 f0 u57 m51
+2021 >2022  10415/10434 (100%) | rea 0:0 f1 u0 m0 | kin 0:0 f1 u0 m0 | phy 0:0 f1 u0 m0 | cla 0:0 f1 u0 m0 | ord 0:0 f1 u0 m0 | fam 0:0 f37 u0 m0
+2022 >2023  11141/11273 ( 99%) | rea 0:0 f0 u0 m0 | kin 0:0 f0 u0 m0 | phy 1:1 f1 u0 m1 | cla 1:1 f1 u0 m1 | ord 3:1 f2 u0 m272 | fam 4:1 f41 u0 m12
+2023 >2024  14651/14690 (100%) | rea 1:0 f173 u0 m9 | kin 1:0 f173 u0 m15 | phy 1:0 f174 u0 m15 | cla 1:0 f175 u0 m26 | ord 0:0 f880 u0 m0 | fam 1:1 f409 u56 m159
+2024 >2025  16199/16213 (100%) | rea 1:0 f0 u0 m103 | kin 0:0 f10 u0 m0 | phy 0:0 f10 u0 m0 | cla 1:1 f11 u0 m73 | ord 2:0 f11 u0 m80 | fam 5:0 f38 u0 m77
+
+Totals over all pairs, ranks above the genus
+rank     divisions unions    first  to a new rank  unassigned   moved
+realm            2      0     5072           1957          33     112
+kingdom          1      0     5239           5044           0      15
+phylum           3      2     5068            418           0      54
+class            4      3     5159            418           0     138
+order            6      2     3528              0         107     390
+family          33     10      565              0         114     603
+all             49     17    24631                               1312
+
+Placements reopened: species followed whose taxon changed at one rank or more above the genus, other than by a first assignment or a rename of the taxon
+  2015 >2016     11 of  3512   0.31%
+  2016 >2017     21 of  4319   0.49%
+  2017 >2018a     9 of  4808   0.19%
+  2018a>2018b    71 of  4891   1.45%
+  2018b>2019    119 of  5462   2.18%
+  2019 >2020    111 of  6337   1.75%
+  2020 >2021     51 of  5734   0.89%
+  2021 >2022      0 of 10415   0.00%
+  2022 >2023    282 of 11141   2.53%
+  2023 >2024    195 of 14651   1.33%
+  2024 >2025    237 of 16199   1.46%
+  all pairs    1107 of 87469   1.27% per release
+
+The realm, the highest rank: divisions, unions and renames of realms
+  2023>2024  division Varidnaviria     Singelaviria 9, Varidnaviria 279
+  2024>2025  division Monodnaviria     Efunaviria 61, Floreoviria 2301, Pleomoviria 21, Volvereviria 21
+  realms per list: 2015 0, 2016 0, 2017 0, 2018a 0, 2018b 1, 2019 4, 2020 6, 2021 6, 2022 6, 2023 6, 2024 7, 2025 10
+  realms in 2025: Adnaviria, Duplodnaviria, Efunaviria, Floreoviria, Pleomoviria, Riboviria, Ribozyviria, Singelaviria, Varidnaviria, Volvereviria
+  species leaving a realm for no realm, by the family they were in:
+    2018b>2019 Avsunviroidae 4, Deltavirus 1, Pospiviroidae 28
+  species of the viroid families moved between them or out of them:
+    0
+
+The groups this paper relies on: realm / kingdom / phylum / class / order / family of their species, per list
+  viroids
+    2015   32 species  - / - / - / - / - / Avsunviroidae (4); - / - / - / - / - / Pospiviroidae (28)
+    2016   32 species  - / - / - / - / - / Avsunviroidae (4); - / - / - / - / - / Pospiviroidae (28)
+    2017   32 species  - / - / - / - / - / Avsunviroidae (4); - / - / - / - / - / Pospiviroidae (28)
+    2018a  32 species  - / - / - / - / - / Avsunviroidae (4); - / - / - / - / - / Pospiviroidae (28)
+    2018b  32 species  Riboviria / - / - / - / - / Avsunviroidae (4); Riboviria / - / - / - / - / Pospiviroidae (28)
+    2019   33 species  - / - / - / - / - / Avsunviroidae (5); - / - / - / - / - / Pospiviroidae (28)
+    2020   33 species  - / - / - / - / - / Avsunviroidae (5); - / - / - / - / - / Pospiviroidae (28)
+    2021   44 species  - / - / - / - / - / Avsunviroidae (5); - / - / - / - / - / Pospiviroidae (39)
+    2022   44 species  - / - / - / - / - / Avsunviroidae (5); - / - / - / - / - / Pospiviroidae (39)
+    2023   45 species  - / - / - / - / - / Avsunviroidae (5); - / - / - / - / - / Pospiviroidae (40)
+    2024   45 species  - / - / - / - / - / Avsunviroidae (5); - / - / - / - / - / Pospiviroidae (40)
+    2025   45 species  - / - / - / - / - / Avsunviroidae (5); - / - / - / - / - / Pospiviroidae (40)
+  deltaviruses
+    2015    1 species  - / - / - / - / - / - (1)
+    2016    1 species  - / - / - / - / - / - (1)
+    2017    1 species  - / - / - / - / - / - (1)
+    2018a   1 species  - / - / - / - / - / - (1)
+    2018b   1 species  Riboviria / - / - / - / - / - (1)
+    2019    1 species  - / - / - / - / - / - (1)
+    2020    8 species  Ribozyviria / - / - / - / - / Kolmioviridae (8)
+    2021    8 species  Ribozyviria / - / - / - / - / Kolmioviridae (8)
+    2022    8 species  Ribozyviria / - / - / - / - / Kolmioviridae (8)
+    2023    8 species  Ribozyviria / - / - / - / - / Kolmioviridae (8)
+    2024    8 species  Ribozyviria / - / - / - / - / Kolmioviridae (8)
+    2025    8 species  Ribozyviria / - / - / - / - / Kolmioviridae (8)
+  deltaviruses, by family
+    2015    0 species  -
+    2016    0 species  -
+    2017    0 species  -
+    2018a   0 species  -
+    2018b   0 species  -
+    2019    0 species  -
+    2020   15 species  Ribozyviria / - / - / - / - / Kolmioviridae (15)
+    2021   15 species  Ribozyviria / - / - / - / - / Kolmioviridae (15)
+    2022   15 species  Ribozyviria / - / - / - / - / Kolmioviridae (15)
+    2023   21 species  Ribozyviria / - / - / - / - / Kolmioviridae (21)
+    2024   21 species  Ribozyviria / - / - / - / - / Kolmioviridae (21)
+    2025   21 species  Ribozyviria / - / - / - / - / Kolmioviridae (21)
+  narnaviruses and mitoviruses
+    2015    7 species  - / - / - / - / - / Narnaviridae (7)
+    2016    7 species  - / - / - / - / - / Narnaviridae (7)
+    2017    7 species  - / - / - / - / - / Narnaviridae (7)
+    2018a   7 species  - / - / - / - / - / Narnaviridae (7)
+    2018b   7 species  Riboviria / - / - / - / - / Narnaviridae (7)
+    2019    7 species  Riboviria / Orthornavirae / Lenarviricota / Amabiliviricetes / Wolframvirales / Narnaviridae (2); Riboviria / Orthornavirae / Lenarviricota / Howeltoviricetes / Cryppavirales / Mitoviridae (5)
+    2020    7 species  Riboviria / Orthornavirae / Lenarviricota / Amabiliviricetes / Wolframvirales / Narnaviridae (2); Riboviria / Orthornavirae / Lenarviricota / Howeltoviricetes / Cryppavirales / Mitoviridae (5)
+    2021  107 species  Riboviria / Orthornavirae / Lenarviricota / Amabiliviricetes / Wolframvirales / Narnaviridae (2); Riboviria / Orthornavirae / Lenarviricota / Howeltoviricetes / Cryppavirales / Mitoviridae (105)
+    2022  107 species  Riboviria / Orthornavirae / Lenarviricota / Amabiliviricetes / Wolframvirales / Narnaviridae (2); Riboviria / Orthornavirae / Lenarviricota / Howeltoviricetes / Cryppavirales / Mitoviridae (105)
+    2023  107 species  Riboviria / Orthornavirae / Lenarviricota / Amabiliviricetes / Wolframvirales / Narnaviridae (2); Riboviria / Orthornavirae / Lenarviricota / Howeltoviricetes / Cryppavirales / Mitoviridae (105)
+    2024  107 species  Riboviria / Orthornavirae / Lenarviricota / Amabiliviricetes / Wolframvirales / Narnaviridae (2); Riboviria / Orthornavirae / Lenarviricota / Howeltoviricetes / Cryppavirales / Mitoviridae (105)
+    2025  107 species  Riboviria / Orthornavirae / Lenarviricota / Amabiliviricetes / Wolframvirales / Narnaviridae (2); Riboviria / Orthornavirae / Lenarviricota / Howeltoviricetes / Cryppavirales / Mitoviridae (105)
+  ambiviruses
+    2015    0 species  -
+    2016    0 species  -
+    2017    0 species  -
+    2018a   0 species  -
+    2018b   0 species  -
+    2019    0 species  -
+    2020    0 species  -
+    2021    0 species  -
+    2022    0 species  -
+    2023   20 species  Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Dumbiviridae (7); Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Quambiviridae (4); Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Trimbiviridae (5); Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Unambiviridae (4)
+    2024   20 species  Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Dumbiviridae (7); Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Quambiviridae (4); Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Trimbiviridae (5); Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Unambiviridae (4)
+    2025   20 species  Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Dumbiviridae (7); Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Quambiviridae (4); Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Trimbiviridae (5); Riboviria / Orthornavirae / Ambiviricota / Suforviricetes / Crytulvirales / Unambiviridae (4)
+
+Self-test, constructed cases:
+ok   synthetic: the renamed species is followed
+ok   synthetic: F1 divided into F1 and F1new
+ok   synthetic: F2 and F3 united into F23
+ok   synthetic: F5 to F5x is a rename, not a move
+ok   synthetic: one species unassigned from its family
+ok   synthetic: one first assignment to a realm
+ok   synthetic: a realm left by one species is a division of R1

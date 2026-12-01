@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: none
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [lukasik2018]
 sources:
@@ -27,3 +28,7 @@ Degenerative evolution in one lineage.
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `lukasik2018`: the lineage "has split at least six independent times in Tettigades over the last 4 million years".

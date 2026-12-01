@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: S2
 status: recorded
+statement: not compared
 introduced: v1.7-or-earlier
 cites: [kretsch2025, ling2025]
 sources:
@@ -28,3 +29,7 @@ Unusual non-coding RNAs of ordinary cells.
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Not compared: `kretsch2025` and `ling2025` carry no reading level and no text of either is held.

@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S1
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [raoult2008, martel2008]
 sources:
@@ -28,3 +29,7 @@ No heritable variation has been shown; the authors call them non-living.
 ## Grade
 
 Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `raoult2008` and `martel2008`. Both are there: not living organisms, and "self-propagating mineral complexes" formed with the protein fetuin.

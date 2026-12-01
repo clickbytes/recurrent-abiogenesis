@@ -77,6 +77,8 @@ A second distinction cuts across this one, because the word *new* carries four m
 
 The result is the clearest statement of this paper's position that it has: of 21 records, one is new to science, one is a new heritable state, five are new units of propagation, fourteen are undetermined, and **not one of them reaches abiogenesis in the strong sense.** The paper's title claims the fourth meaning. Its entire evidence base sits at the second and third, which this section says are not the beginning of a living system.
 
+**A beginning that fails before heredity (D-0033, version 5.60).** The object this paper looks for, a new unit of propagation, may fail before heredity. A system that forms and maintains itself and never reproduces is at the second step of the axis of D-0030 (Supplement K). It is recorded there as an object seen, not as a lineage and not as a claim of life; what tells it from a lineage is the time for which it keeps its organisation under turnover (Q-032). Whether such a system should be called alive is a question about the autopoiesis tradition, whose own sources say that it is not a theory of the origin of life and that its criterion is necessary and not sufficient, and it is not answered here.
+
 Evidence at one level does not establish the next, and every clue in this paper now states which level it reaches. Applied honestly the result is uncomfortable and belongs here rather than in a footnote. The largest body of candidate material, the unassigned covalently closed circular RNAs recovered from metatranscriptomes, sits at level 1: those elements were detected and had ribozymes predicted, and replication was not shown for them. The viroids reach level 3. The obelisks, ambiviruses and zeta viruses sit between 2 and 3, with self-cleavage confirmed in vitro and replication inferred from the presence of both polarity strands rather than demonstrated.
 
 ~~No natural system in this paper's register reaches level 4. Level 4 is reached only by the in vitro systems of Section 4, where the origin is known because it was watched.~~
@@ -99,6 +101,8 @@ Two further separations belong here. **An acquisition of the capacity to replica
 
 Every clue is recorded with what was observed, how it reads under the hypothesis, the standard explanation, and its source. Each line ends with the test that would upgrade it.
 
+**From version 5.24 the source of a clue is followed by a mark** wherever the clue's statement was not found, in full, in what was read of that source: *found in part*, *differs from the source*, *not found in the source* or *not compared with the source*. A source with no mark after it was compared with the clue and holds it. Section 19.2b gives the count and says, clue by clue, what is missing (D-0032).
+
 Two things must be graded separately: how certain the observation is, and how much it discriminates between our hypothesis and the standard view. A famous, undisputed fact can discriminate nothing.
 
 | Axis | Levels | Meaning |
@@ -110,7 +114,7 @@ Two things must be graded separately: how certain the observation is, and how mu
 |  | 1 | Both views predict it, but they predict different further consequences, named in the clue. |
 |  | 0 | Both views predict it equally. The clue establishes that something is possible, nothing more. |
 
-A clue is cited as, for example, A1: certain, partly discriminating. The grades are the authors' and a second independent grading is recommended before submission. The register holds 81 clues. Discriminating power is 2 for 9 of them, 1 for 43, and 0 for 29 after the regrading of clue 5.1 in version 2.2. Of the nine that discriminate fully, the certainty grades are ~~seven A2, one B2 and one C2~~ seven A2 and two C2 (clue 6.6 regraded from B to C in version 5.8, when its source was read and did not support it), which an earlier illustration brief misrepresented by placing all nine in the top right corner of the chart. That distribution is the honest summary of this paper: most of what we have shows that the hypothesis is not ruled out, not that it is right.
+A clue is cited as, for example, A1: certain, partly discriminating. The grades are the authors' and a second independent grading is recommended before submission. The register holds 81 clues. Discriminating power is ~~2 for 9 of them, 1 for 43, and 0 for 29 after the regrading of clue 5.1 in version 2.2~~ 2 for 8 of them, 1 for 44, and 0 for 29 **(version 5.31: clue 6.6 regraded from C2 to C1 when its source was read in full)**. Of the eight that discriminate fully, the certainty grades are ~~seven A2, one B2 and one C2~~ ~~seven A2 and two C2 (clue 6.6 regraded from B to C in version 5.8, when its source was read and did not support it)~~ seven A2 and one C2, which an earlier illustration brief misrepresented by placing all nine in the top right corner of the chart. That distribution is the honest summary of this paper: most of what we have shows that the hypothesis is not ruled out, not that it is right.
 
 ### 1.6 Three conditions, and which pairs are met
 

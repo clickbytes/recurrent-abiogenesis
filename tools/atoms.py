@@ -67,6 +67,11 @@ def section(body, name):
     return " ".join(m.group(1).split()) if m else ""
 
 
+def section_names(body):
+    """The `## ` headings of a record, in the order they stand in it."""
+    return [m.group(1).strip() for m in re.finditer(r"^## (.+?)[ \t]*$", body, re.M)]
+
+
 def load(folder):
     """All atoms in a folder, as (relative_path, fields, body), sorted by name."""
     d = os.path.join(ROOT, folder)
@@ -103,6 +108,135 @@ def bib_keys():
     if not os.path.exists(path):
         return set()
     return set(re.findall(r"^@\w+\{([^,]+),", read_text(path), re.M))
+
+
+# How a clue's statement stands against what was read of its sources (D-0032).
+# One list and one tally, because the validator, the tables, the brief and `life`
+# all count these strings, and two parsers of one fact is the defect.
+STATEMENT = ("found", "found in part", "differs", "not found", "not compared")
+# What a reader sees after the source of a clue; nothing where the statement was found.
+STATEMENT_MARK = {
+    "found": "",
+    "found in part": "found in part",
+    "differs": "differs from the source",
+    "not found": "not found in the source",
+    "not compared": "not compared with the source",
+}
+STATEMENT_SECTION = "Against the source"
+# What a statement is a statement OF, per kind. The field and its five words are one vocabulary
+# (D-0032 point 6); what is compared differs, and the section says what was.
+STATEMENT_OF = {
+    "clue": "its statement",
+    "record": "its level and its signatures",
+    "entity": "its placement on the axis of D-0030",
+}
+STATEMENT_FOLDER = {"clue": "claims", "record": "register", "entity": "entities"}
+# The second column of the tally of each kind: the part that carries the argument.
+STATEMENT_SUBSET = {
+    "clue": ("discriminate", lambda fm: str(fm.get("discriminates")) == "2"),
+    "record": ("are at level 3", lambda fm: str(fm.get("level")) == "3"),
+    "entity": ("are placed on a step",
+               lambda fm: fm.get("stage") in ("formation", "maintenance", "heredity", "lineage")),
+}
+
+
+def statement_tally(kind="clue"):
+    """Records of one kind by how their statement stands: (all, the part that carries the argument).
+
+    The second column is the clues of power 2, the records at level 3, or the entries placed on a
+    step. Called with no argument it means the clues, as it did before version 5.33.
+    """
+    every, part = {}, {}
+    select = STATEMENT_SUBSET[kind][1]
+    for _, fm, _ in load(STATEMENT_FOLDER[kind]):
+        if not fm:
+            continue
+        state = fm.get("statement", "")
+        every[state] = every.get(state, 0) + 1
+        if select(fm):
+            part[state] = part.get(state, 0) + 1
+    return every, part
+
+
+# The numbers this paper states in its own sentences (D-0032 point 6, the third place). A sentence in a
+# section is no record, so no field reached them; manuscript/NUMBERS.json lists them for the sections it names.
+NUMBERS_PATH = os.path.join(ROOT, "manuscript", "NUMBERS.json")
+NUMBER_FIELDS = ("id", "file", "section", "text", "origin", "source", "read_by", "level", "state",
+                 "compared_with", "note")
+NUMBER_ORIGIN = ("source", "audit", "audit-derived")
+NUMBER_READ_BY = ("here", "audit")
+NUMBER_LEVEL = ("full text", "abstract", "search extract", "secondary", "not read")
+
+
+def load_numbers():
+    import json
+    with io.open(NUMBERS_PATH, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def squash_md(text):
+    """White space made single and bold markers taken out, so that a phrase can be found in prose."""
+    return " ".join(text.replace("**", "").split())
+
+
+def section_slice(body, number):
+    """The text of `### N.M ...` up to the next heading of any level, or None if there is no such heading."""
+    m = re.search(r"^### %s .*$" % re.escape(number), body, re.M)
+    if not m:
+        return None
+    nxt = re.search(r"^#{1,6} ", body[m.end():], re.M)
+    return body[m.start(): m.end() + (nxt.start() if nxt else len(body))]
+
+
+# Where each `## ` section of a record comes out, and nothing else does. One table, because
+# the renderers and the validator ask the same question of it, and two parsers of one fact is
+# the defect. A heading this table does not name reaches no reader at all: it stays in the
+# record and never reaches the manuscript, which CLAUDE.md calls a silent loss. In version 5.31
+# 25 of 45 question files held 103,322 characters under such headings, and nothing could see it.
+REST = "*"                  # every other heading of this kind, rendered whole
+FIELD = "its fields"        # restates what the table already renders from the fields
+NOWHERE = "nothing"         # a declared gap: no renderer reads it (TODO.md says so)
+LEAD = ("Discussion", "The question")   # a question's own opening, in either spelling
+
+SECTIONS = {
+    "clue": {
+        "What was observed": "render_claims",
+        "How it reads under the hypothesis": "render_claims",
+        "The standard explanation": "render_claims",
+        "Grade": FIELD,         # 81 sections, 9 distinct texts, restating certainty and power
+        STATEMENT_SECTION: "render_statements",
+    },
+    "question": {
+        "Discussion": "render_questions", "The question": "render_questions",
+        "Where it stands": "render_questions", "What would close it": "render_questions",
+        "Caveat": "render_questions",
+        REST: "render_questions_full",   # Supplement L: every section of every question, whole
+    },
+    "record": {
+        "Entity": "render_register", "Size": "render_register", "Signatures": "render_register",
+        "Level": "render_register", "Kill criterion": "render_register",
+        STATEMENT_SECTION: "render_statements",
+        # 18 notes, 7,741 characters, rendered by nothing: the sources of a record's assignment
+        # and the queries that failed to find one. A declared gap, listed in TODO.md.
+        "Note": NOWHERE,
+    },
+    "conjecture": {
+        "What if": "render_conjectures", "Rests on": "render_conjectures",
+        "Test": "render_conjectures", "Standing today": "render_conjectures",
+        "Note": NOWHERE,        # W21 only
+    },
+    "decision": {REST: NOWHERE},        # 97 headings, 55 KB, rendered by nothing: see TODO.md
+    "thread": {REST: NOWHERE},
+    "entity": {STATEMENT_SECTION: "render_statements", REST: NOWHERE},
+}
+
+
+def unread_sections(kind, body):
+    """Headings of this record that SECTIONS names no reader for."""
+    known = SECTIONS.get(kind)
+    if known is None or REST in known:
+        return []
+    return [h for h in section_names(body) if h not in known]
 
 
 KINDS = {
@@ -159,3 +293,50 @@ def back_references(index=None):
             for target in aslist(atom["fields"], field):
                 refs.setdefault(target, []).append((atom["id"], field))
     return refs
+
+
+def question_prerequisites(fms):
+    """{question id: the ids that must come first}, from both ways of saying it.
+
+    `blocked_by: [A]` on B and `blocks: [B]` on A are one edge. This function reads them for the validator and
+    for `life blocked`, because two parsers of one fact is the defect: the cycle of Q-001 and Q-017 was one
+    command's output and nothing's error.
+    """
+    ids = {fm["id"] for fm in fms if fm}
+    pre = {i: set() for i in ids}
+    for fm in fms:
+        if not fm:
+            continue
+        for b in aslist(fm, "blocked_by"):
+            if b in ids:
+                pre[fm["id"]].add(b)
+        for t in aslist(fm, "blocks"):
+            if t in ids:
+                pre[t].add(fm["id"])
+    return pre
+
+
+def find_cycle(pre):
+    """One cycle of a prerequisites map as a list of ids, the first repeated at the end, or None."""
+    state = {}
+
+    def visit(node, path):
+        state[node] = 1
+        path.append(node)
+        for p in sorted(pre[node]):
+            if state.get(p) == 1:
+                return path[path.index(p):] + [p]
+            if p not in state:
+                found = visit(p, path)
+                if found:
+                    return found
+        path.pop()
+        state[node] = 2
+        return None
+
+    for n in sorted(pre):
+        if n not in state:
+            found = visit(n, [])
+            if found:
+                return found
+    return None

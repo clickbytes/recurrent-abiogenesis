@@ -59,7 +59,7 @@ This result constrains the ladder. It does not discriminate between our hypothes
 
 Eigen's paradox states the obstacle: a long genome needs accurate copying enzymes, and accurate enzymes need a long genome to encode them. The usual way out is a feedback described as the Darwin-Eigen cycle, in which a larger genome encodes better fidelity, which permits a larger genome still.
 
-This is not only theory. The largest RNA genomes known belong to the order Nidovirales, reaching 41.1 kilobases, and the acquisition of a proofreading exoribonuclease by an ancestral nidovirus is what allowed that lineage to cross the 20 kilobase barrier (Neuman et al. 2025; Lauber et al. 2013). The smallest nidovirus family, with genomes of 12 to 16 kilobases, does not depend on that enzyme. The crossing has therefore been reconstructed once, in a group of viruses, and it took exactly the form the theory predicts.
+This is not only theory. The largest RNA genomes known belong to the order Nidovirales, ~~reaching 41.1 kilobases~~ reaching 64 kilobases **[corrected in version 5.26: 41.1 was the largest before the survey this sentence cites, whose abstract reports a genome of 64 kilobases; clue 11.5]**, and the acquisition of a proofreading exoribonuclease by an ancestral nidovirus is what allowed that lineage to cross the 20 kilobase barrier (Neuman et al. 2025; Lauber et al. 2013). The smallest nidovirus family, with genomes of 12 to 16 kilobases, does not depend on that enzyme. The crossing has therefore been reconstructed once, in a group of viruses, and it took exactly the form the theory predicts.
 
 This constrains what H0b can claim. An empty range of sizes between the error ceiling and the smallest cell would be the natural prediction, and it is wrong: nidoviruses and the large DNA viruses occupy the range. The claim has to be conditional instead.
 
@@ -69,7 +69,7 @@ That is falsifiable by a single counter-example, and it is the version carried f
 
 ### 3.5 A fifth way to lack the privilege
 
-A system on rung 4 can also be held still by lack of energy. ~~Cells buried in sea-floor sediment have generation times of tens to hundreds of years, and their genetic diversification during burial over more than 5,000 years is minimal (Starnawski et al., 2017).~~ In Aarhus Bay sediment the estimated mean generation time increased from months to tens of years over 0–7 m. The authors derived it from biomass turnover assuming cell growth by division, and found little change in genetic diversity over more than 5,000 years of burial (Starnawski et al., 2017, Fig. 1C and Methods, checked 1 December 2026). Stasis is therefore not evidence of primitiveness or of great age.
+A system on rung 4 can also be held still by lack of energy. ~~Cells buried in sea-floor sediment have generation times of tens to hundreds of years, and their genetic diversification during burial over more than 5,000 years is minimal (Starnawski et al., 2017).~~ In Aarhus Bay sediment the estimated mean generation time increased from months to tens of years over 0–7 m. The authors derived it from biomass turnover assuming cell growth by division, and found little change in genetic diversity over more than 5,000 years of burial (Starnawski et al., 2017, Fig. 1C and Methods, checked 1 December 2026). Lomstein et al. (2012, abstract) report microbial biomass turnover times of hundreds to thousands of years in a separate sediment study using an amino-acid racemisation model. Stasis is therefore not evidence of primitiveness or of great age.
 
 ### 3.6 Where the candidates stand
 

@@ -19,6 +19,14 @@ Reads through tools/atoms.py. No second parser, no dependencies.
     life grep <pattern>       search the records, not the assembled text
     life diff <ref> [--fm]    what changed in meaning since a tag or commit
     life work [--fm]          group live questions by their first requirement
+    life new question|decision <id> "<title>" [--threads T-03] [--needs data]
+                              a new question or decision, or nothing if the validator fails
+    life set <id> <field> <value>    change one existing field of one record; the
+                              validator runs, and the file is put back if it fails
+    life statements [kind] [state]   whether the statement of each clue, register
+                              record or entity was found in what was read of its
+                              source (D-0032); kind is clue (the default), record
+                              or entity
 """
 
 import os
@@ -97,6 +105,13 @@ def cmd_stat(args):
     print("  by strength:                     %s"
           % ", ".join("%s=%d" % kv for kv in sorted(
               Counter(a["fields"]["strength"] for a in claims).items())))
+    nums = atoms.load_numbers()
+    print("  statement, the numbers (3.5, 9.1, 25.2): %s"
+          % ", ".join("%s %d" % (s, sum(1 for n in nums if n["state"] == s)) for s in atoms.STATEMENT))
+    for kind in ("clue", "record", "entity"):
+        every, _ = atoms.statement_tally(kind)
+        print("  statement, the %-6s            %s"
+              % (kind + "s:", ", ".join("%s %d" % (s, every.get(s, 0)) for s in atoms.STATEMENT)))
 
     head("Questions")
     for status, n in sorted(Counter(
@@ -346,10 +361,10 @@ def cmd_blocked(args):
     qs = {a["id"]: a for a in index.values() if a["kind"] == "question"}
     order, placed = [], set()
     remaining = dict(qs)
+    pre = atoms.question_prerequisites([q["fields"] for q in qs.values()])
     while remaining:
         ready = [q for q in remaining.values()
-                 if all(b in placed or b not in qs
-                        for b in atoms.aslist(q["fields"], "blocked_by"))]
+                 if all(b in placed or b not in qs for b in pre[q["id"]])]
         if not ready:
             order += [("cycle", q) for q in sorted(remaining, key=str)]
             break
@@ -366,8 +381,8 @@ def cmd_blocked(args):
             continue
         f = q["fields"]
         left = q["body"].count("- [ ]")
-        blocked_by = atoms.aslist(f, "blocked_by")
-        blocks = atoms.aslist(f, "blocks")
+        blocked_by = sorted(pre[q["id"]])
+        blocks = sorted(t for t, p in pre.items() if q["id"] in p)
         bits = []
         if blocked_by:
             bits.append("after " + ",".join(blocked_by))
@@ -589,6 +604,42 @@ def cmd_unsourced(args):
     return 0
 
 
+def cmd_statements(args):
+    """How each clue's statement stands against what was read of its sources.
+
+    A reading level is a fact about a source. This is the fact about the clue:
+    whether its own words and figures were found in the text that was read
+    (D-0032). Clue 11.6 carried an interval its source's abstract does not hold
+    for as long as the clue existed, under a reading level that was correct.
+    """
+    kind = args[0] if args and args[0] in atoms.STATEMENT_FOLDER else "clue"
+    args = args[1:] if args and args[0] in atoms.STATEMENT_FOLDER else args
+    rows = []
+    for _, fm, body in atoms.load(atoms.STATEMENT_FOLDER[kind]):
+        if fm:
+            grade = (str(fm.get("certainty")) + str(fm.get("discriminates"))
+                     if kind == "clue" else str(fm.get("level", fm.get("stage", ""))))
+            rows.append((fm["id"], grade, "", fm.get("statement", ""),
+                         atoms.section(body, atoms.STATEMENT_SECTION)))
+    every, part = atoms.statement_tally(kind)
+    head("%d %ss by how the statement stands against its source" % (len(rows), kind))
+    for state in atoms.STATEMENT:
+        print("  %-16s %3d   of those that %s: %d"
+              % (state, every.get(state, 0), atoms.STATEMENT_SUBSET[kind][0], part.get(state, 0)))
+    want = args[0] if args else None
+    shown = [r for r in rows if (r[3] == want if want in atoms.STATEMENT
+                                 else r[3] in ("differs", "not found"))]
+    print()
+    head("%s, in full" % (want if want in atoms.STATEMENT else "differs or not found"))
+    for cid, cert, power, state, note in sorted(
+            shown, key=lambda r: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", r[0])]):
+        print("  %-6s %-5s %-14s %s" % (cid, cert + power, state, atoms.one_line(note, 400)))
+    print()
+    print("  " + DIM + "life statements <state> lists one state: "
+          + ", ".join(atoms.STATEMENT) + OFF)
+    return 0
+
+
 def cmd_provenance(args):
     """How far the sources under each claim were actually read.
 
@@ -684,10 +735,144 @@ def cmd_work(args):
     return 0
 
 
+
+def cmd_set(args):
+    """life set ID FIELD VALUE: change one existing field of one record, or change nothing.
+
+    The change is written, the validator is run on the sources, and if it fails the file is restored to the byte and
+    the failures are printed. A value quoted by the manuscript (a grade, a level, a statement counted in EXPECT.json)
+    will usually fail for that reason, because a regrading is three edits and this makes one; the message says which
+    check disagrees, and the regrade skill says what the other two are.
+    """
+    if len(args) < 3:
+        print("life set <id> <field> <value>   change one existing field of one record; nothing if the validator fails")
+        return 2
+    rid, field, value = args[0], args[1], " ".join(args[2:])
+    if field in ("id", "kind"):
+        print("%s is never changed by this command: an identifier is never reused (D-0027) and a kind is the record's folder." % field)
+        return 2
+    index = atoms.load_all()
+    if rid not in index:
+        print("No record %r. `life grep` searches the records." % rid)
+        return 2
+    rec = index[rid]
+    if field not in rec["fields"]:
+        print("%s has no field %r; it has %s. A new field changes the shape of the record and is added by hand, with "
+              "the record skill, so that the validator sees the whole of it." % (rid, field, ", ".join(sorted(rec["fields"]))))
+        return 2
+    if field == "statement" and value not in atoms.STATEMENT:
+        print("%r is not a statement; the states are %s." % (value, ", ".join(atoms.STATEMENT)))
+        return 2
+    path = os.path.join(ROOT, rec["path"])
+    with open(path, "rb") as fh:
+        original = fh.read()
+    text = original.decode("utf-8")
+    end = text.find("\n---\n", 4)
+    head, rest = text[:end], text[end:]
+    m = re.search(r"^%s:[ \t]*(.*)$" % re.escape(field), head, re.M)
+    if not m:
+        print("%s: the field %r is not on a line of its own in the frontmatter (a block list?), so it is changed by hand." % (rid, field))
+        return 2
+    old = m.group(1).strip()
+    if old.startswith("[") and old.endswith("]"):
+        new = "[%s]" % ", ".join(x.strip() for x in value.strip("[]").split(",") if x.strip())
+    elif old.startswith('"'):
+        new = '"%s"' % value.replace('"', "'")
+    else:
+        new = value
+    if new == old:
+        print("%s %s is already %s." % (rid, field, old))
+        return 0
+    changed = head[:m.start(1)] + new + head[m.end(1):] + rest
+    with open(path, "wb") as fh:
+        fh.write(changed.encode("utf-8"))
+    run = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "check.py"), "--sources-only", "--quiet"],
+                         cwd=ROOT, capture_output=True)
+    out = run.stdout.decode("utf-8", "replace") + run.stderr.decode("utf-8", "replace")
+    if run.returncode != 0:
+        with open(path, "wb") as fh:
+            fh.write(original)
+        print("Not changed. The validator fails with %s: %s changed from %s to %s." % (rid, field, old, new))
+        for line in out.splitlines():
+            if "FAIL" in line:
+                print("  " + line.strip()[:220])
+        return 1
+    print("%s %s: %s -> %s. The validator passes on the sources; the build is now behind them: python build.py." % (rid, field, old, new))
+    return 0
+
+
+def cmd_new(args):
+    """life new question|decision ID "TITLE" [--threads T-03,T-06] [--needs data]: a new record, or nothing.
+
+    Writes the record with the fields its kind requires and the headings its renderer reads, the version of the
+    paper as `introduced`, and a body that says in each section that it is to be written; runs the validator on the
+    sources; and removes the file if the validator fails, printing what failed. A retired identifier (D-0027), an
+    identifier in use and a question with no thread all fail there and are refused. A clue, a register record, an
+    entry of the index and a conjecture are not made here: each changes a count the manuscript quotes, which is a
+    regrading's worth of edits (`EXPECT.json`, the sentence that quotes it) and is made by hand with the record skill.
+    """
+    flags, rest, i = {}, [], 0
+    while i < len(args):
+        if args[i] in ("--threads", "--needs") and i + 1 < len(args):
+            flags[args[i][2:]] = args[i + 1]
+            i += 2
+        else:
+            rest.append(args[i])
+            i += 1
+    if len(rest) < 3:
+        print('life new question|decision <id> "<title>" [--threads T-03,T-06] [--needs data]')
+        return 2
+    kind, rid, title = rest[0], rest[1], " ".join(rest[2:]).replace('"', "'")
+    if kind not in ("question", "decision"):
+        print("A %s is not made here: it changes a count that the manuscript quotes, so a new one is edits to the record, "
+              "EXPECT.json and the sentence that quotes the count, made by hand with the record skill." % kind)
+        return 2
+    folder, pattern = {"question": ("questions", r"Q-\d{3}"), "decision": ("decisions", r"D-\d{4}")}[kind]
+    if not re.fullmatch(pattern, rid):
+        print("A %s identifier looks like %s." % (kind, {"question": "Q-049", "decision": "D-0033"}[kind]))
+        return 2
+    path = os.path.join(ROOT, folder, rid + ".md")
+    if os.path.exists(path) or rid in atoms.load_all():
+        print("%s exists. An identifier is never reused (D-0027)." % rid)
+        return 2
+    with open(os.path.join(ROOT, "manuscript", "00-front.md"), encoding="utf-8") as fh:
+        m = re.search(r"^Version (\d+(?:\.\d+)+)\.", fh.read(), re.M)
+    version = "v" + m.group(1) if m else "v?"
+    if kind == "question":
+        threads = flags.get("threads", "")
+        if not threads:
+            print("A question belongs to a thread: --threads T-03,T-06 (`life thread T-03` shows one).")
+            return 2
+        text = ("---\nid: %s\nkind: question\ntitle: \"%s\"\nintroduced: %s\nstatus: proposed\nneeds: [%s]\nthreads: [%s]\n"
+                "blocks: []\nblocked_by: []\n---\n\n# %s · %s\n\n**Status:** proposed · **Needs:** %s · **Threads:** %s\n\n"
+                "## The question\n\nTo be written.\n\n## What would close it\n\nTo be written.\n\n## Where it stands\n\n"
+                "Proposed, with no pass of its own.\n\n## Steps\n\n- [ ] To be written\n\n## Caveat\n\nTo be written.\n"
+                % (rid, title, version, flags.get("needs", "data"), threads.replace(",", ", "), rid, title,
+                   flags.get("needs", "data"), threads))
+    else:
+        text = ("---\nid: %s\nkind: decision\ntitle: \"%s\"\nstatus: proposed\nintroduced: %s\n---\n\n# %s · %s\n\n"
+                "## Context\n\nTo be written.\n\n## Decision\n\nTo be written.\n\n## Consequence\n\nTo be written.\n"
+                % (rid, title, version, rid, title))
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+    run = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "check.py"), "--sources-only", "--quiet"],
+                         cwd=ROOT, capture_output=True)
+    out = run.stdout.decode("utf-8", "replace") + run.stderr.decode("utf-8", "replace")
+    if run.returncode != 0:
+        os.remove(path)
+        print("Not made. The validator fails with %s:" % rid)
+        for line in out.splitlines():
+            if "FAIL" in line:
+                print("  " + line.strip()[:220])
+        return 1
+    print("%s made at %s/%s.md, every section marked to be written. The validator passes on the sources; the build is "
+          "now behind them: python build.py." % (rid, folder, rid))
+    return 0
+
 COMMANDS = {
     "stat": cmd_stat, "show": cmd_show, "thread": cmd_thread,
     "cites": cmd_cites, "uncited": cmd_uncited, "orphans": cmd_orphans,
-    "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
+    "set": cmd_set, "new": cmd_new, "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "statements": cmd_statements, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
 }
 
 

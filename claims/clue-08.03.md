@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: none
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [nowack2008, coale2024]
 sources:
@@ -28,3 +29,7 @@ Mergers of existing lineages.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `nowack2008` and `coale2024`. Found: a second, independent origin of a photosynthetic organelle in Paulinella; UCYN-A integrated into the division of its host alga and importing proteins encoded by the alga's genome. Not in the abstracts: the name of the alga.

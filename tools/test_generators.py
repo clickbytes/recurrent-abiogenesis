@@ -64,6 +64,21 @@ def test_claims(render=assemble.render_claims):
                    "rendered %r, record %s%s" % (row[4], fm.get("certainty"), fm.get("discriminates")))
             expect("claims table: strength of %s" % cid, row[5] == str(fm.get("strength")),
                    "rendered %r, record %r" % (row[5], fm.get("strength")))
+            # D-0032: the source ends with a mark exactly when the statement was not found
+            # in full, and the mark is the one that state has. Written out here and not
+            # read from atoms, so that the table is compared with the record and not with
+            # the code that made it.
+            marks = {"found in part": "*found in part*", "differs": "*differs from the source*",
+                     "not found": "*not found in the source*",
+                     "not compared": "*not compared with the source*"}
+            state = fm.get("statement")
+            if state == "found":
+                expect("claims table: no mark on %s, whose statement was found" % cid,
+                       not any(row[6].endswith(m) for m in marks.values()),
+                       "rendered %r" % row[6])
+            else:
+                expect("claims table: mark on %s" % cid, row[6].endswith(marks.get(state, "?")),
+                       "rendered %r, record %r" % (row[6], state))
     expect("claims tables: every clue rendered exactly once", seen == set(claims),
            "missing %s" % sorted(set(claims) - seen)[:5])
 
@@ -89,6 +104,12 @@ def test_register():
         expect("register table: level of %s" % r[0],
                atoms.section(body, "Level")[:12] in r[4] or r[4][:12] in atoms.section(body, "Level"),
                "rendered %r" % r[4][:40])
+        # D-0032: the mark follows the Level cell where the statement was not found in full,
+        # and nowhere else
+        mark = atoms.STATEMENT_MARK.get(fm.get("statement"), "")
+        expect("register table: mark of %s is %r" % (r[0], mark or "none"),
+               r[4].endswith(" · *%s*" % mark) if mark else " · *" not in r[4],
+               "rendered %r" % r[4][-40:])
 
 
 def test_conjectures():
@@ -103,8 +124,12 @@ def test_entities():
     expect("entities table: one row per entry", sorted(r[0] for r in rows) == sorted(ents))
     for r in rows:
         fm = ents.get(r[0], ({}, ""))[0]
-        expect("entities table: step of %s" % r[0], r[4] == fm.get("stage"),
+        expect("entities table: step of %s" % r[0], r[4].split(" · ")[0] == fm.get("stage"),
                "rendered %r, record %r" % (r[4], fm.get("stage")))
+        mark = atoms.STATEMENT_MARK.get(fm.get("statement"), "")
+        expect("entities table: mark of %s is %r" % (r[0], mark or "none"),
+               r[4].endswith(" · *%s*" % mark) if mark else " · *" not in r[4],
+               "rendered %r" % r[4][-40:])
         expect("entities table: role of %s" % r[0], r[3] == fm.get("role"))
         expect("entities table: aliases of %s" % r[0], r[2] == ", ".join(atoms.aslist(fm, "aliases")))
 
@@ -135,6 +160,71 @@ def test_provenance():
            "rendered %s, recount %d" % (rows[0][1], full))
 
 
+def test_statements(kind="clue", folder="claims", render=None):
+    """The two tables of a statements section against the records, counted here again.
+
+    Section 19.2b for the clues and Supplement D.9 for the register records, which are the
+    same renderer asked for another kind.
+    """
+    claims = records(folder)
+    tally, listing = (render or assemble.render_statements)(kind).split("\n\n")
+    rows = rows_of(tally)
+    expect("statements table (%s): counts add up to the records" % kind,
+           sum(int(r[1]) for r in rows) == len(claims))
+    if kind == "clue":
+        part = sum(1 for fm, _ in claims.values() if str(fm.get("discriminates")) == "2")
+    elif kind == "record":
+        part = sum(1 for fm, _ in claims.values() if str(fm.get("level")) == "3")
+    else:
+        part = sum(1 for fm, _ in claims.values()
+                   if fm.get("stage") in ("formation", "maintenance", "heredity", "lineage"))
+    expect("statements table (%s): the second column adds up" % kind,
+           sum(int(r[2]) for r in rows) == part)
+    found = sum(1 for fm, _ in claims.values() if fm.get("statement") == "found")
+    expect("statements table (%s): 'found' recounted" % kind, int(rows[0][1]) == found,
+           "rendered %s, recount %d" % (rows[0][1], found))
+    listed = {r[0].replace(kind + " ", "", 1): r for r in rows_of(listing)}
+    want = {cid for cid, (fm, _) in claims.items() if fm.get("statement") != "found"}
+    expect("statements list (%s): every record not found in full, and no other" % kind,
+           set(listed) == want, "differ by %s" % sorted(set(listed) ^ want)[:5])
+    for cid, r in sorted(listed.items()):
+        fm, body = claims[cid]
+        expect("statements list: state of %s" % cid, r[1] == fm.get("statement"),
+               "rendered %r, record %r" % (r[1], fm.get("statement")))
+        expect("statements list: %s says what was compared" % cid,
+               r[2] == atoms.section(body, "Against the source") and r[2] != "")
+
+
+def test_statements_of_the_register():
+    test_statements(kind="record", folder="register")
+    test_statements(kind="entity", folder="entities")
+
+
+def test_numbers():
+    """The two tables of Section 19.2c against NUMBERS.json, counted here again."""
+    nums = {n["id"]: n for n in atoms.load_numbers()}
+    tally, listing = assemble.render_numbers().split("\n\n")
+    rows = rows_of(tally)
+    expect("numbers table: counts add up to the numbers", sum(int(r[1]) for r in rows) == len(nums))
+    for r, state in zip(rows, atoms.STATEMENT):
+        expect("numbers table: %s recounted" % state,
+               int(r[1]) == sum(1 for n in nums.values() if n["state"] == state),
+               "rendered %s" % r[1])
+    listed = {r[0].split(" ")[0]: r for r in rows_of(listing)}
+    expect("numbers list: every number, and no other", set(listed) == set(nums),
+           "differ by %s" % sorted(set(listed) ^ set(nums))[:5])
+    for nid, r in sorted(listed.items()):
+        n = nums.get(nid)
+        if not n:
+            continue
+        expect("numbers list: state of %s" % nid, r[3] == n["state"],
+               "rendered %r, record %r" % (r[3], n["state"]))
+        expect("numbers list: %s says what the paper says" % nid, r[1] == n["text"])
+        expect("numbers list: %s says what it was compared with" % nid, r[4] == n["note"] and r[4] != "")
+        expect("numbers list: %s says who read it" % nid,
+               ("by the audit" in r[2]) == (n["read_by"] == "audit"))
+
+
 def test_physical():
     qs = records("questions")
     live = {q for q, (fm, _) in qs.items() if fm["status"] in ("open", "proposed")}
@@ -156,11 +246,74 @@ def test_questions_file():
            len(re.findall(r"^- \[[ x]\] ", text, re.M)) == steps)
 
 
+def test_questions_entries(render=assemble.render_questions):
+    """Section 22 gives each question its opening and the three sections that say where it stands.
+
+    Until version 5.32 an entry that had a `## Discussion` gave that and nothing else, so the
+    `Where it stands`, `What would close it` and `Caveat` of those twelve questions, among them
+    the central one, reached no output; and the seventeen questions written under `## The question`
+    gave their opening to no output at all. The opening is looked up here by its two spellings
+    and not by the renderer's own helper, so that this is not the renderer agreeing with itself.
+    """
+    rendered = render()
+    for qid, (fm, body) in sorted(records("questions").items()):
+        number = int(qid.split("-")[1])
+        expect("Section 22: %s has an entry" % qid, ("**Q%d. " % number) in rendered)
+        lead = assemble.raw_section(body, "Discussion") or assemble.raw_section(body, "The question")
+        for block in assemble.paragraphs(lead):
+            expect("Section 22: %s renders its opening, block by block" % qid,
+                   block in rendered, block[:60])
+        for name in ("Where it stands", "What would close it", "Caveat"):
+            text = atoms.section(body, name)
+            expect("Section 22: %s renders '%s'" % (qid, name),
+                   not text or text in rendered, text[:60])
+
+
+def test_questions_full(render=assemble.render_questions_full):
+    """Supplement L carries every `## ` section of every question, block by block.
+
+    The headings are read here by a pattern of this function's own and not by atoms.section_names,
+    so that a renderer and the validator cannot agree about a section neither of them reads.
+    """
+    rendered = render()
+    for qid, (fm, body) in sorted(records("questions").items()):
+        expect("Supplement L: %s has its heading" % qid, ("### %s " % qid) in rendered)
+        for name in re.findall(r"^## (.+?)[ \t]*$", body, re.M):
+            expect("Supplement L: %s names '%s'" % (qid, name), ("#### " + name) in rendered)
+            for block in assemble.paragraphs(assemble.raw_section(body, name)):
+                expect("Supplement L: %s, '%s' is rendered whole" % (qid, name),
+                       block in rendered, block[:60])
+
+
 def test_references_file():
     bib = refs.load_bib()
     text = atoms.read_text(os.path.join(ROOT, "build", "references.md"))
     keys = re.findall(r"^- \*\*`([^`]+)`\*\*", text, re.M)
     expect("build/references.md: one line per entry", sorted(keys) == sorted(bib))
+    # Each line carries the entry's note where it has one: the note is the full citation.
+    lines = dict(re.findall(r"^- \*\*`([^`]+)`\*\* — (.*)$", text, re.M))
+    for key, rec in sorted(bib.items()):
+        if rec.get("note"):
+            expect("build/references.md: %s carries its note" % key,
+                   lines.get(key, "").startswith(rec["note"][:60]))
+
+
+def test_bibliography_fields():
+    """Every field written in references.bib comes back from the parser.
+
+    Until version 5.28 the parser dropped the last field of every entry: the annotation of 187
+    entries and the note of 49, so the rendered bibliography gave those 49 by title alone. The
+    names are counted here from the file by a pattern of their own, not by the parser.
+    """
+    text = atoms.read_text(os.path.join(ROOT, "references.bib"))
+    bib = refs.load_bib()
+    dropped = []
+    for m in re.finditer(r"^@\w+\{([^,\n]+),\n(.*?)^\}", text, re.S | re.M):
+        for name in re.findall(r"^  (\w+)\s*=", m.group(2), re.M):
+            if name not in bib.get(m.group(1), {}):
+                dropped.append("%s.%s" % (m.group(1), name))
+    expect("references.bib: every field written is parsed", not dropped,
+           "%d fields dropped, among them %s" % (len(dropped), ", ".join(dropped[:4])))
 
 
 def test_brief():
@@ -300,10 +453,114 @@ def test_the_tests_can_fail():
     del problems[before:]
     expect("the comparison notices a renderer that swaps grade and strength", caught > 0)
 
+    # D-0032: a renderer that leaves the mark off the source must be noticed too.
+    before = len(problems)
+
+    def unmarked(tid):
+        return re.sub(r" · \*[a-z ]+\* \|$", " |", assemble.render_claims(tid), flags=re.M)
+
+    test_claims(render=unmarked)
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a renderer that drops the mark from the source", caught > 0)
+
+    # Version 5.32: a renderer that stops at the first dated section, and an entry without what
+    # would close it, must both be noticed. The second is the renderer as it stood in version 5.31.
+    before = len(problems)
+
+    def dropped():
+        text = assemble.render_questions_full()
+        return text[:text.find("#### Version")]
+
+    test_questions_full(render=dropped)
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a supplement that drops a dated section", caught > 0)
+
+    before = len(problems)
+
+    def without_closing():
+        return re.sub(r" \*What would close it:\*[^\n]*", "", assemble.render_questions())
+
+    test_questions_entries(render=without_closing)
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices an entry that gave what would close it up", caught > 0)
+
+    # Version 5.33: the register carries the mark as the clues do. A renderer that leaves it off
+    # the Level cell, and a listing that loses a record, must both be noticed.
+    before = len(problems)
+    keep = assemble.render_register
+    assemble.render_register = lambda: re.sub(r" · \*[a-z ]+\*", "", keep())
+    try:
+        test_register()
+    finally:
+        assemble.render_register = keep
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a register that drops the mark from the Level cell", caught > 0)
+
+    before = len(problems)
+    keep = assemble.render_statements
+
+    def short(kind="clue"):
+        lines = keep(kind).split("\n")
+        return "\n".join(lines[:-1])
+
+    test_statements(kind="record", folder="register", render=short)
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a listing that loses a record", caught > 0)
+
+    # Version 5.34: the index of objects carries the mark on its Step cell.
+    before = len(problems)
+    keep = assemble.render_entities
+    assemble.render_entities = lambda: re.sub(r" · \*[a-z ]+\*", "", keep())
+    try:
+        test_entities()
+    finally:
+        assemble.render_entities = keep
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices an index that drops the mark from the Step cell", caught > 0)
+
+    # Version 5.35: the numbers. A listing that loses a number, and one that shows the wrong state.
+    before = len(problems)
+    keep = assemble.render_numbers
+    assemble.render_numbers = lambda: "\n".join(keep().split("\n")[:-1])
+    try:
+        test_numbers()
+    finally:
+        assemble.render_numbers = keep
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a listing that loses a number", caught > 0)
+
+    before = len(problems)
+    def wrong_number_state():
+        tally, listing = keep().split("\n\n")
+        changed = re.sub(r"\| (found|found in part|differs|not found|not compared) \|",
+                         lambda m: "| differs |" if m[1] == "found" else "| found |",
+                         listing, count=1)
+        return tally + "\n\n" + changed
+
+    assemble.render_numbers = wrong_number_state
+    try:
+        test_numbers()
+    finally:
+        assemble.render_numbers = keep
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a listing that shows a different state", caught > 0)
+
 
 def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
-                 test_provenance, test_physical, test_questions_file, test_references_file,
+                 test_provenance, test_statements, test_statements_of_the_register, test_numbers,
+                 test_physical,
+                 test_questions_file,
+                 test_questions_entries, test_questions_full, test_references_file,
+                 test_bibliography_fields,
                  test_brief, test_tables_are_whole, test_editions, test_figures,
                  test_the_tests_can_fail):
         test()

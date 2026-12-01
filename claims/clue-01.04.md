@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: S3
 status: recorded
+statement: not compared
 introduced: v1.7-or-earlier
 cites: [meng2025]
 sources:
@@ -27,3 +28,7 @@ Shown for an early-atmosphere gas mixture.
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Not compared: `meng2025` carries no reading level and no text of it is held.

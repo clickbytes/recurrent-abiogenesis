@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S2
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [diener2016, gago2009]
 sources:
@@ -28,3 +29,7 @@ Structure is conserved by selection even when sequence is not; a recent origin i
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+
+## Against the source
+
+Compared in version 5.10 with the full text of `diener2016`, which the clue quotes, and in version 5.24 with the abstract of `gago2009`, retrieved for this comparison, which gives the mutation rate as "1/400 per site". The thousand rounds are this paper's own estimate from that rate, as the clue says.

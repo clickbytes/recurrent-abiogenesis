@@ -10,13 +10,18 @@ of them disagrees.
 Checks:
 
   frontmatter  every atom has the fields its kind requires
+  sections     every `## ` heading of every record is read by a named renderer
+  statement    every clue, register record and index entry says whether its statement
+               was found in what was read (D-0032), and EXPECT.json counts them
+  numbers      every number listed in manuscript/NUMBERS.json stands in the section it
+               names, with where it comes from and whether it was found there
   grades       the claim distribution matches EXPECT.json
   counts       conjecture and register counts match EXPECT.json
   prose        every phrase EXPECT.json lists occurs in the manuscript
   refs         every thread, question, claim, decision reference resolves
   cites        every citation key exists; every claim cites or says why not
   decisions    none is active alongside one it supersedes
-  questions    status matches steps
+  questions    status matches steps; the questions do not wait on each other in a cycle
   levels       register levels use the vocabulary; a level 4 record names a source
   text         no unsubstituted format token; no table split from its rows
   identifiers  no identifier carried by two records; files named after their
@@ -27,6 +32,8 @@ Checks:
   research     local links and main-record references in the merged method
                directories resolve
   paths        cited repository paths exist; retired file names do not appear
+  bibliography every DOI agrees with Europe PMC's record of it on year and title; no two
+               entries on one DOI unless one is marked the other's `sameas`
   build        the committed build is what the sources produce now
 
 Exit status is non-zero if any check fails.
@@ -54,13 +61,14 @@ ROOT = atoms.ROOT
 QUIET = "--quiet" in sys.argv
 
 REQUIRED = {
-    "clue": ["id", "kind", "thread", "certainty", "discriminates", "strength", "status"],
+    "clue": ["id", "kind", "thread", "certainty", "discriminates", "strength", "status",
+             "statement"],
     "thread": ["id", "kind", "name", "line", "status"],
     "decision": ["id", "kind", "title", "status", "introduced"],
     "question": ["id", "kind", "title", "status", "threads", "needs"],
     "conjecture": ["id", "kind", "clues"],
-    "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty"],
-    "entity": ["id", "kind", "name", "aliases", "role", "stage", "introduced"],
+    "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty", "statement"],
+    "entity": ["id", "kind", "name", "aliases", "role", "stage", "introduced", "statement"],
 }
 RETIRED = ["paper.md", "supplements.md", "references.md"]
 SCAN_SKIP = ("build", "sources", ".git")
@@ -108,6 +116,34 @@ def main():
         ok("frontmatter", "%d atoms, all with the fields their kind requires"
            % (sum(len(g) for g in groups) + len(fm_questions) + len(entities)))
 
+    # sections
+    # A heading the renderers do not know stays in the record and reaches no output. In version
+    # 5.31, 25 of 45 question files held 103,322 characters under such headings. atoms.SECTIONS
+    # is the one table saying where each section of each kind comes out. A kind whose table
+    # holds the catch-all REST (questions, which render every section whole in Supplement L)
+    # cannot fail here by design; a kind marked NOWHERE is a declared gap, listed in TODO.md.
+    seen_sections, seen_records = 0, 0
+    for group in (claims, threads, decisions, questions, conjectures, records, entities,
+                  fm_questions):
+        for path, fm, body in group:
+            if not fm:
+                continue
+            kind = fm.get("kind")
+            if kind not in atoms.SECTIONS:
+                fail("sections", "%s is of kind %r, which atoms.SECTIONS does not describe: "
+                                 "nothing says where its sections come out" % (path, kind))
+                continue
+            seen_records += 1
+            seen_sections += len(atoms.section_names(body))
+            for heading in atoms.unread_sections(kind, body):
+                fail("sections", "%s carries '## %s', which no renderer reads: it stays in the "
+                                 "record and reaches neither build/paper.md nor "
+                                 "build/supplements.md. Either render it or name its reader "
+                                 "in atoms.SECTIONS" % (path, heading))
+    if not failed("sections"):
+        ok("sections", "%d `## ` headings across %d records, each read by a named renderer"
+           % (seen_sections, seen_records))
+
     # grades
     power, cert_at_2 = Counter(), Counter()
     for _, fm, _ in claims:
@@ -134,6 +170,131 @@ def main():
                   ", ".join("%s=%d" % (k, cert_at_2[k]) for k in "ABC")))
     else:
         fail("grades", "manuscript/EXPECT.json is missing or has no claims block")
+
+    # The statement against the source (D-0032). A reading level says how far a
+    # source was read and never said whether the clue's own words are in it.
+    import refs as _refs
+    _bib = _refs.load_bib()
+    read = ("full text", "abstract", "search extract")
+    by_kind = {}
+    plural = {"clue": "clues", "record": "records", "entity": "entries"}
+    steps_of_the_axis = ("formation", "maintenance", "heredity", "lineage")
+    # D-0032 point 6: the rule is general. The clues from version 5.24, the register from 5.33,
+    # the index of objects from 5.34.
+    for kind, group in (("clue", claims), ("record", records), ("entity", entities)):
+        by_state = Counter()
+        for path, fm, body in group:
+            if not fm or "statement" not in fm:
+                continue  # the frontmatter check has said so
+            state = fm["statement"]
+            if state not in atoms.STATEMENT:
+                fail("statement", "%s has statement %r; the states are %s"
+                     % (path, state, ", ".join(atoms.STATEMENT)))
+                continue
+            by_state[state] += 1
+            if not atoms.section(body, atoms.STATEMENT_SECTION):
+                fail("statement", "%s says nothing under '## %s': what the statement was "
+                                  "compared with and what was not found"
+                     % (path, atoms.STATEMENT_SECTION))
+            if kind == "entity":
+                # An entry rests its step on a statement of the atlas or of the track, written
+                # in it. One known only from a register record quotes nothing, so it can only
+                # be not compared; one placed on a step cannot be, or the step rests on nothing.
+                named = any(a.startswith(("atlas:", "fm:")) for a in atoms.aslist(fm, "aliases"))
+                if state != "not compared" and not named:
+                    fail("statement", "%s gives %s as %r and names neither the atlas nor the "
+                                      "track, so there was nothing to compare it with"
+                         % (path, atoms.STATEMENT_OF[kind], state))
+                if state == "not compared" and fm.get("stage") in steps_of_the_axis:
+                    fail("statement", "%s is placed on a step and was compared with nothing: "
+                                      "a placement rests on a statement of its source "
+                                      "written in the entry" % path)
+            elif state != "not compared" and not any(
+                    (_bib.get(k) or {}).get("readinglevel") in read
+                    for k in atoms.aslist(fm, "cites")):
+                fail("statement", "%s gives %s as %r and cites no source read as far "
+                                  "as a search extract, so there was nothing to compare it with"
+                     % (path, atoms.STATEMENT_OF[kind], state))
+        by_kind[kind] = by_state
+    es = expect.get("statement", {})
+    if not es:
+        fail("statement", "manuscript/EXPECT.json has no statement block")
+    else:
+        for kind, by_state in by_kind.items():
+            got = {s: by_state[s] for s in atoms.STATEMENT}
+            want = (es.get("by_state") or {}).get(kind)
+            if got != want:
+                fail("statement", "by state the atoms give %s for the %s, EXPECT.json says %s"
+                     % (got, plural[kind], want))
+    if not failed("statement"):
+        ok("statement", "; ".join(
+            "%d %s: %s" % (sum(c.values()), plural[kind], ", ".join(
+                "%d %s" % (c[s], s) for s in atoms.STATEMENT))
+            for kind, c in by_kind.items()))
+
+    # The numbers in the paper's own sentences (D-0032 point 6, the third place). One direction only:
+    # every listed number stands in the section it names. A number added to the prose and left out of the
+    # file is not caught, and Section 19.2c says so.
+    if not os.path.exists(atoms.NUMBERS_PATH):
+        fail("numbers", "manuscript/NUMBERS.json is missing")
+        nums = []
+    else:
+        nums = atoms.load_numbers()
+    n_state, n_ids, n_files = Counter(), set(), {}
+    for n in nums:
+        nid = n.get("id", "(no id)")
+        absent = [f for f in atoms.NUMBER_FIELDS if f not in n]
+        if absent:
+            fail("numbers", "%s lacks %s" % (nid, ", ".join(absent)))
+            continue
+        if nid in n_ids:
+            fail("numbers", "%s is used twice" % nid)
+        n_ids.add(nid)
+        for field, vocab in (("origin", atoms.NUMBER_ORIGIN), ("read_by", atoms.NUMBER_READ_BY),
+                             ("level", atoms.NUMBER_LEVEL), ("state", atoms.STATEMENT)):
+            if n[field] not in vocab:
+                fail("numbers", "%s has %s %r; the values are %s" % (nid, field, n[field], ", ".join(vocab)))
+        if n["state"] in atoms.STATEMENT:
+            n_state[n["state"]] += 1
+        if not n["note"].strip():
+            fail("numbers", "%s says nothing of what it was compared with and what was not found" % nid)
+        if n["file"] not in n_files:
+            p = os.path.join(ROOT, n["file"])
+            n_files[n["file"]] = open(p, encoding="utf-8").read() if os.path.exists(p) else None
+        body = n_files[n["file"]]
+        if body is None:
+            fail("numbers", "%s names %s, which does not exist" % (nid, n["file"]))
+        else:
+            part = atoms.section_slice(body, n["section"])
+            if part is None:
+                fail("numbers", "%s names section %s of %s, which has no such heading"
+                     % (nid, n["section"], n["file"]))
+            elif atoms.squash_md(n["text"]) not in atoms.squash_md(part):
+                fail("numbers", "%s gives text that is not in section %s of %s: %r"
+                     % (nid, n["section"], n["file"], n["text"]))
+        if n["state"] != "not compared":
+            if not n["compared_with"]:
+                fail("numbers", "%s gives its state as %r and names nothing it was compared with"
+                     % (nid, n["state"]))
+            for c in n["compared_with"]:
+                if not os.path.exists(os.path.join(ROOT, c)):
+                    fail("numbers", "%s compares with %s, which does not exist" % (nid, c))
+            if n["read_by"] == "audit" and not any(c.startswith("sources/audit/") for c in n["compared_with"]):
+                fail("numbers", "%s was read by the audit and is not compared with the audit" % nid)
+    en = expect.get("numbers", {})
+    if not en:
+        fail("numbers", "manuscript/EXPECT.json has no numbers block")
+    else:
+        got_n = {s: n_state[s] for s in atoms.STATEMENT}
+        if got_n != en.get("by_state"):
+            fail("numbers", "by state the numbers give %s, EXPECT.json says %s" % (got_n, en.get("by_state")))
+        if sorted({n.get("section") for n in nums}) != sorted(en.get("sections", [])):
+            fail("numbers", "the numbers cover sections %s, EXPECT.json says the sections covered are %s"
+                 % (sorted({n.get("section") for n in nums}), en.get("sections")))
+    if not failed("numbers"):
+        ok("numbers", "%d numbers in sections %s: %s" % (
+            len(nums), ", ".join(sorted({n["section"] for n in nums})),
+            ", ".join("%d %s" % (n_state[s], s) for s in atoms.STATEMENT)))
 
     # counts for conjectures and the register
     if conjectures or records:
@@ -242,6 +403,49 @@ def main():
     if not failed("refs"):
         ok("refs", "every thread, question, claim and decision reference resolves")
 
+    # The bibliography against what Europe PMC said of each DOI on 1 December 2026 (version 5.43). One DOI, one
+    # work: a year within one of the record's and a title that shares most of its words with the record's, and no
+    # two entries on one DOI unless one says it is the other (`sameas`). An entry whose DOI the snapshot does not
+    # hold is counted, not failed: that is what a new entry is until the snapshot is taken again.
+    snap_path = os.path.join(atoms.ROOT, "sources", "abstracts", "doi-check-2026-12-01.json")
+    if not os.path.exists(snap_path):
+        fail("bibliography", "sources/abstracts/doi-check-2026-12-01.json is missing")
+        snap = {}
+    else:
+        with open(snap_path, encoding="utf-8") as fh:
+            snap = json.load(fh)["records"]
+
+    def _words(t):
+        t = re.sub(r"</?[a-zA-Z][^>]*>", "", t or "")
+        return set(w for w in re.sub(r"[^a-z0-9]+", " ", t.lower()).split() if len(w) > 2)
+
+    on_doi, agree, unseen = {}, 0, 0
+    for key, rec in bib.items():
+        doi = (rec.get("doi") or "").strip().lower()
+        if not doi:
+            continue
+        if doi in on_doi and bib[key].get("sameas") != on_doi[doi] and bib[on_doi[doi]].get("sameas") != key:
+            fail("bibliography", "references.bib: %s and %s carry one DOI, %s; one needs sameas = {the other}"
+                 % (on_doi[doi], key, doi))
+        on_doi.setdefault(doi, key)
+        got = snap.get(doi)
+        if not got:
+            unseen += 1
+            continue
+        year, theirs = str(rec.get("year", "")).strip(), str(got.get("year", "")).strip()
+        if year.isdigit() and theirs.isdigit() and abs(int(year) - int(theirs)) > 1:
+            fail("bibliography", "references.bib: %s gives the year %s and Europe PMC gives %s for its DOI %s"
+                 % (key, year, theirs, doi))
+        mine, other = _words(rec.get("title")), _words(got.get("title"))
+        if mine and other and len(mine & other) < 0.6 * min(len(mine), len(other)):
+            fail("bibliography", "references.bib: the title of %s shares too few words with Europe PMC's title for "
+                                 "its DOI %s, which reads %r" % (key, doi, (got.get("title") or "")[:70]))
+        if not failed("bibliography"):
+            agree += 1
+    if not failed("bibliography"):
+        ok("bibliography", "%d DOIs agree with Europe PMC on year and title; %d not in the snapshot of 1 December 2026"
+           % (agree, unseen))
+
     # cites
     keys = atoms.bib_keys()
     # A duplicate key is two entries under one name, and whichever the parser
@@ -320,6 +524,10 @@ def main():
         if status == "closed" and open_steps > 0:
             fail("questions", "%s is closed with %d unchecked steps; a question with "
                               "residual work is answered, not closed" % (path, open_steps))
+    cycle = atoms.find_cycle(atoms.question_prerequisites([fm for _, fm, _ in questions]))
+    if cycle:
+        fail("questions", "the questions wait on each other in a cycle, %s, so none of them can be first"
+                          % " waits on ".join(cycle))
     if not failed("questions"):
         from collections import Counter as _QC
         live = [fm for _, fm, _ in questions
@@ -344,7 +552,7 @@ def main():
     # which it reaches, so a level can no longer be read as a claim about
     # origination. "undetermined" is the register's own reason for existing.
     NOVELTY = ("science", "state", "unit", "strong", "undetermined")
-    for path, fm, _ in records:
+    for path, fm, level_body in records:
         if not fm:
             continue
         raw = str(fm.get("level", ""))
@@ -353,6 +561,14 @@ def main():
                  % (path, raw, ", ".join(sorted(LEVELS))))
             continue
         top = LEVELS[raw]
+        # The level is written twice, in the field and at the head of the section the register table
+        # renders, and they diverged four times. The section must begin with the field's value once its
+        # struck passages and bold markers are taken out.
+        head = re.sub(r"~~.*?~~", "", atoms.section(level_body, "Level"), flags=re.S).replace("**", "")
+        m_head = re.match(r"\s*(N|[0-9](?:-[0-9])?)\b", head)
+        if not m_head or m_head.group(1) != raw:
+            fail("levels", "%s gives level %r in its field and its Level section begins %r"
+                 % (path, raw, m_head.group(1) if m_head else head.strip()[:12]))
         # Level 4 is a claim about a particular paper: that it meets the test
         # of Section 4.3, which is where the requirement is defined. A record
         # making it must name the paper. Three records carried it for four

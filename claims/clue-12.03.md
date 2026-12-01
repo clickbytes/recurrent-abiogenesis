@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S3
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [schuster1994, fontana1998]
 sources:
@@ -28,3 +29,7 @@ A property of RNA folding, known since the 1990s, which applies equally within o
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.31 with the abstract of `schuster1994`, retrieved for this pass, which holds all three properties in its own words: "we find relatively few common and many rare ones"; "All common structures can be accessed from an arbitrary sequence by a number of mutations much smaller than the chain length"; "The sequence space is percolated by extensive neutral networks connecting nearest neighbours folding into identical structures". **Version 5.24 marked this clue `not found`** against the abstract of `fontana1998`, which is about nearness between shapes and does not hold them, because `schuster1994` carried no identifier and no text of it was held. The clue was right and the mark was wrong: the second such case after clue 6.3 in version 5.26, and both for the same reason, that the source read was not the source cited.

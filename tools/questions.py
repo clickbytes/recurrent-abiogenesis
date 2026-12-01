@@ -38,6 +38,8 @@ def load():
             "blocked_by": atoms.aslist(fm, "blocked_by"),
             "closes": atoms.section(body, "What would close it"),
             "stands": atoms.section(body, "Where it stands"),
+            "lead": next((atoms.section(body, n) for n in atoms.LEAD
+                          if atoms.section(body, n)), ""),
             "caveat": atoms.section(body, "Caveat"),
             "steps": [(d == "x", t) for d, t in steps],
         })
@@ -92,6 +94,8 @@ def main():
         out += [" · ".join(meta), ""]
         if q["stands"]:
             out += ["Where it stands: " + atoms.one_line(q["stands"], 420), ""]
+        elif q["lead"]:
+            out += ["The question: " + atoms.one_line(q["lead"], 420), ""]
         if q["closes"]:
             out += ["Closes when: " + atoms.one_line(q["closes"], 300), ""]
         for d, t in q["steps"]:

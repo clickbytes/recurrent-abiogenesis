@@ -55,7 +55,8 @@ The records come in several kinds, and `git diff` shows text where the question 
 | `life blocked` | the questions in work order, after everything that blocks them |
 | `life levels` | each register record's evidentiary level against how far its sources were actually read |
 | `life unsourced` | records citing nothing, with candidates to verify drawn from claims naming the same entity |
-| `life provenance` | how far the sources under each clue were read, with the nine discriminating clues in full |
+| `life provenance` | how far the sources under each clue were read, with the eight discriminating clues in full |
+| `life statements` | whether each clue's own statement was found in what was read of its source, with every clue that differs from its source or is not in it |
 | `life work` | the live questions partitioned by what each needs first: data, access, a bench, a season, a decision, or a second person |
 | `life work --fm`, `life diff <ref> --fm` | the corresponding work partition and field history for questions on this research branch |
 | `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |
@@ -106,7 +107,7 @@ Each check has been seen to fail on a deliberately broken input, and `python too
 
 ## What this paper is careful about
 
-**No clue is evidence.** Every observation has a standard explanation that has not been excluded. By the paper's own grading, 29 of 81 discriminate nothing between the hypothesis and the standard view, and only 9 discriminate fully — of which seven are undisputed, one rests on a single study and one on a single specimen found once.
+**No clue is evidence.** Every observation has a standard explanation that has not been excluded. By the paper's own grading, 29 of 81 discriminate nothing between the hypothesis and the standard view, and only 8 discriminate fully — of which seven are undisputed and one rests on a single specimen found once.
 
 **It records what goes against it.** Of seven historical candidates for an independent origin examined to a conclusion, none survived. Both analyses the authors performed moved their own best material towards ordinary descent. An external audit of six of its questions overturned four of its claims, corrected one of its calculations, and supplied a measurement it had said did not exist. Supplement H lists every change with the direction it cut: as of v4.1, 54 against the hypothesis, 11 for it and 45 neutral, which `python life.py stat` recounts.
 

@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+statement: not compared
 introduced: v1.7-or-earlier
 cites: [johnson2003]
 sources:
@@ -28,3 +29,7 @@ Volume is not suitability.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Not compared: the figure is this paper's own estimate, and `johnson2003` carries no reading level and no text of it is held.

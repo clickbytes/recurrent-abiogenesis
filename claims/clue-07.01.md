@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S3
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [moody2024]
 sources:
@@ -27,3 +28,7 @@ The neighbours were its relatives, which later died out. This is an assumption t
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison: "part of an established ecological system", whose metabolism "would have provided a niche for other microbial community members".

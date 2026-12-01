@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S3
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [raup1983]
 sources:
@@ -27,3 +28,7 @@ Compatible is not evidence, and the calculation assumes origins are independent 
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `raup1983`: "given as many as 10 independent origins of life, the odds are that all but one would have gone extinct".

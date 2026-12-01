@@ -1,0 +1,292 @@
+{
+ "baugh2001": {
+  "authors": "Baugh LR, Hill AA, Brown EL, Hunter CP.",
+  "doi": "10.1093/nar/29.5.e29",
+  "journal": "Nucleic Acids Res",
+  "pmid": "11222780",
+  "query": "DOI:\"10.1093/nar/29.5.e29\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Quantitative analysis of mRNA amplification by in vitro transcription.",
+  "year": "2001"
+ },
+ "cohen2024": {
+  "authors": "Cohen ZR, Ding D, Zhou L, DasGupta S, Haas S, Sinclair KP, Todd ZR, Black RA, Szostak JW, Catling DC.",
+  "doi": "10.1093/pnasnexus/pgae084",
+  "journal": "PNAS Nexus",
+  "pmid": "38505692",
+  "query": "DOI:\"10.1093/pnasnexus/pgae084\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Natural soda lakes provide compatible conditions for RNA and membrane function that could have enabled the origin of life.",
+  "year": "2024"
+ },
+ "dellanno2004": {
+  "authors": "Dell'Anno A, Corinaldesi C.",
+  "doi": "10.1128/aem.70.7.4384-4386.2004",
+  "journal": "Appl Environ Microbiol",
+  "pmid": "15240325",
+  "query": "DOI:\"10.1128/AEM.70.7.4384-4386.2004\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Degradation and turnover of extracellular DNA in marine sediments: ecological and methodological considerations.",
+  "year": "2004"
+ },
+ "deoliveiramartins2016": {
+  "authors": "de Oliveira Martins L, Posada D.",
+  "doi": "10.1186/s13062-016-0120-y",
+  "journal": "Biol Direct",
+  "pmid": "27055810",
+  "query": "DOI:\"10.1186/s13062-016-0120-y\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Infinitely long branches and an informal test of common ancestry.",
+  "year": "2016"
+ },
+ "elena2001": {
+  "authors": "Elena SF, Dopazo J, de la Peña M, Flores R, Diener TO, Moya A.",
+  "doi": "10.1007/s002390010203",
+  "journal": "J Mol Evol",
+  "pmid": "11479686",
+  "query": "DOI:\"10.1007/s002390010203\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Phylogenetic analysis of viroid and viroid-like satellite RNAs from plants: a reassessment.",
+  "year": "2001"
+ },
+ "endo2025": {
+  "authors": "Endo H, Yamagishi Y, Nguyen TT, Ogata H.",
+  "doi": "10.1111/1462-2920.70164",
+  "journal": "Environ Microbiol",
+  "pmid": "40763915",
+  "query": "DOI:\"10.1111/1462-2920.70164\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Extracellular rRNA Profiling Reveals the Sinking and Cell Lysis Dynamics of Marine Microeukaryotes.",
+  "year": "2025"
+ },
+ "gholamalipour2018": {
+  "authors": "Gholamalipour Y, Karunanayake Mudiyanselage A, Martin CT.",
+  "doi": "10.1093/nar/gky796",
+  "journal": "Nucleic Acids Res",
+  "pmid": "30219859",
+  "query": "DOI:\"10.1093/nar/gky796\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "3' end additions by T7 RNA polymerase are RNA self-templated, distributive and diverse in character-RNA-Seq analyses.",
+  "year": "2018"
+ },
+ "gudima2006": {
+  "authors": "Gudima SO, Chang J, Taylor JM.",
+  "doi": "10.1261/rna.2328806",
+  "journal": "RNA",
+  "pmid": "16618966",
+  "query": "DOI:\"10.1261/rna.2328806\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Restoration in vivo of defective hepatitis delta virus RNA genomes.",
+  "year": "2006"
+ },
+ "hadland2025": {
+  "authors": "Hadland N, Hamilton CW, Björnsdóttir S, Duhamel S.",
+  "doi": "10.1038/s42003-025-09044-1",
+  "journal": "Commun Biol",
+  "pmid": "41286094",
+  "query": "DOI:\"10.1038/s42003-025-09044-1\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Three eruptions at the Fagradalsfjall Volcano in Iceland show rapid and predictable microbial community establishment.",
+  "year": "2025"
+ },
+ "hdvwithinhost2016": {
+  "authors": "Homs M, Rodriguez-Frias F, Gregori J, Ruiz A, Reimundo P, Casillas R, Tabernero D, Godoy C, Barakat S, Quer J, Riveiro-Barciela M, Roggendorf M, Esteban R, Buti M.",
+  "doi": "10.1371/journal.pone.0158557",
+  "journal": "PLoS One",
+  "pmid": "27362848",
+  "query": "DOI:\"10.1371/journal.pone.0158557\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Evidence of an Exponential Decay Pattern of the Hepatitis Delta Virus Evolution Rate and Fluctuations in Quasispecies Complexity in Long-Term Studies of Chronic Delta Infection.",
+  "year": "2016"
+ },
+ "hsvd2009": {
+  "authors": "Kawaguchi-Ito Y, Li SF, Tagawa M, Araki H, Goshono M, Yamamoto S, Tanaka M, Narita M, Tanaka K, Liu SX, Shikata E, Sano T.",
+  "doi": "10.1371/journal.pone.0008386",
+  "journal": "PLoS One",
+  "pmid": "20041179",
+  "query": "DOI:\"10.1371/journal.pone.0008386\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Cultivated grapevines represent a symptomless reservoir for the transmission of hop stunt viroid to hop crops: 15 years of evolutionary analysis.",
+  "year": "2009"
+ },
+ "krakow1969": {
+  "authors": "Krakow JS, Daley K, Karstadt M.",
+  "doi": "10.1073/pnas.62.2.432",
+  "journal": "Proc Natl Acad Sci U S A",
+  "pmid": "5256222",
+  "query": "DOI:\"10.1073/pnas.62.2.432\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Azotobacter vinelandii RNA polymerase. VII. Enzyme transitions during unprimed r[I-C] synthesis.",
+  "year": "1969"
+ },
+ "kvist2013": {
+  "authors": "Kvist S.",
+  "doi": "10.1016/j.ympev.2013.05.012",
+  "journal": "Mol Phylogenet Evol",
+  "pmid": "23721749",
+  "query": "DOI:\"10.1016/j.ympev.2013.05.012\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Barcoding in the dark? A critical view of the sufficiency of zoological DNA barcoding databases and a plea for broader integration of taxonomic knowledge.",
+  "year": "2013"
+ },
+ "lehmann2007": {
+  "authors": "Lehmann E, Brueckner F, Cramer P.",
+  "doi": "10.1038/nature06290",
+  "journal": "Nature",
+  "pmid": "18004386",
+  "query": "DOI:\"10.1038/nature06290\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Molecular basis of RNA-dependent RNA polymerase II activity.",
+  "year": "2007"
+ },
+ "leipe1999": {
+  "authors": "Leipe DD, Aravind L, Koonin EV.",
+  "doi": "10.1093/nar/27.17.3389",
+  "journal": "Nucleic Acids Res",
+  "pmid": "10446225",
+  "query": "DOI:\"10.1093/nar/27.17.3389\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Did DNA replication evolve twice independently?",
+  "year": "1999"
+ },
+ "mackenzie2003": {
+  "authors": "MacKenzie DI, Nichols JD, Hines JE, Knutson MG, Franklin AB.",
+  "doi": "10.1890/02-3090",
+  "journal": "Ecology",
+  "pmid": "",
+  "query": "DOI:\"10.1890/02-3090\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Estimating site occupancy, colonization, and local extinction when a species is detected imperfectly",
+  "year": "2003"
+ },
+ "miuvig2019": {
+  "authors": "Roux S, Adriaenssens EM, Dutilh BE, Koonin EV, Kropinski AM, Krupovic M, Kuhn JH, Lavigne R, Brister JR, Varsani A, Amid C, Aziz RK, Bordenstein SR, Bork P, Breitbart M, Cochrane GR, Daly RA, Desnues C, Duhaime MB, Emerson JB, Enault F, Fuhrman JA, Hingamp P, Hugenholtz P, Hurwitz BL, Ivanova NN, Labonté JM, Lee KB, Malmstrom RR, Martinez-Garcia M, Mizrachi IK, Ogata H, Páez-Espino D, Petit MA, Putonti C, Rattei T, Reyes A, Rodriguez-Valera F, Rosario K, Schriml L, Schulz F, Steward GF, Sullivan MB, Sunagawa S, Suttle CA, Temperton B, Tringe SG, Thurber RV, Webster NS, Whiteson KL, Wilhelm SW, Wommack KE, Woyke T, Wrighton KC, Yilmaz P, Yoshida T, Young MJ, Yutin N, Allen LZ, Kyrpides NC, Eloe-Fadrosh EA.",
+  "doi": "10.1038/nbt.4306",
+  "journal": "Nat Biotechnol",
+  "pmid": "30556814",
+  "query": "DOI:\"10.1038/nbt.4306\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Minimum Information about an Uncultivated Virus Genome (MIUViG).",
+  "year": "2019"
+ },
+ "mizuuchi2020": {
+  "authors": "Mizuuchi R, Usui K, Ichihashi N.",
+  "doi": "10.1261/rna.073106.119",
+  "journal": "RNA",
+  "pmid": "31690585",
+  "query": "DOI:\"10.1261/rna.073106.119\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Structural transition of replicable RNAs during in vitro evolution with Qβ replicase.",
+  "year": "2020"
+ },
+ "nagpal2026": {
+  "authors": "Nagpal N, Tai AK, Fong YW, Agarwal S.",
+  "doi": "10.1093/nar/gkag864",
+  "journal": "Nucleic Acids Res",
+  "pmid": "42703972",
+  "query": "DOI:\"10.1093/nar/gkag864\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Primer- and template-independent RNA polymerization by terminal nucleotidyltransferase TENT4B.",
+  "year": "2026"
+ },
+ "occupancyfalsepositives2013": {
+  "authors": "Miller DA, Nichols JD, Gude JA, Rich LN, Podruzny KM, Hines JE, Mitchell MS.",
+  "doi": "10.1371/journal.pone.0065808",
+  "journal": "PLoS One",
+  "pmid": "23840372",
+  "query": "DOI:\"10.1371/journal.pone.0065808\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Determining Occurrence Dynamics when False Positives Occur: Estimating the Range Dynamics of Wolves from Public Survey Data.",
+  "year": "2013"
+ },
+ "pstvdpolii2026": {
+  "authors": "Hao J, Qin Z, Ma J, Qu J, Wang Y, Folimonova SY, Liu B, Li W, Wang Y.",
+  "doi": "10.1371/journal.ppat.1014200",
+  "journal": "PLoS Pathog",
+  "pmid": "42060673",
+  "query": "DOI:\"10.1371/journal.ppat.1014200\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Reorganizing the RNA polymerase II complex for replication of an infectious noncoding RNA in vivo.",
+  "year": "2026"
+ },
+ "quantmeta2025": {
+  "authors": "Langenfeld K, Hegarty B, Vidaurri S, Crossette E, Duhaime MB, Wigginton KR.",
+  "doi": "10.1093/nar/gkaf118",
+  "journal": "Nucleic Acids Res",
+  "pmid": "40036505",
+  "query": "DOI:\"10.1093/nar/gkaf118\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Development of a quantitative metagenomic approach to establish quantitative limits and its application to viruses.",
+  "year": "2025"
+ },
+ "ribozymeslinear2026": {
+  "authors": "López-Galiano MJ, Rueda O, Chiba S, Forgia M, Navarro B, Cervera A, Babaian A, Di Serio F, Turina M, de la Peña M.",
+  "doi": "10.1093/nar/gkag1106",
+  "journal": "Nucleic Acids Res",
+  "pmid": "42969154",
+  "query": "DOI:\"10.1093/nar/gkag1106\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "RNA viruses can exploit self-cleaving ribozymes for translation initiation.",
+  "year": "2026"
+ },
+ "tsvlrna2026": {
+  "authors": "Formiglia C, Forgia M, Navarro B, Di Serio F, Serale N, Oufensou S, Balmas V, Migheli Q, Miotti N, Rueda O, Bono F, de la Peña M, Turina M.",
+  "doi": "10.1128/mbio.00221-26",
+  "journal": "mBio",
+  "pmid": "42294678",
+  "query": "DOI:\"10.1128/mbio.00221-26\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "A viroid-like RNA can be transmitted among different &lt;i&gt;Trichoderma&lt;/i&gt; species affecting their antagonistic capacity.",
+  "year": "2026"
+ },
+ "tutolo2024": {
+  "authors": "Tutolo BM, Perrin R, Lauer R, Bossaer S, Tosca NJ, Hutchings A, Sevgen S, Nightingale M, Ilg D, Mott EB, Wilson T.",
+  "doi": "10.3390/life14121624",
+  "journal": "Life (Basel)",
+  "pmid": "39768332",
+  "query": "DOI:\"10.3390/life14121624\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Groundwater-Driven Evolution of Prebiotic Alkaline Lake Environments.",
+  "year": "2024"
+ },
+ "viroiddiagnostics2022": {
+  "authors": "Gauthier MA, Lelwala RV, Elliott CE, Windell C, Fiorito S, Dinsdale A, Whattam M, Pattemore J, Barrero RA.",
+  "doi": "10.3390/biology11020263",
+  "journal": "Biology (Basel)",
+  "pmid": "35205129",
+  "query": "DOI:\"10.3390/biology11020263\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Side-by-Side Comparison of Post-Entry Quarantine and High Throughput Sequencing Methods for Virus and Viroid Diagnosis.",
+  "year": "2022"
+ },
+ "wagner2013": {
+  "authors": "Wagner SD, Yakovchuk P, Gilman B, Ponicsan SL, Drullinger LF, Kugel JF, Goodrich JA.",
+  "doi": "10.1038/emboj.2013.18",
+  "journal": "EMBO J",
+  "pmid": "23395899",
+  "query": "DOI:\"10.1038/emboj.2013.18\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "RNA polymerase II acts as an RNA-dependent RNA polymerase to extend and destabilize a non-coding RNA.",
+  "year": "2013"
+ },
+ "wassenegger1994": {
+  "authors": "Wassenegger M, Heimes S, Sänger HL.",
+  "doi": "10.1002/j.1460-2075.1994.tb06964.x",
+  "journal": "EMBO J",
+  "pmid": "7813454",
+  "query": "DOI:\"10.1002/j.1460-2075.1994.tb06964.x\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "An infectious viroid RNA replicon evolved from an in vitro-generated non-infectious viroid deletion mutant via a complementary deletion in vivo.",
+  "year": "1994"
+ },
+ "zetabetaviroid2026": {
+  "authors": "Serale N, Chiumenti M, Mussano P, Rotunno S, Venice F, Rocca GD, Turina M, Mello A, Miozzi L, Di Serio F, Navarro B.",
+  "doi": "10.64898/2026.09.16.752053",
+  "journal": "",
+  "pmid": "",
+  "query": "DOI:\"10.64898/2026.09.16.752053\", one of fifteen DOIs joined by OR",
+  "service": "Europe PMC",
+  "title": "Experimental characterization of zeta viruses and discovery of betaviroid-like RNAs expand the diversity of coding circular RNA replicons",
+  "year": "2026"
+ }
+}

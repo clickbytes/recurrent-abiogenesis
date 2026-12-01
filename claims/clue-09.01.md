@@ -6,6 +6,7 @@ certainty: C
 discriminates: 2
 strength: S3
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [yamaguchi2012]
 sources:
@@ -27,3 +28,7 @@ An unusual prokaryote or a degenerate eukaryote. One specimen, no sequence, no r
 ## Grade
 
 Certainty **C**: disputed, or an inference of ours. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+
+## Against the source
+
+Compared in version 5.9 with the abstract of `yamaguchi2012`, as the note in the clue records, and again in version 5.24 with the abstract retrieved. Found: the deep sea off the coast of Japan, electron microscopy, a "single nucleoid membrane", "endosymbionts that resemble bacteria", and a form "distinct from both prokaryotes and eukaryotes". Not in the abstract: the depth, the worm and the count of one cell.

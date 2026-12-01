@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [zheludev2024, obeliskhotspring2026]
 sources:
@@ -28,3 +29,7 @@ Fast-evolving derivatives of unknown elements; ancestry lost to divergence.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `zheludev2024` and `obeliskhotspring2026`, retrieved for this comparison, and with what their entries record as read. Found: "apparently circular" RNAs of about 1 kb "without detectable similarity to known biological agents"; 29,959 kinds; a distinct family in "acidic hot springs in Japan"; Streptococcus sanguinis as "a cellular host of a specific obelisk". Not in the abstracts: the survey of 2025 in the ocean, for which the clue cites no source; that this host is the only one identified; that Oblin-1 is probably essential for replication.

@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [moody2024]
 sources:
@@ -27,3 +28,7 @@ Speed on an empty planet says little about an occupied one.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison. Found: the ancestor of all cells at about 4.2 billion years. Not in the abstract: that known life appeared soon after the Earth became habitable.

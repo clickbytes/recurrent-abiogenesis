@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S1
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [baezortega2019, metzger2016]
 sources:
@@ -28,3 +29,7 @@ Derived from their hosts; not new life by any definition.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `baezortega2019` and `metzger2016`. Found: a dog tumour lineage that "arose several millennia ago" and passes between hosts; independent transmissible cancer lineages in several shellfish, one of them crossing between species. Not in the abstracts: 4,000 to 8,500 years, and the count of at least ten.

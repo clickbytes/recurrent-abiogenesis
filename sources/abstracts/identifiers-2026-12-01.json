@@ -1,0 +1,82 @@
+{
+ "abstracts": {
+  "hume2019": {
+   "abstractText": "Abstract The Aldabra rail, Dryolimnas cuvieri subsp. aldabranus, endemic to the Aldabra Atoll, Seychelles, is the last surviving flightless bird in the Indian Ocean. Aldabra has undergone at least one major, total inundation event during an Upper Pleistocene (Tarantian age) sea-level high-stand, resulting in the loss of all terrestrial fauna. A flightless Dryolimnas has been identified from two temporally separated Aldabran fossil localities, deposited before and after the inundation event, providing irrefutable evidence that a member of Rallidae colonized the atoll, most likely from Madagascar, and became flightless independently on each occasion. Fossil evidence presented here is unique for Rallidae and epitomizes the ability of birds from this clade to successfully colonize isolated islands and evolve flightlessness on multiple occasions.",
+   "authorString": "",
+   "doi": "10.1093/zoolinnean/zlz018",
+   "pmid": "",
+   "pubYear": "2019",
+   "source": "Crossref",
+   "title": "Repeated evolution of flightlessness in Dryolimnas rails (Aves: Rallidae) after extinction and recolonization on Aldabra"
+  },
+  "salehiashtiani2006": {
+   "abstractText": "Ribozymes are thought to have played a pivotal role in the early evolution of life, but relatively few have been identified in modern organisms. We performed an in vitro selection aimed at isolating self-cleaving RNAs from the human genome. The selection yielded several ribozymes, one of which is a conserved mammalian sequence that resides in an intron of the CPEB3 gene, which belongs to a family of genes regulating messenger RNA polyadenylation. The CPEB3 ribozyme is structurally and biochemically related to the human hepatitis delta virus (HDV) ribozymes. The occurrence of this ribozyme exclusively in mammals suggests that it may have evolved as recently as 200 million years ago. We postulate that HDV arose from the human transcriptome.",
+   "authorString": "Salehi-Ashtiani K, Lupták A, Litovchick A, Szostak JW.",
+   "doi": "10.1126/science.1129308",
+   "pmid": "16990549",
+   "pubYear": "2006",
+   "title": "A genomewide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene."
+  },
+  "schopf2015": {
+   "abstractText": "The recent discovery of a deep-water sulfur-cycling microbial biota in the ∼ 2.3-Ga Western Australian Turee Creek Group opened a new window to life's early history. We now report a second such subseafloor-inhabiting community from the Western Australian ∼ 1.8-Ga Duck Creek Formation. Permineralized in cherts formed during and soon after the 2.4- to 2.2-Ga \"Great Oxidation Event,\" these two biotas may evidence an opportunistic response to the mid-Precambrian increase of environmental oxygen that resulted in increased production of metabolically useable sulfate and nitrate. The marked similarity of microbial morphology, habitat, and organization of these fossil communities to their modern counterparts documents exceptionally slow (hypobradytelic) change that, if paralleled by their molecular biology, would evidence extreme evolutionary stasis.",
+   "authorString": "Schopf JW, Kudryavtsev AB, Walter MR, Van Kranendonk MJ, Williford KH, Kozdon R, Valley JW, Gallardo VA, Espinoza C, Flannery DT.",
+   "doi": "10.1073/pnas.1419241112",
+   "pmid": "25646436",
+   "pubYear": "2015",
+   "title": "Sulfur-cycling fossil bacteria from the 1.8-Ga Duck Creek Formation provide promising evidence of evolution's null hypothesis."
+  },
+  "vasas2010": {
+   "abstractText": "A basic property of life is its capacity to experience Darwinian evolution. The replicator concept is at the core of genetics-first theories of the origin of life, which suggest that self-replicating oligonucleotides or their similar ancestors may have been the first \"living\" systems and may have led to the evolution of an RNA world. But problems with the nonenzymatic synthesis of biopolymers and the origin of template replication have spurred the alternative metabolism-first scenario, where self-reproducing and evolving proto-metabolic networks are assumed to have predated self-replicating genes. Recent theoretical work shows that \"compositional genomes\" (i.e., the counts of different molecular species in an assembly) are able to propagate compositional information and can provide a setup on which natural selection acts. Accordingly, if we stick to the notion of replicator as an entity that passes on its structure largely intact in successive replications, those macromolecular aggregates could be dubbed \"ensemble replicators\" (composomes) and quite different from the more familiar genes and memes. In sharp contrast with template-dependent replication dynamics, we demonstrate here that replication of compositional information is so inaccurate that fitter compositional genomes cannot be maintained by selection and, therefore, the system lacks evolvability (i.e., it cannot substantially depart from the asymptotic steady-state solution already built-in in the dynamical equations). We conclude that this fundamental limitation of ensemble replicators cautions against metabolism-first theories of the origin of life, although ancient metabolic systems could have provided a stable habitat within which polymer replicators later evolved.",
+   "authorString": "Vasas V, Szathmáry E, Santos M.",
+   "doi": "10.1073/pnas.0912628107",
+   "pmid": "20080693",
+   "pubYear": "2010",
+   "title": "Lack of evolvability in self-sustaining autocatalytic networks constraints metabolism-first scenarios for the origin of life."
+  }
+ },
+ "crossref_matches": {
+  "found": {
+   "johnson2003": {
+    "doi": "10.1016/s0012-821x(03)00545-4",
+    "journal": "Earth and Planetary Science Letters",
+    "title": "Fluxes of fluid and heat from the oceanic crustal reservoir",
+    "year": 2003
+   },
+   "lezzhov2025": {
+    "doi": "10.3390/plants14081205",
+    "journal": "Plants",
+    "title": "Expression of the Nicotiana benthamiana Retrozyme 1 (NbRZ1) Genomic Locus",
+    "year": 2025
+   },
+   "sage2011": {
+    "doi": "10.1093/jxb/err048",
+    "journal": "Journal of Experimental Botany",
+    "title": "The C4 plant lineages of planet Earth",
+    "year": 2011
+   }
+  },
+  "miss": {
+   "aguerayarcas2024": "2026 10.55277/researchhub.qwgabxrv.1 'pdf kindle what is life evolution as computa; 2024 10.1098/rspb.2024.2271/v1/review1 'review for how pollinator movement patterns ",
+   "barrick2023": "2025 10.46936/10.25585/60013026 ''; 2015 10.1101/017020 'adaptation clonal interference and frequency",
+   "ghafari2021": "2021 10.2139/ssrn.3803610 'a mechanistic evolutionary model explains th; 2021 10.1101/2021.02.09.430479 'prisoner of war dynamics explains the time d",
+   "gianni2026": "2022 10.22541/au.166012127.74147686/v1 'the origin of life the first self replicatin; 2019 10.7287/peerj.preprints.27919v1 'the origin of life the first self replicatin",
+   "hume2019": "2019 10.1093/zoolinnean/zlz018 'repeated evolution of flightlessness in dryo; 2018 10.1371/journal.pone.0192675 'a terrestrial vertebrate palaeontological re",
+   "ictv2026": "2026 10.1099/jgv.0.002322 'summary of taxonomy changes ratified by the ; 2025 10.1099/jgv.0.002116 'summary of taxonomy changes ratified by the ",
+   "katla2025": "2020 10.21203/rs.3.rs-91550/v1 'photochemically induced cyclic morphological; 2021 10.1038/s42004-021-00464-8 'photochemically induced cyclic morphological",
+   "kiguchi2025": "2024 10.52843/cassyni.1m95y8 'giant extrachromosomal element inocle potent; 2019 10.1186/s40168-019-0737-z 'long read metagenomic exploration of extrach",
+   "kretsch2025": "2025 10.1063/4.0001088 'naturally ornate rna homo oligomeric complex; 1961 10.1016/0006-3002(61)90954-4 'the enzymic acetylation of serotonin and oth",
+   "ling2025": "None 10.1021/acsnano.8b09798.s001 'tunable nanoscale cages from self assembling; None 10.1021/acsnano.0c02484.s001 'correction to tunable nanoscale cages from s",
+   "meng2025": "None 10.1021/jacs.6c14162.s002 'microlightning avalanche driven blue emissio; None 10.1021/jacs.4c06989.s001 'prebiotic synthesis of microdroplets from fo",
+   "salehiashtiani2006": "2006 10.1126/science.1129308 'a genomewide search for ribozymes reveals an; 2006 10.3410/f.1047154.497073 'faculty opinions recommendation of a genomew",
+   "schaeffer2022": "None 10.1017/s0003055426101907.sm001 'schaeffer et al supplementary material'; None 10.7717/peerj.20146/fig-3 'figure 3 forest plot of the effect of multi ",
+   "schopf2015": "2015 10.1073/pnas.1419241112 'sulfur cycling fossil bacteria from the 1 8 ; 1983 10.1016/0301-9268(83)90081-5 'filamentous fossil bacteria from the archean",
+   "sherwoodlollar2021": "2021 10.1016/j.gca.2020.11.026 'a window into the abiotic carbon cycle aceta; 2021 10.1016/j.gca.2021.01.034 'acceptance of the 2019 clair c patterson med",
+   "vaitilingom2012": "2012 10.1016/j.atmosenv.2012.03.072 'long term features of cloud microbiology at ; None 10.1021/acs.est.6b02335.s001 'siderophores in cloud waters and potential i",
+   "vallejomarin2015": "2012 10.3897/phytokeys.14.3305 'mimulus peregrinus phrymaceae a new british ; None 10.3897/phytokeys.14.3305.figure2 'figure 2 from vallejo marin m 2012 mimulus p",
+   "vasas2010": "2010 10.1073/pnas.0912628107 'lack of evolvability in self sustaining auto; 2010 10.3410/f.1688957.1194055 'faculty opinions recommendation of lack of e"
+  }
+ },
+ "queries": "query.bibliographic of title, author and year, 3 rows; then the record of each DOI",
+ "retrieved": "2026-12-01",
+ "service": "Crossref and Europe PMC"
+}

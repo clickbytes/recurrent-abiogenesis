@@ -3,18 +3,18 @@
   "claims": {
     "total": 81,
     "by_power": {
-      "2": 9,
-      "1": 43,
+      "2": 8,
+      "1": 44,
       "0": 29
     },
     "certainty_at_power_2": {
       "A": 7,
-      "C": 2
+      "C": 1
     },
     "phrases": [
       "The register holds 81 clues",
-      "2 for 9 of them, 1 for 43, and 0 for 29",
-      "seven A2 and two C2",
+      "2 for 8 of them, 1 for 44, and 0 for 29",
+      "seven A2 and one C2",
       "29 of 81 clues have no discriminating power"
     ]
   },
@@ -41,6 +41,50 @@
     "candidates_beyond_formation": 3,
     "phrases": [
       "The only candidates placed beyond formation are two fossils of extinct organisms and one heritable state of an existing cell"
+    ]
+  },
+  "statement": {
+    "by_state": {
+      "clue": {
+        "found": 31,
+        "found in part": 40,
+        "differs": 0,
+        "not found": 0,
+        "not compared": 10
+      },
+      "record": {
+        "found": 5,
+        "found in part": 11,
+        "differs": 1,
+        "not found": 1,
+        "not compared": 3
+      },
+      "entity": {
+        "found": 26,
+        "found in part": 8,
+        "differs": 0,
+        "not found": 0,
+        "not compared": 18
+      }
+    },
+    "phrases": [
+      "found for 31, found in part for 40 and not compared for 10",
+      "Of the eight clues that discriminate, four are found and four found in part",
+      "the statement is found for 5, found in part for 11, differs for 1, not found for 1 and not compared for 3",
+      "the statement is found for 26, found in part for 8 and not compared for 18"
+    ]
+  },
+  "numbers": {
+    "by_state": {
+      "found": 14,
+      "found in part": 4,
+      "differs": 0,
+      "not found": 0,
+      "not compared": 0
+    },
+    "sections": ["25.2", "3.5", "9.1"],
+    "phrases": [
+      "Of the 18 numbers, the statement is found for 14 and found in part for 4"
     ]
   }
 }

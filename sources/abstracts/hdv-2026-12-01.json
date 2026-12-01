@@ -1,0 +1,106 @@
+{
+ "deltavirus_host": {
+  "hitCount": 2,
+  "query": "ABSTRACT:\"deltavirus\" AND ABSTRACT:\"origin\" AND ABSTRACT:\"host\" AND PUB_YEAR:[2018 TO 2022]",
+  "records": [
+   {
+    "abstractText": "Hepatitis delta virus (HDV) is an unusual RNA agent that replicates using host machinery but exploits hepatitis B virus (HBV) to mobilize its spread within and between hosts. In doing so, HDV enhances the virulence of HBV. How this seemingly improbable hyperparasitic lifestyle emerged is unknown, but it underpins the likelihood that HDV and related deltaviruses may alter other host-virus interactions. Here, we show that deltaviruses diversify by transmitting between mammalian species. Among 96,695 RNA sequence datasets, deltaviruses infected bats, rodents, and an artiodactyl from the Americas but were absent from geographically overrepresented Old World representatives of each mammalian order, suggesting a relatively recent diversification within the Americas. Consistent with diversification by host shifting, both bat and rodent-infecting deltaviruses were paraphyletic, and coevolutionary modeling rejected cospeciation with mammalian hosts. In addition, a 2-y field study showed common vampire bats in Peru were infected by two divergent deltaviruses, indicating multiple introductions to a single host species. One vampire bat-associated deltavirus was detected in the saliva of up to 35% of individuals, formed phylogeographically compartmentalized clades, and infected a sympatric bat, illustrating horizontal transmission within and between species on ecological timescales. Consistent absence of HBV-like viruses in two deltavirus-infected bat species indicated acquisitions of novel viral associations during the divergence of bat and human-infecting deltaviruses. Our analyses support an American zoonotic origin of HDV and reveal prospects for future cross-species emergence of deltaviruses. Given their peculiar life history, deltavirus host shifts will have different constraints and disease outcomes compared to ordinary animal pathogens.",
+    "authorString": "Bergner LM, Orton RJ, Broos A, Tello C, Becker DJ, Carrera JE, Patel AH, Biek R, Streicker DG.",
+    "doi": "10.1073/pnas.2019907118",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pmid": "33397804",
+    "pubYear": "2021",
+    "title": "Diversification of mammalian deltaviruses by host shifting."
+   },
+   {
+    "abstractText": "Hepatitis delta virus (HDV) is an unusual RNA agent that replicates using host machinery but exploits hepatitis B virus (HBV) to mobilize its spread within and between hosts. In doing so, HDV enhances the virulence of HBV. How this seemingly improbable hyper-parasitic lifestyle emerged is unknown, but underpins the likelihood that HDV and related deltaviruses may alter other host-virus interactions. Here, we show that deltaviruses diversify by transmitting between mammalian species. Among 96,695 RNA sequence datasets, deltaviruses infected bats, rodents and an artiodactyl from the Americas, but were absent from geographically overrepresented Old World representatives of each mammalian order, suggesting a relatively recent diversification within the Americas. Consistent with diversification by host shifting, both bat and rodent-infecting deltaviruses were paraphyletic and co-evolutionary modeling rejected co-speciation with mammalian hosts. In addition, a two-year field study showed common vampire bats in Peru were infected by two divergent deltaviruses, indicating multiple introductions to a single host species. One vampire bat-associated deltavirus was detected in the saliva of up to 35% of individuals, formed phylogeographically compartmentalized clades, and infected a sympatric bat, illustrating horizontal transmission within and between species on ecological timescales. Consistent absence of HBV-like viruses in two deltavirus-infected bat species indicated acquisitions of novel viral associations during the divergence of bat and human-infecting deltaviruses. Our analyses support an American zoonotic origin of HDV and reveal prospects for future cross-species emergence of deltaviruses. Given their peculiar life history, deltavirus host shifts will have different constraints and disease outcomes compared to ordinary animal pathogens. <h4>Significance Statement</h4>  Satellites are virus-like agents which require both a host and a virus to complete their life cycle. The only human-infecting satellite is hepatitis delta virus (HDV), which exacerbates liver disease in patients co-infected with hepatitis B virus (HBV). How HDV originated is a longstanding evolutionary puzzle. Using terabase-scale data mining, co-evolutionary analyses, and field studies in bats, we show that deltaviruses can jump between highly divergent host species. Our results further suggest that the contemporary association between HDV and HBV likely arose following zoonotic transmission from a yet undiscovered animal reservoir in the Americas. Plastic host and virus associations open prospects that deltaviruses might alter the virulence of multiple viruses in multiple host species.",
+    "authorString": "Bergner LM, Orton RJ, Broos A, Tello C, Becker DJ, Carrera JE, Patel AH, Biek R, Streicker DG.",
+    "doi": "10.1101/2020.06.17.156745",
+    "journal": "",
+    "pmid": "",
+    "pubYear": "2020",
+    "title": "Diversification of mammalian deltaviruses by host shifting"
+   }
+  ]
+ },
+ "hdv_birds": {
+  "hitCount": 2,
+  "query": "TITLE:\"hepatitis D\" AND TITLE:\"birds\"",
+  "records": [
+   {
+    "abstractText": "Hepatitis delta virus (HDV) is currently only found in humans and is a satellite virus that depends on hepatitis B virus (HBV) envelope proteins for assembly, release, and entry. Using meta-transcriptomics, we identified the genome of a novel HDV-like agent in ducks. Sequence analysis revealed secondary structures that were shared with HDV, including self-complementarity and ribozyme features. The predicted viral protein shares 32% amino acid similarity to the small delta antigen of HDV and comprises a divergent phylogenetic lineage. The discovery of an avian HDV-like agent has important implications for the understanding of the origins of HDV and sub-viral agents.",
+    "authorString": "Wille M, Netter HJ, Littlejohn M, Yuen L, Shi M, Eden JS, Klaassen M, Holmes EC, Hurt AC.",
+    "doi": "10.3390/v10120720",
+    "journal": "Viruses",
+    "pmid": "30562970",
+    "pubYear": "2018",
+    "title": "A Divergent Hepatitis D-Like Agent in Birds."
+   },
+   {
+    "abstractText": "Hepatitis delta virus (HDV) is currently only found in humans, and is a satellite virus that depends on hepatitis B virus (HBV) envelope proteins for assembly, release and entry. Using meta-transcriptomics, we identified the genome of a novel HDV-like agent in ducks. Sequence analysis revealed secondary structures that were shared with HDV, including self-complementarity and ribozyme features. The predicted viral protein shares 32% amino acid similarity to the small delta antigen of HDV and comprises a divergent phylogenetic lineage. The discovery of an avian HDV-like agent has important implications for the understanding of the origins of HDV and subviral agents. <h4>Importance</h4>  Hepatitis delta virus (HDV) is currently only found in humans, and coinfections of HDV and Hepatitis B virus (HBV) in humans result in severe liver disease. There are a number of hypotheses for the origin of HDV, although a key component of all is that HDV only exists in humans. Here, we describe a novel deltavirus-like agent identified in wild birds. Although this agent is genetically divergent, it exhibits important similarities to HDV, such as the presence of ribosymes and self-complementarity. The discovery of an avian HDV-like agent challenges our understanding of both the origin and the co-evolutionary relationships of subviral agents with helper viruses.",
+    "authorString": "Wille M, Netter HJ, Littlejohn M, Yuen L, Shi M, Eden J, Klaassen M, Holmes EC, Hurt AC.",
+    "doi": "10.1101/423707",
+    "journal": "",
+    "pmid": "",
+    "pubYear": "2018",
+    "title": "A divergent hepatitis D-like agent in birds"
+   }
+  ]
+ },
+ "hdv_like": {
+  "hitCount": 15,
+  "query": "TITLE:\"hepatitis D-like\" OR TITLE:\"deltavirus-like\" OR TITLE:\"deltaviruses\"",
+  "records": [
+   {
+    "abstractText": "<h4>ABSTRACT</h4>  <h4>Background & Aims</h4>  The origin of hepatitis D virus (HDV) and related deltaviruses remains elusive. Contrarily, hepatitis B virus, HDV’s helper virus, and related hepadnaviruses display long-term association with primates. Current data suggest cross-order host shifts as a common mechanism in deltavirus ecology, but corroborative evidence is lacking. Here, we aimed to elucidate the genealogy of primate deltaviruses. <h4>Methods</h4>  We screened 961 non-human primate (NHP) liver specimens obtained in Brazil between 2017-2023 for deltaviruses and hepadnaviruses. Complete deltaviral genomes were obtained via overlapping nested RT-PCR, cloned, expressed  in vitro and analyzed via immunoblot and immunofluorescence analysis. Anti-deltaviral antibodies in NHP and vampire bats were detected via immunofluorescence analysis.  <h4>Results</h4>  We detected deltaviruses in two NHP. Complete deltaviral genomes exhibited common features including high self-complementarity, genomic and antigenomic ribozymes, and a delta antigen open reading frame. NHP deltaviruses were phylogenetically related to viruses found in common vampire bats. The NHP deltaviruses replicated  in vitro without the expression of a large delta antigen. We did not detect anti-deltaviral antibodies in NHP sera (0/249), in contrast to sera from common vampire bats (7/112; 6.2%, 95% CI: 1.8-10.7), indicating viral circulation in bats. Ancestral state reconstruction suggested a bat origin of NHP deltaviruses. Targeted screening excluded a coinfecting hepadnavirus in the deltavirus-positive animals but led to the discovery of a hepadnavirus, corroborating a non-recent introduction of hepadnaviruses into the primate stem-lineage.  <h4>Conclusions</h4>  Our data are consistent with deltaviral cross-order host shifts and suggestive of the susceptibility of primates to reservoir-bound deltaviruses, lending credibility to a zoonotic origin of HDV.",
+    "authorString": "Lehmann F, Moreira-Soto A, Mares-Guia MA, Alfaro-Alarcón A, Molina CV, Carneiro IO, Souza BFdCD, Carneiro AJB, Hernández-Mora G, Glebe D, Campos ACdA, Franke CR, Durigon EL, Bispo de Filippis AM, Drexler JF.",
+    "doi": "10.64898/2026.09.02.747548",
+    "journal": "",
+    "pmid": "",
+    "pubYear": "2026",
+    "title": "Infection of neotropical non-human primates with bat deltaviruses"
+   },
+   {
+    "abstractText": "Hepatitis D-like satellite viruses, known as deltaviruses, have been recently discovered in a wide range of animals. These viruses are thought to expropriate glycoproteins from helper viruses to form infectious particles. Here, we challenge this paradigm and demonstrate that deltaviruses are packaged within helper virus particles, using them as viral Trojan Horses for cell entry. By leveraging orthogonal electron and optical super-resolution microscopy, we visualize deltaviruses enclosed within virions from rhabdo-, herpes-, and arenavirus families. We show that this conserved hitchhiking mechanism ensures concomitant deltavirus-helper virus spread, thereby promoting the dissemination of deltaviruses, broadening their host range, and expanding their tropism. Our findings reveal a previously unrecognized mode of viral transmission, providing a framework to investigate overlooked deltavirus infections outside of the human liver.",
+    "authorString": "McKellar J, Fouillen A, Lyonnais S, Blanchard MP, Seigneuret F, Trullo A, Denis Z, Sleiman R, Le Bon B, Berry L, Kumarasinghe L, Bouget J, Apostel A, Bacia-Verloop M, De Rossi S, Messaoud-Nacer Y, Colomb S, Desagher S, Vila IK, Laguette N, Granier S, de Rocquigny H, Gaudin R, Courgnaud V, Gutsche I, Hepojoki J, Majzoub K.",
+    "doi": "10.1016/j.cell.2026.01.037",
+    "journal": "Cell",
+    "pmid": "41794028",
+    "pubYear": "2026",
+    "title": "Deltaviruses spread through a viral Trojan Horse."
+   },
+   {
+    "abstractText": "Hepatitis D-like viral satellites, known as deltaviruses, have been recently discovered in a wide range of animals. These viruses are thought to expropriate glycoproteins from helper viruses to form infectious particles. Here, we challenge this paradigm and demonstrate that deltaviruses are packaged within helper virus particles, using them as viral Trojan Horses for cell entry. By leveraging orthogonal electronic and photonic super-resolution microscopy, we visualize deltaviruses enclosed within virions from rhabdo-, herpes-, and arenavirus families. We show that this conserved hitchhiking mechanism ensures concomitant deltavirus-helper virus spread, which advantages the dissemination of deltaviruses, broadens their host range and expands their tropism. Our findings reveal a previously unrecognized mode of viral transmission, providing a framework to investigate overlooked deltavirus infections outside of the human liver.",
+    "authorString": "McKellar J, Fouillen A, Lyonnais S, Seigneuret F, Blanchard M, Trullo A, Kumarasinghe L, De Rossi S, Sleiman R, Desagher S, Gaudin R, de Rocquigny H, Granier S, Hepojoki J, Majzoub K.",
+    "doi": "10.1101/2025.05.09.653040",
+    "journal": "",
+    "pmid": "",
+    "pubYear": "2025",
+    "title": "Deltaviruses spread through a viral Trojan Horse"
+   },
+   {
+    "abstractText": "Hepatitis D virus (HDV) was long considered a singular human satellite virus that depends on hepatitis B virus (HBV) for envelopment and transmission. Recent metatranscriptomic mining has uncovered a growing diversity of HDV-like viruses, we term deltaviruses, across vertebrates, invertebrates, and environmental samples, overturning assumptions about strict hepatic tropism and obligatory hepadnavirus helpers. Here, we synthesize shared structural and replication principles of deltaviruses: rolling-circle amplification by host polymerases and ribozyme-driven RNA processing. We then discuss emerging models of helper-virus association, including flexible glycoprotein usage and 'Trojan Horse' co-packaging within unrelated virions, and consider implications for tissue tropism, host shifting, and zoonotic potential. Finally, we highlight key priorities for linking sequence discovery to mechanism, ecology, and disease.",
+    "authorString": "Denis Z, Courgnaud V, Majzoub K.",
+    "doi": "10.1016/j.coviro.2026.101539",
+    "journal": "Current opinion in virology",
+    "pmid": "42048765",
+    "pubYear": "2026",
+    "title": "Beyond hepatitis D virus: the discovery of animal deltaviruses, their diversity, helpers and their position in an expanding world of circular RNA replicons."
+   },
+   {
+    "abstractText": "Deltaviruses are subviral agents of animals, which, in humans, require a hepadnavirus helper for transmission. The absence of deltavirus-like endogenous viral elements (δEVEs) has prevented an understanding of their evolution in deep time. By screening the representative genomes of all metazoans for endogenous delta antigen-like sequences, we report the discovery of 13 δEVEs in the genomes of five species of termites. Analysis of 906 transcriptomes reveals widespread expression of δEVEs across termite taxa, including a co-opted δEVE-nucleoplasmin fusion gene with an exon/intron structure. We also describe seven exogenous termite deltaviruses found in diverse tissues and castes. The absence of a hepadnavirus in deltavirus-positive samples indicates that termite deltaviruses may use alternative virus helpers or different mechanisms for transmission within a colony. Our analyses reveal that deltaviruses have stably coexisted with termites since their origin (∼141 million years ago [mya]) and implicate at least one cross-phylum transmission event between the termite and vertebrate lineages.",
+    "authorString": "Barreat JGN, Harding EF, Kamada AJ, Katzourakis A.",
+    "doi": "10.1016/j.celrep.2025.116218",
+    "journal": "Cell reports",
+    "pmid": "40928943",
+    "pubYear": "2025",
+    "title": "Endogenous viral elements in termite genomes reveal extensive diversity of deltaviruses and provide insights into their origins."
+   }
+  ]
+ },
+ "hdv_like_agents": {
+  "hitCount": 0,
+  "query": "TITLE:\"hepatitis delta\" AND (TITLE:\"invertebrate\" OR TITLE:\"vertebrate\" OR TITLE:\"fish\" OR TITLE:\"amphibian\" OR TITLE:\"snake\")",
+  "records": []
+ }
+}

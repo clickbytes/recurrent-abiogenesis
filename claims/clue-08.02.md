@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: none
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [sage2011, blount2018]
 sources:
@@ -28,3 +29,7 @@ Convergence inside one genealogy, using shared genes and shared constraints.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `blount2018`. Found: repeated evolution gives parallel outcomes in some cases and disparate ones in others. Not compared: that C4 photosynthesis evolved 62 times, which rests on `sage2011`; it carries no reading level and no text of it is held.

@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: none
 status: recorded
+statement: not compared
 introduced: v1.7-or-earlier
 cites: [aguerayarcas2024]
 sources:
@@ -27,3 +28,7 @@ A digital analogy with no chemistry in it.
 ## Grade
 
 Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Not compared: `aguerayarcas2024` carries no reading level and no text of it is held; a search of Europe PMC in version 5.10 found no record.

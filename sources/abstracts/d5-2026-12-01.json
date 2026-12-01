@@ -1,0 +1,123 @@
+{
+ "cpeb3": {
+  "hitCount": 5,
+  "query": "ABSTRACT:\"CPEB3\" AND ABSTRACT:\"ribozyme\" AND ABSTRACT:\"HDV\"",
+  "records": [
+   {
+    "abstractText": "<h4>ABSTRACT</h4>  Cytoplasmic polyadenylation element-binding (CPEB) proteins are involved in many cellular processes, including cell division, synaptic plasticity, learning, and memory. A highly conserved, short mammalian ribozyme has been found within the second intron of the CPEB3 gene. Based on its cleavage mechanism and structural features, this ribozyme belongs to the hepatitis delta virus (HDV)-like ribozyme family. Here, we present the first crystallographic structures of human and chimpanzee CPEB3 ribozymes, both confirming the general topology of the HDV ribozyme with two parallel coaxial helical stacks. However, the residues involved in forming the P1.1 mini-helix, which is an integral part of the characteristic nested double pseudoknot involving P1, P2, and P3, instead participate in a seven nucleotides loop with a conformation similar to the one from the anticodon (AC) loop of tRNAs when interacting with the mRNA codon. The conformation of the loop supports the formation of a four-base pair helix by interacting with the AC-like loop from a symmetry-related ribozyme leading to ribozyme dimer formation. The present crystal structures link for the first time the sequence specificities of the CPEB3 and the HDV (genomic and antigenomic) ribozymes to their different structural features. This work corroborates the hypothesis made by Szostak that HDV ribozymes may have evolved from the CPEB3 ribozyme.",
+    "authorString": "Przytula-Mally AI, Engilberge S, Johannsen S, Olieric V, Masquida B, Sigel RK.",
+    "doi": "10.1101/2022.09.22.508989",
+    "journal": "",
+    "pmid": "",
+    "pubYear": "2022",
+    "title": "Anticodon-like loop-mediated dimerization in the crystal structures of HDV-like CPEB3 ribozymes"
+   },
+   {
+    "abstractText": "Most of today's knowledge of the CPEB3 ribozyme, one of the few small self-cleaving ribozymes known to occur in humans, is based on comparative studies with the hepatitis delta virus (HDV) ribozyme, which is highly similar in cleavage mechanism and probably also in structure. Here we present detailed NMR studies of the CPEB3 ribozyme in order to verify the formation of the predicted nested double pseudoknot in solution. In particular, the influence of Mg(2+), the ribozyme's crucial cofactor, on the CPEB3 structure is investigated. NMR titrations, Tb(3+)-induced cleavage, as well as stoichiometry determination by hydroxyquinoline sulfonic acid fluorescence and equilibrium dialysis, are used to evaluate the number, location, and binding mode of Mg(2+)ions. Up to eight Mg(2+)ions interact site-specifically with the ribozyme, four of which are bound with high affinity. The global fold of the CPEB3 ribozyme, encompassing 80%-90% of the predicted base pairs, is formed in the presence of monovalent ions alone. Low millimolar concentrations of Mg(2+)promote a more compact fold and lead to the formation of additional structures in the core of the ribozyme, which contains the inner small pseudoknot and the active site. Several Mg(2+)binding sites, which are important for the functional fold, appear to be located in corresponding locations in the HDV and CPEB3 ribozyme, demonstrating the particular relevance of Mg(2+)for the nested double pseudoknot structure.",
+    "authorString": "Skilandat M, Rowinska-Zyrek M, Sigel RK.",
+    "doi": "10.1261/rna.053843.115",
+    "journal": "RNA (New York, N.Y.)",
+    "pmid": "26966151",
+    "pubYear": "2016",
+    "title": "Secondary structure confirmation and localization of Mg2+ ions in the mammalian CPEB3 ribozyme."
+   },
+   {
+    "abstractText": "Self-cleaving RNAs have recently been identified in mammalian genomes. A small ribozyme related in structure to the hepatitis delta virus (HDV) ribozyme occurs in a number of mammals, including chimpanzees and humans, within an intron of the CPEB3 gene. The catalytic mechanisms for the CPEB3 and HDV ribozymes appear to be similar, generating cleavage products with 5'-hydroxyl and 2',3'-cyclic phosphate termini; nonetheless, the cleavage rate reported for the CPEB3 ribozyme is more than 6000-fold slower than for the fastest HDV ribozyme. Herein, we use full-length RNA and cotranscriptional self-cleavage assays to compare reaction rates among human CPEB3, chimp CPEB3, and HDV ribozymes. Our data reveal that a single base change of the upstream flanking sequence, which sequesters an intrinsically weak P1.1 pairing in a misfold, increases the rate of the wild-type human CPEB3 ribozyme by approximately 250-fold; thus, the human ribozyme is intrinsically fast-reacting. Secondary structure determination and native gel analyses reveal that the cleaved population of the CPEB3 ribozyme has a single, secondary structure that closely resembles the HDV ribozyme. In contrast, the precleavage population of the CPEB3 ribozyme appears to have a more diverse secondary structure, possibly reflecting misfolding with the upstream sequence and dynamics intrinsic to the ribozyme. Prior identification of expressed sequence tags (ESTs) in human cells indicated that cleavage activity of the human ribozyme is tissue-specific. It is therefore possible that cellular factors interact with regions upstream of the CPEB3 ribozyme to unmask its high intrinsic reactivity.",
+    "authorString": "Chadalavada DM, Gratton EA, Bevilacqua PC.",
+    "doi": "10.1021/bi100434c",
+    "journal": "Biochemistry",
+    "pmid": "20524672",
+    "pubYear": "2010",
+    "title": "The human HDV-like CPEB3 ribozyme is intrinsically fast-reacting."
+   },
+   {
+    "abstractText": "HDV ribozymes catalyze their own scission from the transcript during rolling circle replication of the hepatitis delta virus. In vitro selection of self-cleaving ribozymes from a human genomic library revealed an HDV-like ribozyme in the second intron of the human CPEB3 gene and recent results suggest that this RNA affects episodic memory performance. Bioinformatic searches based on the secondary structure of the HDV/CPEB3 fold yielded numerous functional ribozymes in a wide variety of organisms. Genomic mapping of these RNAs suggested several biological roles, one of which is the 5' processing of non-LTR retrotransposons. The family of HDV-like ribozymes thus continues to grow in numbers and biological importance.",
+    "authorString": "Webb CH, Lupták A.",
+    "doi": "10.4161/rna.8.5.16226",
+    "journal": "RNA biology",
+    "pmid": "21734469",
+    "pubYear": "2011",
+    "title": "HDV-like self-cleaving ribozymes."
+   }
+  ]
+ },
+ "gfaj_erb": {
+  "hitCount": 1,
+  "query": "TITLE:\"GFAJ-1 is an arsenate-resistant, phosphate-dependent organism\"",
+  "records": [
+   {
+    "abstractText": "The bacterial isolate GFAJ-1 has been proposed to substitute arsenic for phosphorus to sustain growth. We have shown that GFAJ-1 is able to grow at low phosphate concentrations (1.7 μM), even in the presence of high concentrations of arsenate (40 mM), but lacks the ability to grow in phosphorus-depleted (<0.3 μM), arsenate-containing medium. High-resolution mass spectrometry analyses revealed that phosphorylated central metabolites and phosphorylated nucleic acids predominated. A few arsenylated compounds, including C6 sugar arsenates, were detected in extracts of GFAJ-1, when GFAJ-1 was incubated with arsenate, but further experiments showed they formed abiotically. Inductively coupled plasma mass spectrometry confirmed the presence of phosphorus in nucleic acid extracts, while arsenic could not be detected and was below 1 per mil relative to phosphorus. Taken together, we conclude that GFAJ-1 is an arsenate-resistant, but still a phosphate-dependent, bacterium.",
+    "authorString": "Erb TJ, Kiefer P, Hattendorf B, Günther D, Vorholt JA.",
+    "doi": "10.1126/science.1218455",
+    "journal": "Science (New York, N.Y.)",
+    "pmid": "22773139",
+    "pubYear": "2012",
+    "title": "GFAJ-1 is an arsenate-resistant, phosphate-dependent organism."
+   }
+  ]
+ },
+ "gfaj_reaves": {
+  "hitCount": 1,
+  "query": "TITLE:\"Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells\"",
+  "records": [
+   {
+    "abstractText": "A strain of Halomonas bacteria, GFAJ-1, has been claimed to be able to use arsenate as a nutrient when phosphate is limiting and to specifically incorporate arsenic into its DNA in place of phosphorus. However, we have found that arsenate does not contribute to growth of GFAJ-1 when phosphate is limiting and that DNA purified from cells grown with limiting phosphate and abundant arsenate does not exhibit the spontaneous hydrolysis expected of arsenate ester bonds. Furthermore, mass spectrometry showed that this DNA contains only trace amounts of free arsenate and no detectable covalently bound arsenate.",
+    "authorString": "Reaves ML, Sinha S, Rabinowitz JD, Kruglyak L, Redfield RJ.",
+    "doi": "10.1126/science.1219861",
+    "journal": "Science (New York, N.Y.)",
+    "pmid": "22773140",
+    "pubYear": "2012",
+    "title": "Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells."
+   }
+  ]
+ },
+ "gfaj_retraction": {
+  "hitCount": 0,
+  "query": "TITLE:\"GFAJ-1\" AND PUB_YEAR:[2025 TO 2026]",
+  "records": []
+ },
+ "giant_fourth": {
+  "hitCount": 2,
+  "query": "TITLE:\"fourth domain\" AND ABSTRACT:\"nucleocytoplasmic large DNA viruses\"",
+  "records": [
+   {
+    "abstractText": "Interest in giant viruses has risen sharply since 2003, following the discovery of the Mimivirus and four other protist-infecting giant viruses that are linked to the nucleocytoplasmic large DNA viruses (NCLDVs). Despite considerable heterogeneity in hosts and genome sizes, the NCLDVs have been shown to be monophyletic based on analyses of their sequences and gene repertoires and recent studies have proposed that these viruses share a common ancient ancestor and compose a fourth domain of life. In addition, several characteristics of these giant viruses contradict or do not match the criteria used for the canonical definition of viruses, and the NCLDV denomination is not completely appropriate. We propose here to define a new viral order named Megavirales.",
+    "authorString": "Colson P, de Lamballerie X, Fournous G, Raoult D.",
+    "doi": "10.1159/000336562",
+    "journal": "Intervirology",
+    "pmid": "22508375",
+    "pubYear": "2012",
+    "title": "Reclassification of giant viruses composing a fourth domain of life in the new order Megavirales."
+   },
+   {
+    "abstractText": "The numerous and diverse eukaryotic viruses with large double-stranded DNA genomes that at least partially reproduce in the cytoplasm of infected cells apparently evolved from a single virus ancestor. This major group of viruses is known as Nucleocytoplasmic Large DNA Viruses (NCLDV) or the proposed order Megavirales. Among the \"Megavirales\", there are three groups of giant viruses with genomes exceeding 500kb, namely Mimiviruses, Pithoviruses, and Pandoraviruses that hold the current record of viral genome size, about 2.5Mb. Phylogenetic analysis of conserved, ancestral NLCDV genes clearly shows that these three groups of giant viruses have three distinct origins within the \"Megavirales\". The Mimiviruses constitute a distinct family that is distantly related to Phycodnaviridae, Pandoraviruses originate from a common ancestor with Coccolithoviruses within the Phycodnaviridae family, and Pithoviruses are related to Iridoviridae and Marseilleviridae. Maximum likelihood reconstruction of gene gain and loss events during the evolution of the \"Megavirales\" indicates that each group of giant viruses evolved from viruses with substantially smaller and simpler gene repertoires. Initial phylogenetic analysis of universal genes, such as translation system components, encoded by some giant viruses, in particular Mimiviruses, has led to the hypothesis that giant viruses descend from a fourth, probably extinct domain of cellular life. The results of our comprehensive phylogenomic analysis of giant viruses refute the fourth domain hypothesis and instead indicate that the universal genes have been independently acquired by different giant viruses from their eukaryotic hosts.",
+    "authorString": "Yutin N, Wolf YI, Koonin EV.",
+    "doi": "10.1016/j.virol.2014.06.032",
+    "journal": "Virology",
+    "pmid": "25042053",
+    "pubYear": "2014",
+    "title": "Origin of giant viruses from smaller DNA viruses not from a fourth domain of cellular life."
+   }
+  ]
+ },
+ "hdv_invert": {
+  "hitCount": 0,
+  "query": "TITLE:\"hepatitis D\" AND (ABSTRACT:\"invertebrates\" OR ABSTRACT:\"vertebrates\") AND ABSTRACT:\"deltavirus\" AND PUB_YEAR:[2018 TO 2021]",
+  "records": []
+ },
+ "meta_fourth": {
+  "hitCount": 1,
+  "query": "TITLE:\"Stalking the fourth domain in metagenomic data\"",
+  "records": [
+   {
+    "abstractText": "<h4>Background</h4>Most of our knowledge about the ancient evolutionary history of organisms has been derived from data associated with specific known organisms (i.e., organisms that we can study directly such as plants, metazoans, and culturable microbes). Recently, however, a new source of data for such studies has arrived: DNA sequence data generated directly from environmental samples. Such metagenomic data has enormous potential in a variety of areas including, as we argue here, in studies of very early events in the evolution of gene families and of species.<h4>Methodology/principal findings</h4>We designed and implemented new methods for analyzing metagenomic data and used them to search the Global Ocean Sampling (GOS) expedition data set for novel lineages in three gene families commonly used in phylogenetic studies of known and unknown organisms: small subunit rRNA and the recA and rpoB superfamilies. Though the methods available could not accurately identify very deeply branched ss-rRNAs (largely due to difficulties in making robust sequence alignments for novel rRNA fragments), our analysis revealed the existence of multiple novel branches in the recA and rpoB gene families. Analysis of available sequence data likely from the same genomes as these novel recA and rpoB homologs was then used to further characterize the possible organismal source of the novel sequences.<h4>Conclusions/significance</h4>Of the novel recA and rpoB homologs identified in the metagenomic data, some likely come from uncharacterized viruses while others may represent ancient paralogs not yet seen in any cultured organism. A third possibility is that some come from novel cellular lineages that are only distantly related to any organisms for which sequence data is currently available. If there exist any major, but so-far-undiscovered, deeply branching lineages in the tree of life, we suggest that methods such as those described herein currently offer the best way to search for them.",
+    "authorString": "Wu D, Wu M, Halpern A, Rusch DB, Yooseph S, Frazier M, Venter JC, Eisen JA.",
+    "doi": "10.1371/journal.pone.0018011",
+    "journal": "PloS one",
+    "pmid": "21437252",
+    "pubYear": "2011",
+    "title": "Stalking the fourth domain in metagenomic data: searching for, discovering, and interpreting novel, deep branches in marker gene phylogenetic trees."
+   }
+  ]
+ }
+}

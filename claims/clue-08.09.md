@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: none
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [lenski2023, barrick2023]
 sources:
@@ -28,3 +29,7 @@ An experiment in one constant environment; the power law is an extrapolation.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `lenski2023`. Found: the experiment has reached 75,000 generations. Not in the abstract: that fitness is still rising, and the power law. `barrick2023` carries no reading level and no text of it is held.

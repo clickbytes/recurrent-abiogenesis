@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: S1
 status: recorded
+statement: not compared
 introduced: v1.7-or-earlier
 cites: [gianni2026]
 sources:
@@ -27,3 +28,7 @@ Yield near 0.2% in 72 days, in separate reactions.
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Not compared: `gianni2026` carries no reading level and no text of it is held.

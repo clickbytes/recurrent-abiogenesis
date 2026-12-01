@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [moody2024]
 sources:
@@ -28,3 +29,7 @@ Viruses evolved from early cellular genes.
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison: it "possessed an early immune system".

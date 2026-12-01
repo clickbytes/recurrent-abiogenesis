@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S3
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [szollosi2013]
 sources:
@@ -27,3 +28,7 @@ The vanished donors were ordinary relatives within the same tree.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `szollosi2013`: in 36 cyanobacteria "nearly a third of transfer events (28%) appear to have topological signatures of evolution along extinct species".

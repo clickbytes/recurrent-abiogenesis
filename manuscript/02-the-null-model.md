@@ -68,7 +68,7 @@ This is why the falsifier for H0a above rests on precursors rather than on dates
 
 The standard view is usually summarised as "life arose once". Two statements are folded into that sentence, and only one of them rests on evidence.
 
-The first is that all known cells share an ancestor. The comparative evidence for this is overwhelming and we do not dispute it (Section 10.3). Even its strongest defenders hold that it cannot be demonstrated by a formal test, because any such test ends up measuring sequence similarity (Koonin and Wolf, 2010).
+The first is that all known cells share an ancestor. The comparative evidence for this is overwhelming and we do not dispute it (Section 10.3). Even its strongest defenders hold that it cannot be demonstrated by a formal test, because any such test ends up measuring sequence similarity (Koonin and Wolf, 2010). **[Version 5.23: that is one side of a published exchange. The author of the test replied that for real proteins it is nested phylogenetic structure and not similarity that decides it (Theobald, 2011; read as an abstract). Section 10.3 has both.]**
 
 The second is that the origin of life happened a single time. Common ancestry of the survivors does not show this. It is equally expected if life began many times and one lineage outlasted or absorbed the others (clue 7.7; W8 and W9). The single origin is an assumption of parsimony. We know of no observation that constrains the number of origins.
 

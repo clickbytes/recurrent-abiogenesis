@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [shulgina2021, kachale2023, borges2022]
 sources:
@@ -29,3 +30,7 @@ All variants demonstrably derive from the standard code by reassignment.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `shulgina2021`, `kachale2023` and `borges2022`. Found: alternative codes; a protist with all three stop codons reassigned in which "UAA serves as the only termination codon"; phage codes "predicted to be incompatible with bacterial translation systems", such recoding having "evolved several times in closely related lineages". Not in the abstracts: the figure of over 30 lineages.

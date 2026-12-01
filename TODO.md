@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.22**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.60**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -10,9 +10,13 @@ Three kinds of item, marked throughout:
 
 ---
 
-## What is open now (version 5.12)
+## What is open now (version 5.45)
 
-The one current list. Everything below it is either the standing work list of earlier versions or, from "Log of passes" on, a dated log in which later sections supersede earlier ones.
+There is no longer one hand-kept list here, and the one that stood in this place was out of date by thirty-two versions. The live state is read from the records: `python life.py work` partitions the questions by what each needs, `python life.py blocked` prints the work order, `python life.py statements` lists what was not found in its source, and `python build.py --check` says what disagrees. The sections of this file from **"Left open by the assessment of seven claims (version 5.23)"** to the end are dated and live. The choices that need the author are put together, with their options and costs, in **"The author's decisions, put together (version 5.45)"**, the last section of this file.
+
+~~## What is open now (version 5.12)~~ **Superseded in version 5.45.** What follows under that heading is kept as it stood, because a wrong or stale statement is struck and dated and never deleted; several of its items are overtaken by the sections below it, which says so where it does.
+
+~~The one current list. Everything below it is either the standing work list of earlier versions or, from "Log of passes" on, a dated log in which later sections supersede earlier ones.~~
 
 **Needs the author.**
 
@@ -25,8 +29,8 @@ The one current list. Everything below it is either the standing work list of ea
 
 **Needs reading, by a person or in a later pass.**
 
-- Thirteen clues whose sources have no reading level, and the clues read only to the opening of an abstract.
-- Clue 6.5's phrase "all tested viruses"; clue 1.6's range, which disagrees with its source's abstract; the depth and the worm of clue 9.1.
+- ~~Thirteen clues whose sources have no reading level, and the clues read only to the opening of an abstract.~~ **Replaced in version 5.24** by a field on every clue: `python life.py statements` lists the twelve never compared and the 35 found in part, and the last section of this file says what each needs.
+- ~~Clue 6.5's phrase "all tested viruses"; clue 1.6's range, which disagrees with its source's abstract; the depth and the worm of clue 9.1.~~ **Marked in version 5.24** as `found in part`, `differs` and `found in part`. Marked is not corrected.
 - Register R3, which gives no name to search by.
 
 **Smaller.**
@@ -121,7 +125,7 @@ These block more than any item of work does.
 
 **[decide] Repairing the rate model.** Section 25 makes the biosphere-assisted rate a multiple of the biosphere-free one, so it forbids S2 wherever S3 fails (D-0020). The repair is an additive term, which is a reformulation: it needs its own decision, a falsifier, and a statement of what the new parameter is measured against.
 
-**[decide] An evidence layer.** `CLAUDE.md` records a decision against one. The case for revisiting it: reading levels are assertions nothing can check, and that defect has now cost every level 4 record. The first step is small and already proposed — make the tools read the `annotation` field, which more than fifty entries carry and nothing parses — and only then decide whether per-source extract files with verbatim passages are needed. Full texts of paywalled papers must not enter the repository either way.
+**[decide] An evidence layer.** **Taken in version 5.24 in its smallest form, for the clues (D-0032)**: each carries a field saying whether its statement was found in what was read of its source. What follows is what stays open. `CLAUDE.md` recorded a decision against one. The case for revisiting it: reading levels are assertions nothing can check, and that defect has now cost every level 4 record. The first step is small and already proposed — make the tools read the `annotation` field, which more than fifty entries carry and nothing parses — and only then decide whether per-source extract files with verbatim passages are needed. Full texts of paywalled papers must not enter the repository either way.
 
 **[blocked by the author] Four full texts.** Biebricher and Orgel 1973, Munishkin 1991, Moody 1994, Wettich and Biebricher 2001. Every route from this machine is exhausted and recorded in Q-021; they need a browser session or institutional access. What each would settle is listed there. L1, L2 and L4 cannot move without them.
 
@@ -429,10 +433,452 @@ What it leaves open, in order of what would change the reading most:
 
 The review is `sources/audit/review-2026-12-01-v5.18.md`; `sources/audit/README.md` says point by point what was acted on. These were not, and each says why.
 
-- **[work] 27 bibliography entries have no title, and 50 no reading level.** The review names the ones that carry weight: `hsvd2009`, `gholamalipour2018`, `zetabetaviroid2026`, `hdvwithinhost2016`, `miuvig2019`, `quantmeta2025`, `occupancyfalsepositives2013`, `altmann1994`, `elena2001`, `chao1994`, `karl1989`. A title is not invented; each needs its source found.
+- **[work] 27 bibliography entries have no title, and 50 no reading level.** The review names the ones that carry weight: `hsvd2009`, `gholamalipour2018`, `zetabetaviroid2026`, `hdvwithinhost2016`, `miuvig2019`, `quantmeta2025`, `occupancyfalsepositives2013`, `altmann1994`, `elena2001`, `chao1994`, `karl1989`. A title is not invented; each needs its source found. **Titles, version 5.27:** 21 added from the record Europe PMC holds for each entry's DOI, and `altmann1994` in version 5.25; five remain without one, `chao1994`, `jenkins2000`, `karl1989`, `matsubara2022` and `ivan2026`, none with a DOI that Europe PMC holds. The reading levels are not touched by this.
 - **[work] `legendre2018`.** The review gives the paper under that key as 2019, Frontiers in Microbiology 10:430, and says a separate 2018 paper of the same group exists which clue 4.9 runs together with it. Not edited in this pass: it is among the items of the section *Stopped part-way in version 5.11*, and stays there with this confirmation.
 - **[work] Two works cited in Supplement K are not in the bibliography**: Tena-Solsona and colleagues 2018 (ENT-050) and Chen and colleagues 2026 (ENT-049). D-0023 says one bibliography.
 - **[work] `rnatemplated2025` has no authors or volume.** The review gives Galls and Fire, RNA 31(5), 663 to 678, May 2025. Secondary until read off the paper.
 - **[work] Clues 3.3, 12.2 and 3.4 name a journal and a year as their source** where the entry they cite has authors.
 - **[work] The level of a register record is written twice**, in a field and in the prose of its row, and R2 is the fourth record on which the two parted. The review asks for a generator in which they cannot. Its own pass.
 - **[work] Check the review's reading of `rnatemplated2025`** on the 1973 and 2001 products against our copy; entered in Q-021 and Q-027 as unchecked.
+
+## Left open by the assessment of seven claims (version 5.23)
+
+The assessment is `sources/audit/assessment-2026-12-01-seven-claims.md`, and `sources/audit/README.md` sorts it point by point and says where each point went. The author asked for the gaps in research and in knowledge whose closing would establish the seven claims, and then for all of them to be added. Most were already questions here (`python life.py work`, Section 24). The six that were not are steps on Q-033, Q-036, Q-009, Q-006 and Q-031 from version 5.23, Q-005 gained a step and a caveat, and the eleven sources are in the bibliography, read as abstracts.
+
+No gap establishes a claim. A measurement that was never made counts for neither side; a step says where a measurement could.
+
+These are left:
+
+- ~~[blocked] The full text behind clue 11.6. The clue says buried microbes *divide once in tens to hundreds of years* and Section 3.5 gives *generation times of tens to hundreds of years*; the abstract of `starnawski2017` holds no interval. Both are marked in version 5.23 and neither is struck, because the figure is not shown wrong, only not shown. Seven routes to the full text failed from this machine and are recorded in the entry; a browser session reaches PMC5358386. To be read for where the figure comes from, and whether the time in it is an observed division or a turnover inferred through a model, as `lomstein2012` gives for the same kind of sediment. Then the clue's certainty A is to be looked at again.~~ **Resolved on the sampling-phase branch.** See the corrected manuscript section and its source comparison.
+- **[work] The slowest copying a setting allows, computed.** Q-033 states the relation in version 5.23 and nothing computes it. It belongs in `analysis/exposure.py` beside the sampling-phase calculation, with its row in `analysis/README.md`.
+- **[work] The figures the assessment gives that its sources' abstracts do not hold**: for `imachi2020` the twelve years, the lag phases of 30 to 60 days and the doubling times of 14 to 25 days; for `kashyap2026` the 354 days and the cells labelled late. Both papers are in PMC and were not opened in full.
+- **[work] The first proposal for telling three kinds of slowness apart** (Q-036) is this project's own, made in version 5.23, and has had no literature pass.
+- **[work] ENT-029 names its organism from the atlas alone.** `imachi2020` is the paper that isolated it and is now in the bibliography; the entry of the index does not cite it.
+- **[work] The reply to the criticism of the formal test** (`theobald2011`) is marked in Sections 2.5 and 10.3 from its abstract. Whether the later criticism of `deoliveiramartins2014` and `deoliveiramartins2016` leaves anything of the reply standing has not been read for.
+
+## Left open by the marking of version 5.24 (D-0032)
+
+Every clue now says how its statement stands against what was read of its source; `python life.py statements` prints the list and Section 19.2b renders it. The marking corrected nothing, by its own rule. This is what it leaves, in the order of what it costs the argument.
+
+**Corrections owed, each in a pass of its own.**
+
+- **[work] Clue 6.6, one of the nine that discriminate, is not in its source's abstract.** `bowers2017` presents two standards for reporting genomes; that pipelines reject assemblies without marker genes and set aside unmatched sequences is not there. The clue gives its source as *method property; Bowers et al. 2017*. Either the full text holds it, or the clue rests on the method alone and should say so and cite nothing for it.
+- ~~**[work] Clue 11.5 says the largest RNA genome known is 41.1 kb, and the abstract of its own source reports one of 64 kb.**~~ **Done in version 5.26**, in the clue and in Section 3.4.
+- ~~**[work] Clue 6.3 gives 161,979 species where the abstract held gives 180,571.**~~ **Resolved in version 5.26 the other way: the clue was right.** The abstract held was the preprint's, because the entry recorded the preprint's title and DOI; the paper in Cell gives 161,979. Left: the clue's second half, that most were already in public databases, is not in the abstract.
+- ~~**[work] Clue 8.8 says a finch lineage was isolated in two generations; the abstract says three.**~~ **Done in version 5.26.** Left: 1995 is not in the abstract of `gutekunst2018`.
+- ~~**[work] Clue 1.6: 100 to 200 nucleotides against the abstract's 100 to 300.**~~ **Done in version 5.26**, eleven versions after it was found.
+- ~~**[work] Other entries may join two publications in one, as `hou2024` did** (version 5.26): a title and DOI of one, a journal and pages of another. Nothing checks it.~~ **Tested in version 5.27**, for the 158 DOIs of 159 entries: Europe PMC holds 151, and for every one of them the journal and the year agree with the entry. No second entry joins two publications as far as that shows. It could not have shown `hou2024` itself, whose title and DOI were both the preprint's. What it found instead is in the revision history: five titles that are not the paper's. The test is a script run once and not a check; nothing stops the next entry from being written the same way.
+- **[work] Clues 4.2 and 12.3 assert what the abstract of their source does not contain.** 4.2: that the replication genes defining viral realms have no counterparts in cells (`krupovic2019`). 12.3: the three properties of the map from sequence to shape, which rest on `schuster1994`, held at second hand, and not on `fontana1998`, which is the one read.
+
+**Not yet compared.**
+
+- **[work] Twelve clues were compared with nothing** (eleven from version 5.29, when 4.1 was compared with the virus species list of 2025): 1.2, 1.4, 2.3, 2.4, 2.6, ~~4.1,~~ 4.8, 5.1, 5.6, 5.7, 8.1 and 9.2. For ten the source carries no reading level and no identifier to retrieve it by; 5.7 cites two entries read as abstracts of which no text is held; 9.2 cites nothing by its nature. Twenty-three cited entries carry neither a DOI nor a PMID, and finding those is the first step.
+- **[work] Thirty-five clues are found in part.** Each says under `Against the source` which figure or detail is missing. Most are figures an abstract would not carry and a full text would; the list is the reading list.
+- **[work] Two abstracts are held under a key whose entry has not adopted them**: `legendre2018` (a paper of 2019) and `ratcliff2012` (a paper of 2024). Clues 4.9 and 8.4 are marked in part for that reason.
+
+**The rule is general and only the clues carry it.**
+
+- ~~**[work] Register records.** Twenty-one records, each with signatures and a level stated from sources; three name no source. No field says whether a record's own sentences were found in what was read.~~ **Done in version 5.33**: see the section at the end of this file.
+- ~~**[work] The index of objects.** A placement on the axis rests on *a statement of its source written in the entry*; whether that statement is the source's or the entry's is not marked.~~ **Done in version 5.34**: see the section at the end of this file.
+- ~~**[work] Figures in the manuscript's own sentences.** Section 25.2 quotes supply and loss values taken from the audit of version 2.6; Section 9.1 builds a ceiling on three half-lives that Q-033 records as *held from an audit*; Section 3.5 and clue 11.6 were the case that started this.~~ **Done for those three sections in version 5.35**: see the section at the end of this file.
+- **[work] Conjectures and questions** quote figures too, and Q-032 already says of two of its own that they are at second hand.
+
+**About the marking itself.**
+
+- **[work] The comparison is one reader's, made once.** The quotations are checked by the script that wrote them against the texts held; the judgement of *found* against *found in part* is not checked by anything. A second reading of the 27 found is the cheap test of it.
+- **[decide] Whether a mark should move a grade.** Certainty A means *undisputed in the literature*, and two of the four clues that differ from their source carry it. Three options: leave grades to the correction of each clue, which is what this version does and costs nothing now; cap certainty at B for any clue not `found`, which is mechanical and would regrade many clues on the strength of an abstract alone; or add nothing to the grade and show the mark beside it, which is what the tables now do.
+
+## Left open by the first pass of Q-027 and the reading for Q-016 (version 5.25)
+
+After the author asked for the strongest reasoning the records allow, with errors of classification and incomplete studies assumed wherever they could favour the hypothesis, and then to go on: the one such assumption that could be tested from here was tested. It held for a first step and not for an origin. Q-027 and Q-016 hold what was found; this is what was not done.
+
+- **[work] The count of extensions in living cells, repeated.** `rnatemplated2025` gives about 1 in 100,000 reads in wild-type E. coli from public data, PRJNA640168, as a preliminary analysis with no control named for extensions made in library preparation. It is the first measurement within reach of the companion's claim that needs neither a bench nor access: the same count with that control, and on public data from cells lacking the Gre factors if any exist. A prediction is to be written in Q-016 before any read is counted.
+- **[work] The concentration of nucleotides is unstated where the argument needs it.** The reactions of `rnatemplated2025` ran at 1 and at 4 mM nucleotides. The highest concentration of free ATP outside cells that this project holds is 0.48 micromolar, in a granular biofilm, and in sea water it is picomolar (Section 25.2). Whether a polymerase extends anything at those concentrations is not in the records, and the claim that debris outside cells is where S2 happens rests on it. To be said in Section 25.2 and in Q-009, with a source for what concentration the enzyme needs.
+- **[access] The full texts of `altmann1994` and `johnson1994`.** Their abstracts report addition at the 3' end and do not say whether a template was followed; `rnatemplated2025` says that was not excluded. Whether either paper tested it is in its text, and neither was opened.
+- **[work] The reports this pass could not find by its method.** A reference list holds what a review would cite. The search under the enzymologists' own words ran on 1 December 2026 and its answers were read by title only, eight to a query; Q-027 records them. Two candidates are unread (PMID 23541653 and PMID 30224735), and the literature on double-stranded RNA as an impurity of messenger RNA synthesis, 26 papers under one phrase, has not been read for whether any product is copied again. The search also gives `gholamalipour2018` the title and PMID its entry lacks.
+- **[work] The strongest case the records allow is written nowhere in the repository.** It was given to the author in conversation on 1 December 2026, in five steps with the mark of each, with the three places where assuming error helps and the four where it does not. Whether it belongs in the paper, beside Section 24, is the author's.
+- **[work] A PMID for the source of clue 2.3 turned up in the search for Q-027**: 41678588, a polymerase ribozyme that makes itself and its complement (Science, 2026). `gianni2026` carries no identifier and clue 2.3 is marked not compared. To be checked against the entry, and the clue then compared with the abstract.
+
+## Left open by the construct of version 5.30 (Q-039 to Q-045)
+
+The author asked on 1 December 2026 to extend the thesis as a construct of about twenty questions in branches. It is built, and Q-039 holds the map of all twenty. Seven are new; the other thirteen were already here. Nothing was measured in this version, and these are what the construct leaves.
+
+- **[work] Q-042 first, because it can take two links away.** The convergence threshold has a floor computable from published selections alone, without a bench: for every selection that recovered a known structure from a random pool, the length, the pool size and whether another selection recovered the same structure. If the floor is well below 400 nucleotides, the first two links of the construct fail for every object this paper holds, and Sections 15.2, 15.3 and 16.5 all weaken.
+- **[work] Q-043 is a report the script of Q-037 does not print.** It already follows every species between lists and counts unassignments per rank; the unplaced count per release, and the fate of each unplaced species, need no new input.
+- **[work] Section 15.2's table of where convergence stops carries no source per row.** It is this paper's own judgement and does not say so. Q-040 names it; until then the table should be marked.
+- **[decide] Whether the construct belongs in the paper.** Section 24 lists what would harden the hypothesis in seven kinds and does not state the conjunction. Putting Q-039's four links in Section 24.7, beside the two questions that would do most, is an editorial choice and the author's.
+- **[work] Q-045 has a first pass available from the records alone**: the seven closed candidates are in Supplement D.5 and Section 19.2, and what closed each is recorded. The length each sequence-based closure rested on is the one figure that needs the sources.
+- **[work] Seven questions were added and no clue, record or conjecture.** If any of these questions is answered in a way that bears on the hypothesis, the conjecture it supports or withdraws is W6, W7, W15, W17 or W21, and none of those was touched. Whether the construct needs a conjecture of its own, for the conjunction itself, is not decided.
+
+
+## Stage one of the plan of version 5.31: the corrections owed, and what they left
+
+The plan of 1 December 2026 put the corrections first, by this project's own rule that a pass which finds a gap does not fill it and that corrections come before additions. All five are made. What they left:
+
+- ~~**[work] Clue 6.6, one of the nine that discriminate, is not in its source's abstract.**~~ **Done in version 5.31** from the full text, which the source makes open. The clue is corrected and regraded C2 to C1.
+- ~~**[work] Clue 6.3's second half** — that most species were already in public databases.~~ **Done in version 5.31**: struck, and the paper's own framing put in its place.
+- ~~**[work] Clue 8.8: 1995 is not in the abstract of `gutekunst2018`.~~** **Marked in version 5.31** where it stands. The paper is closed to this machine, so the date stays unsourced.
+- ~~**[work] Clues 4.2 and 12.3 assert what their sources' abstracts do not contain.**~~ **Settled in version 5.31, and one of the two the other way:** 12.3 was right and our mark was wrong, because `schuster1994` had no identifier; 4.2 is narrowed to what its source states.
+
+Left open by it:
+
+- **[blocked] The full text of `krupovic2019`** (closed to this machine). Clue 4.2 now states the scenario the abstract gives. Whether the paper's text also reports a search that found no cellular counterpart to the replication genes is unknown, and that is the stronger claim the clue used to make.
+- **[blocked] The date of 1995 in clue 8.8** and the 140 years of its polyploid plants: `gutekunst2018` is closed and `vallejomarin2015` carries no identifier at all.
+- **[work] Twenty-two of the thirty-five clues that quote a figure quote at least one that is in no text held.** The list is `analysis/clue-numbers/results.txt`, saved this time. Four of the twenty-two are false positives of a kind the pass cannot avoid, because a source read in full is not held here as a file: 3.3, 3.4, 6.2 and 6.6. The remaining eighteen are the reading list, and most of them need a full text.
+- **[work] The pass sees only `What was observed`.** A figure stated in a clue's `Grade` or `Against the source` section is not scanned, and neither is a figure in a register record, a conjecture or a question. Widening it is cheap and was not done here.
+- **[decide] Whether a figure this paper computed itself should be marked as such in the clue.** The pass counts such figures as missing, which is correct and unhelpful: clue 10.1's thousand rounds of copying and clue 5.6's one droplet in 20,000 are this paper's own arithmetic and say so in prose, which nothing parses. A field would make them countable; it is the same choice as the one D-0032 took for statements.
+
+## Stage two of the plan of version 5.31: the silent loss, and what it leaves
+
+The records that were dropped are rendered, and the validator refuses a heading nothing reads. What it leaves:
+
+- **[decide] Whether the decisions become a supplement of their own, as the questions now are.** Ninety-seven headings, 55 KB, of decisions, threads and entities are rendered by nothing: `atoms.SECTIONS` declares it, which makes the gap visible and does not close it. The decisions are the part that matters, because a reformulation of the hypothesis is a decision and the paper cites them by number without reproducing them. Three options. A Supplement M that renders every decision whole, as L does for questions, at about 55 KB. Leave them where they are and say in the paper that decisions are read in the repository. Or render only the Decision and Consequence sections. The first is consistent with what was done for the questions and the plan does not include it.
+- **[work] Entries of Section 22 now repeat what Supplement L holds.** Both give the opening and the three sections, so the same sentences stand twice in the paper, once in each. That is by design and costs about 30 KB; if the paper's length matters more than the entry being self-contained, Section 22 could give the first paragraph only.
+- **[work] The question index gives an opening only where a question has no `Where it stands`.** Fourteen of the seventeen newer questions now show one. A fuller index is possible and would not be an index.
+- **[work] `to_html` has no case for a fenced block, a blockquote or an image inside a record body.** None exists today. The first one written into a question record will print its markup, and Supplement L now carries every body.
+- **[work] The print of the reading edition and the history were not looked at**, only the main text and the supplements. Their layout does not change with this pass beyond page counts.
+
+
+## Stage three, part one, of the plan of version 5.31: the register carries the mark (version 5.33)
+
+Every one of the 21 records says how its level and its signatures stand against what was read of its source: 5 found, 11 found in part, 1 differs, 1 not found, 3 not compared. `python life.py statements record` lists them and Supplement D.9 renders them. The marking corrected nothing, by its own rule. What it leaves:
+
+- **[work] Record P2: the source reports replication in fungi and the record says no replicative host is demonstrated.** Marked `differs`. A correction owed, in its own pass. It needs the full text of `forgia2023`, which is closed to this machine, to see whether replication is shown for every group the record covers; if it is, HU goes, and a record without HU has one fewer reason to be in this register.
+- **[work] Record R1 rests on a review that holds neither its size nor its level.** Marked `not found`. The primary source of the 250 to 400 nucleotides and of replication, which is the founding literature of viroids, needs to be found and cited, or the record says that its size and level are textbook knowledge held without a source in this repository.
+- **[work] Record R2's size.** 150 to 700 bp is not the figure of the abstract, which gives 1.3 to 1.7 kb for the element; which of the two the record means is not said. `cervera2016` is open access and its full text would settle it.
+- **[work] Record M2's second source, `salehiashtiani2006`, has no abstract at Europe PMC under its title.** The record is marked on `webb2009` alone, and the entry has no identifier. Search by journal and year.
+- **[work] The signatures are the register's own reading.** NC, NH, HU, MI, NP, OR, RC and HF are criteria written in this repository, and a source states a size or a finding, not a signature. For that reason *found* is rare for a record whose signatures matter, and a record can be found in full on its size and level and still not have its signatures compared with anything. A second comparison, of each signature against the literature that would state it, is a different pass and is not planned.
+- **[work] Eleven records are found in part, each for what its abstract lacks, and for five of them the full text is open and was not read in this pass.** Europe PMC reports `cervera2016`, `lezzhov2022` and `lezzhov2025` (R2) and `roth2014` and `weinberg2015` (M3) as open access. Those are the cheapest records to move from *found in part* to *found* or to *differs*: the size of R2, the twister ribozymes' homology-free discovery for M3.
+- **[work] Record L3 is compared with a passage that an entry's annotation quotes from a full text read in version 3.9.** The full text is not held as a file, so the check of the quotation is against the annotation and not against the paper. The file is the first thing to hold if the paper is reachable.
+- **[work] The `Note` of 18 register records and of conjecture W21 is rendered by nothing.** 7,741 characters of the sources of an assignment and the queries that failed to find one. Declared in `atoms.SECTIONS` as NOWHERE, as the decisions are, and unlike them it can be rendered cheaply: a note below each record in Supplement D. `[decide]` together with the decisions.
+- **[work] Stages 3b and 3c** of the plan stand: the index of objects (52 entries; rule: a placement is *unassessed* exactly when the entry is *not compared*) and the figures in the paper's own sentences (a parsable file, `<!-- figures -->`, a check that each number's text occurs in the section it names).
+
+
+## Stage three, part two, of the plan of version 5.31: the index of objects carries the mark (version 5.34)
+
+Every one of the 52 entries says whether the statement written in it is in the source it names: 26 found, 8 found in part, 18 not compared. `python life.py statements entity` lists them and Supplement K.1 renders them. The marking corrected nothing, by its own rule. What it leaves:
+
+- **[work] Eight entries are found in part, each a correction owed in a pass of its own.** ENT-002 attaches "remain unresolved" to a list the atlas does not give it; ENT-028 stops a quotation before "absent extraordinary additional evidence of an independent origin" and closes it with a full stop; ENT-029 says *reported* where the atlas says *estimated*; ENT-038 writes a symbol as words inside quotation marks; ENT-046 gives its own translation as a quotation; ENT-045, ENT-047 and ENT-048 describe a setting or a model in words the track does not use. Each is a sentence of an entry. The most consequential is ENT-028, because it is the only one that changes how firm a control is.
+- **[work] The entries rest on the atlas and the track, and neither is a primary source.** `found` means the atlas says it. The atlas names primary sources by title for each case; an entry's statement has not been compared with any of them, and the atlas's own README says nothing in it is entered as evidence. Comparing an entry with its primary source would be a different and larger pass, and for the 12 entries at lineage it is the one that matters, because an entry placed at lineage says that no independent origin is shown for an organism whose ancestry the atlas asserts.
+- **[work] Four entries give the atlas's downgrade criterion as its verdict** (ENT-025, ENT-027, ENT-028, ENT-029). A downgrade criterion is a condition, *if this holds, retire the case*, and the entry states it as a finding. The words are the atlas's and the entries are marked by whether they are; the difference between a condition and a finding is not a mark.
+- **[work] The track is partly in Polish.** The entries that name the track (ENT-041 to ENT-052) were compared with the English version of its candidate register, and ENT-046 also with the Polish original. The English version links the Polish file as its original, so the two are not independent.
+- **[work] Stage 3c, the figures in the paper's own sentences,** stands: a parsable file, a marker `<!-- figures -->`, a check that each number's text occurs in the section it names.
+
+
+## Stage three, part three, of the plan of version 5.31: the numbers in the paper's own sentences (version 5.35)
+
+`manuscript/NUMBERS.json` lists 18 numbers in Sections 3.5, 9.1 and 25.2: 11 found, 5 found in part, 1 differs, 1 not found. Section 19.2c renders it and the validator checks that each number stands in the section it names. The marking corrected nothing, by its own rule. What it leaves, in the order of what it costs the argument:
+
+- ~~[work] Section 9.1's ceiling extrapolates from one day to seven (N-15). Each half-life comes from a ratio of concentrations after 24 hours, and the table of survival over seven days takes a single exponential to seven times the time measured. Whether RNA of that kind decays exponentially beyond the first day is not in the source. The ceiling is the section's strongest sentence, that for a transient product the published searches could not have worked, and it needs either a decay curve over days or a statement that the shortfall is a bound under one assumption. Q-033 records that the three figures are held from an audit and sets out the same table over 1 hour to 30 days; it does not record that the half-lives are one-day ratios or that a single exponential is assumed. A correction owed, in its own pass.~~ **Resolved on the sampling-phase branch.** See the corrected manuscript section and its source comparison.
+- ~~[work] Section 25.2 says the treatments were natural water and a tenth of it (N-12). They were 50% and 1%, with *E. coli* ribosomes added, over 24 hours. The paragraph goes on to call it "the *C* side of the curve, measured". A correction owed, in its own pass, and it touches Q-009 and Q-033, which repeat "natural, diluted and artificial".~~ **Resolved on the sampling-phase branch.** See the corrected manuscript section and its source comparison.
+- **[work] Three figures in the same paragraph are not measurements of what the paragraph says (N-01, N-03, N-04).** The 138 and 57 pM are the audit's division; the reactor's 0.48 µM is not a natural biofilm; the tens of picomolar are adenosine's. The paragraph opens "The factors now have measured values, for the first time in this paper".
+- ~~[work] Section 3.5 states an interval its source does not give (N-16). The note that says so has stood beside it since version 5.23, and the sentence has not been brought to what the abstract says.~~ **Resolved on the sampling-phase branch.** See the corrected manuscript section and its source comparison.
+- **[work] Ten of the 18 rest on the audit's reading of a source this repository does not hold (N-01 to N-05, N-07 to N-10, N-13).** Their DOIs are in `sources/audit/results_1.md`; those open access can be read the way Endo et al. 2025 was in this pass, and each of those would move from *found* by the audit's word to found or not in the text. One of them, N-05, the audit read as a search extract of the authors' table and not as the paper.
+- **[work] The list covers three sections and says so.** Section 4.2's rates, Section 3.4's genome sizes, the figures of Section 9.1's table of required q and Section 16's numbers are not in it, and the check cannot say what is missing. The way to extend it is to add entries; the validator then holds each.
+- **[work] The listing is one direction.** A number added to the prose and left out of the file is not caught, which Section 19.2c says. A check in the other direction would have to find every numeral in a section and decide which are quoted from a source and which are the paper's own, and that is not a rule a script holds.
+- **[work] Conjectures and questions** quote figures too, and Q-032 already says of two of its own that they are at second hand. They are not in this list.
+
+
+## Stage four of the plan of version 5.31: the programme, and the graph (version 5.36)
+
+Q-046, Q-047 and Q-048 hold steps 2, 1 and 6; the graph of questions has no cycle and the validator refuses one. What it leaves:
+
+- **[work] Step 2 is specified and not run (Q-046).** The comparison with the three RNAs of CMV-Fny needs a local alignment, and `analysis/satellite_comparison.py` is a global one; writing the local one is an afternoon's work in the standard library. The host screen needs the four assemblies, whose sizes were not measured, and a scan for 16-nucleotide words that Python can do for gigabases only slowly; the arithmetic is two orders of magnitude of patience, not a barrier. The comparison with the helper is the cheap half and is the first thing to run, in its own version, with the thresholds as written.
+- **[blocked] The second instance of step 2, GSE63586,** stays blocked by the depositors' contradiction in the metadata, as before.
+- **[work] Step 3 is held by arithmetic and by no measurement.** Supplement B has the error-load calculation; no question asks for the error rate of any class, the programme's step is to set genome length against the inverse of the rate and to measure it first for obelisks. Q-047 touches the rate only as a clock. A question for it would be a fifth for the programme, and Q-030 is the reason it is not added here: the record grows faster than it is tested.
+- **[work] Step 5 is held in half.** Q-041 asks how hard anyone has looked for a code that does not derive from the standard one; nothing holds the other half, the size distribution of all known replicators against whether each proofreads or borrows a ribosome.
+- **[work] Step 7 is held by nothing that runs it.** Q-037 and Q-043 ask about the catalogue and the unplaced, Q-019 about the pipeline; none screens the public metagenomes for coherent sequence without ribosomal, universal or viral hallmark genes, which is the step.
+- **[work] Whether Q-001 waits on six questions.** Q-013, Q-018, Q-029 and Q-030 declare that they block it and Q-001's own file did not. Either their `blocks` are meant, and the central question sits last in the work order, or some of them mean *informs* and the word is wrong. Reading each of the four is the way to know.
+- **[work] A `blocks` declared on one side and not the other is not reported.** The validator now reads both, which makes the omission harmless to the order and still invisible to a reader of the file.
+- **[work] Q-047's worry about step 1 is a worry.** Figure 7's caption already demoted step 1 in prose; if the result is that few clades can be dated, the table of steps should say so, in its own pass.
+- **[decide] Whether the hits of steps 1 and 2 are the ones the paper wants.** Step 1's is "younger than 100,000 years", which may be met by a rate alone; step 2's is a replicon with no precursor that replicated where the method would have found one, whose power is the limit of the threshold. Step 2 has been named since version 2.1, and neither hit has been reread against a number.
+
+
+## Stage five, the first measurement: Q-043 (version 5.38)
+
+Four predictions written in version 5.37 failed as worded and the answer is in Q-043 and in Section 21. What it leaves:
+
+- **[work] The proposals behind the withdrawals of placement were not read.** 33 species at the realm in 2019, 106 at the order and 57 at the family in 2021, 56 at the family in 2024. The pair 2020 to 2021 follows only 63 percent of species, so part of that movement may be species the list renamed or replaced and not species that lost a family. Reading the proposals each list names is how a move out of a placement is told from an abolition.
+- **[work] The movements are counted and not listed by species.** Q-043's third step stays open.
+- **[work] The species with no realm are mostly satellites and the Baculoviridae.** What the Baculoviridae, the Polydnaviriformidae and the satellites have in common as a residue was not examined, and it is the part of the result that bears on Section 21.1's list of categories defined by absence.
+- **[work] One catalogue, one domain.** The same count for other codes, if they publish a list, was not made.
+- **[work] The unplaced set at the family went up 100-fold in one revision and Section 21.1 does not say so.** Section 21 now says it, with the cause not read.
+
+
+## Stage five: the first passes of Q-044 and Q-045 (version 5.39)
+
+Both were filled from the record alone and say what it lacks. What they leave:
+
+- **[work] Read the five closing sources.** GFAJ-1, the fourth-domain claim from giant viruses, the fourth domain in metagenomes, the human origin of HDV and the HDV ribozyme: until each is held at some level that contains its closure, the base rate of Section 19.2 is a sentence per case. None has been looked for in this pass.
+- **[work] The HDV ribozyme is the case where the length can matter.** Its closure rests on a structure of 70 to 90 nucleotides, from the size of register record M2 and not from the closing paper, and Q-042's floor decides whether that distinguishes descent from convergence.
+- **[work] Identify the publication that gives 70,000 years for tuberculosis as an assumed age.** The abstract of `bos2014` states it as an estimate from modern genomes, and Q-044 asks for the assumed age *in circulation* and where it comes from.
+- **[work] Direction of the lentivirus case.** If the dated-sample age is the biased one there, clue 10.5's reading of it is wrong in direction and the clue is to be corrected in its own pass.
+- **[work] Section 19.2's base rate is not restated in the section.** It is restated in Q-045; the section stays as it is until a specific closure is shown to rest on evidence that cannot distinguish the two cases.
+
+
+## Stage five: the second pass of Q-027 (version 5.40)
+
+The two unread candidates are read and the impurity literature is scanned. What it leaves:
+
+- **[work] Only four of the 26 abstracts of the impurity literature were read through,** the others scanned for *replicat* and *amplif*. A reading of the rest is a few hours and could change what is said of how often the byproduct is described as copied.
+- **[work] The sizes of the byproducts are the measurement Q-027 and Q-016 both need.** The 2024 paper says they are largely unknown; the immuno-northern it describes would give a size distribution of the product that a hairpin could be copied from, in someone's laboratory.
+- **[work] `sarcar2018` is open access and was read as an abstract.** Its full text would say whether the additions it calls editing follow the hairpin's own sequence, which is what separates it from the templated extension of the first group.
+- **[work] The table of the first pass says ten reports in the text that follows it and the pass now says twelve.** The first pass is left as it was, and the second restates the count.
+
+
+## Stage five: the first pass of Q-042 (version 5.41)
+
+An absence in abstracts, with its queries, and a doubt about the form of the question. What it leaves:
+
+- **[decide] Is Q-042's quantity a length or an abundance?** The question asks for the longest structure recoverable twice from independent random pools. The abstracts hold two motifs of similar size, the hammerhead and the HDV ribozyme, that are reached with very different ease, and one selection that measures the apparent abundance of a motif and finds it depends on the length of the random tract. If the quantity is an abundance per motif, the floor is a distribution and not a number, and Sections 15.2, 15.3 and 16.5, which the plan of version 5.31 named as depending on the threshold, would depend on a different variable. Options: keep the length and say that it is a ceiling on what is certain; replace it by an abundance with a per-motif estimate; or hold both and say which each is for. The cost of the second is a new question and a reformulation of a falsifier, which is a decision of its own.
+- **[work] The full texts of the hammerhead and biotin papers** would give the lengths and the number of independent selections, and are the next step toward the floor. Whether either is open was not looked up.
+- **[work] The search was six queries of one service, and the two papers of 2026 it returned were known by title only.** A search for the words that report independent recovery is biased against reports that use other words; searching by the activities, ligase, polymerase, aptamers for a named ligand, would reach more.
+- **[work] A selection that recovers a known motif from a random pool is one trial, as Q-042 says, and the count of trials has not been made.** Eleven for one motif in one paper is more than any other count held here.
+
+
+## Stage six: the first table of Q-039 (version 5.42)
+
+The keystone has its first table and no complete row. What it leaves:
+
+- **[work] The candidates of the index at formation or maintenance have not been tabled.** Ten entries stand at formation or maintenance (Supplement K); the same four links apply to each, and link 3, filed by form, is the one the atlas and the track say least about.
+- **[work] Link 4 is the one that decides, and nothing fills it.** Q-044 is the question; its first pass found one pair of ages in the paper's record. A search by lineage for assumed and measured ages, beginning with the viroids, is the work.
+- **[work] The cells of links 2 and 3 for most records say *none* because nothing was looked for, not because it was looked for and not found.** Each is an absence without queries and is marked so by the word.
+- **[decide] Whether the keystone question stays blocked.** Q-039 declares six blockers; its first table was made without them, and four of the six have had a first pass (Q-042, Q-043, Q-044, Q-045). Whether it is to be re-blocked on Q-040 and Q-038 only, or left as it stands, is a decision about how the work order is read.
+- **[work] If no row is complete, the consequence is to be stated in Sections 13, 15 and 21,** each of which argues one link alone (the last step of the question). It is not written here: the pass that finds a gap does not fill it, and the table is a first table.
+
+
+## Stage seven: the instruments that kept a defect (version 5.43)
+
+What it leaves:
+
+- **[work] Twenty-one cited entries still have neither a DOI nor a PMID:** `aguerayarcas2024`, `barrick2023`, `ghafari2021`, `gianni2026`, `hume2019`, `ictv2026`, `johnson2003`, `katla2025`, `kiguchi2025`, `kretsch2025`, `lezzhov2025`, `ling2025`, `meng2025`, `sage2011`, `salehiashtiani2006`, `schaeffer2022`, `schopf2015`, `sherwoodlollar2021`, `vaitilingom2012`, `vallejomarin2015` and `vasas2010`. A title search found none; a search by author and journal, or the identifiers from a person with the papers, would. `ghafari2021` stands under clue 10.5, `schopf2015` under clue 10.7, `salehiashtiani2006` under register record M2, and for none can the statement be compared until its text is held.
+- **[work] Nine DOIs are not in the snapshot** and the entries added after it are not either; the snapshot is taken again when enough are, and the check counts them in the meantime.
+- **[work] The check compares year and title and nothing else.** It would not see an entry whose DOI points at the right title and the wrong journal or authors.
+- **[work] The register generator.** The level is now checked against its own section, which is a check and not the generator the review asked for; the level is still written twice.
+- **[work] `life new` and `life set`, mutation commands correct by construction, and tests for `assemble.py` of its own,** are not done; `tools/test_generators.py` compares the rendered tables with the records cell by cell and is what stands in for the second.
+
+
+## Stage five: the helper half of step 2 (version 5.44)
+
+What it leaves:
+
+- **[work] The host half of Q-046 is not run.** The four tobacco assemblies are to be scanned for the 16-nucleotide words of the query; the sizes were not measured and Python does gigabases slowly, but the arithmetic is minutes to an hour. If it is run, Section 23.1 is extended with both halves.
+- **[work] The short similarity of the satellite's ends to the helper's** was predicted to be expected and is not checked: nothing read here says it, and the threshold of 40 would not show it. A source on how satellites of CMV are recognised by the helper's replicase would turn the prediction into a statement.
+- **[blocked] The second instance of step 2, GSE63586,** stays blocked by the depositors' contradiction in the metadata.
+
+
+## The author's decisions, put together (version 5.45)
+
+Twenty-two items marked `[decide]` stood in this file, filed over many versions, and most of them depend on one another; two pairs say the same thing, and one more is added from the figures item and the plan. They are put here once, as choices between options with their costs, in the order in which one settles another. **None was taken in version 5.45; items 1, 2 (kept as it stands), 21 and 23 were taken by the author in version 5.60, see the last section of this file.** Under each, what happens if it is left as it stands, because that is the state the repository is in now and it is not neutral.
+
+### A. What the paper is about
+
+Settle these first; the rest of the section depends on them.
+
+1. **V10 or V12, new units of propagation or abiogenesis in the strong sense** (two items in section 1 of this file, Supplement F.2, D-0021, D-0023, Q-029). The two are separate hypotheses, not two strengths of one. The evidence base sits at the second and third meanings of *new* and no record reaches the fourth, while the title claims the fourth.
+   - *Keep both and say which is which*: the present state; costs a paper whose title claims what its evidence does not reach.
+   - *V12 as the claim*: the title, the abstract and the fourteen lines are reorganised by the step of the axis; costs the title's reach and gains a paper whose every sentence has a measurement near it.
+   - *V10 as the claim, with the evidence base said to sit at levels two and three*: keeps the title; costs a paper that argues for what it has nothing toward.
+   - Left as it stands: every reader has to decide for themselves, and the companion document carries the claim the records support.
+2. **The title.** Section 26.3 records the alternative, *Is life still arising? A hypothesis and its case file*. Follows from 1. Left as it stands: the title asserts recurrence the paper states it has not shown.
+3. **Does Line 11 assert incapacity or removal** (Q-033). Seven clues hang there and none separates the two. If removal dominates, H0b changes, and the ladder with the fifty-estimate error-load compilation explains something that needs no explaining. The first measurement is a loss rate for sediment, for which no figure exists. Left as it stands: the paper's central mechanism rests on a distinction it has not made.
+4. **Do the ladder and H0b stay at all.** Section 16 already allows a reader to reject the ordering, Section 26.3 lists the ladder among the words to drop, and Figure 1 no longer draws it. *Keep*: Section 3 stays as it is; *drop*: Section 3 halves; *keep as one reading among two*: needs 3 decided first.
+5. **Is the Y-Sat line (Section 18.4) in scope**, and **is a field observation** (Q-031) **in scope.** Both are separate projects: the first is specified down to the dataset, the second needs travel, equipment and a season and concerns boundaries and not heredity. Left as it stands: both are carried in the paper as work nobody here will do.
+6. **Should the main text keep its memory of earlier versions.** Struck-through claims in place (Sections 4, 19 and the abstract) against one dated table with a clean text (Section 27's way). The first follows the rule that a wrong claim is never deleted and costs readability; the second keeps the record in one place and costs the rule's visibility. The reading edition already prints the second without touching the first.
+
+### B. How evidence is graded
+
+7. **Whether a mark moves a grade** (D-0032; section "Left open by the marking of version 5.24"). Certainty A means *undisputed in the literature*. Three options: *leave grades to the correction of each clue*, which costs nothing now and is the state; *cap certainty at B for any clue not found*, which is mechanical and regrades many clues on the strength of an abstract alone; or *show the mark beside the grade and add nothing to it*, which is what the tables now do. Left as it stands: the paper reports a grade and a mark that may disagree.
+8. **Whether a figure this paper computed itself should be marked as such in the clue.** The pass counts such figures as missing, which is correct and unhelpful (clue 10.1's thousand rounds of copying, clue 5.6's one droplet). A fifth word for the statement, or a flag, or nothing. Left as it stands: a computed figure and an unsourced one look alike.
+9. **An independent second grading of the register.** Recommended since version 1.7, never done. Needs a second person. Left as it stands: Figure 8 and every count derived from it are self-assessment.
+10. **Whether the findings of `life orphans` are defects** (28 of 81 claims underpin no conjecture, 19 of 28 questions unblock nothing). Left as it stands: they are counted and not acted on.
+
+### C. What the instruments should hold
+
+11. **Should what was never done be a kind of record** (Q-030). Three alternatives with costs are tabulated in the question, which states honestly that the remedy may not be worth its cost. The 81 clues also carry no falsifier and the twelve open threads record nothing about what would end them. Left as it stands: the two losses of work in this project's history were both unrecorded attempts, and nothing prevents a third.
+12. **Whether the decisions become a supplement of their own**, as the questions now are (Supplement L). Ninety-seven headings, 55 KB, of decisions, threads and entities are rendered by nothing. Left as it stands: the decisions are the part of the record that is read least.
+13. **Whether the construct is stated in the paper**, in Section 24.7 beside the two questions that would do most, and whether it has a conjecture of its own. After the first table of Q-039 (no complete row, link 4 empty for every record) it would be stated as *a conjunction of four links documented separately and not together, whose last link no question can yet fill*. Left as it stands: the paper's Sections 13, 15 and 21 argue one link each, and the keystone is in Section 22 only.
+14. **Whether Q-039 stays blocked by six questions.** Four have had a first pass. *Re-block on Q-040 and Q-038 only*, or leave as it stands.
+15. **Whether Q-042's quantity is a length or an abundance.** The abstracts hold two motifs of similar size reached with very different ease. *Keep the length as a ceiling on what is certain*; *replace it by a per-motif abundance*, a new question and a reformulation of a falsifier; or *hold both and say what each is for*. Left as it stands: Sections 15.2, 15.3 and 16.5 depend on a threshold in length that may be the wrong variable.
+16. **Whether the hits of steps 1 and 2 of the programme are the ones the paper wants.** Step 1's, a clade younger than 100,000 years, may be met by a rate alone; step 2's has the power of its threshold. Both are in Section 18.1 and neither has been reread against a number.
+17. **The two inputs Q-022 cannot be designed without**: what counts as one event (a first product capable of a second round, a first lineage persisting a stated time, or growth in the number of competent molecules), and which rate would change a decision of this project; and whether recombination of supplied RNAs is admissible. Without the second a zero bounds nothing anyone cares about.
+18. **Repairing the rate model** (D-0020). Section 25.2's biosphere-assisted rate is a multiple of the biosphere-free one and so forbids S2 wherever S3 fails. The repair is an additive term: a reformulation needing its own decision, a falsifier and a statement of what the new parameter is measured against.
+19. **Figures 2, 4 and 5.** Each lacks an input and not a design: the table of 50 published rates (Figure 2), seven counts of independent origins (Figure 5), and for Figure 4 a choice between supplying the 6 x 8 matrix it implies and dropping the figure. Left as it stands: the paper cites three figures that are placeholders.
+
+### D. Outward-facing
+
+20. **A DOI for the repository and preregistration of the Q-001 analysis.** `CITATION.cff` is in place; a Zenodo deposit makes the work citable and cannot be undone as to what was deposited. Q-001 is specified enough to register before it is run. This puts material in front of others and is the author's alone.
+
+
+### E. Added after the outside conversation of 1 December 2026 (version 5.48)
+
+21. **Is an object at the step of maintenance, with no heredity, within what the paper looks for?** The paper's object is a lineage (V12) or abiogenesis in the strong sense (V10). The author proposed on 1 December 2026 that there may be systems that maintain themselves, and so would count as living in the sense of the autopoiesis tradition, and do not reproduce, and that the classification files them as non-living because it presumes reproduction. In the axis of D-0030 that is steps one and two documented and step three not; the track's FM-005 states it as a working hypothesis. Options:
+   - *Leave as it stands*: the paper looks for lineages and records a maintained object at step two as a thing seen and not as a claim of life. Costs the idea its place in the paper's own terms.
+   - *State it as a third object*, recurrent maintained systems with no lineage, with its own falsifier, the distribution of persistence times of Q-032. Costs a new variant in Supplement F, and D-0011 says no new record enters while a comparison named in the programme stands undone, which two do (the host half of Q-046, the count of Q-016).
+   - *Fold it into V12 as its pre-heredity step*: no new variant; the abstract and Section 1 gain a sentence saying that the object of V12 may fail before heredity and that its failures are what step two sees.
+   - Whichever is chosen, the definitional bridge from autopoiesis has to be argued in the paper and not cited, because the two abstracts held on it say that it is not an origin theory and not sufficient for life.
+
+22. **One word, `stage`, for two things.** The field of every entry of the index is `stage` and D-0030 calls the values the *steps* of an axis; Section 27.3 uses *Stages*, numbered 0 to 3, for the four stages of its measurement programme in order of cost. A reader meets two vocabularies for two different ladders under one word. Options: *rename the field to `step`*, which agrees with D-0030's own text and touches 52 entries, the validator, the renderers and their tests, and since decisions are never edited it needs a decision that supersedes D-0030's wording for the field; *rename Section 27.3's word*, which touches prose and every reference to its stages; or *leave both*, with each defined where it is introduced (D-0027 says a term is defined once). Left as it stands: the two are told apart by context only.
+
+23. **Should a register record's level exist once, or stay written twice and checked?** The level stands in the field and at the head of the `## Level` section that the register table renders; they diverged four times, and since version 5.43 the validator refuses a record in which they differ. A generator would make it exist once: the table would take the leading value from the field and the section would hold only what follows it. Options: *keep the check* (the state): costs the duplication, which cannot now go wrong silently; *generate the leading value from the field*: touches the 21 records, whose Level sections carry struck earlier values and dated sentences that begin with the level (R2's, L1's), the renderer, the generator test and the check, and decides what becomes of a struck old level, which is evidence and is never rewritten; or *move the level out of the prose into the field entirely and render only the field*, which loses the sentences that say why each level was lowered. Left as it stands: the duplication is checked and the history of each level stays where it is.
+
+### The order
+
+Items 1 and 2 first; 3 and 4 after them, since 3 decides what 4 may drop; 5 and 6 are independent. B is independent of A except 7, which should follow the first correction of a clue that carries certainty A. C follows A for 13 and 15, and 11 and 12 can be taken at any time. 20 is last.
+
+### What this pass found while collecting them
+
+Items 14, 15 and 16 were added in the stage of measurements, and item 13 was sharpened by the first table of Q-039. Two earlier items are overtaken and are not carried here. The question of which reading of *rung* is meant (Q-034) was answered on 1 December 2026, and the old item on the evidence layer was taken in its smallest form in version 5.24 and is carried as item 7 and the evidence-layer section above.
+
+
+## A stopping point: what is unfinished, and what the author's data would move (version 5.46)
+
+**Unfinished, and written down because the first rule of this file says to.**
+
+- **[work] Q-016's count on the public reads is started and not finished.** `python analysis/cis_extension_count.py --fetch DIR`, then `python analysis/cis_extension_count.py DIR SRR12047715`, prints one line per run when it ends, and takes about 90 minutes for the 12 million reads of that run and several hours for `SRR12047167_1`. The prediction written in version 5.37 stands: a 3' mark within a factor of ten of 1 in 100,000, and a 5' control at least a third as frequent. The result is entered in Q-016 whichever way it comes out, in a version of its own.
+- **[work] The host half of Q-046** (four tobacco assemblies against the 16-nucleotide words of the query).
+- **[work] The stages of the plan of version 5.31 that were not reached:** the register generator, `life new` and `life set`, and tests of `assemble.py` of its own (stage 7), and the closing sources of the five cases of Supplement D.5 that rest on one line each (Q-045).
+
+**What data or texts from the author would move the work most, in order of what each changes.**
+
+1. **The depositors' answer about GSE63586, or the series itself.** It is the second instance of the programme's step 2 and is blocked by a contradiction in the metadata that only they can resolve (stage 4, Q-046).
+2. **The full texts that this machine cannot reach.** In order of what hangs on each: `forgia2023` (register record P2 differs from its abstract on whether a host is shown), the closing papers of the five cases of Supplement D.5 for which no source is held (GFAJ-1, the fourth domain from giant viruses, the fourth domain in metagenomes, the human origin of HDV, the HDV ribozyme), `krupovic2019` (clue 4.2), `yamaguchi2012` (clue 9.1), `nyerges2023` (clue 6.5), `bos2014` and its 70,000-year figure (Q-044), and the four papers of Q-021. Texts placed in `sources/` as received, with their hash, are enough: the pass that compares them is cheap and quote-checked.
+3. **Identifiers for the 21 cited entries that have neither a DOI nor a PMID** (section "Stage seven", version 5.43). A list of DOIs, pasted, closes them and lets the statements be compared.
+4. **The table of 50 published mutation rates** (Figure 2 and the 50 rows of Supplement B, which the harness `analysis/error_load.py` is ready to take) and **the seven counts of independent origins with their sources** (Figure 5). Neither is in this document set.
+5. **A second reader of the register,** for the independent grading that has been recommended since version 1.7 (decision 9 of the section above).
+6. **Dated material for Q-044:** any lineage with an age in circulation and a measured age from dated samples, beyond the tuberculosis bacterium; the viroids first, because Q-039's nearest row stops there.
+7. **The decisions of the section above,** at least 1 and 2, since the rest follow from them.
+
+
+## The report of the stage, versions 5.33 to 5.46, entered at the author's request (version 5.47)
+
+Given on 1 December 2026 at a point where the author can supply new data; the detail of each item is in the section of its own version above and in the revision history.
+
+**What each version did.**
+
+| Version | What it did |
+| --- | --- |
+| 5.33 to 5.35 | The statement mark of D-0032 reaches the register (21 records), the index of objects (52 entries) and the numbers in the paper's own sentences (Sections 3.5, 9.1 and 25.2, in `manuscript/NUMBERS.json`). |
+| 5.36 | The cycle between Q-001 and Q-017 is cut, and the validator refuses any cycle. Q-046, Q-047 and Q-048 hold steps 2, 1 and 6 of the programme. |
+| 5.37 to 5.42 | Predictions written before the measurements (Q-043, Q-016); Q-043 measured; first passes of Q-044, Q-045, Q-027 and Q-042; the first table of Q-039. |
+| 5.43 | The agreement of every DOI with its entry is a check of the validator and not a script run once; the register level, written twice, is checked. |
+| 5.44 | The helper-virus half of step 2 is run at the thresholds fixed beforehand: no candidate precursor, as predicted. |
+| 5.45 and 5.46 | The decisions of the author put together once; the top of this file, 32 versions out of date, is superseded; this stopping point. |
+
+**Findings at the time of this audit.** The sampling-phase integration subsequently corrected N-12 and N-15 below, and N-16 in Section 3.5.
+
+- Section 25.2 describes an experiment that was not done as described: the full text of Endo et al. 2025 says dilutions of 50 and 1 percent, purified *E. coli* ribosomes added, and 24 hours of incubation (N-12).
+- Section 9.1's table of survival over seven days extrapolates from a measurement at one day, and the shortfall of about 4 x 10^9 rests on that (N-15).
+- Q-043: all four predictions failed as worded. Unplaced does not mean not yet placed, and a placement is withdrawn as well as made; Section 21.1 called filing practically irreversible.
+- Q-039: no record of the register has the conjunction of the four links documented, and the link missing for all of them is the age.
+- The base rate *zero of seven* rests, for five of the seven cases of Supplement D.5, on one line each, with no source held that contains the closure.
+- Register record P2 differs from the abstract of its own source on whether a host is shown; record R1's source holds neither its size nor its level; entry ENT-028 stops a quotation before the condition it stands under.
+
+**Unfinished** (written down, with the commands, in the section "A stopping point" above): Q-016's count on the public reads, which needs about 90 minutes for one run and was not completed, so that no count is reported; the host half of Q-046; the register generator, `life new` and `life set`.
+
+**What the author's data would move**: the numbered list of seven in "A stopping point", beginning with the depositors' answer on GSE63586 and the full texts this machine cannot reach, and the decisions of the section "The author's decisions, put together", at least the first two.
+
+
+## The outside conversation of 1 December 2026, on pre-reproductive life (version 5.48)
+
+Integrated as an outside assessment: `sources/audit/outside-chat-2026-12-01-prereproductive.md` holds its checkable claims one at a time with the mark of D-0032, and the records of the verification are in `sources/abstracts/outside-chat-2026-12-01.json`. What it leaves:
+
+- **[decide] Item 21 of the author's decisions:** whether an object at maintenance, with no heredity, is within what the paper looks for. Three options with costs are in that section.
+- **[work] The papers of Luisi of 2016 and 2022, the study of 2022 on aggregates and the review of 2026 on agnostic biosignatures were not found.** The conversation may be right and the queries wrong; the author, who has the conversation, can give their titles or DOIs, and the claims are marked *not found* until then.
+- **[work] The abstract of Sokolskyi and Baum (2026) and of the full track's reading of it were not compared** with the conversation's claim of falling heritability. The track holds it at the level of indexed passages.
+- **[work] Q-032 and Q-005 each gained one step** (the persistence-time distribution; the audit of sampling steps). Neither is done.
+- **[work] The autopoiesis tradition is held as two abstracts** (`luisi2003`, `bitbol2004`). To argue the bridge in the paper, as item 21 requires if the third option is not taken, the primary texts of Maturana and Varela and of Luisi would be read, not their abstracts.
+
+
+## Stage five: the count of Q-016 (version 5.49)
+
+The first of the two runs is counted and scored; the prediction of version 5.37 held as worded and its bar was not met. What it leaves:
+
+- **[work] The paired run, `SRR12047167_1`, is downloaded in the scratch directory and not counted** (18.4 million reads of 83 nucleotides, about three hours). The directory does not survive the session; the command is `python analysis/cis_extension_count.py --fetch DIR`, then the count.
+- **[work] A control that covers the 3' end.** The 3'-specific excess of about 350 reads in 8.1 million cannot be called an extension in cis or a step of the library with the 5' end as the only control. A library made by another method, or a spike-in of a known RNA, would; neither is in the public data of this project.
+- **[work] Data from cells lacking the Gre factors,** the authors' own candidate for what suppresses the extension in cells. If any exist in public archives, the same count on them is the direct test, and a rise of the mark there would be the first evidence for the mechanism.
+- **[work] The authors' pipeline is not ours.** The figure of 1 in 100,000 is theirs and the count here is of a different definition on a different read length; the two are within a factor of ten and are not the same measurement.
+
+
+## Stage seven: `life set` (version 5.50)
+
+What it leaves:
+
+- **[work] `life new` is not written.** A new record needs its identifier chosen under D-0027, its required fields and its body headings, and the record skill says what they are; a command that makes one correct by construction would have to carry that table, and `tools/check.py` holds it already. The honest next step is for the skill's table to be read from `check.py` and not typed in both.
+- **[work] `life set` changes one field and not the three edits of a regrading.** Whether it should know the three (the atom, `EXPECT.json`, the sentence that quotes the count) is a design choice; as it stands the refusal names the check that disagrees and the regrade skill says the rest.
+- **[work] The register generator** that would make a record's level exist once is not written; the level is checked against its own section instead (version 5.43).
+- **[work] Tests of `assemble.py` of its own** are not written; `tools/test_generators.py` compares the rendered tables with the records cell by cell and stands in for them.
+
+
+## Stage seven: tests of `assemble.py` (version 5.51)
+
+What it leaves:
+
+- **[work] The renderers themselves are tested by comparison with the records, not on constructed input.** A constructed record of each kind, with each heading present and absent, would test the renderers' choices (what a cell holds, what is set below the table) directly; `tools/test_generators.py` does it on the real records, which is the stronger test and the harder to read when it fails.
+- **[work] `to_html` has no test of its own** and no case for a fenced block, a blockquote or an image, as section "Stage two" already records.
+
+
+## Stage five: the host half of Q-046 (version 5.52)
+
+All four assemblies were screened. What it leaves:
+
+- **[work] Section 23.1 is not extended.** Both halves of the comparison are done; what they say is to be written into the section in its own pass, with the limits above.
+- **[work] The cultivar of the experiment, Ky 14, has no public assembly.** An absence in the four assemblies cannot show that a locus is absent from it; a sequence of Ky 14, or of its leaf RNA, would be a new input.
+- **[blocked] The second instance of step 2, GSE63586,** stays blocked by the depositors' contradiction in the metadata.
+
+
+## Stage five: the second run of Q-016 (version 5.53)
+
+Both runs are counted and neither bar was met. What it leaves:
+
+- **[work] A control that covers the 3' end** is still the one thing that would turn the bound into a finding either way; a library made by another method, or a spike-in of a known RNA. Neither is in the public data of this project.
+- **[work] The second mate of the paired run was not counted.** It would give the 3' and 5' ends of the other strand of the same library, and shows whether the 5' excess of this run follows the library or the read.
+- **[work] Data from cells lacking the Gre factors,** the authors' candidate for what suppresses the extension in cells, remain the direct test if any are public.
+
+
+## Stage five: candidate closing sources for Supplement D.5 (version 5.54)
+
+What it leaves:
+
+- **[work] A correction owed to Supplement D.5, in its own pass:** the row for the fourth domain in metagenomes says *resolved* where the only candidate source lists three possibilities and resolves none. If the author confirms the candidate is the source D.5 means, the row is struck and dated, the count of closed cases and the base rate in Sections 19.2 and 26.3 follow, and the sentence that three of the seven closed because wider sampling found the missing relatives is to be checked against it.
+- **[work] The year of the giant-virus row (2015 in D.5, 2014 in the candidate) and the phrase that the topology was artefactual** are not in the abstract; the full text of `yutin2014` would say.
+- **[work] The two HDV cases still have no source held that contains the closure.** The search found the CPEB3 ribozyme literature of 2010 to 2022 and not the genome search of 2006; the author may know the paper, or a list of DOIs would settle it.
+- **[decide] Whether the candidates are what D.5 means.** Only the author, or the version that wrote D.5, knows which paper each line summarises; until then they are candidates.
+
+
+## Stage seven: `life new` (version 5.55)
+
+What it leaves:
+
+- **[work] The record skill's table of required fields is typed twice,** in `.claude/skills/record/SKILL.md` and in `REQUIRED` in `tools/check.py`, and `life new` now carries a third copy of the question and decision skeletons. Reading the skill's table from `check.py`, or making the skeletons come from it, would make it one.
+- **[work] The skeletons say *To be written* in each section,** and a record made by the command renders those words into Section 22 and Supplement L until it is written. That is visible and not a silence, and the record is `proposed` until it has a step done.
+
+
+## Stage seven: identifiers found by Crossref (version 5.57)
+
+Twelve cited entries still have neither a DOI nor a PMID. What it leaves:
+
+- **[work] Twelve cited entries without an identifier:** `aguerayarcas2024`, `barrick2023`, `ghafari2021`, `gianni2026`, `ictv2026`, `katla2025`, `kiguchi2025`, `kretsch2025`, `ling2025`, `meng2025`, `schaeffer2022` and `vallejomarin2015`. Crossref returned a record for several, none that agrees with the held title and year: `ghafari2021` has a preprint of a different title, `ictv2026` the summaries of the taxonomy changes, `vallejomarin2015` a paper of another subject. A DOI pasted by the author, or the full reference, closes each.
+- **[work] The clue marks that can still move.** Clue 1.2 (`sherwoodlollar2021`) has its DOI and no abstract at either service, so stays *not compared*; ten clues are still not compared.
+- **[work] The nine new DOIs are not in the snapshot** of the bibliography check, which counts them as unseen; the snapshot is taken again when it is worth it.
+
+
+## Stage five: candidate sources for the first HDV row (version 5.58)
+
+Both HDV rows of Supplement D.5 now have candidates and neither has an established source. What it leaves:
+
+- **[decide] Whether the candidates are what D.5 means,** for the rows of GFAJ-1, the giant viruses, the fourth domain in metagenomes and the two HDV rows. Only the author, or the version that wrote D.5, knows which paper each line summarises.
+- **[work] The years of the HDV row (2018 to 2021)** are of the closure or of the discovery; two of the four candidates are of 2025 and 2026.
+- **[work] The full texts** of the candidates would say whether any states that the human origin was refuted, which no abstract does.
+
+
+## Taken by the author on 1 December 2026 (version 5.60)
+
+Put as questions with options and answered in the session; the options and their costs are in the section "The author's decisions, put together".
+
+- **Items 1 and 2, what the paper is about and its title: keep V10 and V12 side by side, separated.** The state of the paper; the title is left as it stands.
+- **Item 21, the maintained object without heredity: fold it into V12 as its pre-heredity step.** Recorded as D-0033; the abstract and Section 1 each gain a sentence.
+- **The candidate sources of Supplement D.5 are the sources D.5 means.** D.5 is corrected on them: the base rate is zero of six closed and one open.
+- **Item 23, the register level: keep the check of version 5.43.**
+
+What remains for the author: items 3 to 20 and 22 of the list, the twelve cited entries without an identifier, and the full texts. Which three cases the sentence "Three of the seven closed because wider sampling found the missing relatives" counted was never recorded and is not recoverable from the records.

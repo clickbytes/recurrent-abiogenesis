@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S3
 status: recorded
+statement: not compared
 introduced: v1.7-or-earlier
 cites: [vaitilingom2012]
 sources:
@@ -28,3 +29,7 @@ Droplets are short-lived.
 ## Grade
 
 Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Not compared: the figure is this paper's own estimate, and `vaitilingom2012` carries no reading level and no text of it is held.

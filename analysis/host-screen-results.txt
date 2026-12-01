@@ -1,0 +1,13 @@
+Run of analysis/host_screen.py on 1 December 2026, Python 3.14.7, on the assemblies below, with 12 worker processes. The self-test (five constructed cases) was run before it and passed.
+
+Query DQ975201.1 positions 11 to 328, 318 nt, 606 distinct words of 16 nt on both strands; 12 workers; candidate = local alignment of at least 40 columns at at least 85% identity, or an ungapped window of 40 with at least 34 identical.
+GCA_062076612.1.fna.gz: 4210468176 nt scanned, 399 word hits, 7 near-misses (30 columns at 80 percent, not counted), 0 candidate precursors, 432 s
+
+Query DQ975201.1 positions 11 to 328, 318 nt, 606 distinct words of 16 nt on both strands; 12 workers; candidate = local alignment of at least 40 columns at at least 85% identity, or an ungapped window of 40 with at least 34 identical.
+GCF_000715075.1.fna.gz: 3996226245 nt scanned, 386 word hits, 5 near-misses (30 columns at 80 percent, not counted), 0 candidate precursors, 362 s
+
+Query DQ975201.1 positions 11 to 328, 318 nt, 606 distinct words of 16 nt on both strands; 12 workers; candidate = local alignment of at least 40 columns at at least 85% identity, or an ungapped window of 40 with at least 34 identical.
+GCF_000715135.1.fna.gz: 3643471356 nt scanned, 379 word hits, 7 near-misses (30 columns at 80 percent, not counted), 0 candidate precursors, 403 s
+
+Query DQ975201.1 positions 11 to 328, 318 nt, 606 distinct words of 16 nt on both strands; 12 workers; candidate = local alignment of at least 40 columns at at least 85% identity, or an ungapped window of 40 with at least 34 identical.
+GCA_000715095.1.fna.gz: 3735815445 nt scanned, 378 word hits, 7 near-misses (30 columns at 80 percent, not counted), 0 candidate precursors, 385 s

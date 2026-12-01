@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S1
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [salehiashtiani2001]
 sources:
@@ -27,3 +28,7 @@ The hammerhead is the simplest self-cleaving motif, so it is selected repeatedly
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract and the title of `salehiashtiani2001`: selection from "an unbiased sample of random sequences" under "near-physiological conditions" recovered the hammerhead as "the most common" self-cleaving structure, under the title "In vitro evolution suggests multiple origins for the hammerhead ribozyme".

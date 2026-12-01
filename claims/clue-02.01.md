@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S1
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [biebricher1986, biebricher1996]
 sources:
@@ -28,3 +29,7 @@ The enzyme is a product of evolution, and the cellular environment suppresses th
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `biebricher1996`, retrieved for this comparison. All of it is there: RNA species generated without a template and replicated by the polymerase, which "differed from sample to sample in molecular weight and sequence", and "No replicating RNA species were detected in vivo in cells expressing T7 RNA polymerase". No text of `biebricher1986` is held.

@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [biller2014, mercier2013]
 sources:
@@ -28,3 +29,7 @@ Ordinary by-products of cell biology.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `biller2014` and `mercier2013`: vesicles "containing proteins, DNA, and RNA" released by a marine cyanobacterium, and wall-less forms proliferating "independent of the normally essential FtsZ-based division machinery" by blebbing.

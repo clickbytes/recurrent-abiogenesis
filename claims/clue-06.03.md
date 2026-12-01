@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [hou2024]
 sources:
@@ -14,7 +15,7 @@ sources:
 
 ## What was observed
 
-A structure-aware search found 161,979 putative RNA virus species, most of them already present in public databases.
+A structure-aware search found 161,979 putative RNA virus species, ~~most of them already present in public databases~~ in 10,487 metatranscriptomes, "including many previously poorly studied groups". **Narrowed in version 5.31:** that most were already in public databases is not in the abstract of the paper this clue cites, so the clue no longer states it. What stands in its place is that paper's own framing, which cuts the other way: "Current metagenomic tools can fail to identify highly divergent RNA viruses."
 
 ## How it reads under the hypothesis
 
@@ -27,3 +28,7 @@ All of them share one polymerase gene and belong to known viruses, which is the 
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.26 with the abstract of the paper the clue cites, in Cell, retrieved for this comparison: "we identified 161,979 potential RNA virus species", with a method that "integrates both sequence and predicted structural information". Not in the abstract, and no longer claimed: that most of them were already present in public databases, narrowed in version 5.31. **A note on that pass:** its first attempt replaced the struck half with a sentence quoted from the preprint's abstract, which is the very error version 5.26 corrected in this clue. Caught before anything was committed, by the script that checks each quotation against the text it names. Version 5.24 marked this clue as differing from its source, on the abstract of the preprint of 2023, which gives 180,571 species; the bibliography entry had recorded the preprint's title and DOI in place of the paper's, and is corrected. The clue was right and the mark was wrong.

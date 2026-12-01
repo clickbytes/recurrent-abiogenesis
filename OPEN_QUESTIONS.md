@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 20 | work can start now |
-| `proposed` | 8 | raised, not yet argued in the manuscript |
+| `open` | 23 | work can start now |
+| `proposed` | 17 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-42 of 139 steps complete across 36 questions.
+63 of 224 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -28,6 +28,8 @@ Q-030  Should what was never done be a kind of record, and what else is the…
 Q-033  Is Line 11's mechanism incapacity or removal: do beginnings stall,…
   └─ unblocks Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-009  Does the biosphere raise or lower the rate, and can the…
+Q-017  Is an RNA appearing, or is its host?
+  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-020  Which presences and absences in the public data can be trusted?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
@@ -38,6 +40,14 @@ Q-023  Do the laboratory products share a recognisable property?
   └─ unblocks Q-024  Does the density of a competence signature predict where…
 Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-020  Which presences and absences in the public data can be…
+Q-043  Is being left unplaced a property of the object or of the effort…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
+Q-042  What is the longest functional structure recoverable twice from…
+  └─ unblocks Q-038  Inside a group joined by its form, is the members'…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
+Q-044  For every lineage with both an assumed and a measured age, what is…
+  └─ unblocks Q-008  Has the rate ever been zero?
+  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
@@ -46,11 +56,17 @@ Q-031  On a soda lake shore watched through one re-flooding, does a…
   └─ unblocks Q-026  What is the effective exposure of every search ever run?
 Q-032  Has any single particle or microgel been watched keeping an activity…
   └─ unblocks Q-029  Does conditional replication make this paper's category of…
+Q-040  Which features shared by all known life follow from chemistry, and…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
+Q-041  How hard has anyone looked for a genetic code that does not derive…
+  └─ unblocks Q-040  Which features shared by all known life follow from…
+Q-045  Of the candidates closed against a separate origin, what closed…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-034, Q-014, Q-027, Q-035, Q-036, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-014, Q-035, Q-036, Q-038, Q-046, Q-047, Q-048, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -83,6 +99,8 @@ Full entry: [`questions/Q-001.md`](questions/Q-001.md)
 
 **open** · threads T-11, T-13 · unblocks Q-001, Q-022
 
+The question: A large class of nucleic acids replicate in one setting and are inert in another, **with no change to the molecule.** Satellite RNAs and satellite viruses need a helper virus. Deltaviruses need a helper for transmission. Virophages need a giant virus co-infecting the same cell. A prophage replicates passively as part of a chromosome until induction makes it autonomous. An endogenous element replicates or does not…
+
 Closes when: - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part…
 
 - [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
@@ -100,6 +118,8 @@ Full entry: [`questions/Q-029.md`](questions/Q-029.md)
 
 **open** · threads T-13 · unblocks Q-001, Q-022
 
+The question: This repository records what it asserts (`claims/`), what it does not know (`questions/`), what it decided (`decisions/`), what it might think (`conjectures/`) and what it holds (`register/`). **It does not record what it tried.** An attempt is a different object from a claim and from a question. It has an outcome that is neither a fact nor an uncertainty: never made, blocked, completed with insufficient data,…
+
 Closes when: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a…
 
 - [ ] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it
@@ -116,6 +136,8 @@ Full entry: [`questions/Q-030.md`](questions/Q-030.md)
 
 **open** · threads T-11, T-08 · unblocks Q-026, Q-009
 
+The question: Line 11 says **most beginnings cannot evolve without limit**, and supports it with a mechanism: the error threshold, limited heredity, and the two known ways across the gap. That is a claim about **capacity** — a simple system is simple by necessity. There is an alternative with the same prediction about what we see and a different prediction about what is there. **Most beginnings may be removed before their…
+
 Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a beginning is proposed — sediment above all, where the project has recorded that no figure exists. - A test that separates the two readings. The most promising: under incapacity, simple hereditary systems should be **abundant and…
 
 - [ ] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
@@ -123,10 +145,27 @@ Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a
 - [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
 - [x] Q-026 distinguishes fixed-age signal, sampling phase and detection probability (1 December 2026).
+- [ ] The slowest copying a setting allows, computed from its loss rate by `analysis/exposure.py` for the three half-lives held and for any the literature pass finds (added in version 5.23; the section of that version below)
 
 > ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. ~~And the *q* ceiling is computed from three half-lives for ribosomal RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
 
 Full entry: [`questions/Q-033.md`](questions/Q-033.md)
+
+### [ ] Q-017 · Is an RNA appearing, or is its host?
+
+**open** · threads T-03, T-06 · unblocks Q-001
+
+Where it stands: Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be…
+
+Closes when: Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them.
+
+- [ ] Candidate RNA and host abundance tracked together where paired data exist
+- [ ] The three situations distinguished for at least one event
+- [ ] For host-unknown candidates, the uncertainty stated rather than omitted
+
+> ⚠ Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation.
+
+Full entry: [`questions/Q-017.md`](questions/Q-017.md)
 
 ### [ ] Q-020 · Which presences and absences in the public data can be trusted?
 
@@ -216,6 +255,24 @@ Closes when: E in litre-years, or an equivalent unit, for each published search 
 
 Full entry: [`questions/Q-026.md`](questions/Q-026.md)
 
+### [ ] Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
+
+**open** · threads T-13, T-04 · unblocks Q-039
+
+The question: The run of Q-037 in version 5.29 produced a result nobody had predicted, and it is the reason for this question. The catalogue of viruses does not file the small replicators this paper relies on into a wrong group. **It declines to file them at all.** In the list of 2018b the 32 viroid species and the one species of the genus *Deltavirus* were placed in Riboviria, the realm of RNA viruses that encode their own…
+
+Closes when: From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. **The unplaced set per release**, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. **Its fate**: of the species…
+
+- [x] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated (version 5.38, `--unplaced`)
+- [x] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated (absent: between revisions almost nothing moves, at them almost everything does)
+- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; not listed by species, no proposal read)
+- [x] Whether the unplaced set is concentrated in small replicators or spread across the catalogue (enriched thirty-four times, and not the main residue)
+- [x] The consequence written into Section 21, including the case where the set empties steadily (version 5.38)
+
+> ⚠ One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge. And an object's placement is not a claim about its origin, which D-0008…
+
+Full entry: [`questions/Q-043.md`](questions/Q-043.md)
+
 ### [ ] Q-004 · Does protein-state heredity occur outside cells?
 
 **open** · threads T-03
@@ -242,8 +299,10 @@ Closes when: A count of labelled particles against particles yielding assignable
 
 - [x] Method located; the paper's standing complaint that none existed withdrawn (v2.3)
 - [ ] Re-analysis for labelled particles yielding no assignable reads
+- [ ] The same count on a label that does not presuppose translation, the uptake of an isotope into mass, wherever such data were collected with sorting and sequencing (added in version 5.23; the caveat below says why)
+- [ ] A literature audit of which routine steps of marine sampling and analysis are documented to fragment or lose delicate aggregates, with the studies, the queries and the reading level of each, as the input to step 8's blind-spot calibration
 
-> ⚠ A genome classifier labels an assembly. Counting reads with no assignment requires read-level results. A raw count of zero additionally requires a recorded sequencing attempt.
+> ⚠ A genome classifier labels an assembly. Counting reads with no assignment requires read-level results. A raw count of zero additionally requires a recorded sequencing attempt. **Added in version 5.23.** The figure this question quotes is for the *translationally* active fraction. A label that reads the making of protein marks only what translates, and what translates has a ribosome. So the count as posed measures…
 
 Full entry: [`questions/Q-005.md`](questions/Q-005.md)
 
@@ -258,6 +317,7 @@ Closes when: A spike-in of a defined mirror-image polymer into a real sample, re
 - [x] Primary reference for the chiral-detection proposal identified (v2.6)
 - [ ] Spike-in through a standard pipeline
 - [ ] Chiral measurement on an environmental polymer fraction
+- [ ] The same added polymer followed in time in natural water, beside an ordinary polymer of the same length: whether what is not of the common chemistry is eaten at all. The reading of Q-033 by removal assumes that it is, and nothing held here has measured it (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
 
 > ⚠ The chiral half of this question duplicates a published proposal, which reports no detection and no validated field threshold. The spike-in half appears unreported.
 
@@ -306,6 +366,7 @@ Closes when: A curve of origination and establishment against biological density
 - [x] One measured gradient of loss against microbial density found (v2.6)
 - [ ] The supply side on the same gradient
 - [ ] The product measured against density
+- [ ] The comparison of whole water against filtrate specified so that it separates being eaten from a changed chemistry: taking the cells out also takes out what they supply, so the two differ in more than who eats. At the least a third arm with the cells returned inactivated, and the supply side measured in every arm (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
 
 > ⚠ **The two factors are not separable from their product**: every supply value has a loss value consistent with the same measurement. And if the rate in a lifeless setting is identically zero, no finite supply term describes a route that exists only because the biosphere does — which is the paper's own central claim. The multiplicative form cannot represent it.
 
@@ -337,26 +398,12 @@ Closes when: A demonstration, for one specified RNA in one specified setting, th
 - [ ] The stage at which the cycle stops identified for one RNA: template recognition, completion, separation of products, end processing, or re-use
 - [ ] Products shown to act as templates, with continued transcription from DNA excluded
 - [ ] The result placed against W24, which it tests directly
+- [x] What the full text of `rnatemplated2025` says of where the cycle stops, taken into the record (version 5.25; the section of that version below)
+- [ ] The count of reads carrying the mark of an extension in cis repeated on the public data the authors used, PRJNA640168, with a control for extensions made while the library is prepared, and on any public data from cells lacking the Gre factors (both runs counted, in versions 5.49 and 5.53, with the 5' control; a control that covers the 3' end, and data lacking the Gre factors, remain)
 
 > ⚠ An increase in the amount of an RNA has several possible causes, and the quantity alone does not separate them. This question replaces a general one — are such beginnings possible — with a specific one that a negative answer also settles: which step forbids them.
 
 Full entry: [`questions/Q-016.md`](questions/Q-016.md)
-
-### [ ] Q-017 · Is an RNA appearing, or is its host?
-
-**open** · threads T-03, T-06 · blocked by Q-001
-
-Where it stands: Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be…
-
-Closes when: Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them.
-
-- [ ] Candidate RNA and host abundance tracked together where paired data exist
-- [ ] The three situations distinguished for at least one event
-- [ ] For host-unknown candidates, the uncertainty stated rather than omitted
-
-> ⚠ Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation.
-
-Full entry: [`questions/Q-017.md`](questions/Q-017.md)
 
 ### [ ] Q-019 · Can the pipeline discover the object, or only recover it when given its sequence?
 
@@ -374,6 +421,23 @@ Closes when: Two separate tests on the same material: recovery of a known target
 
 Full entry: [`questions/Q-019.md`](questions/Q-019.md)
 
+### [ ] Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
+
+**open** · threads T-02, T-13
+
+Where it stands: Cheap, and it tests the second of the audit's three challenges: that the boundary between origins research and molecular biology is a faculty boundary rather than a natural one. If a cellular polymerase can make RNA that propagates, those events were happening on laboratory benches before prebiotic chemistry settled its vocabulary, and were filed in another drawer. The two papers of Q-021 were found this way, by an…
+
+Closes when: A search of enzymology papers for reactions in which an RNA became a template and the authors described it as an artefact, a contaminant, or an unexplained product.
+
+- [ ] Search terms designed around the words enzymologists would have used
+- [ ] Candidate reports collected with what their authors concluded
+- [ ] Count reported, including zero (twelve reports and a zero, as abstracts; version 5.40)
+- [x] A first pass from the reference list of `rnatemplated2025`: ten reports, seven read as abstracts, and a count with its zero (version 5.25; the section of that version below)
+
+> ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
+
+Full entry: [`questions/Q-027.md`](questions/Q-027.md)
+
 ### [ ] Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
 
 **open** · threads T-07, T-08
@@ -389,6 +453,67 @@ Closes when: The author saying which reading is meant. If the first, the answer 
 > ⚠ Under either reading this question concerns the second or third meaning of *new* and not the fourth. An integration of two existing lineages is a transition inside life; it cannot count toward the claim that life arises again from matter that was never alive.
 
 Full entry: [`questions/Q-034.md`](questions/Q-034.md)
+
+### [ ] Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
+
+**open** · threads T-13, T-04
+
+The question: Raised by the author on 1 December 2026 in this form: perhaps new organisms look like the ones we know, we file them wrongly, and give them a wrong age. That is three links, and this question tests the second: that a catalogue built by likeness over-joins, so that something which began separately is filed inside a group it does not descend from. The catalogue can be asked directly, because it is revised in public…
+
+Closes when: For every pair of consecutive master species lists of the International Committee on Taxonomy of Viruses from 2015 to 2025, the species present in both whose placement at each rank above the genus changed, and for each change whether it was a division, a union, a first assignment to a rank that…
+
+- [x] The master species lists of 2015 to 2025 obtained, with their checksums, and the change in placement of every species present in two consecutive lists counted by rank and by kind (version 5.29; the section of that version below)
+- [x] The realm counted apart: every taxon that entered, left or divided a realm (version 5.29)
+- [ ] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read
+- [x] The groups this paper relies on reported on their own: viroids, deltaviruses, ambiviruses, narnaviruses and mitoviruses (version 5.29)
+- [x] The prediction scored, each part as held or failed (version 5.29: one failed, three held)
+- [ ] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted
+
+> ⚠ A revision of a catalogue measures the catalogue. A division may reflect a change of method or of committee as much as a change of knowledge, and the introduction of four new ranks in 2018 and 2019 will dominate any count that does not keep first assignments apart. And none of this reaches cells: the classification of prokaryotes is governed elsewhere, and the common descent of cells is not in question (Section…
+
+Full entry: [`questions/Q-037.md`](questions/Q-037.md)
+
+### [ ] Q-042 · What is the longest functional structure recoverable twice from independent random pools?
+
+**proposed** · threads T-12 · unblocks Q-038, Q-039
+
+The question: Line 12 turns on a length. At the scale of a short motif, independent selections arrive at the same structure, demonstrated in a test tube. At the scale of a ribosomal RNA, about 1,500 nucleotides, they cannot: the number of sequences of that length is beyond any pool. Between the two lies a threshold, and **the objects this paper relies on sit in the unmeasured interval**: a viroid at 399 nucleotides, an obelisk…
+
+Closes when: Independent in vitro selections from separate random pools, run for a defined activity, with the longest structure recovered more than once reported as a length. Published selections may already supply part of it: every selection that recovered a known motif from a random pool is one trial, and…
+
+- [ ] The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one
+- [ ] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion
+- [ ] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly
+- [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
+- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
+- [x] A first search for published selections, with its queries, kept as received
+- [ ] The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
+
+> ⚠ A structure recovered twice from random pools under selection is recovered under conditions chosen to recover it. Nature has no experimenter, and a threshold measured this way is an upper bound on what convergence can reach, not a statement that it reaches it anywhere. And a length is not a diagnosis. Even above the threshold, a shared structure at 400 nucleotides is consistent with descent as well as with…
+
+Full entry: [`questions/Q-042.md`](questions/Q-042.md)
+
+### [ ] Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
+
+**proposed** · threads T-10 · unblocks Q-008, Q-039
+
+The question: Line 10 says that age is assumed more often than measured. Section 13.2 gives the strong form of the argument, which survived review: a molecular clock needs a calibration, bacteria have almost none of their own, and for most microbial and replicator lineages **no number of years has ever been measured**. The sources are read in full or at abstract level and say it in their own words: "Because bacteria do not have…
+
+Closes when: A table, one row per lineage, with: - the **assumed** age in circulation and the publication it comes from; - the **calibration chain** behind it, to its anchor: a fossil of a host, a geological event, a rate borrowed from another domain of life, or another molecular estimate. Section 13.2 already…
+
+- [ ] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side
+- [ ] For each, the assumed age and its publication, read at least as an abstract
+- [ ] Each calibration chain followed to its anchor, and the anchor's kind recorded; chains with no independent anchor counted
+- [ ] The ratio reported per lineage and as a distribution, with the direction of each
+- [ ] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it
+- [x] The set of lineages fixed in advance, from the record: one, the tuberculosis bacterium (clue 10.3)
+- [ ] For each, the assumed age and its publication read at least as an abstract (the abstracts of `bos2014` and `sabin2020` are held; the publication that gives *70,000 years* as an assumed age and not as an estimate of `bos2014` is not identified)
+- [ ] Each calibration chain followed to its anchor
+- [ ] The ratio per lineage and as a distribution (one lineage only so far)
+
+> ⚠ The set of lineages with a measured age is small and selected: material is dated where it survives and where someone looked, which is pathogens of humans and their hosts. A ratio measured on that set does not transfer to a viroid, and the entities this paper cares about are precisely those with neither an assumed nor a measured age. For them the answer is already known and is not a ratio: no age at all. And Section…
+
+Full entry: [`questions/Q-044.md`](questions/Q-044.md)
 
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
@@ -426,8 +551,11 @@ Full entry: [`questions/Q-018.md`](questions/Q-018.md)
 
 **proposed** · threads T-01, T-02 · unblocks Q-026
 
+The question: Watch one fixed patch of the shore of Last Chance Lake, British Columbia, beginning **before** it is re-wetted, through the re-flooding of the salt crust, and through the subsequent re-concentration of the water. Site LC4 first, LC2 in parallel, neighbouring Goodenough Lake as a reference with a well-described active biosphere. The first thing to decide is not whether a structure is present. It is **whether a…
+
 - [ ] [decide] Whether a field observation is in this project's scope at all; it needs travel, equipment and a season
 - [ ] The blinded calibration set assembled, and the sensitivity of each read-out attributed to the phenomenon it detects
+- [ ] The calibration set to hold, as the negative for shape, mineral assemblies of living form made from natural alkaline silica-rich water with nothing living in the making (`garciaruiz2017`, named by the assessment of 1 December 2026 and read here as an abstract; added in version 5.23)
 - [ ] Local boundary-forming compounds and their concentration on the observed surface measured — **both quantities together**, before the site is credited with any particular capacity
 - [ ] One re-flooding episode recorded from before it began
 - [ ] The held-out episode, with the simple-process models fitted on independent data
@@ -440,16 +568,77 @@ Full entry: [`questions/Q-031.md`](questions/Q-031.md)
 
 **proposed** · threads T-02, T-11 · unblocks Q-029
 
+The question: Find published measurements of **one** mineral particle, one microgel or one surface layer whose catalytic or other activity was followed **while the material carrying that activity was exchanged.** Not an ensemble average, and not a composition measured before and after: a single object, tracked. The case this project needs is narrower than that and should be stated first, because it is what would make the answer…
+
 Closes when: - A published single-object time series with activity and composition measured together, and the exchange of material demonstrated rather than assumed. - Or the recorded absence of one, with the queries used to look for it. Either answer bears on Q-029, which asks what distinguishes a beginning…
 
 - [ ] A literature pass for single-particle and single-microgel activity tracked across material exchange, with the queries recorded
 - [ ] The cobalt-catalyst result obtained in full and its claim stated in the authors' words rather than at second hand
 - [ ] For any candidate: whether the earlier history predicts later activity under equalised conditions, or only under the conditions that produced it
 - [ ] The outcome written into Q-029's criterion, or the absence recorded with its queries
+- [ ] For any candidate this question finds: the time for which it keeps its organisation under turnover, recorded as a distribution that includes the objects that did not keep it
 
 > ⚠ Both findings quoted above are **at second hand**: the cobalt result from another agent's report, and the model from a branch audit that this repository has still not integrated. Nothing in this question has been read in full here, and the first step is to fix that rather than to build on it. And an object that keeps an activity through material exchange is a long way from the paper's claim. Adsorption, slow…
 
 Full entry: [`questions/Q-032.md`](questions/Q-032.md)
+
+### [ ] Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
+
+**proposed** · threads T-12, T-07 · unblocks Q-039 · blocked by Q-041
+
+The question: Raised by the author on 1 December 2026: all organisms have the same RNA and DNA, so perhaps those arise under particular conditions. The observation splits in two, and this project has never separated them. The **material** is shared: four bases, a sugar-phosphate backbone, one handedness. The **use** of the material is also shared: one genetic code, one ribosome, one direction of synthesis. For the hypothesis the…
+
+Closes when: Each shared feature placed in one of three classes, with the source that places it: - **forced**: a second beginning in this biosphere would arrive at it, and its presence is no evidence of descent - **contingent**: alternatives exist or are demonstrated, so its presence is evidence of descent -…
+
+- [ ] The table above completed from the records, every cell citing an entry, and marked where the cell is this paper's inference
+- [ ] For each feature in the contingent class: what a second beginning doing it differently would look like in data already held, and which step of the programme would see it
+- [ ] Section 15.2's table given a source per row, or marked as the authors' judgement
+- [ ] The handedness row carried into Q-006 as the measurement it needs: an enantiomeric measurement on an environmental polymer fraction, which Q-006 holds as a step and nobody has reported
+
+> ⚠ **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common…
+
+Full entry: [`questions/Q-040.md`](questions/Q-040.md)
+
+### [ ] Q-041 · How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?
+
+**proposed** · threads T-06, T-07 · unblocks Q-040
+
+The question: Section 2.2 states, as the standard view's prediction and as the state of the evidence, that **every variant genetic code examined derives from the standard code by reassignment**. It is one of the strongest statements in the paper against its own hypothesis, and it is a statement about a search. This question asks what the search was. A code is read from sequence by a method, and the methods in use infer the…
+
+Closes when: For the methods that have surveyed codes at scale, taken from their own publications: 1. **What the method takes as given.** Whether it assumes the standard assignment of any codon, the standard set of twenty amino acids, the standard start and stop, or homology to known proteins. 2. **What it…
+
+- [ ] The two or three methods that have surveyed codes at scale identified, with the publications read at least as abstracts
+- [ ] For each: what it assumes, recorded in its authors' words
+- [ ] Whether any publication reports what the method does with sequence that has no detectable homology
+- [ ] Section 2.2's sentence narrowed to what the search supports, or confirmed as written, and the result marked in clue 4.4 under `Against the source`
+- [ ] The spike-in form, if it is cheap: a constructed sequence under a code with no standard assignments, run through a published pipeline, recording what it returns
+
+> ⚠ This asks about a detection limit, so a positive answer gives a weaker statement and not a candidate. It would say that the absence of unrelated codes is partly a property of how codes are read, which is Line 6's argument and proves nothing about what is there. And the question cuts against this paper too. If a code outside the standard one cannot be read, then the paper's own hope of recognising a second lineage…
+
+Full entry: [`questions/Q-041.md`](questions/Q-041.md)
+
+### [ ] Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
+
+**proposed** · threads T-13, T-14 · unblocks Q-039
+
+The question: The strongest single statement against this paper is its own: **zero of seven.** Of seven candidates for an independent or non-canonical origin examined historically, none resolved in favour of independent origin. Two closed as artefact, one as experimental error, four as descent, and three of the four closed because wider sampling found the missing relatives (Section 19.2). The paper states it as a prior and tells…
+
+Closes when: For each of the seven, from the record of how it was closed: 1. **What closed it**: a relative found by sequence, a relative found by structure, a control that reproduced the result without life, a reanalysis of the original data, or a direct observation of descent. 2. **Whether the method…
+
+- [ ] The seven identified by name from Supplement D.5 and Section 19.2, with the version that closed each
+- [ ] For each, the four points above filled from the record and from the source that closed it
+- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
+- [ ] Any closure that no outcome could have failed marked as a decision rather than a test
+- [x] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out (version 5.60)
+- [x] The seven identified by name from Supplement D.5, with the year each closed
+- [ ] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two)
+- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
+- [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
+- [x] The base rate restated in Section 19.2 (version 5.60: zero of six closed, one open, in the section too)
+
+> ⚠ This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases. And the asymmetry runs the other way too. Three of the seven…
+
+Full entry: [`questions/Q-045.md`](questions/Q-045.md)
 
 ### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 
@@ -466,22 +655,6 @@ Closes when: A depth gradient in unplaceable sequence, and a biogeography that f
 > ⚠ **Continental deep fracture water cannot be the venue**: water isolated for hundreds of millions of years transports nothing, so that part of the deep biosphere is compartmentalised rather than a conveyor. Oceanic crust with ridge-flank circulation is the candidate. The paper's clue about a bacterium identical across three continents is continental and therefore does **not** support this mechanism.
 
 Full entry: [`questions/Q-014.md`](questions/Q-014.md)
-
-### [ ] Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
-
-**proposed** · threads T-02, T-13
-
-Where it stands: Cheap, and it tests the second of the audit's three challenges: that the boundary between origins research and molecular biology is a faculty boundary rather than a natural one. If a cellular polymerase can make RNA that propagates, those events were happening on laboratory benches before prebiotic chemistry settled its vocabulary, and were filed in another drawer. The two papers of Q-021 were found this way, by an…
-
-Closes when: A search of enzymology papers for reactions in which an RNA became a template and the authors described it as an artefact, a contaminant, or an unexplained product.
-
-- [ ] Search terms designed around the words enzymologists would have used
-- [ ] Candidate reports collected with what their authors concluded
-- [ ] Count reported, including zero
-
-> ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
-
-Full entry: [`questions/Q-027.md`](questions/Q-027.md)
 
 ### [ ] Q-035 · Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?
 
@@ -510,14 +683,109 @@ Closes when: - The table above completed from the records, each cell citing the 
 - [ ] Complete the table from the index of objects, cell by cell, with the empty cells marked
 - [ ] For each neighbouring pair, search for one study that follows a single object across the step
 - [ ] Say what measurement on a natural gel would fill the first empty cell, in the terms of D-0031
+- [ ] For each object placed at formation or maintenance, the transition named before the object is called a precursor: the capacity it lacks, what would supply it, the observation that would show a state passed on under D-0031, and the result that ends the reading. Q-016 has this for one RNA and nothing has it for the rest (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
+- [ ] For each object that copies itself slowly or is not seen to, what would tell three kinds of slowness apart, stated before the object is examined: a way of copying not yet efficient, an adaptation to scarcity, and a missing partner. A first proposal, made in version 5.23 and unchecked: copying that resumes when the partner or what it supplies is given back shows the third; the common machinery of translation in an object that stays slow under every supply shows the second; only an object with neither is left for the first
 
 > ⚠ A table of counterparts invites the reading that the left column *becomes* the right one. Nothing in the records shows that. A living counterpart can be the producer of the non-living structure, its user, or merely something that looks alike, and the report cited above keeps those three apart.
 
 Full entry: [`questions/Q-036.md`](questions/Q-036.md)
 
+### [ ] Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
+
+**proposed** · threads T-12, T-13
+
+The question: The first link of the hypothesis the author put on 1 December 2026: new beginnings come to look like what already exists, because few forms are possible (Line 12). If that happens, somewhere a group of small replicators is held together by a shared form, a rod-like fold or a self-cleaving motif, while its members do not descend from one another. There is a way to tell the two apart that does not need a date.…
+
+Closes when: For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that…
+
+- [ ] One group chosen and the comparison set specified, before any computation
+- [ ] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking
+- [ ] The test run on the chosen group, and the result recorded whichever way it comes out
+- [ ] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
+- [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
+
+> ⚠ Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a…
+
+Full entry: [`questions/Q-038.md`](questions/Q-038.md)
+
+### [ ] Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
+
+**proposed** · threads T-13, T-12 · blocked by Q-040, Q-042, Q-043, Q-044, Q-045, Q-038
+
+Where it stands: Proposed, with no pass of its own. The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037. The obelisks are the obvious first row, and the run of Q-037 shows the second link does not hold for the viroids: the catalogue…
+
+Closes when: A table of the objects in the register and the index, each against the four links, with the entry that documents each link or the word *none*: 1. **Molecules shared**: the object uses the common bases, backbone and handedness. For most of the register this is documented and trivially true, and…
+
+- [x] The four columns defined so that each can be filled only from a record or a publication, never from inference (version 5.42)
+- [x] The table filled for the 21 register records, with *none* where a link is undocumented (version 5.42, a first table made before its six blockers are closed)
+- [ ] The same for the candidates of the index of objects placed at formation or maintenance
+- [ ] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more
+- [ ] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone
+
+> ⚠ This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning.…
+
+Full entry: [`questions/Q-039.md`](questions/Q-039.md)
+
+### [ ] Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
+
+**proposed** · threads T-03, T-06
+
+Where it stands: Not run. The thresholds and the prediction above were written on 1 December 2026 before any comparison of the real query was made.
+
+Closes when: The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as **"no stretch of 40 nucleotides at…
+
+- [x] Thresholds, method and prediction recorded before the comparison
+- [x] The query compared with the three genomic RNAs of CMV-Fny (version 5.44: none)
+- [x] The query's 16-nucleotide words searched in the assemblies (version 5.52: none)
+- [ ] Each candidate examined for whether it is itself a replicator
+- [ ] The result entered in Section 23.1, whichever way it comes out
+
+> ⚠ The second instance of step 2, the series GSE63586, is not in this question: it is blocked by a contradiction in the depositors' metadata that only they can resolve, and `TODO.md` holds it. The paper's own helper was a molecularly cloned derivative of Fny and the public records may differ from it at some positions, so the identity of a hit has to be read with that in mind. A reference of another cultivar cannot…
+
+Full entry: [`questions/Q-046.md`](questions/Q-046.md)
+
+### [ ] Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
+
+**proposed** · threads T-03, T-10
+
+Where it stands: Not run. The obelisk sequences are public (Zheludev et al. 2024); sequence sets for viroid-like RNAs and mycoviroids have not been looked for in this question. No clade has been assembled here, and no horizon has been computed for any class. The rate of the obelisks, which step 3 asks for, is not measured.
+
+Closes when: For each named clade, one row: how many sequences are held and under which accessions; the largest distance within the clade; a substitution rate measured in that class, with its source and the level it was read at, or none; the age bound that follows, written as the distance over twice the rate;…
+
+- [ ] The clades named, with the accessions each rests on
+- [ ] For each, the largest within-clade distance and a rate with its source, or none
+- [ ] The horizon of Section 14.1 computed per class and not once
+- [ ] Each clade marked dated or bounded from below only
+- [ ] Whether the hit of step 1 can be met by a rate alone, stated for each class
+- [ ] Figure 7's caption brought to what the result is, in its own pass
+
+> ⚠ A within-host rate applied to a lineage is an assumption, and a molecular clock for a recombining or host-switching RNA may not exist at all. Nothing in this question dates an origin: it dates, or fails to date, a clade, and a clade is what is left of descent after the horizon.
+
+Full entry: [`questions/Q-047.md`](questions/Q-047.md)
+
+### [ ] Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
+
+**proposed** · threads T-07, T-08
+
+Where it stands: Not run. The only doubled system with a source read here is replication, at the level of an abstract.
+
+Closes when: A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or…
+
+- [ ] The list of core systems fixed before any is classified, with the reason for each
+- [ ] Each system classified, with a source and its reading level, and structure told from sequence
+- [ ] The search near the root for genes entering from outside the tree set out as its own part
+- [ ] The count against replication alone stated, whichever way it comes out
+- [ ] Conjectures W8 and W9 brought to what it shows, in their own pass
+
+> ⚠ Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.
+
+Full entry: [`questions/Q-048.md`](questions/Q-048.md)
+
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 
 **answered** · threads T-02, T-11 · unblocks Q-022, Q-023 · blocked by Q-021
+
+The question: Three papers, three enzymes, one described mechanism: | Paper | Enzyme | What the authors say | | --- | --- | --- | | Wettich and Biebricher, 2001 | *E. coli* holo RNA polymerase | evidence of 3'-terminal elongation **on an intramolecular template** | | Gholamalipour and colleagues, 2018 | T7 | 3' additions match the sequence of **the existing RNA**; self-templated, not untemplated | | Galls and colleagues, 2025 |…
 
 Closes when: - Each of the three read in full text, with the *cis* and *trans* evidence tabulated separately for each. - For 2001 specifically: whether the autocatalytic amplification the abstract reports is compatible with the intramolecular mechanism the same abstract reports. These cannot both describe the…
 
@@ -542,7 +810,8 @@ Closes when: A count by kingdom and year of description, which the dark-taxa lit
 
 - [x] Literature located (v2.3)
 - [x] Novelty claim withdrawn (v2.3)
-- [ ] Reopening rate of placements per year, which nobody appears to report
+- [x] Reopening rate of placements per year, which nobody appears to report: **for viruses, 1.27 percent of species a release** changed placement above the genus between 2015 and 2025, from 0 to 2.53 percent a release (version 5.29, Q-037, `analysis/ictv-revisions/results.txt`)
+- [ ] The same for prokaryotes and for eukaryotes, under their own codes
 
 > ⚠ The most quoted global figure, about 15 percent, traces to one marker at one historical database state and must not be extended to all data types or to the present.
 

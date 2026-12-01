@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S3
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [jerome2022]
 sources:
@@ -14,7 +15,7 @@ sources:
 
 ## What was observed
 
-RNA chains of 100 to 200 nucleotides form on basaltic glass. **[Discrepancy found in version 5.10:** the abstract of the source says the polyribonucleic acid "averages 100-300 nucleotides in length", not 100 to 200. Not corrected here; the full text was not read.**]**
+RNA chains ~~of 100 to 200 nucleotides~~ averaging 100 to 300 nucleotides form on basaltic glass. **[Discrepancy found in version 5.10:** the abstract of the source says the polyribonucleic acid "averages 100-300 nucleotides in length", not 100 to 200. ~~Not corrected here; the full text was not read.~~ **Corrected in version 5.26** to the abstract's figure; the full text is still not read.**]**
 
 ## How it reads under the hypothesis
 
@@ -27,3 +28,7 @@ Activated nucleotides were supplied; the result is disputed.
 ## Grade
 
 Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.10 with the abstract of `jerome2022`, which says the polyribonucleic acid "averages 100-300 nucleotides in length", where the clue said 100 to 200; corrected to that figure in version 5.26. Not in the abstract: basaltic glass by name. It says the glasses are like those "likely present 4.3-4.4 billion years ago on the Hadean Earth surface, where they were formed by impacts and volcanism".

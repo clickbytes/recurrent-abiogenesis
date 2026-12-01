@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: S3
 status: recorded
+statement: not compared
 introduced: v1.9
 cites: [kipping2020, kipping2025]
 sources:
@@ -28,3 +29,7 @@ The rate applies to a sterile planet in one epoch and rests on a single data poi
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Not compared in this pass: `kipping2020` and `kipping2025` are recorded as read as abstracts, no text of either is held, and neither entry carries an identifier to retrieve one by.

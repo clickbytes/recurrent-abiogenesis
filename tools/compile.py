@@ -196,6 +196,24 @@ def main(argv):
         "| ...discriminating fully / partly / not at all | %s / %s / %s |"
         % (power["2"], power["1"], power["0"]),
         "| ...resting on a source shown to be read in full | **%d** |" % read_full,
+        "| ...whose statement was found in what was read of its source | **%d** |"
+        % atoms.statement_tally()[0].get("found", 0),
+        "| ...whose statement differs from its source, or was not found in it | **%d** |"
+        % sum(atoms.statement_tally()[0].get(s, 0) for s in ("differs", "not found")),
+        "| ...whose statement was never compared with a text | **%d** |"
+        % atoms.statement_tally()[0].get("not compared", 0),
+        "| Register records whose level and signatures were found in what was read | **%d of %d** |"
+        % (atoms.statement_tally("record")[0].get("found", 0), len(records)),
+        "| ...differing from their source, or absent from it | **%d** |"
+        % sum(atoms.statement_tally("record")[0].get(s, 0) for s in ("differs", "not found")),
+        "| Numbers in the paper's own sentences (sections 3.5, 9.1 and 25.2) whose statement was found | **%d of %d** |"
+        % (sum(1 for n in atoms.load_numbers() if n["state"] == "found"), len(atoms.load_numbers())),
+        "| ...differing from their source, or absent from it | **%d** |"
+        % sum(1 for n in atoms.load_numbers() if n["state"] in ("differs", "not found")),
+        "| Entries of the index of objects whose statement was found in what was read | **%d of %d** |"
+        % (atoms.statement_tally("entity")[0].get("found", 0), sum(atoms.statement_tally("entity")[0].values())),
+        "| ...differing from their source, or absent from it | **%d** |"
+        % sum(atoms.statement_tally("entity")[0].get(s, 0) for s in ("differs", "not found")),
         "| Discriminating clues whose sources' reading level is unrecorded or absent | **%d of %d** |"
         % (disc_weak, len(disc)),
         "| Bibliography entries | %d, %d with a reading level |"
