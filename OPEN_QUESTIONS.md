@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-58 of 224 steps complete across 48 questions.
+59 of 224 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -736,7 +736,7 @@ Closes when: The table of every alignment reaching the thresholds, or the statem
 
 - [x] Thresholds, method and prediction recorded before the comparison
 - [x] The query compared with the three genomic RNAs of CMV-Fny (version 5.44: none)
-- [ ] The query's 16-nucleotide words searched in the four assemblies
+- [x] The query's 16-nucleotide words searched in the assemblies (version 5.52: none)
 - [ ] Each candidate examined for whether it is itself a replicator
 - [ ] The result entered in Section 23.1, whichever way it comes out
 

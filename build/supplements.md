@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.52
+
+| Change | Cut |
+| --- | --- |
+| **The host half of step 2 is done at the thresholds written beforehand: no candidate precursor, as predicted.** The 606 words of 16 nucleotides of the satellite's internal region, both strands, were searched in 4 of the four tobacco assemblies named in Q-046, 15,585,981,222 nucleotides, with every hit extended by the local alignment of the helper comparison. Zero candidates at 40 columns and 85 percent, or 34 of 40 ungapped. With the helper half of version 5.44 this completes the comparison that the programme named in version 2.1, except for the cultivar of the experiment, which has no assembly, and the second instance, GSE63586, which is blocked | neutral |
+| The screen is `analysis/host_screen.py`, with a self-test of five constructed cases (a planted copy with 4 percent substitutions is found near its position; a genome without it has no candidate), 12 worker processes that each stream the compressed assembly, and its saved run `analysis/host-screen-results.txt` | neutral |
+
 #### Version 5.51
 
 | Change | Cut |
@@ -4027,7 +4034,7 @@ Not run. The thresholds and the prediction above were written on 1 December 2026
 
 - [x] Thresholds, method and prediction recorded before the comparison
 - [x] The query compared with the three genomic RNAs of CMV-Fny (version 5.44: none)
-- [ ] The query's 16-nucleotide words searched in the four assemblies
+- [x] The query's 16-nucleotide words searched in the assemblies (version 5.52: none)
 - [ ] Each candidate examined for whether it is itself a replicator
 - [ ] The result entered in Section 23.1, whichever way it comes out
 
@@ -4044,6 +4051,21 @@ The second instance of step 2, the series GSE63586, is not in this question: it 
 **What it does not say.** It says nothing about a short similarity at the ends of the satellite and the helper's, which the prediction said is to be expected of an RNA copied by the helper's replicase and which no source read here has been consulted for; the threshold of 40 would not count it. It says nothing about the host genome, which has not been run. The helper in the experiment was a molecularly cloned derivative of Fny and the public records may differ from it at some positions. And a precursor diverged by more than 15 percent over 40 nucleotides is not seen by this threshold, which belongs to the result.
 
 **The check, kept honest.** The comparison could have found something: the self-test plants a match of 60 nucleotides, and a match with a two-nucleotide deletion inside it, in random sequence and finds both, and finds none in two random sequences of 300 and 900 nucleotides.
+
+#### Result for the host genome, version 5.52 (1 December 2026)
+
+`python analysis/host_screen.py` was run at the method and thresholds written above, which stood in this record before it was run; the output is kept in `analysis/host-screen-results.txt`. All four assemblies named above were screened.
+
+| Assembly | Nucleotides scanned | Hits of a 16-nucleotide word | Near-misses, not counted | Candidate precursors |
+| --- | --- | --- | --- | --- |
+| GCA_062076612.1 (ASM62076612v1) | 4,210,468,176 | 399 | 7 | 0 |
+| GCF_000715075.1 (ASM71507v2) | 3,996,226,245 | 386 | 5 | 0 |
+| GCF_000715135.1 (Ntab-TN90) | 3,643,471,356 | 379 | 7 | 0 |
+| GCA_000715095.1 (Ntab-BX) | 3,735,815,445 | 378 | 7 | 0 |
+
+**No candidate precursor in the assemblies screened: zero, as predicted.** A near-miss is an alignment of at least 30 columns at 80 percent that does not reach the threshold; they are counted so that the screen's reach is visible and they are not evidence of anything. The hits, 378 to 399 per assembly, are of the order that chance gives: about 560 for 606 words of 16 nucleotides in 4 gigabases of random sequence, and a plant genome is not random.
+
+**What it does not say.** The cultivar of the experiment, Ky 14, is none of these assemblies, so this is an absence in other cultivars of the same species and not in the host. A screen on words of 16 nucleotides finds only alignments that contain an exact run of 16, and a precursor diverged below the threshold, or by more than about 15 percent over 40 nucleotides, is not seen by it. The helper half (version 5.44) and this half together say that no stretch of 40 nucleotides at 85 percent was found in the three RNAs of the helper or in the assemblies screened, and **that is not a statement that the satellite has no precursor.** Section 23.1 is extended by what both halves say, in its own pass.
 
 ### Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
 

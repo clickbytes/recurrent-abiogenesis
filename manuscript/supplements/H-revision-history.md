@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.52
+
+| Change | Cut |
+| --- | --- |
+| **The host half of step 2 is done at the thresholds written beforehand: no candidate precursor, as predicted.** The 606 words of 16 nucleotides of the satellite's internal region, both strands, were searched in 4 of the four tobacco assemblies named in Q-046, 15,585,981,222 nucleotides, with every hit extended by the local alignment of the helper comparison. Zero candidates at 40 columns and 85 percent, or 34 of 40 ungapped. With the helper half of version 5.44 this completes the comparison that the programme named in version 2.1, except for the cultivar of the experiment, which has no assembly, and the second instance, GSE63586, which is blocked | neutral |
+| The screen is `analysis/host_screen.py`, with a self-test of five constructed cases (a planted copy with 4 percent substitutions is found near its position; a genome without it has no candidate), 12 worker processes that each stream the compressed assembly, and its saved run `analysis/host-screen-results.txt` | neutral |
+
 #### Version 5.51
 
 | Change | Cut |

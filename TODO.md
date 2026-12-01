@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.51**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.52**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -812,3 +812,12 @@ What it leaves:
 
 - **[work] The renderers themselves are tested by comparison with the records, not on constructed input.** A constructed record of each kind, with each heading present and absent, would test the renderers' choices (what a cell holds, what is set below the table) directly; `tools/test_generators.py` does it on the real records, which is the stronger test and the harder to read when it fails.
 - **[work] `to_html` has no test of its own** and no case for a fenced block, a blockquote or an image, as section "Stage two" already records.
+
+
+## Stage five: the host half of Q-046 (version 5.52)
+
+All four assemblies were screened. What it leaves:
+
+- **[work] Section 23.1 is not extended.** Both halves of the comparison are done; what they say is to be written into the section in its own pass, with the limits above.
+- **[work] The cultivar of the experiment, Ky 14, has no public assembly.** An absence in the four assemblies cannot show that a locus is absent from it; a sequence of Ky 14, or of its leaf RNA, would be a new input.
+- **[blocked] The second instance of step 2, GSE63586,** stays blocked by the depositors' contradiction in the metadata.
