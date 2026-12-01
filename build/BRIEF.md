@@ -91,7 +91,7 @@ Across the whole history: **neutral 146, against 121, for 8, mixed 2** of 277 re
 | ...undetermined | 14 |
 | Graded clues | 81 |
 | ...discriminating fully / partly / not at all | 9 / 43 / 29 |
-| ...resting on a source shown to be read in full | **9** |
+| ...resting on a source shown to be read in full | **10** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 9** |
 | Bibliography entries | 224, 174 with a reading level |
 | Decisions in force | 29, and 1 superseded |

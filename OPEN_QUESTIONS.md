@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-40 of 139 steps complete across 36 questions.
+42 of 139 steps complete across 36 questions.
 
 ## The dependency graph
 
@@ -119,12 +119,12 @@ Full entry: [`questions/Q-030.md`](questions/Q-030.md)
 Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a beginning is proposed — sediment above all, where the project has recorded that no figure exists. - A test that separates the two readings. The most promising: under incapacity, simple hereditary systems should be **abundant and…
 
 - [ ] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
-- [ ] The three half-lives obtained at full-text level; they are currently held from an audit
+- [x] Marker identity, media and first-day interval checked against Endo et al., Table 1 (1 December 2026).
 - [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
-- [ ] The *q* ceiling written into Q-026's statement of what a search can bound
+- [x] Q-026 distinguishes fixed-age signal, sampling phase and detection probability (1 December 2026).
 
-> ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
+> ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. ~~And the *q* ceiling is computed from three half-lives for ribosomal RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
 
 Full entry: [`questions/Q-033.md`](questions/Q-033.md)
 
@@ -243,7 +243,7 @@ Closes when: A count of labelled particles against particles yielding assignable
 - [x] Method located; the paper's standing complaint that none existed withdrawn (v2.3)
 - [ ] Re-analysis for labelled particles yielding no assignable reads
 
-> ⚠ Published studies compare activity with read abundance within known taxa. The quantity this line needs is the count that yields no assignable reads at all.
+> ⚠ A genome classifier labels an assembly. Counting reads with no assignment requires read-level results. A raw count of zero additionally requires a recorded sequencing attempt.
 
 Full entry: [`questions/Q-005.md`](questions/Q-005.md)
 
@@ -298,7 +298,7 @@ Full entry: [`questions/Q-008.md`](questions/Q-008.md)
 
 **open** · threads T-05, T-11
 
-Where it stands: Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in natural, diluted and artificial water.
+Where it stands: Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in 50% natural, 1% natural and artificial seawater (22 °C, light).
 
 Closes when: A curve of origination and establishment against biological density, measured with one detector across a graded series of settings.
 

@@ -6,8 +6,8 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 24 |
-| `abstract` | 103 |
+| `full text` | 25 |
+| `abstract` | 102 |
 | `search extract` | 19 |
 | `secondary` | 28 |
 | `unstated` | 50 |
@@ -208,7 +208,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`sherwoodlollar2021`** — Sherwood Lollar, B. et al. (2021). A window into the abiotic carbon cycle. Geochim. Cosmochim. Acta 294, 295-314. (dagger)
 - **`shulgina2021`** — Shulgina, Y. and Eddy, S. R. (2021). A computational screen for alternative genetic codes in over 250,000 genomes. eLife 10, e71402. `[abstract]`
 - **`sober2002`** — Testing the hypothesis of common ancestry `[abstract]`
-- **`starnawski2017`** — Starnawski, P. et al. (2017). Microbial community assembly and evolution in subseafloor sediment. Proc. Natl. Acad. Sci. USA 114, 2940-2945. `[abstract]`
+- **`starnawski2017`** — Starnawski, P. et al. (2017). Microbial community assembly and evolution in subseafloor sediment. Proc. Natl. Acad. Sci. USA 114, 2940-2945. `[full text]`
 - **`sumper1975`** — Evidence for de novo production of self-replicating and environmentally adapted RNA structures by bacteriophage Qbeta replicase `[abstract]`
 - **`szathmary2000`** — The evolution of replicators
 - **`szathmary2006`** — Szathmary, E. (2006). The origin of replicators and reproducers. Philos. Trans. R. Soc. B 361, 1761-1776. `[abstract]`

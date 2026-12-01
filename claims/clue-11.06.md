@@ -14,7 +14,9 @@ sources:
 
 ## What was observed
 
-Buried sea-floor microbes divide once in tens to hundreds of years and show minimal genetic diversification over millennia.
+~~Buried sea-floor microbes divide once in tens to hundreds of years and show minimal genetic diversification over millennia.~~
+
+**Full-text correction, 1 December 2026.** In the 0–7 m Aarhus Bay profile, estimated mean generation time increased with depth from months to tens of years. Figure 1C infers this from cellular carbon turnover under the assumption that biomass production supports division. Genetic diversity in the examined populations varied little over millennia of burial. The longer range cited in the introduction summarizes earlier studies. [Starnawski et al., Fig. 1C and Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC5358386/)
 
 ## How it reads under the hypothesis
 
