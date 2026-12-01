@@ -3257,6 +3257,10 @@ The prediction held on all three dates. The table uses the same archived workboo
 
 The unresolved group had shorter assemblies and fewer raw reads on every date. Sequence recovery is therefore a competing explanation for some failures to classify. A simple size cutoff still leaves 56/81 unresolved wells (69.1%) at or above 100,000 bp, compared with 676/686 classified wells (98.5%). This threshold describes the distribution. It does not certify genome completeness or taxonomic novelty. The next comparison would match wells within date on assembly length and read count, then ask what additional information is available from the marker fields. Missing all-well records still prevent inference about cells that never produced reads. [Primary study and archive policy](https://doi.org/10.1038/s41586-022-05505-3) · [Reproduction command and workbook](../analysis/README.md)
 
+#### Same-day comparison at similar sequence recovery
+
+Before running this comparison we predicted that at least half the 81 unresolved wells would have a classified counterpart from the same day within a factor of 1.25 on both assembly length and raw read count. Fewer than 41 eligible wells would overturn that prediction. The primary comparison uses the nearest eligible control, minimizing the larger absolute log ratio across the two measurements. Ties are settled by well name. Controls may be reused, so report distinct controls by day. Factors of 1.10 and 1.50 are sensitivity checks. In matched wells distinguish a reported absence of a small-subunit (SSU) region from a region without classification. As a separate indicator of assembly fragmentation, compare the longest contig as a fraction of total assembly length. This archive comparison is descriptive.
+
 #### Steps
 
 - [x] Method located; the paper's standing complaint that none existed withdrawn (v2.3)
