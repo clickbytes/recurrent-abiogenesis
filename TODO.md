@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.80**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.81**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1028,3 +1028,18 @@ Closed on 1 December 2026 on the author's instruction: *close what we have, writ
 - **[blocked] Full texts that are not open:** 31 cited sources in PubMed Central under a licence that does not give the body, and 34 not there. A browser session or institutional access.
 - **[blocked] The series GSE63586,** whose metadata contradict themselves; only its depositors can say which experiment it is.
 - **[blocked] Everything that needs a laboratory or the field** is in Supplement J, and the paper says in Section 19.2 that none of it was done.
+
+
+## The second repository, and whether the hypothesis is made broader (version 5.81)
+
+The author's second repository, `clickbytes/lifeform-wannabies` (public), holds a manuscript of about 13,000 words on natural objects, laboratory compartments and fossil structures, with three reanalyses of deposited data. Q-036 now has the candidates of both repositories in one table. Nothing was written to that repository.
+
+- **[decide] Is the hypothesis made broader?** The author's remark: candidates compete for a place in a classification of when organic matter is recognised as life. Three options:
+  - *Leave the hypothesis as it is,* and keep the table as an answer to Q-036. Costs nothing; the candidates that never reach heredity stay outside what the paper claims, though D-0033 already names them.
+  - *Broaden it:* the paper claims that the first steps towards life are still being taken, and asks at which step each candidate stops and how often it gets there. Every candidate then has a place and each step can be measured apart. It costs a weaker claim than the title; it needs an entry rule, since otherwise anything organised counts, and a test for each step that can be failed; and it is a decision that extends D-0033 and touches the abstract and Section 1.
+  - *Make the classification the article,* in the second repository's manuscript, which is the size of an article and has its own analyses, with this compendium as the archive behind it. It costs the keeping of two repositories apart: a finding held in both is one finding.
+- **[decide] The public repository links to this private one** in its README and its research programme. For an outside reader the link is dead.
+- **[decide] Who writes to the second repository.** Its last commit is of 1 December 2026, 21:25, and its plan says one writer at a time for shared files.
+- **[work] Forty-six numbers of that manuscript are not in the source text that could be read** and remain to be read by hand (`sources/audit/lifeform-wannabies-2026-12-01/`).
+- **[work] Five rows of the table in Q-036 rest on that manuscript's text** and not on a source read here; one figure, the 192 seconds of a filmed division, was looked for in the full text held and not found.
+- **[work] The step no natural candidate has reached is the one Q-032 asks about:** a function kept while the object's own material is replaced. That is where a measurement would move the table.

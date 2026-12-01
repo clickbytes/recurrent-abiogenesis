@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.81
+
+| Change | Cut |
+| --- | --- |
+| **The candidates of two repositories are laid on one path, and every natural one stops at the same step.** On the author's remark that some candidates would compete for a place in a classification of when organic matter is recognised as life, the objects of this repository's index and the cases of the author's second repository are tabled in Q-036 against the four steps. Formation is measured for most of the eight natural objects; a function kept through the replacement of the object's own material is measured for none; it is measured only in laboratory models, and in the best-controlled one a fresh mixture of the same composition does as well. Heredity outside a cell is measured once, in a model, for populations in wells. Nothing sustains a lineage | against |
+| A first pass over the numbers of the second repository's manuscript, read at a named commit and not written to: of its numbers in cited paragraphs, 141 are in the source texts that could be read and 57 are not; the eleven best placed to be errors are the manuscript's own calculations, and no misquoted figure was found. Kept in `sources/audit/lifeform-wannabies-2026-12-01/` | neutral |
+| Whether the hypothesis is made broader is put to the author in `TODO.md` with three options and their costs, and not decided | neutral |
+
 #### Version 5.80
 
 | Change | Cut |
