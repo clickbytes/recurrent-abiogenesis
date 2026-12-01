@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.42
+
+| Change | Cut |
+| --- | --- |
+| **No object of the register has the conjunction of the four links documented, and the missing link is the same for every one.** The first table of Q-039 sets the 21 records against the four links of the invisibility route with *none* where the repository holds nothing and no cell inferred. Link 4, an age inherited from the group, is documented for 0 of 21: no record has an age in circulation with its calibration chain held here, and the first pass of Q-044 found that the paper's own record holds one pair of ages, for a lineage that is not in the register. Link 1 is taken as true, as the question itself says, and is not counted | against |
+| **For the viroids, the nearest row, the filing documents an absence.** The catalogue files them into two families of their own and, from 2019 on, into no realm (Q-037, Q-043). The route's third link needs a group whose age could be inherited; above their families there is none, and the filing the viroids received is not the filing that would pass them an age. Links 2 and 3 are documented for four records each, link 2 for three of them because the object is itself a structural family | against |
+| The table was made before the six questions that block Q-039 are closed, and says so. It does not say that the conjunction cannot be satisfied or that any object is recent: a diverged member of an old group satisfies every link as easily as a beginning. The candidates of the index at formation or maintenance have not been tabled | neutral |
+
 #### Version 5.41
 
 | Change | Cut |
@@ -3440,8 +3448,8 @@ The obelisks are the obvious first row, and the run of Q-037 shows the second li
 
 #### Steps
 
-- [ ] The four columns defined so that each can be filled only from a record or a publication, never from inference
-- [ ] The table filled for the 21 register records, with *none* where a link is undocumented
+- [x] The four columns defined so that each can be filled only from a record or a publication, never from inference (version 5.42)
+- [x] The table filled for the 21 register records, with *none* where a link is undocumented (version 5.42, a first table made before its six blockers are closed)
 - [ ] The same for the candidates of the index of objects placed at formation or maintenance
 - [ ] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more
 - [ ] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone
@@ -3451,6 +3459,45 @@ The obelisks are the obvious first row, and the run of Q-037 shows the second li
 This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented.
 
 And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning. Every link is a condition on **what we would see**, not on what is there. That is why the table ends at the precursor search rather than at a candidate.
+
+#### First table, version 5.42 (1 December 2026): the 21 records against the four links
+
+Made before the six questions that block this one are closed, and from what the repository holds for each link and nothing else, with *none* where it holds nothing. A link is documented only where a record or a publication held here says so; no cell is inferred. Link 1 is taken as true, as the question itself says ("documented and trivially true, and that is itself the point: it is no evidence either way"), and is not counted.
+
+| Record | Object | 1. The molecules are shared | 2. A form shared with the group it is filed in | 3. Filed by that form | 4. An age inherited from the group | Links 2 to 4 documented |
+| --- | --- | --- | --- | --- | --- | --- |
+| record M1 | Hammerhead ribozyme | taken as true, as the question says; not separately documented here | the object is the structural family itself (register, `salehiashtiani2001`) | none | none | 1 |
+| record M2 | HDV-like and CPEB3 ribozymes | taken as true, as the question says; not separately documented here | the object is the structural family itself (register) | none | none | 1 |
+| record M3 | Twister, pistol, hatchet | taken as true, as the question says; not separately documented here | the object is the structural family itself (register) | none | none | 1 |
+| record R1 | Viroids | taken as true, as the question says; not separately documented here | Avsunviroidae: hammerhead ribozymes in the family (the atlas, case 06); Pospiviroidae: none held | families Pospiviroidae and Avsunviroidae throughout; in Riboviria in 2018b only and with no realm in 2019-2025; ICTV master lists 2015-2025 (`analysis/ictv-revisions/results.txt`); the method behind the placement is in proposals not read | none | 2 |
+| record R2 | Retrozymes, described in plants by Cervera et… | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record R3 | Unassigned circular RNA set | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record R4 | DmlaVdlRNA1, grapevine | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record R5 | CCAV (contested) | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record P1 | Obelisks | taken as true, as the question says; not separately documented here | none | no rank; Section 21.1 says filed as an enigmatic taxon; no entry in the ICTV lists | none | 1 |
+| record P2 | Ambiviruses | taken as true, as the question says; not separately documented here | none | phylum Ambiviricota in the realm Riboviria since 2023, 20 species; ICTV master lists 2015-2025 (`analysis/ictv-revisions/results.txt`); the method behind the placement is in proposals not read | none | 1 |
+| record P3 | Zeta viruses | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record P4 | Betaviroid-like RNAs | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record P5 | Deltaviruses | taken as true, as the question says; not separately documented here | none | family Kolmioviridae in the realm Ribozyviria since 2020; the one species of *Deltavirus* had no realm in 2019; ICTV master lists 2015-2025 (`analysis/ictv-revisions/results.txt`); the method behind the placement is in proposals not read | none | 1 |
+| record C1 | Parakaryon myojinensis | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record X1 | Yeast prion \[PSI+\] | not applicable: a protein state with no nucleic acid | none | none | none | 0 |
+| record G1 | Borgs, linear elements of Methanoperedens archaea | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record L1 | RQ135 RNA, from an untemplated reaction | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record L2 | Template derived from a transfer RNA of E. coli | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record L3 | Replicons generated from DNA seeds by a… | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record L4 | EcorpG, an RNA obtained by template-free… | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+| record K1 | Two products of the same line of work, grouped… | taken as true, as the question says; not separately documented here | none | none | none | 0 |
+
+**The count.** Rows with links 2, 3 and 4 all documented, which with link 1 taken as true is the conjunction: **0 of 21.** Rows with link 4, an age inherited from a group, documented: **0 of 21.** Rows with two of the three documented: record R1.
+
+**What it says.**
+
+1. **No object of the register has the conjunction documented, and the missing link is the same for every one: the age.** No record has an age in circulation, with its calibration chain, held here. The first pass of Q-044 found that the paper's own record holds one pair of ages for one lineage, the tuberculosis bacterium, which is not an object of the register. The cell that would complete the nearest row, viroids, is the one Q-044 says cannot be built from this record.
+2. **Link 3 is documented for 4 records, and for the viroids it documents an absence.** The catalogue files the viroids into two families of their own and, from 2019 on, into no realm (Q-037, Q-043). The route's third link needs a group whose age could be inherited; for the viroids the only group above their families is the absence of one. That is a result against this row: the filing that the viroids received is not the filing that would pass them an age.
+3. **Link 2 is documented for 4 records, three of them because the object is the structural family.** For a ribozyme family the shared form is the definition, and the link is satisfied by construction and says nothing about invisibility.
+4. **The route is documented link by link and not as a conjunction, as the question supposed.** What this table adds is that the conjunction fails first at link 4, which no question yet has the means to fill; and that the nearest row to completion, R1, documents link 3 as an absence of placement above its families.
+
+**What it does not say.** That the conjunction cannot be satisfied, or that any object is recent. A diverged member of an old group satisfies every link as easily as a beginning. The table is empty where the repository is, and the repository was not searched for ages: Q-044 is what would fill the last column, and the candidates of the index at formation or maintenance have not been tabled.
 
 ### Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 

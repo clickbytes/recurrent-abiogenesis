@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.42
+
+| Change | Cut |
+| --- | --- |
+| **No object of the register has the conjunction of the four links documented, and the missing link is the same for every one.** The first table of Q-039 sets the 21 records against the four links of the invisibility route with *none* where the repository holds nothing and no cell inferred. Link 4, an age inherited from the group, is documented for 0 of 21: no record has an age in circulation with its calibration chain held here, and the first pass of Q-044 found that the paper's own record holds one pair of ages, for a lineage that is not in the register. Link 1 is taken as true, as the question itself says, and is not counted | against |
+| **For the viroids, the nearest row, the filing documents an absence.** The catalogue files them into two families of their own and, from 2019 on, into no realm (Q-037, Q-043). The route's third link needs a group whose age could be inherited; above their families there is none, and the filing the viroids received is not the filing that would pass them an age. Links 2 and 3 are documented for four records each, link 2 for three of them because the object is itself a structural family | against |
+| The table was made before the six questions that block Q-039 are closed, and says so. It does not say that the conjunction cannot be satisfied or that any object is recent: a diverged member of an old group satisfies every link as easily as a beginning. The candidates of the index at formation or maintenance have not been tabled | neutral |
+
 #### Version 5.41
 
 | Change | Cut |

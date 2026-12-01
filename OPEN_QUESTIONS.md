@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-55 of 222 steps complete across 48 questions.
+57 of 222 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -714,8 +714,8 @@ Where it stands: Proposed, with no pass of its own. The pieces are in the record
 
 Closes when: A table of the objects in the register and the index, each against the four links, with the entry that documents each link or the word *none*: 1. **Molecules shared**: the object uses the common bases, backbone and handedness. For most of the register this is documented and trivially true, and…
 
-- [ ] The four columns defined so that each can be filled only from a record or a publication, never from inference
-- [ ] The table filled for the 21 register records, with *none* where a link is undocumented
+- [x] The four columns defined so that each can be filled only from a record or a publication, never from inference (version 5.42)
+- [x] The table filled for the 21 register records, with *none* where a link is undocumented (version 5.42, a first table made before its six blockers are closed)
 - [ ] The same for the candidates of the index of objects placed at formation or maintenance
 - [ ] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more
 - [ ] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.41**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.42**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -630,3 +630,14 @@ An absence in abstracts, with its queries, and a doubt about the form of the que
 - **[work] The full texts of the hammerhead and biotin papers** would give the lengths and the number of independent selections, and are the next step toward the floor. Whether either is open was not looked up.
 - **[work] The search was six queries of one service, and the two papers of 2026 it returned were known by title only.** A search for the words that report independent recovery is biased against reports that use other words; searching by the activities, ligase, polymerase, aptamers for a named ligand, would reach more.
 - **[work] A selection that recovers a known motif from a random pool is one trial, as Q-042 says, and the count of trials has not been made.** Eleven for one motif in one paper is more than any other count held here.
+
+
+## Stage six: the first table of Q-039 (version 5.42)
+
+The keystone has its first table and no complete row. What it leaves:
+
+- **[work] The candidates of the index at formation or maintenance have not been tabled.** Ten entries stand at formation or maintenance (Supplement K); the same four links apply to each, and link 3, filed by form, is the one the atlas and the track say least about.
+- **[work] Link 4 is the one that decides, and nothing fills it.** Q-044 is the question; its first pass found one pair of ages in the paper's record. A search by lineage for assumed and measured ages, beginning with the viroids, is the work.
+- **[work] The cells of links 2 and 3 for most records say *none* because nothing was looked for, not because it was looked for and not found.** Each is an absence without queries and is marked so by the word.
+- **[decide] Whether the keystone question stays blocked.** Q-039 declares six blockers; its first table was made without them, and four of the six have had a first pass (Q-042, Q-043, Q-044, Q-045). Whether it is to be re-blocked on Q-040 and Q-038 only, or left as it stands, is a decision about how the work order is read.
+- **[work] If no row is complete, the consequence is to be stated in Sections 13, 15 and 21,** each of which argues one link alone (the last step of the question). It is not written here: the pass that finds a gap does not fill it, and the table is a first table.
