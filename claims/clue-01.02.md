@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+statement: not compared
 introduced: v1.7-or-earlier
 cites: [sherwoodlollar2021]
 sources:
@@ -27,3 +28,7 @@ Deep microbes may consume it; turnover is under a million years.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Not compared: `sherwoodlollar2021` carries no reading level and no text of it is held.

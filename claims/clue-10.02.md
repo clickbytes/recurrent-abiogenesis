@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S2
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [ochman1999, kuo2009]
 sources:
@@ -28,3 +29,7 @@ The resulting dates are rough but not systematically wrong, and independent foss
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+
+## Against the source
+
+Compared in version 5.24 with the passages the entries of `ochman1999` and `kuo2009` record as read from their full texts, and with the abstract of `kuo2009`: "Because bacteria do not have a robust fossil record"; rates assumed "similar to those of higher eukaryotes" or tied to geological events; variation that "cautions against the assumption of a universal molecular clock".

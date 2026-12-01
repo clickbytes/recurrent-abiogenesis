@@ -83,11 +83,23 @@ Version 3.8 asked the same question of the clues, where it matters more, and the
 
 <!-- provenance -->
 
-A reading level of abstract here usually means that the abstract was retrieved and its opening compared with the clue, not that every detail of the clue was checked against it; the annotations in `references.bib` say which.
+A reading level of abstract here usually means that the abstract was retrieved and its opening compared with the clue, not that every detail of the clue was checked against it; the annotations in `references.bib` say which. **From version 5.24 that sentence is replaced by a count, in Section 19.2b.**
 
 Three things this does not mean, because the distinction matters. It does not mean the sources were not read: much of the material was read, and the record of how far was simply never kept in a form anything could check. It does not mean the claims are wrong. And it is not a new weakness — it is an old one made visible, which is the only kind this project can act on.
 
 What it does mean is that the paper cannot presently support a statement of the form *this clue is graded A because the primary report was read*. ~~Fifty clues carry certainty A and for forty-five of them the depth of reading behind that grade is unrecorded.~~ (As of version 3.8; struck in version 5.12. The rendered table above gives the present distribution.) For most clues the reading behind the grade is still no deeper than an abstract. Until that is repaired, **the grades are assertions about the literature rather than about our reading of it**, and `python life.py provenance` prints the table above on demand so that the gap cannot close quietly.
+
+### 19.2b Whether each statement is in its source, which this paper could not say until version 5.24
+
+A reading level is a fact about a source. It says how far the source was read and nothing about whether the clue's own words are in it. Clue 11.6 gave an interval between cell divisions under a source read, correctly, as an abstract, and the abstract holds no interval. So version 5.24 compared every clue with the text this repository holds of its sources, and each clue now carries the result (D-0032). In the clue tables of Sections 5 to 15 the source is followed by a mark wherever the statement was not found in full; a row without a mark was compared and found.
+
+Of 81 clues the statement is found for 27, found in part for 35, different from the source for 4, not found for 3, and not compared for 12. Of the nine clues that discriminate, four are found, four found in part and one is not found.
+
+<!-- statements -->
+
+Four things this does and does not mean. *Found* means the words are in the text that was read, which for most clues is an abstract; it does not mean the source is right. *Not found* means the abstract does not contain the assertion; the full paper may. *Differs* is the one state that is a correction owed whatever else is read, because the clue and its own source disagree. And the comparison was made once, by one reader; what can be checked of it is the quotations, each of which is the source's own words.
+
+The four clues that differ and the three not found are not corrected in this version. The pass that finds a gap does not fill it, and each needs its source read further than an abstract before the right statement can be written.
 
 ### 19.3 Conclusions
 

@@ -231,6 +231,28 @@ CASES = [
          rel="CLAUDE.md",
          find="](analysis/README.md)", repl="](README.md)",
          says="CLAUDE.md has no link to analysis/README.md"),
+    # D-0032: every clue says how its statement stands against what was read of its
+    # source. Each break is made on the name of the field or of the section and not
+    # on a value, so that it keeps testing when a clue is compared again.
+    dict(check="frontmatter", rel="claims/clue-01.01.md",
+         find="\nstatement: ", repl="\nstatemen: ",
+         says="clue-01.01.md (clue) lacks statement"),
+    dict(check="statement", rel="claims/clue-01.01.md",
+         find="\nstatement: ", repl="\nstatement: surely ",
+         says="clue-01.01.md has statement 'surely"),
+    dict(check="statement", rel="claims/clue-01.01.md",
+         find="## Against the source", repl="## Against a source",
+         says="clue-01.01.md says nothing under"),
+    # clue 9.2 cites nothing by its nature: its source is this paper's own reasoning
+    dict(check="statement", rel="claims/clue-09.02.md",
+         find="\nstatement: ", repl="\nstatement: found\nwas: ",
+         says="clue-09.02.md gives its statement as 'found' and cites no source"),
+    dict(check="statement", rel="manuscript/EXPECT.json",
+         find='"statement": {', repl='"statement_was": {',
+         says="EXPECT.json has no statement block"),
+    dict(check="statement", rel="manuscript/EXPECT.json",
+         find='"not compared": ', repl='"not compared": 1',
+         says="by state the atoms give"),
 ]
 
 # Three generated files the build check did not really compare until version

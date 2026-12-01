@@ -8,6 +8,18 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.24
+
+| Change | Cut |
+| --- | --- |
+| **A reading level was being read as a check of the clue, and it is not one.** Every clue now carries a field saying whether its own statement was found in what was read of its source, and says under its own heading what it was compared with and what was missing. In every clue table the source is followed by a mark where the statement was not found in full; Section 19.2b renders the count and the list; `life statements` prints it. The validator requires the field, and six ways of breaking it have been seen to fail. D-0032, on the author's instruction of 1 December 2026 that everything of the kind be marked and go on being marked | neutral |
+| **Four clues say something that the abstract of their own source contradicts.** 1.6: 100 to 200 nucleotides against 100 to 300, known since version 5.10. 6.3: 161,979 species against 180,571 in the version of the work whose abstract is held. 8.8: two generations against three. 11.5: 41.1 kb as the largest RNA genome known, where the same abstract reports one of 64 kb. Two of the four carry certainty A. Marked and not corrected | against |
+| **Three clues assert what the abstract of their source does not contain**: 4.2, 12.3 and 6.6, which is one of the nine that discriminate. Marked and not corrected | against |
+| **Thirty-five clues hold a figure or a detail that is not in what was read, and twelve were never compared with any text.** Of 81 the statement is found for 27; of the nine that discriminate, for four | against |
+| Twenty-seven statements were found in what was read, among them clue 4.3 and clues 7.1 to 7.4 against abstracts retrieved for the purpose. Found means the words are in the text read, which for most is an abstract, and not that the source is right | neutral |
+| Nineteen records retrieved from Europe PMC and kept, eighteen of them abstracts. Three reading levels raised to abstract on the reading: `biebricher1996`, `prusiner1982`, `vasas2015` | neutral |
+| The choice of *an evidence layer*, open in the working list since version 3.8, is taken in its smallest form and for the clues only. Register records, the index of objects and the figures in the manuscript's own sentences carry no such mark, and the working list says so | neutral |
+
 #### Version 5.23
 
 | Change | Cut |

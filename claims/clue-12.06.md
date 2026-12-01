@@ -6,6 +6,7 @@ certainty: B
 discriminates: 0
 strength: none
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [giovannoni2005, grote2012]
 sources:
@@ -28,3 +29,7 @@ Genome streamlining under selection, within one tree.
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `giovannoni2005` and `grote2012`. Found: the very small genomes of the SAR11 clade, read as streamlining in a habitat poor in nutrients. Not in the abstracts: Prochlorococcus, the figure of 1.5 megabases, and that the two lineages converged independently.

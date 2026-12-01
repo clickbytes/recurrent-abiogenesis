@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S3
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [moody2024]
 sources:
@@ -27,3 +28,7 @@ Fast early evolution from a single origin.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison: a genome of at least 2.5 Mb encoding around 2,600 proteins, "comparable to modern prokaryotes".

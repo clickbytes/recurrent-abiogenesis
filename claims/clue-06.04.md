@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [prusiner1982]
 sources:
@@ -28,3 +29,7 @@ Our inference; no harmless equivalent outside cells is known.
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `prusiner1982`, retrieved for this comparison. Found: the term prion was proposed for the agent of scrapie, a disease, an agent that "contains a protein that is required for infectivity" and resists procedures that modify nucleic acids. Not in the abstract: that it holds no nucleic acid, and that no other heredity of the kind is known, which is this paper's framing.

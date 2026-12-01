@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [haas2024]
 sources:
@@ -29,3 +30,7 @@ The same brines hinder other steps, and there is now a measured instance: vesicl
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+The two figures of September 2022 were read from the deposit's own sheets, as `analysis/gdzie-szukac-poczatku-2026-11-30.md` records. Not compared: the maximum of about 37 mM, which rests on `haas2024` at the level of a search extract; Europe PMC returned no record for its DOI on 1 December 2026.

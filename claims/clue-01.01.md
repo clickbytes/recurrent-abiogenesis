@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [menez2018]
 sources:
@@ -27,3 +28,7 @@ A precursor, far from a living system.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `menez2018`. Found: aromatic amino acids formed abiotically and preserved at depth beneath the Atlantis Massif. Not in the abstract: tryptophan by name, and the depth of about 175 m.

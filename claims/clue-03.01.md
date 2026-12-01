@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S1
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [li2010]
 sources:
@@ -27,3 +28,7 @@ The protein is encoded by a host gene, so the system depends on a cell.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `li2010`. Found: prions "devoid of a nucleic acid genome" are "subject to mutation and selective amplification"; cell-adapted prions outcompeted brain-adapted ones, and the reverse on return to brain. Not in the abstract: that new strains have been generated de novo in cell-free systems.

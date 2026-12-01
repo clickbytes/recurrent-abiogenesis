@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [sadiq2022]
 sources:
@@ -27,3 +28,7 @@ Reduced relatives of RNA bacteriophages.
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with what the entry of `sadiq2022` records as read from its full text: 36 of 40 mitovirus representatives with a single reading frame. Its abstract, retrieved for this comparison, holds nothing of the clue. Not recorded as read: the length under 4,000 nucleotides, and that they have no capsid and never leave the cell as a particle.

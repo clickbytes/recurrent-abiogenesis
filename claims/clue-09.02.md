@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: none
 status: recorded
+statement: not compared
 introduced: v1.7-or-earlier
 cites: []
 uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"
@@ -28,3 +29,7 @@ Form, development and biomarkers are reliable for the groups in question, and no
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Not compared: no source is cited. The statement is this paper's own reasoning about how species are placed in the tree.

@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [nyerges2023]
 sources:
@@ -27,3 +28,7 @@ An engineered case with no natural counterpart.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+
+## Against the source
+
+Compared in version 5.10 with the abstract of `nyerges2023`, as the note in the clue records, and again in version 5.24. Found: the swapped code "renders cells resistant to viral infections" and "prevents the escape of synthetic genetic information". Not in the abstract: "all tested viruses".

@@ -6,6 +6,7 @@ certainty: A
 discriminates: 2
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [mirrorimagepcr]
 sources:
@@ -28,3 +29,7 @@ Nothing suggests such kinds exist, and a method cannot be faulted for not findin
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+
+## Against the source
+
+Compared in version 5.24 with what the entry of `mirrorimagepcr` records as read from its full text, and with its abstract. Found: the natural and the mirror-image polymerase "operate with strict chiral specificity", and "a practical l-DNA sequencing technology is currently unavailable". The second sentence, that every survey of the biosphere is a survey of those two polymers, is this paper's inference and is not in the source.

@@ -64,6 +64,21 @@ def test_claims(render=assemble.render_claims):
                    "rendered %r, record %s%s" % (row[4], fm.get("certainty"), fm.get("discriminates")))
             expect("claims table: strength of %s" % cid, row[5] == str(fm.get("strength")),
                    "rendered %r, record %r" % (row[5], fm.get("strength")))
+            # D-0032: the source ends with a mark exactly when the statement was not found
+            # in full, and the mark is the one that state has. Written out here and not
+            # read from atoms, so that the table is compared with the record and not with
+            # the code that made it.
+            marks = {"found in part": "*found in part*", "differs": "*differs from the source*",
+                     "not found": "*not found in the source*",
+                     "not compared": "*not compared with the source*"}
+            state = fm.get("statement")
+            if state == "found":
+                expect("claims table: no mark on %s, whose statement was found" % cid,
+                       not any(row[6].endswith(m) for m in marks.values()),
+                       "rendered %r" % row[6])
+            else:
+                expect("claims table: mark on %s" % cid, row[6].endswith(marks.get(state, "?")),
+                       "rendered %r, record %r" % (row[6], state))
     expect("claims tables: every clue rendered exactly once", seen == set(claims),
            "missing %s" % sorted(set(claims) - seen)[:5])
 
@@ -133,6 +148,31 @@ def test_provenance():
                       for k in atoms.aslist(fm, "cites")))
     expect("provenance table: 'read in full' recounted", int(rows[0][1]) == full,
            "rendered %s, recount %d" % (rows[0][1], full))
+
+
+def test_statements():
+    """The two tables of Section 19.2b against the records, counted here again."""
+    claims = records("claims")
+    tally, listing = assemble.render_statements().split("\n\n")
+    rows = rows_of(tally)
+    expect("statements table: counts add up to the clues",
+           sum(int(r[1]) for r in rows) == len(claims))
+    disc = sum(1 for fm, _ in claims.values() if str(fm.get("discriminates")) == "2")
+    expect("statements table: discriminating column adds up",
+           sum(int(r[2]) for r in rows) == disc)
+    found = sum(1 for fm, _ in claims.values() if fm.get("statement") == "found")
+    expect("statements table: 'found' recounted", int(rows[0][1]) == found,
+           "rendered %s, recount %d" % (rows[0][1], found))
+    listed = {r[0].replace("clue ", "", 1): r for r in rows_of(listing)}
+    want = {cid for cid, (fm, _) in claims.items() if fm.get("statement") != "found"}
+    expect("statements list: every clue not found in full, and no other", set(listed) == want,
+           "differ by %s" % sorted(set(listed) ^ want)[:5])
+    for cid, r in sorted(listed.items()):
+        fm, body = claims[cid]
+        expect("statements list: state of %s" % cid, r[1] == fm.get("statement"),
+               "rendered %r, record %r" % (r[1], fm.get("statement")))
+        expect("statements list: %s says what was compared" % cid,
+               r[2] == atoms.section(body, "Against the source") and r[2] != "")
 
 
 def test_physical():
@@ -300,10 +340,22 @@ def test_the_tests_can_fail():
     del problems[before:]
     expect("the comparison notices a renderer that swaps grade and strength", caught > 0)
 
+    # D-0032: a renderer that leaves the mark off the source must be noticed too.
+    before = len(problems)
+
+    def unmarked(tid):
+        return re.sub(r" · \*[a-z ]+\* \|$", " |", assemble.render_claims(tid), flags=re.M)
+
+    test_claims(render=unmarked)
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a renderer that drops the mark from the source", caught > 0)
+
 
 def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
-                 test_provenance, test_physical, test_questions_file, test_references_file,
+                 test_provenance, test_statements, test_physical, test_questions_file,
+                 test_references_file,
                  test_brief, test_tables_are_whole, test_editions, test_figures,
                  test_the_tests_can_fail):
         test()

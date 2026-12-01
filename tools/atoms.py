@@ -105,6 +105,34 @@ def bib_keys():
     return set(re.findall(r"^@\w+\{([^,]+),", read_text(path), re.M))
 
 
+# How a clue's statement stands against what was read of its sources (D-0032).
+# One list and one tally, because the validator, the tables, the brief and `life`
+# all count these strings, and two parsers of one fact is the defect.
+STATEMENT = ("found", "found in part", "differs", "not found", "not compared")
+# What a reader sees after the source of a clue; nothing where the statement was found.
+STATEMENT_MARK = {
+    "found": "",
+    "found in part": "found in part",
+    "differs": "differs from the source",
+    "not found": "not found in the source",
+    "not compared": "not compared with the source",
+}
+STATEMENT_SECTION = "Against the source"
+
+
+def statement_tally():
+    """Clues by how their statement stands against the source: (all, those of power 2)."""
+    every, disc = {}, {}
+    for _, fm, _ in load("claims"):
+        if not fm:
+            continue
+        state = fm.get("statement", "")
+        every[state] = every.get(state, 0) + 1
+        if str(fm.get("discriminates")) == "2":
+            disc[state] = disc.get(state, 0) + 1
+    return every, disc
+
+
 KINDS = {
     "claims": "clue",
     "threads": "thread",

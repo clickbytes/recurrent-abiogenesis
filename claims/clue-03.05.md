@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [forgia2023]
 sources:
@@ -27,3 +28,7 @@ An old co-evolution of viruses and subviral elements.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `forgia2023`. Found: candidate viroid-like elements far more numerous than had been thought, and fungal ambiviruses as viroid-like elements that encode their own polymerase. Not in the abstract: the figure of more than 20,000, and the type case by name.

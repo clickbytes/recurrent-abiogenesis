@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [moody2024]
 sources:
@@ -27,3 +28,7 @@ The same record fits a single lineage.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison: the age comes from "divergence time analysis of pre-LUCA gene duplicates".

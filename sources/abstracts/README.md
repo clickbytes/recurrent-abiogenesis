@@ -6,4 +6,6 @@
 
 A match was adopted for an entry only when its year agreed with the entry's to within one. Entries with no match, or with a match of the wrong year, say so in their annotation in `references.bib`.
 
+`clues-2026-12-01.json` holds, in the same shape, what Europe PMC returned on 1 December 2026 for nineteen sources that a clue cites and whose abstract was not yet held, asked for by the DOI or the PMID of the entry: eighteen abstracts and one answer of *no record* (`haas2024`). They were retrieved for version 5.24, in which every clue was compared with the text held of its sources (D-0032), and each clue says under `Against the source` which of them it was compared with. Twenty-three further cited entries carry neither identifier and were not asked for.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

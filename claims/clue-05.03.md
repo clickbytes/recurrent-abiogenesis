@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S3
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [belilla2019]
 sources:
@@ -27,3 +28,7 @@ An earlier team reported life there. A later survey of ten water bodies again fo
 ## Grade
 
 Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `belilla2019`: "two physicochemical barriers to life in the presence of surface liquid water", one of them the hyperacid, salt-saturated brines.

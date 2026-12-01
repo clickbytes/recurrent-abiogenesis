@@ -54,7 +54,8 @@ ROOT = atoms.ROOT
 QUIET = "--quiet" in sys.argv
 
 REQUIRED = {
-    "clue": ["id", "kind", "thread", "certainty", "discriminates", "strength", "status"],
+    "clue": ["id", "kind", "thread", "certainty", "discriminates", "strength", "status",
+             "statement"],
     "thread": ["id", "kind", "name", "line", "status"],
     "decision": ["id", "kind", "title", "status", "introduced"],
     "question": ["id", "kind", "title", "status", "threads", "needs"],
@@ -134,6 +135,43 @@ def main():
                   ", ".join("%s=%d" % (k, cert_at_2[k]) for k in "ABC")))
     else:
         fail("grades", "manuscript/EXPECT.json is missing or has no claims block")
+
+    # The statement against the source (D-0032). A reading level says how far a
+    # source was read and never said whether the clue's own words are in it.
+    import refs as _refs
+    _bib = _refs.load_bib()
+    read = ("full text", "abstract", "search extract")
+    by_state = Counter()
+    for path, fm, body in claims:
+        if not fm or "statement" not in fm:
+            continue  # the frontmatter check has said so
+        state = fm["statement"]
+        if state not in atoms.STATEMENT:
+            fail("statement", "%s has statement %r; the states are %s"
+                 % (path, state, ", ".join(atoms.STATEMENT)))
+            continue
+        by_state[state] += 1
+        if not atoms.section(body, atoms.STATEMENT_SECTION):
+            fail("statement", "%s says nothing under '## %s': what the statement was "
+                              "compared with and what was not found"
+                 % (path, atoms.STATEMENT_SECTION))
+        if state != "not compared" and not any(
+                (_bib.get(k) or {}).get("readinglevel") in read
+                for k in atoms.aslist(fm, "cites")):
+            fail("statement", "%s gives its statement as %r and cites no source read as far "
+                              "as a search extract, so there was nothing to compare it with"
+                 % (path, state))
+    es = expect.get("statement", {})
+    if not es:
+        fail("statement", "manuscript/EXPECT.json has no statement block")
+    else:
+        got = {s: by_state[s] for s in atoms.STATEMENT}
+        if got != es.get("by_state"):
+            fail("statement", "by state the atoms give %s, EXPECT.json says %s"
+                 % (got, es.get("by_state")))
+    if not failed("statement"):
+        ok("statement", "%d clues: %s" % (sum(by_state.values()), ", ".join(
+            "%d %s" % (by_state[s], s) for s in atoms.STATEMENT)))
 
     # counts for conjectures and the register
     if conjectures or records:

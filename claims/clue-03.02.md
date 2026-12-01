@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S1
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [halfmann2012, kelly2013, yuan2017]
 sources:
@@ -29,3 +30,7 @@ A mechanism of regulation inside known organisms.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `halfmann2012`, `kelly2013` and `yuan2017`. Found: a protein of Clostridium botulinum that forms a prion. The counts of 10 and 43 among 690 strains are recorded in the entry of `halfmann2012` as read from its full text; its abstract has "approximately 700 wild strains", no counts, and names [PSI+] and [MOT3+] and not [RNQ+]. Not in any abstract: the screen of about 60,000 bacterial genomes.

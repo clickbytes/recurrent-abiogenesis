@@ -56,6 +56,7 @@ The records come in several kinds, and `git diff` shows text where the question 
 | `life levels` | each register record's evidentiary level against how far its sources were actually read |
 | `life unsourced` | records citing nothing, with candidates to verify drawn from claims naming the same entity |
 | `life provenance` | how far the sources under each clue were read, with the nine discriminating clues in full |
+| `life statements` | whether each clue's own statement was found in what was read of its source, with every clue that differs from its source or is not in it |
 | `life work` | the live questions partitioned by what each needs first: data, access, a bench, a season, a decision, or a second person |
 | `life work --fm`, `life diff <ref> --fm` | the corresponding work partition and field history for questions on this research branch |
 | `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |

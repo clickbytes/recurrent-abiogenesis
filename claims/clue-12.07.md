@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: none
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [salehiashtiani2001]
 sources:
@@ -27,3 +28,7 @@ Very early evolution of the motif, with all extant examples descended from one p
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `salehiashtiani2001`. Found: sporadic occurrence in highly divergent organisms, among them a newt, schistosomes and cave crickets. The abstract says the ribozyme was found "in a group of RNAs associated with plant viruses", where the clue says plant viroids.

@@ -13,6 +13,8 @@ does not need them. Sections are read in the order given by
                                    reaches, from the novelty field
     <!-- physical -->              the questions needing a laboratory, a season
                                    or access, from the needs field
+    <!-- statements -->            how each clue's statement stands against what
+                                   was read of its sources, from the statement field
 
 Output:
 
@@ -86,12 +88,48 @@ def render_claims(thread):
     out = ["| No. | Clue | Reading under the hypothesis | Standard explanation | Grade | Tag | Source |",
            "| --- | --- | --- | --- | --- | --- | --- |"]
     for fm, body in rows:
+        # The source carries a mark wherever the statement was not found, in full, in what
+        # was read of it (D-0032). A row without a mark was compared and found.
+        source = "; ".join(atoms.aslist(fm, "sources"))
+        mark = atoms.STATEMENT_MARK.get(fm.get("statement"), "")
+        if mark:
+            source = (source + " · " if source else "") + "*" + mark + "*"
         out.append("| %s | %s | %s | %s | %s%s | %s | %s |" % (
             fm["id"], atoms.section(body, "What was observed"),
             atoms.section(body, "How it reads under the hypothesis"),
             atoms.section(body, "The standard explanation"),
-            fm["certainty"], fm["discriminates"], fm["strength"],
-            "; ".join(atoms.aslist(fm, "sources"))))
+            fm["certainty"], fm["discriminates"], fm["strength"], source))
+    return "\n".join(out)
+
+
+def render_statements():
+    """How each clue's statement stands against what was read of its sources (D-0032).
+
+    Two tables: the tally, and every clue whose statement was not found in full, with what
+    was compared and what was missing. A reading level says how far a source was read; it
+    never said whether the clue's own words were in it, and clue 11.6 carried a figure its
+    source's abstract does not hold for as long as the clue has existed.
+    """
+    every, disc = atoms.statement_tally()
+    label = {"found": "found in what was read of its source",
+             "found in part": "found in part",
+             "differs": "different from what the source says",
+             "not found": "not found in what was read",
+             "not compared": "not compared with any text"}
+    out = ["| Of %d clues, the statement is | Count | Of the %d that discriminate |"
+           % (sum(every.values()), sum(disc.values())), "| --- | --- | --- |"]
+    for state in atoms.STATEMENT:
+        out.append("| %s | %d | %d |" % (label[state], every.get(state, 0), disc.get(state, 0)))
+    rows = [(fm, body) for _, fm, body in atoms.load("claims")
+            if fm and fm.get("statement") != "found"]
+    rows.sort(key=lambda r: natural(r[0]["id"]))
+    # The first cell says "clue": a row beginning with a bare clue number is what the
+    # assembler counts to check that every clue was rendered once in its own table.
+    out += ["", "| Clue | Statement | What it was compared with, and what was not found |",
+            "| --- | --- | --- |"]
+    for fm, body in rows:
+        out.append("| clue %s | %s | %s |" % (fm["id"], fm.get("statement", ""),
+                                               atoms.section(body, atoms.STATEMENT_SECTION)))
     return "\n".join(out)
 
 
@@ -342,7 +380,7 @@ def read_order(folder):
 def assemble(folder):
     parts, counts = [], {"claims": 0, "questions": 0, "conjectures": 0,
                          "register": 0, "novelty": 0, "physical": 0,
-                         "entities": 0, "provenance": 0}
+                         "entities": 0, "provenance": 0, "statements": 0}
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
@@ -361,7 +399,8 @@ def assemble(folder):
                               ("novelty", "novelty", render_novelty),
                               ("physical", "physical", render_physical),
                               ("entities", "entities", render_entities),
-                              ("provenance", "provenance", render_provenance)):
+                              ("provenance", "provenance", render_provenance),
+                              ("statements", "statements", render_statements)):
             pattern = marker_re(name)
             hits = len(pattern.findall(text))
             if hits:

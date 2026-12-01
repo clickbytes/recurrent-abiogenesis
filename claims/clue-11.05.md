@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+statement: differs
 introduced: v1.7-or-earlier
 cites: [lauber2013, neuman2025]
 sources:
@@ -28,3 +29,7 @@ A well-supported virological reconstruction that says nothing about origins of l
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `lauber2013` and `neuman2025`. Found: the proofreading enzyme is encoded only by nidoviruses with genomes above 20 kb, and its acquisition "enabled crossing of the 20 kb barrier"; 41.1 kb as the largest genome known before that study. The same abstract of `neuman2025` reports "a 64 kb RNA genome", so 41.1 kb is not the largest known. Not in the abstracts: the smallest family at 12 to 16 kb.

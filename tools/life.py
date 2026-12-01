@@ -19,6 +19,8 @@ Reads through tools/atoms.py. No second parser, no dependencies.
     life grep <pattern>       search the records, not the assembled text
     life diff <ref> [--fm]    what changed in meaning since a tag or commit
     life work [--fm]          group live questions by their first requirement
+    life statements [state]   which clues' own words were found in what was read
+                              of their sources, and which were not (D-0032)
 """
 
 import os
@@ -97,6 +99,9 @@ def cmd_stat(args):
     print("  by strength:                     %s"
           % ", ".join("%s=%d" % kv for kv in sorted(
               Counter(a["fields"]["strength"] for a in claims).items())))
+    every, _ = atoms.statement_tally()
+    print("  statement against the source:    %s"
+          % ", ".join("%s %d" % (s, every.get(s, 0)) for s in atoms.STATEMENT))
 
     head("Questions")
     for status, n in sorted(Counter(
@@ -589,6 +594,37 @@ def cmd_unsourced(args):
     return 0
 
 
+def cmd_statements(args):
+    """How each clue's statement stands against what was read of its sources.
+
+    A reading level is a fact about a source. This is the fact about the clue:
+    whether its own words and figures were found in the text that was read
+    (D-0032). Clue 11.6 carried an interval its source's abstract does not hold
+    for as long as the clue existed, under a reading level that was correct.
+    """
+    rows = []
+    for _, fm, body in atoms.load("claims"):
+        if fm:
+            rows.append((fm["id"], str(fm.get("certainty")), str(fm.get("discriminates")),
+                         fm.get("statement", ""), atoms.section(body, atoms.STATEMENT_SECTION)))
+    every, disc = atoms.statement_tally()
+    head("%d clues by how the statement stands against its source" % len(rows))
+    for state in atoms.STATEMENT:
+        print("  %-16s %3d   of those that discriminate: %d"
+              % (state, every.get(state, 0), disc.get(state, 0)))
+    want = args[0] if args else None
+    shown = [r for r in rows if (r[3] == want if want in atoms.STATEMENT
+                                 else r[3] in ("differs", "not found"))]
+    print()
+    head("%s, in full" % (want if want in atoms.STATEMENT else "differs or not found"))
+    for cid, cert, power, state, note in sorted(shown, key=lambda r: [int(x) for x in r[0].split(".")]):
+        print("  %-6s %s%s  %-14s %s" % (cid, cert, power, state, atoms.one_line(note, 400)))
+    print()
+    print("  " + DIM + "life statements <state> lists one state: "
+          + ", ".join(atoms.STATEMENT) + OFF)
+    return 0
+
+
 def cmd_provenance(args):
     """How far the sources under each claim were actually read.
 
@@ -687,7 +723,7 @@ def cmd_work(args):
 COMMANDS = {
     "stat": cmd_stat, "show": cmd_show, "thread": cmd_thread,
     "cites": cmd_cites, "uncited": cmd_uncited, "orphans": cmd_orphans,
-    "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
+    "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "statements": cmd_statements, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
 }
 
 

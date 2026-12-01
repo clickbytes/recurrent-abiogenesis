@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [aiewsakun2016, ghafari2021]
 sources:
@@ -28,3 +29,7 @@ Viral sequences preserved in host genomes confirm great age for some families in
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `aiewsakun2016`. Found: estimates of viral rates fall as the timescale of measurement grows, and standard analyses made lentiviruses very young where other evidence makes them millions of years old. Not in the abstract: the comparison with timescales obtained by assuming that viruses split when their hosts split. `ghafari2021` carries no reading level and no text of it is held.

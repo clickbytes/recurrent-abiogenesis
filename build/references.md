@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 185 of the 235 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 186 of the 235 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 24 |
-| `abstract` | 114 |
-| `search extract` | 19 |
-| `secondary` | 28 |
-| `unstated` | 50 |
+| `abstract` | 117 |
+| `search extract` | 18 |
+| `secondary` | 27 |
+| `unstated` | 49 |
 
 ## Entries
 
@@ -62,7 +62,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`bergner2021`** — Diversification of mammalian deltaviruses by host shifting `[abstract]`
 - **`biebricher1986`** — Biebricher, C. K., Eigen, M. and Luce, R. (1986). Template-free RNA synthesis by Q-beta replicase. Nature 321, 89-91. `[abstract]`
 - **`biebricher1993`** — Template-directed and template-free RNA synthesis by Qbeta replicase `[abstract]`
-- **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase `[secondary]`
+- **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase `[abstract]`
 - **`biebricher1973`** — An {RNA} that multiplies indefinitely with {DNA}-dependent {RNA} polymerase: selection from a random copolymer `[abstract]`
 - **`biller2014`** — Biller, S. J. et al. (2014). Bacterial vesicles in marine ecosystems. Science 343, 183-186. `[abstract]`
 - **`blattner1997`** — The complete genome sequence of Escherichia coli K-12 `[abstract]`
@@ -192,7 +192,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`ochman1999`** — Ochman, H., Elwyn, S. and Moran, N. A. (1999). Calibrating bacterial evolution. Proc. Natl. Acad. Sci. USA 96, 12638-12643. `[full text]`
 - **`perezalvarez2003`** — A new satellite RNA variant in cucumber mosaic virus isolate P1 `[abstract]`
 - **`pinheiro2012`** — Synthetic genetic polymers capable of heredity and evolution `[abstract]`
-- **`prusiner1982`** — Novel proteinaceous infectious particles cause scrapie `[search extract]`
+- **`prusiner1982`** — Novel proteinaceous infectious particles cause scrapie `[abstract]`
 - **`randau2005`** — Randau, L. et al. (2005). Nanoarchaeum equitans creates functional tRNAs from separate genes for their 5'- and 3'-halves. Nature 433, 537-541. `[abstract]`
 - **`raoult2008`** — Raoult, D. et al. (2008). Nanobacteria are mineralo fetuin complexes. PLoS Pathog. 4, e41. `[abstract]`
 - **`ratcliff2012`** — Ratcliff, W. C. et al. (2012). Experimental evolution of multicellularity. Proc. Natl. Acad. Sci. USA 109, 1595-1600.
@@ -228,7 +228,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`tutolo2024`** — Hydrology and geochemistry of the Cariboo Plateau soda lakes `[search extract]`
 - **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
 - **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger)
-- **`vasas2015`** — Vasas, V. et al. (2015). Evolution before genes. Biol. Direct 7, 1. (dagger)
+- **`vasas2015`** — Vasas, V. et al. (2015). Evolution before genes. Biol. Direct 7, 1. (dagger) `[abstract]`
 - **`vasas2010`** — Vasas, V., Szathmary, E. and Santos, M. (2010). Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life. Proc. Natl. Acad. Sci. USA 107, 1470-1475.
 - **`vetsigian2006`** — Vetsigian, K., Woese, C. and Goldenfeld, N. (2006). Collective evolution and the genetic code. Proc. Natl. Acad. Sci. USA 103, 10696-10701. `[abstract]`
 - **`villanueva2021`** — Villanueva, L. et al. (2021). Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids. ISME J. 15, 168-182. `[abstract]`

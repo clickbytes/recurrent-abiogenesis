@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: none
 status: recorded
+statement: not compared
 introduced: v1.7-or-earlier
 cites: [hume2019]
 sources:
@@ -27,3 +28,7 @@ Both birds descend from one surviving parent population, so the genes were the s
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Not compared: `hume2019` carries no reading level and no text of it is held.

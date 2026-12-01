@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: none
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [dvorak2014]
 sources:
@@ -27,3 +28,7 @@ Convergence within one tree, driven by the same ecology; the genus is a taxonomi
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `dvorak2014`: "extremely polyphyletic relationships in Synechococcus, which has not been observed in any other cyanobacteria", and a model "characterized by serial convergence of the features".

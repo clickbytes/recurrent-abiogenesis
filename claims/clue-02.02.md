@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S1
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [liu2020, schaeffer2022]
 sources:
@@ -28,3 +29,7 @@ The building blocks were designed.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `liu2020`. Found: new self-replicating molecules arising in a dynamic combinatorial mixture. Not compared: that two different replicators can arise by chance from the same building blocks, which rests on `schaeffer2022`; it carries no reading level and no text of it is held.

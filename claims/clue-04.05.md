@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [alshayeb2022, kiguchi2025]
 sources:
@@ -28,3 +29,7 @@ Mobile elements assembled from host genes.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `alshayeb2022`. Found: Borgs as very large extrachromosomal elements of archaea "with a distinct evolutionary origin". Not compared: the Inocles and the mouths of most people, which rest on `kiguchi2025`; it carries no reading level and no text of it is held.

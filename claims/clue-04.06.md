@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S2
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [villanueva2021, koonin2005]
 sources:
@@ -28,3 +29,7 @@ A mixed ancestral membrane that later sorted, which is the leading hypothesis an
 ## Grade
 
 Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `villanueva2021`. Both sentences are there: the two kinds of membrane lipid, and bacteria that encode an archaeal pathway beside their own.

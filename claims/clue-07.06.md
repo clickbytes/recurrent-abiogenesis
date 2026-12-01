@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S3
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [vetsigian2006]
 sources:
@@ -27,3 +28,7 @@ A model, not an observation; shared protein sequences still point to common desc
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `vetsigian2006`: a theory in which communal early life leads to a universal code, placed "before the emergence of vertical descent".

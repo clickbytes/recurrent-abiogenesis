@@ -99,6 +99,8 @@ Two further separations belong here. **An acquisition of the capacity to replica
 
 Every clue is recorded with what was observed, how it reads under the hypothesis, the standard explanation, and its source. Each line ends with the test that would upgrade it.
 
+**From version 5.24 the source of a clue is followed by a mark** wherever the clue's statement was not found, in full, in what was read of that source: *found in part*, *differs from the source*, *not found in the source* or *not compared with the source*. A source with no mark after it was compared with the clue and holds it. Section 19.2b gives the count and says, clue by clue, what is missing (D-0032).
+
 Two things must be graded separately: how certain the observation is, and how much it discriminates between our hypothesis and the standard view. A famous, undisputed fact can discriminate nothing.
 
 | Axis | Levels | Meaning |

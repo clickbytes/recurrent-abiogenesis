@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: none
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [ratcliff2012, herron2019]
 sources:
@@ -28,3 +29,7 @@ Changes within existing organisms, using existing genes.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `herron2019`. Found: multicellular structures within about 750 generations in an alga under predation. Not compared: the 60 days in yeast; the abstract held under `ratcliff2012` is of a different paper, of 2024, which the entry has not adopted.

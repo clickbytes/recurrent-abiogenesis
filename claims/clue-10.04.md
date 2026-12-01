@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [ho2011, duchene2016]
 sources:
@@ -28,3 +29,7 @@ Purifying selection and saturation slow the apparent rate over long times, and t
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `ho2011`: rates over short times "exceeded long-term substitution rates by an order of magnitude or more", with evidence summarised for "animals, bacteria and viruses".

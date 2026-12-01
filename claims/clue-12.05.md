@@ -6,6 +6,7 @@ certainty: C
 discriminates: 1
 strength: S3
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [yarus2009, koonin2009]
 sources:
@@ -28,3 +29,7 @@ The evidence is judged inconclusive by others.
 ## Grade
 
 Certainty **C**: disputed, or an inference of ours. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `yarus2009`: "a highly robust connection between amino acids and cognate coding triplets within their RNA binding sites".

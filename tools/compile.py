@@ -196,6 +196,12 @@ def main(argv):
         "| ...discriminating fully / partly / not at all | %s / %s / %s |"
         % (power["2"], power["1"], power["0"]),
         "| ...resting on a source shown to be read in full | **%d** |" % read_full,
+        "| ...whose statement was found in what was read of its source | **%d** |"
+        % atoms.statement_tally()[0].get("found", 0),
+        "| ...whose statement differs from its source, or was not found in it | **%d** |"
+        % sum(atoms.statement_tally()[0].get(s, 0) for s in ("differs", "not found")),
+        "| ...whose statement was never compared with a text | **%d** |"
+        % atoms.statement_tally()[0].get("not compared", 0),
         "| Discriminating clues whose sources' reading level is unrecorded or absent | **%d of %d** |"
         % (disc_weak, len(disc)),
         "| Bibliography entries | %d, %d with a reading level |"

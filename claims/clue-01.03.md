@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S3
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [hess2021]
 sources:
@@ -27,3 +28,7 @@ Quantities matter only locally.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `hess2021`. Found: lightning argued as a source of phosphides such as schreibersite on the early Earth. Not in the abstract: schreibersite found in a modern fulgurite, which is what the clue reports as observed.

@@ -6,6 +6,7 @@ certainty: C
 discriminates: 0
 strength: S3
 status: recorded
+statement: differs
 introduced: v1.7-or-earlier
 cites: [jerome2022]
 sources:
@@ -27,3 +28,7 @@ Activated nucleotides were supplied; the result is disputed.
 ## Grade
 
 Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.10 with the abstract of `jerome2022`, which says the polyribonucleic acid "averages 100-300 nucleotides in length". The clue says 100 to 200.

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.23**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.24**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -25,8 +25,8 @@ The one current list. Everything below it is either the standing work list of ea
 
 **Needs reading, by a person or in a later pass.**
 
-- Thirteen clues whose sources have no reading level, and the clues read only to the opening of an abstract.
-- Clue 6.5's phrase "all tested viruses"; clue 1.6's range, which disagrees with its source's abstract; the depth and the worm of clue 9.1.
+- ~~Thirteen clues whose sources have no reading level, and the clues read only to the opening of an abstract.~~ **Replaced in version 5.24** by a field on every clue: `python life.py statements` lists the twelve never compared and the 35 found in part, and the last section of this file says what each needs.
+- ~~Clue 6.5's phrase "all tested viruses"; clue 1.6's range, which disagrees with its source's abstract; the depth and the worm of clue 9.1.~~ **Marked in version 5.24** as `found in part`, `differs` and `found in part`. Marked is not corrected.
 - Register R3, which gives no name to search by.
 
 **Smaller.**
@@ -121,7 +121,7 @@ These block more than any item of work does.
 
 **[decide] Repairing the rate model.** Section 25 makes the biosphere-assisted rate a multiple of the biosphere-free one, so it forbids S2 wherever S3 fails (D-0020). The repair is an additive term, which is a reformulation: it needs its own decision, a falsifier, and a statement of what the new parameter is measured against.
 
-**[decide] An evidence layer.** `CLAUDE.md` records a decision against one. The case for revisiting it: reading levels are assertions nothing can check, and that defect has now cost every level 4 record. The first step is small and already proposed — make the tools read the `annotation` field, which more than fifty entries carry and nothing parses — and only then decide whether per-source extract files with verbatim passages are needed. Full texts of paywalled papers must not enter the repository either way.
+**[decide] An evidence layer.** **Taken in version 5.24 in its smallest form, for the clues (D-0032)**: each carries a field saying whether its statement was found in what was read of its source. What follows is what stays open. `CLAUDE.md` recorded a decision against one. The case for revisiting it: reading levels are assertions nothing can check, and that defect has now cost every level 4 record. The first step is small and already proposed — make the tools read the `annotation` field, which more than fifty entries carry and nothing parses — and only then decide whether per-source extract files with verbatim passages are needed. Full texts of paywalled papers must not enter the repository either way.
 
 **[blocked by the author] Four full texts.** Biebricher and Orgel 1973, Munishkin 1991, Moody 1994, Wettich and Biebricher 2001. Every route from this machine is exhausted and recorded in Q-021; they need a browser session or institutional access. What each would settle is listed there. L1, L2 and L4 cannot move without them.
 
@@ -451,3 +451,34 @@ These are left:
 - **[work] The first proposal for telling three kinds of slowness apart** (Q-036) is this project's own, made in version 5.23, and has had no literature pass.
 - **[work] ENT-029 names its organism from the atlas alone.** `imachi2020` is the paper that isolated it and is now in the bibliography; the entry of the index does not cite it.
 - **[work] The reply to the criticism of the formal test** (`theobald2011`) is marked in Sections 2.5 and 10.3 from its abstract. Whether the later criticism of `deoliveiramartins2014` and `deoliveiramartins2016` leaves anything of the reply standing has not been read for.
+
+## Left open by the marking of version 5.24 (D-0032)
+
+Every clue now says how its statement stands against what was read of its source; `python life.py statements` prints the list and Section 19.2b renders it. The marking corrected nothing, by its own rule. This is what it leaves, in the order of what it costs the argument.
+
+**Corrections owed, each in a pass of its own.**
+
+- **[work] Clue 6.6, one of the nine that discriminate, is not in its source's abstract.** `bowers2017` presents two standards for reporting genomes; that pipelines reject assemblies without marker genes and set aside unmatched sequences is not there. The clue gives its source as *method property; Bowers et al. 2017*. Either the full text holds it, or the clue rests on the method alone and should say so and cite nothing for it.
+- **[work] Clue 11.5 says the largest RNA genome known is 41.1 kb, and the abstract of its own source reports one of 64 kb.** `neuman2025`. The 20 kb barrier and the proofreading enzyme stand; the figure and the sentence built on it do not.
+- **[work] Clue 6.3 gives 161,979 species where the abstract held gives 180,571.** The abstract held for `hou2024` is of a version dated 2023. The published version is to be retrieved, and the clue's second half, that most were already in public databases, found or struck.
+- **[work] Clue 8.8 says a finch lineage was isolated in two generations; the abstract says three**, with breeding inside the lineage from the second. And 1995 is not in the abstract of `gutekunst2018`.
+- **[work] Clue 1.6: 100 to 200 nucleotides against the abstract's 100 to 300.** Known since version 5.10 and never corrected.
+- **[work] Clues 4.2 and 12.3 assert what the abstract of their source does not contain.** 4.2: that the replication genes defining viral realms have no counterparts in cells (`krupovic2019`). 12.3: the three properties of the map from sequence to shape, which rest on `schuster1994`, held at second hand, and not on `fontana1998`, which is the one read.
+
+**Not yet compared.**
+
+- **[work] Twelve clues were compared with nothing**: 1.2, 1.4, 2.3, 2.4, 2.6, 4.1, 4.8, 5.1, 5.6, 5.7, 8.1 and 9.2. For ten the source carries no reading level and no identifier to retrieve it by; 5.7 cites two entries read as abstracts of which no text is held; 9.2 cites nothing by its nature. Twenty-three cited entries carry neither a DOI nor a PMID, and finding those is the first step.
+- **[work] Thirty-five clues are found in part.** Each says under `Against the source` which figure or detail is missing. Most are figures an abstract would not carry and a full text would; the list is the reading list.
+- **[work] Two abstracts are held under a key whose entry has not adopted them**: `legendre2018` (a paper of 2019) and `ratcliff2012` (a paper of 2024). Clues 4.9 and 8.4 are marked in part for that reason.
+
+**The rule is general and only the clues carry it.**
+
+- **[work] Register records.** Twenty-one records, each with signatures and a level stated from sources; three name no source. No field says whether a record's own sentences were found in what was read. Three records lost their level in version 3.6 for exactly this.
+- **[work] The index of objects.** A placement on the axis rests on *a statement of its source written in the entry*; whether that statement is the source's or the entry's is not marked.
+- **[work] Figures in the manuscript's own sentences.** Section 25.2 quotes supply and loss values taken from the audit of version 2.6; Section 9.1 builds a ceiling on three half-lives that Q-033 records as *held from an audit*; Section 3.5 and clue 11.6 were the case that started this. A sentence in a section is no record, so no field reaches it. The honest first step is a list, by section, of every figure with its source and the level it was read at.
+- **[work] Conjectures and questions** quote figures too, and Q-032 already says of two of its own that they are at second hand.
+
+**About the marking itself.**
+
+- **[work] The comparison is one reader's, made once.** The quotations are checked by the script that wrote them against the texts held; the judgement of *found* against *found in part* is not checked by anything. A second reading of the 27 found is the cheap test of it.
+- **[decide] Whether a mark should move a grade.** Certainty A means *undisputed in the literature*, and two of the four clues that differ from their source carry it. Three options: leave grades to the correction of each clue, which is what this version does and costs nothing now; cap certainty at B for any clue not `found`, which is mechanical and would regrade many clues on the strength of an abstract alone; or add nothing to the grade and show the mark beside it, which is what the tables now do.

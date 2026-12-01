@@ -6,6 +6,7 @@ certainty: A
 discriminates: 1
 strength: S1
 status: recorded
+statement: found in part
 introduced: v1.9
 cites: [krupovic2017]
 sources:
@@ -27,3 +28,7 @@ Each is a host protein captured by a replicator that already existed. This is de
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `krupovic2017`. Found: virion proteins "evolved on about 20 independent occasions", with likely ancestors among cellular proteins in some cases. Not in the abstract: that some recruitments are described as relatively recent, and the three examples.

@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [becraft2021]
 sources:
@@ -27,3 +28,7 @@ Geological isolation of the sites, plus very slow growth, which is independently
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `becraft2021`: genomes from three continents sharing more than 99.2 percent identity, "recent natural dispersal" rejected, and "only minimal evolution since their physical separation".

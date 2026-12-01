@@ -6,6 +6,7 @@ certainty: B
 discriminates: 1
 strength: S2
 status: recorded
+statement: found
 introduced: v1.7-or-earlier
 cites: [bos2014, sabin2020]
 sources:
@@ -28,3 +29,7 @@ One pathogen, and the figure is the age of the sampled diversity, not of the lin
 ## Grade
 
 Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+
+## Against the source
+
+Compared in version 5.24 with the abstracts of `bos2014` and `sabin2020`: about 70,000 years on modern genomes, "less than 6,000 years ago" from genomes 1,000 years old, and "between 2190 and 4501 before present".

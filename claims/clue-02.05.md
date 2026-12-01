@@ -6,6 +6,7 @@ certainty: A
 discriminates: 0
 strength: S1
 status: recorded
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [mizuuchi2022]
 sources:
@@ -27,3 +28,7 @@ Started from a supplied replicase and translation system.
 ## Grade
 
 Certainty **A**: undisputed in the literature. Discriminating power **0**: both views predict it equally.
+
+## Against the source
+
+Compared in version 5.24 with the abstract of `mizuuchi2022`. Found: one RNA replicator diversifying into a network of five lineages. Not in the abstract: the 1,200 hours.
