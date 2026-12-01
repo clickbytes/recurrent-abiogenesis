@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.50**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.51**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -804,3 +804,11 @@ What it leaves:
 - **[work] `life set` changes one field and not the three edits of a regrading.** Whether it should know the three (the atom, `EXPECT.json`, the sentence that quotes the count) is a design choice; as it stands the refusal names the check that disagrees and the regrade skill says the rest.
 - **[work] The register generator** that would make a record's level exist once is not written; the level is checked against its own section instead (version 5.43).
 - **[work] Tests of `assemble.py` of its own** are not written; `tools/test_generators.py` compares the rendered tables with the records cell by cell and stands in for them.
+
+
+## Stage seven: tests of `assemble.py` (version 5.51)
+
+What it leaves:
+
+- **[work] The renderers themselves are tested by comparison with the records, not on constructed input.** A constructed record of each kind, with each heading present and absent, would test the renderers' choices (what a cell holds, what is set below the table) directly; `tools/test_generators.py` does it on the real records, which is the stronger test and the harder to read when it fails.
+- **[work] `to_html` has no test of its own** and no case for a fenced block, a blockquote or an image, as section "Stage two" already records.

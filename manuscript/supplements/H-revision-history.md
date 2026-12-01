@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.51
+
+| Change | Cut |
+| --- | --- |
+| **The helpers every output passes through have tests of their own.** `tools/test_assemble.py` runs eleven cases on constructed input, for the joining of a paragraph, a table and a list item, the natural order of identifiers, the reading of a section by its heading, the detection of a table row of the wrong width, the striking of passages for the reading edition, the two spellings of a question's opening, the cutting of a supplement, and the two marker patterns. Each function's cases are also run against a deliberately broken stand-in and must fail there: seven of seven broken copies are noticed. `tools/test_generators.py` compares what the renderers produce with the records and would not see a defect in one of these, which changes every output alike | neutral |
+
 #### Version 5.50
 
 | Change | Cut |
