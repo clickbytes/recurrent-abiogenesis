@@ -6,7 +6,7 @@ certainty: B
 discriminates: 0
 strength: none
 status: recorded
-statement: differs
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [gutekunst2018, lamichhaney2018, vallejomarin2015]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 ## What was observed
 
-New species have formed within living memory or recorded history: a clonal crayfish first seen in 1995, a finch lineage isolated in two generations, polyploid plants about 140 years old.
+New species have formed within living memory or recorded history: a clonal crayfish first seen in 1995, ~~a finch lineage isolated in two generations~~ a finch lineage reproductively isolated within three generations, polyploid plants about 140 years old. **[Corrected in version 5.26** against the abstract of the source, which says isolation "can be established in only three" generations, the lineage breeding within itself from the second.**]**
 
 ## How it reads under the hypothesis
 
@@ -33,4 +33,4 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 
 ## Against the source
 
-Compared in version 5.24 with the abstracts of `gutekunst2018` and `lamichhaney2018`. Found: a clonal crayfish of very recent origin, and a finch lineage followed from its origin to reproductive isolation. The abstract says isolation "can be established in only three" generations, the lineage breeding within itself from "the second generation onward", where the clue says two generations. Not in the abstracts: 1995. Not compared: the polyploid plants, which rest on `vallejomarin2015`; it carries no reading level and no text of it is held.
+Compared in version 5.24 with the abstracts of `gutekunst2018` and `lamichhaney2018`. Found: a clonal crayfish of very recent origin, and a finch lineage followed from its origin to reproductive isolation. The abstract says isolation "can be established in only three" generations, the lineage breeding within itself from "the second generation onward", where the clue said two generations; corrected to three in version 5.26. Not in the abstracts: 1995. Not compared: the polyploid plants, which rest on `vallejomarin2015`; it carries no reading level and no text of it is held.

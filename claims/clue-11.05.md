@@ -6,7 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
-statement: differs
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [lauber2013, neuman2025]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-The largest RNA genomes known, those of nidoviruses at up to 41.1 kilobases, crossed the 20 kilobase barrier after an ancestral lineage acquired a proofreading exoribonuclease. The smallest nidovirus family, at 12 to 16 kilobases, lacks that enzyme.
+~~The largest RNA genomes known, those of nidoviruses at up to 41.1 kilobases, crossed the 20 kilobase barrier after an ancestral lineage acquired a proofreading exoribonuclease.~~ The largest RNA genomes known are those of nidoviruses, up to 64 kilobases, and the lineage crossed the 20 kilobase barrier after an ancestor acquired a proofreading exoribonuclease. **[Corrected in version 5.26** against the abstract of the source, which gives 41.1 kilobases as the largest before its own survey and reports in that survey "a 64 kb RNA genome".**]** The smallest nidovirus family, at 12 to 16 kilobases, lacks that enzyme.
 
 ## How it reads under the hypothesis
 
@@ -32,4 +32,4 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstracts of `lauber2013` and `neuman2025`. Found: the proofreading enzyme is encoded only by nidoviruses with genomes above 20 kb, and its acquisition "enabled crossing of the 20 kb barrier"; 41.1 kb as the largest genome known before that study. The same abstract of `neuman2025` reports "a 64 kb RNA genome", so 41.1 kb is not the largest known. Not in the abstracts: the smallest family at 12 to 16 kb.
+Compared in version 5.24 with the abstracts of `lauber2013` and `neuman2025`. Found: the proofreading enzyme is encoded only by nidoviruses with genomes above 20 kb, and its acquisition "enabled crossing of the 20 kb barrier"; 41.1 kb as the largest genome known before that study. The same abstract of `neuman2025` reports "a 64 kb RNA genome", so 41.1 kb is not the largest known; corrected to 64 in version 5.26. Not in the abstracts: the smallest family at 12 to 16 kb.

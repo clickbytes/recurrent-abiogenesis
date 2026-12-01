@@ -1,0 +1,18 @@
+{
+ "hou2024": {
+  "abstract": "Current metagenomic tools can fail to identify highly divergent RNA viruses. We developed a deep learning algorithm, termed LucaProt, to discover highly divergent RNA-dependent RNA polymerase (RdRP) sequences in 10,487 metatranscriptomes generated from diverse global ecosystems. LucaProt integrates both sequence and predicted structural information, enabling the accurate detection of RdRP sequences. Using this approach, we identified 161,979 potential RNA virus species and 180 RNA virus supergroups, including many previously poorly studied groups, as well as RNA virus genomes of exceptional length (up to 47,250 nucleotides) and genomic complexity. A subset of these novel RNA viruses was confirmed by RT-PCR and RNA/DNA sequencing. Newly discovered RNA viruses were present in diverse environments, including air, hot springs, and hydrothermal vents, with virus diversity and abundance varying substantially among ecosystems. This study advances virus discovery, highlights the scale of the virosphere, and provides computational tools to better document the global RNA virome.",
+  "authors": "Hou X, He Y, Fang P, Mei SQ, Xu Z, Wu WC, Tian JH, Zhang S, Zeng ZY, Gou QY, Xin GY, Le SJ, Xia YY, Zhou YL, Hui FM, Pan YF, Eden JS, Yang ZH, Han C, Shu YL, Guo D, Li J, Holmes EC, Li ZR, Shi M.",
+  "doi": "10.1016/j.cell.2024.09.027",
+  "journal": "Cell",
+  "open": "N",
+  "pages": "6929-6942.e16",
+  "pmcid": "",
+  "pmid": "39389057",
+  "query": "AUTH:\"Hou X\" AND PUB_YEAR:2024 AND JOURNAL:\"Cell\" AND (RNA AND virus)",
+  "service": "Europe PMC",
+  "status": "found",
+  "title": "Using artificial intelligence to document the hidden RNA virosphere.",
+  "volume": "187",
+  "year": "2024"
+ }
+}

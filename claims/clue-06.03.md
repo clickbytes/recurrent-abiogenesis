@@ -6,7 +6,7 @@ certainty: A
 discriminates: 1
 strength: S2
 status: recorded
-statement: differs
+statement: found in part
 introduced: v1.7-or-earlier
 cites: [hou2024]
 sources:
@@ -31,4 +31,4 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract held for `hou2024`, which is of a version of the work dated 2023. It gives 180,571 RNA viral species where the clue says 161,979, and it does not say that most of them were already present in public databases.
+Compared in version 5.26 with the abstract of the paper the clue cites, in Cell, retrieved for this comparison: "we identified 161,979 potential RNA virus species", with a method that "integrates both sequence and predicted structural information". Not in the abstract: that most of them were already present in public databases. Version 5.24 marked this clue as differing from its source, on the abstract of the preprint of 2023, which gives 180,571 species; the bibliography entry had recorded the preprint's title and DOI in place of the paper's, and is corrected. The clue was right and the mark was wrong.

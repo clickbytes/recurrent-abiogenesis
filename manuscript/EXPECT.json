@@ -46,13 +46,13 @@
   "statement": {
     "by_state": {
       "found": 27,
-      "found in part": 35,
-      "differs": 4,
+      "found in part": 39,
+      "differs": 0,
       "not found": 3,
       "not compared": 12
     },
     "phrases": [
-      "found for 27, found in part for 35, different from the source for 4, not found for 3, and not compared for 12",
+      "found for 27, found in part for 39, not found for 3, and not compared for 12, and none differs from its source",
       "Of the nine clues that discriminate, four are found, four found in part and one is not found"
     ]
   }

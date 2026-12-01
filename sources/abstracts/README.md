@@ -10,4 +10,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `q027-2026-12-01.json` holds seven abstracts retrieved from Europe PMC on 1 December 2026 for version 5.25: earlier reports of RNA made on RNA by a polymerase that copies DNA, each named in the reference list of `rnatemplated2025` and asked for by its PMID or, for two, by author and year. Q-027 says what each set of authors concluded, in their words.
 
+`corrections-2026-12-01.json` holds abstracts retrieved to settle a comparison that was made against the wrong text. In version 5.26 it holds one: the abstract of the paper in Cell under `hou2024`, whose entry had recorded a preprint's title and DOI. The preprint's abstract stays where it was received, in `europepmc-2026-12-01.json`, under the same key.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

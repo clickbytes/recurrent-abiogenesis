@@ -119,7 +119,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`heuer2020`** — Heuer, V. B. et al. (2020). Temperature limits to deep subseafloor life in the Nankai Trough subduction zone. Science 370, 1230-1234. `[abstract]`
 - **`hill1983`** — Does Qbeta replicase synthesize RNA in the absence of template? Nature 301, 350-352 `[abstract]`
 - **`ho2011`** — Ho, S. Y. W. et al. (2011). Time-dependent rates of molecular evolution. Mol. Ecol. 20, 3087-3101. `[abstract]`
-- **`hou2024`** — Hou, X. et al. (2024). Artificial intelligence redefines RNA virus discovery. Cell 187, 6929-6942. (dagger) `[abstract]`
+- **`hou2024`** — Hou, X. et al. (2024). Using artificial intelligence to document the hidden RNA virosphere. Cell 187, 6929-6942. `[abstract]`
 - **`hume2019`** — Hume, J. P. and Martill, D. (2019). Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll. Zool. J. Linn. Soc. 186, 666-672.
 - **`ictv2026`** — ICTV (2026). Master Species List and ratified taxonomy proposals. International Committee on Taxonomy of Viruses.
 - **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`

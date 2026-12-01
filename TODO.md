@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.25**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.26**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -459,10 +459,11 @@ Every clue now says how its statement stands against what was read of its source
 **Corrections owed, each in a pass of its own.**
 
 - **[work] Clue 6.6, one of the nine that discriminate, is not in its source's abstract.** `bowers2017` presents two standards for reporting genomes; that pipelines reject assemblies without marker genes and set aside unmatched sequences is not there. The clue gives its source as *method property; Bowers et al. 2017*. Either the full text holds it, or the clue rests on the method alone and should say so and cite nothing for it.
-- **[work] Clue 11.5 says the largest RNA genome known is 41.1 kb, and the abstract of its own source reports one of 64 kb.** `neuman2025`. The 20 kb barrier and the proofreading enzyme stand; the figure and the sentence built on it do not.
-- **[work] Clue 6.3 gives 161,979 species where the abstract held gives 180,571.** The abstract held for `hou2024` is of a version dated 2023. The published version is to be retrieved, and the clue's second half, that most were already in public databases, found or struck.
-- **[work] Clue 8.8 says a finch lineage was isolated in two generations; the abstract says three**, with breeding inside the lineage from the second. And 1995 is not in the abstract of `gutekunst2018`.
-- **[work] Clue 1.6: 100 to 200 nucleotides against the abstract's 100 to 300.** Known since version 5.10 and never corrected.
+- ~~**[work] Clue 11.5 says the largest RNA genome known is 41.1 kb, and the abstract of its own source reports one of 64 kb.**~~ **Done in version 5.26**, in the clue and in Section 3.4.
+- ~~**[work] Clue 6.3 gives 161,979 species where the abstract held gives 180,571.**~~ **Resolved in version 5.26 the other way: the clue was right.** The abstract held was the preprint's, because the entry recorded the preprint's title and DOI; the paper in Cell gives 161,979. Left: the clue's second half, that most were already in public databases, is not in the abstract.
+- ~~**[work] Clue 8.8 says a finch lineage was isolated in two generations; the abstract says three.**~~ **Done in version 5.26.** Left: 1995 is not in the abstract of `gutekunst2018`.
+- ~~**[work] Clue 1.6: 100 to 200 nucleotides against the abstract's 100 to 300.**~~ **Done in version 5.26**, eleven versions after it was found.
+- **[work] Other entries may join two publications in one, as `hou2024` did** (version 5.26): a title and DOI of one, a journal and pages of another. Nothing checks it. The cheap test is to compare, for every entry with a DOI, the title Europe PMC holds for that DOI with the entry's title, and the year with the year.
 - **[work] Clues 4.2 and 12.3 assert what the abstract of their source does not contain.** 4.2: that the replication genes defining viral realms have no counterparts in cells (`krupovic2019`). 12.3: the three properties of the map from sequence to shape, which rest on `schuster1994`, held at second hand, and not on `fontana1998`, which is the one read.
 
 **Not yet compared.**

@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.26
+
+| Change | Cut |
+| --- | --- |
+| **Three clues corrected to the figures of their own source's abstract**, the first corrections owed by the marking of version 5.24. Clue 1.6: RNA chains averaging 100 to 300 nucleotides, not 100 to 200, found in version 5.10 and left eleven versions. Clue 8.8: a finch lineage isolated within three generations, not two. Clue 11.5 and Section 3.4: the largest RNA genomes known reach 64 kilobases, not 41.1, which was the largest before the survey the sentence cites. Each struck and dated where it stood | against |
+| **One mark of version 5.24 was wrong, and the clue it marked was right.** Clue 6.3 had been compared with the abstract of a preprint, which gives 180,571 species, because its bibliography entry recorded the preprint's title and DOI beside the published paper's journal and pages. The paper's own abstract gives the clue's 161,979. The entry is corrected and the clue is found in part. One error in 81 comparisons, of the kind the comparison exists to catch | for |
+| No clue now differs from its source. Three are still not found in it, and those need full texts | neutral |
+
 #### Version 5.25
 
 | Change | Cut |
