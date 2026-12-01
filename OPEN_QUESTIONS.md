@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-63 of 224 steps complete across 48 questions.
+64 of 224 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -122,7 +122,7 @@ The question: This repository records what it asserts (`claims/`), what it does 
 
 Closes when: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a…
 
-- [ ] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it
+- [x] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it (version 5.61: the first, do nothing; the three obligations of `CLAUDE.md` stand in place of a kind)
 - [ ] A falsifier for each of the 81 clues, or a stated reason why a clue needs none
 - [ ] A falsifier and a status rationale for each of the 14 threads; they already record what they argue
 - [ ] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose

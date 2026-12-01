@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.61
+
+| Change | Cut |
+| --- | --- |
+| **The paper now says the ladder and H0b are one reading among two, and does not choose.** The author's answer to decision 4: Section 3 gains a paragraph saying the ladder stays as the reading in which the four properties are ordered, that Figure 1 draws the reading in which they are not, and that which the evidence favours depends on Q-033, which is undecided | against |
+| **The construct is stated in Section 24.7 without a conjecture.** The author's answer to decision 13: a conjunction of four links documented separately and not together, with none of the 21 records holding all four and the age missing for every one. It has no conjecture of its own, because D-0011 admits no new record while a comparison of the programme stands undone | against |
+| **A mark is shown beside the grade and moves nothing in it** (decision 7), and **what was never done does not become a kind of record** (decision 11). Dated notes on D-0032, Q-030 and Q-039; the second leaves the paper without a structural guard against a third loss of the kind suffered twice, which the note says | neutral |
+
 #### Version 5.60
 
 | Change | Cut |
@@ -3148,7 +3156,7 @@ A decision, because a new kind is a reformulation of the structure and not a pie
 
 #### Steps
 
-- [ ] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it
+- [x] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it (version 5.61: the first, do nothing; the three obligations of `CLAUDE.md` stand in place of a kind)
 - [ ] A falsifier for each of the 81 clues, or a stated reason why a clue needs none
 - [ ] A falsifier and a status rationale for each of the 14 threads; they already record what they argue
 - [ ] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose
@@ -3161,6 +3169,10 @@ The gap is real and the remedy is not obviously worth its cost. This project's s
 #### Note
 
 Raised in version 4.6, after the author asked what happens if the structure fails to record what was never done or what returned incomplete data. The measurement above was made in answer. Its first form overstated one finding — the threads were reported as having no bodies, because the measurement counted sections and reported bodies — and the correction is in place above rather than removed.
+
+#### Decided in version 5.61: no kind of record for what was never done
+
+The author decided on 1 December 2026 that what was never done does **not** become a kind of record. The three obligations of `CLAUDE.md` stand in its place: an attempt not made is recorded where the thing it would have established is claimed; an attempt that failed to complete records how it failed and what would complete it; a prediction is written down before it is looked at, with its date. The cost, which the question set out and the author accepted, is that nothing structural prevents a third loss of the kind already suffered twice. **The question stays open for its other half:** the 81 clues carry no falsifier and the twelve open threads record nothing about what would end them, and the steps for those two stand.
 
 ### Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
 
@@ -3721,6 +3733,10 @@ Made before the six questions that block this one are closed, and from what the 
 4. **The route is documented link by link and not as a conjunction, as the question supposed.** What this table adds is that the conjunction fails first at link 4, which no question yet has the means to fill; and that the nearest row to completion, R1, documents link 3 as an absence of placement above its families.
 
 **What it does not say.** That the conjunction cannot be satisfied, or that any object is recent. A diverged member of an old group satisfies every link as easily as a beginning. The table is empty where the repository is, and the repository was not searched for ages: Q-044 is what would fill the last column, and the candidates of the index at formation or maintenance have not been tabled.
+
+#### Stated in the paper, version 5.61
+
+The author decided on 1 December 2026 that the construct is stated in Section 24.7 beside the two questions that would do most, **as a conjunction of four links documented separately and not together, whose last link no question can yet fill, and without a conjecture of its own.** The paragraph is in the section. This question stays where it stands: the table for the candidates of the index and the carrying of any complete row to step 2 are still to do, and no row is complete.
 
 ### Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 

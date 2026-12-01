@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.61
+
+| Change | Cut |
+| --- | --- |
+| **The paper now says the ladder and H0b are one reading among two, and does not choose.** The author's answer to decision 4: Section 3 gains a paragraph saying the ladder stays as the reading in which the four properties are ordered, that Figure 1 draws the reading in which they are not, and that which the evidence favours depends on Q-033, which is undecided | against |
+| **The construct is stated in Section 24.7 without a conjecture.** The author's answer to decision 13: a conjunction of four links documented separately and not together, with none of the 21 records holding all four and the age missing for every one. It has no conjecture of its own, because D-0011 admits no new record while a comparison of the programme stands undone | against |
+| **A mark is shown beside the grade and moves nothing in it** (decision 7), and **what was never done does not become a kind of record** (decision 11). Dated notes on D-0032, Q-030 and Q-039; the second leaves the paper without a structural guard against a third loss of the kind suffered twice, which the note says | neutral |
+
 #### Version 5.60
 
 | Change | Cut |

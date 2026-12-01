@@ -17,6 +17,8 @@ Two features of the drawing carry the argument. Nothing joins a row across the c
 
 **Why this replaces a ladder.** Earlier versions of this figure drew four rungs and one crossing. Section 26.3 states the objection: a ladder asserts that heredity, autonomy, carrier and capacity for innovation form one ordered sequence through which systems pass, and nothing establishes that. The rung language is kept in the text below because the published distinction it rests on is real and because the paper's argument refers to it throughout, but the figure no longer asserts the ordering, and a reader who rejects the ordering loses one of the six answers in Section 16 and keeps the rest.
 
+**One reading among two (added in version 5.61, on the author's decision).** The ladder and H0b stay in the paper as one reading of the four properties, the one in which they are ordered, and the other reading, in which they are not, is the one Figure 1 draws. The paper does not choose between them. Which of the two the evidence favours depends on whether Line 11 asserts incapacity or removal (Q-033), which no clue now separates and which this paragraph does not decide.
+
 ### 3.2 The four rungs
 
 **Rung 1. Propagation without heredity.** A system makes more of itself and every copy is the same. Networks that inherit a composition instead of a sequence were analysed formally and found unable to depart substantially from the steady state built into their dynamics (Vasas, Szathmary and Santos, 2010). A later analysis concluded that reactions which make and break covalent bonds are needed for open-ended change (Vasas et al., 2015). The mineral and protein complexes once called nanobacteria belong here.
