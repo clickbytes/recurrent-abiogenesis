@@ -266,7 +266,41 @@ def coalescent(n, rng):
     return [(p, c, l / t) for p, c, l in edges], nxt - 1
 
 
-def simulate(seqs, pairs, height, rng):
+def pure_birth(n, rng):
+    """Edges of a random tree in which every lineage splits at the same rate, n tips, root-to-tip height 1.
+    Its splits are spread through its depth, where those of `coalescent` crowd towards the tips."""
+    alive, t, nxt, edges, born = [0], 0.0, 1, [], {0: 0.0}
+    while len(alive) < n:
+        t += rng.expovariate(len(alive))
+        parent = alive.pop(rng.randrange(len(alive)))
+        edges.append(("up", parent, t - born[parent]))
+        for _ in range(2):
+            born[nxt] = t
+            alive.append(nxt)
+            edges.append((parent, nxt, None))
+            nxt += 1
+    t += rng.expovariate(len(alive))
+    length = {}
+    for kind, node, l in edges:
+        if kind == "up":
+            length[node] = l
+    for node in alive:
+        length[node] = t - born[node]
+    first = length[0]      # the root's own wait before its first split is not part of any path to a tip
+    out = [(p, c, length[c] / (t - first)) for p, c, l in edges if p != "up"]
+    # relabel so that the tips are 0 .. n-1, as `simulate` expects
+    tips = {node: i for i, node in enumerate(alive)}
+    inner, k = {}, n
+    for p, c, l in out:
+        for x in (p, c):
+            if x not in tips and x not in inner:
+                inner[x] = k
+                k += 1
+    name = lambda x: tips[x] if x in tips else inner[x]
+    return [(name(p), name(c), l) for p, c, l in out], name(0)
+
+
+def simulate(seqs, pairs, height, rng, tree=None):
     """Sequences evolved down a random tree, each unit tending to its observed composition, on the observed gaps.
     `height` is in expected substitutions per site from root to tip; float('inf') gives independent draws."""
     n, width = len(seqs), len(seqs[0])
@@ -287,7 +321,7 @@ def simulate(seqs, pairs, height, rng):
         het += h * len(unit)
         cols += len(unit)
     het = het / cols if cols else 1.0
-    edges, root = coalescent(n, rng)
+    edges, root = (tree or coalescent)(n, rng)
     children = {}
     for p, c, l in edges:
         children.setdefault(p, []).append((c, l))
@@ -315,7 +349,7 @@ def simulate(seqs, pairs, height, rng):
     return out
 
 
-def power(seqs, pairs, height, rng, limit=1.01, sims=SIMS, shuffles=SIM_SHUFFLES):
+def power(seqs, pairs, height, rng, limit=1.01, sims=SIMS, shuffles=SIM_SHUFFLES, tree=None):
     """How often a simulated descent is called nested AFTER the same removal of close relatives as the data had.
 
     The first version of this function tested the simulated family as it came off the tree. A random tree always
@@ -329,7 +363,7 @@ def power(seqs, pairs, height, rng, limit=1.01, sims=SIMS, shuffles=SIM_SHUFFLES
     big = [seqs[i % n] for i in range(min(4 * n, 400))]
     hits = 0
     for _ in range(sims):
-        sim = simulate(big, pairs, height, rng)
+        sim = simulate(big, pairs, height, rng, tree)
         kept = dereplicate(sim, limit)
         if len(kept) > n:
             kept = sorted(rng.sample(kept, n))
@@ -341,6 +375,36 @@ def power(seqs, pairs, height, rng, limit=1.01, sims=SIMS, shuffles=SIM_SHUFFLES
 
 
 # ---- the report
+
+def matched_power(seqs, pairs, rng, limit, sims=SIMS, shuffles=SIM_SHUFFLES):
+    """EXPLORATORY, added after the data were opened (Q-038, the fourth amendment). Not used for any verdict.
+
+    The registered power takes a tree of the coalescent kind at height 1. Such a tree keeps only a handful of
+    lineages older than the 80 percent limit, whatever its number of tips, so it can seldom yield a family of the
+    size of the data once close relatives are removed, and its power says more about that tree than about the
+    test. This asks the other question: on a tree whose splits are spread through its depth, at the height at
+    which the sequences left after the removal of close relatives differ from each other as much as the data's
+    do, how often is the descent seen? Returns (height chosen, mean differing columns there, power) or None."""
+    n = len(seqs)
+    target = sum(d for _, d in differences(seqs)) / (n * (n - 1) / 2.0)
+    big = [seqs[i % n] for i in range(min(4 * n, 400))]
+    best = None
+    for h in (0.2, 0.35, 0.6, 1.0, 1.7, 3.0):
+        means = []
+        for _ in range(3):
+            sim = simulate(big, pairs, h, rng, pure_birth)
+            kept = dereplicate(sim, limit)
+            if len(kept) >= n:
+                sub = [sim[i] for i in sorted(rng.sample(kept, n))]
+                means.append(sum(d for _, d in differences(sub)) / (n * (n - 1) / 2.0))
+        if len(means) == 3:
+            m = sum(means) / 3.0
+            if best is None or abs(m - target) < abs(best[1] - target):
+                best = (h, m)
+    if best is None:
+        return None
+    return best[0], best[1], power(seqs, pairs, best[0], rng, limit, sims, shuffles, pure_birth)
+
 
 def subset(seqs, limit, rng):
     idx = dereplicate(seqs, limit)
@@ -390,6 +454,12 @@ def report(path, all_power=False):
                 print("    power at the level read, by tree height (substitutions per site): " + ", ".join("%.1f: %.2f" % (h, pw[h]) for h in HEIGHTS))
             if not nested(infl, p):
                 verdict = "FLAT WITHIN POWER" if (p >= P_FLAT and pw[POWER_HEIGHT] >= POWER_NEEDED) else "CANNOT BE TOLD"
+                mp = matched_power(sub, pairs, rng, dict(LEVELS)[READ])
+                if mp is None:
+                    print("    exploratory, not used for the verdict: no pure-birth tree left as many sequences as the data have after the removal of close relatives")
+                else:
+                    print("    exploratory, not used for the verdict: on a pure-birth tree of height %.2f, whose remaining sequences differ at %.1f columns on the mean, a descent is seen %.2f of the time"
+                          % mp)
         print("    verdict at the %s percent level: %s" % (READ, verdict))
         print()
         rows.append((acc, fid, is_control, verdict, at_read[1] if at_read else None, at_read[2] if at_read else None, pw))
