@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 20 | work can start now |
-| `proposed` | 8 | raised, not yet argued in the manuscript |
+| `open` | 21 | work can start now |
+| `proposed` | 7 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-40 of 146 steps complete across 36 questions.
+42 of 149 steps complete across 36 questions.
 
 ## The dependency graph
 
@@ -50,7 +50,7 @@ Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-034, Q-014, Q-027, Q-035, Q-036, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-014, Q-035, Q-036, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -341,6 +341,8 @@ Closes when: A demonstration, for one specified RNA in one specified setting, th
 - [ ] The stage at which the cycle stops identified for one RNA: template recognition, completion, separation of products, end processing, or re-use
 - [ ] Products shown to act as templates, with continued transcription from DNA excluded
 - [ ] The result placed against W24, which it tests directly
+- [x] What the full text of `rnatemplated2025` says of where the cycle stops, taken into the record (version 5.25; the section of that version below)
+- [ ] The count of reads carrying the mark of an extension in cis repeated on the public data the authors used, PRJNA640168, with a control for extensions made while the library is prepared, and on any public data from cells lacking the Gre factors
 
 > ⚠ An increase in the amount of an RNA has several possible causes, and the quantity alone does not separate them. This question replaces a general one — are such beginnings possible — with a specific one that a negative answer also settles: which step forbids them.
 
@@ -377,6 +379,23 @@ Closes when: Two separate tests on the same material: recovery of a known target
 > ⚠ High diagnostic sensitivity is not the same as the ability to discover a new class of object, and this paper's claims about the blind spot of Line 6 need the second, not the first.
 
 Full entry: [`questions/Q-019.md`](questions/Q-019.md)
+
+### [ ] Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
+
+**open** · threads T-02, T-13
+
+Where it stands: Cheap, and it tests the second of the audit's three challenges: that the boundary between origins research and molecular biology is a faculty boundary rather than a natural one. If a cellular polymerase can make RNA that propagates, those events were happening on laboratory benches before prebiotic chemistry settled its vocabulary, and were filed in another drawer. The two papers of Q-021 were found this way, by an…
+
+Closes when: A search of enzymology papers for reactions in which an RNA became a template and the authors described it as an artefact, a contaminant, or an unexplained product.
+
+- [ ] Search terms designed around the words enzymologists would have used
+- [ ] Candidate reports collected with what their authors concluded
+- [ ] Count reported, including zero
+- [x] A first pass from the reference list of `rnatemplated2025`: ten reports, seven read as abstracts, and a count with its zero (version 5.25; the section of that version below)
+
+> ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
+
+Full entry: [`questions/Q-027.md`](questions/Q-027.md)
 
 ### [ ] Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
 
@@ -471,22 +490,6 @@ Closes when: A depth gradient in unplaceable sequence, and a biogeography that f
 > ⚠ **Continental deep fracture water cannot be the venue**: water isolated for hundreds of millions of years transports nothing, so that part of the deep biosphere is compartmentalised rather than a conveyor. Oceanic crust with ridge-flank circulation is the candidate. The paper's clue about a bacterium identical across three continents is continental and therefore does **not** support this mechanism.
 
 Full entry: [`questions/Q-014.md`](questions/Q-014.md)
-
-### [ ] Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
-
-**proposed** · threads T-02, T-13
-
-Where it stands: Cheap, and it tests the second of the audit's three challenges: that the boundary between origins research and molecular biology is a faculty boundary rather than a natural one. If a cellular polymerase can make RNA that propagates, those events were happening on laboratory benches before prebiotic chemistry settled its vocabulary, and were filed in another drawer. The two papers of Q-021 were found this way, by an…
-
-Closes when: A search of enzymology papers for reactions in which an RNA became a template and the authors described it as an artefact, a contaminant, or an unexplained product.
-
-- [ ] Search terms designed around the words enzymologists would have used
-- [ ] Candidate reports collected with what their authors concluded
-- [ ] Count reported, including zero
-
-> ⚠ A reaction described as an artefact is usually an artefact, and this search will return mostly those. Its value is in whether any case has the controls to be read otherwise — and a handful would turn the second challenge from speculation into a finding.
-
-Full entry: [`questions/Q-027.md`](questions/Q-027.md)
 
 ### [ ] Q-035 · Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?
 

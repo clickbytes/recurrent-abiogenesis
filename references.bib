@@ -1613,7 +1613,7 @@
   doi          = {10.1261/rna.080238.124},
   pmid         = {39965927},
   readinglevel = {full text},
-  annotation   = {Read in full in version 3.6 from PMC12001968; the title is transcribed from the article XML and the author list from its contributor block. Two findings. The quotation Section 4.1 rests on is verbatim and in the Discussion: RNA-templated RNA extension "did not appear to be suppressed by the presence of a promoter-containing DNA template", at 10 nM DNA and 85 nM RNAP with 1 mM NTPs, 10 mM MgCl2, 15 min at 37 C. It is an observation at one concentration pair, not a fitted inhibition curve, and the enzyme differs from the T7 of the 1996 negative, so version 3.6 withdraws most of the use version 3.2 made of it. Second and more important, the mechanism: the 3' end of an added RNA template "can fold back and pair with upstream bases in the template, creating an intramolecular primer:template duplex as short as 1-2 base pairs", which the polymerase extends. A figure legend describes the attempt to separate cis from trans as an attempt. This raised Q-028 and lowered register record L4 to level 2.},
+  annotation   = {Read in full in version 3.6 from PMC12001968; the title is transcribed from the article XML and the author list from its contributor block. Two findings. The quotation Section 4.1 rests on is verbatim and in the Discussion: RNA-templated RNA extension "did not appear to be suppressed by the presence of a promoter-containing DNA template", at 10 nM DNA and 85 nM RNAP with 1 mM NTPs, 10 mM MgCl2, 15 min at 37 C. It is an observation at one concentration pair, not a fitted inhibition curve, and the enzyme differs from the T7 of the 1996 negative, so version 3.6 withdraws most of the use version 3.2 made of it. Second and more important, the mechanism: the 3' end of an added RNA template "can fold back and pair with upstream bases in the template, creating an intramolecular primer:template duplex as short as 1-2 base pairs", which the polymerase extends. A figure legend describes the attempt to separate cis from trans as an attempt. This raised Q-028 and lowered register record L4 to level 2. Version 5.25: the Introduction, the section on extension beside a DNA template, the Discussion and the paragraph of the Methods on living cells read verbatim from the open XML at Europe PMC, for Q-027 and Q-016. In a DNA-templated reaction "88% of reads beginning with the predicted sequence of the full-length transcript also contained" an extension of 13 to 15 nucleotides. In published data from wild-type E. coli, reads carrying the mark of an extension in cis were about 1 in 100,000, from which the authors infer that the extension "may be suppressed inside cells", and they name the Gre factors as candidates. They call the activity "a plausible origin narrative" for RNA agents that encode no polymerase, and add that "such an extension event would only be the first step on the path to a replicable RNA agent". The outside review of version 5.18 read the Introduction the same way, and its reading is now checked.},
 }
 
 @article{pstvdpolii2026,
@@ -1804,12 +1804,14 @@
 }
 
 @article{altmann1994,
+  author       = {Altmann, C. R. and Solow-Cordero, D. E. and Chamberlin, M. J},
+  title        = {RNA cleavage and chain elongation by Escherichia coli DNA-dependent RNA polymerase in a binary enzyme.RNA complex},
   journal      = {Proceedings of the National Academy of Sciences},
   year         = {1994},
   doi          = {10.1073/pnas.91.9.3784},
   pmid         = {7513426},
-  readinglevel = {secondary},
-  annotation   = {Reported by the verification audit of version 3.6. Cleavage and extension of RNA in a complex of E. coli RNA polymerase with RNA, without DNA. Supplies the vocabulary Q-027 should be searching under: RNA cleavage, chain elongation, binary enzyme-RNA complex.},
+  readinglevel = {abstract},
+  annotation   = {Reported by the verification audit of version 3.6. Cleavage and extension of RNA in a complex of E. coli RNA polymerase with RNA, without DNA. Supplies the vocabulary Q-027 should be searching under: RNA cleavage, chain elongation, binary enzyme-RNA complex. Version 5.25: authors and title from the record at Europe PMC; the abstract retrieved on 1 December 2026, kept in sources/abstracts/q027-2026-12-01.json and read for Q-027, and the reading level raised to abstract on that reading. In its own words the RNA in a complex with the polymerase and no DNA undergoes "GreA/GreB-dependent cleavage of the RNA and elongation by 3'-terminal addition of NMP from NTP". The abstract does not say whether the addition followed a template. rnatemplated2025 says of this report and of johnson1994 that the activity "was interpreted as a nonspecific, nontemplated tailing activity; however, a templating event was not excluded".},
 }
 
 @article{wagner2013,
@@ -2277,4 +2279,74 @@
   pmc          = {PMC3314578},
   readinglevel = {abstract},
   annotation   = {Added in version 5.23 from the assessment of seven claims kept as sources/audit/assessment-2026-12-01-seven-claims.md. Read as an abstract, retrieved on 1 December 2026 and kept in sources/abstracts/assessment-2026-12-01.json, against what the assessment says of it and nothing further. The assessment cites it for analyses of conserved proteins that test nested relationships and not similarity alone. The abstract supports that, and it is the reply of the author of theobald2010 to koonin2010: "for the real proteins, model selection tests show that phylogenetic structure is much more important than sequence similarity". Sections 2.5 and 10.3 gave the criticism without this reply until version 5.23.},
+}
+
+@article{cazenave1994,
+  author       = {Cazenave, C. and Uhlenbeck, O. C},
+  title        = {RNA template-directed RNA synthesis by T7 RNA polymerase},
+  journal      = {Proceedings of the National Academy of Sciences of the United States of America},
+  volume       = {91},
+  pages        = {6972-6976},
+  year         = {1994},
+  note         = {Cazenave, C. and Uhlenbeck, O. C. (1994). RNA template-directed RNA synthesis by T7 RNA polymerase. Proceedings of the National Academy of Sciences of the United States of America 91, 6972-6976.},
+  doi          = {10.1073/pnas.91.15.6972},
+  pmid         = {7518923},
+  readinglevel = {abstract},
+  annotation   = {Added in version 5.25 for Q-027, from the reference list of rnatemplated2025. Read as an abstract, retrieved on 1 December 2026 and kept in sources/abstracts/q027-2026-12-01.json. "a major transcript was produced that was much longer than expected", traced to "RNA template-directed RNA synthesis" on a transcript whose 3' end pairs with itself, and found "with a great number of oligoribonucleotides". Its last sentence is the earliest statement held here that extension is where replicating RNAs may come from: "Presumably, such a process could have generated some of the RNAs found to be efficiently replicated by T7 RNA polymerase."},
+}
+
+@article{izban1998,
+  author       = {Izban, M. G. and Parsons, M. A. and Sinden, R. R},
+  title        = {Template end-to-end transposition by RNA polymerase II},
+  journal      = {The Journal of biological chemistry},
+  volume       = {273},
+  pages        = {27009-27016},
+  year         = {1998},
+  note         = {Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016.},
+  doi          = {10.1074/jbc.273.41.27009},
+  pmid         = {9756951},
+  readinglevel = {abstract},
+  annotation   = {Added in version 5.25 for Q-027, from the reference list of rnatemplated2025. Read as an abstract, retrieved on 1 December 2026 and kept in sources/abstracts/q027-2026-12-01.json. Run-off transcription by RNA polymerase II gives products "15-16-nucleotide (nt) longer than expected", whose production elongation factor SII stops; the authors read them as "template end-to-end transposition (template switching)". rnatemplated2025 offers as one potential model that they were made by RNA-templated extension and that the factor suppressed it. Neither reading is established here.},
+}
+
+@article{johnson1994,
+  author       = {Johnson, T. L. and Chamberlin, M. J},
+  title        = {Complexes of yeast RNA polymerase II and RNA are substrates for TFIIS-induced RNA cleavage},
+  journal      = {Cell},
+  volume       = {77},
+  pages        = {217-224},
+  year         = {1994},
+  note         = {Johnson, T. L. and Chamberlin, M. J. (1994). Complexes of yeast RNA polymerase II and RNA are substrates for TFIIS-induced RNA cleavage. Cell 77, 217-224.},
+  doi          = {10.1016/0092-8674(94)90314-x},
+  pmid         = {7513257},
+  readinglevel = {abstract},
+  annotation   = {Added in version 5.25 for Q-027, from the reference list of rnatemplated2025. Read as an abstract, retrieved on 1 December 2026 and kept in sources/abstracts/q027-2026-12-01.json. Yeast RNA polymerase II binds RNA without DNA, and the RNA undergoes "TFIIS-dependent cleavage and elongation by 3'-terminal addition of NMP from NTP". The abstract does not say whether the addition followed a template; rnatemplated2025 says it was read as nontemplated tailing with a templating event not excluded.},
+}
+
+@article{konarska1989,
+  author       = {Konarska, M. M. and Sharp, P. A},
+  title        = {Replication of RNA by the DNA-dependent RNA polymerase of phage T7},
+  journal      = {Cell},
+  volume       = {57},
+  pages        = {423-431},
+  year         = {1989},
+  note         = {Konarska, M. M. and Sharp, P. A. (1989). Replication of RNA by the DNA-dependent RNA polymerase of phage T7. Cell 57, 423-431.},
+  doi          = {10.1016/0092-8674(89)90917-3},
+  pmid         = {2720777},
+  readinglevel = {abstract},
+  annotation   = {Added in version 5.25 for Q-027, from the reference list of rnatemplated2025. Read as an abstract, retrieved on 1 December 2026 and kept in sources/abstracts/q027-2026-12-01.json. The polymerase of phage T7 "utilizes a specific RNA as a template and replicates it efficiently and accurately": an RNA of about 70 nucleotides, both strands made, the replication "both template and enzyme specific". The authors offer it as a model for the propagation of viroids and hepatitis delta by cellular polymerases. The abstract does not say where the RNA came from.},
+}
+
+@article{zaher2004,
+  author       = {Zaher, H. S. and Unrau, P. J},
+  title        = {T7 RNA polymerase mediates fast promoter-independent extension of unstable nucleic acid complexes},
+  journal      = {Biochemistry},
+  volume       = {43},
+  pages        = {7873-7880},
+  year         = {2004},
+  note         = {Zaher, H. S. and Unrau, P. J. (2004). T7 RNA polymerase mediates fast promoter-independent extension of unstable nucleic acid complexes. Biochemistry 43, 7873-7880.},
+  doi          = {10.1021/bi0497300},
+  pmid         = {15196031},
+  readinglevel = {abstract},
+  annotation   = {Added in version 5.25 for Q-027, from the reference list of rnatemplated2025. Read as an abstract, retrieved on 1 December 2026 and kept in sources/abstracts/q027-2026-12-01.json. The enzyme "can produce anomalous transcripts in the absence of a promoter"; a loop closed by "as little as one Watson-Crick base pair" is a substrate, extended at rates "only 2-fold slower than the rate of transcriptional initiation".},
 }

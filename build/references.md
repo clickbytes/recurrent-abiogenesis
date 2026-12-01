@@ -2,14 +2,14 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 186 of the 235 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 191 of the 240 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 24 |
-| `abstract` | 117 |
+| `abstract` | 123 |
 | `search extract` | 18 |
-| `secondary` | 27 |
+| `secondary` | 26 |
 | `unstated` | 49 |
 
 ## Entries
@@ -20,7 +20,6 @@ Reading level is how far this work read the source, not a property of the public
 - **`ictvcode`** — International Committee on Taxonomy of Viruses: the International Code of Virus Classification and Nomenclature `[search extract]`
 - **`krakow1969`** —  `[secondary]`
 - **`wassenegger1994`** —  `[secondary]`
-- **`altmann1994`** —  `[secondary]`
 - **`baugh2001`** —  `[secondary]`
 - **`gudima2006`** —  `[secondary]`
 - **`lehmann2007`** —  `[secondary]`
@@ -55,6 +54,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`aguilarrangel2023`** — High-resolution mapping reveals the mechanism and contribution of genome insertions and deletions to {RNA} virus evolution `[search extract]`
 - **`aiewsakun2016`** — Aiewsakun, P. and Katzourakis, A. (2016). Time-dependent rate phenomenon in viruses. J. Virol. 90, 7184-7195. `[abstract]`
 - **`alshayeb2022`** — Al-Shayeb, B. et al. (2022). Borgs are giant genetic elements with potential to expand metabolic capacity. Nature 610, 731-736. `[abstract]`
+- **`altmann1994`** — RNA cleavage and chain elongation by Escherichia coli DNA-dependent RNA polymerase in a binary enzyme.RNA complex `[abstract]`
 - **`baezortega2019`** — Baez-Ortega, A. et al. (2019). Somatic evolution and global expansion of an ancient transmissible cancer lineage. Science 365, eaau9923. `[abstract]`
 - **`barrick2023`** — Barrick, J. E. et al. (2023). Fitness in the long-term evolution experiment with Escherichia coli. J. Vis. Exp. 198, e65342.
 - **`becraft2021`** — Becraft, E. D. et al. (2021). Evolutionary stasis of a deep subsurface microbial lineage. ISME J. 15, 2830-2842. `[abstract]`
@@ -72,6 +72,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[abstract]`
 - **`caetanoanolles2023`** — A critical analysis of the current state of virus taxonomy `[abstract]`
 - **`catalan2019`** — Catalan, P. et al. (2019). Parsimonious scenario for the emergence of viroid-like replicons de novo. Viruses 11, 425. `[abstract]`
+- **`cazenave1994`** — Cazenave, C. and Uhlenbeck, O. C. (1994). RNA template-directed RNA synthesis by T7 RNA polymerase. Proceedings of the National Academy of Sciences of the United States of America 91, 6972-6976. `[abstract]`
 - **`cervera2016`** — Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs `[abstract]`
 - **`chao1994`** —  `[abstract]`
 - **`chenkipping2018`** — On the rate of abiogenesis from a Bayesian informatics perspective `[secondary]`
@@ -123,11 +124,13 @@ Reading level is how far this work read the source, not a property of the public
 - **`ictv2026`** — ICTV (2026). Master Species List and ratified taxonomy proposals. International Committee on Taxonomy of Viruses.
 - **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`
 - **`ivan2026`** —  `[secondary]`
+- **`izban1998`** — Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016. `[abstract]`
 - **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons `[full text]`
 - **`jenkins2000`** —  `[abstract]`
 - **`jerome2022`** — Jerome, C. A. et al. (2022). Catalytic synthesis of polyribonucleic acid on prebiotic rock glasses. Astrobiology 22, 629-636. `[abstract]`
 - **`mirrorimagepcr`** — Mirror-image polymerase chain reaction `[full text]`
 - **`johnson2003`** — Johnson, H. P. and Pruis, M. J. (2003). Fluxes of fluid and heat from the oceanic crustal reservoir. Earth Planet. Sci. Lett. 216, 565-574.
+- **`johnson1994`** — Johnson, T. L. and Chamberlin, M. J. (1994). Complexes of yeast RNA polymerase II and RNA are substrates for TFIIS-induced RNA cleavage. Cell 77, 217-224. `[abstract]`
 - **`kachale2023`** — Kachale, A. et al. (2023). Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment. Nature 613, 751-758. `[abstract]`
 - **`kaeberlein2002`** — Kaeberlein, T. and Lewis, K. and Epstein, S. S. (2002). Isolating "uncultivable" microorganisms in pure culture in a simulated natural environment. Science 296, 1127-1129. `[abstract]`
 - **`karl1989`** —  `[search extract]`
@@ -138,6 +141,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`kiguchi2025`** — Kiguchi, Y. et al. (2025). Long-read metagenomics reveals Inocles, large extrachromosomal elements in the human oral microbiome. (dagger)
 - **`kipping2020`** — An objective Bayesian analysis of life's early start and our late arrival `[abstract]`
 - **`kipping2025`** — Strong evidence that abiogenesis is a rapid process on Earth analogs `[abstract]`
+- **`konarska1989`** — Konarska, M. M. and Sharp, P. A. (1989). Replication of RNA by the DNA-dependent RNA polymerase of phage T7. Cell 57, 423-431. `[abstract]`
 - **`koonin2005`** — Koonin, E. V. and Martin, W. (2005). On the origin of genomes and cells within inorganic compartments. Trends Genet. 21, 647-654. `[abstract]`
 - **`koonin2009`** — Koonin, E. V. and Novozhilov, A. S. (2009). Origin and evolution of the genetic code: the universal enigma. IUBMB Life 61, 99-111. `[abstract]`
 - **`koonin2010`** — The common ancestry of life
@@ -243,6 +247,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`yonezawa2010`** — Was the universal common ancestry proved? Nature 468, E9
 - **`yonezawa2012`** — Some problems in proving the existence of the universal common ancestor of life on Earth
 - **`yuan2017`** — Yuan, A. H. and Hochschild, A. (2017). A bacterial global regulator forms a prion. Science 355, 198-201. `[abstract]`
+- **`zaher2004`** — Zaher, H. S. and Unrau, P. J. (2004). T7 RNA polymerase mediates fast promoter-independent extension of unstable nucleic acid complexes. Biochemistry 43, 7873-7880. `[abstract]`
 - **`zahid2015`** — Nicotiana small RNA sequences support a host genome origin of cucumber mosaic virus satellite RNA
 - **`zheludev2024`** — Zheludev, I. N. et al. (2024). Viroid-like colonists of human microbiomes. Cell 187, 6521-6536. `[full text]`
 - **`zhu2009`** — Zhu, T. F. and Szostak, J. W. (2009). Coupled growth and division of model protocell membranes. J Am Chem Soc 131, 5705-5713. `[abstract]`

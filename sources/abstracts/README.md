@@ -8,4 +8,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `clues-2026-12-01.json` holds, in the same shape, what Europe PMC returned on 1 December 2026 for nineteen sources that a clue cites and whose abstract was not yet held, asked for by the DOI or the PMID of the entry: eighteen abstracts and one answer of *no record* (`haas2024`). They were retrieved for version 5.24, in which every clue was compared with the text held of its sources (D-0032), and each clue says under `Against the source` which of them it was compared with. Twenty-three further cited entries carry neither identifier and were not asked for.
 
+`q027-2026-12-01.json` holds seven abstracts retrieved from Europe PMC on 1 December 2026 for version 5.25: earlier reports of RNA made on RNA by a polymerase that copies DNA, each named in the reference list of `rnatemplated2025` and asked for by its PMID or, for two, by author and year. Q-027 says what each set of authors concluded, in their words.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

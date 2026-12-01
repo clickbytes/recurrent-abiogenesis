@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.25
+
+| Change | Cut |
+| --- | --- |
+| **The first step toward an RNA that can be copied was on laboratory benches for decades and filed as something else; no origin that went unrecognised was found among those reports.** Q-027's first pass, from the full text of a paper already held and seven abstracts: ten reports between 1973 and 2018 of RNA made on RNA by a polymerase whose work is to copy DNA. Three were read at the time as tailing or as a switch of templates, three were met as an anomaly and traced to a template, four were called replication by their own authors. The challenge the question tests holds in its weaker form and fails in its stronger | mixed |
+| **Inside a living cell the first step is about a hundred thousand times rarer than in a test tube, on the only two figures there are.** Beside a DNA template, 88 percent of full-length transcripts carried an extension made on the transcript itself; in published data from wild-type E. coli, reads with the mark of such an extension were about 1 in 100,000. The authors infer that the extension is suppressed inside cells and name the Gre factors. Q-016 gains the figures, the candidate and a step that needs public data only. The two figures were not measured to be compared, and the second is an upper bound on a mark | against |
+| The route from extension to a replicating RNA was put forward by enzymologists in 1994, in the last sentence of an abstract, thirty years before Section 27 of this paper | neutral |
+| Five works entered in the bibliography and one completed, each read as an abstract; the reading of the 2025 paper's Introduction by the outside review of version 5.18 is checked and holds. One discrepancy carried: that paper calls the product of 1973 repetitive, and the abstract of 1973 calls it nonrepetitive | neutral |
+
 #### Version 5.24
 
 | Change | Cut |
