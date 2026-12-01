@@ -293,3 +293,50 @@ def back_references(index=None):
             for target in aslist(atom["fields"], field):
                 refs.setdefault(target, []).append((atom["id"], field))
     return refs
+
+
+def question_prerequisites(fms):
+    """{question id: the ids that must come first}, from both ways of saying it.
+
+    `blocked_by: [A]` on B and `blocks: [B]` on A are one edge. This function reads them for the validator and
+    for `life blocked`, because two parsers of one fact is the defect: the cycle of Q-001 and Q-017 was one
+    command's output and nothing's error.
+    """
+    ids = {fm["id"] for fm in fms if fm}
+    pre = {i: set() for i in ids}
+    for fm in fms:
+        if not fm:
+            continue
+        for b in aslist(fm, "blocked_by"):
+            if b in ids:
+                pre[fm["id"]].add(b)
+        for t in aslist(fm, "blocks"):
+            if t in ids:
+                pre[t].add(fm["id"])
+    return pre
+
+
+def find_cycle(pre):
+    """One cycle of a prerequisites map as a list of ids, the first repeated at the end, or None."""
+    state = {}
+
+    def visit(node, path):
+        state[node] = 1
+        path.append(node)
+        for p in sorted(pre[node]):
+            if state.get(p) == 1:
+                return path[path.index(p):] + [p]
+            if p not in state:
+                found = visit(p, path)
+                if found:
+                    return found
+        path.pop()
+        state[node] = 2
+        return None
+
+    for n in sorted(pre):
+        if n not in state:
+            found = visit(n, [])
+            if found:
+                return found
+    return None

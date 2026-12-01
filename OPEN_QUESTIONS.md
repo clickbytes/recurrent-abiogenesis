@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 22 | work can start now |
-| `proposed` | 15 | raised, not yet argued in the manuscript |
+| `proposed` | 18 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-47 of 195 steps complete across 45 questions.
+48 of 211 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -28,6 +28,8 @@ Q-030  Should what was never done be a kind of record, and what else is the…
 Q-033  Is Line 11's mechanism incapacity or removal: do beginnings stall,…
   └─ unblocks Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-009  Does the biosphere raise or lower the rate, and can the…
+Q-017  Is an RNA appearing, or is its host?
+  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-020  Which presences and absences in the public data can be trusted?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-021  What did Biebricher and Orgel (1973) and Wettich and Biebricher…
@@ -64,7 +66,7 @@ Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-014, Q-035, Q-036, Q-038, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-014, Q-035, Q-036, Q-038, Q-046, Q-047, Q-048, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -148,6 +150,22 @@ Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a
 > ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
 
 Full entry: [`questions/Q-033.md`](questions/Q-033.md)
+
+### [ ] Q-017 · Is an RNA appearing, or is its host?
+
+**open** · threads T-03, T-06 · unblocks Q-001
+
+Where it stands: Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be…
+
+Closes when: Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them.
+
+- [ ] Candidate RNA and host abundance tracked together where paired data exist
+- [ ] The three situations distinguished for at least one event
+- [ ] For host-unknown candidates, the uncertainty stated rather than omitted
+
+> ⚠ Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation.
+
+Full entry: [`questions/Q-017.md`](questions/Q-017.md)
 
 ### [ ] Q-020 · Which presences and absences in the public data can be trusted?
 
@@ -367,22 +385,6 @@ Closes when: A demonstration, for one specified RNA in one specified setting, th
 > ⚠ An increase in the amount of an RNA has several possible causes, and the quantity alone does not separate them. This question replaces a general one — are such beginnings possible — with a specific one that a negative answer also settles: which step forbids them.
 
 Full entry: [`questions/Q-016.md`](questions/Q-016.md)
-
-### [ ] Q-017 · Is an RNA appearing, or is its host?
-
-**open** · threads T-03, T-06 · blocked by Q-001
-
-Where it stands: Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be…
-
-Closes when: Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them.
-
-- [ ] Candidate RNA and host abundance tracked together where paired data exist
-- [ ] The three situations distinguished for at least one event
-- [ ] For host-unknown candidates, the uncertainty stated rather than omitted
-
-> ⚠ Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation.
-
-Full entry: [`questions/Q-017.md`](questions/Q-017.md)
 
 ### [ ] Q-019 · Can the pipeline discover the object, or only recover it when given its sequence?
 
@@ -710,6 +712,61 @@ Closes when: A table of the objects in the register and the index, each against 
 > ⚠ This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning.…
 
 Full entry: [`questions/Q-039.md`](questions/Q-039.md)
+
+### [ ] Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
+
+**proposed** · threads T-03, T-06
+
+Where it stands: Not run. The thresholds and the prediction above were written on 1 December 2026 before any comparison of the real query was made.
+
+Closes when: The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as **"no stretch of 40 nucleotides at…
+
+- [x] Thresholds, method and prediction recorded before the comparison
+- [ ] The query compared with the three genomic RNAs of CMV-Fny
+- [ ] The query's 16-nucleotide words searched in the four assemblies
+- [ ] Each candidate examined for whether it is itself a replicator
+- [ ] The result entered in Section 23.1, whichever way it comes out
+
+> ⚠ The second instance of step 2, the series GSE63586, is not in this question: it is blocked by a contradiction in the depositors' metadata that only they can resolve, and `TODO.md` holds it. The paper's own helper was a molecularly cloned derivative of Fny and the public records may differ from it at some positions, so the identity of a hit has to be read with that in mind. A reference of another cultivar cannot…
+
+Full entry: [`questions/Q-046.md`](questions/Q-046.md)
+
+### [ ] Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
+
+**proposed** · threads T-03, T-10
+
+Where it stands: Not run. The obelisk sequences are public (Zheludev et al. 2024); sequence sets for viroid-like RNAs and mycoviroids have not been looked for in this question. No clade has been assembled here, and no horizon has been computed for any class. The rate of the obelisks, which step 3 asks for, is not measured.
+
+Closes when: For each named clade, one row: how many sequences are held and under which accessions; the largest distance within the clade; a substitution rate measured in that class, with its source and the level it was read at, or none; the age bound that follows, written as the distance over twice the rate;…
+
+- [ ] The clades named, with the accessions each rests on
+- [ ] For each, the largest within-clade distance and a rate with its source, or none
+- [ ] The horizon of Section 14.1 computed per class and not once
+- [ ] Each clade marked dated or bounded from below only
+- [ ] Whether the hit of step 1 can be met by a rate alone, stated for each class
+- [ ] Figure 7's caption brought to what the result is, in its own pass
+
+> ⚠ A within-host rate applied to a lineage is an assumption, and a molecular clock for a recombining or host-switching RNA may not exist at all. Nothing in this question dates an origin: it dates, or fails to date, a clade, and a clade is what is left of descent after the horizon.
+
+Full entry: [`questions/Q-047.md`](questions/Q-047.md)
+
+### [ ] Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
+
+**proposed** · threads T-07, T-08
+
+Where it stands: Not run. The only doubled system with a source read here is replication, at the level of an abstract.
+
+Closes when: A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or…
+
+- [ ] The list of core systems fixed before any is classified, with the reason for each
+- [ ] Each system classified, with a source and its reading level, and structure told from sequence
+- [ ] The search near the root for genes entering from outside the tree set out as its own part
+- [ ] The count against replication alone stated, whichever way it comes out
+- [ ] Conjectures W8 and W9 brought to what it shows, in their own pass
+
+> ⚠ Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.
+
+Full entry: [`questions/Q-048.md`](questions/Q-048.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 

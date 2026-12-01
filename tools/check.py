@@ -21,7 +21,7 @@ Checks:
   refs         every thread, question, claim, decision reference resolves
   cites        every citation key exists; every claim cites or says why not
   decisions    none is active alongside one it supersedes
-  questions    status matches steps
+  questions    status matches steps; the questions do not wait on each other in a cycle
   levels       register levels use the vocabulary; a level 4 record names a source
   text         no unsubstituted format token; no table split from its rows
   identifiers  no identifier carried by two records; files named after their
@@ -479,6 +479,10 @@ def main():
         if status == "closed" and open_steps > 0:
             fail("questions", "%s is closed with %d unchecked steps; a question with "
                               "residual work is answered, not closed" % (path, open_steps))
+    cycle = atoms.find_cycle(atoms.question_prerequisites([fm for _, fm, _ in questions]))
+    if cycle:
+        fail("questions", "the questions wait on each other in a cycle, %s, so none of them can be first"
+                          % " waits on ".join(cycle))
     if not failed("questions"):
         from collections import Counter as _QC
         live = [fm for _, fm, _ in questions

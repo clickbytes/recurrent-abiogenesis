@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.35**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.36**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -573,3 +573,18 @@ Every one of the 52 entries says whether the statement written in it is in the s
 - **[work] The list covers three sections and says so.** Section 4.2's rates, Section 3.4's genome sizes, the figures of Section 9.1's table of required q and Section 16's numbers are not in it, and the check cannot say what is missing. The way to extend it is to add entries; the validator then holds each.
 - **[work] The listing is one direction.** A number added to the prose and left out of the file is not caught, which Section 19.2c says. A check in the other direction would have to find every numeral in a section and decide which are quoted from a source and which are the paper's own, and that is not a rule a script holds.
 - **[work] Conjectures and questions** quote figures too, and Q-032 already says of two of its own that they are at second hand. They are not in this list.
+
+
+## Stage four of the plan of version 5.31: the programme, and the graph (version 5.36)
+
+Q-046, Q-047 and Q-048 hold steps 2, 1 and 6; the graph of questions has no cycle and the validator refuses one. What it leaves:
+
+- **[work] Step 2 is specified and not run (Q-046).** The comparison with the three RNAs of CMV-Fny needs a local alignment, and `analysis/satellite_comparison.py` is a global one; writing the local one is an afternoon's work in the standard library. The host screen needs the four assemblies, whose sizes were not measured, and a scan for 16-nucleotide words that Python can do for gigabases only slowly; the arithmetic is two orders of magnitude of patience, not a barrier. The comparison with the helper is the cheap half and is the first thing to run, in its own version, with the thresholds as written.
+- **[blocked] The second instance of step 2, GSE63586,** stays blocked by the depositors' contradiction in the metadata, as before.
+- **[work] Step 3 is held by arithmetic and by no measurement.** Supplement B has the error-load calculation; no question asks for the error rate of any class, the programme's step is to set genome length against the inverse of the rate and to measure it first for obelisks. Q-047 touches the rate only as a clock. A question for it would be a fifth for the programme, and Q-030 is the reason it is not added here: the record grows faster than it is tested.
+- **[work] Step 5 is held in half.** Q-041 asks how hard anyone has looked for a code that does not derive from the standard one; nothing holds the other half, the size distribution of all known replicators against whether each proofreads or borrows a ribosome.
+- **[work] Step 7 is held by nothing that runs it.** Q-037 and Q-043 ask about the catalogue and the unplaced, Q-019 about the pipeline; none screens the public metagenomes for coherent sequence without ribosomal, universal or viral hallmark genes, which is the step.
+- **[work] Whether Q-001 waits on six questions.** Q-013, Q-018, Q-029 and Q-030 declare that they block it and Q-001's own file did not. Either their `blocks` are meant, and the central question sits last in the work order, or some of them mean *informs* and the word is wrong. Reading each of the four is the way to know.
+- **[work] A `blocks` declared on one side and not the other is not reported.** The validator now reads both, which makes the omission harmless to the order and still invisible to a reader of the file.
+- **[work] Q-047's worry about step 1 is a worry.** Figure 7's caption already demoted step 1 in prose; if the result is that few clades can be dated, the table of steps should say so, in its own pass.
+- **[decide] Whether the hits of steps 1 and 2 are the ones the paper wants.** Step 1's is "younger than 100,000 years", which may be met by a rate alone; step 2's is a replicon with no precursor that replicated where the method would have found one, whose power is the limit of the threshold. Step 2 has been named since version 2.1, and neither hit has been reread against a number.

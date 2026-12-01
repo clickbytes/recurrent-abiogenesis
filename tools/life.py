@@ -357,10 +357,10 @@ def cmd_blocked(args):
     qs = {a["id"]: a for a in index.values() if a["kind"] == "question"}
     order, placed = [], set()
     remaining = dict(qs)
+    pre = atoms.question_prerequisites([q["fields"] for q in qs.values()])
     while remaining:
         ready = [q for q in remaining.values()
-                 if all(b in placed or b not in qs
-                        for b in atoms.aslist(q["fields"], "blocked_by"))]
+                 if all(b in placed or b not in qs for b in pre[q["id"]])]
         if not ready:
             order += [("cycle", q) for q in sorted(remaining, key=str)]
             break
@@ -377,8 +377,8 @@ def cmd_blocked(args):
             continue
         f = q["fields"]
         left = q["body"].count("- [ ]")
-        blocked_by = atoms.aslist(f, "blocked_by")
-        blocks = atoms.aslist(f, "blocks")
+        blocked_by = sorted(pre[q["id"]])
+        blocks = sorted(t for t, p in pre.items() if q["id"] in p)
         bits = []
         if blocked_by:
             bits.append("after " + ",".join(blocked_by))

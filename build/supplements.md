@@ -537,6 +537,17 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.36
+
+| Change | Cut |
+| --- | --- |
+| **The graph of questions had a cycle, and nothing reported it.** Q-001, the central question of the paper, was blocked by Q-017, and Q-017 by Q-001. With Q-007 and Q-010, which wait on Q-001, they were absent from the work order `life blocked` prints, which showed the cycle as a word and went on; the validator did not mention it. The edge from Q-017 to Q-001 was the wrong one, because Q-017's first step needs paired data and not Q-001's answer, and it is cut and the reason written in Q-017. The validator now refuses a cycle and names it, `life blocked` and the validator read one function, and putting the edge back is seen to fail | neutral |
+| **Read from both sides, Q-001 waits on six questions and not two.** The work order used only `blocked_by`, and Q-013, Q-018, Q-029 and Q-030 declare `blocks: [Q-001]` without Q-001 declaring it back. The edge is one edge, said from either end, and the six are now the prerequisites it shows. Whether it really waits on all six is not decided here | neutral |
+| **Three steps of the search programme had no question.** Step 2, the precursor search for the satellite RNA of 2009, now has Q-046; step 1, dating, has Q-047; step 6, the census of doubled core systems, has Q-048. Each says why no existing question holds it. Steps 3, 5 and 7 are held only in part, and `TODO.md` says what each lacks, without new identifiers | neutral |
+| **Step 2's thresholds and prediction are written before the comparison was looked at.** A local alignment of 40 nucleotides at 85 percent identity, against the three RNAs of the helper CMV-Fny, whose GenBank headers were read on 1 December 2026, and against four tobacco assemblies; the prediction is that there is none. Section 23.1 found 306 of 318 internal positions identical to a known satellite, so a hit would be a statement about the family and not about this appearance. The comparison itself was not run | neutral |
+| **A feasibility probe of the host genome failed, and how is recorded.** NCBI's BLAST service on the whole-genome-shotgun database restricted to tobacco, asked with a decoy of random nucleotides so that the test could not see the result, stayed in the state WAITING for 617 seconds and was abandoned. None of the assemblies is named for Ky 14, the cultivar of the experiment, so an absence in them is an absence in another cultivar | neutral |
+| **Step 1's hit may not discriminate.** A rate as fast as the within-host rates the paper cites may make nearly any clade that can still be aligned younger than 100,000 years, so the criterion would be met by a rate and not by an origin. Q-047 records this as a worry and not as a result, since it depends on whether a within-host rate may be applied to a lineage | neutral |
+
 #### Version 5.35
 
 | Change | Cut |
@@ -1473,7 +1484,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-22 of the 37 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+25 of the 40 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -2214,6 +2225,10 @@ Not asked anywhere in this paper before version 3.2, and it bears directly on ev
 #### Caveat
 
 Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation.
+
+#### Dependency corrected in version 5.36
+
+Until version 5.36 this question declared itself blocked by Q-001, while Q-001 declared itself blocked by this one. **That was a cycle, and it kept both, with Q-007 and Q-010 that wait on Q-001, out of the work order that `life blocked` prints.** One edge was wrong and it was this one. The first step here is to track a candidate RNA and its host together where paired data exist, and that needs the paired data and not the answer to Q-001; the edge in the other direction is the true one, because what Q-001 would record as an appearance cannot be read until this question has said whether the RNA or its host is the thing that rose. The declaration `blocked_by: [Q-001]` is removed, `blocks: [Q-001]` is added so that the two files say the same thing, and the validator now refuses a cycle in the graph of questions.
 
 ### Q-018 · Which appearance events survive a change in the definition of a lineage?
 
@@ -3621,3 +3636,128 @@ Q-039 asks whether any object satisfies all four links of invisibility. If the a
 This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases.
 
 And the asymmetry runs the other way too. Three of the seven closed because wider sampling found relatives, which is the fate this paper expects for its own best entries; nothing in this question makes that less likely.
+
+### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
+
+**Status:** proposed · **Needs:** data · **Threads:** T-03, T-06
+
+#### The question
+
+Step 2 of the programme (Section 18.1) asks that the one case whose sequence is public, the satellite RNA of cucumber mosaic virus that appeared after serial passage in 2009 and is deposited as GenBank DQ975201.1 (Hajimorad, Ghabrial and Roossinck 2009), be compared "with every known satellite of cucumber mosaic virus, with the helper virus and with the tobacco genome, at thresholds fixed beforehand". Section 23.1 did the first of the three and found the satellite 96 percent identical across its internal region to a known one. **The helper virus and the host genome have not been compared**, and the programme has named them since version 2.1.
+
+What the abstract of the paper says was passaged is the progeny of molecularly cloned CMV-Fny, in *Nicotiana tabacum* cv. Ky 14, under greenhouse conditions, and that a satellite emerged after at least eight successive transfers of Fny and none after eleven of a second strain. So the helper is Fny and the host a tobacco cultivar. The question is whether any stretch of the satellite derives from either.
+
+#### Why no existing question holds it
+
+Nothing holds step 2 itself. Q-001 asks for rates of appearance and Q-017 asks whether an RNA or its host is appearing; Q-016 asks what distinguishes an RNA that sustains generations; Q-027 asks how many unrecognised events of this kind the literature holds; Q-039 would carry a complete row "to step 2 of the programme as the precursor search it calls for, and nothing more", which assumes the step is somewhere. It is in one row of a table in Section 18.1 and in Section 23.1, which reports the comparison with the satellites and leaves the other two. That is how the paper's own rule fails: Section 23.3 says no new record or section may enter while a comparison already named in the programme stands undone, and this one stood undone from version 2.1.
+
+The question is asked as a question, and not left as a task, because the thresholds must be written down before the comparison is looked at (CLAUDE.md, the third obligation), and a record is where they are kept.
+
+#### Thresholds, fixed before any comparison (1 December 2026)
+
+**The query.** DQ975201.1 positions 11 to 328, 318 nucleotides, the region Section 23.1 uses, which leaves out the first ten and last eight positions that derive from the depositors' primers. Both strands.
+
+**A. The helper virus.** The three genomic RNAs of CMV, strain Fny, as deposited: D00356 (RNA 1, 3,357 nt), D00355 (RNA 2, 3,050 nt) and D10538 (RNA 3, 2,216 nt). The GenBank headers of all three give the strain as Fny; they were read on 1 December 2026. Method: local alignment, both strands, match +2, mismatch -3, gap opening -5, gap extension -2.
+
+**B. The host genome.** The tobacco assemblies of NCBI that name a chromosome or scaffold level: GCF_000715075.1 (ASM71507v2), GCF_000715135.1 (Ntab-TN90), GCA_000715095.1 (Ntab-BX) and GCA_062076612.1 (ASM62076612v1). **None of these is named Ky 14, the cultivar of the experiment,** and the paper's own statement of what the plants were is the only record of it. Method: every overlapping 16-nucleotide word of the query on both strands, found exactly in each assembly; each word hit is extended by the local alignment of A over 150 nucleotides each way.
+
+**C. What counts as a candidate precursor.** A local alignment of at least 40 nucleotides at at least 85 percent identity (identical columns over all columns, gaps counted), and, for B, containing an exact run of 16. At that length and identity the expected number of chance alignments is far below one against the three RNAs of the helper and still below one against several gigabases of host, apart from repeats, which a transposon family would supply by the thousand. That is a binomial estimate with a chance match of one in four, and not a simulation. **Everything shorter or less identical is reported and is not counted.**
+
+**D. What is recorded separately**, as the rule of Section 4.3 requires: whether any candidate found was itself a replicator.
+
+#### The prediction, written before the comparison was looked at
+
+**None.** No candidate precursor in the helper and none in any host assembly, other than possibly a stretch that matches a repeat family, which would be reported and examined as such and not as an ancestor. The reason: Section 23.1 found 306 of 318 internal positions identical to the satellite WL, so a stretch derived from the helper or the host would have to lie in the 12 that differ, or to be shared with WL as well. A hit would therefore be a statement about the **family** of CMV satellites and not about this appearance, and it would not date the family. A short similarity of the satellite's ends to the helper's is a thing to be expected of an RNA that is copied by the helper's replicase, and is not a precursor at 40 nucleotides; that expectation is not checked here, and no source for it has been read in this repository.
+
+#### What was tried to make it feasible, and how it failed (1 December 2026)
+
+- **The NCBI BLAST web service,** blastn on the whole-genome-shotgun database restricted to *Nicotiana tabacum* (taxid 4097), asked with a decoy of 336 random nucleotides (seeded, so that the test could not see the real result). The job stayed in the state WAITING for 617 seconds, forty polls at fifteen-second intervals, and was abandoned without a result. A shared queue is not a route that completes inside a pass; it may complete later, and nothing was learned about the real query.
+- **The direct route** is to take the four assemblies and scan them locally for the 16-nucleotide words. Not tried: their sizes were not measured here, and the programme's figure for the genome, about 4.5 gigabases, was not checked.
+- **The existing method,** `analysis/satellite_comparison.py`, is a global alignment of records of a few hundred nucleotides and does not serve for the host.
+
+#### What would close it
+
+The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as **"no stretch of 40 nucleotides at 85 percent was found in the helper or in these four assemblies of other cultivars"**, and is not a statement that the satellite has no precursor.
+
+#### Where it stands
+
+Not run. The thresholds and the prediction above were written on 1 December 2026 before any comparison of the real query was made.
+
+#### Steps
+
+- [x] Thresholds, method and prediction recorded before the comparison
+- [ ] The query compared with the three genomic RNAs of CMV-Fny
+- [ ] The query's 16-nucleotide words searched in the four assemblies
+- [ ] Each candidate examined for whether it is itself a replicator
+- [ ] The result entered in Section 23.1, whichever way it comes out
+
+#### Caveat
+
+The second instance of step 2, the series GSE63586, is not in this question: it is blocked by a contradiction in the depositors' metadata that only they can resolve, and `TODO.md` holds it. The paper's own helper was a molecularly cloned derivative of Fny and the public records may differ from it at some positions, so the identity of a hit has to be read with that in mind. A reference of another cultivar cannot show that a locus is absent from Ky 14. And the threshold has the limit of every threshold: a precursor diverged by more than 15 percent over 40 nucleotides is not seen by it, and that limit belongs to any negative result.
+
+### Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
+
+**Status:** proposed · **Needs:** data · **Threads:** T-03, T-10
+
+#### The question
+
+Step 1 of the programme (Section 18.1) is "Date the clades of obelisks, viroid-like RNAs and mycoviroids from time-stamped samples and host distribution", and a hit would be "any clade younger than 100,000 years". Figure 7's caption has already demoted it in prose, because the horizon of Section 14.1 means a young clade is produced by one old origin as readily as by a recent one. Nothing in the graph of questions dates anything, so the demotion was made without the step ever having been planned, and the step as written has a second difficulty: **a rate as fast as the ones this paper cites may make nearly any clade that can still be aligned younger than 100,000 years,** so the hit may not discriminate at all. That is a worry and not a result, since it depends on whether a within-host rate may be applied to a lineage. This question asks what step 1 can separate.
+
+#### Why no existing question holds it
+
+Q-001 asks for the rates at which lineages appear and disappear over an observation window of years, not for the age of a clade; Q-044 asks for the ratio of assumed to measured ages of lineages and the calibration behind each, which would include any clade dated here but is not specific to these classes or their rate; Q-011, closed, asked whether the number of origins is identifiable from sequence, and its answer, that the models differ at every finite branch length and that what decays is the power of a fixed test, is the reason this question can be put in terms of the power of a date and not its truth.
+
+#### What would close it
+
+For each named clade, one row: how many sequences are held and under which accessions; the largest distance within the clade; a substitution rate measured in that class, with its source and the level it was read at, or none; the age bound that follows, written as the distance over twice the rate; and **the horizon**, the age beyond which the sequence cannot say, from Section 14.1. A row is *dated* where the bound lies below the horizon and *bounded from below only* where it does not. The rates this paper holds are a within-host population measurement for a viroid, 6.7 to 9.6 x 10^-4 per site per year, and three regions of hepatitis delta, 1.11 to 4.55 x 10^-3 (Supplement I.1, from the audit of version 2.6); neither is a rate across a lineage, and whether one may be used for the other is part of the question.
+
+The answer has two shapes and either is a result. If few clades are dated, step 1 cannot be run on these classes and the paper should say so where it lists the step. If many are dated and all are young, it is the criterion that fails, because it would be met by a rate and not by an origin.
+
+#### Where it stands
+
+Not run. The obelisk sequences are public (Zheludev et al. 2024); sequence sets for viroid-like RNAs and mycoviroids have not been looked for in this question. No clade has been assembled here, and no horizon has been computed for any class. The rate of the obelisks, which step 3 asks for, is not measured.
+
+#### Steps
+
+- [ ] The clades named, with the accessions each rests on
+- [ ] For each, the largest within-clade distance and a rate with its source, or none
+- [ ] The horizon of Section 14.1 computed per class and not once
+- [ ] Each clade marked dated or bounded from below only
+- [ ] Whether the hit of step 1 can be met by a rate alone, stated for each class
+- [ ] Figure 7's caption brought to what the result is, in its own pass
+
+#### Caveat
+
+A within-host rate applied to a lineage is an assumption, and a molecular clock for a recombining or host-switching RNA may not exist at all. Nothing in this question dates an origin: it dates, or fails to date, a clade, and a clade is what is left of descent after the horizon.
+
+### Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
+
+**Status:** proposed · **Needs:** data · **Threads:** T-07, T-08
+
+#### The question
+
+Step 6 of the programme (Section 18.1) is a "census of core cellular systems that exist in two unrelated versions; search near the root for genes entering from outside the tree", and a hit is "more doubled systems than replication alone". Conjecture W9, that LUCA had neighbours of separate origin, names the census as its test, and the programme lists the step for W8 as well, that there was never a single LUCA. **No question holds it.** The one doubled system the literature this repository has read states is the replication machinery: the abstract of Leipe, Aravind and Koonin (1999) says that several core components of the bacterial replication machinery are "unrelated or only distantly related" to the functionally equivalent components of the archaeal and eukaryotic one, "in sharp contrast" to transcription and translation, whose principal proteins are highly conserved. The census asks whether replication is the only one.
+
+#### Why no existing question holds it
+
+Q-015, closed, asked whether the number of distinct architectures saturates while sequences accumulate, which is a count of folds and not of systems; Q-035 asks whether new genes form inside existing genomes; Q-036 asks what stands next to each not-yet-living structure on the living side. None counts systems that exist twice in unrelated versions in cells whose descent from one ancestor is not in dispute. Step 6 is the programme's step for W8 and W9, and it has no place to be kept.
+
+#### What would close it
+
+A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or inferred from the absence of a sequence match, which Q-045's distinction between a relative found and an ancestor found applies to. Then the count against replication alone. **The candidate systems are named here from memory and not from a source read in this repository, and are marked so:** membrane lipid stereochemistry, cell division, the packaging of the chromosome, and the machinery of DNA repair. None has been read for this question.
+
+#### Where it stands
+
+Not run. The only doubled system with a source read here is replication, at the level of an abstract.
+
+#### Steps
+
+- [ ] The list of core systems fixed before any is classified, with the reason for each
+- [ ] Each system classified, with a source and its reading level, and structure told from sequence
+- [ ] The search near the root for genes entering from outside the tree set out as its own part
+- [ ] The count against replication alone stated, whichever way it comes out
+- [ ] Conjectures W8 and W9 brought to what it shows, in their own pass
+
+#### Caveat
+
+Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.

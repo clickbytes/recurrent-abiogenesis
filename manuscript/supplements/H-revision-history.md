@@ -8,6 +8,17 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.36
+
+| Change | Cut |
+| --- | --- |
+| **The graph of questions had a cycle, and nothing reported it.** Q-001, the central question of the paper, was blocked by Q-017, and Q-017 by Q-001. With Q-007 and Q-010, which wait on Q-001, they were absent from the work order `life blocked` prints, which showed the cycle as a word and went on; the validator did not mention it. The edge from Q-017 to Q-001 was the wrong one, because Q-017's first step needs paired data and not Q-001's answer, and it is cut and the reason written in Q-017. The validator now refuses a cycle and names it, `life blocked` and the validator read one function, and putting the edge back is seen to fail | neutral |
+| **Read from both sides, Q-001 waits on six questions and not two.** The work order used only `blocked_by`, and Q-013, Q-018, Q-029 and Q-030 declare `blocks: [Q-001]` without Q-001 declaring it back. The edge is one edge, said from either end, and the six are now the prerequisites it shows. Whether it really waits on all six is not decided here | neutral |
+| **Three steps of the search programme had no question.** Step 2, the precursor search for the satellite RNA of 2009, now has Q-046; step 1, dating, has Q-047; step 6, the census of doubled core systems, has Q-048. Each says why no existing question holds it. Steps 3, 5 and 7 are held only in part, and `TODO.md` says what each lacks, without new identifiers | neutral |
+| **Step 2's thresholds and prediction are written before the comparison was looked at.** A local alignment of 40 nucleotides at 85 percent identity, against the three RNAs of the helper CMV-Fny, whose GenBank headers were read on 1 December 2026, and against four tobacco assemblies; the prediction is that there is none. Section 23.1 found 306 of 318 internal positions identical to a known satellite, so a hit would be a statement about the family and not about this appearance. The comparison itself was not run | neutral |
+| **A feasibility probe of the host genome failed, and how is recorded.** NCBI's BLAST service on the whole-genome-shotgun database restricted to tobacco, asked with a decoy of random nucleotides so that the test could not see the result, stayed in the state WAITING for 617 seconds and was abandoned. None of the assemblies is named for Ky 14, the cultivar of the experiment, so an absence in them is an absence in another cultivar | neutral |
+| **Step 1's hit may not discriminate.** A rate as fast as the within-host rates the paper cites may make nearly any clade that can still be aligned younger than 100,000 years, so the criterion would be met by a rate and not by an origin. Q-047 records this as a worry and not as a result, since it depends on whether a within-host rate may be applied to a lineage | neutral |
+
 #### Version 5.35
 
 | Change | Cut |

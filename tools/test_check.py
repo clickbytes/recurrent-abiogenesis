@@ -288,6 +288,11 @@ CASES = [
     dict(check="statement", rel="manuscript/EXPECT.json",
          find='"found in part": 8', repl='"found in part": 9',
          says="for the entries, EXPECT.json says"),
+    # Version 5.36: the questions may not wait on each other in a cycle. Q-017 stood in one with
+    # Q-001 until this version; the case puts the edge back.
+    dict(check="questions", rel="questions/Q-017.md",
+         find="blocks: [Q-001]\nblocked_by: []", repl="blocks: [Q-001]\nblocked_by: [Q-001]",
+         says="wait on each other in a cycle"),
     # Version 5.35: the numbers in the paper's own sentences. Each break is on a field name or a
     # value that is unique to one number, so that it keeps testing when another is added.
     dict(check="numbers", rel="manuscript/NUMBERS.json",
