@@ -6,8 +6,8 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 26 |
-| `abstract` | 157 |
+| `full text` | 27 |
+| `abstract` | 156 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 38 |
@@ -187,7 +187,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`mcdermott2015`** — McDermott, J. M. et al. (2015). Pathways for abiotic organic synthesis at submarine hydrothermal fields. Proc Natl Acad Sci U S A 112, 7668-7672. `[abstract]`
 - **`mckellar2026`** — Deltaviruses spread through a viral Trojan Horse `[abstract]`
 - **`menez2018`** — Menez, B. et al. (2018). Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere. Nature 564, 59-63. `[abstract]`
-- **`meng2025`** — Meng, Y. et al. (2025). Prebiotic synthesis of organic molecules by microlightning in water microdroplets. Sci. Adv. 11, eadt8979. (dagger) `[abstract]`
+- **`meng2025`** — Meng, Y. et al. (2025). Prebiotic synthesis of organic molecules by microlightning in water microdroplets. Sci. Adv. 11, eadt8979. (dagger) `[full text]`
 - **`mercier2013`** — Mercier, R. et al. (2013). Excess membrane synthesis drives a primitive mode of cell proliferation. Cell 152, 997-1007. `[abstract]`
 - **`metzger2016`** — Metzger, M. J. et al. (2016). Widespread transmission of independent cancer lineages within multiple bivalve species. Nature 534, 705-709. `[abstract]`
 - **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)

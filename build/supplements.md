@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.71
+
+| Change | Cut |
+| --- | --- |
+| **Clue 1.4 is found, on a full text.** The open full text of the Science Advances paper on water microdroplets, held in the repository, says that spraying water into a mixture of nitrogen, methane, carbon dioxide and ammonia gives hydrogen cyanide, glycine and uracil, and checks the uracil by tandem mass spectrometry. The abstract does not name uracil, which is why version 5.69 found the clue in part; that comparison stays in the record. Counts of the mark: found 31 to 32, found in part 43 to 42, not compared 7, none differs. Reading level of `meng2025` raised to full text, on the passages that bear on the clue and not every section | neutral |
+
 #### Version 5.70
 
 | Change | Cut |

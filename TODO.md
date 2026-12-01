@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.70**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.71**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -954,4 +954,4 @@ Five of the twelve entries without an identifier have one now (`aguerayarcas2024
 
 - Clues 2.6 (found), 4.8 and 1.4 (found in part) are compared; seven clues remain *not compared*.
 - ~~**[work] The abstracts of `ghafari2021` and `kiguchi2025` are held and their clues (10.5, and 4.5 and 6.2) are not re-compared.**~~ **Done in version 5.70;** all three stay found in part and both entries are read as abstracts.
-- **[work] Clue 1.4 states *uracil* and its source's abstract does not.** The full text, or a correction of the clue to what the abstract says, is a pass of its own.
+- ~~**[work] Clue 1.4 states *uracil* and its source's abstract does not.**~~ **Done in version 5.71:** the open full text names uracil and the clue is found; no correction was owed.
