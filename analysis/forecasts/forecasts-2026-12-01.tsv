@@ -1,0 +1,98 @@
+question	weight	branch	probability	cut	ground
+Q-001	3	a rate indistinguishable from zero against a stated floor: an upper bound	0.60	neutral	one event in 68.6 donor-years so far, and it has fallen at every check
+Q-001	3	appearances that all trace to another host or to a level below the floor	0.30	against	three of six zeros examined held reads
+Q-001	3	at least one appearance that survives every control and traces to nothing	0.10	for	the project's own record: no closed case has gone this way
+Q-004	2	no self-propagating protein state found above the floor	0.55	neutral	no such screen has been run; absence is the usual first result
+Q-004	2	one found and traced to cells	0.35	neutral	amyloids of cellular origin are common
+Q-004	2	one found that transfers serially and traces to no cell	0.10	for	judgement
+Q-005	2	few labelled particles without assignable sequence, under five percent	0.50	against	judgement
+Q-005	2	many, explained by extraction	0.40	neutral	extraction losses are documented in the other manuscript's borehole case
+Q-005	2	many, unexplained after controls	0.10	for	judgement
+Q-006	2	a mirror-image polymer is lost at an early stage of the pipeline	0.80	for	pipelines select by enzymes and similarity, which a mirror polymer fails
+Q-006	2	it is detectable at a stated abundance	0.20	against	judgement
+Q-007	2	no detector free of the assumption with a measured recall	0.70	neutral	none is known to the records
+Q-007	2	one is specified and its recall measured	0.30	for	judgement
+Q-008	1	no bound on the rate for any epoch can be had from the record	0.75	neutral	Q-011 closed on the same ground: not identifiable
+Q-008	1	a bound for at least one epoch	0.25	neutral	judgement
+Q-009	2	the two effects of the biosphere cannot be separated with data in reach	0.70	neutral	Section 25.2: every S has a C consistent with the same measurement
+Q-009	2	separated, and consumption dominates	0.20	against	the standard view
+Q-009	2	separated, and supply dominates	0.10	for	judgement
+Q-010	3	no precursor and product captured in one series	0.90	neutral	needs the field and a laboratory; nothing is planned
+Q-010	3	captured, and the precursor replicated	0.07	against	base rate of closed cases
+Q-010	3	captured, and the precursor did not replicate	0.03	for	base rate of closed cases
+Q-013	2	the counts the paper relies on survive a sweep of cutoffs	0.50	against	judgement
+Q-013	2	they depend on the cutoff	0.50	for	thresholds are set by convention
+Q-014	1	no depth gradient, or data too thin	0.80	neutral	judgement
+Q-014	1	a gradient explained by biomass or contamination	0.15	against	judgement
+Q-014	1	a gradient that follows flow and is not explained	0.05	for	judgement
+Q-016	2	stays unresolved without a laboratory	0.60	neutral	two runs gave ratios of 2.27 and 0.41
+Q-016	2	continued transcription or an artefact of the library	0.25	against	the second run reversed the first
+Q-016	2	products shown to template a second round	0.15	for	judgement
+Q-017	3	the host explains the appearance	0.45	against	the usual explanation of a first detection
+Q-017	3	cannot be told with the paired data that exist	0.35	neutral	judgement
+Q-017	3	a new association the host does not explain	0.20	for	judgement
+Q-018	2	few appearance events survive every clustering rule	0.60	against	events at the edge of a threshold are definitional
+Q-018	2	most survive	0.40	neutral	judgement
+Q-019	2	the pipeline recovers a known target and fails to discover it blind	0.65	for	Line 6; the obelisks were missed in data already held
+Q-019	2	it discovers blind	0.35	against	judgement
+Q-020	3	every pipeline has conditions in which a presence reads as an absence	0.85	neutral	three of six zeros examined in Q-001 held reads
+Q-020	3	zeros can be trusted above a stated depth	0.15	neutral	judgement
+Q-021	1	the full texts are not obtained	0.60	neutral	four routes failed; needs access
+Q-021	1	obtained, and the controls do not exclude contamination	0.25	against	the later literature treats such products as contaminants
+Q-021	1	obtained, and the controls hold	0.15	for	judgement
+Q-022	3	the experiment is not run	0.85	neutral	needs a laboratory; nobody is engaged
+Q-022	3	run, and indistinguishable from the background at a stated floor	0.10	neutral	judgement
+Q-022	3	run, and a rate above the background	0.05	for	judgement
+Q-023	1	no shared property beyond being short and structured	0.60	neutral	judgement
+Q-023	1	a shared structural class or motif	0.40	for	judgement
+Q-026	2	exposure is computable and too small to bound any class not built on DNA	0.80	for	analysis/exposure.py: required detection probabilities of 5.5 to 219 against a maximum of 1
+Q-026	2	large enough to bound one	0.20	against	judgement
+Q-027	1	a few more candidates, none with controls	0.60	neutral	two passes found candidates and no controlled case
+Q-027	1	none further	0.30	neutral	judgement
+Q-027	1	one with controls showing a template from a non-replicating precursor	0.10	for	judgement
+Q-029	2	a criterion separates a beginning from the permitting of a capacity	0.60	neutral	Section 1.4's four meanings already do part of it
+Q-029	2	no criterion does, and the category goes	0.40	against	judgement
+Q-030	2	a falsifier can be written for at least three quarters of the 81 clues	0.50	neutral	judgement
+Q-030	2	more than a quarter have none that present data could meet	0.50	against	29 of 81 clues have no discriminating power
+Q-031	1	the observation is not made	0.90	neutral	needs travel, equipment and a season
+Q-031	1	made, and a boundary forms around matter already there	0.07	neutral	judgement
+Q-031	1	made, and none forms	0.03	neutral	judgement
+Q-032	3	no natural object has been followed keeping a property through the replacement of its material	0.85	against	Q-036: measured for none of eight
+Q-032	3	one has, in a published series	0.15	for	judgement
+Q-033	2	removal dominates: a beginning is lost before its capacity is tested	0.45	against	an unprotected molecule lasts minutes where a protected one lasts an hour (Q-036, version 5.88)
+Q-033	2	cannot be told with data in reach	0.40	neutral	no loss rate exists for sediment
+Q-033	2	incapacity dominates	0.15	for	judgement
+Q-034	1	the two are a step of integration, and the question closes on Section 3	0.70	neutral	the reading Section 3 already takes
+Q-034	1	a different limit on heredity, which becomes a conjecture	0.30	neutral	judgement
+Q-035	1	a rate of gene birth with its denominator has been measured in some lineage	0.80	neutral	judgement; it would reach the second meaning of new only
+Q-035	1	none has	0.20	neutral	judgement
+Q-036	3	no object is found with a crossing between two steps measured in it	0.85	against	five passes: the two halves are in two different models
+Q-036	3	one is found in the literature	0.15	for	judgement
+Q-037	1	the measured result stands: the catalogue divides more than it joins	0.90	neutral	49 divisions against 17 unions, measured
+Q-037	1	the equivalent for other codes reverses it	0.10	neutral	judgement
+Q-038	3	likeness is nested, as descent leaves it	0.65	against	base rate of closed cases; wider sampling has found relatives
+Q-038	3	cannot be told: the sequences are too short or saturated	0.20	neutral	the horizon of Section 14.1
+Q-038	3	flat beyond what form and composition give	0.15	for	judgement
+Q-039	3	no object has all four links	0.90	against	0 of 21 in the first table, the age missing for every one
+Q-039	3	one has	0.10	for	judgement
+Q-040	2	most shared features are inherited or frozen, not forced by chemistry	0.50	against	judgement
+Q-040	2	several major ones are forced or probable	0.50	for	judgement
+Q-041	2	the surveys of codes assume the standard one and could not find a code not derived from it	0.75	for	clue 4.4's source screens for reassignments of a given code
+Q-041	2	they could have found it and did not	0.25	against	judgement
+Q-042	2	structures recovered twice stay in the tens of nucleotides	0.70	neutral	first pass on published selections
+Q-042	2	length is the wrong variable and abundance per motif is the right one	0.15	neutral	two motifs of similar size reached with very different ease
+Q-042	2	one of over a hundred nucleotides is recovered twice	0.15	against	judgement
+Q-043	1	the measured result stands for this catalogue	0.85	neutral	measured in version 5.38
+Q-043	1	another code's catalogue differs	0.15	neutral	judgement
+Q-044	2	fewer than five lineages are found with both ages, too few to say	0.60	neutral	the first pass found one pair
+Q-044	2	a systematic excess of assumed over measured age	0.30	for	the time-dependent rate effect in clue 10.5's sources
+Q-044	2	no excess	0.10	against	judgement
+Q-045	2	at least one closure rests on a method that cannot tell descent from convergence	0.50	for	one of seven was reopened in version 5.60
+Q-045	2	every remaining closure discriminates	0.50	against	judgement
+Q-046	1	no precursor in the cultivar of the experiment either	0.85	neutral	none in the helper or four assemblies; an absence is expected beyond two centuries
+Q-046	1	a precursor is found	0.15	against	judgement
+Q-047	2	every clade that can be dated is bounded below a thousand years	0.80	neutral	the prediction recorded in version 5.64
+Q-047	2	no clade can be assembled or given a rate	0.15	neutral	no rate is held for obelisks or mycoviroids
+Q-047	2	a clade is bounded above a hundred thousand years	0.05	against	needs a rate 179 to 1,213 times lower
+Q-048	2	more core systems than replication exist in two unrelated versions	0.60	for	membrane lipids are a second case in the paper's own clues
+Q-048	2	replication alone	0.40	against	judgement

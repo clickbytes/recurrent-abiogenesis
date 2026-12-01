@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.91**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.92**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1168,3 +1168,13 @@ Written out on 1 December 2026 at the author's request. This section is the plan
 ### When it is fit to send
 
 To a specialist for criticism, now. As a preprint, after items 1 to 3 of the second part, the second reading of the register, and the answers to decisions 1 and 2.
+
+
+## Forecasts for every live question (version 5.92)
+
+`python analysis/forecasts.py` prints them; the data are `analysis/forecasts/forecasts-2026-12-01.tsv`. Made at the author's request, before the decisions that had been waiting were taken.
+
+- **What they say.** Of 40 live questions, 7.9 are expected to come out for the hypothesis, 10.7 against, 21.4 neither. Of the nine of most weight, 0.9 for. No question is forecast to come out for the hypothesis as its most likely branch except those about what methods cannot see (Q-006, Q-019, Q-026, Q-041) and Q-048.
+- **What they are.** Judgements with their grounds, dated. In this session twelve parts of predictions written before data were settled: eight held and four failed, so no probability here should be read as firmer than that record allows.
+- **[work] Score them.** When a question closes, add `outcome` to its rows; the script prints a Brier score.
+- **[work] The sixteen live questions of the functional-memory track have no forecast.** A separate track with its own list; declared, not forgotten.

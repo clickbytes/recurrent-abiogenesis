@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.92
+
+| Change | Cut |
+| --- | --- |
+| **Every live question now has a dated forecast of its outcomes, and on them the hypothesis is expected to lose more often than it wins.** At the author's request: 40 questions, 97 branches, each with a probability, what it would do to the hypothesis, and the ground for the number. A probability is a judgement of 1 December 2026 and not a measurement; it is recorded so that it can be scored when a question closes. Expected to come out for the hypothesis: 7.9 of 40; against, 10.7; neither, 21.4. Of the nine questions of most weight: 0.9 for, 4.1 against, 4.0 neither | against |
+| The same file orders the work: uncertainty times weight over cost puts first, among what public data can reach, whether an appearing RNA is its host appearing (Q-017), the rate of appearance (Q-001), and whether likeness inside a group is nested or flat (Q-038) | neutral |
+
 #### Version 5.91
 
 | Change | Cut |

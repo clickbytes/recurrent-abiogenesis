@@ -1,0 +1,173 @@
+Forecasts of 1 December 2026 for the 40 live questions of the graph, 97 branches.
+A probability is a dated judgement with its ground, not a measurement.
+
+Every question: its branches, most likely first
+  Q-001  weight 3  cost 1  uncertainty 1.30 bits  index 3.89   At what rate do replicon lineages appear and disappear in nature?
+      0.60  neutral  a rate indistinguishable from zero against a stated floor: an upper bound
+      0.30  against  appearances that all trace to another host or to a level below the floor
+      0.10  for      at least one appearance that survives every control and traces to nothing
+  Q-004  weight 2  cost 4  uncertainty 1.34 bits  index 0.67   Does protein-state heredity occur outside cells?
+      0.55  neutral  no self-propagating protein state found above the floor
+      0.35  neutral  one found and traced to cells
+      0.10  for      one found that transfers serially and traces to no cell
+  Q-005  weight 2  cost 4  uncertainty 1.36 bits  index 0.68   How many particles are active but yield no reads?
+      0.50  against  few labelled particles without assignable sequence, under five percent
+      0.40  neutral  many, explained by extraction
+      0.10  for      many, unexplained after controls
+  Q-006  weight 2  cost 4  uncertainty 0.72 bits  index 0.36   Would a polymer of the other handedness be detectable at all, and at what abundance?
+      0.80  for      a mirror-image polymer is lost at an early stage of the pipeline
+      0.20  against  it is detectable at a stated abundance
+  Q-007  weight 2  cost 4  uncertainty 0.88 bits  index 0.44   Is there any detector that does not assume the answer?
+      0.70  neutral  no detector free of the assumption with a measured recall
+      0.30  for      one is specified and its recall measured
+  Q-008  weight 1  cost 1  uncertainty 0.81 bits  index 0.81   Has the rate ever been zero?
+      0.75  neutral  no bound on the rate for any epoch can be had from the record
+      0.25  neutral  a bound for at least one epoch
+  Q-009  weight 2  cost 1  uncertainty 1.16 bits  index 2.31   Does the biosphere raise or lower the rate, and can the two effects be separated?
+      0.70  neutral  the two effects of the biosphere cannot be separated with data in reach
+      0.20  against  separated, and consumption dominates
+      0.10  for      separated, and supply dominates
+  Q-010  weight 3  cost 5  uncertainty 0.56 bits  index 0.33   Can a precursor and its product be captured in one series of observations outside a fl
+      0.90  neutral  no precursor and product captured in one series
+      0.07  against  captured, and the precursor replicated
+      0.03  for      captured, and the precursor did not replicate
+  Q-013  weight 2  cost 1  uncertainty 1.00 bits  index 2.00   Are species boundaries in the simplest organisms set by data or by a threshold?
+      0.50  against  the counts the paper relies on survive a sweep of cutoffs
+      0.50  for      they depend on the cutoff
+  Q-014  weight 1  cost 1  uncertainty 0.88 bits  index 0.88   Could origination happen deep in the crust, with slow transport explaining the geograp
+      0.80  neutral  no depth gradient, or data too thin
+      0.15  against  a gradient explained by biomass or contamination
+      0.05  for      a gradient that follows flow and is not explained
+  Q-016  weight 2  cost 4  uncertainty 1.35 bits  index 0.68   What distinguishes an RNA that yields a single product from one that sustains successi
+      0.60  neutral  stays unresolved without a laboratory
+      0.25  against  continued transcription or an artefact of the library
+      0.15  for      products shown to template a second round
+  Q-017  weight 3  cost 1  uncertainty 1.51 bits  index 4.54   Is an RNA appearing, or is its host?
+      0.45  against  the host explains the appearance
+      0.35  neutral  cannot be told with the paired data that exist
+      0.20  for      a new association the host does not explain
+  Q-018  weight 2  cost 1  uncertainty 0.97 bits  index 1.94   Which appearance events survive a change in the definition of a lineage?
+      0.60  against  few appearance events survive every clustering rule
+      0.40  neutral  most survive
+  Q-019  weight 2  cost 1  uncertainty 0.93 bits  index 1.87   Can the pipeline discover the object, or only recover it when given its sequence?
+      0.65  for      the pipeline recovers a known target and fails to discover it blind
+      0.35  against  it discovers blind
+  Q-020  weight 3  cost 4  uncertainty 0.61 bits  index 0.46   Which presences and absences in the public data can be trusted?
+      0.85  neutral  every pipeline has conditions in which a presence reads as an absence
+      0.15  neutral  zeros can be trusted above a stated depth
+  Q-021  weight 1  cost 2  uncertainty 1.35 bits  index 0.68   What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establ
+      0.60  neutral  the full texts are not obtained
+      0.25  against  obtained, and the controls do not exclude contamination
+      0.15  for      obtained, and the controls hold
+  Q-022  weight 3  cost 4  uncertainty 0.75 bits  index 0.56   In a closed vessel, what is the rate at which a product becomes a template for a secon
+      0.85  neutral  the experiment is not run
+      0.10  neutral  run, and indistinguishable from the background at a stated floor
+      0.05  for      run, and a rate above the background
+  Q-023  weight 1  cost 1  uncertainty 0.97 bits  index 0.97   Do the laboratory products share a recognisable property?
+      0.60  neutral  no shared property beyond being short and structured
+      0.40  for      a shared structural class or motif
+  Q-026  weight 2  cost 1  uncertainty 0.72 bits  index 1.44   What is the effective exposure of every search ever run?
+      0.80  for      exposure is computable and too small to bound any class not built on DNA
+      0.20  against  large enough to bound one
+  Q-027  weight 1  cost 1  uncertainty 1.30 bits  index 1.30   How many unrecognised events of this kind lie in the enzymology literature?
+      0.60  neutral  a few more candidates, none with controls
+      0.30  neutral  none further
+      0.10  for      one with controls showing a template from a non-replicating precursor
+  Q-029  weight 2  cost 1  uncertainty 0.97 bits  index 1.94   Does conditional replication make this paper's category of an origin event incoherent?
+      0.60  neutral  a criterion separates a beginning from the permitting of a capacity
+      0.40  against  no criterion does, and the category goes
+  Q-030  weight 2  cost 1  uncertainty 1.00 bits  index 2.00   Should what was never done be a kind of record, and what else is the structure failing
+      0.50  neutral  a falsifier can be written for at least three quarters of the 81 clues
+      0.50  against  more than a quarter have none that present data could meet
+  Q-031  weight 1  cost 5  uncertainty 0.56 bits  index 0.11   On a soda lake shore watched through one re-flooding, does a boundary form around matt
+      0.90  neutral  the observation is not made
+      0.07  neutral  made, and a boundary forms around matter already there
+      0.03  neutral  made, and none forms
+  Q-032  weight 3  cost 1  uncertainty 0.61 bits  index 1.83   Has any single particle or microgel been watched keeping an activity while its active 
+      0.85  against  no natural object has been followed keeping a property through the replacement of its material
+      0.15  for      one has, in a published series
+  Q-033  weight 2  cost 1  uncertainty 1.46 bits  index 2.92   Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten b
+      0.45  against  removal dominates: a beginning is lost before its capacity is tested
+      0.40  neutral  cannot be told with data in reach
+      0.15  for      incapacity dominates
+  Q-034  weight 1  cost 1  uncertainty 0.88 bits  index 0.88   Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, o
+      0.70  neutral  the two are a step of integration, and the question closes on Section 3
+      0.30  neutral  a different limit on heredity, which becomes a conjecture
+  Q-035  weight 1  cost 1  uncertainty 0.72 bits  index 0.72   Is the formation of new genes inside existing genomes common, and which meaning of new
+      0.80  neutral  a rate of gene birth with its denominator has been measured in some lineage
+      0.20  neutral  none has
+  Q-036  weight 3  cost 4  uncertainty 0.61 bits  index 0.46   What stands next to each not-yet-living structure on the living side, and has any cros
+      0.85  against  no object is found with a crossing between two steps measured in it
+      0.15  for      one is found in the literature
+  Q-037  weight 1  cost 1  uncertainty 0.47 bits  index 0.47   When the catalogue of viruses and small replicators is revised, does it divide what it
+      0.90  neutral  the measured result stands: the catalogue divides more than it joins
+      0.10  neutral  the equivalent for other codes reverses it
+  Q-038  weight 3  cost 1  uncertainty 1.28 bits  index 3.84   Inside a group joined by its form, is the members' likeness nested, as descent leaves 
+      0.65  against  likeness is nested, as descent leaves it
+      0.20  neutral  cannot be told: the sequences are too short or saturated
+      0.15  for      flat beyond what form and composition give
+  Q-039  weight 3  cost 1  uncertainty 0.47 bits  index 1.41   Is there one object for which all four links of the invisibility route are documented 
+      0.90  against  no object has all four links
+      0.10  for      one has
+  Q-040  weight 2  cost 1  uncertainty 1.00 bits  index 2.00   Which features shared by all known life follow from chemistry, and which are inherited
+      0.50  against  most shared features are inherited or frozen, not forced by chemistry
+      0.50  for      several major ones are forced or probable
+  Q-041  weight 2  cost 1  uncertainty 0.81 bits  index 1.62   How hard has anyone looked for a genetic code that does not derive from the standard o
+      0.75  for      the surveys of codes assume the standard one and could not find a code not derived from it
+      0.25  against  they could have found it and did not
+  Q-042  weight 2  cost 4  uncertainty 1.18 bits  index 0.59   What is the longest functional structure recoverable twice from independent random poo
+      0.70  neutral  structures recovered twice stay in the tens of nucleotides
+      0.15  neutral  length is the wrong variable and abundance per motif is the right one
+      0.15  against  one of over a hundred nucleotides is recovered twice
+  Q-043  weight 1  cost 1  uncertainty 0.61 bits  index 0.61   Is being left unplaced a property of the object or of the effort spent on it, and does
+      0.85  neutral  the measured result stands for this catalogue
+      0.15  neutral  another code's catalogue differs
+  Q-044  weight 2  cost 1  uncertainty 1.30 bits  index 2.59   For every lineage with both an assumed and a measured age, what is the ratio, and what
+      0.60  neutral  fewer than five lineages are found with both ages, too few to say
+      0.30  for      a systematic excess of assumed over measured age
+      0.10  against  no excess
+  Q-045  weight 2  cost 1  uncertainty 1.00 bits  index 2.00   Of the candidates closed against a separate origin, what closed each, and could the cl
+      0.50  for      at least one closure rests on a method that cannot tell descent from convergence
+      0.50  against  every remaining closure discriminates
+  Q-046  weight 1  cost 1  uncertainty 0.61 bits  index 0.61   Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or i
+      0.85  neutral  no precursor in the cultivar of the experiment either
+      0.15  against  a precursor is found
+  Q-047  weight 2  cost 1  uncertainty 0.88 bits  index 1.77   Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their seque
+      0.80  neutral  every clade that can be dated is bounded below a thousand years
+      0.15  neutral  no clade can be assembled or given a rate
+      0.05  against  a clade is bounded above a hundred thousand years
+  Q-048  weight 2  cost 1  uncertainty 0.97 bits  index 1.94   How many core cellular systems exist in two unrelated versions, and are they more than
+      0.60  for      more core systems than replication exist in two unrelated versions
+      0.40  against  replication alone
+
+Expected number of the 40 questions that come out: for 7.9, against 10.7, neither 21.4
+Of the 9 questions of weight 3: for 0.9, against 4.1, neither 4.0
+Probability that at least one comes out for the hypothesis, IF the questions were independent (they are not, so this is too high):
+  among all: 1.000; among those of weight 3: 0.63
+Probability that every question of weight 3 comes out against or neither, on the same assumption: 0.37
+
+The order of work the index gives, questions this project can reach with public data or the repository alone (cost 1):
+  4.54  Q-017  weight 3  most likely (0.45, against): the host explains the appearance
+  3.89  Q-001  weight 3  most likely (0.60, neutral): a rate indistinguishable from zero against a stated floor: an upper bound
+  3.84  Q-038  weight 3  most likely (0.65, against): likeness is nested, as descent leaves it
+  2.92  Q-033  weight 2  most likely (0.45, against): removal dominates: a beginning is lost before its capacity is tested
+  2.59  Q-044  weight 2  most likely (0.60, neutral): fewer than five lineages are found with both ages, too few to say
+  2.31  Q-009  weight 2  most likely (0.70, neutral): the two effects of the biosphere cannot be separated with data in reach
+  2.00  Q-013  weight 2  most likely (0.50, against): the counts the paper relies on survive a sweep of cutoffs
+  2.00  Q-030  weight 2  most likely (0.50, neutral): a falsifier can be written for at least three quarters of the 81 clues
+  2.00  Q-040  weight 2  most likely (0.50, against): most shared features are inherited or frozen, not forced by chemistry
+  2.00  Q-045  weight 2  most likely (0.50, for): at least one closure rests on a method that cannot tell descent from convergence
+  1.94  Q-018  weight 2  most likely (0.60, against): few appearance events survive every clustering rule
+  1.94  Q-029  weight 2  most likely (0.60, neutral): a criterion separates a beginning from the permitting of a capacity
+
+The questions that need more than data, by the same index:
+  0.68  Q-005  weight 2  cost 4  How many particles are active but yield no reads?
+  0.68  Q-016  weight 2  cost 4  What distinguishes an RNA that yields a single product from one that sustains su
+  0.68  Q-021  weight 1  cost 2  What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually 
+  0.67  Q-004  weight 2  cost 4  Does protein-state heredity occur outside cells?
+  0.59  Q-042  weight 2  cost 4  What is the longest functional structure recoverable twice from independent rand
+  0.56  Q-022  weight 3  cost 4  In a closed vessel, what is the rate at which a product becomes a template for a
+  0.46  Q-020  weight 3  cost 4  Which presences and absences in the public data can be trusted?
+  0.46  Q-036  weight 3  cost 4  What stands next to each not-yet-living structure on the living side, and has an
+
+No branch has been settled yet, so there is no score. A column `outcome` (yes or no) is added to a row when its question closes.
