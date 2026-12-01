@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.45**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.46**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -716,3 +716,22 @@ Items 1 and 2 first; 3 and 4 after them, since 3 decides what 4 may drop; 5 and 
 ### What this pass found while collecting them
 
 Items 14, 15 and 16 were added in the stage of measurements, and item 13 was sharpened by the first table of Q-039. Two earlier items are overtaken and are not carried here. The question of which reading of *rung* is meant (Q-034) was answered on 1 December 2026, and the old item on the evidence layer was taken in its smallest form in version 5.24 and is carried as item 7 and the evidence-layer section above.
+
+
+## A stopping point: what is unfinished, and what the author's data would move (version 5.46)
+
+**Unfinished, and written down because the first rule of this file says to.**
+
+- **[work] Q-016's count on the public reads is started and not finished.** `python analysis/cis_extension_count.py --fetch DIR`, then `python analysis/cis_extension_count.py DIR SRR12047715`, prints one line per run when it ends, and takes about 90 minutes for the 12 million reads of that run and several hours for `SRR12047167_1`. The prediction written in version 5.37 stands: a 3' mark within a factor of ten of 1 in 100,000, and a 5' control at least a third as frequent. The result is entered in Q-016 whichever way it comes out, in a version of its own.
+- **[work] The host half of Q-046** (four tobacco assemblies against the 16-nucleotide words of the query).
+- **[work] The stages of the plan of version 5.31 that were not reached:** the register generator, `life new` and `life set`, and tests of `assemble.py` of its own (stage 7), and the closing sources of the five cases of Supplement D.5 that rest on one line each (Q-045).
+
+**What data or texts from the author would move the work most, in order of what each changes.**
+
+1. **The depositors' answer about GSE63586, or the series itself.** It is the second instance of the programme's step 2 and is blocked by a contradiction in the metadata that only they can resolve (stage 4, Q-046).
+2. **The full texts that this machine cannot reach.** In order of what hangs on each: `forgia2023` (register record P2 differs from its abstract on whether a host is shown), the closing papers of the five cases of Supplement D.5 for which no source is held (GFAJ-1, the fourth domain from giant viruses, the fourth domain in metagenomes, the human origin of HDV, the HDV ribozyme), `krupovic2019` (clue 4.2), `starnawski2017` (clue 11.6), `yamaguchi2012` (clue 9.1), `nyerges2023` (clue 6.5), `bos2014` and its 70,000-year figure (Q-044), and the four papers of Q-021. Texts placed in `sources/` as received, with their hash, are enough: the pass that compares them is cheap and quote-checked.
+3. **Identifiers for the 21 cited entries that have neither a DOI nor a PMID** (section "Stage seven", version 5.43). A list of DOIs, pasted, closes them and lets the statements be compared.
+4. **The table of 50 published mutation rates** (Figure 2 and the 50 rows of Supplement B, which the harness `analysis/error_load.py` is ready to take) and **the seven counts of independent origins with their sources** (Figure 5). Neither is in this document set.
+5. **A second reader of the register,** for the independent grading that has been recommended since version 1.7 (decision 9 of the section above).
+6. **Dated material for Q-044:** any lineage with an age in circulation and a measured age from dated samples, beyond the tuberculosis bacterium; the viroids first, because Q-039's nearest row stops there.
+7. **The decisions of the section above,** at least 1 and 2, since the rest follow from them.

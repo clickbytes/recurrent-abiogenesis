@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.46
+
+| Change | Cut |
+| --- | --- |
+| **The measurement of Q-016 was started and is not finished, and the record says so.** The prediction (version 5.37) and the counting script (version 5.39) are committed. The script was run on the single-end run SRR12047715 of PRJNA640168 and had not finished after 27 minutes; timed on 42,000 reads it needs about 450 seconds per million, so 12 million reads take about 90 minutes and the paired run, 18 million reads of 83 nucleotides, longer. No count is entered and none is reported. The reads and the genome are in a scratch directory that does not survive this session | neutral |
+| A section at the end of `TODO.md` lists the data and texts that only the author can supply and what each would move, in order, so that the work can be resumed from them | neutral |
+
 #### Version 5.45
 
 | Change | Cut |
