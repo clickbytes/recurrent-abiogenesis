@@ -502,6 +502,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.28
+
+| Change | Cut |
+| --- | --- |
+| **The parser of the bibliography dropped the last field of every entry, for as long as it has existed.** That was the annotation of 187 entries and the full citation of 49, so the rendered list of references gave those 49 by title alone, without authors, year or journal. It was found because a title written in version 5.27 did not come back. No count changed: no entry ends with its reading level. The conventions said the annotation was a field *which no tool yet parses*, which was true for a reason nobody had seen. Fixed, with a comparison that counts the fields from the file by a pattern of its own, seen to fail on the old parser with 240 fields dropped, and one that checks every rendered line against its entry's citation | against |
+
 #### Version 5.27
 
 | Change | Cut |

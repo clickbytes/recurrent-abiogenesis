@@ -201,6 +201,30 @@ def test_references_file():
     text = atoms.read_text(os.path.join(ROOT, "build", "references.md"))
     keys = re.findall(r"^- \*\*`([^`]+)`\*\*", text, re.M)
     expect("build/references.md: one line per entry", sorted(keys) == sorted(bib))
+    # Each line carries the entry's note where it has one: the note is the full citation.
+    lines = dict(re.findall(r"^- \*\*`([^`]+)`\*\* — (.*)$", text, re.M))
+    for key, rec in sorted(bib.items()):
+        if rec.get("note"):
+            expect("build/references.md: %s carries its note" % key,
+                   lines.get(key, "").startswith(rec["note"][:60]))
+
+
+def test_bibliography_fields():
+    """Every field written in references.bib comes back from the parser.
+
+    Until version 5.28 the parser dropped the last field of every entry: the annotation of 187
+    entries and the note of 49, so the rendered bibliography gave those 49 by title alone. The
+    names are counted here from the file by a pattern of their own, not by the parser.
+    """
+    text = atoms.read_text(os.path.join(ROOT, "references.bib"))
+    bib = refs.load_bib()
+    dropped = []
+    for m in re.finditer(r"^@\w+\{([^,\n]+),\n(.*?)^\}", text, re.S | re.M):
+        for name in re.findall(r"^  (\w+)\s*=", m.group(2), re.M):
+            if name not in bib.get(m.group(1), {}):
+                dropped.append("%s.%s" % (m.group(1), name))
+    expect("references.bib: every field written is parsed", not dropped,
+           "%d fields dropped, among them %s" % (len(dropped), ", ".join(dropped[:4])))
 
 
 def test_brief():
@@ -355,7 +379,7 @@ def test_the_tests_can_fail():
 def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
                  test_provenance, test_statements, test_physical, test_questions_file,
-                 test_references_file,
+                 test_references_file, test_bibliography_fields,
                  test_brief, test_tables_are_whole, test_editions, test_figures,
                  test_the_tests_can_fail):
         test()

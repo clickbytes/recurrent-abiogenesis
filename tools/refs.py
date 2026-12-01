@@ -143,7 +143,10 @@ def load_bib():
     text = io.open(path, encoding="utf-8").read()
     out = {}
     for m in re.finditer(r"@\w+\{([^,]+),(.*?)\n\}", text, re.S):
-        key, fields = m.group(1), m.group(2)
+        # The entry pattern consumes the newline before the closing brace, and the field
+        # pattern needs one after each field, so until version 5.28 the last field of every
+        # entry was dropped: 187 annotations and 49 notes. The newline is given back here.
+        key, fields = m.group(1), m.group(2) + "\n"
         rec = {}
         for fm in re.finditer(r"(\w+)\s*=\s*\{(.*?)\},?\s*\n", fields, re.S):
             rec[fm.group(1)] = " ".join(fm.group(2).split())
