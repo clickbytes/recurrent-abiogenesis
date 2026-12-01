@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.84. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.85. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -4708,6 +4708,37 @@ The author asked on 1 December 2026 that the table of version 5.81 be gone over 
 **What each outcome would do to the table.** If P2 holds, the one cell that reads *measured* for heredity outside a cell becomes *measured, and explained by carried material*, and the step no model has passed moves from the second to the third. If P2 fails, the wells hold a difference that survives the replacement of their material, which is the thing both repositories say has not been shown, and the next question is what carries it.
 
 **What this cannot show, whichever way it comes out.** The unit is a population in a well and not a vesicle. A stable difference between wells could be a contaminant that grows, a difference in the plate, or a slow physical state, as readily as an inherited composition. And three series are three experiments.
+
+#### Version 5.85: the result. A difference between wells is gone at the second transfer back
+
+Computed on 1 December 2026 by `analysis/vesicle_memory.py` on the three FR series of the deposit (Dryad version 422652; the archive's SHA-256 begins `65ecd3bb63e98726`), after the prediction of version 5.84 was committed. The saved run is `analysis/vesicle-memory-results.txt`. Before it was run on data the program was run on constructed plates: where a recipient carries half of its donor's deviation, distant relatives resemble each other minus 0.05 times as much as sisters; where a family value is made again in every recipient, 0.83 times.
+
+**The drift arm, plates of transfers five to ten: the correlation of two wells' readings, by the transfers back to their common ancestor.**
+
+| Series | Sisters, one back | Two back | Three back | Four or more back (pairs) | No common ancestor | Four or more, over sisters |
+| --- | --- | --- | --- | --- | --- | --- |
+| FR1 | +0.448 | +0.128 | -0.102 | -0.113 (596) | -0.014 | -0.25 |
+| FR2 | +0.368 | -0.097 | +0.024 | -0.021 (952) | -0.014 | -0.06 |
+| FR3 | +0.362 | +0.047 | -0.025 | +0.029 (1,388) | -0.018 | 0.08 |
+
+**The prediction, part by part.**
+
+- **P1 held.** The recipients' mean reading rises with the donor's at 9, 9 and 10 of the ten transfers; the mean correlation is 0.41, 0.35 and 0.47.
+- **P2 held, and more sharply than it was put.** It said resemblance would be gone by the fourth transfer back. **It is gone by the second.** Sisters resemble each other at 0.36 to 0.45; cousins at 0.13, minus 0.10 and 0.05; everything further is at the level of wells with no common ancestor. In the selection arm the same: sisters at 0.25 to 0.34, cousins at minus 0.03, 0.07 and minus 0.03.
+- **P3 failed.** It said part of the resemblance of sisters would be position on the plate. Neighbouring wells with no common ancestor correlate at 0.02, minus 0.02 and 0.00, so there is no position effect to speak of, and sisters that are not neighbours resemble each other as much as the table shows (0.45, 0.35, 0.35). The resemblance of sisters is not the plate.
+- **P4 held.** Realised heritability is 0.080, 0.011 and 0.065: the selected line gains 1 to 8 percent of the selection applied to it.
+
+**One thing the prediction did not foresee.** Sisters resemble each other about as much as a recipient resembles its donor (0.36 to 0.45 against 0.35 to 0.47), where carriage of the donor's *measured* turbidity alone would make sisters resemble each other by about the square of that, 0.12 to 0.22. So sisters share something of the transfer that the donor's own reading does not capture: the unmeasured part of the donor's contents, or the handling of one transfer. Whatever it is, it does not reach the cousins.
+
+**An exploratory comparison, added after the result was seen and so not a test of anything.** If a well passes on only what one transfer carries, the selected line should stand above the drift line by what that carriage gives and no more. With each transfer's own slope and selection differential, carriage alone gives a difference over transfers five to ten of 0.039, 0.040 and 0.066 absorbance units; the observed difference is 0.062, 0.041 and 0.071. The whole response to selection is of the size that one transfer's carriage produces, in one series two thirds of it.
+
+**What this does to the table of version 5.81.** The one cell that read *measured* for heredity outside a cell now reads **measured, and explained by material carried through one transfer**: the difference between two wells does not outlast the second replacement of their contents. No row of the table, natural or model, now passes the third step. That is a result against the reading in which these populations inherit, and it agrees with what the other manuscript said would follow from shared material: *loss of family differences*.
+
+**What it does not show.** That vesicle populations cannot inherit: this is one treatment, fed and resuspended, in three series, and the unit is a well. And the measure is turbidity; a difference carried in something turbidity does not see would not appear here.
+
+**The instrument, which is the part that can be used again.** Resemblance against transfers back to a common ancestor separates *carried* from *made again* in any experiment that deposits its genealogy, and `analysis/vesicle_memory.py` computes it from a transfer map and a reading per unit. It gives the third step a number: the number of transfers a difference survives. Here it is about one.
+
+**A prediction for the rest of the deposit, written before any of it is opened.** The same archive holds thirteen further series: unfed and resuspended (UR1 to UR3), unfed and not resuspended (UU1 to UU3), fed and not resuspended (FU1 to FU3), and four with shorter generations (UU-30min, FR-30min, FR-90min, FR-5hr). Predicted on 1 December 2026: (a) in none of the thirteen is the resemblance four or more transfers back at least half of the sisters'; (b) where nothing fresh is fed (UR, UU), more of the old material persists, so the resemblance two transfers back is higher than in the FR series, above 0.10 on the mean of the three series of each kind; (c) sisters resemble each other in every series. If (a) fails in any treatment, that treatment holds a difference that outlasts its material, and it is the place to look.
 
 ### Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
 

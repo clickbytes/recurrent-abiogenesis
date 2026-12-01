@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.85
+
+| Change | Cut |
+| --- | --- |
+| **The one measured case of heredity outside a cell is carried material, gone at the second transfer.** In the deposited data of the vesicle selection experiment, sister wells resemble each other at 0.36 to 0.45, wells whose common ancestor lies two transfers back at 0.13, minus 0.10 and 0.05, and anything further at the level of unrelated wells. Realised heritability is 0.01 to 0.08. No row of the table of candidates, natural or model, now passes the third step | against |
+| **Of the four parts of the prediction, three held and one failed.** Resemblance was predicted to be gone by the fourth transfer back and is gone by the second. The part that failed said that sisters resemble each other partly by their position on the plate: unrelated neighbours do not correlate, so they do not. Sisters resemble each other more than carriage of the donor's measured reading explains, which was not foreseen | neutral |
+| The program, `analysis/vesicle_memory.py`, is an instrument that can be used on any experiment that deposits its genealogy, and gives the third step a number: the transfers a difference survives. A prediction for the thirteen other series of the same deposit is written before they are opened | neutral |
+
 #### Version 5.84
 
 | Change | Cut |

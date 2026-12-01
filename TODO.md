@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.84**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.85**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1086,5 +1086,11 @@ The three options are in the section of version 5.81 above. The recommendation g
 
 The author asked that the table of Q-036 be gone over more than once. First pass: the heredity column, on the deposited vesicle data.
 
-- **[work, predicted and not yet computed] `analysis/vesicle_memory.py`:** resemblance of wells against transfers back to their common ancestor. The prediction is in Q-036 under version 5.84. The archive (Dryad version 422652, 1.5 MB) is downloaded and unopened. **The result goes beside the four parts of the prediction, whichever way each comes out.**
+- **[done in version 5.85: three parts of the prediction held and one failed; see Q-036] `analysis/vesicle_memory.py`:** resemblance of wells against transfers back to their common ancestor. The prediction is in Q-036 under version 5.84. The archive (Dryad version 422652, 1.5 MB) is downloaded and unopened. **The result goes beside the four parts of the prediction, whichever way each comes out.**
 - **[work] Further passes, in the order intended:** the controls (which non-living thing passes each step alone, so that only the conjunction is informative); a number for the second step (the time an object keeps a function over the residence time of its material); and the rows that still rest on the other manuscript's text.
+
+
+## The heredity column, computed (version 5.85)
+
+- **[work, predicted and not yet computed] The thirteen other series of the same deposit** (unfed, not resuspended, shorter generations). The prediction is in Q-036 at the end of the section of version 5.85. The program must first be made to read a series whose number of transfers is not ten.
+- **[work] What sisters share that the donor's reading does not capture.** Sisters resemble each other as much as a recipient resembles its donor; carriage of the measured turbidity alone would give about the square. The Nile Red readings of series FR3 and the readings before feeding of FR2 are in the deposit and were not used.
