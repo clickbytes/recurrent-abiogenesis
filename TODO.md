@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.26**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.27**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -429,7 +429,7 @@ What it leaves open, in order of what would change the reading most:
 
 The review is `sources/audit/review-2026-12-01-v5.18.md`; `sources/audit/README.md` says point by point what was acted on. These were not, and each says why.
 
-- **[work] 27 bibliography entries have no title, and 50 no reading level.** The review names the ones that carry weight: `hsvd2009`, `gholamalipour2018`, `zetabetaviroid2026`, `hdvwithinhost2016`, `miuvig2019`, `quantmeta2025`, `occupancyfalsepositives2013`, `altmann1994`, `elena2001`, `chao1994`, `karl1989`. A title is not invented; each needs its source found.
+- **[work] 27 bibliography entries have no title, and 50 no reading level.** The review names the ones that carry weight: `hsvd2009`, `gholamalipour2018`, `zetabetaviroid2026`, `hdvwithinhost2016`, `miuvig2019`, `quantmeta2025`, `occupancyfalsepositives2013`, `altmann1994`, `elena2001`, `chao1994`, `karl1989`. A title is not invented; each needs its source found. **Titles, version 5.27:** 21 added from the record Europe PMC holds for each entry's DOI, and `altmann1994` in version 5.25; five remain without one, `chao1994`, `jenkins2000`, `karl1989`, `matsubara2022` and `ivan2026`, none with a DOI that Europe PMC holds. The reading levels are not touched by this.
 - **[work] `legendre2018`.** The review gives the paper under that key as 2019, Frontiers in Microbiology 10:430, and says a separate 2018 paper of the same group exists which clue 4.9 runs together with it. Not edited in this pass: it is among the items of the section *Stopped part-way in version 5.11*, and stays there with this confirmation.
 - **[work] Two works cited in Supplement K are not in the bibliography**: Tena-Solsona and colleagues 2018 (ENT-050) and Chen and colleagues 2026 (ENT-049). D-0023 says one bibliography.
 - **[work] `rnatemplated2025` has no authors or volume.** The review gives Galls and Fire, RNA 31(5), 663 to 678, May 2025. Secondary until read off the paper.
@@ -463,7 +463,7 @@ Every clue now says how its statement stands against what was read of its source
 - ~~**[work] Clue 6.3 gives 161,979 species where the abstract held gives 180,571.**~~ **Resolved in version 5.26 the other way: the clue was right.** The abstract held was the preprint's, because the entry recorded the preprint's title and DOI; the paper in Cell gives 161,979. Left: the clue's second half, that most were already in public databases, is not in the abstract.
 - ~~**[work] Clue 8.8 says a finch lineage was isolated in two generations; the abstract says three.**~~ **Done in version 5.26.** Left: 1995 is not in the abstract of `gutekunst2018`.
 - ~~**[work] Clue 1.6: 100 to 200 nucleotides against the abstract's 100 to 300.**~~ **Done in version 5.26**, eleven versions after it was found.
-- **[work] Other entries may join two publications in one, as `hou2024` did** (version 5.26): a title and DOI of one, a journal and pages of another. Nothing checks it. The cheap test is to compare, for every entry with a DOI, the title Europe PMC holds for that DOI with the entry's title, and the year with the year.
+- ~~**[work] Other entries may join two publications in one, as `hou2024` did** (version 5.26): a title and DOI of one, a journal and pages of another. Nothing checks it.~~ **Tested in version 5.27**, for the 158 DOIs of 159 entries: Europe PMC holds 151, and for every one of them the journal and the year agree with the entry. No second entry joins two publications as far as that shows. It could not have shown `hou2024` itself, whose title and DOI were both the preprint's. What it found instead is in the revision history: five titles that are not the paper's. The test is a script run once and not a check; nothing stops the next entry from being written the same way.
 - **[work] Clues 4.2 and 12.3 assert what the abstract of their source does not contain.** 4.2: that the replication genes defining viral realms have no counterparts in cells (`krupovic2019`). 12.3: the three properties of the map from sequence to shape, which rest on `schuster1994`, held at second hand, and not on `fontana1998`, which is the one read.
 
 **Not yet compared.**

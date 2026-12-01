@@ -502,6 +502,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.27
+
+| Change | Cut |
+| --- | --- |
+| **Five bibliography entries carried a title that is not the title of the paper**, though the conventions say a title not in hand is left out and never invented. Two of them were read in full: `deoliveiramartins2016`, recorded as *Infinite-branch limits and permutation-based tests of common ancestry*, is *Infinitely long branches and an informal test of common ancestry*, and `endo2025`, recorded as *Cell-free RNA in seawater*, is about extracellular ribosomal RNA. The others are `hadland2025`, `cohen2024` and `tutolo2024`. Each title is now the one in the record held for the entry's DOI, and the old one is kept in its annotation | against |
+| Three titles were cut short or had the journal's name run into them, and 21 entries had no title; all now carry the title of the record held for their DOI. Five entries remain without one | neutral |
+| The test that found them was run for the possibility that `hou2024` was not alone: for 151 DOIs held at Europe PMC, journal and year agree with every entry. It could not have caught `hou2024` itself, and it is a script run once, not a check | neutral |
+
 #### Version 5.26
 
 | Change | Cut |
