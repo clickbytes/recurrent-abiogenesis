@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.67**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.68**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -939,3 +939,12 @@ What remains for the author, of the 23 items of the list: 9 (a second grader of 
 ## A sheet for the second reader of the register (version 5.67)
 
 - **Item 9, an independent second grading: prepared, not done.** `python life.py grader > sheet.md` prints the blind sheet; `python life.py grader --key` prints the authors' grading for comparison after it comes back. **[decide] Who reads it.** The sheet is sent to no one by this repository.
+
+
+## Identifiers found by a second search (version 5.68)
+
+Five of the twelve entries without an identifier have one now (`aguerayarcas2024`, `ghafari2021`, `kiguchi2025`, `kretsch2025`, `meng2025`). Seven remain: `barrick2023`, `gianni2026`, `ictv2026`, `katla2025`, `ling2025`, `schaeffer2022`, `vallejomarin2015`; the queries are in `sources/abstracts/identifiers-12-2026-12-01/README.md`.
+
+- **[work] The pass that marks is owed for the five.** Their abstracts were seen and no reading level was changed. Clues 2.6, 4.8 and 1.4 are *not compared* and now have an abstract to be compared with (and 1.4 states *uracil*, which the abstract of `meng2025` does not hold); the change moves counts in `manuscript/EXPECT.json` and Section 19.2a and 19.2b, so it is its own version.
+- **[decide] `katla2025`:** is the paper of PNAS 2025 the one clue 2.4 means, or is there another with heritable variation? The held title says *heritable variation*; the abstract of that paper does not.
+- **[decide] The titles of the other six,** as the held ones may be paraphrases, as four of the five were.

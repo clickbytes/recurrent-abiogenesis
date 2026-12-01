@@ -1,0 +1,1746 @@
+{
+ "aguerayarcas2024": [
+  {
+   "DOI": "10.55277/researchhub.qwgabxrv.1",
+   "author": [
+    {
+     "affiliation": [],
+     "family": "Morse",
+     "given": "Hiram",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      4,
+      30
+     ]
+    ]
+   },
+   "title": [
+    "[PDF/Kindle] What Is Life?: Evolution as Computation by Blaise Aguera y Arcas"
+   ],
+   "type": "report"
+  },
+  {
+   "DOI": "10.1098/rspb.2024.2271/v1/review2",
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      11,
+      1
+     ]
+    ]
+   },
+   "title": [
+    "Review for \"How pollinator movement patterns emerge from the interaction between cognition and the environment\""
+   ],
+   "type": "peer-review"
+  },
+  {
+   "DOI": "10.1098/rspb.2024.2271/v1/review1",
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      10,
+      31
+     ]
+    ]
+   },
+   "title": [
+    "Review for \"How pollinator movement patterns emerge from the interaction between cognition and the environment\""
+   ],
+   "type": "peer-review"
+  },
+  {
+   "DOI": "10.20944/preprints202410.1186.v1",
+   "author": [
+    {
+     "affiliation": [],
+     "family": "Lundstrom",
+     "given": "Kenneth",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      10,
+      16
+     ]
+    ]
+   },
+   "title": [
+    "Self-Replicating Alphaviruses: From Pathogens to Therapeutic Agents"
+   ],
+   "type": "posted-content"
+  }
+ ],
+ "barrick2023": [
+  {
+   "DOI": "10.46936/10.25585/60013026",
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      1,
+      17
+     ]
+    ]
+   },
+   "type": "grant"
+  },
+  {
+   "DOI": "10.1101/017020",
+   "author": [
+    {
+     "affiliation": [],
+     "family": "Maddamsetti",
+     "given": "Rohan",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "affiliation": [],
+     "family": "Lenski",
+     "given": "Richard E.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Barrick",
+     "given": "Jeffrey E.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2015,
+      3,
+      25
+     ]
+    ]
+   },
+   "title": [
+    "Adaptation, Clonal Interference, and Frequency-Dependent Interactions in a Long-Term Evolution Experiment with\n                  <i>Escherichia coli</i>"
+   ],
+   "type": "posted-content"
+  },
+  {
+   "DOI": "10.3791/65342",
+   "author": [
+    {
+     "affiliation": [],
+     "family": "Barrick",
+     "given": "Jeffrey E.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "affiliation": [],
+     "family": "Blount",
+     "given": "Zachary D.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Lake",
+     "given": "Devin M.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Dwenger",
+     "given": "Jack H.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Chavarria-Palma",
+     "given": "Jesus E.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Izutsu",
+     "given": "Minako",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Wiser",
+     "given": "Michael J.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "container-title": [
+    "Journal of Visualized Experiments"
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      8,
+      18
+     ]
+    ]
+   },
+   "title": [
+    "Daily Transfers, Archiving Populations, and Measuring Fitness in the Long-Term Evolution Experiment with &lt;em&gt;Escherichia coli&lt;/em&gt;"
+   ],
+   "type": "journal-article"
+  },
+  {
+   "DOI": "10.1534/genetics.115.176677",
+   "author": [
+    {
+     "affiliation": [
+      {
+       "name": "Program in Ecology , Evolutionary Biology and Behavior, Michigan State University, East Lansing, Michigan 48824"
+      },
+      {
+       "name": "BEACON Center for the Study of Evolution in Action , Michigan State University, East Lansing, Michigan 48824"
+      }
+     ],
+     "family": "Maddamsetti",
+     "given": "Rohan",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "Program in Ecology , Evolutionary Biology and Behavior, Michigan State University, East Lansing, Michigan 48824"
+      },
+      {
+       "name": "BEACON Center for the Study of Evolution in Action , Michigan State University, East Lansing, Michigan 48824"
+      }
+     ],
+     "family": "Lenski",
+     "given": "Richard E",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "BEACON Center for the Study of Evolution in Action , Michigan State University, East Lansing, Michigan 48824"
+      },
+      {
+       "name": "Department of Molecular Biosciences , Institute for Cellular and Molecular Biology, Center for Systems and Synthetic Biology, University of Texas at Austin, Austin, Texas 78712"
+      }
+     ],
+     "family": "Barrick",
+     "given": "Jeffrey E",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "container-title": [
+    "Genetics"
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2015,
+      4,
+      24
+     ]
+    ]
+   },
+   "title": [
+    "Adaptation, Clonal Interference, and Frequency-Dependent Interactions in a Long-Term Evolution Experiment with\n                    <i>Escherichia coli</i>"
+   ],
+   "type": "journal-article"
+  }
+ ],
+ "ghafari2021": [
+  {
+   "DOI": "10.2139/ssrn.3803610",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-4123-3287",
+     "affiliation": [],
+     "authenticated-orcid": true,
+     "family": "Ghafari",
+     "given": "Mahan",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7964-4700",
+     "affiliation": [],
+     "authenticated-orcid": true,
+     "family": "Simmonds",
+     "given": "Peter",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Pybus",
+     "given": "Oliver",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Katzourakis",
+     "given": "Aris",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2021
+     ]
+    ]
+   },
+   "title": [
+    "A Mechanistic Evolutionary Model Explains the Time-Dependent Pattern of Substitution Rates in Viruses"
+   ],
+   "type": "posted-content"
+  },
+  {
+   "DOI": "10.1101/2021.02.09.430479",
+   "author": [
+    {
+     "affiliation": [],
+     "family": "Ghafari",
+     "given": "Mahan",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7964-4700",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Simmonds",
+     "given": "Peter",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Pybus",
+     "given": "Oliver G",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Katzourakis",
+     "given": "Aris",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2021,
+      2,
+      9
+     ]
+    ]
+   },
+   "title": [
+    "Prisoner of War dynamics explains the time-dependent pattern of substitution rates in viruses"
+   ],
+   "type": "posted-content"
+  },
+  {
+   "DOI": "10.1016/j.cub.2021.08.020",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-4123-3287",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Ghafari",
+     "given": "Mahan",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7964-4700",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Simmonds",
+     "given": "Peter",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Pybus",
+     "given": "Oliver G.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Katzourakis",
+     "given": "Aris",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "container-title": [
+    "Current Biology"
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2021,
+      11
+     ]
+    ]
+   },
+   "title": [
+    "A mechanistic evolutionary model explains the time-dependent pattern of substitution rates in viruses"
+   ],
+   "type": "journal-article"
+  },
+  {
+   "DOI": "10.1186/1471-2105-11-s6-s3",
+   "author": [
+    {
+     "affiliation": [],
+     "family": "Melcher",
+     "given": "Ulrich",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    }
+   ],
+   "container-title": [
+    "BMC Bioinformatics"
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2010,
+      10
+     ]
+    ]
+   },
+   "title": [
+    "Assessing constancy of substitution rates in viruses over evolutionary time"
+   ],
+   "type": "journal-article"
+  }
+ ],
+ "kiguchi2025": [
+  {
+   "DOI": "10.52843/cassyni.1m95y8",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-3334-2018",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "asserted-by": "publisher",
+         "id": "https://ror.org/057zh3y96",
+         "id-type": "ROR"
+        }
+       ],
+       "name": "The University of Tokyo"
+      },
+      {
+       "id": [
+        {
+         "asserted-by": "publisher",
+         "id": "https://ror.org/00f54p054",
+         "id-type": "ROR"
+        }
+       ],
+       "name": "Stanford University"
+      }
+     ],
+     "authenticated-orcid": false,
+     "family": "Kiguchi",
+     "given": "Yuya",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      12,
+      4
+     ]
+    ]
+   },
+   "title": [
+    "Giant extrachromosomal element \"Inocle\" potentially expands the adaptive capacity of the human oral microbiome"
+   ],
+   "type": "posted-content"
+  },
+  {
+   "DOI": "10.1186/s40168-019-0737-z",
+   "author": [
+    {
+     "affiliation": [],
+     "family": "Suzuki",
+     "given": "Yoshihiko",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "affiliation": [],
+     "family": "Nishijima",
+     "given": "Suguru",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Furuta",
+     "given": "Yoshikazu",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Yoshimura",
+     "given": "Jun",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Suda",
+     "given": "Wataru",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Oshima",
+     "given": "Kenshiro",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Hattori",
+     "given": "Masahira",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6201-8885",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Morishita",
+     "given": "Shinichi",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "container-title": [
+    "Microbiome"
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2019,
+      8,
+      27
+     ]
+    ]
+   },
+   "title": [
+    "Long-read metagenomic exploration of extrachromosomal mobile genetic elements in the human gut"
+   ],
+   "type": "journal-article"
+  },
+  {
+   "DOI": "10.1038/s41586-025-09786-2",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-4073-3562",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Wirbel",
+     "given": "Jakob",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4407-6894",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Hickey",
+     "given": "Angela S.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0076-2833",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Chang",
+     "given": "Daniel",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-1557-6638",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Enright",
+     "given": "Nora J.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8481-7063",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Dvorak",
+     "given": "Mai",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4625-356X",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Chanin",
+     "given": "Rachael B.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Schmidtke",
+     "given": "Danica T.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8099-2975",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Bhatt",
+     "given": "Ami S.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "container-title": [
+    "Nature"
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      11,
+      26
+     ]
+    ]
+   },
+   "title": [
+    "Long-read metagenomics reveals phage dynamics in the human gut microbiome"
+   ],
+   "type": "journal-article"
+  },
+  {
+   "DOI": "10.1101/2023.06.30.547288",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-8720-5268",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Lui",
+     "given": "Lauren M.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0987-7189",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Nielsen",
+     "given": "Torben N.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      6,
+      30
+     ]
+    ]
+   },
+   "title": [
+    "Decomposing a San Francisco Estuary microbiome using long read metagenomics reveals species and species- and strain-level dominance from picoeukaryotes to viruses"
+   ],
+   "type": "posted-content"
+  }
+ ],
+ "kretsch2025": [
+  {
+   "DOI": "10.1063/4.0001088",
+   "author": [
+    {
+     "affiliation": [
+      {
+       "name": "Stanford University 1 , Stanford, CA,",
+       "place": [
+        "USA"
+       ]
+      }
+     ],
+     "family": "Kretsch",
+     "given": "Rachael",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "Stanford University 1 , Stanford, CA,",
+       "place": [
+        "USA"
+       ]
+      }
+     ],
+     "family": "Wu",
+     "given": "Yuan",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "National Institutes of Health 2 , Bethesda, MD,",
+       "place": [
+        "USA"
+       ]
+      }
+     ],
+     "family": "Shabalina",
+     "given": "Svetlana A",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "Stanford University 1 , Stanford, CA,",
+       "place": [
+        "USA"
+       ]
+      }
+     ],
+     "family": "Lee",
+     "given": "Hyunbin",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "Stanford University 1 , Stanford, CA,",
+       "place": [
+        "USA"
+       ]
+      }
+     ],
+     "family": "Nye",
+     "given": "Grace",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "National Institutes of Health 2 , Bethesda, MD,",
+       "place": [
+        "USA"
+       ]
+      }
+     ],
+     "family": "Koonin",
+     "given": "Eugene V",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "Stanford University 1 , Stanford, CA,",
+       "place": [
+        "USA"
+       ]
+      }
+     ],
+     "family": "Gao",
+     "given": "Alex",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "Stanford University 1 , Stanford, CA,",
+       "place": [
+        "USA"
+       ]
+      }
+     ],
+     "family": "Chiu",
+     "given": "Wah",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [
+      {
+       "name": "Stanford University 1 , Stanford, CA,",
+       "place": [
+        "USA"
+       ]
+      }
+     ],
+     "family": "Das",
+     "given": "Rhiju",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "container-title": [
+    "Structural Dynamics"
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      9,
+      1
+     ]
+    ]
+   },
+   "title": [
+    "Naturally ornate RNA homo-oligomeric complexes"
+   ],
+   "type": "journal-article"
+  },
+  {
+   "DOI": "10.1101/2024.12.08.627333",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6935-518X",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Kretsch",
+     "given": "Rachael C.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0000-6122-2457",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Wu",
+     "given": "Yuan",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2272-7473",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Shabalina",
+     "given": "Svetlana A.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0006-1911-435X",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Lee",
+     "given": "Hyunbin",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0001-6698-9988",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Nye",
+     "given": "Grace",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3943-8299",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Koonin",
+     "given": "Eugene V.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3579-0327",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Gao",
+     "given": "Alex",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8910-3078",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Chiu",
+     "given": "Wah",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7497-0972",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Das",
+     "given": "Rhiju",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      12,
+      9
+     ]
+    ]
+   },
+   "title": [
+    "Naturally ornate RNA-only complexes revealed by cryo-EM"
+   ],
+   "type": "posted-content"
+  },
+  {
+   "DOI": "10.1038/s41586-025-09073-0",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6935-518X",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Kretsch",
+     "given": "Rachael C.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "affiliation": [],
+     "family": "Wu",
+     "given": "Yuan",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3774-819X",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Shabalina",
+     "given": "Svetlana A.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0006-1911-435X",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Lee",
+     "given": "Hyunbin",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Nye",
+     "given": "Grace",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3943-8299",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Koonin",
+     "given": "Eugene V.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3579-0327",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Gao",
+     "given": "Alex",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8910-3078",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Chiu",
+     "given": "Wah",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7497-0972",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Das",
+     "given": "Rhiju",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "container-title": [
+    "Nature"
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      5,
+      6
+     ]
+    ]
+   },
+   "title": [
+    "Naturally ornate RNA-only complexes revealed by cryo-EM"
+   ],
+   "type": "journal-article"
+  },
+  {
+   "DOI": "10.46936/genr.proj.2005.5104/60006658",
+   "issued": {
+    "date-parts": [
+     [
+      2005,
+      1,
+      1
+     ]
+    ]
+   },
+   "type": "grant"
+  }
+ ],
+ "meng2025": [
+  {
+   "DOI": "10.1021/jacs.6c14162.s002",
+   "issued": {
+    "date-parts": [
+     [
+      null
+     ]
+    ]
+   },
+   "title": [
+    "Microlightning: Avalanche-Driven Blue Emission and Reactive-Species Formation in Charged Microdroplets"
+   ],
+   "type": "component"
+  },
+  {
+   "DOI": "10.1021/jacs.4c06989.s001",
+   "issued": {
+    "date-parts": [
+     [
+      null
+     ]
+    ]
+   },
+   "title": [
+    "Prebiotic Synthesis of Microdroplets from Formate over a Bimetallic CobaltNickel Nanomotif"
+   ],
+   "type": "component"
+  },
+  {
+   "DOI": "10.1021/jacs.6c14162.s001",
+   "issued": {
+    "date-parts": [
+     [
+      null
+     ]
+    ]
+   },
+   "title": [
+    "Microlightning: Avalanche-Driven Blue Emission and Reactive-Species Formation in Charged Microdroplets"
+   ],
+   "type": "component"
+  },
+  {
+   "DOI": "10.1021/acs.jpcb.6c03799.s001",
+   "issued": {
+    "date-parts": [
+     [
+      null
+     ]
+    ]
+   },
+   "title": [
+    "Influence of Electric Fields in Water Microdroplets and Organic Molecules: A Comparative Study of Surface and Internal Environments"
+   ],
+   "type": "component"
+  }
+ ],
+ "schaeffer2022": [
+  {
+   "DOI": "10.26434/chemrxiv.12162135.v1",
+   "author": [
+    {
+     "affiliation": [],
+     "family": "Schaeffer",
+     "given": "Gael",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "affiliation": [],
+     "family": "Mattia",
+     "given": "Elio",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9706-5323",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Markovitch",
+     "given": "Omer",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Liu",
+     "given": "Kai",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Hussain",
+     "given": "Andreas S.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Ottelé",
+     "given": "Jim",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "affiliation": [],
+     "family": "Sood",
+     "given": "Ankush",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0259-5637",
+     "affiliation": [
+      {
+       "name": "University of Groningen",
+       "place": [
+        "Netherlands"
+       ]
+      }
+     ],
+     "authenticated-orcid": false,
+     "family": "Otto",
+     "given": "Sijbren",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2020,
+      4,
+      22
+     ]
+    ]
+   },
+   "title": [
+    "Chemical Fueling Enables Molecular Complexification of Assembly-Driven Self-Replicators"
+   ],
+   "type": "posted-content"
+  },
+  {
+   "DOI": "10.1016/j.reactfunctpolym.2004.02.017",
+   "author": [
+    {
+     "affiliation": [],
+     "family": "Jia",
+     "given": "Yi",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "affiliation": [],
+     "family": "Foutch",
+     "given": "Gary L.",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "container-title": [
+    "Reactive and Functional Polymers"
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2004,
+      7
+     ]
+    ]
+   },
+   "title": [
+    "True multi-component mixed-bed ion-exchange modeling"
+   ],
+   "type": "journal-article"
+  },
+  {
+   "DOI": "10.5194/egusphere-2025-5497",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0003-3371-3381",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Wang",
+     "given": "Bolin",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0199-0918",
+     "affiliation": [],
+     "authenticated-orcid": false,
+     "family": "Jeng",
+     "given": "Dong-Sheng",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "additional"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      11,
+      27
+     ]
+    ]
+   },
+   "title": [
+    "Multi-component reactive transport in near-saturated deformable porous media"
+   ],
+   "type": "posted-content"
+  },
+  {
+   "DOI": "10.21203/rs.3.rs-1847539/v1",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-7208-0623",
+     "affiliation": [
+      {
+       "name": "Troickij institut innovacionnyh i termoadernyh issledovanij"
+      }
+     ],
+     "authenticated-orcid": false,
+     "family": "Ezhov",
+     "given": "Alexandr Alexandrovich",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ],
+     "sequence": "first"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2022,
+      7,
+      22
+     ]
+    ]
+   },
+   "title": [
+    "Neural replicators analysis of human papillomaviruses"
+   ],
+   "type": "posted-content"
+  }
+ ]
+}

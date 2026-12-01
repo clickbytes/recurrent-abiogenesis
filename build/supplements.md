@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.68
+
+| Change | Cut |
+| --- | --- |
+| **Five of the twelve cited entries without an identifier gain one, and four held titles were paraphrases.** Computational life (arXiv, by DataCite), Ghafari and others in Current Biology, Kiguchi and others on the Inocle elements in Nature Communications, Kretsch and others on ornate RNA-only complexes in Nature, and Meng and others in Science Advances. Two were fixed by the journal locator the entry already held. The abstracts were seen and **no reading level was changed**, which is the pass that marks. One more, `katla2025`, has a candidate whose abstract says nothing of heritable variation, so is not assigned. Seven entries remain without an identifier | neutral |
+
 #### Version 5.67
 
 | Change | Cut |

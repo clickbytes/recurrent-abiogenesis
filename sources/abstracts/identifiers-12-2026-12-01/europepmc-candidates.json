@@ -1,0 +1,2618 @@
+{
+ "ghafari2021": {
+  "hitCount": 1,
+  "request": {
+   "cursorMark": "*",
+   "pageSize": 3,
+   "queryString": "DOI:\"10.1016/j.cub.2021.08.020\"",
+   "resultType": "core",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "Estimating viral timescales is fundamental in understanding the evolutionary biology of viruses. Molecular clocks are widely used to reveal the recent evolutionary histories of viruses but may severely underestimate their longer-term origins because of the inverse correlation between inferred rates of evolution and the timescale of their measurement. Here, we provide a predictive mechanistic model that readily explains the rate decay phenomenon over a wide range of timescales and recapitulates the ubiquitous power-law rate decay with a slope of -0.65. We show that standard substitution models fail to correctly estimate divergence times once the most rapidly evolving sites saturate, typically after hundreds of years in RNA viruses and thousands of years in DNA viruses. Our model successfully recreates the observed pattern of decay and explains the evolutionary processes behind the time-dependent rate phenomenon. We then apply our model to re-estimate the date of diversification of genotypes of hepatitis C virus to 423,000 (95% highest posterior density [HPD]: 394,000-454,000) years before present, a time preceding the dispersal of modern humans out of Africa, and show that the most recent common ancestor of sarbecoviruses dates back to 21,000 (95% HPD: 19,000-22,000) years ago, nearly thirty times older than previous estimates. This creates a new perspective for our understanding of the origins of these viruses and also suggests that a substantial revision of evolutionary timescales of other viruses can be similarly achieved.",
+     "affiliation": "Department of Zoology, University of Oxford, Oxford, UK.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0002-4123-3287"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-7964-4700"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Zoology, University of Oxford, Oxford, UK."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-4123-3287"
+        },
+        "firstName": "Mahan",
+        "fullName": "Ghafari M",
+        "initials": "M",
+        "lastName": "Ghafari"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Nuffield Department of Medicine, University of Oxford, Oxford, UK."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-7964-4700"
+        },
+        "firstName": "Peter",
+        "fullName": "Simmonds P",
+        "initials": "P",
+        "lastName": "Simmonds"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Zoology, University of Oxford, Oxford, UK."
+          }
+         ]
+        },
+        "firstName": "Oliver G",
+        "fullName": "Pybus OG",
+        "initials": "OG",
+        "lastName": "Pybus"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Zoology, University of Oxford, Oxford, UK. Electronic address: aris.katzourakis@zoo.ox.ac.uk."
+          }
+         ]
+        },
+        "firstName": "Aris",
+        "fullName": "Katzourakis A",
+        "initials": "A",
+        "lastName": "Katzourakis"
+       }
+      ]
+     },
+     "authorString": "Ghafari M, Simmonds P, Pybus OG, Katzourakis A.",
+     "citedByCount": 59,
+     "commentCorrectionList": {
+      "commentCorrection": [
+       {
+        "id": "PPR280596",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002,
+        "source": "PPR",
+        "type": "Preprint in"
+       }
+      ]
+     },
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics",
+       "supporting_data"
+      ]
+     },
+     "dateOfCompletion": "2021-11-24",
+     "dateOfCreation": "2021-09-03",
+     "dateOfRevision": "2025-05-30",
+     "doi": "10.1016/j.cub.2021.08.020",
+     "electronicPublicationDate": "2021-09-02",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2021-09-04",
+     "firstPublicationDate": "2021-09-02",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC8585505"
+      ]
+     },
+     "fullTextReceivedDate": "2025-02-04",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.cub.2021.08.020"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8585505"
+       }
+      ]
+     },
+     "grantsList": {
+      "grant": [
+       {
+        "acronym": "WT",
+        "agency": "Wellcome Trust",
+        "grantId": "103767/A/14/Z",
+        "orderIn": 0
+       },
+       {
+        "acronym": "BB_",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "grantId": "BB/M011224/1",
+        "orderIn": 0
+       },
+       {
+        "agency": "University College, Oxford",
+        "orderIn": 0
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "N",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "N",
+     "hasTextMinedTerms": "Y",
+     "id": "34478645",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "Y",
+     "journalInfo": {
+      "dateOfPublication": "2021 Nov",
+      "issue": "21",
+      "journal": {
+       "essn": "1879-0445",
+       "isoabbreviation": "Curr Biol",
+       "issn": "0960-9822",
+       "medlineAbbreviation": "Curr Biol",
+       "nlmid": "9107782",
+       "title": "Current biology : CB"
+      },
+      "journalIssueId": 3266699,
+      "monthOfPublication": 11,
+      "printPublicationDate": "2021-11-01",
+      "volume": "31",
+      "yearOfPublication": 2021
+     },
+     "keywordList": {
+      "keyword": [
+       "Hepatitis C virus",
+       "Molecular clock",
+       "Mutation rate",
+       "Coronavirus",
+       "Substitution Rate",
+       "Paleovirology",
+       "Foamy Virus",
+       "Substitution Saturation",
+       "Time-dependent Rate Phenomenon",
+       "Site Saturation"
+      ]
+     },
+     "language": "eng",
+     "license": "cc by",
+     "meshHeadingList": {
+      "meshHeading": [
+       {
+        "descriptorName": "Animals",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Hominidae",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Humans",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Viruses",
+        "majorTopic_YN": "Y",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "GE",
+           "majorTopic_YN": "N",
+           "qualifierName": "genetics"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Evolution, Molecular",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Phylogeny",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Models, Genetic",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Africa",
+        "majorTopic_YN": "N"
+       }
+      ]
+     },
+     "nihAuthMan": "N",
+     "pageInfo": "4689-4696.e5",
+     "pmcid": "PMC8585505",
+     "pmid": "34478645",
+     "pubModel": "Print-Electronic",
+     "pubTypeList": {
+      "pubType": [
+       "research-article",
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2021",
+     "publicationStatus": "ppublish",
+     "source": "MED",
+     "subsetList": {
+      "subset": [
+       {
+        "code": "IM",
+        "name": "Index Medicus"
+       }
+      ]
+     },
+     "title": "A mechanistic evolutionary model explains the time-dependent pattern of substitution rates in viruses."
+    }
+   ]
+  },
+  "version": "6.9"
+ },
+ "katla2025": {
+  "hitCount": 1,
+  "request": {
+   "cursorMark": "*",
+   "pageSize": 3,
+   "queryString": "DOI:\"10.1073/pnas.2412514122\"",
+   "resultType": "core",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "We investigate mechanisms for the observed nonlinear growth in the number of polymer vesicles generated during a photo-Reversible Addition-Fragmentation Chain Transfer-based polymerization-induced self-assembly (PISA) reaction. Our experimental results reveal the presence of a self-reproduction process during which chemically active polymer protocells are chemically and autonomously generated in a light-stimulated one-pot reaction that starts from a homogeneous blend of non-self-assembling molecules and which, as observed microscopically, form vesicular objects that grow and multiply (reproduce) during irradiation with green light (530 nm) as the reaction proceeds. By using a filtration-based protocol, our experiments demonstrate that the self-reproduction process occurs concomitantly with the PISA process and results in a nonlinear increase in the number of polymer vesicles during photopolymerization which can only be ascribed to their reproduction via polymeric spores ejected from previously existing first-generation vesicles. The second and subsequent generations' vesicles also self-reproduce and continue the process of population growth.",
+     "affiliation": "Department of Earth and Planetary Sciences, Harvard University, Cambridge, MA 02138-1204.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0001-6278-9068"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0001-8365-5376"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-4579-5113"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Earth and Planetary Sciences, Harvard University, Cambridge, MA 02138-1204."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-8365-5376"
+        },
+        "firstName": "Sai Krishna",
+        "fullName": "Katla SK",
+        "initials": "SK",
+        "lastName": "Katla"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Earth and Planetary Sciences, Harvard University, Cambridge, MA 02138-1204."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-4579-5113"
+        },
+        "firstName": "Chenyu",
+        "fullName": "Lin C",
+        "initials": "C",
+        "lastName": "Lin"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Earth and Planetary Sciences, Harvard University, Cambridge, MA 02138-1204."
+          },
+          {
+           "affiliation": "Santa Fe Institute, Santa Fe, NM 87501."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-6278-9068"
+        },
+        "firstName": "Juan",
+        "fullName": "Pérez-Mercader J",
+        "initials": "J",
+        "lastName": "Pérez-Mercader"
+       }
+      ]
+     },
+     "authorString": "Katla SK, Lin C, Pérez-Mercader J.",
+     "citedByCount": 2,
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics",
+       "plain_english",
+       "supporting_data"
+      ]
+     },
+     "dateOfCreation": "2025-05-27",
+     "dateOfRevision": "2025-06-11",
+     "doi": "10.1073/pnas.2412514122",
+     "electronicPublicationDate": "2025-05-27",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2025-05-28",
+     "firstPublicationDate": "2025-05-27",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC12146737"
+      ]
+     },
+     "fullTextReceivedDate": "2025-12-02",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.2412514122"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12146737"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12146737?pdf=render"
+       }
+      ]
+     },
+     "grantsList": {
+      "grant": [
+       {
+        "agency": "Repsol",
+        "grantId": "N/A",
+        "orderIn": 0
+       },
+       {
+        "agency": "NSF",
+        "grantId": "1541959",
+        "orderIn": 0
+       },
+       {
+        "agency": "NSF (NSF)",
+        "grantId": "1541959",
+        "orderIn": 0
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "Y",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "Y",
+     "hasTextMinedTerms": "Y",
+     "id": "40424147",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "Y",
+     "journalInfo": {
+      "dateOfPublication": "2025 Jun",
+      "issue": "22",
+      "journal": {
+       "essn": "1091-6490",
+       "isoabbreviation": "Proc Natl Acad Sci U S A",
+       "issn": "0027-8424",
+       "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+       "nlmid": "7505876",
+       "title": "Proceedings of the National Academy of Sciences of the United States of America"
+      },
+      "journalIssueId": 3942590,
+      "monthOfPublication": 6,
+      "printPublicationDate": "2025-06-01",
+      "volume": "122",
+      "yearOfPublication": 2025
+     },
+     "keywordList": {
+      "keyword": [
+       "Origin of life",
+       "Artificial life",
+       "Protocells",
+       "Self-reproduction",
+       "Polymerization-induced Self-assembly"
+      ]
+     },
+     "language": "eng",
+     "license": "cc by",
+     "nihAuthMan": "N",
+     "pageInfo": "e2412514122",
+     "pmcid": "PMC12146737",
+     "pmid": "40424147",
+     "pubModel": "Print-Electronic",
+     "pubTypeList": {
+      "pubType": [
+       "research-article",
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2025",
+     "publicationStatus": "ppublish",
+     "source": "MED",
+     "subsetList": {
+      "subset": [
+       {
+        "code": "IM",
+        "name": "Index Medicus"
+       }
+      ]
+     },
+     "title": "Self-reproduction as an autonomous process of growth and reorganization in fully abiotic, artificial and synthetic cells.",
+     "tmAccessionTypeList": {
+      "accessionType": [
+       "doi"
+      ]
+     }
+    }
+   ]
+  },
+  "version": "6.9"
+ },
+ "kiguchi2025": {
+  "hitCount": 1,
+  "request": {
+   "cursorMark": "*",
+   "pageSize": 3,
+   "queryString": "DOI:\"10.1038/s41467-025-62406-5\"",
+   "resultType": "core",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "Survival strategy of bacteria is expanded by extrachromosomal elements (ECEs). However, their genetic diversity and functional roles for adaptability are largely unknown. Here, we discover a novel family of intracellular ECEs using 56 saliva samples by developing an efficient microbial DNA extraction method coupled with long-read metagenomics assembly. Even though this ECE family was not hitherto identified, our global prevalence analysis using 476 salivary metagenomic datasets elucidates that these ECEs reside in 74% of the population. These ECEs, which we named, \"Inocles\", are giant plasmid-like circular genomic elements of 395 kb in length, including Streptococcus as a host bacterium. Inocles encode a series of genes that contribute to intracellular stress tolerance, such as oxidative stress and DNA damage, and cell wall biosynthesis and modification involved in the interactions with oral epithelial cells. Moreover, Inocles exhibit significant positive correlations with immune cells and proteins responding to microbial infection in peripheral blood. Intriguingly, we examine and find their marked reductions among 68 patients of head and neck cancers and colorectal cancers, suggesting its potential usage for a novel biomarker of gastrointestinal cancers. Our results suggest that Inocles potentially boost the adaptive capacity of host bacteria against various stressors in the oral environment.",
+     "affiliation": "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Japan. yuya.kiguchi@edu.k.u-tokyo.ac.jp.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0001-9035-3106"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-1336-1329"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-6072-0144"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-1555-6768"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-3334-2018"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-4852-1879"
+       },
+       {
+        "type": "ORCID",
+        "value": "0009-0005-9819-9146"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Japan. yuya.kiguchi@edu.k.u-tokyo.ac.jp."
+          },
+          {
+           "affiliation": "Laboratory for Symbiotic Microbiome Sciences, RIKEN Center for Integrative Medical Sciences, Yokohama, Japan. yuya.kiguchi@edu.k.u-tokyo.ac.jp."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-3334-2018"
+        },
+        "firstName": "Yuya",
+        "fullName": "Kiguchi Y",
+        "initials": "Y",
+        "lastName": "Kiguchi"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Japan."
+          },
+          {
+           "affiliation": "Medical & Biological Laboratories Co., Ltd., Tokyo, Japan."
+          }
+         ]
+        },
+        "firstName": "Nagisa",
+        "fullName": "Hamamoto N",
+        "initials": "N",
+        "lastName": "Hamamoto"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Life Science Data Research Center, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Japan."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0009-0005-9819-9146"
+        },
+        "firstName": "Yukie",
+        "fullName": "Kashima Y",
+        "initials": "Y",
+        "lastName": "Kashima"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "AIDS Research Center, National Institute of Infectious Diseases, Japan Institute for Health Security, Tokyo, Japan."
+          }
+         ]
+        },
+        "firstName": "Lucky R",
+        "fullName": "Runtuwene LR",
+        "initials": "LR",
+        "lastName": "Runtuwene"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Division of Infectious Diseases, Advanced Clinical Research Center, the Institute of Medical Science, The University of Tokyo, Tokyo, Japan."
+          }
+         ]
+        },
+        "firstName": "Aya",
+        "fullName": "Ishizaka A",
+        "initials": "A",
+        "lastName": "Ishizaka"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Japan."
+          }
+         ]
+        },
+        "firstName": "Yuta",
+        "fullName": "Kuze Y",
+        "initials": "Y",
+        "lastName": "Kuze"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Head and Neck Medical Oncology, National Cancer Center Hospital East, Kashiwa, Japan."
+          }
+         ]
+        },
+        "firstName": "Tomohiro",
+        "fullName": "Enokida T",
+        "initials": "T",
+        "lastName": "Enokida"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Head and Neck Medical Oncology, National Cancer Center Hospital East, Kashiwa, Japan."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-1336-1329"
+        },
+        "firstName": "Nobukazu",
+        "fullName": "Tanaka N",
+        "initials": "N",
+        "lastName": "Tanaka"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Head and Neck Medical Oncology, National Cancer Center Hospital East, Kashiwa, Japan."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-9035-3106"
+        },
+        "firstName": "Makoto",
+        "fullName": "Tahara M",
+        "initials": "M",
+        "lastName": "Tahara"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Division of Cancer Immunology, Research Institute/ Exploratory Oncology Research and Clinical Trial Center, National Cancer Center, Kashiwa, Japan."
+          },
+          {
+           "affiliation": "Department of Radiation Oncology, National Cancer Center Hospital East, Kashiwa, Japan."
+          },
+          {
+           "affiliation": "Division of Radiation Oncology and Particle Therapy, National Cancer Center Hospital East, Kashiwa, Japan."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-6072-0144"
+        },
+        "firstName": "Shun-Ichiro",
+        "fullName": "Kageyama SI",
+        "initials": "SI",
+        "lastName": "Kageyama"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Head and Neck Medical Oncology, National Cancer Center Hospital East, Kashiwa, Japan."
+          },
+          {
+           "affiliation": "Translational Research Support Section, National Cancer Center Hospital East, Kashiwa, Japan."
+          },
+          {
+           "affiliation": "Translational Research Sample Support Office, National Cancer Center Hospital East, Kashiwa, Japan."
+          }
+         ]
+        },
+        "firstName": "Takao",
+        "fullName": "Fujisawa T",
+        "initials": "T",
+        "lastName": "Fujisawa"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Japan."
+          },
+          {
+           "affiliation": "Division of Translational Informatics, Exploratory Oncology Research and Clinical Trial Center, National Cancer Center, Kashiwa, Japan."
+          }
+         ]
+        },
+        "firstName": "Riu",
+        "fullName": "Yamashita R",
+        "initials": "R",
+        "lastName": "Yamashita"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Japan."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-1555-6768"
+        },
+        "firstName": "Akinori",
+        "fullName": "Kanai A",
+        "initials": "A",
+        "lastName": "Kanai"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Faculty of Medicine, Sam Ratulangi University, Kampus Unsrat, Bahu Manado, Indonesia."
+          }
+         ]
+        },
+        "firstName": "Josef S B",
+        "fullName": "Tuda JSB",
+        "initials": "JSB",
+        "lastName": "Tuda"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Japan."
+          },
+          {
+           "affiliation": "AIDS Research Center, National Institute of Infectious Diseases, Japan Institute for Health Security, Tokyo, Japan."
+          },
+          {
+           "affiliation": "Department of Diagnostic Testing and Technology Research, National Institute of Infectious Diseases, Japan Institute for Health Security, Tokyo, Japan."
+          }
+         ]
+        },
+        "firstName": "Taketoshi",
+        "fullName": "Mizutani T",
+        "initials": "T",
+        "lastName": "Mizutani"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Japan. ysuzuki@edu.k.u-tokyo.ac.jp."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-4852-1879"
+        },
+        "firstName": "Yutaka",
+        "fullName": "Suzuki Y",
+        "initials": "Y",
+        "lastName": "Suzuki"
+       }
+      ]
+     },
+     "authorString": "Kiguchi Y, Hamamoto N, Kashima Y, Runtuwene LR, Ishizaka A, Kuze Y, Enokida T, Tanaka N, Tahara M, Kageyama SI, Fujisawa T, Yamashita R, Kanai A, Tuda JSB, Mizutani T, Suzuki Y.",
+     "chemicalList": {
+      "chemical": [
+       {
+        "name": "DNA, Bacterial",
+        "registryNumber": "0"
+       }
+      ]
+     },
+     "citedByCount": 4,
+     "commentCorrectionList": {
+      "commentCorrection": [
+       {
+        "id": "PPR918373",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002,
+        "source": "PPR",
+        "type": "Preprint in"
+       }
+      ]
+     },
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "summaries",
+       "supporting_data"
+      ]
+     },
+     "dateOfCompletion": "2025-08-11",
+     "dateOfCreation": "2025-08-11",
+     "dateOfRevision": "2025-08-15",
+     "doi": "10.1038/s41467-025-62406-5",
+     "electronicPublicationDate": "2025-08-11",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2025-08-21",
+     "firstPublicationDate": "2025-08-11",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC12340149"
+      ]
+     },
+     "fullTextReceivedDate": "2025-11-29",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41467-025-62406-5"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12340149"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12340149?pdf=render"
+       }
+      ]
+     },
+     "grantsList": {
+      "grant": [
+       {
+        "agency": "Japan Agency for Medical Research and Development (AMED)",
+        "grantId": "22fk0108538s0201",
+        "orderIn": 0
+       },
+       {
+        "agency": "Platform for Advanced Genome Science",
+        "orderIn": 0
+       },
+       {
+        "agency": "Japan Agency for Medical Research and Development",
+        "grantId": "22fk0108538s0201",
+        "orderIn": 0
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "Y",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "Y",
+     "hasTextMinedTerms": "Y",
+     "id": "40790024",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "Y",
+     "journalInfo": {
+      "dateOfPublication": "2025 Aug",
+      "issue": "1",
+      "journal": {
+       "essn": "2041-1723",
+       "isoabbreviation": "Nat Commun",
+       "issn": "2041-1723",
+       "medlineAbbreviation": "Nat Commun",
+       "nlmid": "101528555",
+       "title": "Nature communications"
+      },
+      "journalIssueId": 3985749,
+      "monthOfPublication": 8,
+      "printPublicationDate": "2025-08-01",
+      "volume": "16",
+      "yearOfPublication": 2025
+     },
+     "language": "eng",
+     "license": "cc by-nc-nd",
+     "meshHeadingList": {
+      "meshHeading": [
+       {
+        "descriptorName": "Mouth",
+        "majorTopic_YN": "Y",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "MI",
+           "majorTopic_YN": "N",
+           "qualifierName": "microbiology"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Saliva",
+        "majorTopic_YN": "N",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "MI",
+           "majorTopic_YN": "N",
+           "qualifierName": "microbiology"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Humans",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Bacteria",
+        "majorTopic_YN": "Y",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "GE",
+           "majorTopic_YN": "N",
+           "qualifierName": "genetics"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Streptococcus",
+        "majorTopic_YN": "N",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "GE",
+           "majorTopic_YN": "N",
+           "qualifierName": "genetics"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Colorectal Neoplasms",
+        "majorTopic_YN": "N",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "MI",
+           "majorTopic_YN": "N",
+           "qualifierName": "microbiology"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Head and Neck Neoplasms",
+        "majorTopic_YN": "N",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "MI",
+           "majorTopic_YN": "N",
+           "qualifierName": "microbiology"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "DNA, Bacterial",
+        "majorTopic_YN": "N",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "GE",
+           "majorTopic_YN": "N",
+           "qualifierName": "genetics"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Adult",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Middle Aged",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Female",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Male",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Metagenome",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Metagenomics",
+        "majorTopic_YN": "N",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "MT",
+           "majorTopic_YN": "N",
+           "qualifierName": "methods"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Microbiota",
+        "majorTopic_YN": "Y",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "GE",
+           "majorTopic_YN": "N",
+           "qualifierName": "genetics"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "nihAuthMan": "N",
+     "pageInfo": "7397",
+     "pmcid": "PMC12340149",
+     "pmid": "40790024",
+     "pubModel": "Electronic",
+     "pubTypeList": {
+      "pubType": [
+       "research-article",
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2025",
+     "publicationStatus": "epublish",
+     "source": "MED",
+     "subsetList": {
+      "subset": [
+       {
+        "code": "IM",
+        "name": "Index Medicus"
+       }
+      ]
+     },
+     "title": "Giant extrachromosomal element \"Inocle\" potentially expands the adaptive capacity of the human oral microbiome.",
+     "tmAccessionTypeList": {
+      "accessionType": [
+       "gen",
+       "pfam"
+      ]
+     }
+    }
+   ]
+  },
+  "version": "6.9"
+ },
+ "kretsch2025": {
+  "hitCount": 1,
+  "request": {
+   "cursorMark": "*",
+   "pageSize": 3,
+   "queryString": "DOI:\"10.1038/s41586-025-09073-0\"",
+   "resultType": "core",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "The structures of natural RNAs remain poorly characterized and may hold numerous surprises<sup>1-4</sup>. Here we report three-dimensional structures of three large ornate bacterial RNAs using cryo-electron microscopy (cryo-EM). GOLLD (Giant, Ornate, Lake- and Lactobacillales-Derived), ROOL (Rumen-Originating, Ornate, Large) and OLE (Ornate Large Extremophilic) RNAs form homo-oligomeric complexes whose stoichiometries are retained at lower concentrations than measured in cells. OLE RNA forms a dimeric complex with long co-axial pipes spanning two monomers. Both GOLLD and ROOL form distinct RNA-only multimeric nanocages with diameters larger than the ribosome, each empty except for a disordered loop. Extensive intramolecular and intermolecular A-minor interactions, kissing loops, an unusual A-A helix and other interactions stabilize the three complexes. Sequence covariation analysis of these large RNAs reveals evolutionary conservation of intermolecular interactions, supporting the biological importance of large, ornate RNA quaternary structures that can assemble without any involvement of proteins.",
+     "affiliation": "Biophysics Program, Stanford University, Stanford, CA, USA.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0001-7497-0972"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-3579-0327"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-3774-819X"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-6935-518X"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-8910-3078"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-3943-8299"
+       },
+       {
+        "type": "ORCID",
+        "value": "0009-0006-1911-435X"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Biophysics Program, Stanford University, Stanford, CA, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-6935-518X"
+        },
+        "firstName": "Rachael C",
+        "fullName": "Kretsch RC",
+        "initials": "RC",
+        "lastName": "Kretsch"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Howard Hughes Medical Institute, Stanford University, Stanford, CA, USA."
+          }
+         ]
+        },
+        "firstName": "Yuan",
+        "fullName": "Wu Y",
+        "initials": "Y",
+        "lastName": "Wu"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Computational Biology Branch, Division of Intramural Research, National Library of Medicine, National Institutes of Health, Bethesda, MD, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-3774-819X"
+        },
+        "firstName": "Svetlana A",
+        "fullName": "Shabalina SA",
+        "initials": "SA",
+        "lastName": "Shabalina"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Biochemistry, Stanford University School of Medicine, Stanford, CA, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0009-0006-1911-435X"
+        },
+        "firstName": "Hyunbin",
+        "fullName": "Lee H",
+        "initials": "H",
+        "lastName": "Lee"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Division of CryoEM and Bioimaging, SSRL-SLAC National Accelerator Laboratory, Menlo Park, CA, USA."
+          }
+         ]
+        },
+        "firstName": "Grace",
+        "fullName": "Nye G",
+        "initials": "G",
+        "lastName": "Nye"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Computational Biology Branch, Division of Intramural Research, National Library of Medicine, National Institutes of Health, Bethesda, MD, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-3943-8299"
+        },
+        "firstName": "Eugene V",
+        "fullName": "Koonin EV",
+        "initials": "EV",
+        "lastName": "Koonin"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Biophysics Program, Stanford University, Stanford, CA, USA."
+          },
+          {
+           "affiliation": "Department of Biochemistry, Stanford University School of Medicine, Stanford, CA, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-3579-0327"
+        },
+        "firstName": "Alex",
+        "fullName": "Gao A",
+        "initials": "A",
+        "lastName": "Gao"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Biophysics Program, Stanford University, Stanford, CA, USA. wahc@stanford.edu."
+          },
+          {
+           "affiliation": "Division of CryoEM and Bioimaging, SSRL-SLAC National Accelerator Laboratory, Menlo Park, CA, USA. wahc@stanford.edu."
+          },
+          {
+           "affiliation": "Department of Bioengineering and James Clark Center, Stanford University, Stanford, CA, USA. wahc@stanford.edu."
+          },
+          {
+           "affiliation": "Department of Microbiology and Immunology, Stanford University, Stanford, CA, USA. wahc@stanford.edu."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-8910-3078"
+        },
+        "firstName": "Wah",
+        "fullName": "Chiu W",
+        "initials": "W",
+        "lastName": "Chiu"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Biophysics Program, Stanford University, Stanford, CA, USA. rhiju@stanford.edu."
+          },
+          {
+           "affiliation": "Howard Hughes Medical Institute, Stanford University, Stanford, CA, USA. rhiju@stanford.edu."
+          },
+          {
+           "affiliation": "Department of Biochemistry, Stanford University School of Medicine, Stanford, CA, USA. rhiju@stanford.edu."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-7497-0972"
+        },
+        "firstName": "Rhiju",
+        "fullName": "Das R",
+        "initials": "R",
+        "lastName": "Das"
+       }
+      ]
+     },
+     "authorString": "Kretsch RC, Wu Y, Shabalina SA, Lee H, Nye G, Koonin EV, Gao A, Chiu W, Das R.",
+     "chemicalList": {
+      "chemical": [
+       {
+        "name": "RNA, Bacterial",
+        "registryNumber": "0"
+       }
+      ]
+     },
+     "citedByCount": 31,
+     "commentCorrectionList": {
+      "commentCorrection": [
+       {
+        "id": "PPR951896",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002,
+        "source": "PPR",
+        "type": "Preprint in"
+       }
+      ]
+     },
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics",
+       "supporting_data",
+       "related_data"
+      ]
+     },
+     "dateOfCompletion": "2025-07-23",
+     "dateOfCreation": "2025-05-06",
+     "dateOfRevision": "2026-11-22",
+     "dbCrossReferenceList": {
+      "dbName": [
+       "PDB"
+      ]
+     },
+     "doi": "10.1038/s41586-025-09073-0",
+     "electronicPublicationDate": "2025-05-06",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2025-05-07",
+     "firstPublicationDate": "2025-05-06",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC12286853"
+      ]
+     },
+     "fullTextReceivedDate": "2025-11-29",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41586-025-09073-0"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12286853"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12286853?pdf=render"
+       }
+      ]
+     },
+     "grantsList": {
+      "grant": [
+       {
+        "acronym": "GM",
+        "agency": "NIGMS NIH HHS",
+        "grantId": "R35 GM122579",
+        "orderIn": 0
+       },
+       {
+        "acronym": "GM",
+        "agency": "NIGMS NIH HHS",
+        "grantId": "U24 GM129541",
+        "orderIn": 0
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "Y",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "Y",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "Y",
+     "hasTextMinedTerms": "Y",
+     "id": "40328315",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "Y",
+     "journalInfo": {
+      "dateOfPublication": "2025 Jul",
+      "issue": "8073",
+      "journal": {
+       "essn": "1476-4687",
+       "isoabbreviation": "Nature",
+       "issn": "0028-0836",
+       "medlineAbbreviation": "Nature",
+       "nlmid": "0410462",
+       "title": "Nature"
+      },
+      "journalIssueId": 3979523,
+      "monthOfPublication": 7,
+      "printPublicationDate": "2025-07-01",
+      "volume": "643",
+      "yearOfPublication": 2025
+     },
+     "language": "eng",
+     "license": "cc by",
+     "meshHeadingList": {
+      "meshHeading": [
+       {
+        "descriptorName": "RNA, Bacterial",
+        "majorTopic_YN": "Y",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "GE",
+           "majorTopic_YN": "N",
+           "qualifierName": "genetics"
+          },
+          {
+           "abbreviation": "UL",
+           "majorTopic_YN": "N",
+           "qualifierName": "ultrastructure"
+          },
+          {
+           "abbreviation": "CH",
+           "majorTopic_YN": "N",
+           "qualifierName": "chemistry"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Cryoelectron Microscopy",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Nucleic Acid Conformation",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Models, Molecular",
+        "majorTopic_YN": "N"
+       }
+      ]
+     },
+     "nihAuthMan": "N",
+     "pageInfo": "1135-1142",
+     "pmcid": "PMC12286853",
+     "pmid": "40328315",
+     "pubModel": "Print-Electronic",
+     "pubTypeList": {
+      "pubType": [
+       "Research Support, N.I.H., Intramural",
+       "Research Support, Non-U.S. Gov't",
+       "research-article",
+       "Journal Article",
+       "Research Support, N.I.H., Extramural"
+      ]
+     },
+     "pubYear": "2025",
+     "publicationStatus": "ppublish",
+     "source": "MED",
+     "subsetList": {
+      "subset": [
+       {
+        "code": "IM",
+        "name": "Index Medicus"
+       }
+      ]
+     },
+     "title": "Naturally ornate RNA-only complexes revealed by cryo-EM.",
+     "tmAccessionTypeList": {
+      "accessionType": [
+       "pdb"
+      ]
+     }
+    }
+   ]
+  },
+  "version": "6.9"
+ },
+ "meng2025": {
+  "hitCount": 1,
+  "request": {
+   "cursorMark": "*",
+   "pageSize": 3,
+   "queryString": "DOI:\"10.1126/sciadv.adt8979\"",
+   "resultType": "core",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "When neutral water is sprayed, oppositely charged microdroplets are formed. The close approach of oppositely charged microdroplets causes an electrical discharge and leads to luminescent emission. The light emission happens without any external voltage applied, and the electrical discharge is sufficiently energetic to excite, dissociate, or ionize surrounding neutral gas molecules. Thus, sprayed water microdroplets cause chemical reactions to occur. Similar findings to the Urey-Miller experiment were observed by spraying room temperature water microdroplets into a gas mixture containing nitrogen, methane, carbon dioxide, and ammonia, which leads to the synthesis of organic molecules containing carbon-nitrogen (C─N) bonds. These observations provide another explanation for unique reactivity at the gas-water interface, as well as a possible mechanism for making the building blocks of life on early Earth.",
+     "affiliation": "Department of Chemistry, Stanford University, Stanford, CA 94305, USA.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0001-5266-4253"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0001-6897-3595"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0001-7647-4921"
+       },
+       {
+        "type": "ORCID",
+        "value": "0009-0007-1187-5389"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Chemistry, Stanford University, Stanford, CA 94305, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-6897-3595"
+        },
+        "firstName": "Yifan",
+        "fullName": "Meng Y",
+        "initials": "Y",
+        "lastName": "Meng"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Chemistry, Stanford University, Stanford, CA 94305, USA."
+          },
+          {
+           "affiliation": "School of Environment and Health, Jianghan University, Wuhan 430056, China."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-7647-4921"
+        },
+        "firstName": "Yu",
+        "fullName": "Xia Y",
+        "initials": "Y",
+        "lastName": "Xia"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Chemistry, Stanford University, Stanford, CA 94305, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0009-0007-1187-5389"
+        },
+        "firstName": "Jinheng",
+        "fullName": "Xu J",
+        "initials": "J",
+        "lastName": "Xu"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Chemistry, Stanford University, Stanford, CA 94305, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-5266-4253"
+        },
+        "firstName": "Richard N",
+        "fullName": "Zare RN",
+        "initials": "RN",
+        "lastName": "Zare"
+       }
+      ]
+     },
+     "authorString": "Meng Y, Xia Y, Xu J, Zare RN.",
+     "citedByCount": 52,
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics",
+       "supporting_data"
+      ]
+     },
+     "dateOfCreation": "2025-03-14",
+     "dateOfRevision": "2025-03-18",
+     "doi": "10.1126/sciadv.adt8979",
+     "electronicPublicationDate": "2025-03-14",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2025-03-16",
+     "firstPublicationDate": "2025-03-14",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC11908502"
+      ]
+     },
+     "fullTextReceivedDate": "2025-12-02",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1126/sciadv.adt8979"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11908502"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11908502?pdf=render"
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "Y",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "N",
+     "hasTextMinedTerms": "Y",
+     "id": "40085708",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "Y",
+     "journalInfo": {
+      "dateOfPublication": "2025 Mar",
+      "issue": "11",
+      "journal": {
+       "essn": "2375-2548",
+       "isoabbreviation": "Sci Adv",
+       "issn": "2375-2548",
+       "medlineAbbreviation": "Sci Adv",
+       "nlmid": "101653440",
+       "title": "Science advances"
+      },
+      "journalIssueId": 3913584,
+      "monthOfPublication": 3,
+      "printPublicationDate": "2025-03-01",
+      "volume": "11",
+      "yearOfPublication": 2025
+     },
+     "language": "eng",
+     "license": "cc by-nc",
+     "nihAuthMan": "N",
+     "pageInfo": "eadt8979",
+     "pmcid": "PMC11908502",
+     "pmid": "40085708",
+     "pubModel": "Print-Electronic",
+     "pubTypeList": {
+      "pubType": [
+       "research-article",
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2025",
+     "publicationStatus": "ppublish",
+     "source": "MED",
+     "subsetList": {
+      "subset": [
+       {
+        "code": "IM",
+        "name": "Index Medicus"
+       }
+      ]
+     },
+     "title": "Spraying of water microdroplets forms luminescence and causes chemical reactions in surrounding gas."
+    }
+   ]
+  },
+  "version": "6.9"
+ },
+ "vallejomarin2015": {
+  "hitCount": 10,
+  "nextCursorMark": "AoIIQFgHlig0Mjg2Mjk0OQ==",
+  "nextPageUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTHOR%3A%22Vallejo-Marin+M%22+AND+%22Mimulus+peregrinus%22+AND+%28genome+duplication+OR+allopolyploid%29&cursorMark=AoIIQFgHlig0Mjg2Mjk0OQ%3D%3D&resultType=core&pageSize=3&format=json",
+  "request": {
+   "cursorMark": "*",
+   "pageSize": 3,
+   "queryString": "AUTHOR:\"Vallejo-Marin M\" AND \"Mimulus peregrinus\" AND (genome duplication OR allopolyploid)",
+   "resultType": "core",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "Recently formed allopolyploid species offer unprecedented insights into the early stages of polyploid evolution. This review examines seven well-studied neopolyploids (we use 'neopolyploid' to refer to very recently formed polyploids, i.e. during the past 300 years), spanning different angiosperm families, exploring commonalities and differences in their evolutionary trajectories. Each neopolyploid provides a unique case study, demonstrating both shared patterns, such as rapid genomic and phenotypic changes, and unique responses to hybridization and genome doubling. While previous studies of these neopolyploids have improved our understanding of polyploidy, significant knowledge gaps remain, highlighting the need for further research into the varied impacts of whole-genome duplication on gene expression, epigenetic modifications, and ecological interactions. Notably, all of these neopolyploids have spontaneously arisen due to human activity in natural environments, underscoring the profound consequences of polyploidization in a rapidly changing world. Understanding the immediate effects of polyploidy is crucial not only for evolutionary biology but also for applied practices, as polyploidy can lead to novel traits, as well as stress tolerance and increased crop yields. Future research directions include investigating the genetic and epigenetic mechanisms underlying polyploid evolution, as well as exploring the potential of neopolyploids for crop improvement and environmental adaptation.",
+     "affiliation": "Department of Horticulture, Michigan State University, East Lansing, MI, 48823, USA.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0001-6836-3041"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0001-8638-4137"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0001-9310-8659"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-5663-8025"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-6483-1781"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-0954-0540"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-4479-0801"
+       },
+       {
+        "type": "ORCID",
+        "value": "0009-0002-2591-3669"
+       },
+       {
+        "type": "ORCID",
+        "value": "0009-0004-6979-3405"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Horticulture, Michigan State University, East Lansing, MI, 48823, USA."
+          },
+          {
+           "affiliation": "Genetics and Genome Sciences, Michigan State University, East Lansing, MI, 48824, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-6836-3041"
+        },
+        "firstName": "Patrick P",
+        "fullName": "Edger PP",
+        "initials": "PP",
+        "lastName": "Edger"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Florida Museum of Natural History, University of Florida, Gainesville, FL, 32611, USA."
+          },
+          {
+           "affiliation": "Department of Biology, University of Florida, Gainesville, FL, 32611, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-8638-4137"
+        },
+        "firstName": "Douglas E",
+        "fullName": "Soltis DE",
+        "initials": "DE",
+        "lastName": "Soltis"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Evolutionary Biology and Environmental Studies, University of Zurich, Zurich, CH-8057, Switzerland."
+          },
+          {
+           "affiliation": "Graduate School of Agriculture, Kyoto University, Kyoto, 244-0813, Japan."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0009-0002-2591-3669"
+        },
+        "firstName": "Shunsuke",
+        "fullName": "Yoshioka S",
+        "initials": "S",
+        "lastName": "Yoshioka"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Ecology and Genetics, Evolutionary Biology Centre, Uppsala University, Uppsala, 752 36, Sweden."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-5663-8025"
+        },
+        "firstName": "Mario",
+        "fullName": "Vallejo-Marin M",
+        "initials": "M",
+        "lastName": "Vallejo-Marin"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Evolutionary Biology and Environmental Studies, University of Zurich, Zurich, CH-8057, Switzerland."
+          }
+         ]
+        },
+        "firstName": "Rie",
+        "fullName": "Shimizu-Inatsugi R",
+        "initials": "R",
+        "lastName": "Shimizu-Inatsugi"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Evolutionary Biology and Environmental Studies, University of Zurich, Zurich, CH-8057, Switzerland."
+          },
+          {
+           "affiliation": "Kihara Institute for Biological Research, Yokohama City University, Yokohama, 641-12, Japan."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-6483-1781"
+        },
+        "firstName": "Kentaro K",
+        "fullName": "Shimizu KK",
+        "initials": "KK",
+        "lastName": "Shimizu"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "UMR CNRS Ecobio, Rennes University, Rennes Cedex, 35042, France."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-4479-0801"
+        },
+        "firstName": "Armel",
+        "fullName": "Salmon A",
+        "initials": "A",
+        "lastName": "Salmon"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Biology, University of Oxford, Oxford, OX1 3RB, UK."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-0954-0540"
+        },
+        "firstName": "Simon",
+        "fullName": "Hiscock S",
+        "initials": "S",
+        "lastName": "Hiscock"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "UMR CNRS Ecobio, Rennes University, Rennes Cedex, 35042, France."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0009-0004-6979-3405"
+        },
+        "firstName": "Malika",
+        "fullName": "Ainouche M",
+        "initials": "M",
+        "lastName": "Ainouche"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Biology, University of Florida, Gainesville, FL, 32611, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-9310-8659"
+        },
+        "firstName": "Pamela S",
+        "fullName": "Soltis PS",
+        "initials": "PS",
+        "lastName": "Soltis"
+       }
+      ]
+     },
+     "authorString": "Edger PP, Soltis DE, Yoshioka S, Vallejo-Marin M, Shimizu-Inatsugi R, Shimizu KK, Salmon A, Hiscock S, Ainouche M, Soltis PS.",
+     "citedByCount": 22,
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics",
+       "supporting_data"
+      ]
+     },
+     "dateOfCompletion": "2025-05-07",
+     "dateOfCreation": "2025-02-15",
+     "dateOfRevision": "2026-06-23",
+     "doi": "10.1111/nph.20437",
+     "electronicPublicationDate": "2025-02-14",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2025-02-16",
+     "firstPublicationDate": "2025-02-14",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC11883059"
+      ]
+     },
+     "fullTextReceivedDate": "2025-11-27",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/nph.20437"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11883059"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11883059?pdf=render"
+       }
+      ]
+     },
+     "grantsList": {
+      "grant": [
+       {
+        "agency": "National Science Foundation",
+        "grantId": "DEB‐2043478",
+        "orderIn": 0
+       },
+       {
+        "acronym": "SNSF_",
+        "agency": "Swiss National Science Foundation",
+        "grantId": "310030_212674",
+        "orderIn": 0
+       },
+       {
+        "agency": "Swiss National Science Foundation",
+        "grantId": "212674",
+        "orderIn": 0
+       },
+       {
+        "agency": "National Science Foundation",
+        "grantId": "ISO‐2029959",
+        "orderIn": 0
+       },
+       {
+        "agency": "Japan Society for the Promotion of Science",
+        "grantId": "22H05179",
+        "orderIn": 0
+       },
+       {
+        "agency": "Japan Society for the Promotion of Science",
+        "grantId": "23K23582",
+        "orderIn": 0
+       },
+       {
+        "agency": "Swiss National Science Foundation",
+        "grantId": "310030",
+        "orderIn": 0
+       },
+       {
+        "agency": "National Science Foundation",
+        "grantId": "DEB-2043478",
+        "orderIn": 0
+       },
+       {
+        "agency": "National Science Foundation",
+        "grantId": "ISO-2029959",
+        "orderIn": 0
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "Y",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "N",
+     "hasTextMinedTerms": "Y",
+     "id": "39953679",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "Y",
+     "journalInfo": {
+      "dateOfPublication": "2025 Apr",
+      "issue": "1",
+      "journal": {
+       "essn": "1469-8137",
+       "isoabbreviation": "New Phytol",
+       "issn": "1469-8137",
+       "medlineAbbreviation": "New Phytol",
+       "nlmid": "9882884",
+       "title": "The New phytologist"
+      },
+      "journalIssueId": 3910750,
+      "monthOfPublication": 4,
+      "printPublicationDate": "2025-04-01",
+      "volume": "246",
+      "yearOfPublication": 2025
+     },
+     "keywordList": {
+      "keyword": [
+       "Allopolyploid",
+       "Polyploidy",
+       "Angiosperms",
+       "Genome evolution",
+       "Neopolyploidy",
+       "Whole‐Genome Duplication",
+       "Genetic And Phenotypic Variation"
+      ]
+     },
+     "language": "eng",
+     "license": "cc by",
+     "meshHeadingList": {
+      "meshHeading": [
+       {
+        "descriptorName": "Polyploidy",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Genome, Plant",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Research",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Biological Evolution",
+        "majorTopic_YN": "N"
+       }
+      ]
+     },
+     "nihAuthMan": "N",
+     "pageInfo": "78-93",
+     "pmcid": "PMC11883059",
+     "pmid": "39953679",
+     "pubModel": "Print-Electronic",
+     "pubTypeList": {
+      "pubType": [
+       "Research Support, Non-U.S. Gov't",
+       "review-article",
+       "Review",
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2025",
+     "publicationStatus": "ppublish",
+     "source": "MED",
+     "subsetList": {
+      "subset": [
+       {
+        "code": "IM",
+        "name": "Index Medicus"
+       }
+      ]
+     },
+     "title": "Natural neopolyploids: a stimulus for novel research."
+    },
+    {
+     "abstractText": "The reduction in genetic diversity in polyploid lineages, formed from whole-genome duplication of a few individuals, can affect their long-term evolutionary potential. Because most polyploids originate multiple times, secondary contact and gene exchange among independently formed polyploids can create novel genetic combinations and reduce the severity of genetic bottlenecks. However, independently originated polyploids may be reproductively isolated from each other due to genetic and chromosomal differences predating the polyploidisation event, or evolving subsequently in the dynamic genomes of young polyploid populations. Here we conducted experimental crosses to investigate the phenotype and interfertility between two independently originated populations of the allopolyploid Mimulus peregrinus (Phrymaceae). We found that individuals from the two populations are phenotypically distinct, but that inter- and intrapopulation crosses are not statistically different. Interpopulation crosses produce viable and fertile offspring, although our results suggest the existence of partial reproductive barriers in the form of reduced pollen viability. We found no difference in pollen viability between F1 and F2 generations. In contrast, we detected a reduction in floral and vegetative size, and in the proportion of plants that flowered, between F1 and F2 generations for both intra- and interpopulation crosses. Together, our results indicate that populations of independent origin can partially exchange genes, producing variable offspring, and that the phenotype of M. peregrinus may be unstable in the early generations. Natural selection on genetically based variation may be required for the evolution of more stable and fertile individuals of this nascent allopolyploid.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0002-5663-8025"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-0715-8647"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-5663-8025"
+        },
+        "firstName": "Mario",
+        "fullName": "Vallejo-Marín M",
+        "initials": "M",
+        "lastName": "Vallejo-Marín"
+       },
+       {
+        "firstName": "Mathieu",
+        "fullName": "Quenu M",
+        "initials": "M",
+        "lastName": "Quenu"
+       },
+       {
+        "firstName": "Stuart",
+        "fullName": "Ritchie S",
+        "initials": "S",
+        "lastName": "Ritchie"
+       },
+       {
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-0715-8647"
+        },
+        "firstName": "Sofie",
+        "fullName": "Meeus S",
+        "initials": "S",
+        "lastName": "Meeus"
+       }
+      ]
+     },
+     "authorString": "Vallejo-Marín M, Quenu M, Ritchie S, Meeus S.",
+     "citedByCount": 4,
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics"
+      ]
+     },
+     "dateOfCompletion": "2017-11-10",
+     "dateOfCreation": "2017-11-10",
+     "dateOfRevision": "2022-11-20",
+     "doi": "10.1007/s00606-017-1426-7",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2018-01-11",
+     "firstPublicationDate": "2017-10-01",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00606-017-1426-7"
+       }
+      ]
+     },
+     "grantsList": {
+      "grant": [
+       {
+        "agency": "Plant Fellows",
+        "orderIn": 0
+       },
+       {
+        "agency": "Botanical Society of Britain and Ireland",
+        "orderIn": 0
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "N",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "N",
+     "hasReferences": "Y",
+     "hasSuppl": "N",
+     "hasTMAccessionNumbers": "N",
+     "hasTextMinedTerms": "Y",
+     "id": "IND605834409",
+     "inEPMC": "N",
+     "inPMC": "N",
+     "isOpenAccess": "N",
+     "journalInfo": {
+      "dateOfPublication": "2017 Oct",
+      "issue": "8",
+      "journal": {
+       "essn": "1615-6110",
+       "isoabbreviation": "Plant Syst Evol",
+       "issn": "0378-2697",
+       "medlineAbbreviation": "Plant Syst Evol",
+       "nlmid": "100954729",
+       "title": "Plant systematics and evolution"
+      },
+      "journalIssueId": 2639539,
+      "monthOfPublication": 10,
+      "printPublicationDate": "2017-10-01",
+      "volume": "303",
+      "yearOfPublication": 2017
+     },
+     "language": "eng",
+     "license": "cc by",
+     "nihAuthMan": "N",
+     "pageInfo": "1081-1092",
+     "pubModel": "Undetermined",
+     "pubTypeList": {
+      "pubType": [
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2017",
+     "source": "AGR",
+     "title": "Partial interfertility between independently originated populations of the neo-allopolyploid Mimulus peregrinus"
+    },
+    {
+     "abstractText": "Hybridization is a creative evolutionary force, increasing genomic diversity and facilitating adaptation and even speciation. Hybrids often face significant challenges to establishment, including reduced fertility that arises from genomic incompatibilities between their parents. Whole-genome duplication in hybrids (allopolyploidy) can restore fertility, cause immediate phenotypic changes, and generate reproductive isolation. Yet the survival of polyploid lineages is uncertain, and few studies have compared the performance of recently formed allopolyploids and their parents under field conditions. Here, we use natural and synthetically produced hybrid and polyploid monkeyflowers (<i>Mimulus</i> spp.) to study how polyploidy contributes to the fertility, reproductive isolation, phenotype, and performance of hybrids in the field. We find that polyploidization restores fertility and that allopolyploids are reproductively isolated from their parents. The phenotype of allopolyploids displays the classic gigas effect of whole-genome duplication, in which plants have larger organs and are slower to flower. Field experiments indicate that survival of synthetic hybrids before and after polyploidization is intermediate between that of the parents, whereas natural hybrids have higher survival than all other taxa. We conclude that hybridization and polyploidy can act as sources of genomic novelty, but adaptive evolution is key in mediating the establishment of young allopolyploid lineages.",
+     "affiliation": "Department of Biological and Environmental Sciences. University of Stirling, Stirling FK9 4LA, UK.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0002-0159-9014"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0002-5663-8025"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-0715-8647"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Biological and Environmental Sciences. University of Stirling, Stirling FK9 4LA, UK."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-0715-8647"
+        },
+        "firstName": "Sofie",
+        "fullName": "Meeus S",
+        "initials": "S",
+        "lastName": "Meeus"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Botany, Charles University, 128 43 Prague 2, Czech Republic."
+          }
+         ]
+        },
+        "firstName": "Kristýna",
+        "fullName": "Šemberová K",
+        "initials": "K",
+        "lastName": "Šemberová"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Plants and Crops, Ghent University, 9000 Ghent, Belgium."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-0159-9014"
+        },
+        "firstName": "Nico",
+        "fullName": "De Storme N",
+        "initials": "N",
+        "lastName": "De Storme"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Plants and Crops, Ghent University, 9000 Ghent, Belgium."
+          }
+         ]
+        },
+        "firstName": "Danny",
+        "fullName": "Geelen D",
+        "initials": "D",
+        "lastName": "Geelen"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Biological and Environmental Sciences. University of Stirling, Stirling FK9 4LA, UK."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-5663-8025"
+        },
+        "firstName": "Mario",
+        "fullName": "Vallejo-Marín M",
+        "initials": "M",
+        "lastName": "Vallejo-Marín"
+       }
+      ]
+     },
+     "authorString": "Meeus S, Šemberová K, De Storme N, Geelen D, Vallejo-Marín M.",
+     "citedByCount": 20,
+     "commentCorrectionList": {
+      "commentCorrection": [
+       {
+        "id": "33367271",
+        "orderIn": 1,
+        "reference": "Plant Commun. 2020 Oct 31;1(6):100118. doi: 10.1016/j.xplc.2020.100118",
+        "source": "MED",
+        "type": "Comment in"
+       }
+      ]
+     },
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics",
+       "supporting_data"
+      ]
+     },
+     "dateOfCompletion": "2021-12-22",
+     "dateOfCreation": "2020-12-28",
+     "dateOfRevision": "2024-03-30",
+     "doi": "10.1016/j.xplc.2020.100093",
+     "electronicPublicationDate": "2020-07-03",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2020-12-29",
+     "firstPublicationDate": "2020-07-03",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC7747968"
+      ]
+     },
+     "fullTextReceivedDate": "2025-02-03",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.xplc.2020.100093"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7747968"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7747968?pdf=render"
+       }
+      ]
+     },
+     "grantsList": {
+      "grant": [
+       {
+        "agency": "Carnegie Trust for the Universities of Scotland",
+        "orderIn": 0
+       },
+       {
+        "agency": "FP7 People: Marie-Curie Actions",
+        "orderIn": 0
+       },
+       {
+        "agency": "Botanical Society of Britain and Ireland",
+        "orderIn": 0
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "Y",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "Y",
+     "hasTextMinedTerms": "Y",
+     "id": "33367262",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "Y",
+     "journalInfo": {
+      "dateOfPublication": "2020 Nov",
+      "issue": "6",
+      "journal": {
+       "essn": "2590-3462",
+       "isoabbreviation": "Plant Commun",
+       "issn": "2590-3462",
+       "medlineAbbreviation": "Plant Commun",
+       "nlmid": "101769147",
+       "title": "Plant communications"
+      },
+      "journalIssueId": 3080499,
+      "monthOfPublication": 11,
+      "printPublicationDate": "2020-11-01",
+      "volume": "1",
+      "yearOfPublication": 2020
+     },
+     "keywordList": {
+      "keyword": [
+       "Allopolyploid",
+       "Polyploidy",
+       "speciation",
+       "Erythranthe",
+       "Mimulus",
+       "Whole-genome Duplication"
+      ]
+     },
+     "language": "eng",
+     "license": "cc by-nc-nd",
+     "meshHeadingList": {
+      "meshHeading": [
+       {
+        "descriptorName": "Mimulus",
+        "majorTopic_YN": "N",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "GE",
+           "majorTopic_YN": "Y",
+           "qualifierName": "genetics"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Hybridization, Genetic",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Evolution, Molecular",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Gene Duplication",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Fertility",
+        "majorTopic_YN": "N",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "GE",
+           "majorTopic_YN": "Y",
+           "qualifierName": "genetics"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Phenotype",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Polyploidy",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Genome, Plant",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Reproductive Isolation",
+        "majorTopic_YN": "N"
+       }
+      ]
+     },
+     "nihAuthMan": "N",
+     "pageInfo": "100093",
+     "pmcid": "PMC7747968",
+     "pmid": "33367262",
+     "pubModel": "Electronic-eCollection",
+     "pubTypeList": {
+      "pubType": [
+       "Research Support, Non-U.S. Gov't",
+       "research-article",
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2020",
+     "publicationStatus": "epublish",
+     "source": "MED",
+     "title": "Effect of Whole-Genome Duplication on the Evolutionary Rescue of Sterile Hybrid Monkeyflowers.",
+     "tmAccessionTypeList": {
+      "accessionType": [
+       "doi"
+      ]
+     }
+    }
+   ]
+  },
+  "version": "6.9"
+ }
+}
