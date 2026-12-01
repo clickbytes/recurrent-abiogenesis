@@ -32,4 +32,4 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `alshayeb2022`. Found: Borgs as very large extrachromosomal elements of archaea "with a distinct evolutionary origin". Not compared: the Inocles and the mouths of most people, which rest on `kiguchi2025`; it carries no reading level and no text of it is held.
+Compared in version 5.24 with the abstract of `alshayeb2022`. Found: Borgs as very large extrachromosomal elements of archaea "with a distinct evolutionary origin". Compared in version 5.70 with the abstract of `kiguchi2025`: Inocles are "giant plasmid-like circular genomic elements of 395 kb in length, including Streptococcus as a host bacterium", and "reside in 74% of the population", found in salivary metagenomic datasets. Not in the abstract: that Inocles are of distinct origin; it calls the family novel and plasmid-like, with a bacterial host, and the archaea of the clue are the Borgs, which rest on `alshayeb2022`.

@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 218 of the 258 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 220 of the 258 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 26 |
-| `abstract` | 155 |
+| `abstract` | 157 |
 | `search extract` | 13 |
 | `secondary` | 24 |
-| `unstated` | 40 |
+| `unstated` | 38 |
 
 ## Entries
 
@@ -102,7 +102,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`gago2009`** — Gago, S. et al. (2009). Extremely high mutation rate of a hammerhead viroid. Science 323, 1308. `[abstract]`
 - **`rnatemplated2025`** — A general RNA-templated RNA extension activity of {E. coli} RNA polymerase `[full text]`
 - **`garciaruiz2017`** — García-Ruiz, J. M. et al. (2017). Biomimetic mineral self-organization from silica-rich spring waters. Sci Adv 3, e1602285. `[abstract]`
-- **`ghafari2021`** — Ghafari, M. et al. (2021). A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses. Curr. Biol. 31, 4689-4696.
+- **`ghafari2021`** — Ghafari, M. et al. (2021). A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses. Curr. Biol. 31, 4689-4696. `[abstract]`
 - **`gianni2026`** — Gianni, F. et al. (2026). A self-replicating ribozyme of 45 nucleotides. (dagger)
 - **`giovannoni2005`** — Giovannoni, S. J. et al. (2005). Genome streamlining in a cosmopolitan oceanic bacterium. Science 309, 1242-1245. `[abstract]`
 - **`glavin2025`** — Glavin, D. P. et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nat. Astron. 9, 199-213. `[abstract]`
@@ -143,7 +143,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`katla2025`** — Katla, S. K. et al. (2025). Self-reproducing polymer vesicles with heritable variation. (dagger)
 - **`kawakubo2025`** — Kawakubo, S. et al. (2025). Bayesian phylogenetic analysis suggests that cucumber mosaic virus and its satellite RNA did not coevolve. J. Gen. Plant Pathol. 91, 298-303. DOI 10.1007/s10327-025-01241-4. (Abstract and data-availability statement only; the full model was not audited.) `[abstract]`
 - **`kelly2013`** — Kelly, A. C. and Wickner, R. B. (2013). Saccharomyces cerevisiae: a sexy yeast with a prion problem. Prion 7, 215-220. `[abstract]`
-- **`kiguchi2025`** — Kiguchi, Y. et al. (2025). Long-read metagenomics reveals Inocles, large extrachromosomal elements in the human oral microbiome. (dagger)
+- **`kiguchi2025`** — Kiguchi, Y. et al. (2025). Long-read metagenomics reveals Inocles, large extrachromosomal elements in the human oral microbiome. (dagger) `[abstract]`
 - **`kipping2020`** — Kipping, D. (2020). An objective Bayesian analysis of life's early start and our late arrival. Proc. Natl. Acad. Sci. USA 117, 11995. (Abstract only.) `[abstract]`
 - **`kipping2025`** — Kipping, D. (2025). Strong evidence that abiogenesis is a rapid process on Earth analogs. arXiv:2504.05993. (Abstract only.) `[abstract]`
 - **`konarska1989`** — Konarska, M. M. and Sharp, P. A. (1989). Replication of RNA by the DNA-dependent RNA polymerase of phage T7. Cell 57, 423-431. `[abstract]`

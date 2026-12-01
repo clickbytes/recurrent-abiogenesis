@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.70
+
+| Change | Cut |
+| --- | --- |
+| **The abstracts of the Ghafari and Kiguchi papers are compared with the three clues that cite them, and no mark moves.** Clue 10.5 stays found in part: the abstract holds the clocks' underestimate of long-term origins and a sarbecovirus ancestor nearly thirty times older than earlier estimates, and not the contrast with host co-divergence that the clue draws. Clue 4.5 stays found in part: the Inocles are giant plasmid-like elements in 74 percent of a population, and the abstract does not say they are of distinct origin. Clue 6.2 stays found in part. Reading level of both entries set to abstract. Counts of the mark unchanged: 31, 43, 7 | neutral |
+
 #### Version 5.69
 
 | Change | Cut |
