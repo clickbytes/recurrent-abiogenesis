@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.66**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.67**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -934,3 +934,8 @@ What remains for the author, of the 23 items of the list: 9 (a second grader of 
 
 - **Item 17, what counts as one event in Q-022: a working definition in D-0034, proposed.** The author was asked and said to carry on, and the invention of a criterion is the assistant's part. **[decide] Confirm or change it;** changing it is a decision that supersedes D-0034.
 - **Item 20, a DOI for the repository and preregistration of Q-001: not done.** It puts material in front of others and cannot be undone as to what was deposited, so it waits for the author's word.
+
+
+## A sheet for the second reader of the register (version 5.67)
+
+- **Item 9, an independent second grading: prepared, not done.** `python life.py grader > sheet.md` prints the blind sheet; `python life.py grader --key` prints the authors' grading for comparison after it comes back. **[decide] Who reads it.** The sheet is sent to no one by this repository.

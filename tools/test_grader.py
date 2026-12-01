@@ -1,0 +1,68 @@
+"""Tests of tools/grader.py (version 5.67): the sheet for a second reader of the register.
+
+What must hold, and a case for each that is run on a broken copy and required to fail there:
+  * the sheet names every record once;
+  * the sheet is blind: no record's level, novelty or statement mark reaches it. This is tested with sentinel values placed in those
+    fields, so that it holds whatever the data are, and not with the data as they stand today;
+  * the key does carry the level;
+  * the definitions read from the manuscript are four levels, four meanings of new without the sentence that follows them, and at
+    least eight signatures.
+Run after touching tools/grader.py.   python tools/test_grader.py
+"""
+import copy
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import atoms  # noqa: E402
+import grader  # noqa: E402
+
+SENTINELS = ("ZZLEVEL9", "ZZNOV9", "ZZSTAT9")
+
+
+def sentinel_records():
+    out = []
+    for path, fm, body in atoms.load("register"):
+        fm = copy.deepcopy(fm)
+        fm["level"], fm["novelty"], fm["statement"] = SENTINELS
+        out.append((path, fm, body.replace("## Level", "## Level\n\nZZLEVEL9\n\n## Held back", 1)))
+    return out
+
+
+def leaks(text):
+    return [s for s in SENTINELS if s in text]
+
+
+def main():
+    bad = 0
+
+    def case(name, ok, detail=""):
+        nonlocal bad
+        print("  %-7s %s %s" % ("passed" if ok else "FAILED", name, detail))
+        bad += 0 if ok else 1
+
+    real = atoms.load("register")
+    text = grader.sheet()
+    case("the sheet names every record once",
+         all(text.count("\n## %s: " % fm["id"]) == 1 for _, fm, _ in real) and text.count("\n## ") >= len(real))
+
+    case("the sheet is blind to level, novelty and statement mark", not leaks(grader.sheet(sentinel_records())))
+    # the same assertion on a copy that leaks must fail, or the assertion shows nothing
+    leaking = grader.sheet(sentinel_records()) + "\n".join(fm["level"] for _, fm, _ in sentinel_records())
+    case("the blindness test is seen to fail on a leaking copy", bool(leaks(leaking)))
+
+    k = grader.key(sentinel_records())
+    case("the key carries the level and novelty", "ZZLEVEL9" in k and "ZZNOV9" in k)
+    case("the key is not the sheet", not leaks(grader.sheet(sentinel_records())) and leaks(k) == ["ZZLEVEL9", "ZZNOV9"])
+
+    levels, meanings, sigs = grader.levels(), grader.meanings(), grader.signatures()
+    case("four levels are read from Section 1.4", len(levels) == 4 and [n for n, _, _ in levels] == ["1", "2", "3", "4"])
+    case("four meanings of new, without the sentence after them", len(meanings) == 4 and all("Conflating" not in s for _, s in meanings))
+    case("at least eight signatures are read from Supplement D.1", len(sigs) >= 8)
+
+    print("\n%d case(s) failed." % bad if bad else "\nAll cases passed.")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

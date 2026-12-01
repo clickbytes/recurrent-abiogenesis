@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.67
+
+| Change | Cut |
+| --- | --- |
+| **A blind sheet for a second reader of the register can now be printed** (`python life.py grader`), the preparation for decision 9 of the author's list, which recommended an independent second grading in version 1.7 and never got one. It lists the 21 records with their sources and how far each was read, the four levels and four meanings of *new* read from Section 1.4 and the signatures from Supplement D.1, and leaves the grade blank; it carries none of the records' own level, novelty or statement mark, which a test with sentinel values checks and which is run on a leaking copy and required to fail. `--key` prints the authors' own grading to be read after the sheet is back. Nothing is sent to anyone, and the grading itself still needs a second person, so Figure 8 and every count derived from it remain self-assessment | neutral |
+
 #### Version 5.66
 
 | Change | Cut |

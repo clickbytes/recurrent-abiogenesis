@@ -877,10 +877,17 @@ def cmd_new(args):
           "now behind them: python build.py." % (rid, folder, rid))
     return 0
 
+def cmd_grader(args):
+    """A blind sheet for a second reader of the register, or with --key the authors' own grading."""
+    import grader
+    sys.stdout.reconfigure(encoding="utf-8")
+    print(grader.key() if "--key" in args else grader.sheet(), end="")
+
+
 COMMANDS = {
     "stat": cmd_stat, "show": cmd_show, "thread": cmd_thread,
     "cites": cmd_cites, "uncited": cmd_uncited, "orphans": cmd_orphans,
-    "set": cmd_set, "new": cmd_new, "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "provenance": cmd_provenance, "statements": cmd_statements, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
+    "set": cmd_set, "new": cmd_new, "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "grader": cmd_grader, "provenance": cmd_provenance, "statements": cmd_statements, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
 }
 
 
