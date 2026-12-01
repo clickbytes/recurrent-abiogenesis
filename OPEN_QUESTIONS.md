@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-37 of 135 steps complete across 36 questions.
+38 of 137 steps complete across 36 questions.
 
 ## The dependency graph
 
@@ -66,6 +66,8 @@ Closes when: A fitted appearance rate with an interval, against a measured detec
 - [x] **The event defined before anything is counted** (defined in version 5.15, in the section of that version below): first detection, colonisation of a host, activation of material already present, appearance of a variant, or acquisition of a propagation route. These are different events and the model must say which
 - [ ] Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
 - [x] Qualifying public series identified with accessions (v2.6)
+- [x] The narrowed measurement run on one element in one cohort, from the survey's table and the archive's read counts (version 5.16, in the section of that version below)
+- [ ] Reads of the element counted in the four runs named in the section of version 5.16 below, against the prediction written there
 - [ ] Detection floor measured by matched-matrix spike-in dilution
 - [ ] Per-visit catalogue built with the circularity and strand-co-occurrence detector
 - [ ] Appearance and loss rates fitted with detection probability as a separate parameter

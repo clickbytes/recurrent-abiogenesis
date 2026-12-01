@@ -1,0 +1,282 @@
+#!/usr/bin/env python3
+"""First detections of Obelisk-alpha in one longitudinal cohort, against calibrated negatives.
+
+Question Q-001, in the narrowed form fixed in version 5.15 before any table was
+opened: how often does a named element appear in a donor, where the sample
+before it was deep enough to have shown it?
+
+Inputs, both under analysis/obelisk-appearance/ with their checksums in
+that directory's README:
+
+  alpha_by_run.tsv   sheet 1 of Supplementary Table 1 of the Obelisk survey's
+                     public deposit (purl.stanford.edu/wb363nt3637): for seven
+                     donors of the cohort, the relative content of
+                     Obelisk-alpha in each metatranscriptome, with its date.
+  ena_read_run.tsv   the run table of BioProject PRJNA398089 from the ENA
+                     portal: run, sample alias, library source, read count
+                     and collection date for every run.
+  reads_by_donor.tsv sheet 2 of the same supplementary table: per donor, the
+                     mean and deviation of reads of the element and of all
+                     reads. Used only for the cross-check at the end.
+
+What is computed, and its units:
+
+  an appearance   a sample with content > 0 whose preceding sample of the same
+                  donor has content 0 and enough reads that content x reads
+                  >= 2.996, i.e. a Poisson probability of at least 0.95 of one
+                  read or more at the abundance the element shows next
+  a loss          the same in reverse
+  unknown         a run of a listed donor that the table does not list is
+                  left out: its content is not known, and it is not a zero
+  at risk         donor-intervals whose earlier sample has content 0 (and, in
+                  the sensitivity rows, a stated minimum of reads), in
+                  intervals and in donor-years
+  the rate        appearances per donor-year at risk, with an exact Poisson
+                  interval
+
+Assumption that carries the denominator: donors not in alpha_by_run.tsv had
+no Obelisk-alpha reads in any sample. That is the survey's statement (seven
+of 104 donors); it is not recomputed here.
+
+What this is not: a rate of origin, or of acquisition of competence. A first
+detection is an arrival, a transmission, a bloom from below the floor, or a
+stray read from another sample in the same sequencing run, and this script
+cannot tell them apart.
+
+    python analysis/obelisk_appearance.py              the result
+    python analysis/obelisk_appearance.py --self-test  synthetic cases, labelled as such
+"""
+
+import io
+import math
+import os
+import re
+import sys
+from datetime import date
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, "obelisk-appearance")
+THRESHOLD = 2.996  # -ln(0.05): expected reads giving P(at least one read) = 0.95
+
+
+def read_tsv(path):
+    with io.open(path, encoding="utf-8") as fh:
+        lines = [l.rstrip("\n").split("\t") for l in fh if l.strip()]
+    return [dict(zip(lines[0], row)) for row in lines[1:]]
+
+
+def donor_of(alias):
+    """M2077C2_MTX -> 2077. The alias carries a site letter, the donor and the visit."""
+    m = re.match(r"^[A-Z](\d{4})C\d+", alias)
+    return m.group(1) if m else None
+
+
+def load():
+    runs = {}
+    for r in read_tsv(os.path.join(DATA, "ena_read_run.tsv")):
+        if r["library_source"] != "METATRANSCRIPTOMIC":
+            continue
+        donor = donor_of(r["sample_alias"])
+        runs[r["run_accession"]] = {"run": r["run_accession"], "donor": donor,
+                                    "date": date.fromisoformat(r["collection_date"]),
+                                    "reads": int(r["read_count"]), "content": 0.0}
+    listed = set()
+    for r in read_tsv(os.path.join(DATA, "alpha_by_run.tsv")):
+        run = r["SRA (Lloyd-Price et al. 2019)"]
+        listed.add(run)
+        # the deposit's header for this column is cut short in the sheet itself
+        column = [k for k in r if k.startswith("Obelisk-alpha relative")][0]
+        runs[run]["content"] = float(r[column])
+        assert runs[run]["donor"] == r["donor"].replace("d_", ""), run
+        assert runs[run]["date"] == date.fromisoformat(r["sample date"]), run
+    # A run of a listed donor that the table does not list has an UNKNOWN
+    # content, not a content of zero. The first run of this script treated
+    # four such runs as zeros and counted three appearances that were only
+    # gaps in the table. They are removed from the series and counted.
+    listed_donors = {runs[r]["donor"] for r in listed}
+    unknown = [r for r, v in runs.items() if v["donor"] in listed_donors and r not in listed]
+    for r in unknown:
+        del runs[r]
+    return runs, listed, unknown
+
+
+def series(runs):
+    by = {}
+    for r in runs.values():
+        by.setdefault(r["donor"], []).append(r)
+    for rows in by.values():
+        rows.sort(key=lambda r: (r["date"], r["run"]))
+    return by
+
+
+def poisson_interval(k, level=0.95):
+    """Exact (Garwood) interval for a Poisson count, by bisection on the tail sums."""
+    def cdf(n, mu):
+        return sum(math.exp(-mu) * mu ** i / math.factorial(i) for i in range(n + 1))
+    a = (1 - level) / 2
+    lo = 0.0
+    if k > 0:
+        x, y = 0.0, float(k)
+        for _ in range(200):
+            mid = (x + y) / 2
+            if 1 - cdf(k - 1, mid) < a:
+                x = mid
+            else:
+                y = mid
+        lo = (x + y) / 2
+    x, y = float(k), float(k) + 50.0
+    for _ in range(200):
+        mid = (x + y) / 2
+        if cdf(k, mid) > a:
+            x = mid
+        else:
+            y = mid
+    return lo, (x + y) / 2
+
+
+def analyse(by, min_reads=0):
+    appear, lose, risk_n, risk_days, pairs = [], [], 0, 0, 0
+    for donor, rows in by.items():
+        for a, b in zip(rows, rows[1:]):
+            if a["date"] == b["date"]:
+                continue  # two libraries of one day are not an interval
+            pairs += 1
+            days = (b["date"] - a["date"]).days
+            if a["content"] == 0:
+                if a["reads"] >= min_reads:
+                    risk_n += 1
+                    risk_days += days
+                if b["content"] > 0:
+                    expected = b["content"] * a["reads"]
+                    if expected >= THRESHOLD and a["reads"] >= min_reads:
+                        earlier_positive = any(r["content"] > 0 for r in rows
+                                               if r["date"] < a["date"])
+                        appear.append((donor, a, b, expected, earlier_positive))
+            elif b["content"] == 0:
+                expected = a["content"] * b["reads"]
+                if expected >= THRESHOLD:
+                    lose.append((donor, a, b, expected))
+    return appear, lose, risk_n, risk_days, pairs
+
+
+def cross_check(by):
+    """The deposit's per-donor summary (sheet 2) against its own per-sample sheet.
+
+    The point is one assumption: that a content of 0 in the per-sample sheet is
+    zero reads. If it is, reads implied by that sheet reproduce the summary.
+    """
+    def sd(v):
+        m = sum(v) / len(v)
+        return math.sqrt(sum((x - m) ** 2 for x in v) / len(v))
+    alias = {}
+    for r in read_tsv(os.path.join(DATA, "alpha_by_run.tsv")):
+        alias[r["alias"].replace("donor ", "")] = r["donor"].replace("d_", "")
+    print("\nCross-check against the deposit's per-donor summary (sheet 2 of the same table).")
+    print("Reads of the element per sample: implied here as content x archive reads; the")
+    print("summary gives a mean and a deviation on its own read totals, so both are shown")
+    print("after scaling by the ratio of the two read totals. Population deviation.")
+    print("  donor  runs  implied mean  implied sd  summary mean  summary sd  read-total ratio")
+    for r in read_tsv(os.path.join(DATA, "reads_by_donor.tsv")):
+        if r["donor"] not in alias or not r["study"].startswith("Lloyd-Price"):
+            continue
+        rows = by[alias[r["donor"]]]
+        implied = [x["content"] * x["reads"] for x in rows]
+        ratio = float(r["mean RNA reads"]) / (sum(x["reads"] for x in rows) / len(rows))
+        mean_key = [k for k in r if k.startswith("mean") and k.endswith("RNA") and "β" not in k][0]
+        sd_key = [k for k in r if k.startswith("sdv") and k.endswith("RNA") and "β" not in k][0]
+        print("  %-5s  %4d  %12.1f  %10.1f  %12s  %10s  %16.3f"
+              % (alias[r["donor"]], len(rows), ratio * sum(implied) / len(implied),
+                 ratio * sd(implied), r[mean_key], r[sd_key], ratio))
+    print("The summary is not reproduced exactly for any donor, and its read totals differ")
+    print("from the archive's by up to a fifth, so it was computed on other counts. For donor")
+    print("2071 it agrees with a single positive sample. For donor 3034 it gives a mean of 3")
+    print("where one positive sample among six implies about 2: a 0 in the per-sample sheet")
+    print("may be a small count and not an absence, and this script cannot tell.")
+
+
+def report():
+    runs, listed, unknown = load()
+    by = series(runs)
+    donors = len(by)
+    positive = sorted({r["donor"] for r in runs.values() if r["content"] > 0})
+    print("Cohort: %d metatranscriptomes from %d donors (PRJNA398089)."
+          % (len(runs) + len(unknown), donors))
+    print("Listed in the deposit's table: %d runs of %d donors. %d further runs of those donors "
+          "are in the archive and not in the table (%s); their content is unknown and they are "
+          "left out." % (len(listed), len({runs[r]["donor"] for r in listed}), len(unknown),
+                         ", ".join(sorted(unknown))))
+    print("Donors with at least one positive sample: %d (%s)." % (len(positive), ", ".join(positive)))
+    print("Positive samples: %d." % sum(1 for r in runs.values() if r["content"] > 0))
+    appear, lose, risk_n, risk_days, pairs = analyse(by)
+    print("\nConsecutive sample pairs on different dates: %d." % pairs)
+    print("At risk (earlier sample has no reads of the element): %d intervals, %.1f donor-years."
+          % (risk_n, risk_days / 365.25))
+    print("\nAppearances against a calibrated prior negative: %d" % len(appear))
+    for donor, a, b, expected, earlier in appear:
+        print("  donor %s  %s (0 of %d reads) -> %s (content %.2e, about %d reads)  "
+              "expected in the earlier sample %.0f  %s"
+              % (donor, a["date"], a["reads"], b["date"], b["content"],
+                 round(b["content"] * b["reads"]), expected,
+                 "RE-DETECTION: positive before the gap" if earlier else "first detection in this donor"))
+    first = [x for x in appear if not x[4]]
+    print("Losses against a calibrated later negative: %d" % len(lose))
+    for donor, a, b, expected in lose:
+        print("  donor %s  %s (content %.2e) -> %s (0 of %d reads)  expected %.0f"
+              % (donor, a["date"], a["content"], b["date"], b["reads"], expected))
+    years = risk_days / 365.25
+    print("\nRate, per donor-year at risk (exact Poisson 95% interval):")
+    for label, k in (("all appearances as defined", len(appear)),
+                     ("first detections only", len(first))):
+        lo, hi = poisson_interval(k)
+        print("  %-28s %d events / %.1f donor-years = %.3f  (%.3f to %.3f)"
+              % (label, k, years, k / years, lo / years, hi / years))
+    print("\nSensitivity of the denominator to a minimum depth for the earlier sample")
+    print("(the definition written beforehand gave no depth condition for a donor that")
+    print("is never positive; these rows are added after seeing that, and say so):")
+    contents = sorted(r["content"] for r in runs.values() if r["content"] > 0)
+    for label, c in (("lowest positive content observed", contents[0]),
+                     ("median positive content observed", contents[len(contents) // 2])):
+        need = THRESHOLD / c
+        ap, _, n, d, _ = analyse(by, min_reads=need)
+        lo, hi = poisson_interval(len(ap))
+        y = d / 365.25
+        print("  %-34s %.2e -> at least %10d reads: %d intervals, %.1f donor-years, "
+              "%d events, rate %.3f (%.3f to %.3f)"
+              % (label, c, math.ceil(need), n, y, len(ap), len(ap) / y, lo / y, hi / y))
+    cross_check(by)
+    return 0
+
+
+def self_test():
+    """Synthetic series, not data."""
+    def r(donor, day, reads, content):
+        return {"run": "%s-%d" % (donor, day), "donor": donor, "date": date(2020, 1, day),
+                "reads": reads, "content": content}
+    by = {"a": [r("a", 1, 10 ** 7, 0.0), r("a", 10, 10 ** 7, 1e-5)],      # appearance
+          "b": [r("b", 1, 10 ** 4, 0.0), r("b", 10, 10 ** 7, 1e-5)],      # earlier sample too shallow
+          "c": [r("c", 1, 10 ** 7, 1e-5), r("c", 10, 10 ** 7, 1e-5)],     # positive first sample
+          "d": [r("d", 1, 10 ** 7, 1e-5), r("d", 10, 10 ** 7, 0.0)],      # loss
+          "e": [r("e", 1, 10 ** 7, 0.0), r("e", 1, 10 ** 7, 1e-5)]}       # same day: not an interval
+    appear, lose, risk_n, risk_days, pairs = analyse(by)
+    checks = [("one appearance, in donor a", [x[0] for x in appear] == ["a"]),
+              ("one loss, in donor d", [x[0] for x in lose] == ["d"]),
+              ("two intervals at risk, a and b", risk_n == 2 and risk_days == 18),
+              ("four pairs on different dates", pairs == 4),
+              ("Poisson interval for 0 ends near 3.689", abs(poisson_interval(0)[1] - 3.689) < 0.01),
+              ("Poisson interval for 4 is about 1.090 to 10.242",
+               abs(poisson_interval(4)[0] - 1.090) < 0.01 and abs(poisson_interval(4)[1] - 10.242) < 0.01)]
+    bad = 0
+    for name, good in checks:
+        print("  %s %s" % ("ok  " if good else "FAIL", name))
+        bad += not good
+    print("Self-test: %d of %d synthetic cases as expected." % (len(checks) - bad, len(checks)))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
+    sys.exit(self_test() if "--self-test" in sys.argv else report())

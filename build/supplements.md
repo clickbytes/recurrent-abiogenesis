@@ -435,6 +435,17 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.16
+
+| Change | Cut |
+| --- | --- |
+| **The first measurement this project has run from public data.** For one named RNA element in one cohort of 104 donors, a first detection against a prior sample deep enough to have shown it occurs four times in 69.2 donor-years at risk, two of them in donors never positive before: 0.058 per donor-year (0.016 to 0.148), or 0.029 (0.004 to 0.104) for first detections alone. It is a rate of showing up in a host, by arrival, bloom or stray read, and not of origin; it is the baseline a claim of a new appearance has to beat | neutral |
+| **The prediction written before looking failed in its main part.** It said the public deposit could not support the depth condition. Joined to the archive's run table it can. On the count it said zero to three and the definition gives four | against |
+| **The definition written beforehand had two defects**, found by running it: it did not separate a first detection from a return after a gap, and its depth condition is undefined for a donor never positive. Both are recorded with what was done instead, labelled as done afterwards | against |
+| The first run of the script reported seven appearances; three were gaps in the survey's table read as zeros. Caught before anything was recorded, and the four runs concerned are now excluded as unknown | neutral |
+| **A zero in the survey's table is not shown to be zero reads.** The deposit's per-donor summary is not reproduced by its per-sample sheet, and for one of the two first detections it implies more reads than the one positive sample holds. The test that would settle it, counting reads in four runs, is stated in Q-001 with a prediction dated before any read file is opened | against |
+| Section 4.2 said of the rate of appearance from repeat sampling that *the measurement has never been made*, and Section 19 said the same. Struck in the first and narrowed in the second: made once, for one element named in advance, which is a baseline of arrival and not the quantity either sentence asks for | neutral |
+
 #### Version 5.15
 
 | Change | Cut |
