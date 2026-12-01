@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 223 of the 258 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 225 of the 258 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 27 |
-| `abstract` | 159 |
+| `full text` | 28 |
+| `abstract` | 160 |
 | `search extract` | 13 |
 | `secondary` | 24 |
-| `unstated` | 35 |
+| `unstated` | 33 |
 
 ## Entries
 
@@ -140,7 +140,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`kaeberlein2002`** — Kaeberlein, T. and Lewis, K. and Epstein, S. S. (2002). Isolating "uncultivable" microorganisms in pure culture in a simulated natural environment. Science 296, 1127-1129. `[abstract]`
 - **`karl1989`** —  `[search extract]`
 - **`kashyap2026`** — Kashyap, S. and Caro, T. A. and Templeton, A. S. (2026). Microbial growth rates captured using Raman-SIP reveal a highly active subsurface biosphere fueled by serpentinization. Nat Commun 17, 4128. `[abstract]`
-- **`katla2025`** — Katla, S. K. et al. (2025). Self-reproducing polymer vesicles with heritable variation. (dagger)
+- **`katla2025`** — Katla, S. K. et al. (2025). Self-reproducing polymer vesicles with heritable variation. (dagger) `[full text]`
 - **`kawakubo2025`** — Kawakubo, S. et al. (2025). Bayesian phylogenetic analysis suggests that cucumber mosaic virus and its satellite RNA did not coevolve. J. Gen. Plant Pathol. 91, 298-303. DOI 10.1007/s10327-025-01241-4. (Abstract and data-availability statement only; the full model was not audited.) `[abstract]`
 - **`kelly2013`** — Kelly, A. C. and Wickner, R. B. (2013). Saccharomyces cerevisiae: a sexy yeast with a prion problem. Prion 7, 215-220. `[abstract]`
 - **`kiguchi2025`** — Kiguchi, Y. et al. (2025). Long-read metagenomics reveals Inocles, large extrachromosomal elements in the human oral microbiome. (dagger) `[abstract]`
@@ -170,7 +170,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lezzhov2025`** — Lezzhov, A. A. et al. (2025). Expression of the Nicotiana benthamiana retrozyme 1 (NbRZ1) genomic locus. Plants 14, 1205. (Abstract only.) `[abstract]`
 - **`li2010`** — Li, J. et al. (2010). Darwinian evolution of prions in cell culture. Science 327, 869-872. `[abstract]`
 - **`lin2011`** — Lin, J.-Y., Liao, T.-Y., Lee, H.-C. and King, C.-Y. (2011). Inter-allelic prion propagation reveals conformational relationships among a multitude of [PSI] strains. PLoS Genet. DOI 10.1371/journal.pgen.1002297. (Full text. The study behind clue 11.3; conformational relationships from cross-propagation, not three atomic structures.) `[full text]`
-- **`ling2025`** — Ling, X. et al. (2025). Large self-assembling RNA cages of bacteria and phages. (dagger)
+- **`ling2025`** — Ling, X. et al. (2025). Large self-assembling RNA cages of bacteria and phages. (dagger) `[abstract]`
 - **`liu2020`** — Liu, B. et al. (2020). Spontaneous emergence of self-replicating molecules containing nucleobases and amino acids. J. Am. Chem. Soc. 142, 4184-4192. `[abstract]`
 - **`lloyd2018`** — Lloyd, K. G. et al. (2018). Phylogenetically Novel Uncultured Microbial Cells Dominate Earth Microbiomes. mSystems 3, e00055-18. `[abstract]`
 - **`lomstein2012`** — Lomstein, B. A. et al. (2012). Endospore abundance, microbial growth and necromass turnover in deep sub-seafloor sediment. Nature 484, 101-104. `[abstract]`

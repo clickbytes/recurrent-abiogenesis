@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.74
+
+| Change | Cut |
+| --- | --- |
+| **Two more cited entries gain an identifier, and two clues move.** The paper on the ROOL RNA nanocage (Nature 2025), whose abstract says the RNA is found in bacterial and phage genomes and that its function remains largely unexplored; and the polymer vesicle paper (PNAS 2025), unassigned a version earlier because its abstract does not mention heritable variation, whose open full text says the vesicles reproduce "exhibiting a loose form of heritable variation". Clue 2.4 is found, on a full text. Clue 4.8 is found: every part of it, bacteria, phages, cages larger than the ribosome, no protein, an unexplored function, is now in a source; the clue's word *unknown* against the abstract's *largely unexplored* is said. Counts of the mark: found 35 to 37, found in part 41 to 40, not compared 5 to 4, none differs. Two entries remain without an identifier | neutral |
+
 #### Version 5.73
 
 | Change | Cut |

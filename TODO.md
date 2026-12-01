@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.73**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.74**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -962,3 +962,10 @@ Five of the twelve entries without an identifier have one now (`aguerayarcas2024
 Four entries remain without an identifier: `barrick2023`, `katla2025`, `ictv2026`, `ling2025`; the queries are in `sources/abstracts/identifiers-12-2026-12-01/README.md`. Five clues remain *not compared*: 1.2 (no abstract at either service), 2.4 (`katla2025`, no paper shown to be the one cited), 5.1 and 5.6 (this paper's own estimates, with the sources of `johnson2003` and `vaitilingom2012` unread) and 9.2 (this paper's own reasoning).
 
 - **[decide]** The locator held for `vallejomarin2015`, *New Phytol.* 206, 1115-1125, disagrees with the paper identified. Which is the one meant?
+
+
+## Two more identifiers (version 5.74)
+
+Two entries remain without an identifier: `barrick2023` and `ictv2026`. Four clues remain *not compared*: 1.2 (no abstract at either service), 5.1 and 5.6 (this paper's own estimates, the sources of `johnson2003` and `vaitilingom2012` unread) and 9.2 (this paper's own reasoning).
+
+- **[decide]** `barrick2023`: which paper does clue 8.9 mean, with a power-law fit for more than 75,000 generations of the long-term evolution experiment? A search found the earlier fits to 50,000 and to 60,000 generations and the 2023 methods paper, none with that figure.

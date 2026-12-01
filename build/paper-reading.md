@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.73. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.74. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -513,7 +513,7 @@ One further result belongs here. Fragments of a replicable RNA, themselves unabl
 | 2.1 | An RNA polymerase given only nucleotides, with no template, produces replicating RNA whose sequence differs from run to run. No such RNA was found in cells expressing the same polymerase. | New hereditary sequences are born from monomers wherever such enzymes exist, which today is everywhere. | The enzyme is a product of evolution, and the cellular environment suppresses the product. | A0 | S1 | Biebricher et al. 1986; Biebricher and Luce 1996 |
 | 2.2 | Self-replicating molecules emerge in mixtures of interconverting compounds; two different replicators can arise by chance from the same building blocks. | Replication is a common outcome of chemistry, and more than one solution exists. | The building blocks were designed. | A0 | S1 | Liu et al. 2020; Schaeffer et al. 2022 |
 | 2.3 | A ribozyme of 45 nucleotides copies itself and its complement. | The threshold for an RNA that makes RNA is low. | Yield near 0.2% in 72 days, in separate reactions. | B0 | S1 | Gianni et al. 2026 |
-| 2.4 | Polymer vesicles made without any biochemistry grow, reproduce and pass on loose variation. | Compartments can inherit without genes. | Synthetic monomers; no information copying. | B0 | S1 | Katla et al. 2025 · *not compared with the source* |
+| 2.4 | Polymer vesicles made without any biochemistry grow, reproduce and pass on loose variation. | Compartments can inherit without genes. | Synthetic monomers; no information copying. | B0 | S1 | Katla et al. 2025 |
 | 2.5 | One RNA replicator diversified into a network of five lineages within 1,200 hours. | Once copying starts, ecology follows quickly. | Started from a supplied replicase and translation system. | A0 | S1 | Mizuuchi et al. 2022 · *found in part* |
 | 2.6 | Self-replicating programs arise from random code with no fitness function. | The appearance of replicators is a general property of interacting systems. | A digital analogy with no chemistry in it. | C0 | none | Aguera y Arcas et al. 2024 |
 
@@ -562,7 +562,7 @@ Classification sorts everything into the tree of cells or into a short list of s
 | 4.5 | Borgs and Inocles are giant extrachromosomal elements of distinct origin, found in archaea and in the mouths of most people. | Large hereditary entities outside the tree remain to be found in familiar places. | Mobile elements assembled from host genes. | A1 | S2 | Al-Shayeb et al. 2022; Kiguchi et al. 2025 · *found in part* |
 | 4.6 | Archaea and bacteria build membranes from different lipids. Some bacteria carry both pathways. | The membrane was invented twice, or the ancestor had neither. | A mixed ancestral membrane that later sorted, which is the leading hypothesis and weakens the clue. | C0 | S2 | Villanueva et al. 2021; Koonin and Martin 2005 |
 | 4.7 | Nanoarchaeum equitans assembles several tRNAs from halves encoded by separate genes. | A molecular fossil of how tRNA first formed. | A by-product of extreme genome reduction; both views are published. | C0 | S2 | Randau et al. 2005; Di Giulio 2009 |
-| 4.8 | Bacteria and phages make RNAs that fold, without protein, into cages larger than a ribosome. Their function is unknown. | Elaborate RNA machines of the kind an RNA-based life would need still exist. | Unusual non-coding RNAs of ordinary cells. | B0 | S2 | Kretsch et al. 2025; Ling et al. 2025 · *found in part* |
+| 4.8 | Bacteria and phages make RNAs that fold, without protein, into cages larger than a ribosome. Their function is unknown. | Elaborate RNA machines of the kind an RNA-based life would need still exist. | Unusual non-coding RNAs of ordinary cells. | B0 | S2 | Kretsch et al. 2025; Ling et al. 2025 |
 | 4.9 | Pandoraviruses carry many genes with no relatives, differing even between close strains. Tupanvirus encodes nearly a full translation apparatus except the ribosome. | Genomes with a borrowed translation system and an unrelated remainder. | New genes born from the virus's own non-coding DNA; piecemeal gene capture from hosts. | A1 | S2 | Legendre et al. 2018; Abrahao et al. 2018 · *found in part* |
 | 4.10 | The proteins that build virus particles arose on about twenty separate occasions, and for several of them the ancestor has been identified among cellular proteins. The authors describe some recruitments as relatively recent: the alphavirus capsid from a host-type protease, the arenavirus matrix from a RING-finger protein, the mononegavirus matrix from a cyclophilin. | New virus lineages have kept forming throughout the history of life, not only at its start. | Each is a host protein captured by a replicator that already existed. This is derivation by definition, and it dates the particle, not the replicator. | A1 | S1 | Krupovic and Koonin 2017 · *found in part* |
 
@@ -1221,11 +1221,11 @@ Version 3.8 asked the same question of the clues, where it matters more, and the
 
 | Of 81 clues, the best source is | Count | Of the 8 that discriminate |
 | --- | --- | --- |
-| read in full | 12 | 4 |
+| read in full | 13 | 4 |
 | an abstract | 63 | 4 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
-| cited, but with no reading level recorded | 4 | 0 |
+| cited, but with no reading level recorded | 3 | 0 |
 | not cited at all, with the reason given in the clue | 1 | 0 |
 
 A reading level of abstract here usually means that the abstract was retrieved and its opening compared with the clue, not that every detail of the clue was checked against it; the annotations in `references.bib` say which. **From version 5.24 that sentence is replaced by a count, in Section 19.2b.**
@@ -1238,17 +1238,17 @@ What it does mean is that the paper cannot presently support a statement of the 
 
 A reading level is a fact about a source. It says how far the source was read and nothing about whether the clue's own words are in it. Clue 11.6 gave an interval between cell divisions under a source read, correctly, as an abstract, and the abstract holds no interval. So version 5.24 compared every clue with the text this repository holds of its sources, and each clue now carries the result (D-0032). In the clue tables of Sections 5 to 15 the source is followed by a mark wherever the statement was not found in full; a row without a mark was compared and found.
 
-   **As of version 5.31, when the corrections owed were made:**, and **not one differs from its source or is absent from it**. **As of version 5.73, when three more cited entries were identified and the clues that cite them compared:** of 81 clues the statement is found for 35, found in part for 41 and not compared for 5, and still none differs. Clue 4.1 was compared in version 5.29 with the virus species list of 2025, read in full. Of the eight clues that discriminate, four are found and four found in part. **What moved in version 5.31 is clue 6.6**, the one discriminating clue whose statement was not in its source: read in full, the source supported neither half of it, so the clue is corrected, its statement is found, and it is regraded to discriminating power 1, which takes it out of this count.
+   **As of version 5.31, when the corrections owed were made:**, and **not one differs from its source or is absent from it**. **As of version 5.74, when two more were identified:** of 81 clues the statement is found for 37, found in part for 40 and not compared for 4, and still none differs. Clue 4.1 was compared in version 5.29 with the virus species list of 2025, read in full. Of the eight clues that discriminate, four are found and four found in part. **What moved in version 5.31 is clue 6.6**, the one discriminating clue whose statement was not in its source: read in full, the source supported neither half of it, so the clue is corrected, its statement is found, and it is regraded to discriminating power 1, which takes it out of this count.
 
 **What changed between the two counts, and one error of the comparison itself.** Version 5.24 found four clues that differed from their source. Three were corrected in version 5.26 to the figures of their source's abstract: clue 1.6 to chains averaging 100 to 300 nucleotides, clue 8.8 to isolation within three generations, and clue 11.5, with Section 3.4, to genomes of 64 kilobases. The fourth, clue 6.3, was right. It had been compared with the abstract of a preprint, because the bibliography entry recorded the preprint's title and DOI in place of the paper it cites, and the paper's own abstract gives the clue's figure. So of 81 comparisons one was made against the wrong text, which is the kind of error the comparison exists to catch: a source read is not always the source cited.
 
 | Of 81 clues, the statement is | Count | Of the 8 that discriminate |
 | --- | --- | --- |
-| found in what was read of its source | 35 | 4 |
-| found in part | 41 | 4 |
+| found in what was read of its source | 37 | 4 |
+| found in part | 40 | 4 |
 | different from what the source says | 0 | 0 |
 | not found in what was read | 0 | 0 |
-| not compared with any text | 5 | 0 |
+| not compared with any text | 4 | 0 |
 
 | Clue | Statement | What it was compared with, and what was not found |
 | --- | --- | --- |
@@ -1257,7 +1257,6 @@ A reading level is a fact about a source. It says how far the source was read an
 | clue 1.3 | found in part | Compared in version 5.24 with the abstract of `hess2021`. Found: lightning argued as a source of phosphides such as schreibersite on the early Earth. Not in the abstract: schreibersite found in a modern fulgurite, which is what the clue reports as observed. |
 | clue 1.5 | found in part | The two figures of September 2022 were read from the deposit's own sheets, as `analysis/gdzie-szukac-poczatku-2026-11-30.md` records. Not compared: the maximum of about 37 mM, which rests on `haas2024` at the level of a search extract; Europe PMC returned no record for its DOI on 1 December 2026. |
 | clue 1.6 | found in part | Compared in version 5.10 with the abstract of `jerome2022`, which says the polyribonucleic acid "averages 100-300 nucleotides in length", where the clue said 100 to 200; corrected to that figure in version 5.26. Not in the abstract: basaltic glass by name. It says the glasses are like those "likely present 4.3-4.4 billion years ago on the Hadean Earth surface, where they were formed by impacts and volcanism". |
-| clue 2.4 | not compared | Not compared: `katla2025` carries no reading level and no text of it is held. |
 | clue 2.5 | found in part | Compared in version 5.24 with the abstract of `mizuuchi2022`. Found: one RNA replicator diversifying into a network of five lineages. Not in the abstract: the 1,200 hours. |
 | clue 3.1 | found in part | Compared in version 5.24 with the abstract of `li2010`. Found: prions "devoid of a nucleic acid genome" are "subject to mutation and selective amplification"; cell-adapted prions outcompeted brain-adapted ones, and the reverse on return to brain. Not in the abstract: that new strains have been generated de novo in cell-free systems. |
 | clue 3.2 | found in part | Compared in version 5.24 with the abstracts of `halfmann2012`, `kelly2013` and `yuan2017`. Found: a protein of Clostridium botulinum that forms a prion. The counts of 10 and 43 among 690 strains are recorded in the entry of `halfmann2012` as read from its full text; its abstract has "approximately 700 wild strains", no counts, and names [PSI+] and [MOT3+] and not [RNQ+]. Not in any abstract: the screen of about 60,000 bacterial genomes. |
@@ -1268,7 +1267,6 @@ A reading level is a fact about a source. It says how far the source was read an
 | clue 4.2 | found in part | Compared in version 5.24 with the abstract of `krupovic2019` and narrowed in version 5.31 to what that abstract states. Found: the scenario quoted in the clue, and that the classical scenarios "do not explain the provenance of the two key functional modules that are responsible, respectively, for viral genome replication and virion morphogenesis". Not in the abstract, and no longer claimed: that the replication genes which define viral realms have no counterparts in cells, as an observation. The source is closed to this machine, so whether its text reports such a search is unknown and recorded in `TODO.md`. |
 | clue 4.4 | found in part | Compared in version 5.24 with the abstracts of `shulgina2021`, `kachale2023` and `borges2022`. Found: alternative codes; a protist with all three stop codons reassigned in which "UAA serves as the only termination codon"; phage codes "predicted to be incompatible with bacterial translation systems", such recoding having "evolved several times in closely related lineages". Not in the abstracts: the figure of over 30 lineages. |
 | clue 4.5 | found in part | Compared in version 5.24 with the abstract of `alshayeb2022`. Found: Borgs as very large extrachromosomal elements of archaea "with a distinct evolutionary origin". Compared in version 5.70 with the abstract of `kiguchi2025`: Inocles are "giant plasmid-like circular genomic elements of 395 kb in length, including Streptococcus as a host bacterium", and "reside in 74% of the population", found in salivary metagenomic datasets. Not in the abstract: that Inocles are of distinct origin; it calls the family novel and plasmid-like, with a bacterial host, and the archaea of the clue are the Borgs, which rest on `alshayeb2022`. |
-| clue 4.8 | found in part | Compared in version 5.69 with the abstract of `kretsch2025`. Found: structures of "three large ornate bacterial RNAs"; that "Both GOLLD and ROOL form distinct RNA-only multimeric nanocages with diameters larger than the ribosome"; and a conclusion about large RNA structures "that can assemble without any involvement of proteins". Not in the abstract: phages, and that the function is unknown. `ling2025` carries no reading level and no text of it is held, so whatever half of the clue it carries is not compared. |
 | clue 4.9 | found in part | Compared in version 5.24 with the abstract of `abrahao2018`. Found: Tupanvirus with a translation apparatus in which "only the ribosome is lacking". The half on pandoraviruses agrees with an abstract held under `legendre2018`, but that abstract is of a paper of 2019 which the entry has not adopted (`TODO.md`), so it is not counted as compared. |
 | clue 4.10 | found in part | Compared in version 5.24 with the abstract of `krupovic2017`. Found: virion proteins "evolved on about 20 independent occasions", with likely ancestors among cellular proteins in some cases. Not in the abstract: that some recruitments are described as relatively recent, and the three examples. |
 | clue 5.1 | not compared | Not compared: the figure is this paper's own estimate, and `johnson2003` carries no reading level and no text of it is held. |

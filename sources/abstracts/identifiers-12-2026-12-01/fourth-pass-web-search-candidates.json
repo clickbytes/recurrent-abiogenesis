@@ -1,0 +1,1588 @@
+{
+ "ling2025": {
+  "europepmc": {
+   "version": "6.9",
+   "hitCount": 1,
+   "request": {
+    "queryString": "EXT_ID:40523399 AND SRC:MED",
+    "internalQuery": "EXT_ID:40523399 AND SRC:MED",
+    "resultType": "CORE",
+    "cursorMark": "*",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+   },
+   "resultList": {
+    "result": [
+     {
+      "id": "40523399",
+      "source": "MED",
+      "pmid": "40523399",
+      "pmcid": "PMC12509285",
+      "fullTextIdList": {
+       "fullTextId": [
+        "PMC12509285"
+       ]
+      },
+      "doi": "10.1038/s41586-025-09262-x",
+      "title": "Cryo-EM structure of a natural RNA nanocage.",
+      "authorString": "Ling X, Golovenko D, Gan J, Ma J, Korostelev AA, Fang W.",
+      "authorList": {
+       "author": [
+        {
+         "fullName": "Ling X",
+         "lastName": "Ling",
+         "firstName": "Xiaobin",
+         "initials": "X",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1373-9280"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "RNA Therapeutics Institute, UMass Chan Medical School, Worcester, MA, USA. xiaobin.ling@umassmed.edu."
+           },
+           {
+            "affiliation": "State Key Laboratory of Genetics and Development of Complex Phenotypes, Department of Biochemistry and Biophysics, School of Life Sciences, Electron Microscopy Center, Fudan University, Shanghai, China. xiaobin.ling@umassmed.edu."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Golovenko D",
+         "lastName": "Golovenko",
+         "firstName": "Dmitrij",
+         "initials": "D",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0120-1405"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "RNA Therapeutics Institute, UMass Chan Medical School, Worcester, MA, USA."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Gan J",
+         "lastName": "Gan",
+         "firstName": "Jianhua",
+         "initials": "J",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8438-8852"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "State Key Laboratory of Genetics and Development of Complex Phenotypes, Department of Biochemistry and Biophysics, School of Life Sciences, Electron Microscopy Center, Fudan University, Shanghai, China."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Ma J",
+         "lastName": "Ma",
+         "firstName": "Jinbiao",
+         "initials": "J",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0232-1786"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "State Key Laboratory of Genetics and Development of Complex Phenotypes, Department of Biochemistry and Biophysics, School of Life Sciences, Electron Microscopy Center, Fudan University, Shanghai, China. majb@fudan.edu.cn."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Korostelev AA",
+         "lastName": "Korostelev",
+         "firstName": "Andrei A",
+         "initials": "AA",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1588-717X"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "RNA Therapeutics Institute, UMass Chan Medical School, Worcester, MA, USA. andrei.korostelev@umassmed.edu."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Fang W",
+         "lastName": "Fang",
+         "firstName": "Wenwen",
+         "initials": "W",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9257-4981"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "RNA Therapeutics Institute, UMass Chan Medical School, Worcester, MA, USA. wenwen.fang@umassmed.edu."
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "authorIdList": {
+       "authorId": [
+        {
+         "type": "ORCID",
+         "value": "0000-0001-9257-4981"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0002-0232-1786"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0002-1373-9280"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0002-8438-8852"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0003-0120-1405"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0003-1588-717X"
+        }
+       ]
+      },
+      "dataLinksTagsList": {
+       "dataLinkstag": [
+        "altmetrics",
+        "supporting_data"
+       ]
+      },
+      "journalInfo": {
+       "issue": "8078",
+       "volume": "644",
+       "journalIssueId": 4001292,
+       "dateOfPublication": "2025 Aug",
+       "monthOfPublication": 8,
+       "yearOfPublication": 2025,
+       "journal": {
+        "medlineAbbreviation": "Nature",
+        "title": "Nature",
+        "essn": "1476-4687",
+        "issn": "0028-0836",
+        "nlmid": "0410462",
+        "isoabbreviation": "Nature"
+       },
+       "printPublicationDate": "2025-08-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "1107-1115",
+      "abstractText": "Long (>200 nucleotides) non-coding RNAs (lncRNAs) play important roles in diverse aspects of life. Over 20 classes of lncRNAs have been identified in bacteria and bacteriophages through comparative genomics analyses, but their biological functions remain largely unexplored<sup>1-3</sup>. Owing to the large sizes, the structural determinants of most lncRNAs also remain uncharacterized. Here, we report the structures of two natural RNA nanocages formed by the ROOL (rumen-originating, ornate, large) lncRNA found in bacterial and phage genomes. The cryo-electron microscopy (cryo-EM) structures at 2.9-\u00c5 resolution reveal that ROOL RNAs form an octameric nanocage with a diameter of 28\u2009nm and an axial length of 20\u2009nm, in which the hollow inside features poorly ordered regions. The octamer is stabilized by numerous tertiary and quaternary interactions, including triple-strand A-minors, for which we propose the term 'A-minor staples'. The structure of an isolated ROOL monomer at 3.2-\u00c5 resolution indicates that nanocage assembly involves a strand-swapping mechanism resulting in quaternary kissing loops. Finally, we show that ROOL RNA fused to an RNA aptamer, transfer RNA or microRNA retains its structure, forming a nanocage with radially displayed cargoes. Our findings, therefore, may enable engineering of novel RNA nanocages as delivery vehicles for research and therapeutic applications.",
+      "affiliation": "RNA Therapeutics Institute, UMass Chan Medical School, Worcester, MA, USA. xiaobin.ling@umassmed.edu.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+       "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+       ]
+      },
+      "grantsList": {
+       "grant": [
+        {
+         "agency": "NIGMS NIH HHS",
+         "acronym": "GM",
+         "grantId": "R35 GM150953",
+         "orderIn": 0
+        },
+        {
+         "agency": "NIGMS NIH HHS",
+         "acronym": "GM",
+         "grantId": "R35 GM127094",
+         "orderIn": 0
+        }
+       ]
+      },
+      "meshHeadingList": {
+       "meshHeading": [
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "Enterococcus faecalis",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "GE",
+            "qualifierName": "genetics"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "Bacteriophages",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "GE",
+            "qualifierName": "genetics"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Polymers",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Cryoelectron Microscopy"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Nucleic Acid Conformation"
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Models, Molecular"
+        },
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "Nanostructures",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "UL",
+            "qualifierName": "ultrastructure"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Aptamers, Nucleotide",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "GE",
+            "qualifierName": "genetics"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "RNA, Long Noncoding",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "GE",
+            "qualifierName": "genetics"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "UL",
+            "qualifierName": "ultrastructure"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "Bacillota",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "GE",
+            "qualifierName": "genetics"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "CH",
+            "qualifierName": "chemistry"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "chemicalList": {
+       "chemical": [
+        {
+         "name": "Polymers",
+         "registryNumber": "0"
+        },
+        {
+         "name": "Aptamers, Nucleotide",
+         "registryNumber": "0"
+        },
+        {
+         "name": "RNA, Long Noncoding",
+         "registryNumber": "0"
+        }
+       ]
+      },
+      "subsetList": {
+       "subset": [
+        {
+         "code": "IM",
+         "name": "Index Medicus"
+        }
+       ]
+      },
+      "fullTextUrlList": {
+       "fullTextUrl": [
+        {
+         "availability": "Subscription required",
+         "availabilityCode": "S",
+         "documentStyle": "doi",
+         "site": "DOI",
+         "url": "https://doi.org/10.1038/s41586-025-09262-x"
+        },
+        {
+         "availability": "Free",
+         "availabilityCode": "F",
+         "documentStyle": "html",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC12509285"
+        },
+        {
+         "availability": "Free",
+         "availabilityCode": "F",
+         "documentStyle": "pdf",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC12509285?pdf=render"
+        },
+        {
+         "availability": "Free",
+         "availabilityCode": "F",
+         "documentStyle": "doi",
+         "site": "DOI",
+         "url": "https://doi.org/10.1038/s41586-025-09262-x"
+        }
+       ]
+      },
+      "commentCorrectionList": {
+       "commentCorrection": [
+        {
+         "source": "MED",
+         "id": "41420057",
+         "reference": "Nature. 2026 Jan;649(8097):E8. doi: 10.1038/s41586-025-10022-0.",
+         "type": "Erratum in",
+         "orderIn": 1
+        }
+       ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 5,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "authMan": "Y",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "Y",
+      "manuscriptId": "NIHMS2102194",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+       "accessionType": [
+        "gen",
+        "rnacentral",
+        "rfam",
+        "emdb",
+        "pdb",
+        "doi"
+       ]
+      },
+      "dateOfCompletion": "2025-08-28",
+      "dateOfCreation": "2025-06-16",
+      "dateOfRevision": "2026-04-27",
+      "electronicPublicationDate": "2025-06-16",
+      "firstPublicationDate": "2025-06-16",
+      "firstIndexDate": "2025-06-18",
+      "fullTextReceivedDate": "2025-12-03",
+      "hasEvaluations": "N"
+     }
+    ]
+   }
+  },
+  "crossref": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       26
+      ]
+     ],
+     "date-time": "2026-11-26T08:20:48Z",
+     "timestamp": 1795681248748,
+     "version": "4.11.3"
+    },
+    "reference-count": 49,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "8078",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         6,
+         16
+        ]
+       ],
+       "date-time": "2025-06-16T00:00:00Z",
+       "timestamp": 1750032000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         6,
+         16
+        ]
+       ],
+       "date-time": "2025-06-16T00:00:00Z",
+       "timestamp": 1750032000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Nature"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       28
+      ]
+     ]
+    },
+    "DOI": "10.1038/s41586-025-09262-x",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       16
+      ]
+     ],
+     "date-time": "2025-06-16T11:03:19Z",
+     "timestamp": 1750071799000
+    },
+    "page": "1107-1115",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 20,
+    "title": [
+     "Cryo-EM structure of a natural RNA nanocage"
+    ],
+    "prefix": "10.1038",
+    "volume": "644",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-1373-9280",
+      "authenticated-orcid": false,
+      "given": "Xiaobin",
+      "family": "Ling",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-0120-1405",
+      "authenticated-orcid": false,
+      "given": "Dmitrij",
+      "family": "Golovenko",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-8438-8852",
+      "authenticated-orcid": false,
+      "given": "Jianhua",
+      "family": "Gan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-0232-1786",
+      "authenticated-orcid": false,
+      "given": "Jinbiao",
+      "family": "Ma",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-1588-717X",
+      "authenticated-orcid": false,
+      "given": "Andrei A.",
+      "family": "Korostelev",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-9257-4981",
+      "authenticated-orcid": false,
+      "given": "Wenwen",
+      "family": "Fang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       16
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "9262_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "656",
+      "DOI": "10.1038/nature08586",
+      "volume": "462",
+      "author": "Z Weinberg",
+      "year": "2009",
+      "unstructured": "Weinberg, Z., Perreault, J., Meyer, M. M. & Breaker, R. R. Exceptional structured noncoding RNAs revealed by bacterial metagenome analysis. Nature 462, 656\u2013659 (2009).",
+      "journal-title": "Nature"
+     },
+     {
+      "key": "9262_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "10811",
+      "DOI": "10.1093/nar/gkx699",
+      "volume": "45",
+      "author": "Z Weinberg",
+      "year": "2017",
+      "unstructured": "Weinberg, Z. et al. Detection of 224 candidate structured RNAs by comparative analysis of specific subsets of intergenic regions. Nucleic Acids Res. 45, 10811\u201310823 (2017).",
+      "journal-title": "Nucleic Acids Res."
+     },
+     {
+      "key": "9262_CR3",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Harris, K. A. & Breaker, R. R. Large noncoding RNAs in bacteria. Microbiol. Spectr. https://doi.org/10.1128/microbiolspec.RWR-0005-2017 (2018).",
+      "DOI": "10.1128/microbiolspec.RWR-0005-2017"
+     },
+     {
+      "key": "9262_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "183",
+      "DOI": "10.1146/annurev-biophys-062215-011149",
+      "volume": "45",
+      "author": "AM Pyle",
+      "year": "2016",
+      "unstructured": "Pyle, A. M. Group II intron self-splicing. Annu. Rev. Biophys. 45, 183\u2013205 (2016).",
+      "journal-title": "Annu. Rev. Biophys."
+     },
+     {
+      "key": "9262_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "755",
+      "DOI": "10.1146/annurev.biochem.70.1.755",
+      "volume": "70",
+      "author": "RJ Keenan",
+      "year": "2001",
+      "unstructured": "Keenan, R. J., Freymann, D. M., Stroud, R. M. & Walter, P. The signal recognition particle. Annu. Rev. Biochem. 70, 755\u2013775 (2001).",
+      "journal-title": "Annu. Rev. Biochem."
+     },
+     {
+      "key": "9262_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "66",
+      "DOI": "10.1186/s12866-019-1433-7",
+      "volume": "19",
+      "author": "S Stav",
+      "year": "2019",
+      "unstructured": "Stav, S. et al. Genome-wide discovery of structured noncoding RNAs in bacteria. BMC Microbiol. 19, 66 (2019).",
+      "journal-title": "BMC Microbiol."
+     },
+     {
+      "key": "9262_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "5152",
+      "DOI": "10.1093/nar/gkae248",
+      "volume": "52",
+      "author": "A Narunsky",
+      "year": "2024",
+      "unstructured": "Narunsky, A. et al. The discovery of novel noncoding RNAs in 50 bacterial genomes. Nucleic Acids Res. 52, 5152\u20135165 (2024).",
+      "journal-title": "Nucleic Acids Res."
+     },
+     {
+      "key": "9262_CR8",
+      "first-page": "e000126",
+      "volume": "3",
+      "author": "FJ Cousin",
+      "year": "2017",
+      "unstructured": "Cousin, F. J. et al. A long and abundant non-coding RNA in Lactobacillus salivarius. Microb. Genom. 3, e000126 (2017).",
+      "journal-title": "Microb. Genom."
+     },
+     {
+      "key": "9262_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "8367",
+      "DOI": "10.1093/nar/gkad605",
+      "volume": "51",
+      "author": "DR Bohdan",
+      "year": "2023",
+      "unstructured": "Bohdan, D. R., Voronina, V. V., Bujnicki, J. M. & Baulin, E. F. A comprehensive survey of long-range tertiary interactions and motifs in non-coding RNA structures. Nucleic Acids Res. 51, 8367\u20138382 (2023).",
+      "journal-title": "Nucleic Acids Res."
+     },
+     {
+      "key": "9262_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "1678",
+      "DOI": "10.1126/science.273.5282.1678",
+      "volume": "273",
+      "author": "JH Cate",
+      "year": "1996",
+      "unstructured": "Cate, J. H. et al. Crystal structure of a group I ribozyme domain: principles of RNA packing. Science 273, 1678\u20131685 (1996).",
+      "journal-title": "Science"
+     },
+     {
+      "key": "9262_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "339",
+      "DOI": "10.1038/86221",
+      "volume": "8",
+      "author": "EA Doherty",
+      "year": "2001",
+      "unstructured": "Doherty, E. A., Batey, R. T., Masquida, B. & Doudna, J. A. A universal mode of helix packing in RNA. Nat. Struct. Mol. Biol. 8, 339\u2013343 (2001).",
+      "journal-title": "Nat. Struct. Mol. Biol."
+     },
+     {
+      "key": "9262_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "4899",
+      "DOI": "10.1073/pnas.081082398",
+      "volume": "98",
+      "author": "P Nissen",
+      "year": "2001",
+      "unstructured": "Nissen, P., Ippolito, J. A., Ban, N., Moore, P. B. & Steitz, T. A. RNA tertiary interactions in the large ribosomal subunit: the A-minor motif. Proc. Natl Acad. Sci. USA 98, 4899\u20134903 (2001).",
+      "journal-title": "Proc. Natl Acad. Sci. USA"
+     },
+     {
+      "key": "9262_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "11676",
+      "DOI": "10.1073/pnas.182221799",
+      "volume": "99",
+      "author": "DJ Battle",
+      "year": "2002",
+      "unstructured": "Battle, D. J. & Doudna, J. A. Specificity of RNA\u2013RNA helix recognition. Proc. Natl Acad. Sci. USA 99, 11676\u201311681 (2002).",
+      "journal-title": "Proc. Natl Acad. Sci. USA"
+     },
+     {
+      "key": "9262_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "897",
+      "DOI": "10.1126/science.1060612",
+      "volume": "292",
+      "author": "JM Ogle",
+      "year": "2001",
+      "unstructured": "Ogle, J. M. et al. Recognition of cognate transfer RNA by the 30S ribosomal subunit. Science 292, 897\u2013902 (2001).",
+      "journal-title": "Science"
+     },
+     {
+      "key": "9262_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "256",
+      "DOI": "10.1038/nature10913",
+      "volume": "484",
+      "author": "N Demeshkina",
+      "year": "2012",
+      "unstructured": "Demeshkina, N., Jenner, L., Westhof, E., Yusupov, M. & Yusupova, G. A new understanding of the decoding principle on the ribosome. Nature 484, 256\u2013259 (2012).",
+      "journal-title": "Nature"
+     },
+     {
+      "key": "9262_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "113",
+      "DOI": "10.1038/nature22397",
+      "volume": "546",
+      "author": "AB Loveland",
+      "year": "2017",
+      "unstructured": "Loveland, A. B., Demo, G., Grigorieff, N. & Korostelev, A. A. Ensemble cryo-EM elucidates the mechanism of translation fidelity. Nature 546, 113\u2013117 (2017).",
+      "journal-title": "Nature"
+     },
+     {
+      "key": "9262_CR17",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Teran, D., Zhang, Y. & Korostelev, A. A. Endogenous trans-translation structure visualizes the decoding of the first tmRNA alanine codon. Front. Microbiol. https://doi.org/10.3389/fmicb.2024.1369760 (2024).",
+      "DOI": "10.3389/fmicb.2024.1369760"
+     },
+     {
+      "key": "9262_CR18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-018-02993-8",
+      "volume": "9",
+      "author": "A Autour",
+      "year": "2018",
+      "unstructured": "Autour, A. et al. Fluorogenic RNA Mango aptamers for imaging small non-coding RNAs in mammalian cells. Nat. Commun. 9, 656 (2018).",
+      "journal-title": "Nat. Commun."
+     },
+     {
+      "key": "9262_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "472",
+      "DOI": "10.1038/s41589-019-0267-9",
+      "volume": "15",
+      "author": "RJ Trachman",
+      "year": "2019",
+      "unstructured": "Trachman, R. J. et al. Structure and functional reselection of the Mango-III fluorogenic RNA aptamer. Nat. Chem. Biol. 15, 472\u2013479 (2019).",
+      "journal-title": "Nat. Chem. Biol."
+     },
+     {
+      "key": "9262_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "842",
+      "DOI": "10.1038/s41586-023-06133-1",
+      "volume": "618",
+      "author": "S Albers",
+      "year": "2023",
+      "unstructured": "Albers, S. et al. Engineered tRNAs suppress nonsense mutations in cells and in vivo. Nature 618, 842\u2013848 (2023).",
+      "journal-title": "Nature"
+     },
+     {
+      "key": "9262_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "281",
+      "DOI": "10.1016/S0065-3233(08)60655-5",
+      "volume": "51",
+      "author": "MT Record Jr",
+      "year": "1998",
+      "unstructured": "Record, M. T. Jr, Zhang, W. & Anderson, C. F. Analysis of effects of salts and uncharged solutes on protein and nucleic acid equilibria and processes: a practical guide to recognizing and interpreting polyelectrolyte effects, Hofmeister effects, and osmotic effects of salts. Adv. Protein Chem. 51, 281\u2013353 (1998).",
+      "journal-title": "Adv. Protein Chem."
+     },
+     {
+      "key": "9262_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "79",
+      "DOI": "10.1006/jmbi.2000.4031",
+      "volume": "302",
+      "author": "R Shiman",
+      "year": "2000",
+      "unstructured": "Shiman, R. & Draper, D. E. Stabilization of RNA tertiary structure by monovalent cations. J. Mol. Biol. 302, 79\u201391 (2000).",
+      "journal-title": "J. Mol. Biol."
+     },
+     {
+      "key": "9262_CR23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41598-020-68960-w",
+      "volume": "10",
+      "author": "D Szatm\u00e1ri",
+      "year": "2020",
+      "unstructured": "Szatm\u00e1ri, D. et al. Intracellular ion concentrations and cation-dependent remodelling of bacterial MreB assemblies. Sci. Rep. 10, 12002 (2020).",
+      "journal-title": "Sci. Rep."
+     },
+     {
+      "key": "9262_CR24",
+      "doi-asserted-by": "publisher",
+      "first-page": "677",
+      "DOI": "10.1038/s41579-020-0413-0",
+      "volume": "18",
+      "author": "C Greening",
+      "year": "2020",
+      "unstructured": "Greening, C. & Lithgow, T. Formation and function of bacterial organelles. Nat. Rev. Microbiol. 18, 677\u2013689 (2020).",
+      "journal-title": "Nat. Rev. Microbiol."
+     },
+     {
+      "key": "9262_CR25",
+      "unstructured": "Chen, A. G. Functional Investigation of Ribozymes and Ribozyme Candidates in Viruses, Bacteria and Eukaryotes. PhD thesis, Yale Univ. (2015)."
+     },
+     {
+      "key": "9262_CR26",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Kretsch, R. C. et al. Naturally ornate RNA-only complexes revealed by cryo-EM. Nature https://doi.org/10.1038/s41586-025-09073-0 (2025).",
+      "DOI": "10.1038/s41586-025-09073-0"
+     },
+     {
+      "key": "9262_CR27",
+      "doi-asserted-by": "publisher",
+      "first-page": "1255",
+      "DOI": "10.1016/j.cell.2005.12.046",
+      "volume": "124",
+      "author": "SD Patel",
+      "year": "2006",
+      "unstructured": "Patel, S. D. et al. Type II cadherin ectodomain structures: implications for classical cadherin specificity. Cell 124, 1255\u20131268 (2006).",
+      "journal-title": "Cell"
+     },
+     {
+      "key": "9262_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "157",
+      "DOI": "10.1021/acscentsci.4c01347",
+      "volume": "11",
+      "author": "FR H\u00e4ge",
+      "year": "2025",
+      "unstructured": "H\u00e4ge, F. R. et al. Strand-swapped SH3 domain dimer with superoxide dismutase activity. ACS Cent. Sci. 11, 157\u2013166 (2025).",
+      "journal-title": "ACS Cent. Sci."
+     },
+     {
+      "key": "9262_CR29",
+      "doi-asserted-by": "publisher",
+      "first-page": "493",
+      "DOI": "10.1038/s41586-024-07487-w",
+      "volume": "630",
+      "author": "J Abramson",
+      "year": "2024",
+      "unstructured": "Abramson, J. et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature 630, 493\u2013500 (2024).",
+      "journal-title": "Nature"
+     },
+     {
+      "key": "9262_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "101",
+      "DOI": "10.1038/s41573-020-0090-8",
+      "volume": "20",
+      "author": "MJ Mitchell",
+      "year": "2021",
+      "unstructured": "Mitchell, M. J. et al. Engineering precision nanoparticles for drug delivery. Nat. Rev. Drug Discov. 20, 101\u2013124 (2021).",
+      "journal-title": "Nat. Rev. Drug Discov."
+     },
+     {
+      "key": "9262_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "1142",
+      "DOI": "10.1021/acsnano.6b05737",
+      "volume": "11",
+      "author": "D Jasinski",
+      "year": "2017",
+      "unstructured": "Jasinski, D., Haque, F., Binzel, D. W. & Guo, P. Advancement of the emerging field of RNA nanotechnology. ACS Nano 11, 1142\u20131164 (2017).",
+      "journal-title": "ACS Nano"
+     },
+     {
+      "key": "9262_CR32",
+      "doi-asserted-by": "publisher",
+      "first-page": "767",
+      "DOI": "10.1261/rna.037002.112",
+      "volume": "19",
+      "author": "Y Shu",
+      "year": "2013",
+      "unstructured": "Shu, Y. et al. Fabrication of 14 different RNA nanoparticles for specific tumor targeting without accumulation in normal organs. RNA 19, 767\u2013777 (2013).",
+      "journal-title": "RNA"
+     },
+     {
+      "key": "9262_CR33",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1700634",
+      "DOI": "10.1002/biot.201700634",
+      "volume": "14",
+      "author": "HC H\u00f8iberg",
+      "year": "2019",
+      "unstructured": "H\u00f8iberg, H. C., Sparvath, S. M., Andersen, V. L., Kjems, J. & Andersen, E. S. An RNA origami octahedron with intrinsic siRNAs for potent gene knockdown. Biotechnol. J. 14, e1700634 (2019).",
+      "journal-title": "Biotechnol. J."
+     },
+     {
+      "key": "9262_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "114081",
+      "DOI": "10.1016/j.addr.2021.114081",
+      "volume": "181",
+      "author": "KA Afonin",
+      "year": "2022",
+      "unstructured": "Afonin, K. A., Dobrovolskaia, M. A., Ke, W., Grodzinski, P. & Bathe, M. Critical review of nucleic acid nanotechnology to identify gaps and inform a strategy for accelerated clinical translation. Adv. Drug Deliv. Rev. 181, 114081 (2022).",
+      "journal-title": "Adv. Drug Deliv. Rev."
+     },
+     {
+      "key": "9262_CR35",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Ling, X., Golovenko, D., Gan, J., Ma, J., Korostelev, A. A. & Fang, W. Cryo-EM structure of a natural RNA nanocage. Dataset. Figshare https://doi.org/10.6084/m9.figshare.29142887 (2025).",
+      "DOI": "10.6084/m9.figshare.29142887"
+     },
+     {
+      "key": "9262_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "100",
+      "DOI": "10.1038/s41596-018-0084-8",
+      "volume": "14",
+      "author": "RF Thompson",
+      "year": "2019",
+      "unstructured": "Thompson, R. F., Iadanza, M. G., Hesketh, E. L., Rawson, S. & Ranson, N. A. Collection, pre-processing and on-the-fly analysis of data for high-resolution, single-particle cryo-electron microscopy. Nat. Protoc. 14, 100\u2013118 (2019).",
+      "journal-title": "Nat. Protoc."
+     },
+     {
+      "key": "9262_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "36",
+      "DOI": "10.1016/j.jsb.2005.07.007",
+      "volume": "152",
+      "author": "DN Mastronarde",
+      "year": "2005",
+      "unstructured": "Mastronarde, D. N. Automated electron microscope tomography using robust prediction of specimen movements. J. Struct. Biol. 152, 36\u201351 (2005).",
+      "journal-title": "J. Struct. Biol."
+     },
+     {
+      "key": "9262_CR38",
+      "doi-asserted-by": "publisher",
+      "first-page": "107396",
+      "DOI": "10.1016/j.jsb.2019.09.013",
+      "volume": "208",
+      "author": "C Wu",
+      "year": "2019",
+      "unstructured": "Wu, C., Huang, X., Cheng, J., Zhu, D. & Zhang, X. High-quality, high-throughput cryo-electron microscopy data collection via beam tilt and astigmatism-free beam-image shift. J. Struct. Biol. 208, 107396 (2019).",
+      "journal-title": "J. Struct. Biol."
+     },
+     {
+      "key": "9262_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "290",
+      "DOI": "10.1038/nmeth.4169",
+      "volume": "14",
+      "author": "A Punjani",
+      "year": "2017",
+      "unstructured": "Punjani, A., Rubinstein, J. L., Fleet, D. J. & Brubaker, M. A. cryoSPARC: algorithms for rapid unsupervised cryo-EM structure determination. Nat. Methods 14, 290\u2013296 (2017).",
+      "journal-title": "Nat. Methods"
+     },
+     {
+      "key": "9262_CR40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-023-39031-1",
+      "volume": "14",
+      "author": "J He",
+      "year": "2023",
+      "unstructured": "He, J., Li, T. & Huang, S.-Y. Improvement of cryo-EM maps by simultaneous local and non-local deep learning. Nat. Commun. 14, 3217 (2023).",
+      "journal-title": "Nat. Commun."
+     },
+     {
+      "key": "9262_CR41",
+      "doi-asserted-by": "publisher",
+      "first-page": "e4792",
+      "DOI": "10.1002/pro.4792",
+      "volume": "32",
+      "author": "EC Meng",
+      "year": "2023",
+      "unstructured": "Meng, E. C. et al. UCSF ChimeraX: tools for structure building and analysis. Protein Sci. 32, e4792 (2023).",
+      "journal-title": "Protein Sci."
+     },
+     {
+      "key": "9262_CR42",
+      "doi-asserted-by": "publisher",
+      "first-page": "486",
+      "DOI": "10.1107/S0907444910007493",
+      "volume": "66",
+      "author": "P Emsley",
+      "year": "2010",
+      "unstructured": "Emsley, P., Lohkamp, B., Scott, W. G. & Cowtan, K. Features and development of Coot. Acta Crystallogr. D 66, 486\u2013501 (2010).",
+      "journal-title": "Acta Crystallogr. D"
+     },
+     {
+      "key": "9262_CR43",
+      "doi-asserted-by": "publisher",
+      "first-page": "191",
+      "DOI": "10.1016/bs.mie.2016.04.013",
+      "volume": "579",
+      "author": "N Grigorieff",
+      "year": "2016",
+      "unstructured": "Grigorieff, N. Frealign: an exploratory tool for single-particle cryo-EM. Methods Enzymol. 579, 191\u2013226 (2016).",
+      "journal-title": "Methods Enzymol."
+     },
+     {
+      "key": "9262_CR44",
+      "doi-asserted-by": "publisher",
+      "first-page": "531",
+      "DOI": "10.1107/S2059798318006551",
+      "volume": "74",
+      "author": "PV Afonine",
+      "year": "2018",
+      "unstructured": "Afonine, P. V. et al. Real-space refinement in PHENIX for cryo-EM and crystallography. Acta Crystallogr. D 74, 531\u2013544 (2018).",
+      "journal-title": "Acta Crystallogr. D"
+     },
+     {
+      "key": "9262_CR45",
+      "doi-asserted-by": "publisher",
+      "first-page": "519",
+      "DOI": "10.1107/S2059798318002425",
+      "volume": "74",
+      "author": "TI Croll",
+      "year": "2018",
+      "unstructured": "Croll, T. I. ISOLDE: a physically realistic environment for model building into low-resolution electron-density maps. Acta Crystallogr. D 74, 519\u2013530 (2018).",
+      "journal-title": "Acta Crystallogr. D"
+     },
+     {
+      "key": "9262_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "12",
+      "DOI": "10.1107/S0907444909042073",
+      "volume": "66",
+      "author": "VB Chen",
+      "year": "2010",
+      "unstructured": "Chen, V. B. et al. MolProbity: all-atom structure validation for macromolecular crystallography. Acta Crystallogr. D 66, 12\u201321 (2010).",
+      "journal-title": "Acta Crystallogr. D"
+     },
+     {
+      "key": "9262_CR47",
+      "unstructured": "The PyMOL Molecular Graphics System v.3.1.3.1 (Schr\u00f6dinger, LLC, 2010)."
+     },
+     {
+      "key": "9262_CR48",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Ontiveros-Palacios, N. et al. Rfam 15: RNA families database in 2025. Nucleic Acids Res. https://doi.org/10.1093/nar/gkae1023 (2024).",
+      "DOI": "10.1093/nar/gkae1023"
+     },
+     {
+      "key": "9262_CR49",
+      "doi-asserted-by": "publisher",
+      "first-page": "3406",
+      "DOI": "10.1093/nar/gkg595",
+      "volume": "31",
+      "author": "M Zuker",
+      "year": "2003",
+      "unstructured": "Zuker, M. Mfold web server for nucleic acid folding and hybridization prediction. Nucleic Acids Res. 31, 3406\u20133415 (2003).",
+      "journal-title": "Nucleic Acids Res."
+     }
+    ],
+    "updated-by": [
+     {
+      "DOI": "10.1038/s41586-025-10022-0",
+      "type": "correction",
+      "label": "Correction",
+      "source": "publisher",
+      "updated": {
+       "date-parts": [
+        [
+         2025,
+         12,
+         19
+        ]
+       ],
+       "date-time": "2025-12-19T00:00:00Z",
+       "timestamp": 1766102400000
+      }
+     }
+    ],
+    "container-title": [
+     "Nature"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.nature.com/articles/s41586-025-09262-x.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/s41586-025-09262-x",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/s41586-025-09262-x.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       20
+      ]
+     ],
+     "date-time": "2025-12-20T08:01:56Z",
+     "timestamp": 1766217716000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.nature.com/articles/s41586-025-09262-x"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       16
+      ]
+     ]
+    },
+    "references-count": 49,
+    "journal-issue": {
+     "issue": "8078",
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        28
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "9262"
+    ],
+    "URL": "https://doi.org/10.1038/s41586-025-09262-x",
+    "relation": {},
+    "ISSN": [
+     "0028-0836",
+     "1476-4687"
+    ],
+    "issn-type": [
+     {
+      "value": "0028-0836",
+      "type": "print"
+     },
+     {
+      "value": "1476-4687",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       16
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "22 December 2024",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "9 June 2025",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "16 June 2025",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "19 December 2025",
+      "order": 5,
+      "name": "change_date",
+      "label": "Change Date",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "Correction",
+      "order": 6,
+      "name": "change_type",
+      "label": "Change Type",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "A Correction to this paper has been published:",
+      "order": 7,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "https://doi.org/10.1038/s41586-025-10022-0",
+      "URL": "https://doi.org/10.1038/s41586-025-10022-0",
+      "order": 8,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "The University of Massachusetts has filed a provisional patent application based on the innovation disclosed herein.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "katla2025": {
+  "europepmc": {
+   "version": "6.9",
+   "hitCount": 1,
+   "request": {
+    "queryString": "DOI:\"10.1073/pnas.2412514122\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+   },
+   "resultList": {
+    "result": [
+     {
+      "id": "40424147",
+      "source": "MED",
+      "pmid": "40424147",
+      "pmcid": "PMC12146737",
+      "fullTextIdList": {
+       "fullTextId": [
+        "PMC12146737"
+       ]
+      },
+      "doi": "10.1073/pnas.2412514122",
+      "title": "Self-reproduction as an autonomous process of growth and reorganization in fully abiotic, artificial and synthetic cells.",
+      "authorString": "Katla SK, Lin C, P\u00e9rez-Mercader J.",
+      "authorList": {
+       "author": [
+        {
+         "fullName": "Katla SK",
+         "lastName": "Katla",
+         "firstName": "Sai Krishna",
+         "initials": "SK",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8365-5376"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Department of Earth and Planetary Sciences, Harvard University, Cambridge, MA 02138-1204."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Lin C",
+         "lastName": "Lin",
+         "firstName": "Chenyu",
+         "initials": "C",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4579-5113"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Department of Earth and Planetary Sciences, Harvard University, Cambridge, MA 02138-1204."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "P\u00e9rez-Mercader J",
+         "lastName": "P\u00e9rez-Mercader",
+         "firstName": "Juan",
+         "initials": "J",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6278-9068"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Department of Earth and Planetary Sciences, Harvard University, Cambridge, MA 02138-1204."
+           },
+           {
+            "affiliation": "Santa Fe Institute, Santa Fe, NM 87501."
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "authorIdList": {
+       "authorId": [
+        {
+         "type": "ORCID",
+         "value": "0000-0001-6278-9068"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0001-8365-5376"
+        },
+        {
+         "type": "ORCID",
+         "value": "0000-0002-4579-5113"
+        }
+       ]
+      },
+      "dataLinksTagsList": {
+       "dataLinkstag": [
+        "altmetrics",
+        "plain_english",
+        "supporting_data"
+       ]
+      },
+      "journalInfo": {
+       "issue": "22",
+       "volume": "122",
+       "journalIssueId": 3942590,
+       "dateOfPublication": "2025 Jun",
+       "monthOfPublication": 6,
+       "yearOfPublication": 2025,
+       "journal": {
+        "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+        "title": "Proceedings of the National Academy of Sciences of the United States of America",
+        "essn": "1091-6490",
+        "issn": "0027-8424",
+        "nlmid": "7505876",
+        "isoabbreviation": "Proc Natl Acad Sci U S A"
+       },
+       "printPublicationDate": "2025-06-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e2412514122",
+      "abstractText": "We investigate mechanisms for the observed nonlinear growth in the number of polymer vesicles generated during a photo-Reversible Addition-Fragmentation Chain Transfer-based polymerization-induced self-assembly (PISA) reaction. Our experimental results reveal the presence of a self-reproduction process during which chemically active polymer protocells are chemically and autonomously generated in a light-stimulated one-pot reaction that starts from a homogeneous blend of non-self-assembling molecules and which, as observed microscopically, form vesicular objects that grow and multiply (reproduce) during irradiation with green light (530 nm) as the reaction proceeds. By using a filtration-based protocol, our experiments demonstrate that the self-reproduction process occurs concomitantly with the PISA process and results in a nonlinear increase in the number of polymer vesicles during photopolymerization which can only be ascribed to their reproduction via polymeric spores ejected from previously existing first-generation vesicles. The second and subsequent generations' vesicles also self-reproduce and continue the process of population growth.",
+      "affiliation": "Department of Earth and Planetary Sciences, Harvard University, Cambridge, MA 02138-1204.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+       "pubType": [
+        "research-article",
+        "Journal Article"
+       ]
+      },
+      "grantsList": {
+       "grant": [
+        {
+         "agency": "Repsol",
+         "grantId": "N/A",
+         "orderIn": 0
+        },
+        {
+         "agency": "NSF",
+         "grantId": "1541959",
+         "orderIn": 0
+        },
+        {
+         "agency": "NSF (NSF)",
+         "grantId": "1541959",
+         "orderIn": 0
+        }
+       ]
+      },
+      "keywordList": {
+       "keyword": [
+        "Origin of life",
+        "Artificial life",
+        "Protocells",
+        "Self-reproduction",
+        "Polymerization-induced Self-assembly"
+       ]
+      },
+      "subsetList": {
+       "subset": [
+        {
+         "code": "IM",
+         "name": "Index Medicus"
+        }
+       ]
+      },
+      "fullTextUrlList": {
+       "fullTextUrl": [
+        {
+         "availability": "Subscription required",
+         "availabilityCode": "S",
+         "documentStyle": "doi",
+         "site": "DOI",
+         "url": "https://doi.org/10.1073/pnas.2412514122"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "html",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC12146737"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "pdf",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC12146737?pdf=render"
+        }
+       ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+       "accessionType": [
+        "doi"
+       ]
+      },
+      "dateOfCreation": "2025-05-27",
+      "dateOfRevision": "2025-06-11",
+      "electronicPublicationDate": "2025-05-27",
+      "firstPublicationDate": "2025-05-27",
+      "firstIndexDate": "2025-05-28",
+      "fullTextReceivedDate": "2025-12-02",
+      "hasEvaluations": "N"
+     }
+    ]
+   }
+  }
+ }
+}
