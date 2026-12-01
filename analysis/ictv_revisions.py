@@ -334,9 +334,145 @@ def main(d):
     return 0
 
 
+# ---------------------------------------------------------------- the unplaced report (Q-043)
+SMALL_FAMILIES = ("Pospiviroidae", "Avsunviroidae", "Kolmioviridae")
+SMALL_GENERA = ("Deltavirus",)
+
+
+def is_small(lin):
+    """A small replicator in the sense of Q-043: a viroid or a deltavirus, by family or by genus."""
+    return lin["family"] in SMALL_FAMILIES or lin["genus"] in SMALL_GENERA
+
+
+def unplaced_by_rank(lineage):
+    """{rank: (unplaced species, all species, unplaced small replicators)}, only for a rank that exists.
+
+    A rank exists in a list when at least one species has a taxon at it, so that a rank that has not been
+    created yet is not counted as a gap (the definition fixed in Q-043 before the run).
+    """
+    out = {}
+    for rank in RANKS:
+        if not any(lin[rank] for lin in lineage.values()):
+            continue
+        gaps = [s for s, lin in lineage.items() if not lin[rank]]
+        out[rank] = (len(gaps), len(lineage), sum(1 for s in gaps if is_small(lineage[s])))
+    return out
+
+
+def fate_of_unplaced(before, after, renames, rank):
+    """Of the species unplaced at `rank` in `before`: (still unplaced, placed, not followed, was small among those not followed)."""
+    still = placed = lost = 0
+    for s, lin in before.items():
+        if lin[rank]:
+            continue
+        t = renames.get(s, s)
+        if t not in after:
+            lost += 1
+        elif after[t][rank]:
+            placed += 1
+        else:
+            still += 1
+    return still, placed, lost
+
+
+def unplaced_self_test():
+    """Constructed lists, labelled as such: a rank that does not exist yet is no gap; a placed species stays placed."""
+    L = lambda realm, fam, genus="": {"realm": realm, "kingdom": "", "phylum": "", "class": "", "order": "",
+                                      "family": fam, "genus": genus}
+    first = {"a": L("", "F1"), "b": L("", "Pospiviroidae"), "c": L("", "F2")}
+    second = {"a": L("R1", "F1"), "b": L("", "Pospiviroidae"), "c": L("", "F2"), "d": L("", "F3", "Deltavirus")}
+    third = {"a": L("R1", "F1"), "b": L("", "Pospiviroidae"), "d": L("R2", "F3", "Deltavirus")}
+    checks = [
+        ("synthetic: a rank nobody holds yet does not exist", "realm" not in unplaced_by_rank(first)),
+        ("synthetic: a rank that exists counts its gaps", unplaced_by_rank(second)["realm"] == (3, 4, 2)),
+        ("synthetic: every species is placed at the family", unplaced_by_rank(second)["family"] == (0, 4, 0)),
+        ("synthetic: of three unplaced, one placed, one still unplaced",
+         fate_of_unplaced(second, third, {}, "realm") == (1, 1, 1)),
+    ]
+    bad = [n for n, ok in checks if not ok]
+    for n, ok in checks:
+        print("%-4s %s" % ("ok" if ok else "FAIL", n))
+    return 1 if bad else 0
+
+
+def unplaced_report(d):
+    lists = []
+    for label, name, sha in LISTS:
+        path = os.path.join(d, name)
+        got = hashlib.sha256(open(path, "rb").read()).hexdigest()
+        if got != sha:
+            raise SystemExit("%s: SHA-256 %s, expected %s" % (name, got, sha))
+        lineage, renames = load(path)
+        lists.append((label, lineage, renames))
+    print("The unplaced set of the ICTV master species lists, %s to %s (Q-043; definitions as written in version 5.37)"
+          % (lists[0][0], lists[-1][0]))
+    print("Small replicators: families %s, genus %s" % (", ".join(SMALL_FAMILIES), ", ".join(SMALL_GENERA)))
+    print("\nPer release and rank that exists: species with no taxon at the rank / all species (share); "
+          "small replicators among them")
+    unplaced = {}
+    for label, lineage, _ in lists:
+        unplaced[label] = unplaced_by_rank(lineage)
+        cells = ["%s %d/%d (%.1f%%) small %d" % (rank[:3], g, n, 100.0 * g / n, sm)
+                 for rank, (g, n, sm) in unplaced[label].items()]
+        print("  %-5s %s" % (label, " | ".join(cells) or "no rank above the family exists"))
+    print("\nFate, per pair and rank that existed in the earlier release: of the species unplaced and followed, "
+          "how many stay unplaced; not followed are counted apart")
+    below = []
+    for (la, before, _), (lb, after, ren) in zip(lists, lists[1:]):
+        cells = []
+        for rank in unplaced[la]:
+            still, placed, lost = fate_of_unplaced(before, after, ren, rank)
+            followed = still + placed
+            share = 100.0 * still / followed if followed else float("nan")
+            cells.append("%s stay %d placed %d (%.1f%% stay) not followed %d" % (rank[:3], still, placed, share, lost))
+            if followed and share < 90.0:
+                below.append((la, lb, rank, share, followed))
+        print("  %-5s>%-5s %s" % (la, lb, " | ".join(cells)))
+    print("\nPrediction 1, the pairs and ranks in which fewer than 90 percent of the followed unplaced stayed unplaced:")
+    for la, lb, rank, share, followed in below:
+        print("  %s>%s %-8s %.1f%% of %d" % (la, lb, rank, share, followed))
+    if not below:
+        print("  none")
+    print("\nPlaced to unplaced: species followed that had a taxon at the rank and have none in the next release")
+    for (la, before, _), (lb, after, ren) in zip(lists, lists[1:]):
+        cells = []
+        for rank in unplaced[la]:
+            out = sum(1 for s, lin in before.items() if lin[rank] and renames_target(s, ren) in after
+                      and not after[renames_target(s, ren)][rank])
+            if out:
+                cells.append("%s %d" % (rank[:3], out))
+        print("  %-5s>%-5s %s" % (la, lb, ", ".join(cells) or "none"))
+    print("\nPrediction 3, 2025: small replicators unplaced at the realm")
+    label, lineage, _ = lists[-1]
+    small = [lin for lin in lineage.values() if not lin["realm"] and is_small(lin)]
+    print("  %d species: %s" % (len(small), ", ".join("%s %d" % kv for kv in sorted(
+        Counter(lin["family"] or lin["genus"] for lin in small).items())) or "none"))
+    print("\nPrediction 4: small replicators as a share of the species unplaced at the realm, from the release in which "
+          "realms exist")
+    for label, ranks in unplaced.items():
+        if "realm" in ranks:
+            g, n, sm = ranks["realm"]
+            print("  %-5s %d of %d unplaced (%.2f%%)" % (label, sm, g, 100.0 * sm / g if g else 0.0))
+    # Descriptive, added after the four predictions had been scored on the output above. Not a test.
+    label, lineage, _ = lists[-1]
+    print("\nDescriptive, added after the predictions were scored: the species unplaced at the realm in %s, by family "
+          "(by genus where there is none)" % label)
+    comp = Counter(lin["family"] or ("genus " + lin["genus"] if lin["genus"] else "no family or genus")
+                   for lin in lineage.values() if not lin["realm"])
+    for name, n in comp.most_common(12):
+        print("  %-30s %4d" % (name, n))
+    print("  %d families or genera in all" % len(comp))
+    n_small = sum(1 for lin in lineage.values() if is_small(lin))
+    print("  small replicators are %d of %d species of the list (%.2f%%)" % (n_small, len(lineage),
+                                                                         100.0 * n_small / len(lineage)))
+    return 0
+
+
 if __name__ == "__main__":
     if "--self-test" in sys.argv:
-        sys.exit(self_test())
+        sys.exit(self_test() or unplaced_self_test())
+    if "--unplaced" in sys.argv:
+        sys.exit(unplaced_report(sys.argv[sys.argv.index("--unplaced") + 1]))
     if "--fetch" in sys.argv:
         fetch(sys.argv[sys.argv.index("--fetch") + 1])
         sys.exit(0)

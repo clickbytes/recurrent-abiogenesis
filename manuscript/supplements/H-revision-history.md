@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.38
+
+| Change | Cut |
+| --- | --- |
+| **Section 21.1 called filing practically irreversible, and placements are withdrawn.** Species that had a taxon at a rank and had none in the next release of the virus catalogue number 33 at the realm in 2019 (the viroids and one deltavirus), 106 at the order and 57 at the family in 2021, and 56 at the family in 2024; at the family the unplaced set went from 19 species in 2020 to 2,078 in 2021. A catalogue that withdraws placements can correct the error this line says it cannot. Section 21 now says so. Why each was withdrawn is in the proposals, which were not read | against |
+| **The unplaced set does not empty with work.** Species with no realm rose from 438 in 2019 to 636 in 2023 while the list grew, and fell only when a revision made taxa for them (485 in 2024, 173 placed). At the realm, in every pair from 2019 to 2020 on except 2023 to 2024, 97 to 100 percent of the followed species with no realm still had none. The reading that unplaced means not yet placed, which Q-043 named as the outcome that would cut against the paper, is not what the lists show | for |
+| **Viroids are thirty-four times over-represented among the species with no realm, and are not the main residue.** 45 of 520 in 2025, 8.65 percent, against 0.26 percent of the list. Two families whose names mark them as satellites hold 226 of the 520, and the largest single group is the Baculoviridae with 104. The last block of the report, by family, was added after the predictions were scored and is descriptive | neutral |
+| **All four predictions written in version 5.37 failed as worded.** The set is not stable in every pair (16 pairs and ranks fall below 90 percent); the share at the realm fell gradually between revisions while the count rose; the viroids unplaced at the realm in 2025 number 45 and not 33, the 33 being the number removed in 2019; and small replicators are 5.6 to 9.3 percent of the unplaced and not under 5. Two held in a weaker form. The prediction was in the record before the report was run, and the result is in the main text | neutral |
+| `analysis/ictv_revisions.py` gains `--unplaced DIR`, which prints the report of Q-043 and leaves the saved run of Q-037 as it was; its self-test runs eleven constructed cases, four of them new, and the run is saved in `analysis/ictv-revisions/results-unplaced.txt` | neutral |
+
 #### Version 5.37
 
 | Change | Cut |

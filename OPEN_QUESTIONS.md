@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 22 | work can start now |
-| `proposed` | 18 | raised, not yet argued in the manuscript |
+| `open` | 23 | work can start now |
+| `proposed` | 17 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-48 of 211 steps complete across 48 questions.
+52 of 211 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -40,6 +40,8 @@ Q-023  Do the laboratory products share a recognisable property?
   └─ unblocks Q-024  Does the density of a competence signature predict where…
 Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-020  Which presences and absences in the public data can be…
+Q-043  Is being left unplaced a property of the object or of the effort…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-042  What is the longest functional structure recoverable twice from…
   └─ unblocks Q-038  Inside a group joined by its form, is the members'…
   └─ unblocks Q-039  Is there one object for which all four links of the…
@@ -58,8 +60,6 @@ Q-040  Which features shared by all known life follow from chemistry, and…
   └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
-Q-043  Is being left unplaced a property of the object or of the effort…
-  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-045  Of the candidates closed against a separate origin, what closed…
   └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-028  Are the three reports of RNA appearing without an added template one…
@@ -254,6 +254,24 @@ Closes when: E in litre-years, or an equivalent unit, for each published search 
 > ⚠ Exposure is not volume: it needs the suitable fraction and the detection floor, and both are the subject of other questions (Q-020, Section 25.1). An exposure computed from volume alone would reproduce the error of the scale argument, which Section 8.1 already concedes.
 
 Full entry: [`questions/Q-026.md`](questions/Q-026.md)
+
+### [ ] Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
+
+**open** · threads T-13, T-04 · unblocks Q-039
+
+The question: The run of Q-037 in version 5.29 produced a result nobody had predicted, and it is the reason for this question. The catalogue of viruses does not file the small replicators this paper relies on into a wrong group. **It declines to file them at all.** In the list of 2018b the 32 viroid species and the one species of the genus *Deltavirus* were placed in Riboviria, the realm of RNA viruses that encode their own…
+
+Closes when: From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. **The unplaced set per release**, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. **Its fate**: of the species…
+
+- [x] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated (version 5.38, `--unplaced`)
+- [x] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated (absent: between revisions almost nothing moves, at them almost everything does)
+- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; not listed by species, no proposal read)
+- [x] Whether the unplaced set is concentrated in small replicators or spread across the catalogue (enriched thirty-four times, and not the main residue)
+- [x] The consequence written into Section 21, including the case where the set empties steadily (version 5.38)
+
+> ⚠ One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge. And an object's placement is not a claim about its origin, which D-0008…
+
+Full entry: [`questions/Q-043.md`](questions/Q-043.md)
 
 ### [ ] Q-004 · Does protein-state heredity occur outside cells?
 
@@ -590,24 +608,6 @@ Closes when: For the methods that have surveyed codes at scale, taken from their
 > ⚠ This asks about a detection limit, so a positive answer gives a weaker statement and not a candidate. It would say that the absence of unrelated codes is partly a property of how codes are read, which is Line 6's argument and proves nothing about what is there. And the question cuts against this paper too. If a code outside the standard one cannot be read, then the paper's own hope of recognising a second lineage…
 
 Full entry: [`questions/Q-041.md`](questions/Q-041.md)
-
-### [ ] Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
-
-**proposed** · threads T-13, T-04 · unblocks Q-039
-
-The question: The run of Q-037 in version 5.29 produced a result nobody had predicted, and it is the reason for this question. The catalogue of viruses does not file the small replicators this paper relies on into a wrong group. **It declines to file them at all.** In the list of 2018b the 32 viroid species and the one species of the genus *Deltavirus* were placed in Riboviria, the realm of RNA viruses that encode their own…
-
-Closes when: From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. **The unplaced set per release**, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. **Its fate**: of the species…
-
-- [ ] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated
-- [ ] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated
-- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names
-- [ ] Whether the unplaced set is concentrated in small replicators or spread across the catalogue
-- [ ] The consequence written into Section 21, including the case where the set empties steadily
-
-> ⚠ One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge. And an object's placement is not a claim about its origin, which D-0008…
-
-Full entry: [`questions/Q-043.md`](questions/Q-043.md)
 
 ### [ ] Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
 

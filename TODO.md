@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.37**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.38**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -588,3 +588,14 @@ Q-046, Q-047 and Q-048 hold steps 2, 1 and 6; the graph of questions has no cycl
 - **[work] A `blocks` declared on one side and not the other is not reported.** The validator now reads both, which makes the omission harmless to the order and still invisible to a reader of the file.
 - **[work] Q-047's worry about step 1 is a worry.** Figure 7's caption already demoted step 1 in prose; if the result is that few clades can be dated, the table of steps should say so, in its own pass.
 - **[decide] Whether the hits of steps 1 and 2 are the ones the paper wants.** Step 1's is "younger than 100,000 years", which may be met by a rate alone; step 2's is a replicon with no precursor that replicated where the method would have found one, whose power is the limit of the threshold. Step 2 has been named since version 2.1, and neither hit has been reread against a number.
+
+
+## Stage five, the first measurement: Q-043 (version 5.38)
+
+Four predictions written in version 5.37 failed as worded and the answer is in Q-043 and in Section 21. What it leaves:
+
+- **[work] The proposals behind the withdrawals of placement were not read.** 33 species at the realm in 2019, 106 at the order and 57 at the family in 2021, 56 at the family in 2024. The pair 2020 to 2021 follows only 63 percent of species, so part of that movement may be species the list renamed or replaced and not species that lost a family. Reading the proposals each list names is how a move out of a placement is told from an abolition.
+- **[work] The movements are counted and not listed by species.** Q-043's third step stays open.
+- **[work] The species with no realm are mostly satellites and the Baculoviridae.** What the Baculoviridae, the Polydnaviriformidae and the satellites have in common as a residue was not examined, and it is the part of the result that bears on Section 21.1's list of categories defined by absence.
+- **[work] One catalogue, one domain.** The same count for other codes, if they publish a list, was not made.
+- **[work] The unplaced set at the family went up 100-fold in one revision and Section 21.1 does not say so.** Section 21 now says it, with the cause not read.

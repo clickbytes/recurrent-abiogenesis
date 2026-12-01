@@ -1,0 +1,103 @@
+Run of analysis/ictv_revisions.py --unplaced on 1 December 2026, Python 3.14.7, on the twelve lists whose SHA-256 sums are in the script and were checked by it before computing. The self-test, run before it:
+
+ok   synthetic: the renamed species is followed
+ok   synthetic: F1 divided into F1 and F1new
+ok   synthetic: F2 and F3 united into F23
+ok   synthetic: F5 to F5x is a rename, not a move
+ok   synthetic: one species unassigned from its family
+ok   synthetic: one first assignment to a realm
+ok   synthetic: a realm left by one species is a division of R1
+ok   synthetic: a rank nobody holds yet does not exist
+ok   synthetic: a rank that exists counts its gaps
+ok   synthetic: every species is placed at the family
+ok   synthetic: of three unplaced, one placed, one still unplaced
+
+The unplaced set of the ICTV master species lists, 2015 to 2025 (Q-043; definitions as written in version 5.37)
+Small replicators: families Pospiviroidae, Avsunviroidae, Kolmioviridae, genus Deltavirus
+
+Per release and rank that exists: species with no taxon at the rank / all species (share); small replicators among them
+  2015  ord 2380/3704 (64.3%) small 33 | fam 62/3704 (1.7%) small 1
+  2016  ord 2526/4404 (57.4%) small 33 | fam 52/4404 (1.2%) small 1
+  2017  ord 2623/4853 (54.0%) small 33 | fam 31/4853 (0.6%) small 1
+  2018a phy 4435/4958 (89.5%) small 33 | cla 4435/4958 (89.5%) small 33 | ord 2565/4958 (51.7%) small 33 | fam 25/4958 (0.5%) small 1
+  2018b rea 3358/5560 (60.4%) small 0 | phy 4936/5560 (88.8%) small 33 | cla 4936/5560 (88.8%) small 33 | ord 2702/5560 (48.6%) small 33 | fam 16/5560 (0.3%) small 1
+  2019  rea 438/6590 (6.6%) small 34 | kin 455/6590 (6.9%) small 34 | phy 469/6590 (7.1%) small 34 | cla 469/6590 (7.1%) small 34 | ord 455/6590 (6.9%) small 34 | fam 11/6590 (0.2%) small 1
+  2020  rea 586/9110 (6.4%) small 33 | kin 618/9110 (6.8%) small 48 | phy 632/9110 (6.9%) small 48 | cla 533/9110 (5.9%) small 48 | ord 548/9110 (6.0%) small 48 | fam 19/9110 (0.2%) small 0
+  2021  rea 605/10434 (5.8%) small 44 | kin 637/10434 (6.1%) small 59 | phy 652/10434 (6.2%) small 59 | cla 556/10434 (5.3%) small 59 | ord 4066/10434 (39.0%) small 59 | fam 2078/10434 (19.9%) small 0
+  2022  rea 618/11273 (5.5%) small 44 | kin 650/11273 (5.8%) small 59 | phy 665/11273 (5.9%) small 59 | cla 564/11273 (5.0%) small 59 | ord 4546/11273 (40.3%) small 59 | fam 2293/11273 (20.3%) small 0
+  2023  rea 636/14690 (4.3%) small 45 | kin 674/14690 (4.6%) small 66 | phy 688/14690 (4.7%) small 66 | cla 587/14690 (4.0%) small 66 | ord 5326/14690 (36.3%) small 66 | fam 2643/14690 (18.0%) small 0
+  2024  rea 485/16213 (3.0%) small 45 | kin 523/16213 (3.2%) small 66 | phy 562/16213 (3.5%) small 66 | cla 427/16213 (2.6%) small 66 | ord 4798/16213 (29.6%) small 66 | fam 2435/16213 (15.0%) small 0
+  2025  rea 520/17554 (3.0%) small 45 | kin 548/17554 (3.1%) small 66 | phy 587/17554 (3.3%) small 66 | cla 431/17554 (2.5%) small 66 | ord 5263/17554 (30.0%) small 66 | fam 2611/17554 (14.9%) small 0
+
+Fate, per pair and rank that existed in the earlier release: of the species unplaced and followed, how many stay unplaced; not followed are counted apart
+  2015 >2016  ord stay 2179 placed 58 (97.4% stay) not followed 143 | fam stay 49 placed 0 (100.0% stay) not followed 13
+  2016 >2017  ord stay 2280 placed 179 (92.7% stay) not followed 67 | fam stay 30 placed 20 (60.0% stay) not followed 2
+  2017 >2018a ord stay 2565 placed 58 (97.8% stay) not followed 0 | fam stay 25 placed 4 (86.2% stay) not followed 2
+  2018a>2018b phy stay 4409 placed 0 (100.0% stay) not followed 26 | cla stay 4409 placed 0 (100.0% stay) not followed 26 | ord stay 2551 placed 0 (100.0% stay) not followed 14 | fam stay 14 placed 11 (56.0% stay) not followed 0
+  2018b>2019  rea stay 378 placed 2930 (11.4% stay) not followed 50 | phy stay 427 placed 4453 (8.8% stay) not followed 56 | cla stay 427 placed 4453 (8.8% stay) not followed 56 | ord stay 416 placed 2251 (15.6% stay) not followed 35 | fam stay 10 placed 5 (66.7% stay) not followed 1
+  2019 >2020  rea stay 392 placed 11 (97.3% stay) not followed 35 | kin stay 409 placed 11 (97.4% stay) not followed 35 | phy stay 423 placed 11 (97.5% stay) not followed 35 | cla stay 334 placed 100 (77.0% stay) not followed 35 | ord stay 335 placed 88 (79.2% stay) not followed 32 | fam stay 10 placed 0 (100.0% stay) not followed 1
+  2020 >2021  rea stay 530 placed 0 (100.0% stay) not followed 56 | kin stay 562 placed 0 (100.0% stay) not followed 56 | phy stay 576 placed 0 (100.0% stay) not followed 56 | cla stay 477 placed 0 (100.0% stay) not followed 56 | ord stay 492 placed 0 (100.0% stay) not followed 56 | fam stay 18 placed 0 (100.0% stay) not followed 1
+  2021 >2022  rea stay 604 placed 1 (99.8% stay) not followed 0 | kin stay 636 placed 1 (99.8% stay) not followed 0 | phy stay 651 placed 1 (99.8% stay) not followed 0 | cla stay 555 placed 1 (99.8% stay) not followed 0 | ord stay 4056 placed 1 (100.0% stay) not followed 9 | fam stay 2037 placed 37 (98.2% stay) not followed 4
+  2022 >2023  rea stay 618 placed 0 (100.0% stay) not followed 0 | kin stay 650 placed 0 (100.0% stay) not followed 0 | phy stay 664 placed 1 (99.8% stay) not followed 0 | cla stay 563 placed 1 (99.8% stay) not followed 0 | ord stay 4534 placed 2 (100.0% stay) not followed 10 | fam stay 2246 placed 41 (98.2% stay) not followed 6
+  2023 >2024  rea stay 462 placed 173 (72.8% stay) not followed 1 | kin stay 500 placed 173 (74.3% stay) not followed 1 | phy stay 513 placed 174 (74.7% stay) not followed 1 | cla stay 412 placed 175 (70.2% stay) not followed 0 | ord stay 4423 placed 880 (83.4% stay) not followed 23 | fam stay 2232 placed 409 (84.5% stay) not followed 2
+  2024 >2025  rea stay 483 placed 0 (100.0% stay) not followed 2 | kin stay 511 placed 10 (98.1% stay) not followed 2 | phy stay 550 placed 10 (98.2% stay) not followed 2 | cla stay 415 placed 11 (97.4% stay) not followed 1 | ord stay 4785 placed 11 (99.8% stay) not followed 2 | fam stay 2396 placed 38 (98.4% stay) not followed 1
+
+Prediction 1, the pairs and ranks in which fewer than 90 percent of the followed unplaced stayed unplaced:
+  2016>2017 family   60.0% of 50
+  2017>2018a family   86.2% of 29
+  2018a>2018b family   56.0% of 25
+  2018b>2019 realm    11.4% of 3308
+  2018b>2019 phylum   8.8% of 4880
+  2018b>2019 class    8.8% of 4880
+  2018b>2019 order    15.6% of 2667
+  2018b>2019 family   66.7% of 15
+  2019>2020 class    77.0% of 434
+  2019>2020 order    79.2% of 423
+  2023>2024 realm    72.8% of 635
+  2023>2024 kingdom  74.3% of 673
+  2023>2024 phylum   74.7% of 687
+  2023>2024 class    70.2% of 587
+  2023>2024 order    83.4% of 5303
+  2023>2024 family   84.5% of 2641
+
+Placed to unplaced: species followed that had a taxon at the rank and have none in the next release
+  2015 >2016  ord 1
+  2016 >2017  none
+  2017 >2018a none
+  2018a>2018b none
+  2018b>2019  rea 33, fam 1
+  2019 >2020  none
+  2020 >2021  ord 106, fam 57
+  2021 >2022  none
+  2022 >2023  none
+  2023 >2024  fam 56
+  2024 >2025  none
+
+Prediction 3, 2025: small replicators unplaced at the realm
+  45 species: Avsunviroidae 5, Pospiviroidae 40
+
+Prediction 4: small replicators as a share of the species unplaced at the realm, from the release in which realms exist
+  2018b 0 of 3358 unplaced (0.00%)
+  2019  34 of 438 unplaced (7.76%)
+  2020  33 of 586 unplaced (5.63%)
+  2021  44 of 605 unplaced (7.27%)
+  2022  44 of 618 unplaced (7.12%)
+  2023  45 of 636 unplaced (7.08%)
+  2024  45 of 485 unplaced (9.28%)
+  2025  45 of 520 unplaced (8.65%)
+
+Descriptive, added after the predictions were scored: the species unplaced at the realm in 2025, by family (by genus where there is none)
+  Tolecusatellitidae              133
+  Baculoviridae                   104
+  Alphasatellitidae                93
+  Polydnaviriformidae              53
+  Pospiviroidae                    40
+  Nudiviridae                      29
+  Nipumfusiviridae                 10
+  Fuselloviridae                    9
+  Avsunviroidae                     5
+  Globuloviridae                    4
+  Rhodogtaviriformidae              4
+  Filamentoviridae                  3
+  35 families or genera in all
+  small replicators are 66 of 17554 species of the list (0.38%)

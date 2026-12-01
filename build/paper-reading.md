@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.37. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.38. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1421,6 +1421,8 @@ The claim is not that the classification of organisms is wrong. It is that the c
 
 **Filing is practically irreversible.** Once an entity is inside a family, nobody re-asks. The reopened cases in this paper's own record were reopened by outsiders or by new technology, never by routine revision. *Measurement:* count placements reopened per year against placements made per year. A ratio near zero means the catalogue cannot correct the error this paper cares about.
 
+**Measured in version 5.38, question Q-043.** The set of species with no taxon at a rank was counted in the twelve master species lists of 2015 to 2025 (`analysis/ictv_revisions.py --unplaced`). The reading that unplaced means *not yet placed* is not supported: the number of species with no realm rose from 438 in 2019 to 636 in 2023 while the list grew, and fell, to 485, only in the revision of 2024 that gave taxa to 173 of them; in every pair of releases after 2019 but that one, 97 to 100 percent of the followed species with no realm still had none. Nor is placement a ratchet, which the phrase above, *practically irreversible*, does not allow for: species that had a taxon at a rank and had none in the next release number 33 at the realm in 2019, 106 at the order and 57 at the family in 2021, and 56 at the family in 2024, and at the family the unplaced set went from 19 species to 2,078 between the lists of 2020 and 2021. The viroids are 45 of the 520 species with no realm in 2025, 8.65 percent of them against 0.26 percent of the list, about thirty-four times over-represented; two families whose names mark them as satellites hold 226 of the 520. **This says where the unplaced are and how the set moves. It does not say why any object is unplaced,** which is in proposals that were not read, and a species with no realm is one nobody has placed, not one shown to be unrelated to anything. Four predictions written in advance for this measurement (Q-043) did not hold as worded.
+
 ### 21.2 What follows, and what does not
 
 What follows is modest and useful. The empty cells of the register in Supplement D.2 are not observations of absence until the response function is known, which is why that supplement declines to choose between the two readings it offers. The same applies to the pattern that occupancy falls as complexity rises: it may be what nature contains, or what homology-free search can currently reach.
@@ -1734,7 +1736,7 @@ The quantity has been named in this project since version 2.2, as conjecture W15
 
 *What would close it:* Independent in vitro selections from separate random pools, run for a defined activity, with the longest structure recovered more than once reported as a length. Published selections may already supply part of it: every selection that recovered a known motif from a random pool is one trial, and the lengths are in those publications. A bound from published work would be enough to start: the longest structure that any two independent selections have been reported to recover, with the pool size and the activity selected for, which fixes a floor below which the threshold cannot be. *Caveat:* A structure recovered twice from random pools under selection is recovered under conditions chosen to recover it. Nature has no experimenter, and a threshold measured this way is an upper bound on what convergence can reach, not a statement that it reaches it anywhere. And a length is not a diagnosis. Even above the threshold, a shared structure at 400 nucleotides is consistent with descent as well as with convergence, which is what Q-038 exists to separate and what Q-011 has already shown cannot be settled by counting. *Full record: Supplement L.*
 
-**Q43. Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?** *Status: proposed.* The run of Q-037 in version 5.29 produced a result nobody had predicted, and it is the reason for this question. The catalogue of viruses does not file the small replicators this paper relies on into a wrong group. **It declines to file them at all.** In the list of 2018b the 32 viroid species and the one species of the genus *Deltavirus* were placed in Riboviria, the realm of RNA viruses that encode their own polymerase. In the list of 2019 all 33 were taken out of it and given no realm. The deltaviruses received a realm of their own the year after. The viroids have had none since.
+**Q43. Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?** *Status: open.* The run of Q-037 in version 5.29 produced a result nobody had predicted, and it is the reason for this question. The catalogue of viruses does not file the small replicators this paper relies on into a wrong group. **It declines to file them at all.** In the list of 2018b the 32 viroid species and the one species of the genus *Deltavirus* were placed in Riboviria, the realm of RNA viruses that encode their own polymerase. In the list of 2019 all 33 were taken out of it and given no realm. The deltaviruses received a realm of their own the year after. The viroids have had none since.
 
 So the author's second link, that a new beginning is filed wrongly, does not describe what the catalogue does with these objects. Something else does: they are held in a category defined by the absence of a placement. Section 21 already says the catalogue "is negative where it should be positive" and that whole categories are defined by absence. What it does not say is whether an object stays unplaced because of what it is, or because of how much work has been done on it.
 
@@ -4840,7 +4842,7 @@ And a length is not a diagnosis. Even above the threshold, a shared structure at
 
 ### Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-13, T-04
+**Status:** open · **Needs:** data · **Threads:** T-13, T-04
 
 #### The question
 
@@ -4869,11 +4871,11 @@ The script of Q-037 already follows every species between lists and already coun
 
 #### Steps
 
-- [ ] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated
-- [ ] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated
-- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names
-- [ ] Whether the unplaced set is concentrated in small replicators or spread across the catalogue
-- [ ] The consequence written into Section 21, including the case where the set empties steadily
+- [x] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated (version 5.38, `--unplaced`)
+- [x] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated (absent: between revisions almost nothing moves, at them almost everything does)
+- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; not listed by species, no proposal read)
+- [x] Whether the unplaced set is concentrated in small replicators or spread across the catalogue (enriched thirty-four times, and not the main residue)
+- [x] The consequence written into Section 21, including the case where the set empties steadily (version 5.38)
 
 #### Caveat
 
@@ -4895,6 +4897,27 @@ What had been seen before this was written: the totals of first assignments and 
 4. **Small replicators are under 5 percent of the species unplaced at the rank of realm in every release from 2018b.** That is, being unplaced is mostly a property of the catalogue as a whole and not of these objects.
 
 **What would count against the paper's reading.** If prediction 1 fails and the set empties steadily at the ranks above the family, being unplaced is a stage of work and Section 21's argument from empty categories is weaker than it reads. If prediction 4 fails, with small replicators a large share of the unplaced, the residue is where this paper should look.
+
+#### Result, version 5.38 (1 December 2026)
+
+`python analysis/ictv_revisions.py --unplaced DIR` was run on the twelve checksummed lists; the saved run is `analysis/ictv-revisions/results-unplaced.txt`. **None of the four predictions held as worded**, and two of them held in a weaker form.
+
+| Prediction as written in version 5.37 | What the run gives | Held? |
+| --- | --- | --- |
+| 1. At least 90 percent of the followed species unplaced at a rank stay unplaced in the next release, for every pair and rank | 16 pairs and ranks fall below it. The large ones are the revisions that gave taxa to thousands of species (2018b to 2019: 11.4 percent stay at the realm; 2023 to 2024: 72.8 percent), the small ones are families with a few dozen species | No |
+| 2. A fall in the unplaced share coincides with a revision that creates taxa at the rank, not with a gradual trend | The share at the realm fell gradually between such revisions, 6.6 percent in 2019 to 4.3 in 2023, and by the count of species there was no fall: 438 in 2019, 636 in 2023, down to 485 only in 2024 | No as worded for the share; yes for the count |
+| 3. In 2025 the only small replicators unplaced at the realm are the 33 viroid species | They are 45 species, 40 of Pospiviroidae and 5 of Avsunviroidae, and no deltavirus. The 33 was the number removed from Riboviria in 2019 | No in number, yes in kind |
+| 4. Small replicators are under 5 percent of the species unplaced at the realm in every release from 2018b | 5.6 to 9.3 percent in every release from 2019 (8.65 percent in 2025). In 2018b they were in Riboviria and the count is 0 | No |
+
+**What the run says, and it is the answer this question asked for.**
+
+1. **Being unplaced is neither a stage that empties with work nor a ratchet.** At the realm, 97 to 100 percent of the followed unplaced species were still unplaced in the next release in every pair from 2019 to 2020 on except 2023 to 2024, and the count of species with no realm *rose* from 438 to 636 between 2019 and 2023 while the list grew, falling only when a revision made taxa for them, in 2024. The set leaves by the committee creating a place for it and by nothing else the list shows.
+2. **Placement is not a ratchet either.** Species that had a taxon at a rank and had none in the next release: 33 at the realm in 2019, 106 at the order and 57 at the family in 2021, 56 at the family in 2024. At the family the unplaced set went from 19 species in 2020 to 2,078 in 2021, 0.2 to 19.9 percent of the list, and has fallen to 14.9 percent by 2025. The cause is in the proposals, which were not read, and the pair 2020 to 2021 follows only 63 percent of the species.
+3. **The viroids are strongly enriched among the species with no realm,** 45 of 520 in 2025, 8.65 percent, against 0.26 percent of the whole list: about thirty-four times. They are not the main residue. In the descriptive count added to the report after the predictions were scored, two families whose names mark them as satellites hold 226 of the 520 (Tolecusatellitidae 133, Alphasatellitidae 93), the viroids 45, and the largest single group is the Baculoviridae with 104. What the Baculoviridae and the Polydnaviriformidae (53) have in common with the rest was not examined.
+
+**What this does to the paper.** It does not weaken Section 21.1's statement that whole categories are defined by absence: the species with no realm are mostly of the kinds that section lists. It removes the reading that unplaced means not yet placed, since the set did not empty between revisions, and it says that a placement above the genus is withdrawn as well as made, which Section 21.1's phrase "practically irreversible" does not allow for. It does not say why any object is unplaced: that is in the proposals, and an object with no realm is one nobody has placed, not one shown to be unrelated to anything. Section 21 now says this where it says the rest.
+
+**What it leaves.** The proposals behind the moves out of a placement were not read, and the movements are counted and not listed by species; the half-life asked for in step 2 does not exist, since between revisions almost nothing moves and at them almost everything does.
 
 ### Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
 
