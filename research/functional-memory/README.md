@@ -14,6 +14,7 @@ The working candidate is **functional memory**: a history-dependent organisation
 
 | File | Purpose |
 | --- | --- |
+| [Promising clues for recurrent abiogenesis](reports/promising-clues-2026-12-01.md) | A 300-word summary of the observations and the remaining test of inheritance. |
 | [Marine gels from the surface to the seabed](reports/marine-gels-2026-12-01.md) | Four Fram Strait profiles and field evidence on sediment polymers, transport and discarded larvacean houses. |
 | [What began in the observed sample?](reports/programme-synthesis-2026-12-01.md) | The fourteen manuscript arguments, nine highest-rated clues, three image histories and two reproducible endpoint comparisons. |
 | [Can an observation identify an origin?](reports/seven-claims-2026-12-01.md) | Seven claims audited against v5.22, including detector phase, donor-year bounds, lineage history and sediment turnover. |

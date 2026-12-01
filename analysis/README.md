@@ -76,3 +76,9 @@ The [K02 report](../research/functional-memory/reports/k02-single-gel-renewal.md
 ## Functional-memory FM-007 material/function audit
 
 The [FM-007 calculation](../research/functional-memory/analysis/fm007/README.md) reads the original, committed Chung Fig. 2 workbook. Run `python research/functional-memory/analysis/fm007/reanalyse_chung2020.py`. It checks the source hash, recomputes group-level isotope and activity ratios, records the source's dispersion formulas and evaluates a separately labelled conditional old-material illustration. It does not infer a paired trajectory, whole-carrier replacement fraction or natural origin. [Polish results](../research/functional-memory/FM-007-PL.md) and [source audit](../research/functional-memory/SOURCES-FM007.md).
+
+## Marine gel profiles and observation windows
+
+The [programme synthesis](../research/functional-memory/reports/programme-synthesis-2026-12-01.md) compares C09 preparation traces under different thresholds, observation lengths and sampling intervals. It also compares Fram Strait particle counts with projected area per millilitre. Run `python -B research/functional-memory/analysis/observation_windows.py` from the repository root.
+
+The [marine-gel follow-up](../research/functional-memory/reports/marine-gels-2026-12-01.md) compares TEP and CSP counts at 2,000 m and at the deepest sampling level of four Fram Strait stations. Run `python research/functional-memory/analysis/marine-gels/fram_profiles.py` on the four included PANGAEA exports. Each station–depth entry averages technical replicates.
