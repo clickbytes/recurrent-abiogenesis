@@ -1,0 +1,240 @@
+{
+ "hitCount": 1,
+ "request": {
+  "cursorMark": "*",
+  "pageSize": 1,
+  "queryString": "DOI:\"10.3791/65342\"",
+  "resultType": "core",
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "abstractText": "The Long-Term Evolution Experiment (LTEE) has followed twelve populations of Escherichia coli as they have adapted to a simple laboratory environment for more than 35 years and 77,000 bacterial generations. The setup and procedures used in the LTEE epitomize reliable and reproducible methods for studying microbial evolution. In this protocol, we first describe how the LTEE populations are transferred to fresh medium and cultured each day. Then, we describe how the LTEE populations are regularly checked for possible signs of contamination and archived to provide a permanent frozen \"fossil record\" for later study. Multiple safeguards included in these procedures are designed to prevent contamination, detect various problems when they occur, and recover from disruptions without appreciably setting back the progress of the experiment. One way that the overall tempo and character of evolutionary changes are monitored in the LTEE is by measuring the competitive fitness of populations and strains from the experiment. We describe how co-culture competition assays are conducted and provide both a spreadsheet and an R package (fitnessR) for calculating relative fitness from the results. Over the course of the LTEE, the behaviors of some populations have changed in interesting ways, and new technologies like whole-genome sequencing have provided additional avenues for investigating how the populations have evolved. We end by discussing how the original LTEE procedures have been updated to accommodate or take advantage of these changes. This protocol will be useful for researchers who use the LTEE as a model system for studying connections between evolution and genetics, molecular biology, systems biology, and ecology. More broadly, the LTEE provides a tried-and-true template for those who are beginning their own evolution experiments with new microbes, environments, and questions.",
+    "affiliation": "Department of Molecular Biosciences, The University of Texas at Austin; BEACON Center for the Study of Evolution in Action, Michigan State University; jbarrick@cm.utexas.edu.",
+    "authMan": "N",
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0003-0888-7358"
+      }
+     ]
+    },
+    "authorList": {
+     "author": [
+      {
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Molecular Biosciences, The University of Texas at Austin; BEACON Center for the Study of Evolution in Action, Michigan State University; jbarrick@cm.utexas.edu."
+         }
+        ]
+       },
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-0888-7358"
+       },
+       "firstName": "Jeffrey E",
+       "fullName": "Barrick JE",
+       "initials": "JE",
+       "lastName": "Barrick"
+      },
+      {
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "BEACON Center for the Study of Evolution in Action, Michigan State University; Department of Microbiology and Molecular Genetics, Michigan State University; blountza@msu.edu."
+         }
+        ]
+       },
+       "firstName": "Zachary D",
+       "fullName": "Blount ZD",
+       "initials": "ZD",
+       "lastName": "Blount"
+      },
+      {
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "BEACON Center for the Study of Evolution in Action, Michigan State University; Department of Integrative Biology, Michigan State University."
+         }
+        ]
+       },
+       "firstName": "Devin M",
+       "fullName": "Lake DM",
+       "initials": "DM",
+       "lastName": "Lake"
+      },
+      {
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Molecular Biosciences, The University of Texas at Austin."
+         }
+        ]
+       },
+       "firstName": "Jack H",
+       "fullName": "Dwenger JH",
+       "initials": "JH",
+       "lastName": "Dwenger"
+      },
+      {
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Molecular Biosciences, The University of Texas at Austin."
+         }
+        ]
+       },
+       "firstName": "Jesus E",
+       "fullName": "Chavarria-Palma JE",
+       "initials": "JE",
+       "lastName": "Chavarria-Palma"
+      },
+      {
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "BEACON Center for the Study of Evolution in Action, Michigan State University; Department of Microbiology and Molecular Genetics, Michigan State University."
+         }
+        ]
+       },
+       "firstName": "Minako",
+       "fullName": "Izutsu M",
+       "initials": "M",
+       "lastName": "Izutsu"
+      },
+      {
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "BEACON Center for the Study of Evolution in Action, Michigan State University; Biological Sciences Program, Michigan State University."
+         }
+        ]
+       },
+       "firstName": "Michael J",
+       "fullName": "Wiser MJ",
+       "initials": "MJ",
+       "lastName": "Wiser"
+      }
+     ]
+    },
+    "authorString": "Barrick JE, Blount ZD, Lake DM, Dwenger JH, Chavarria-Palma JE, Izutsu M, Wiser MJ.",
+    "citedByCount": 11,
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "dateOfCompletion": "2023-08-24",
+    "dateOfCreation": "2023-08-22",
+    "dateOfRevision": "2023-09-01",
+    "doi": "10.3791/65342",
+    "electronicPublicationDate": "2023-08-18",
+    "epmcAuthMan": "N",
+    "firstIndexDate": "2023-08-23",
+    "firstPublicationDate": "2023-08-18",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.3791/65342"
+      }
+     ]
+    },
+    "hasBook": "N",
+    "hasData": "N",
+    "hasDbCrossReferences": "N",
+    "hasEvaluations": "N",
+    "hasLabsLinks": "Y",
+    "hasPDF": "N",
+    "hasReferences": "N",
+    "hasSuppl": "N",
+    "hasTMAccessionNumbers": "N",
+    "hasTextMinedTerms": "Y",
+    "id": "37607082",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "isOpenAccess": "N",
+    "journalInfo": {
+     "dateOfPublication": "2023 Aug",
+     "issue": "198",
+     "journal": {
+      "essn": "1940-087X",
+      "isoabbreviation": "J Vis Exp",
+      "issn": "1940-087X",
+      "medlineAbbreviation": "J Vis Exp",
+      "nlmid": "101313252",
+      "title": "Journal of visualized experiments : JoVE"
+     },
+     "journalIssueId": 3611246,
+     "monthOfPublication": 8,
+     "printPublicationDate": "2023-08-01",
+     "yearOfPublication": 2023
+    },
+    "language": "eng",
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "descriptorName": "Escherichia coli",
+       "majorTopic_YN": "Y",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "abbreviation": "GE",
+          "majorTopic_YN": "N",
+          "qualifierName": "genetics"
+         }
+        ]
+       }
+      },
+      {
+       "descriptorName": "Exercise",
+       "majorTopic_YN": "N"
+      },
+      {
+       "descriptorName": "Biological Assay",
+       "majorTopic_YN": "Y"
+      },
+      {
+       "descriptorName": "Coculture Techniques",
+       "majorTopic_YN": "N"
+      },
+      {
+       "descriptorName": "Laboratories",
+       "majorTopic_YN": "N"
+      }
+     ]
+    },
+    "nihAuthMan": "N",
+    "pmid": "37607082",
+    "pubModel": "Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "Video-Audio Media",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+     ]
+    },
+    "pubYear": "2023",
+    "publicationStatus": "epublish",
+    "source": "MED",
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "title": "Daily Transfers, Archiving Populations, and Measuring Fitness in the Long-Term Evolution Experiment with Escherichia coli."
+   }
+  ]
+ },
+ "version": "6.9"
+}

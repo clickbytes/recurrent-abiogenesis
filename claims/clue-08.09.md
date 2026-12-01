@@ -33,4 +33,4 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `lenski2023`. Found: the experiment has reached 75,000 generations. Not in the abstract: that fitness is still rising, and the power law. `barrick2023` carries no reading level and no text of it is held.
+Compared in version 5.24 with the abstract of `lenski2023`. Found: the experiment has reached 75,000 generations. Not in the abstract: that fitness is still rising, and the power law. `barrick2023` was identified in version 5.93 as a paper of methods (J. Vis. Exp. 198, e65342). Its abstract says the experiment has run "for more than 35 years and 77,000 bacterial generations" and describes how fitness is measured; it does not say that fitness is still rising, nor name a power law. **Neither source held supports the second half of this clue,** which is a correction owed: the fits to a power law that a search found are to 50,000 and to 60,000 generations, in papers this repository does not hold.

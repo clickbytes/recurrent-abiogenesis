@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 228 of the 258 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 229 of the 258 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 35 |
-| `abstract` | 156 |
+| `abstract` | 157 |
 | `search extract` | 13 |
 | `secondary` | 24 |
-| `unstated` | 30 |
+| `unstated` | 29 |
 
 ## Entries
 
@@ -57,7 +57,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`altmann1994`** — RNA cleavage and chain elongation by Escherichia coli DNA-dependent RNA polymerase in a binary enzyme.RNA complex `[abstract]`
 - **`baezortega2019`** — Baez-Ortega, A. et al. (2019). Somatic evolution and global expansion of an ancient transmissible cancer lineage. Science 365, eaau9923. `[abstract]`
 - **`barreat2025`** — Endogenous viral elements in termite genomes reveal extensive diversity of deltaviruses and provide insights into their origins `[abstract]`
-- **`barrick2023`** — Barrick, J. E. et al. (2023). Fitness in the long-term evolution experiment with Escherichia coli. J. Vis. Exp. 198, e65342.
+- **`barrick2023`** — Barrick, J. E. et al. (2023). Fitness in the long-term evolution experiment with Escherichia coli. J. Vis. Exp. 198, e65342. `[abstract]`
 - **`becraft2021`** — Becraft, E. D. et al. (2021). Evolutionary stasis of a deep subsurface microbial lineage. ISME J. 15, 2830-2842. `[abstract]`
 - **`belilla2019`** — Belilla, J. et al. (2019). Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area. Nat. Ecol. Evol. 3, 1552-1561. `[abstract]`
 - **`bergner2021`** — Diversification of mammalian deltaviruses by host shifting `[abstract]`

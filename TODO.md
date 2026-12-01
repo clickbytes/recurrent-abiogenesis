@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.92**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.93**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1178,3 +1178,23 @@ To a specialist for criticism, now. As a preprint, after items 1 to 3 of the sec
 - **What they are.** Judgements with their grounds, dated. In this session twelve parts of predictions written before data were settled: eight held and four failed, so no probability here should be read as firmer than that record allows.
 - **[work] Score them.** When a question closes, add `outcome` to its rows; the script prints a Brier score.
 - **[work] The sixteen live questions of the functional-memory track have no forecast.** A separate track with its own list; declared, not forgotten.
+
+
+## The decisions that had been waiting, taken on the author's delegation (version 5.93)
+
+On 1 December 2026 the author asked for the probability of every standing question and its branches and said: *I would like you to take the decisions afterwards, but I need a summary afterwards.* The forecasts are in the section of version 5.92. The decisions, each with what it rests on:
+
+1. **The hypothesis is stated in steps** (D-0035). The strong reading stays as a stated conjecture. Rests on: of the nine questions of most weight, 0.9 is expected to come out for the hypothesis as stated, 4.1 against; the steps before heredity are where measurements exist.
+2. **The entry rule in four parts is adopted** (D-0035). On it there is no candidate in nature today.
+3. **The classification is the article,** written here as the companion document rewritten, not in the author's second repository. Rests on the rule that nothing describing this project to an outside reader is written outside the checks.
+4. **D-0034 is accepted:** one event in the closed-vessel experiment is a first product used as a template for a second round.
+5. **No second reader is named, because this project cannot name a person.** The register and the table stay self-assessed and say so. The first specialist who is sent the article is to be asked to fill the sheet (`python life.py grader`).
+6. **No DOI on Zenodo and no preregistration yet.** It cannot be undone. To be taken up again when the article exists, the started step of Q-001 is counted, and a second reading has been made. **This one stays the author's to say yes to.**
+7. **`vallejomarin2015`: the paper identified stands,** and the locator in its note is taken as the error. **`barrick2023` is identified** by the locator it already held: a paper of methods, which does not support the second half of clue 8.9.
+8. **Nothing is written to the second repository from here,** and its dead link to this private one is left for the author, since making a repository public is the author's act.
+9. **The started step of Q-001 is resumed,** in the background, on the delegation; it had been stopped on the author's word.
+
+**The order of work that follows,** from the index of the forecasts and from what an article needs: (1) the step of Q-001, running; (2) whether likeness inside a group is nested or flat, Q-038, the one analysis in reach that could come out against the hypothesis and covers more than one element; (3) the article; (4) the wording of the hits of steps 1 and 2 of the programme; (5) whether an appearing RNA is its host appearing, Q-017; (6) the simulation of the two pictures.
+
+- **[work] Clue 8.9, a correction owed:** *fitness has continued to rise* and *a power law rather than an asymptote* are in neither source held. Read the abstracts of the papers that fit a power law to 50,000 and 60,000 generations and cite them, or narrow the clue.
+- **[decide, the author's alone]** A DOI and preregistration; whether this repository is made public; who reads the register.

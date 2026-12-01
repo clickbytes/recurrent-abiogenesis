@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.93
+
+| Change | Cut |
+| --- | --- |
+| **The hypothesis is stated in steps, with a rule for what enters, and on that rule there is no candidate in nature today** (D-0035). Taken by the assistant on the author's delegation of 1 December 2026, after the forecasts of version 5.92. An object is listed when it forms with no parent of its kind; a candidate when one strong form is measured in it with its number; a candidate for a beginning when both are, in one object in one experiment. The strong reading of the title stays where it is, with nothing toward it. Section 1 says so | against |
+| The decisions that had been waiting are taken and listed in `TODO.md`: the definition of one event in the closed-vessel experiment is accepted (D-0034); the classification is the article, written here as the companion document; no second reader can be named by this project; no DOI is taken out, which stays the author's alone; two papers are identified, one of them a paper of methods that does not support the second half of clue 8.9, a correction now owed; the started step of Q-001 is resumed | neutral |
+
 #### Version 5.92
 
 | Change | Cut |
