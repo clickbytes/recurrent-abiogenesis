@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.47**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.48**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -709,6 +709,15 @@ Settle these first; the rest of the section depends on them.
 
 20. **A DOI for the repository and preregistration of the Q-001 analysis.** `CITATION.cff` is in place; a Zenodo deposit makes the work citable and cannot be undone as to what was deposited. Q-001 is specified enough to register before it is run. This puts material in front of others and is the author's alone.
 
+
+### E. Added after the outside conversation of 1 December 2026 (version 5.48)
+
+21. **Is an object at the step of maintenance, with no heredity, within what the paper looks for?** The paper's object is a lineage (V12) or abiogenesis in the strong sense (V10). The author proposed on 1 December 2026 that there may be systems that maintain themselves, and so would count as living in the sense of the autopoiesis tradition, and do not reproduce, and that the classification files them as non-living because it presumes reproduction. In the axis of D-0030 that is steps one and two documented and step three not; the track's FM-005 states it as a working hypothesis. Options:
+   - *Leave as it stands*: the paper looks for lineages and records a maintained object at step two as a thing seen and not as a claim of life. Costs the idea its place in the paper's own terms.
+   - *State it as a third object*, recurrent maintained systems with no lineage, with its own falsifier, the distribution of persistence times of Q-032. Costs a new variant in Supplement F, and D-0011 says no new record enters while a comparison named in the programme stands undone, which two do (the host half of Q-046, the count of Q-016).
+   - *Fold it into V12 as its pre-heredity step*: no new variant; the abstract and Section 1 gain a sentence saying that the object of V12 may fail before heredity and that its failures are what step two sees.
+   - Whichever is chosen, the definitional bridge from autopoiesis has to be argued in the paper and not cited, because the two abstracts held on it say that it is not an origin theory and not sufficient for life.
+
 ### The order
 
 Items 1 and 2 first; 3 and 4 after them, since 3 decides what 4 may drop; 5 and 6 are independent. B is independent of A except 7, which should follow the first correction of a clue that carries certainty A. C follows A for 13 and 15, and 11 and 12 can be taken at any time. 20 is last.
@@ -764,3 +773,14 @@ Given on 1 December 2026 at a point where the author can supply new data; the de
 **Unfinished** (written down, with the commands, in the section "A stopping point" above): Q-016's count on the public reads, which needs about 90 minutes for one run and was not completed, so that no count is reported; the host half of Q-046; the register generator, `life new` and `life set`.
 
 **What the author's data would move**: the numbered list of seven in "A stopping point", beginning with the depositors' answer on GSE63586 and the full texts this machine cannot reach, and the decisions of the section "The author's decisions, put together", at least the first two.
+
+
+## The outside conversation of 1 December 2026, on pre-reproductive life (version 5.48)
+
+Integrated as an outside assessment: `sources/audit/outside-chat-2026-12-01-prereproductive.md` holds its checkable claims one at a time with the mark of D-0032, and the records of the verification are in `sources/abstracts/outside-chat-2026-12-01.json`. What it leaves:
+
+- **[decide] Item 21 of the author's decisions:** whether an object at maintenance, with no heredity, is within what the paper looks for. Three options with costs are in that section.
+- **[work] The papers of Luisi of 2016 and 2022, the study of 2022 on aggregates and the review of 2026 on agnostic biosignatures were not found.** The conversation may be right and the queries wrong; the author, who has the conversation, can give their titles or DOIs, and the claims are marked *not found* until then.
+- **[work] The abstract of Sokolskyi and Baum (2026) and of the full track's reading of it were not compared** with the conversation's claim of falling heritability. The track holds it at the level of indexed passages.
+- **[work] Q-032 and Q-005 each gained one step** (the persistence-time distribution; the audit of sampling steps). Neither is done.
+- **[work] The autopoiesis tradition is held as two abstracts** (`luisi2003`, `bitbol2004`). To argue the bridge in the paper, as item 21 requires if the third option is not taken, the primary texts of Maturana and Varela and of Luisi would be read, not their abstracts.

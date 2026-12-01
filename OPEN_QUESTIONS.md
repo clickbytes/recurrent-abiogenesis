@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-58 of 222 steps complete across 48 questions.
+58 of 224 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -300,6 +300,7 @@ Closes when: A count of labelled particles against particles yielding assignable
 - [x] Method located; the paper's standing complaint that none existed withdrawn (v2.3)
 - [ ] Re-analysis for labelled particles yielding no assignable reads
 - [ ] The same count on a label that does not presuppose translation, the uptake of an isotope into mass, wherever such data were collected with sorting and sequencing (added in version 5.23; the caveat below says why)
+- [ ] A literature audit of which routine steps of marine sampling and analysis are documented to fragment or lose delicate aggregates, with the studies, the queries and the reading level of each, as the input to step 8's blind-spot calibration
 
 > ⚠ Published studies compare activity with read abundance within known taxa. The quantity this line needs is the count that yields no assignable reads at all. **Added in version 5.23.** The figure this question quotes is for the *translationally* active fraction. A label that reads the making of protein marks only what translates, and what translates has a ribosome. So the count as posed measures established cells…
 
@@ -575,6 +576,7 @@ Closes when: - A published single-object time series with activity and compositi
 - [ ] The cobalt-catalyst result obtained in full and its claim stated in the authors' words rather than at second hand
 - [ ] For any candidate: whether the earlier history predicts later activity under equalised conditions, or only under the conditions that produced it
 - [ ] The outcome written into Q-029's criterion, or the absence recorded with its queries
+- [ ] For any candidate this question finds: the time for which it keeps its organisation under turnover, recorded as a distribution that includes the objects that did not keep it
 
 > ⚠ Both findings quoted above are **at second hand**: the cobalt result from another agent's report, and the model from a branch audit that this repository has still not integrated. Nothing in this question has been read in full here, and the first step is to fix that rather than to build on it. And an object that keeps an activity through material exchange is a long way from the paper's claim. Adsorption, slow…
 

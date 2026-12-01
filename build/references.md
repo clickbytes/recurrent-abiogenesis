@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 198 of the 246 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 205 of the 252 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 26 |
-| `abstract` | 133 |
+| `abstract` | 141 |
 | `search extract` | 14 |
-| `secondary` | 25 |
-| `unstated` | 48 |
+| `secondary` | 24 |
+| `unstated` | 47 |
 
 ## Entries
 
@@ -65,6 +65,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase `[abstract]`
 - **`biebricher1973`** — An {RNA} that multiplies indefinitely with {DNA}-dependent {RNA} polymerase: selection from a random copolymer `[abstract]`
 - **`biller2014`** — Biller, S. J. et al. (2014). Bacterial vesicles in marine ecosystems. Science 343, 183-186. `[abstract]`
+- **`bitbol2004`** — Autopoiesis with or without cognition: defining life at its edge `[abstract]`
 - **`blattner1997`** — Blattner, F. R. et al. (1997). The complete genome sequence of Escherichia coli K-12. Science. DOI 10.1126/science.277.5331.1453. (Abstract. 4,639,221 bp, the citation Section 3.3 lacked for its genome length.) `[abstract]`
 - **`blount2018`** — Blount, Z. D., Lenski, R. E. and Losos, J. B. (2018). Contingency and determinism in evolution: replaying life's tape. Science 362, eaam5979. `[abstract]`
 - **`borges2022`** — Borges, A. L. et al. (2022). Widespread stop-codon recoding in bacteriophages may regulate translation of lytic genes. Nat. Microbiol. 7, 918-927. `[abstract]`
@@ -84,7 +85,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`cohen2024`** — Natural soda lakes provide compatible conditions for RNA and membrane function that could have enabled the origin of life `[search extract]`
 - **`darwin1871`** — Darwin, C. (1871). Letter to J. D. Hooker, 1 February 1871.
 - **`davies2005`** — Davies, P. C. W. and Lineweaver, C. H. (2005). Finding a second sample of life on Earth. Astrobiology 5, 154-163.
-- **`davies2009`** — Davies, P. C. W. et al. (2009). Signatures of a shadow biosphere. Astrobiology 9, 241-249.
+- **`davies2009`** — Davies, P. C. W. et al. (2009). Signatures of a shadow biosphere. Astrobiology 9, 241-249. `[abstract]`
 - **`dellanno2004`** — Degradation and turnover of extracellular DNA in marine sediments: ecological and methodological considerations `[full text]`
 - **`digiulio2009`** — Di Giulio, M. (2009). Formal proof that the split genes of tRNAs of Nanoarchaeum equitans are an ancestral character. J. Mol. Evol. 69, 505-511. `[abstract]`
 - **`diener2016`** — Diener, T. O. (2016). Viroids: "living fossils" of primordial RNAs? Biol. Direct 11, 15. `[full text]`
@@ -124,7 +125,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`ictv2026`** — ICTV (2026). Master Species List and ratified taxonomy proposals. International Committee on Taxonomy of Viruses.
 - **`ictvmsl2025`** — ICTV (2026). ICTV 2025 Master Species List (MSL41), version 1. International Committee on Taxonomy of Viruses, ratified by email in February 2026. DOI 10.5281/zenodo.19154110. `[full text]`
 - **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`
-- **`ivan2026`** — Bistability of compartmentalized autocatalytic systems at the dawn of hereditary variation `[secondary]`
+- **`ivan2026`** — Bistability of compartmentalized autocatalytic systems at the dawn of hereditary variation `[abstract]`
 - **`izban1998`** — Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016. `[abstract]`
 - **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons `[full text]`
 - **`jenkins2000`** — Testing the extent of sequence similarity among viroids, satellite RNAs, and hepatitis delta virus `[abstract]`
@@ -132,6 +133,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`mirrorimagepcr`** — Mirror-image polymerase chain reaction `[full text]`
 - **`johnson2003`** — Johnson, H. P. and Pruis, M. J. (2003). Fluxes of fluid and heat from the oceanic crustal reservoir. Earth Planet. Sci. Lett. 216, 565-574.
 - **`johnson1994`** — Johnson, T. L. and Chamberlin, M. J. (1994). Complexes of yeast RNA polymerase II and RNA are substrates for TFIIS-induced RNA cleavage. Cell 77, 217-224. `[abstract]`
+- **`jordan2019`** — Promotion of protocell self-assembly from mixed amphiphiles at the origin of life `[abstract]`
 - **`kachale2023`** — Kachale, A. et al. (2023). Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment. Nature 613, 751-758. `[abstract]`
 - **`kaeberlein2002`** — Kaeberlein, T. and Lewis, K. and Epstein, S. S. (2002). Isolating "uncultivable" microorganisms in pure culture in a simulated natural environment. Science 296, 1127-1129. `[abstract]`
 - **`karl1989`** —  `[search extract]`
@@ -170,6 +172,8 @@ Reading level is how far this work read the source, not a property of the public
 - **`liu2020`** — Liu, B. et al. (2020). Spontaneous emergence of self-replicating molecules containing nucleobases and amino acids. J. Am. Chem. Soc. 142, 4184-4192. `[abstract]`
 - **`lloyd2018`** — Lloyd, K. G. et al. (2018). Phylogenetically Novel Uncultured Microbial Cells Dominate Earth Microbiomes. mSystems 3, e00055-18. `[abstract]`
 - **`lomstein2012`** — Lomstein, B. A. et al. (2012). Endospore abundance, microbial growth and necromass turnover in deep sub-seafloor sediment. Nature 484, 101-104. `[abstract]`
+- **`lu2024`** — Small-molecule autocatalysis drives compartment growth, competition and reproduction `[abstract]`
+- **`luisi2003`** — Autopoiesis: a review and a reappraisal `[abstract]`
 - **`lukasik2018`** — Lukasik, P. et al. (2018). Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas. Proc. Natl. Acad. Sci. USA 115, E226-E235. `[abstract]`
 - **`lopezaguilar2013`** — Probing the sequence and structure of in vitro synthesized antisense and target RNAs from the replication control system of plasmid pMV158 `[abstract]`
 - **`mackenzie2003`** — MacKenzie, D. I. et al. (2003). Estimating site occupancy, colonization, and local extinction when a species is detected imperfectly. Ecology. DOI 10.1890/02-3090. (Abstract. The multi-season occupancy model recommended for Q1, with detection probability as a separate parameter.) `[abstract]`
@@ -177,6 +181,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`machatzke2026`** — DNA affects the phenotype of fuel-dependent coacervate droplets `[full text]`
 - **`martel2008`** — Martel, J. and Young, J. D. (2008). Purported nanobacteria in human blood as calcium carbonate nanoparticles. Proc. Natl. Acad. Sci. USA 105, 5549-5554. `[abstract]`
 - **`matsubara2022`** —  `[secondary]`
+- **`matsuo2021`** — Proliferating coacervate droplets as the missing link between chemistry and biology in the origins of life `[abstract]`
 - **`mcdermott2015`** — McDermott, J. M. et al. (2015). Pathways for abiotic organic synthesis at submarine hydrothermal fields. Proc Natl Acad Sci U S A 112, 7668-7672. `[abstract]`
 - **`menez2018`** — Menez, B. et al. (2018). Abiotic synthesis of amino acids in the recesses of the oceanic lithosphere. Nature 564, 59-63. `[abstract]`
 - **`meng2025`** — Meng, Y. et al. (2025). Prebiotic synthesis of organic molecules by microlightning in water microdroplets. Sci. Adv. 11, eadt8979. (dagger)
@@ -200,6 +205,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`ochman1999`** — Ochman, H., Elwyn, S. and Moran, N. A. (1999). Calibrating bacterial evolution. Proc. Natl. Acad. Sci. USA 96, 12638-12643. `[full text]`
 - **`perezalvarez2003`** — Perez Alvarez, S., Xue, C. Y. and Zhou, X. P. (2003). A new satellite RNA variant in cucumber mosaic virus isolate P1. J. Zhejiang Univ. Sci. 4, 336-339. (Abstract only. The authors derive the new variant from an earlier population of satellites.) `[abstract]`
 - **`pinheiro2012`** — Pinheiro, V. B. et al. (2012). Synthetic genetic polymers capable of heredity and evolution. Science 336, 341-344. (Abstract only. Cited in Section 6.1 as a third carrier demonstrated in the laboratory.) `[abstract]`
+- **`plum2025`** — Spatial structure supports diversity in prebiotic autocatalytic chemical ecosystems `[abstract]`
 - **`prusiner1982`** — Novel proteinaceous infectious particles cause scrapie `[abstract]`
 - **`randau2005`** — Randau, L. et al. (2005). Nanoarchaeum equitans creates functional tRNAs from separate genes for their 5'- and 3'-halves. Nature 433, 537-541. `[abstract]`
 - **`raoult2008`** — Raoult, D. et al. (2008). Nanobacteria are mineralo fetuin complexes. PLoS Pathog. 4, e41. `[abstract]`

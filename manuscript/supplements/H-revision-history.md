@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.48
+
+| Change | Cut |
+| --- | --- |
+| **An outside conversation on pre-reproductive life is integrated, in the order of the skill: nothing of this repository's is overturned, one bridge is narrowed, and five of the conversation's own claims could not be found as stated.** Of 13 checkable claims, 5 are found in the abstracts, 2 in part, 3 not found (a pair of papers by Luisi of 2016 and 2022, a study of 2022 on aggregates destroyed by pumps and nets, a review of 2026 on agnostic biosignatures), 1 not compared, 1 found in this repository and 1 agreed by the same absence. The claim on which its definitional argument rests, that reproduction is a consequence and not a condition of life, is among those not found | neutral |
+| **The bridge from autopoiesis is narrowed.** The abstracts held say that the tradition is "not a theory about the origin of life" and that autopoiesis "alone is only a necessary, but not sufficient, condition for life". It is an argument to be made and not a result to be cited. The author's idea, systems at a stage classified as non-living because the classification presumes reproduction, is steps one and two of the axis of D-0030 documented and step three not, and the track's FM-005 already states it as a working hypothesis | neutral |
+| **What it adds.** The autopoiesis tradition, new to the repository; survivorship as a reason a failed system is invisible by construction; the time for which an object keeps its organisation under turnover as the quantity that separates maintenance from lineage, added to Q-032 as a step; a literature audit of which routine sampling steps destroy a fragile object, added to Q-005 as a step; one decision for the author, item 21, put as a choice between three options; and seven sources read as abstracts, one raised from title to abstract (`ivan2026`, which names a signature to seek in experimental systems) | for |
+| Nothing enters the register, the clues or the conjectures: D-0011 says no new record while a comparison named in the programme stands undone, and two do. The scores out of ten given by the other assistant are not carried | neutral |
+
 #### Version 5.47
 
 | Change | Cut |

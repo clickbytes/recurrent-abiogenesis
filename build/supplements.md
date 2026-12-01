@@ -537,6 +537,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.48
+
+| Change | Cut |
+| --- | --- |
+| **An outside conversation on pre-reproductive life is integrated, in the order of the skill: nothing of this repository's is overturned, one bridge is narrowed, and five of the conversation's own claims could not be found as stated.** Of 13 checkable claims, 5 are found in the abstracts, 2 in part, 3 not found (a pair of papers by Luisi of 2016 and 2022, a study of 2022 on aggregates destroyed by pumps and nets, a review of 2026 on agnostic biosignatures), 1 not compared, 1 found in this repository and 1 agreed by the same absence. The claim on which its definitional argument rests, that reproduction is a consequence and not a condition of life, is among those not found | neutral |
+| **The bridge from autopoiesis is narrowed.** The abstracts held say that the tradition is "not a theory about the origin of life" and that autopoiesis "alone is only a necessary, but not sufficient, condition for life". It is an argument to be made and not a result to be cited. The author's idea, systems at a stage classified as non-living because the classification presumes reproduction, is steps one and two of the axis of D-0030 documented and step three not, and the track's FM-005 already states it as a working hypothesis | neutral |
+| **What it adds.** The autopoiesis tradition, new to the repository; survivorship as a reason a failed system is invisible by construction; the time for which an object keeps its organisation under turnover as the quantity that separates maintenance from lineage, added to Q-032 as a step; a literature audit of which routine sampling steps destroy a fragile object, added to Q-005 as a step; one decision for the author, item 21, put as a choice between three options; and seven sources read as abstracts, one raised from title to abstract (`ivan2026`, which names a signature to seek in experimental systems) | for |
+| Nothing enters the register, the clues or the conjectures: D-0011 says no new record while a comparison named in the programme stands undone, and two do. The scores out of ten given by the other assistant are not carried | neutral |
+
 #### Version 5.47
 
 | Change | Cut |
@@ -1998,6 +2007,12 @@ Published studies compare activity with read abundance within known taxa. The qu
 
 **Added in version 5.23.** The figure this question quotes is for the *translationally* active fraction. A label that reads the making of protein marks only what translates, and what translates has a ribosome. So the count as posed measures established cells that sequencing misses, which is Line 6's claim about our instruments, and it cannot show a system without the common machinery, which is what the author's claims about slow or unfinished reproduction need. That takes the second step above, and it is why the slowness test proposed in Q-036 does not rest on this count.
 
+#### Added in version 5.48: which routine steps would destroy a fragile object
+
+The outside conversation of 1 December 2026 (`sources/audit/outside-chat-2026-12-01-prereproductive.md`) asked whether the methods themselves could be what keeps a pre-reproductive system out of view: filtering, pumping, net collection, fixation, sequencing that needs DNA, culture that needs growth. It cited a study of 2022 showing that pumps, filters and nets destroy delicate aggregates; **that study was searched for and not found**, and the claim stands as the conversation's and not as a result. The concern is the response function of the detection methods, which Line 6 and step 8 of the programme already name; what is missing is the part of it that is documented for the objects this question concerns.
+
+- [ ] A literature audit of which routine steps of marine sampling and analysis are documented to fragment or lose delicate aggregates, with the studies, the queries and the reading level of each, as the input to step 8's blind-spot calibration
+
 ### Q-006 · Would a polymer of the other handedness be detectable at all, and at what abundance?
 
 **Status:** open · **Needs:** laboratory · **Threads:** T-06
@@ -3113,6 +3128,18 @@ And an object that keeps an activity through material exchange is a long way fro
 #### Note
 
 Raised in version 4.9 from the direction proposed when the Q-028 trace was closed. It is the first question in this project to look **below** heredity rather than at it, which is a change of level and not of subject.
+
+#### Added in version 5.48: the definition bridge, and the quantity that separates maintenance from lineage
+
+An outside conversation of 1 December 2026 (`sources/audit/outside-chat-2026-12-01-prereproductive.md`) put to this repository an idea of the author's: that there may be systems at a stage the classification files as non-living because it presumes reproduction, an intermediate stage whose members did not manage to reproduce. **In the axis of D-0030 that is steps one and two documented and step three not**, and the working hypothesis of FM-005 already says it of a chemical organisation, that it "might function for a time without observed multiplication of whole units". What the conversation adds to this question is three things.
+
+1. **A definitional bridge, narrowed.** The autopoiesis tradition takes self-production, and not reproduction, as the mark of minimal life, which would let a maintained object with no lineage be called alive. The abstracts held say of that tradition that it is "not a theory about the origin of life" (`luisi2003`) and that autopoiesis "alone is only a necessary, but not sufficient, condition for life" (`bitbol2004`); the papers of 2016 and 2022 the conversation names were not found. So the bridge is an argument to be made, and a measurement here does not depend on it: this question asks whether an object keeps an activity while its material is replaced, and does not need to decide what to call it.
+2. **An observable.** What separates an object that maintains itself from one that is a lineage is how long it lasts. **The time for which an object keeps its organisation under turnover, as a distribution that includes the objects that did not keep it,** is the one quantity that serves for both, and it is the same quantity that the first of Q-022's two inputs names ("a first lineage persisting a stated time"). A candidate found here with no such time recorded cannot be told from a transient.
+3. **A design target.** The abstract of `ivan2026` names "a concrete dynamical signature to seek in experimental systems chemistry": compartmentalized autocatalytic networks that retain memory of past states while remaining able to switch under selection. That is the third step of this question, whether earlier history predicts later activity under equalised conditions, stated for a model and not yet looked for in an object.
+
+**What this does not do.** It records no object and no result. It names a quantity and a target, and the pass that finds a gap does not fill it.
+
+- [ ] For any candidate this question finds: the time for which it keeps its organisation under turnover, recorded as a distribution that includes the objects that did not keep it
 
 ### Q-033 · Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?
 
