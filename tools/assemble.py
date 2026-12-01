@@ -48,6 +48,22 @@ def marker_re(name):
 
 
 ANY_MARKER = re.compile(r"^<!--.*-->$", re.M)
+
+# The header of the clue tables, and so the one table that is set as cards.
+CLAIM_HEAD = ["No.", "Clue", "Reading under the hypothesis", "Standard explanation",
+              "Grade", "Tag", "Source"]
+STRUCK = re.compile(r"~~(.+?)~~")
+
+READING_BANNER = (
+    "**Reading edition.** This is the paper and its supplements, generated from the same "
+    "sources as the binding edition and differing from it in two ways only: passages struck "
+    "through there are left out here, and Supplement H, the revision history, is not "
+    "included. Corrections are still announced where they were made. The binding edition is "
+    "`build/paper.md`, and `build/paper.html`, which also carries the bibliography. In it "
+    "every wrong claim stays visible and dated, because the record of what this paper got "
+    "wrong is the main reason to believe what it now says. Cite the binding edition, or "
+    "the tag you read. Where a passage is mostly about its own correction, what is left of "
+    "it here can read as a fragment; the binding edition has it whole.")
 STATUS_WORD = {"open": "open", "proposed": "proposed", "answered": "answered",
                "closed": "closed"}
 
@@ -355,6 +371,41 @@ def assemble(folder):
     return "\n\n".join(parts) + "\n", counts
 
 
+def strike_out(text):
+    """The reading edition of a document: struck passages left out and nothing else changed.
+
+    A line that was only a struck passage goes, and so does a list item or a heading
+    left empty. A table row stays whatever happens to its cells, because a row dropped
+    would change what the table says.
+    """
+    out = []
+    for line in text.split("\n"):
+        if "~~" not in line:
+            out.append(line)
+            continue
+        new = STRUCK.sub("", line)
+        new = re.sub(r"\*\*\s*\*\*|\(\s*\)", "", new)
+        new = re.sub(r"(?<=\S) {2,}", " ", new)
+        new = re.sub(r" +([.,;:)\]])", r"\1", new)
+        if line.strip() and not new.strip():
+            continue
+        if re.match(r"^\s*(#{1,6}|[-*]|\d+\.)\s*$", new):
+            continue
+        out.append(new.rstrip())
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out))
+
+
+def split_supplement(text, letter):
+    """(the supplements without one, that one), cut at its `## Supplement X.` heading."""
+    start = re.search(r"^## Supplement %s\. .*$" % re.escape(letter), text, re.M)
+    if not start:
+        raise SystemExit("assemble: no heading for Supplement %s" % letter)
+    nxt = re.search(r"^## Supplement [A-Z]\. ", text[start.end():], re.M)
+    end = start.end() + nxt.start() if nxt else len(text)
+    rest = text[:start.start()].rstrip() + "\n\n" + text[end:].lstrip()
+    return rest.rstrip() + "\n", text[start.start():end].rstrip() + "\n"
+
+
 def to_html(title, *docs):
     def inline(t):
         t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
@@ -398,6 +449,30 @@ def to_html(title, *docs):
             line = lines[i]
             if line.startswith("|") and i + 1 < len(lines) and lines[i + 1].startswith("| ---"):
                 head = [c.strip() for c in line.strip("|").split("|")]
+                if head == CLAIM_HEAD:
+                    # A clue is three paragraphs and a source. Seven columns of them
+                    # printed as a strip of cells no one reads, so each clue is a card.
+                    i += 2
+                    cards = []
+                    while i < len(lines) and lines[i].startswith("|"):
+                        raw = [c.strip() for c in lines[i].strip().strip("|").split("|")]
+                        i += 1
+                        if len(raw) != len(CLAIM_HEAD):
+                            raise SystemExit("assemble: a clue row has %d cells, not %d: %s"
+                                             % (len(raw), len(CLAIM_HEAD), raw[0]))
+                        no, clue, reading, standard, grade, tag, source = [
+                            inline(html.escape(c)) for c in raw]
+                        cards.append(
+                            '<article class="clue" id="clue-%s"><header><span class="no">%s</span>'
+                            "<span>Grade %s</span><span>Tag %s</span></header><dl>"
+                            "<dt>Clue</dt><dd>%s</dd>"
+                            "<dt>Reading under the hypothesis</dt><dd>%s</dd>"
+                            "<dt>Standard explanation</dt><dd>%s</dd></dl>"
+                            '<p class="src">Source: %s</p></article>'
+                            % (re.sub(r"[^0-9.]", "", raw[0]), no, grade, tag, clue, reading,
+                               standard, source))
+                    body.append('<div class="clues">' + "".join(cards) + "</div>")
+                    continue
                 body.append("<table><thead><tr>" +
                             "".join("<th>%s</th>" % inline(html.escape(c)) for c in head) +
                             "</tr></thead><tbody>")
@@ -466,7 +541,23 @@ def to_html(title, *docs):
     code { font-size: .86em; background: #f6f8fa; padding: .1em .3em; border-radius: 3px }
     img, svg { max-width: 100%; height: auto }
     hr { border: 0; border-top: 1px solid #d1d9e0; margin: 2.5rem 0 }
+    .clues { margin: 1rem 0 }
+    article.clue { border: 1px solid #d1d9e0; border-radius: 6px; margin: .8rem 0;
+                   padding: 0 .9rem .3rem; font-family: ui-sans-serif, system-ui, sans-serif;
+                   font-size: .88rem; line-height: 1.5 }
+    article.clue header { display: flex; gap: .9rem; margin: 0 -.9rem .45rem;
+                          padding: .3rem .9rem; background: #f6f8fa; font-size: .8rem;
+                          color: #59636e; border-radius: 6px 6px 0 0;
+                          print-color-adjust: exact; -webkit-print-color-adjust: exact }
+    article.clue header .no { font-weight: 700 }
+    article.clue dt { font-size: .7rem; text-transform: uppercase; letter-spacing: .04em;
+                      color: #59636e; margin-top: .45rem }
+    article.clue dd { margin: .1rem 0 0; overflow-wrap: break-word }
+    article.clue p.src { margin: .5rem 0 .3rem; font-size: .8rem; color: #59636e }
     @media screen and (prefers-color-scheme: dark) {
+      article.clue { border-color: #2f3742 }
+      article.clue header { background: #161b22; color: #9198a1 }
+      article.clue dt, article.clue p.src { color: #9198a1 }
       body { background:#0d1117; color:#e6edf3 }
       th { background:#161b22 } th,td { border-color:#2f3742 }
       code { background:#161b22 }
@@ -491,7 +582,8 @@ def to_html(title, *docs):
       th,td { overflow-wrap: break-word; padding: .2rem .35rem }
       code, a { overflow-wrap: break-word }
       pre { white-space: pre-wrap }
-      tr, img, pre { break-inside: avoid }
+      tr, img, svg, pre, article.clue { break-inside: avoid }
+      article.clue { font-size: 9pt; margin: .5rem 0 }
       h1,h2,h3,h4 { break-after: avoid }
       a { color: inherit; text-decoration: none }
       nav.contents { break-after: page; columns: 2; font-size: 9pt }
@@ -518,6 +610,11 @@ def main():
     atoms.write_text(os.path.join(ROOT, "build", "paper.md"), paper)
     atoms.write_text(os.path.join(ROOT, "build", "supplements.md"), sups)
     atoms.write_text(os.path.join(ROOT, "build", "companion.md"), comp)
+    # The reading edition: the same text with the struck passages left out, and without
+    # Supplement H, which is the record of those passages. Not a second version of the paper.
+    sups_main, _history = split_supplement(sups, "H")
+    reading = (READING_BANNER + "\n\n" + strike_out(paper) + "\n\n" + strike_out(sups_main))
+    atoms.write_text(os.path.join(ROOT, "build", "paper-reading.md"), reading)
 
     def describe(c):
         return ", ".join("%d %s" % (v, k) for k, v in c.items() if v) or "no markers"
@@ -525,6 +622,7 @@ def main():
     print("build/paper.md        %6d lines; rendered: %s" % (paper.count("\n"), describe(c1)))
     print("build/supplements.md  %6d lines; rendered: %s" % (sups.count("\n"), describe(c2)))
     print("build/companion.md    %6d lines; rendered: %s" % (comp.count("\n"), describe(c3)))
+    print("build/paper-reading.md%6d lines" % reading.count("\n"))
 
     if "--no-html" not in sys.argv:
         # the bibliography is part of the page: 224 keys cited in it resolved
@@ -534,6 +632,11 @@ def main():
         page = to_html("Recurrent Abiogenesis on Earth", paper, "\n---\n", sups, "\n---\n", refs)
         atoms.write_text(os.path.join(ROOT, "build", "paper.html"), page)
         print("build/paper.html      %6d bytes" % len(page))
+        reading_page = to_html("Recurrent Abiogenesis on Earth: reading edition",
+                               READING_BANNER, strike_out(paper), "\n---\n",
+                               strike_out(sups_main), "\n---\n", strike_out(refs))
+        atoms.write_text(os.path.join(ROOT, "build", "paper-reading.html"), reading_page)
+        print("build/paper-reading.html%4d bytes" % len(reading_page))
 
     both = paper + sups + comp
     problems = []
@@ -549,7 +652,7 @@ def main():
         if rendered != have:
             problems.append("%d %s rows rendered from %d atoms" % (rendered, label, have))
     for name, text in (("build/paper.md", paper), ("build/supplements.md", sups),
-                       ("build/companion.md", comp)):
+                       ("build/companion.md", comp), ("build/paper-reading.md", reading)):
         problems.extend("%s: %s" % (name, p) for p in ragged_tables(text))
     left = ANY_MARKER.search(both)
     if left:

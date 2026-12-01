@@ -3,7 +3,7 @@
 
 That no second form of life has been found is true. How much that weighs depends on what our methods could have found.
 
-&#91;embedded content: detectability matrix · 6 classes of possible life against 8 methods\]
+&#91;Figure not drawn: the matrix is the authors' judgement of 6 classes against 8 methods, and no record of its 48 cells exists in this document set\]
 
 **Figure 4.** Detectability matrix. Dark cells: the method registers the class. Pale cells: partial signal, or a shape without identity. Empty cells: the method is blind. Our judgement, not a measurement.
 

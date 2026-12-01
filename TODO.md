@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.21**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.22**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -198,7 +198,7 @@ These block more than any item of work does.
 - **[work] Document the register's searches**, as maintenance of an annex.
 - **[work] The proposed questions are rendered, not argued**: Q-013, Q-014, Q-018 and Q-027.
 - **[work] The retrozyme measurement** and the ten unmatched fragments against raw read quality.
-- **[work] Figures 2, 3 and 7.** Figure 7 is still a brief; Figures 2 and 3 do not display the cautions their captions carry. **Measured in version 5.19, from the printed pages:** this item understated it. Figures 2 to 7 are not in this repository at all. The manuscript holds six placeholders where they would stand, each with its caption, and `figures/` holds Figures 1 and 8 only. Six figures are to be drawn from data, not three to be amended.
+- ~~**[work] Figures 2, 3 and 7.** Figure 7 is still a brief; Figures 2 and 3 do not display the cautions their captions carry. **Measured in version 5.19, from the printed pages:** this item understated it. Figures 2 to 7 are not in this repository at all. The manuscript holds six placeholders where they would stand, each with its caption, and `figures/` holds Figures 1 and 8 only. Six figures are to be drawn from data, not three to be amended.~~ **Narrowed in version 5.22:** Figures 3, 6 and 7 are drawn, from the sentences of Sections 8.1, 16 and 18.1 that state what they show. **Figures 2, 4 and 5 are not, and each lacks an input and not a design.** *Figure 2* needs the table of 50 published rates, which was not carried into this document set; `analysis/error_load.py` is the harness and `analysis/data/error_rates_template.csv` the schema, and filling it also settles the six checks of Supplement B. *Figure 5* needs seven counts of independent origins with their sources; clues 8.2, 8.5 and 8.7 hold three (62 origins of C4 photosynthesis, at least ten contagious cancers in shellfish, at least six splits of a cicada symbiont) and the count for DNA replication, which the caption calls a proposal, is recorded nowhere. **[decide]** *Figure 4* is the authors' own judgement of six classes of possible life against eight methods and no record of its 48 cells exists. The options: state the matrix, which is the author's to do and then draws in an hour; or drop the figure and its caption and say so in Section 9. Neither is a guess this project can make.
 - **[work] What-if and programme cross-links.** Programme steps name the conjectures they serve only in prose, in Section 18.
 
 ## 5. Tooling

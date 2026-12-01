@@ -8,6 +8,17 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.22
+
+| Change | Cut |
+| --- | --- |
+| **Three of the six missing figures are drawn**: 3 (search effort), 6 (five fates) and 7 (the programme). Each reads its numbers, headings or steps from the sentences of Sections 8.1, 16 and 18.1 that state them, and the script stops when one has moved. Figure 3 marks the effort of each published search from the exposure script beside the assumed laboratory total and the crust | neutral |
+| **Three are not, and the paper now says so where each stands.** Figure 2 needs the table of 50 rates that was not carried into this document set; Figure 5 needs seven counts of which the clues hold three; Figure 4 is a judgement of 48 cells no record of which exists. A placeholder that said *embedded content* told the reader a figure was there. None was invented | against |
+| **A reading edition**, `build/paper-reading.*`: the paper and supplements with the struck passages left out and Supplement H not included, generated and checked like the other outputs, and never to be cited. It says so in its first paragraph, and that a passage mostly about its own correction reads there as a fragment | neutral |
+| The paragraph of Section 4.2 that carried three struck figures in the middle of its sentences is set as a list of each figure struck and what overturned it, so that it survives omission | neutral |
+| **The PDF is printed in parts**: main text, supplements, revision history, beside the whole and the reading edition. The history was 28 of 179 pages | neutral |
+| **A clue is set as a card, not a row of seven cells**, in the page and its prints. The Markdown tables are unchanged and are what the tests read | neutral |
+
 #### Version 5.21
 
 | Change | Cut |

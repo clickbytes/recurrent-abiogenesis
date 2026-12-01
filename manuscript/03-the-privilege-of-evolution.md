@@ -33,7 +33,7 @@ One case is often quoted here: a viroid of 399 nucleotides that makes one error 
 
 We multiplied the published per-site mutation rate of each entity by its genome length, giving the expected number of errors per genome per copy. The source table is the virus mutation rate compilation of Sanjuan et al. (2010), as maintained online by that author, together with the viroid measurement of Gago et al. (2009) and the bacterial figures of Drake (1991). The set holds 50 estimates for 28 distinct entities, over genome lengths from 399 nucleotides to 4.6 megabases, a range of more than 11,000-fold.
 
-&#91;embedded content: Our calculation from published per-site rates and genome lengths: Sanjuan et al. 2010 (virus compilation, author's data tables), Gago et al. 2009 (viroid), Drake 1991 (phages and Escherichia coli)\]
+&#91;Figure not drawn: the table of 50 published estimates behind it (Sanjuan et al. 2010, Gago et al. 2009, Drake 1991) was not carried into this document set; Supplement B says what is needed\]
 
 **Figure 2.** Error load per genome per copy against genome length, for 50 published estimates of 28 entities. The solid line is the ceiling at one error per copy. Open symbols are rates measured per cell infection, which cover several rounds of copying and therefore overstate the per-copy load. Our calculation from published rates.
 

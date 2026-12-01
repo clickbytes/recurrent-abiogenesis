@@ -612,6 +612,8 @@ def main():
                  os.path.join(ROOT, "build", "supplements.md"),
                  os.path.join(ROOT, "build", "companion.md"),
                  os.path.join(ROOT, "build", "paper.html"),
+                 os.path.join(ROOT, "build", "paper-reading.md"),
+                 os.path.join(ROOT, "build", "paper-reading.html"),
                  os.path.join(ROOT, "build", "references.md"),
                  os.path.join(ROOT, "build", "BRIEF.md"),
                  os.path.join(ROOT, "OPEN_QUESTIONS.md")]

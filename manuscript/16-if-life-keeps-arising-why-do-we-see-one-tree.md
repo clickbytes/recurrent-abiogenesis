@@ -5,7 +5,7 @@ The hypothesis must answer this question or fail. There are five answers, and th
 
 **H0b is one of them, and is demoted accordingly.** The crossing of the threshold was once carried as a second claim of the paper, alongside the claim that heredity still arises. It does not need that status. The single tree requires only that new beginnings do not join it, and the five fates below each account for that without any statement about how many times the threshold has been crossed. H0b is retained because it is the sharpest of the available explanations and the only one with a prediction that present data can refute (Section 3.4), but the paper no longer asserts it, and nothing in the case for recurrence depends on it. A reader who rejects the ladder of Section 3 entirely, on the ground that heredity, autonomy, carrier and capacity for innovation need not form one ordered sequence, loses the answer in 16.1 and keeps the other four.
 
-&#91;embedded content: five fates of a new origin · 1 beginning, 5 outcomes\]
+![Five fates of a new origin](figures/figure-06-fates.svg)
 
 **Figure 6.** Five fates of a new origin. Each leaves the observed tree of life unchanged.
 

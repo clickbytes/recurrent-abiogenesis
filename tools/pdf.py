@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
 """Print the built documents to PDF with a browser that is already installed.
 
-    python tools/pdf.py           build/paper.pdf and build/companion.pdf
+    python tools/pdf.py           the PDFs below
+    python tools/pdf.py --only=paper-main,companion      some of them
     python tools/pdf.py --find    name the browser that would be used, and stop
     python build.py --pdf         build, then print
 
 Nothing is installed for this. A Chromium-based browser (Edge, Chrome, Brave,
 Chromium) run without a window prints a page to PDF, and one of them is on
 most machines. Set LIFE_BROWSER to the path of one to choose it.
+
+What is printed: paper.pdf (everything, as build/paper.html), paper-reading.pdf (the reading
+edition), the same text in three parts (paper-main, paper-supplements, paper-history) and
+companion.pdf.
 
 The PDFs are neither tracked nor checked. A PDF carries the moment it was
 made, so two runs never give the same bytes; what tools/check.py compares
@@ -168,17 +173,43 @@ def print_page(exe, html_path, pdf_path):
     return len(data), pages(data)
 
 
+def jobs():
+    """What is printed: (file name, title, the page to print or the documents to make one from).
+
+    The whole and the reading edition are printed from the pages the build checks. The three
+    parts are made here from the same assembled text, so that the main text is a book of its
+    own and the revision history, which is most of the supplements, can be left unprinted.
+    """
+    def text(name):
+        return atoms.read_text(os.path.join(BUILD, name))
+
+    refs = text("references.md")
+    sups_main, history = assemble.split_supplement(text("supplements.md"), "H")
+    title = "Recurrent Abiogenesis on Earth"
+    return [
+        ("paper", title, os.path.join(BUILD, "paper.html")),
+        ("paper-reading", title + ": reading edition", os.path.join(BUILD, "paper-reading.html")),
+        ("paper-main", title + ": main text", [text("paper.md"), "\n---\n", refs]),
+        ("paper-supplements", title + ": supplements", [sups_main]),
+        ("paper-history", title + ": revision history", [history]),
+        ("companion", text("companion.md").split("\n", 1)[0].lstrip("# ").strip() or "Companion",
+         [text("companion.md")]),
+    ]
+
+
 def main():
     exe = browser()
     if "--find" in sys.argv:
         print(exe)
         return 0
-    paper = os.path.join(BUILD, "paper.html")
-    companion_md = os.path.join(BUILD, "companion.md")
-    for needed in (paper, companion_md):
-        if not os.path.isfile(needed):
-            raise SystemExit("%s is missing. Run `python build.py` first."
-                             % os.path.relpath(needed, ROOT))
+    only = None
+    for arg in sys.argv[1:]:
+        if arg.startswith("--only="):
+            only = set(arg[len("--only="):].split(","))
+    for needed in ("paper.html", "paper-reading.html", "paper.md", "supplements.md",
+                   "references.md", "companion.md"):
+        if not os.path.isfile(os.path.join(BUILD, needed)):
+            raise SystemExit("build/%s is missing. Run `python build.py` first." % needed)
     print("Printing with %s" % exe)
 
     def one(html_path, name):
@@ -191,20 +222,21 @@ def main():
                              "off at the edge of the paper.\n  %s"
                              % (name, len(cut), "\n  ".join(cut)))
         size, n = print_page(exe, html_path, os.path.join(BUILD, name + ".pdf"))
-        print("build/%-14s %8d bytes, %s pages; %d tables, none wider than the page"
+        print("build/%-20s %8d bytes, %s pages; %d tables, none wider than the page"
               % (name + ".pdf", size, n or "an unknown number of", tables))
 
-    one(paper, "paper")
-    # The companion has no page of its own in the build; it is rendered here
-    # with the same function, printed, and the page removed.
-    text = atoms.read_text(companion_md)
-    title = text.split("\n", 1)[0].lstrip("# ").strip() or "Companion"
-    page = os.path.join(BUILD, "companion.print.html")
-    atoms.write_text(page, assemble.to_html(title, text))
-    try:
-        one(page, "companion")
-    finally:
-        os.remove(page)
+    for name, title, source in jobs():
+        if only and name not in only:
+            continue
+        if isinstance(source, str):
+            one(source, name)
+            continue
+        page = os.path.join(BUILD, name + ".print.html")
+        atoms.write_text(page, assemble.to_html(title, *source))
+        try:
+            one(page, name)
+        finally:
+            os.remove(page)
     return 0
 
 

@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
-"""Generate Figures 1 and 8 as SVG, from the claim atoms.
+"""Generate Figures 1, 3, 6, 7 and 8 as SVG.
 
 Figure 8 is computed from the atoms in `claims/`, so it cannot drift from
 them: if a clue is regraded, rerun this and the chart follows. Figure 1 is a schematic and carries its own small table of
 positions, which is marked as the authors' arrangement in the caption.
+
+Figures 3, 6 and 7 read what the manuscript and the exposure script already hold: the
+numbers of Section 8.1 and the exposure of each published search for Figure 3, the headings
+of Section 16 for Figure 6, the programme table of Section 18.1 and its caption for Figure 7.
+A changed number or a renamed step follows on the next run, and a sentence this script
+cannot find stops it. Figures 2, 4 and 5 are not drawn: the input each needs is not in this
+document set (TODO.md, `Figures 2, 4 and 5`).
 
 Both files are self-contained, use no external fonts, and carry a
 dark-mode block so they stay legible on either surface.
@@ -13,8 +20,10 @@ Usage:
 """
 
 import io
+import math
 import os
 import re
+import sys
 from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -34,6 +43,11 @@ STYLE = """
   .mark   { fill: #0969da }
   .markr  { stroke: #0969da; stroke-width: 2; fill: none }
   .zero   { stroke: #c9d1d9; stroke-width: 2; stroke-linecap: round }
+  .bar    { stroke: #0969da; stroke-width: 8; stroke-linecap: round }
+  .dash   { stroke: #8c959f; stroke-width: 1.5; stroke-dasharray: 5 4 }
+  .node   { fill: none; stroke: #afb8c1; stroke-width: 1.5 }
+  .link   { fill: none; stroke: #afb8c1; stroke-width: 1.5 }
+  .head   { fill: #afb8c1 }
   .count  { fill: #ffffff; font-weight: 600 }
   .countd { fill: #1f2328; font-weight: 600 }
   @media (prefers-color-scheme: dark) {
@@ -45,6 +59,10 @@ STYLE = """
     .mark  { fill: #58a6ff }
     .markr { stroke: #58a6ff }
     .zero  { stroke: #3d444d }
+    .bar   { stroke: #58a6ff }
+    .dash  { stroke: #656d76 }
+    .node, .link { stroke: #3d444d }
+    .head  { fill: #3d444d }
     .count  { fill: #0d1117 }
     .countd { fill: #e6edf3 }
   }
@@ -335,10 +353,270 @@ def figure_one():
                "Four axes of a hereditary system", desc)
 
 
+# ------------------------------------------------------- Figures 3, 6 and 7
+
+MANUSCRIPT = os.path.join(HERE, os.pardir, "manuscript")
+
+
+def manuscript_text(prefix):
+    for name in sorted(os.listdir(MANUSCRIPT)):
+        if name.startswith(prefix) and name.endswith(".md"):
+            return io.open(os.path.join(MANUSCRIPT, name), encoding="utf-8").read()
+    raise SystemExit("make_figures: no manuscript file starts with %r" % prefix)
+
+
+def found(pattern, text, what, flags=0):
+    m = re.search(pattern, text, flags)
+    if not m:
+        raise SystemExit("make_figures: cannot find %s in the manuscript, so the figure "
+                         "would no longer follow it" % what)
+    return m
+
+
+def sup(base, exponent):
+    shown = ("&#8722;%d" % -exponent) if isinstance(exponent, int) and exponent < 0 else exponent
+    return '%s<tspan baseline-shift="super" font-size="70%%">%s</tspan>' % (base, shown)
+
+
+def effort_inputs():
+    """What Figure 3 marks, each read from the sentence of Section 8.1 that states it."""
+    sys.path.insert(0, HERE)
+    import exposure
+    text = manuscript_text("08-")
+    n = int(found(r"([\d,]+) prebiotic experiments", text, "the number of experiments")
+            .group(1).replace(",", ""))
+    litres, years = (float(x) for x in found(r"each of ([\d.]+) litre for ([\d.]+) year", text,
+                                             "the size and length of an experiment").groups())
+    mantissa, power = found(r"([\d.]+) x 10\^(\d+) litres", text, "the volume of crustal fluid").groups()
+    rate = int(found(r"10\^-(\d+) per litre-year", text, "the rate the dashed line stands for").group(1))
+    surveys = [v * h / exposure.HOURS_PER_YEAR * k for _, v, h, k in exposure.SURVEYS]
+    return {"surveys": surveys, "laboratory": n * litres * years,
+            "crust": float(mantissa) * 10 ** int(power), "rate_exponent": rate}
+
+
+def figure_three():
+    d = effort_inputs()
+    width, height = 912, 304
+    x0, x1, lo, hi, axis_y = 44, 868, -2, 20, 176
+
+    def X(value):
+        return x0 + (math.log10(value) - lo) / (hi - lo) * (x1 - x0)
+
+    parts = ['<rect class="surface" width="%d" height="%d"/>' % (width, height)]
+    parts.append('<text class="ink" x="24" y="30" font-size="15" font-weight="600">'
+                 'Search effort, in litre-years, on a logarithmic scale</text>')
+    parts.append('<text class="muted" x="24" y="49" font-size="11.5">'
+                 'Our estimate; the laboratory total is an assumption.</text>')
+    parts.append('<line class="rule" x1="%d" y1="%d" x2="%d" y2="%d"/>' % (x0, axis_y, x1, axis_y))
+    for k in range(lo, hi + 1):
+        x = x0 + (k - lo) / (hi - lo) * (x1 - x0)
+        parts.append('<line class="rule" x1="%.1f" y1="%d" x2="%.1f" y2="%d"/>'
+                     % (x, axis_y, x, axis_y + 5))
+        if k % 2 == 0:
+            parts.append('<text class="faint" x="%.1f" y="%d" font-size="10" '
+                         'text-anchor="middle">%s</text>' % (x, axis_y + 19, sup("10", k)))
+
+    # the dashed line: the effort at which one event is expected at the rate named in the caption
+    xd = X(10.0 ** d["rate_exponent"])
+    parts.append('<line class="dash" x1="%.1f" y1="64" x2="%.1f" y2="%d"/>' % (xd, xd, axis_y + 8))
+    lines = ("Effort at which one event is expected,",
+             "if origins occur at @@ per litre-year")
+    for i, line in enumerate(lines):
+        text = esc(line).replace("@@", sup("10", -d["rate_exponent"]))
+        parts.append('<text class="muted" x="%.1f" y="%d" font-size="11" text-anchor="end">%s</text>'
+                     % (xd - 8, 76 + i * 14, text))
+
+    lo_e, hi_e = min(d["surveys"]), max(d["surveys"])
+    parts.append('<line class="bar" x1="%.1f" y1="%d" x2="%.1f" y2="%d"/>'
+                 % (X(lo_e), axis_y, X(hi_e), axis_y))
+    mid_x = (X(lo_e) + X(hi_e)) / 2
+    parts.append('<line class="link" x1="%.1f" y1="%d" x2="%.1f" y2="%d"/>'
+                 % (mid_x, axis_y - 8, mid_x, 154))
+    parts.append('<text class="muted" x="%d" y="136" font-size="11">Published searches</text>' % x0)
+    parts.append('<text class="muted" x="%d" y="150" font-size="11">%.3g to %.2g litre-years</text>'
+                 % (x0, lo_e, hi_e))
+
+    xl = X(d["laboratory"])
+    parts.append('<circle class="markr" cx="%.1f" cy="%d" r="8"/>' % (xl, axis_y))
+    parts.append('<line class="link" x1="%.1f" y1="%d" x2="%.1f" y2="%d"/>' % (xl, axis_y - 10, xl, 118))
+    for i, line in enumerate(("Every origin-of-life experiment",
+                              "ever run: {:,.0f} litre-years".format(d["laboratory"]),
+                              "(assumed: 100,000 runs of 0.1 L for 0.1 year)")):
+        parts.append('<text class="muted" x="%.1f" y="%d" font-size="11" text-anchor="middle">%s</text>'
+                     % (xl, 86 + i * 14, esc(line)))
+
+    xc = X(d["crust"])
+    parts.append('<circle class="mark" cx="%.1f" cy="%d" r="8"/>' % (xc, axis_y))
+    parts.append('<line class="link" x1="%.1f" y1="%d" x2="%.1f" y2="%d"/>' % (xc, axis_y + 10, xc, 218))
+    parts.append('<text class="muted" x="%d" y="233" font-size="11" text-anchor="end">'
+                 'Crustal fluid supplies %s</text>' % (x1 + 4, "2.7 &#215; " + sup("10", "19")))
+    parts.append('<text class="muted" x="%d" y="247" font-size="11" text-anchor="end">'
+                 'litre-years in a single year</text>' % (x1 + 4))
+
+    note = ("This chart varies volume and time only. It says nothing about the suitable "
+            "fraction or the rate per suitable litre, so the dashed line illustrates a rate "
+            "and bounds none (Section 8.1).")
+    for i, line in enumerate(wrap(note, 128)):
+        parts.append('<text class="faint" x="24" y="%d" font-size="10.5">%s</text>'
+                     % (274 + i * 13, esc(line)))
+    desc = ("A logarithmic axis from 0.01 to 10^20 litre-years. Published searches span "
+            "%.3g to %.2g litre-years. The whole laboratory record is assumed to be %s "
+            "litre-years. The upper oceanic crust supplies %.1e litre-years of fluid in one "
+            "year. A dashed line at 10^%d marks the effort at which one event is expected if "
+            "origins occur at 10^-%d per litre-year; it illustrates a rate and bounds none."
+            % (lo_e, hi_e, "{:,.0f}".format(d["laboratory"]), d["crust"],
+               math.log10(10.0 ** d["rate_exponent"]), d["rate_exponent"]))
+    return svg(width, height, "\n".join(parts),
+               "Search effort in litre-years on a logarithmic scale", desc)
+
+
+FATE_GLOSS = {
+    "16.1": "stays on the lower rungs and never acquires a ribosome",
+    "16.2": "dies out quickly; a busy planet and a quiet one look alike",
+    "16.3": "takes up genes and is placed in the tree by them",
+    "16.4": "is called a virus, viroid, plasmid, prion or artefact",
+    "16.5": "looks like a poorly known relative and is missed",
+}
+
+
+def fates():
+    """(number, heading) of the five fates, read from the headings of Section 16."""
+    text = manuscript_text("16-")
+    seen = re.findall(r"^### (16\.[1-5]) (.+?)\s*$", text, re.M)
+    if [n for n, _ in seen] != sorted(FATE_GLOSS):
+        raise SystemExit("make_figures: Section 16 no longer has the five fates 16.1 to 16.5 "
+                         "as headings; found %s" % [n for n, _ in seen])
+    return seen
+
+
+def figure_six():
+    rows = fates()
+    width, height = 912, 330
+    parts = ['<rect class="surface" width="%d" height="%d"/>' % (width, height)]
+    parts.append('<text class="ink" x="24" y="30" font-size="15" font-weight="600">'
+                 'Five fates of a new origin</text>')
+    parts.append('<text class="muted" x="24" y="49" font-size="11.5">'
+                 'A schematic. Each fate leaves the observed tree of life unchanged.</text>')
+    top, pitch = 84, 52
+    mid = top + 2 * pitch
+    parts.append('<rect class="node" x="24" y="%d" width="140" height="92" rx="8"/>' % (mid - 46))
+    parts.append('<text class="ink" x="94" y="%d" font-size="13" font-weight="600" '
+                 'text-anchor="middle">One new</text>' % (mid - 3))
+    parts.append('<text class="ink" x="94" y="%d" font-size="13" font-weight="600" '
+                 'text-anchor="middle">beginning</text>' % (mid + 15))
+    tree_top, tree_bottom = top - 28, top + 4 * pitch + 28
+    parts.append('<rect class="node" x="716" y="%d" width="172" height="%d" rx="8"/>'
+                 % (tree_top, tree_bottom - tree_top))
+    for i, line in enumerate(("The observed", "tree of life,", "unchanged")):
+        parts.append('<text class="ink" x="802" y="%d" font-size="13" font-weight="600" '
+                     'text-anchor="middle">%s</text>' % (mid - 18 + i * 18, line))
+    for i, (number, heading) in enumerate(rows):
+        y = top + i * pitch
+        parts.append('<path class="link" d="M164,%d C205,%d 205,%d 244,%d"/>' % (mid, mid, y, y))
+        parts.append('<text class="faint" x="252" y="%d" font-size="10.5">%s</text>' % (y + 4, number))
+        parts.append('<text class="ink" x="288" y="%d" font-size="13" font-weight="600">%s</text>'
+                     % (y - 1, esc(heading)))
+        parts.append('<text class="muted" x="288" y="%d" font-size="11.5">%s</text>'
+                     % (y + 15, esc(FATE_GLOSS[number])))
+        parts.append('<line class="link" x1="640" y1="%d" x2="706" y2="%d"/>' % (y, y))
+        parts.append('<path class="head" d="M704,%d L716,%d L704,%d Z"/>' % (y - 5, y, y + 5))
+    desc = ("A schematic. One new beginning leads to five fates: %s. All five lead to the "
+            "same place, the observed tree of life, unchanged."
+            % "; ".join("%s %s" % (n, h.lower()) for n, h in rows))
+    return svg(width, height, "\n".join(parts), "Five fates of a new origin", desc)
+
+
+def first_clause(text, limit=112):
+    """The part of a step that names it: up to the first full stop or semicolon, shortened."""
+    text = re.sub(r"~~.*?~~", "", text)
+    text = re.sub(r"[*`]", "", text).strip()
+    sentence = re.split(r"(?<=[.;])\s", text, maxsplit=1)[0].rstrip(".;")
+    if len(sentence) <= limit:
+        return sentence
+    cut = sentence[:limit]
+    comma = cut.rfind(",")
+    return cut[:comma] if comma >= 40 else cut.rsplit(" ", 1)[0] + "…"
+
+
+def number_set(spec):
+    """'1 to 7, 11, 12, 13 and 16' -> {1, ..., 7, 11, 12, 13, 16}."""
+    out = set()
+    for piece in re.split(r",|\band\b", spec):
+        piece = piece.strip()
+        if not piece:
+            continue
+        m = re.match(r"^(\d+) to (\d+)$", piece)
+        out.update(range(int(m.group(1)), int(m.group(2)) + 1) if m else [int(piece)])
+    return out
+
+
+def programme():
+    """The steps of Section 18.1, which of them need only public data, and the ones it marks."""
+    text = manuscript_text("18-")
+    steps = []
+    for m in re.finditer(r"^\| (\d+) \| (.+?) \| (.+?) \| (.+?) \|\s*$", text, re.M):
+        steps.append((int(m.group(1)), first_clause(m.group(2)), m.group(4).strip()))
+    if [n for n, _, _ in steps] != list(range(1, 17)):
+        raise SystemExit("make_figures: the programme table of Section 18.1 no longer holds "
+                         "steps 1 to 16 in order; found %s" % [n for n, _, _ in steps])
+    public = number_set(found(r"Those needing only public data are steps ([^;]+);", text,
+                              "the caption's list of public-data steps").group(1))
+    first = number_set(found(r"Steps ([\d, and]+) are the ones we would run first", text,
+                             "the sentence naming the first steps").group(1))
+    marked = int(found(r"Step (\d+) is the one to mark", text, "the step the caption marks").group(1))
+    return {"steps": steps, "public": public, "first": first, "marked": marked}
+
+
+def figure_seven():
+    p = programme()
+    width, row_h, top = 912, 46, 112
+    left_steps = [s for s in p["steps"] if s[0] in p["public"]]
+    right_steps = [s for s in p["steps"] if s[0] not in p["public"]]
+    height = top + max(len(left_steps), len(right_steps)) * row_h + 20
+    parts = ['<rect class="surface" width="%d" height="%d"/>' % (width, height)]
+    parts.append('<text class="ink" x="24" y="30" font-size="15" font-weight="600">'
+                 'The search programme: sixteen steps in two bands</text>')
+    parts.append('<text class="muted" x="24" y="49" font-size="11.5">'
+                 'Ordered by cost, numbered as in Section 18.1. The ring marks the step that '
+                 'decides what nothing else in the programme does.</text>')
+    for x, steps, title in ((24, left_steps, "Public data only"),
+                            (480, right_steps, "Needs a laboratory or field access")):
+        parts.append('<text class="ink" x="%d" y="84" font-size="13" font-weight="600">%s</text>'
+                     % (x, esc(title)))
+        parts.append('<text class="faint" x="%d" y="84" font-size="11" text-anchor="end">'
+                     '%d steps</text>' % (x + 408, len(steps)))
+        parts.append('<line class="rule" x1="%d" y1="94" x2="%d" y2="94"/>' % (x, x + 408))
+        for i, (n, label, serves) in enumerate(steps):
+            cy = top + i * row_h
+            parts.append('<circle class="mark" cx="%d" cy="%d" r="11"/>' % (x + 13, cy))
+            if n == p["marked"]:
+                parts.append('<circle class="markr" cx="%d" cy="%d" r="16"/>' % (x + 13, cy))
+            parts.append('<text class="count" x="%d" y="%.1f" font-size="10.5" '
+                         'text-anchor="middle">%d</text>' % (x + 13, cy + 3.8, n))
+            lines = wrap(label, 60)[:2]
+            for j, line in enumerate(lines):
+                parts.append('<text class="muted" x="%d" y="%d" font-size="11.5">%s</text>'
+                             % (x + 40, cy - 4 + j * 13, esc(line)))
+            meta = "serves " + serves
+            if n in p["first"]:
+                meta += " · one of the three to run first"
+            parts.append('<text class="faint" x="%d" y="%d" font-size="10">%s</text>'
+                         % (x + 40, cy - 4 + len(lines) * 13, esc(meta)))
+    desc = ("Sixteen steps in two bands. Public data only: steps %s. A laboratory or field "
+            "access is needed for steps %s. Step %d is marked as the one that decides what "
+            "nothing else in the programme does."
+            % (", ".join(str(s[0]) for s in left_steps),
+               ", ".join(str(s[0]) for s in right_steps), p["marked"]))
+    return svg(width, height, "\n".join(parts), "The search programme", desc)
+
+
 def main():
     if not os.path.isdir(OUT):
         os.makedirs(OUT)
     for name, builder in (("figure-01-axes.svg", figure_one),
+                          ("figure-03-effort.svg", figure_three),
+                          ("figure-06-fates.svg", figure_six),
+                          ("figure-07-programme.svg", figure_seven),
                           ("figure-08-register.svg", figure_eight)):
         path = os.path.join(OUT, name)
         io.open(path, "w", encoding="utf-8", newline="\n").write(builder())

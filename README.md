@@ -11,7 +11,7 @@ python life.py stat        # what is here and what state it is in
 python tools/compile.py    # the whole state as one brief, for a reader or an agent
 ```
 
-Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make here and none is needed. `python build.py --pdf` prints `build/paper.pdf` and `build/companion.pdf` with a Chromium-based browser already installed (Edge, Chrome, Brave); the PDFs are not tracked.
+Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make here and none is needed. `python build.py --pdf` prints the whole paper, its three parts (main text, supplements, revision history), a reading edition without the struck passages (`build/paper-reading.*`, never to be cited) and the companion, with a Chromium-based browser already installed (Edge, Chrome, Brave); the PDFs are not tracked.
 
 ## Read
 

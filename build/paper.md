@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.21. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.22. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -297,7 +297,7 @@ One case is often quoted here: a viroid of 399 nucleotides that makes one error 
 
 We multiplied the published per-site mutation rate of each entity by its genome length, giving the expected number of errors per genome per copy. The source table is the virus mutation rate compilation of Sanjuan et al. (2010), as maintained online by that author, together with the viroid measurement of Gago et al. (2009) and the bacterial figures of Drake (1991). The set holds 50 estimates for 28 distinct entities, over genome lengths from 399 nucleotides to 4.6 megabases, a range of more than 11,000-fold.
 
-&#91;embedded content: Our calculation from published per-site rates and genome lengths: Sanjuan et al. 2010 (virus compilation, author's data tables), Gago et al. 2009 (viroid), Drake 1991 (phages and Escherichia coli)\]
+&#91;Figure not drawn: the table of 50 published estimates behind it (Sanjuan et al. 2010, Gago et al. 2009, Drake 1991) was not carried into this document set; Supplement B says what is needed\]
 
 **Figure 2.** Error load per genome per copy against genome length, for 50 published estimates of 28 entities. The solid line is the ceiling at one error per copy. Open symbols are rates measured per cell infection, which cover several rounds of copying and therefore overstate the per-copy load. Our calculation from published rates.
 
@@ -411,7 +411,13 @@ The last row is the number the hypothesis actually needs. Nobody has an upper bo
 
 **Added in version 5.16 and corrected three times since: the measurement made once, and why the row stands.** For one named element, Obelisk-alpha, in one cohort of 104 donors sampled repeatedly, a first detection against an earlier sample deep enough to have shown it occurs **once in 68.6 donor-years at risk**, which is the summed time between consecutive samples whose earlier one was negative. From one event the rate is **at most 0.081 per donor-year at 95 percent**, computed on 1 December 2026 by `analysis/obelisk_appearance.py` from the survey's own table, its variant file, the archive's read counts and the reads of seven runs counted by `analysis/obelisk_read_count.py`; question Q-001 holds the inputs and the predictions written beforehand. The element is lost twice.
 
-**The figure fell at every check, and the earlier ones are kept here struck.** ~~Four appearances in 69.2 donor-years, 0.058 per donor-year (version 5.16)~~: one zero of the survey's table held reads in the survey's own variant file. ~~Three in 69.0, 0.043 (version 5.17)~~: counting the reads found the element in the sample before one of two first detections. ~~Two in 68.9, 0.029 (version 5.18)~~: counting them in three more runs found it in the sample a return was counted from. Of the fifteen zeros in the survey's table six have been examined and three held reads; the one appearance and the two losses that remain rest on zeros that were counted and found empty. It is written as a bound and not as a rate for that reason.
+**The figure fell at every check. Each earlier figure is struck in the binding edition, with what overturned it:**
+
+- ~~Four appearances in 69.2 donor-years, 0.058 per donor-year (version 5.16).~~ One zero of the survey's table held reads in the survey's own variant file.
+- ~~Three in 69.0, 0.043 (version 5.17).~~ Counting the reads found the element in the sample before one of the two first detections.
+- ~~Two in 68.9, 0.029 (version 5.18).~~ Counting them in three more runs found it in the sample a return was counted from.
+
+Of the fifteen zeros in the survey's table six have been examined and three held reads; the one appearance and the two losses that remain rest on zeros that were counted and found empty. It is written as a bound and not as a rate for that reason.
 
 **What the figure is.** It does not fill the row. The row asks about any lineage, and this follows one whose sequence was known in advance, so what it counts is an arrival, a bloom from below what the method sees, or a stray read, and it bounds nothing about lineages nobody has named. Nobody has an upper bound on the row's quantity still. What the figure gives is a baseline: how often a known element newly shows in a person without anything having begun. The 97 donors counted as never positive are so only above a level the survey's table does not state, nine of its zeros are unexamined, and no detection floor was measured.
 
@@ -580,7 +586,7 @@ A common reply to the hypothesis is that origin-of-life experiments have never p
 
 The fluid in the upper oceanic crust holds nearly 2% of the volume of the oceans (Johnson and Pruis, 2003), about 2.7 x 10^19 litres. Assume, generously, that 100,000 prebiotic experiments have been run, each of 0.1 litre for 0.1 year. The whole field then amounts to 1,000 litre-years. The crust supplies 2.7 x 10^19 litre-years every year.
 
-&#91;embedded content: search effort in litre-years · 3 markers on a logarithmic scale\]
+![Search effort in litre-years on a logarithmic scale](figures/figure-03-effort.svg)
 
 **Figure 3.** Search effort in litre-years, on a logarithmic scale. The dashed line marks the effort at which one event would be expected if origins occur at 10^-17 per litre-year. Our estimate; the laboratory total is an assumption.
 
@@ -619,7 +625,7 @@ It also costs the hypothesis its most romantic form. A beginning that happens in
 
 That no second form of life has been found is true. How much that weighs depends on what our methods could have found.
 
-&#91;embedded content: detectability matrix · 6 classes of possible life against 8 methods\]
+&#91;Figure not drawn: the matrix is the authors' judgement of 6 classes against 8 methods, and no record of its 48 cells exists in this document set\]
 
 **Figure 4.** Detectability matrix. Dark cells: the method registers the class. Pale cells: partial signal, or a shape without identity. Empty cells: the method is blind. Our judgement, not a measurement.
 
@@ -732,7 +738,7 @@ A formal statistical test is sometimes cited as proving universal common ancestr
 
 If life arises again and again, does it take the same shapes each time? Within known life, repetition is the rule and single events are the exception.
 
-&#91;embedded content: counts drawn from the sources cited in Line 8 · 7 innovations and the single origin of cells\]
+&#91;Figure not drawn: the counts for seven innovations are not recorded in this document set; clues 8.2, 8.5 and 8.7 hold three of them\]
 
 **Figure 5.** Independent origins recorded for seven innovations of known life. The count for DNA replication is a proposal, not a consensus. The counts are of different kinds and are compared only for order of magnitude.
 
@@ -967,7 +973,7 @@ The hypothesis must answer this question or fail. There are five answers, and th
 
 **H0b is one of them, and is demoted accordingly.** The crossing of the threshold was once carried as a second claim of the paper, alongside the claim that heredity still arises. It does not need that status. The single tree requires only that new beginnings do not join it, and the five fates below each account for that without any statement about how many times the threshold has been crossed. H0b is retained because it is the sharpest of the available explanations and the only one with a prediction that present data can refute (Section 3.4), but the paper no longer asserts it, and nothing in the case for recurrence depends on it. A reader who rejects the ladder of Section 3 entirely, on the ground that heredity, autonomy, carrier and capacity for innovation need not form one ordered sequence, loses the answer in 16.1 and keeps the other four.
 
-&#91;embedded content: five fates of a new origin · 1 beginning, 5 outcomes\]
+![Five fates of a new origin](figures/figure-06-fates.svg)
 
 **Figure 6.** Five fates of a new origin. Each leaves the observed tree of life unchanged.
 
@@ -1067,7 +1073,7 @@ Section 2.3 gives one falsifier for each claim, each a finite experiment. The co
 
 The steps are ordered by cost. The first seven use data that already exist.
 
-&#91;embedded content, to be redrawn: the search programme · 16 steps in two bands\]
+![The search programme](figures/figure-07-programme.svg)
 
 **Figure 7.** The search programme. Sixteen steps. Those needing only public data are steps 1 to 7, 11, 12, 13 and 16; the rest need a laboratory or field access. Step 11 is the one to mark, not step 1: dating a clade no longer decides how the others are weighted, because the horizon calculated in Section 14.1 means a young clade is produced by one old origin as readily as by a recent one. What a measured appearance rate decides, nothing else in the programme does.
 
@@ -1862,7 +1868,7 @@ Kept in one place so that the text above can be read without them and none of th
 
 **Use of AI assistance.** This version was drafted with an AI system, which also carried out the literature checks and the calculation in Section 3.3. The human authors are responsible for the content and should verify every citation against the primary source, and the calculation against the original rate tables, before submission.
 
-**Figures.** Figures 1 to 8 are original schematics and charts made for this manuscript. **Figures 1 and 8 are drawn**, as `figures/figure-01-axes.svg` and `figures/figure-08-register.svg`, generated by `analysis/make_figures.py`; Figure 8 is computed from the clue tables in this file, so it cannot drift from them, and Figure 1 carries its schematic positions in that script where they can be read and disputed. Both are generated with a layout check for label collisions and overflow, which caught five collisions in the first draft of Figure 1 and led to its redesign as small multiples.
+**Figures.** Figures 1 to 8 are original schematics and charts made for this manuscript. **Figures 1, 3, 6, 7 and 8 are drawn**, as `figures/figure-01-axes.svg`, `figures/figure-03-effort.svg`, `figures/figure-06-fates.svg`, `figures/figure-07-programme.svg` and `figures/figure-08-register.svg`, generated by `analysis/make_figures.py`. **Figures 2, 4 and 5 are not drawn**, and where each stands the paper says what it lacks. Figures 3, 6 and 7 read their numbers, headings and steps from the sections that state them, so they follow a change there; Figure 8 is computed from the clue tables in this file, so it cannot drift from them, and Figure 1 carries its schematic positions in that script where they can be read and disputed. Both are generated with a layout check for label collisions and overflow, which caught five collisions in the first draft of Figure 1 and led to its redesign as small multiples.
 
 Figure 7 still carries a brief rather than a drawing, and Figures 2 and 3 carry cautions in their captions that the existing charts do not display. Figures 4, 5 and 6 stand as drawn for earlier passes. No image of an organism was generated. Photographs are not embedded for reasons of rights; the plate index of authentic image sources is Supplement E of version 1.3.
 

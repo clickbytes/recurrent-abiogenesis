@@ -199,6 +199,88 @@ def test_tables_are_whole():
            assemble.ragged_tables(broken.replace("| 1 | 2 | 3 |", "| 1 | 2 |")) == [])
 
 
+def test_editions():
+    """The reading edition, the cut of Supplement H, and the clue cards."""
+    paper = atoms.read_text(os.path.join(ROOT, "build", "paper.md"))
+    sups = atoms.read_text(os.path.join(ROOT, "build", "supplements.md"))
+    reading = atoms.read_text(os.path.join(ROOT, "build", "paper-reading.md"))
+    sups_main, history = assemble.split_supplement(sups, "H")
+
+    expect("reading edition: no struck passage is left", "~~" not in reading)
+    expect("reading edition: the banner opens it", reading.startswith(assemble.READING_BANNER))
+    kept = set(reading.split("\n"))
+    lost = [l for l in (paper + "\n" + sups_main).split("\n")
+            if l.strip() and "~~" not in l and l not in kept]
+    expect("reading edition: every line with no struck passage is carried unchanged",
+           not lost, "first lost: %r" % (lost[0][:70] if lost else ""))
+    rows = lambda t: len(re.findall(r"^\| ", t, re.M))
+    expect("reading edition: no table row is dropped",
+           rows(reading) == rows(paper) + rows(sups_main),
+           "%d rows against %d" % (rows(reading), rows(paper) + rows(sups_main)))
+    for source, wanted in (("a ~~b~~ c.", "a c."), ("x ~~y~~.", "x."),
+                           ("| a | ~~b~~ | c |", "| a | | c |"), ("- ~~only~~", ""),
+                           ("### ~~Title~~", ""), ("keep **~~gone~~** this", "keep this")):
+        got = assemble.strike_out(source)
+        expect("strike_out of %r" % source, got == wanted, "gave %r" % got)
+
+    lines = lambda t: sorted(l for l in t.split("\n") if l.strip())
+    expect("Supplement H is cut out whole and nothing else is lost",
+           history.startswith("## Supplement H.") and "## Supplement H." not in sups_main
+           and lines(sups_main + "\n" + history) == lines(sups))
+
+    page = atoms.read_text(os.path.join(ROOT, "build", "paper.html"))
+    claims = records("claims")
+    expect("claim cards: one per clue", page.count('<article class="clue"') == len(claims),
+           "%d cards, %d clues" % (page.count('<article class="clue"'), len(claims)))
+    expect("claim cards: every clue has its anchor",
+           all('id="clue-%s"' % cid in page for cid in claims))
+
+
+def test_figures():
+    """Figures 3, 6 and 7 against the sentences they are drawn from, read here independently."""
+    sys.path.insert(0, os.path.join(ROOT, "analysis"))
+    import make_figures
+
+    def manuscript(prefix):
+        name = next(n for n in sorted(os.listdir(os.path.join(ROOT, "manuscript")))
+                    if n.startswith(prefix))
+        return atoms.read_text(os.path.join(ROOT, "manuscript", name))
+
+    def drawing(name):
+        return atoms.read_text(os.path.join(ROOT, "figures", name))
+
+    text = manuscript("08-")
+    total = int(re.search(r"amounts to ([\d,]+) litre-years", text).group(1).replace(",", ""))
+    inputs = make_figures.effort_inputs()
+    expect("Figure 3: the laboratory total is the one Section 8.1 states",
+           round(inputs["laboratory"]) == total, "%s against %s" % (inputs["laboratory"], total))
+    expect("Figure 3: the crust is the volume Section 8.1 gives",
+           inputs["crust"] == 2.7e19, "%r" % inputs["crust"])
+    expect("Figure 3: it names the total it draws", "{:,}".format(total) in drawing("figure-03-effort.svg"))
+
+    text = manuscript("16-")
+    headings = re.findall(r"^### (16\.[1-5]) (.+?)\s*$", text, re.M)
+    expect("Figure 6: five fates", len(headings) == 5)
+    svg = drawing("figure-06-fates.svg")
+    for number, heading in headings:
+        expect("Figure 6: the heading %s is drawn" % number, make_figures.esc(heading) in svg)
+
+    text = manuscript("18-")
+    numbers = [int(n) for n in re.findall(r"^\| (\d+) \| ", text, re.M)]
+    programme = make_figures.programme()
+    expect("Figure 7: the steps are the table's", [s[0] for s in programme["steps"]] == numbers)
+    spec = re.search(r"Those needing only public data are steps ([^;]+);", text).group(1)
+    wanted = set()
+    for a, b in re.findall(r"(\d+)(?: to (\d+))?", spec):
+        wanted.update(range(int(a), int(b) + 1) if b else [int(a)])
+    expect("Figure 7: the public-data steps are the caption's",
+           programme["public"] == wanted, "%s against %s" % (sorted(programme["public"]), sorted(wanted)))
+    svg = drawing("figure-07-programme.svg")
+    for number, label, serves in programme["steps"]:
+        expect("Figure 7: step %d is drawn with its name" % number,
+               make_figures.esc(label[:24]) in svg, label[:24])
+
+
 def test_the_tests_can_fail():
     """Swap two columns in the claims renderer and confirm the comparison notices."""
     before = len(problems)
@@ -222,7 +304,8 @@ def test_the_tests_can_fail():
 def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
                  test_provenance, test_physical, test_questions_file, test_references_file,
-                 test_brief, test_tables_are_whole, test_the_tests_can_fail):
+                 test_brief, test_tables_are_whole, test_editions, test_figures,
+                 test_the_tests_can_fail):
         test()
     for p in problems:
         print("  FAIL  %s" % p)

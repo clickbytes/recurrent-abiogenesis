@@ -242,6 +242,11 @@ STALE_OUTPUT_CASES = [
          find="# References", repl="# References (stale copy)", says="build/references.md"),
     dict(check="build", sources_only=False, rel="figures/figure-08-register.svg",
          find="</svg>", repl="<!-- stale --></svg>", says="figure-08-register.svg"),
+    dict(check="build", sources_only=False, rel="figures/figure-07-programme.svg",
+         find="</svg>", repl="<!-- stale --></svg>", says="figure-07-programme.svg"),
+    dict(check="build", sources_only=False, rel="build/paper-reading.md",
+         find="**Reading edition.**", repl="**Reading edition (stale copy).**",
+         says="build/paper-reading.md"),
 ]
 
 BUILD_CASE = dict(

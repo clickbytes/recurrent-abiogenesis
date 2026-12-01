@@ -7,7 +7,7 @@ A common reply to the hypothesis is that origin-of-life experiments have never p
 
 The fluid in the upper oceanic crust holds nearly 2% of the volume of the oceans (Johnson and Pruis, 2003), about 2.7 x 10^19 litres. Assume, generously, that 100,000 prebiotic experiments have been run, each of 0.1 litre for 0.1 year. The whole field then amounts to 1,000 litre-years. The crust supplies 2.7 x 10^19 litre-years every year.
 
-&#91;embedded content: search effort in litre-years · 3 markers on a logarithmic scale\]
+![Search effort in litre-years on a logarithmic scale](figures/figure-03-effort.svg)
 
 **Figure 3.** Search effort in litre-years, on a logarithmic scale. The dashed line marks the effort at which one event would be expected if origins occur at 10^-17 per litre-year. Our estimate; the laboratory total is an assumption.
 

@@ -5,7 +5,7 @@
 
 The steps are ordered by cost. The first seven use data that already exist.
 
-&#91;embedded content, to be redrawn: the search programme · 16 steps in two bands\]
+![The search programme](figures/figure-07-programme.svg)
 
 **Figure 7.** The search programme. Sixteen steps. Those needing only public data are steps 1 to 7, 11, 12, 13 and 16; the rest need a laboratory or field access. Step 11 is the one to mark, not step 1: dating a clade no longer decides how the others are weighted, because the horizon calculated in Section 14.1 means a young clade is produced by one old origin as readily as by a recent one. What a measured appearance rate decides, nothing else in the programme does.
 

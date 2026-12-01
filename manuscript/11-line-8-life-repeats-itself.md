@@ -3,7 +3,7 @@
 
 If life arises again and again, does it take the same shapes each time? Within known life, repetition is the rule and single events are the exception.
 
-&#91;embedded content: counts drawn from the sources cited in Line 8 · 7 innovations and the single origin of cells\]
+&#91;Figure not drawn: the counts for seven innovations are not recorded in this document set; clues 8.2, 8.5 and 8.7 hold three of them\]
 
 **Figure 5.** Independent origins recorded for seven innovations of known life. The count for DNA replication is a proposal, not a consensus. The counts are of different kinds and are compared only for order of magnitude.
 
