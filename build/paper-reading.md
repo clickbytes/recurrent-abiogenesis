@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.71. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.72. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -606,7 +606,7 @@ A third qualification concedes the section. Written in the notation of Section 2
 | 5.4 | Marine bacteria shed vesicles loaded with DNA, RNA and protein. Wall-less bacteria divide by blebbing with no division machinery. | The biosphere floods its surroundings with compartments, polymers and enzymes: the best-stocked pond that ever existed. | Ordinary by-products of cell biology. | A1 | S2 | Biller et al. 2014; Mercier et al. 2013 |
 | 5.5 | Known life appeared soon after the Earth became habitable; the ancestor of all cells dates to about 4.2 billion years. | If it happened fast once, it is not rare. | Speed on an empty planet says little about an occupied one. | A0 | S3 | Moody et al. 2024 · *found in part* |
 | 5.6 | Cloud water holds so few cells that, by our estimate, at most about one droplet in 20,000 contains one. | Countless cell-free reactors cycle through wetting, drying and light. | Droplets are short-lived. | C0 | S3 | Vaitilingom et al. 2012; this paper · *not compared with the source* |
-| 5.7 | A Bayesian analysis of when life appeared, corrected for the fact that observers need an early start, gives odds of at least 3 to 1 that the origin of life is a fast process on a planet like the early Earth. | A fast process on a sterile planet would be expected to succeed more than once. | The rate applies to a sterile planet in one epoch and rests on a single data point. It says nothing about the present. | B0 | S3 | Kipping 2020; Kipping 2025 · *not compared with the source* |
+| 5.7 | A Bayesian analysis of when life appeared, corrected for the fact that observers need an early start, gives odds of at least 3 to 1 that the origin of life is a fast process on a planet like the early Earth. | A fast process on a sterile planet would be expected to succeed more than once. | The rate applies to a sterile planet in one epoch and rests on a single data point. It says nothing about the present. | B0 | S3 | Kipping 2020; Kipping 2025 |
 
 **Upgrade test.** Place mineral chambers that admit fluid and exclude cells at vents and springs for years, with sealed controls, and look for organisation that the controls lack.
 
@@ -1238,17 +1238,17 @@ What it does mean is that the paper cannot presently support a statement of the 
 
 A reading level is a fact about a source. It says how far the source was read and nothing about whether the clue's own words are in it. Clue 11.6 gave an interval between cell divisions under a source read, correctly, as an abstract, and the abstract holds no interval. So version 5.24 compared every clue with the text this repository holds of its sources, and each clue now carries the result (D-0032). In the clue tables of Sections 5 to 15 the source is followed by a mark wherever the statement was not found in full; a row without a mark was compared and found.
 
-   **As of version 5.31, when the corrections owed were made:**, and **not one differs from its source or is absent from it**. **As of version 5.71, when clue 1.4 was compared with a full text:** of 81 clues the statement is found for 32, found in part for 42 and not compared for 7, and still none differs. Clue 4.1 was compared in version 5.29 with the virus species list of 2025, read in full. Of the eight clues that discriminate, four are found and four found in part. **What moved in version 5.31 is clue 6.6**, the one discriminating clue whose statement was not in its source: read in full, the source supported neither half of it, so the clue is corrected, its statement is found, and it is regraded to discriminating power 1, which takes it out of this count.
+   **As of version 5.31, when the corrections owed were made:**, and **not one differs from its source or is absent from it**. **As of version 5.72, when clue 5.7 was compared with two abstracts:** of 81 clues the statement is found for 33, found in part for 42 and not compared for 6, and still none differs. Clue 4.1 was compared in version 5.29 with the virus species list of 2025, read in full. Of the eight clues that discriminate, four are found and four found in part. **What moved in version 5.31 is clue 6.6**, the one discriminating clue whose statement was not in its source: read in full, the source supported neither half of it, so the clue is corrected, its statement is found, and it is regraded to discriminating power 1, which takes it out of this count.
 
 **What changed between the two counts, and one error of the comparison itself.** Version 5.24 found four clues that differed from their source. Three were corrected in version 5.26 to the figures of their source's abstract: clue 1.6 to chains averaging 100 to 300 nucleotides, clue 8.8 to isolation within three generations, and clue 11.5, with Section 3.4, to genomes of 64 kilobases. The fourth, clue 6.3, was right. It had been compared with the abstract of a preprint, because the bibliography entry recorded the preprint's title and DOI in place of the paper it cites, and the paper's own abstract gives the clue's figure. So of 81 comparisons one was made against the wrong text, which is the kind of error the comparison exists to catch: a source read is not always the source cited.
 
 | Of 81 clues, the statement is | Count | Of the 8 that discriminate |
 | --- | --- | --- |
-| found in what was read of its source | 32 | 4 |
+| found in what was read of its source | 33 | 4 |
 | found in part | 42 | 4 |
 | different from what the source says | 0 | 0 |
 | not found in what was read | 0 | 0 |
-| not compared with any text | 7 | 0 |
+| not compared with any text | 6 | 0 |
 
 | Clue | Statement | What it was compared with, and what was not found |
 | --- | --- | --- |
@@ -1276,7 +1276,6 @@ A reading level is a fact about a source. It says how far the source was read an
 | clue 5.1 | not compared | Not compared: the figure is this paper's own estimate, and `johnson2003` carries no reading level and no text of it is held. |
 | clue 5.5 | found in part | Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison. Found: the ancestor of all cells at about 4.2 billion years. Not in the abstract: that known life appeared soon after the Earth became habitable. |
 | clue 5.6 | not compared | Not compared: the figure is this paper's own estimate, and `vaitilingom2012` carries no reading level and no text of it is held. |
-| clue 5.7 | not compared | Not compared in this pass: `kipping2020` and `kipping2025` are recorded as read as abstracts, no text of either is held, and neither entry carries an identifier to retrieve one by. |
 | clue 6.1 | found in part | Compared in version 5.24 with what the entry of `mirrorimagepcr` records as read from its full text, and with its abstract. Found: the natural and the mirror-image polymerase "operate with strict chiral specificity", and "a practical l-DNA sequencing technology is currently unavailable". The second sentence, that every survey of the biosphere is a survey of those two polymers, is this paper's inference and is not in the source. |
 | clue 6.2 | found in part | Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: detection in about 7 percent of the stool and about 50 percent of the oral metatranscriptomes queried, 29 of 440 and 17 of 32. Compared in version 5.70 with the abstract of `kiguchi2025`. Found: that "these ECEs reside in 74% of the population"; that the family "was not hitherto identified"; and that it was found "using 56 saliva samples by developing an efficient microbial DNA extraction method coupled with long-read metagenomics assembly". Not in the abstract: that Inocles were unseen *because* of the sequencing method used before; it credits the extraction method together with long-read assembly. The first half of the clue, the obelisks, is as compared in version 5.24. |
 | clue 6.3 | found in part | Compared in version 5.26 with the abstract of the paper the clue cites, in Cell, retrieved for this comparison: "we identified 161,979 potential RNA virus species", with a method that "integrates both sequence and predicted structural information". Not in the abstract, and no longer claimed: that most of them were already present in public databases, narrowed in version 5.31. **A note on that pass:** its first attempt replaced the struck half with a sentence quoted from the preprint's abstract, which is the very error version 5.26 corrected in this clue. Caught before anything was committed, by the script that checks each quotation against the text it names. Version 5.24 marked this clue as differing from its source, on the abstract of the preprint of 2023, which gives 180,571 species; the bibliography entry had recorded the preprint's title and DOI in place of the paper's, and is corrected. The clue was right and the mark was wrong. |

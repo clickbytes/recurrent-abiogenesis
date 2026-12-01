@@ -6,7 +6,7 @@ certainty: B
 discriminates: 0
 strength: S3
 status: recorded
-statement: not compared
+statement: found
 introduced: v1.9
 cites: [kipping2020, kipping2025]
 sources:
@@ -32,4 +32,4 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 
 ## Against the source
 
-Not compared in this pass: `kipping2020` and `kipping2025` are recorded as read as abstracts, no text of either is held, and neither entry carries an identifier to retrieve one by.
+Compared in version 5.72 with the abstracts of `kipping2020` and `kipping2025`, which have carried identifiers since version 5.43 and are held in `sources/abstracts/kipping-2026-12-01.json`. Found: that life's early start may be a prerequisite to our existence, "the selection effect that if the evolution of intelligence is a slow process, then life's early start may simply be a prerequisite to our existence", which the analysis corrects for; that "the earliest microfossil evidence for life indicates that the rate of abiogenesis is at least 2.8 times more likely to be a typically rapid process, rather than a slow one" (2020); and that "Timing from microfossils (3.7 Gya) yields 3:1 odds in favor of rapid abiogenesis" (2025), which is the clue's figure. Two things the clue leaves out: the 2020 figure is 2.8 and not 3, and the 2025 abstract goes further, to 13:1 on a 4.2 Gya LUCA, which the clue's *at least* does not contradict. The standard explanation's two limits, one epoch and one data point, are the paper's own and are not tested here.

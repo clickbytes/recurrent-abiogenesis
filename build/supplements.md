@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.72
+
+| Change | Cut |
+| --- | --- |
+| **Clue 5.7 is found, on two abstracts that could have been fetched since version 5.43 and were not.** The entry for the Kipping papers carried identifiers since version 5.43 and the clue still said that neither had one. The 2020 abstract gives odds of at least 2.8 for a rapid abiogenesis from the earliest microfossils, the 2025 abstract gives 3:1 from the same evidence and 13:1 on a 4.2 Gya LUCA. Counts of the mark: found 32 to 33, not compared 7 to 6, none differs. A note in the sources README on the route that reached an open full text when Europe PMC's endpoint failed | neutral |
+
 #### Version 5.71
 
 | Change | Cut |

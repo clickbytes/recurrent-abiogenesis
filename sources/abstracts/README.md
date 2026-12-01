@@ -34,4 +34,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `hdv-2026-12-01.json` holds the four queries of version 5.58, looking for the papers behind the first HDV row of Supplement D.5, and the records Europe PMC returned for them, abstracts as received. The papers are candidates found by search, not sources named by D.5.
 
+**A route for open full texts, found in version 5.71.** The Europe PMC endpoint `.../rest/PMCID/fullTextXML` returned HTTP 500 for PMC11908502 on 1 December 2026, twice; NCBI E-utilities returned the same article at `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMCID&rettype=xml`. Try it before declaring an open full text out of reach.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

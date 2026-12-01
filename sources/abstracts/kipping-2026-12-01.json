@@ -1,0 +1,377 @@
+{
+ "kipping2020": {
+  "hitCount": 1,
+  "request": {
+   "cursorMark": "*",
+   "internalQuery": "EXT_ID:32424083 AND SRC:MED",
+   "pageSize": 1,
+   "queryString": "EXT_ID:32424083 AND SRC:MED",
+   "resultType": "CORE",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "Life emerged on Earth within the first quintile of its habitable window, but a technological civilization did not blossom until its last. Efforts to infer the rate of abiogenesis, based on its early emergence, are frustrated by the selection effect that if the evolution of intelligence is a slow process, then life's early start may simply be a prerequisite to our existence, rather than useful evidence for optimism. In this work, we interpret the chronology of these two events in a Bayesian framework, extending upon previous work by considering that the evolutionary timescale is itself an unknown that needs to be jointly inferred, rather than fiducially set. We further adopt an objective Bayesian approach, such that our results would be agreed upon even by those using wildly different priors for the rates of abiogenesis and evolution-common points of contention for this problem. It is then shown that the earliest microfossil evidence for life indicates that the rate of abiogenesis is at least 2.8 times more likely to be a typically rapid process, rather than a slow one. This modest limiting Bayes factor rises to 8.7 if we accept the more disputed evidence of <sup>13</sup>C-depleted zircon deposits [E. A. Bell, P. Boehnke, T. M. Harrison, W. L. Mao, <i>Proc. Natl. Acad. Sci. U.S.A.</i> 112, 14518-14521 (2015)]. For intelligence evolution, it is found that a rare-intelligence scenario is slightly favored at 3:2 betting odds. Thus, if we reran Earth's clock, one should statistically favor life to frequently reemerge, but intelligence may not be as inevitable.",
+     "affiliation": "Department of Astronomy, Columbia University, New York, NY 10027; d.kipping@columbia.edu.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0002-4365-7366"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Astronomy, Columbia University, New York, NY 10027; d.kipping@columbia.edu."
+          },
+          {
+           "affiliation": "Center for Computational Astrophysics, Flatiron Institute, New York, NY 10010."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-4365-7366"
+        },
+        "firstName": "David",
+        "fullName": "Kipping D",
+        "initials": "D",
+        "lastName": "Kipping"
+       }
+      ]
+     },
+     "authorString": "Kipping D.",
+     "citedByCount": 5,
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics",
+       "supporting_data"
+      ]
+     },
+     "dateOfCompletion": "2020-08-17",
+     "dateOfCreation": "2020-05-20",
+     "dateOfRevision": "2020-08-17",
+     "doi": "10.1073/pnas.1921655117",
+     "electronicPublicationDate": "2020-05-18",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2020-05-22",
+     "firstPublicationDate": "2020-05-18",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC7275750"
+      ]
+     },
+     "fullTextReceivedDate": "2025-02-03",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1921655117"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7275750"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7275750?pdf=render"
+       }
+      ]
+     },
+     "grantsList": {
+      "grant": [
+       {
+        "agency": "Alfred P. Sloan Foundation",
+        "grantId": "Sloan Fellowship",
+        "orderIn": 0
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "Y",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "N",
+     "hasTextMinedTerms": "Y",
+     "id": "32424083",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "Y",
+     "journalInfo": {
+      "dateOfPublication": "2020 Jun",
+      "issue": "22",
+      "journal": {
+       "essn": "1091-6490",
+       "isoabbreviation": "Proc Natl Acad Sci U S A",
+       "issn": "0027-8424",
+       "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+       "nlmid": "7505876",
+       "title": "Proceedings of the National Academy of Sciences of the United States of America"
+      },
+      "journalIssueId": 2962343,
+      "monthOfPublication": 6,
+      "printPublicationDate": "2020-06-01",
+      "volume": "117",
+      "yearOfPublication": 2020
+     },
+     "keywordList": {
+      "keyword": [
+       "Origin of life",
+       "Astrobiology",
+       "Bayesian Statistics"
+      ]
+     },
+     "language": "eng",
+     "license": "cc by-nc-nd",
+     "meshHeadingList": {
+      "meshHeading": [
+       {
+        "descriptorName": "Bayes Theorem",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Intelligence",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Exobiology",
+        "majorTopic_YN": "Y",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "MT",
+           "majorTopic_YN": "N",
+           "qualifierName": "methods"
+          },
+          {
+           "abbreviation": "SN",
+           "majorTopic_YN": "N",
+           "qualifierName": "statistics & numerical data"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Biological Evolution",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Origin of Life",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Earth, Planet",
+        "majorTopic_YN": "N"
+       }
+      ]
+     },
+     "nihAuthMan": "N",
+     "pageInfo": "11995-12003",
+     "pmcid": "PMC7275750",
+     "pmid": "32424083",
+     "pubModel": "Print-Electronic",
+     "pubTypeList": {
+      "pubType": [
+       "Research Support, Non-U.S. Gov't",
+       "research-article",
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2020",
+     "publicationStatus": "ppublish",
+     "source": "MED",
+     "subsetList": {
+      "subset": [
+       {
+        "code": "IM",
+        "name": "Index Medicus"
+       }
+      ]
+     },
+     "title": "An objective Bayesian analysis of life's early start and our late arrival."
+    }
+   ]
+  },
+  "version": "6.9"
+ },
+ "kipping2025": {
+  "hitCount": 1,
+  "request": {
+   "cursorMark": "*",
+   "internalQuery": "EXT_ID:40244826 AND SRC:MED",
+   "pageSize": 1,
+   "queryString": "EXT_ID:40244826 AND SRC:MED",
+   "resultType": "CORE",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "The early start to life naively suggests that abiogenesis is a rapid process on Earth-like planets. However, if evolution typically takes ∼4 Gyr to produce intelligent life-forms like us, then the limited lifespan of Earth's biosphere (∼5-6 Gyr) necessitates an early (and possibly highly atypical) start to our emergence-an example of the weak anthropic principle. Our previously proposed objective Bayesian analysis of Earth's chronology culminated in a formula for the minimum odds ratio between the fast and slow abiogenesis scenarios (relative to Earth's lifespan). Timing from microfossils (3.7 Gya) yields 3:1 odds in favor of rapid abiogenesis, whereas evidence from carbon isotopes (4.1 Gya) gives 9:1, both below the canonical threshold of \"strong evidence\" (10:1). However, the recent result of a 4.2 Gya LUCA pushes the odds over the threshold for the first time (nominally 13:1). In fact, the odds ratio is >10:1 for all possible values of the biosphere's ultimate lifespan and speculative hypotheses of ancient civilizations. For the first time, we formally have strong evidence that favors the hypothesis that life rapidly emerges in Earth-like conditions (although such environments may themselves be rare).",
+     "affiliation": "Department of Astronomy, Columbia University, New York, New York, USA.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0002-4365-7366"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Astronomy, Columbia University, New York, New York, USA."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0002-4365-7366"
+        },
+        "firstName": "David",
+        "fullName": "Kipping D",
+        "initials": "D",
+        "lastName": "Kipping"
+       }
+      ]
+     },
+     "authorString": "Kipping D.",
+     "citedByCount": 1,
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics"
+      ]
+     },
+     "dateOfCompletion": "2025-05-14",
+     "dateOfCreation": "2025-04-17",
+     "dateOfRevision": "2025-07-28",
+     "doi": "10.1089/ast.2025.0009",
+     "electronicPublicationDate": "2025-04-17",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2025-04-18",
+     "firstPublicationDate": "2025-04-17",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ast.2025.0009"
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "N",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "N",
+     "hasReferences": "Y",
+     "hasSuppl": "N",
+     "hasTMAccessionNumbers": "N",
+     "hasTextMinedTerms": "Y",
+     "id": "40244826",
+     "inEPMC": "N",
+     "inPMC": "N",
+     "isOpenAccess": "N",
+     "journalInfo": {
+      "dateOfPublication": "2025 May",
+      "issue": "5",
+      "journal": {
+       "essn": "1557-8070",
+       "isoabbreviation": "Astrobiology",
+       "issn": "1531-1074",
+       "medlineAbbreviation": "Astrobiology",
+       "nlmid": "101088083",
+       "title": "Astrobiology"
+      },
+      "journalIssueId": 3941890,
+      "monthOfPublication": 5,
+      "printPublicationDate": "2025-05-01",
+      "volume": "25",
+      "yearOfPublication": 2025
+     },
+     "keywordList": {
+      "keyword": [
+       "Abiogenesis—origin Of Life—bayesian"
+      ]
+     },
+     "language": "eng",
+     "meshHeadingList": {
+      "meshHeading": [
+       {
+        "descriptorName": "Bayes Theorem",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Exobiology",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Fossils",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Origin of Life",
+        "majorTopic_YN": "Y"
+       },
+       {
+        "descriptorName": "Earth, Planet",
+        "majorTopic_YN": "Y"
+       }
+      ]
+     },
+     "nihAuthMan": "N",
+     "pageInfo": "323-326",
+     "pmid": "40244826",
+     "pubModel": "Print-Electronic",
+     "pubTypeList": {
+      "pubType": [
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2025",
+     "publicationStatus": "ppublish",
+     "source": "MED",
+     "subsetList": {
+      "subset": [
+       {
+        "code": "IM",
+        "name": "Index Medicus"
+       }
+      ]
+     },
+     "title": "Strong Evidence that Abiogenesis Is a Rapid Process on Earth Analogs."
+    }
+   ]
+  },
+  "version": "6.9"
+ }
+}
