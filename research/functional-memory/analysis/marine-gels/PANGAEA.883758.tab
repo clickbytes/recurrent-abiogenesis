@@ -1,0 +1,41 @@
+/* DATA DESCRIPTION:
+Citation:	Busch, Kathrin; Endres, Sonja; Iversen, Morten Hvitfeldt; Michels, Jan; Nöthig, Eva-Maria; Engel, Anja (2017): Bacterial counts, gel particle concentrations and gel sizes at western AWI HAUSGARTEN in 2015 (CTD, PS93/058-8 and PS93/058-1) [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.883758, 
+	In supplement to: Busch, K et al. (2017): Bacterial Colonization and Vertical Distribution of Marine Gel Particles (TEP and CSP) in the Arctic Fram Strait. Frontiers in Marine Science, 4, https://doi.org/10.3389/fmars.2017.00166
+Project(s):	AWI-Hausgarten off Svalbard long-term observation (LTO_Hausgarten) (URI: https://www.awi.de/en/science/biosciences/deep-sea-ecology-and-technology/observatories/lter-observatory-hausgarten.html)
+Coverage:	MEDIAN LATITUDE: 78.848000 * MEDIAN LONGITUDE: -2.754250 * SOUTH-BOUND LATITUDE: 78.834500 * WEST-BOUND LONGITUDE: -2.799170 * NORTH-BOUND LATITUDE: 78.861500 * EAST-BOUND LONGITUDE: -2.709330
+	DATE/TIME START: 2015-07-30T13:02:00 * DATE/TIME END: 2015-07-30T20:41:00
+	MINIMUM DEPTH, water: 5 m * MAXIMUM DEPTH, water: 2526 m
+Event(s):	PS93/058-1 (EG_IV) * LATITUDE: 78.834500 * LONGITUDE: -2.799170 * DATE/TIME: 2015-07-30T13:02:00 * ELEVATION: -2589.7 m * LOCATION: North Greenland Sea * CAMPAIGN: PS93.2 (ARK-XXIX/2.2) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: CTD/Rosette (CTD-RO)
+	PS93/058-8 (EG_IV) * LATITUDE: 78.861500 * LONGITUDE: -2.709330 * DATE/TIME: 2015-07-30T20:41:00 * ELEVATION: -2592.5 m * LOCATION: North Greenland Sea * CAMPAIGN: PS93.2 (ARK-XXIX/2.2) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: CTD/Rosette (CTD-RO)
+Comment:	All measurements are averages of technical replicates.
+Parameter(s):	Event label (Event) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de)
+	Optional event label (Event 2) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de)
+	Date/Time of event (Date/Time) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de)
+	DEPTH, water [m] (Depth water) * GEOCODE * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de)
+	Bacterioplankton [#/ml] (Bacterioplankton) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Flow cytometry (URI: https://en.wikipedia.org/wiki/Flow_cytometry)
+	Bacteria [#/ml] (Bact) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy * COMMENT: attached to TEP
+	Bacteria [#/ml] (Bact) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy * COMMENT: attached to CSP
+	Transparent exopolymer particles [#/ml] (TEP) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy
+	Coomassie stainable particles [#/ml] (CSP) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy
+	Transparent exopolymer particles [µm**2/ml] (TEP) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy * COMMENT: total area
+	Coomassie stainable particles [µm**2/ml] (CSP) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy * COMMENT: total area
+	Bacteria [#/µm**2] (Bacteria) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy * COMMENT: attached to TEP density
+	Bacteria [#/µm**2] (Bacteria) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy * COMMENT: attached to CSP density
+	Transparent exopolymer particles, equivalent spherical diameter [µm] (TEP ESD) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy
+	Coomassie stainable particles, equivalent spherical diameter [µm] (CSP ESD) * PI: Engel, Anja (https://orcid.org/0000-0002-1042-1955, aengel@geomar.de) * METHOD/DEVICE: Microscopy
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	132 data points
+*/
+Event	Event 2	Date/Time	Depth water [m]	Bacterioplankton [#/ml] (Flow cytometry)	Bact [#/ml] (attached to TEP, Microscopy)	Bact [#/ml] (attached to CSP, Microscopy)	TEP [#/ml] (Microscopy)	CSP [#/ml] (Microscopy)	TEP [µm**2/ml] (total area, Microscopy)	CSP [µm**2/ml] (total area, Microscopy)	Bacteria [#/µm**2] (attached to TEP density, Micr...)	Bacteria [#/µm**2] (attached to CSP density, Micr...)	TEP ESD [µm] (Microscopy)	CSP ESD [µm] (Microscopy)
+PS93/058-8	EG_IV	2015-07-30T20:41	5	2099340	24088	17904	17498	13726	107719	165998	0.2	0.1	1.6	1.6
+PS93/058-8	EG_IV	2015-07-30T20:41	10	1900494	21578	18307	17665	14363	94859	153246	0.2	0.1	1.6	2.3
+PS93/058-8	EG_IV	2015-07-30T20:41	20	710663	53401	9513	31079	18285	104735	204756	0.5	0.0	1.3	2.3
+PS93/058-8	EG_IV	2015-07-30T20:41	30	444615	6724	4055	5105	3053	34776	60366	0.2	0.1	1.6	2.4
+PS93/058-8	EG_IV	2015-07-30T20:41	50	320271	1575	1665	1087	1170	8231	21959	0.2	0.1	1.8	2.1
+PS93/058-8	EG_IV	2015-07-30T20:41	100	762461	5104	2562	2378	1552	24110	18921	0.2	0.1	1.9	2.0
+PS93/058-1	EG_IV	2015-07-30T13:02	250	244156	3264	1207	1520	875	11297	13087	0.3	0.1	2.0	2.0
+PS93/058-1	EG_IV	2015-07-30T13:02	500	123194	1297	472	793	387	7586	5986	0.2	0.1	2.2	2.0
+PS93/058-1	EG_IV	2015-07-30T13:02	1000	70071	691	701	461	326	7147	7139	0.1	0.1	2.9	2.3
+PS93/058-1	EG_IV	2015-07-30T13:02	1500	29304	562	632	341	209	4766	4735	0.1	0.1	2.7	2.3
+PS93/058-1	EG_IV	2015-07-30T13:02	2000	28074	394	280	486	131	7906	1839	0.0	0.2	2.7	2.0
+PS93/058-1	EG_IV	2015-07-30T13:02	2526	21010	948	4182	619	394	9856	5394	0.1	0.8	2.8	1.9
