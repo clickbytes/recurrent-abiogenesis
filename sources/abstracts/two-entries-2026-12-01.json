@@ -1,0 +1,550 @@
+{
+ "legendre2018": {
+  "hitCount": 1,
+  "request": {
+   "cursorMark": "*",
+   "internalQuery": "EXT_ID:30906288 AND SRC:MED",
+   "pageSize": 1,
+   "queryString": "EXT_ID:30906288 AND SRC:MED",
+   "resultType": "CORE",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "With genomes of up to 2.7 Mb propagated in μm-long oblong particles and initially predicted to encode more than 2000 proteins, members of the <i>Pandoraviridae</i> family display the most extreme features of the known viral world. The mere existence of such giant viruses raises fundamental questions about their origin and the processes governing their evolution. A previous analysis of six newly available isolates, independently confirmed by a study including three others, established that the <i>Pandoraviridae</i> pan-genome is open, meaning that each new strain exhibits protein-coding genes not previously identified in other family members. With an average increment of about 60 proteins, the gene repertoire shows no sign of reaching a limit and remains largely coding for proteins without recognizable homologs in other viruses or cells (ORFans). To explain these results, we proposed that most new protein-coding genes were created <i>de novo</i>, from pre-existing non-coding regions of the G+C rich pandoravirus genomes. The comparison of the gene content of a new isolate, pandoravirus celtis, closely related (96% identical genome) to the previously described p. quercus is now used to test this hypothesis by studying genomic changes in a microevolution range. Our results confirm that the differences between these two similar gene contents mostly consist of protein-coding genes without known homologs, with statistical signatures close to that of intergenic regions. These newborn proteins are under slight negative selection, perhaps to maintain stable folds and prevent protein aggregation pending the eventual emergence of fitness-increasing functions. Our study also unraveled several insertion events mediated by a transposase of the hAT family, 3 copies of which are found in p. celtis and are presumably active. Members of the <i>Pandoraviridae</i> are presently the first viruses known to encode this type of transposase.",
+     "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France.",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0001-5595-5312"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-1424-0315"
+       },
+       {
+        "type": "ORCID",
+        "value": "0000-0003-1875-4049"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "firstName": "Matthieu",
+        "fullName": "Legendre M",
+        "initials": "M",
+        "lastName": "Legendre"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-5595-5312"
+        },
+        "firstName": "Jean-Marie",
+        "fullName": "Alempic JM",
+        "initials": "JM",
+        "lastName": "Alempic"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "firstName": "Nadège",
+        "fullName": "Philippe N",
+        "initials": "N",
+        "lastName": "Philippe"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "firstName": "Audrey",
+        "fullName": "Lartigue A",
+        "initials": "A",
+        "lastName": "Lartigue"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "firstName": "Sandra",
+        "fullName": "Jeudy S",
+        "initials": "S",
+        "lastName": "Jeudy"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "firstName": "Olivier",
+        "fullName": "Poirot O",
+        "initials": "O",
+        "lastName": "Poirot"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "firstName": "Ngan Thi",
+        "fullName": "Ta NT",
+        "initials": "NT",
+        "lastName": "Ta"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "firstName": "Sébastien",
+        "fullName": "Nin S",
+        "initials": "S",
+        "lastName": "Nin"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Inserm, BIG-BGE, CEA, Université Grenoble Alpes, Grenoble, France."
+          }
+         ]
+        },
+        "firstName": "Yohann",
+        "fullName": "Couté Y",
+        "initials": "Y",
+        "lastName": "Couté"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-1875-4049"
+        },
+        "firstName": "Chantal",
+        "fullName": "Abergel C",
+        "initials": "C",
+        "lastName": "Abergel"
+       },
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Aix Marseille Univ, CNRS, IGS, Structural and Genomic Information Laboratory (UMR7256), Mediterranean Institute of Microbiology (FR3479), Marseille, France."
+          }
+         ]
+        },
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0003-1424-0315"
+        },
+        "firstName": "Jean-Michel",
+        "fullName": "Claverie JM",
+        "initials": "JM",
+        "lastName": "Claverie"
+       }
+      ]
+     },
+     "authorString": "Legendre M, Alempic JM, Philippe N, Lartigue A, Jeudy S, Poirot O, Ta NT, Nin S, Couté Y, Abergel C, Claverie JM.",
+     "citedByCount": 38,
+     "commentCorrectionList": {
+      "commentCorrection": [
+       {
+        "id": "PPR65367",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002,
+        "source": "PPR",
+        "type": "Preprint in"
+       }
+      ]
+     },
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics",
+       "supporting_data",
+       "related_data"
+      ]
+     },
+     "dateOfCreation": "2019-03-26",
+     "dateOfRevision": "2020-10-01",
+     "dbCrossReferenceList": {
+      "dbName": [
+       "EMBL"
+      ]
+     },
+     "doi": "10.3389/fmicb.2019.00430",
+     "electronicPublicationDate": "2019-03-08",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2019-03-26",
+     "firstPublicationDate": "2019-03-08",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC6418002"
+      ]
+     },
+     "fullTextReceivedDate": "2025-02-05",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fmicb.2019.00430/pdf"
+       },
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fmicb.2019.00430"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6418002"
+       },
+       {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6418002?pdf=render"
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "Y",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "Y",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "Y",
+     "hasTextMinedTerms": "Y",
+     "id": "30906288",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "Y",
+     "journalInfo": {
+      "dateOfPublication": "2019 ",
+      "journal": {
+       "essn": "1664-302X",
+       "isoabbreviation": "Front Microbiol",
+       "issn": "1664-302X",
+       "medlineAbbreviation": "Front Microbiol",
+       "nlmid": "101548977",
+       "title": "Frontiers in microbiology"
+      },
+      "journalIssueId": 2776217,
+      "monthOfPublication": 0,
+      "printPublicationDate": "2019-01-01",
+      "volume": "10",
+      "yearOfPublication": 2019
+     },
+     "keywordList": {
+      "keyword": [
+       "Comparative genomics",
+       "Acanthamoeba",
+       "Giant Viruses",
+       "Soil Viruses",
+       "De Novo Gene Creation",
+       "Hat Transposase"
+      ]
+     },
+     "language": "eng",
+     "license": "cc by",
+     "nihAuthMan": "N",
+     "pageInfo": "430",
+     "pmcid": "PMC6418002",
+     "pmid": "30906288",
+     "pubModel": "Electronic-eCollection",
+     "pubTypeList": {
+      "pubType": [
+       "research-article",
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2019",
+     "publicationStatus": "epublish",
+     "source": "MED",
+     "title": "Pandoravirus Celtis Illustrates the Microevolution Processes at Work in the Giant <i>Pandoraviridae</i> Genomes.",
+     "tmAccessionTypeList": {
+      "accessionType": [
+       "gen"
+      ]
+     }
+    }
+   ]
+  },
+  "version": "6.9"
+ },
+ "ratcliff2012": {
+  "hitCount": 1,
+  "request": {
+   "cursorMark": "*",
+   "internalQuery": "EXT_ID:22307617 AND SRC:MED",
+   "pageSize": 1,
+   "queryString": "EXT_ID:22307617 AND SRC:MED",
+   "resultType": "CORE",
+   "sort": "",
+   "synonym": false
+  },
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "Multicellularity was one of the most significant innovations in the history of life, but its initial evolution remains poorly understood. Using experimental evolution, we show that key steps in this transition could have occurred quickly. We subjected the unicellular yeast Saccharomyces cerevisiae to an environment in which we expected multicellularity to be adaptive. We observed the rapid evolution of clustering genotypes that display a novel multicellular life history characterized by reproduction via multicellular propagules, a juvenile phase, and determinate growth. The multicellular clusters are uniclonal, minimizing within-cluster genetic conflicts of interest. Simple among-cell division of labor rapidly evolved. Early multicellular strains were composed of physiologically similar cells, but these subsequently evolved higher rates of programmed cell death (apoptosis), an adaptation that increases propagule production. These results show that key aspects of multicellular complexity, a subject of central importance to biology, can readily evolve from unicellular eukaryotes.",
+     "affiliation": "Department of Ecology, Evolution and Behavior, University of Minnesota, Minneapolis, MN 55108, USA. ratcl009@umn.edu",
+     "authMan": "N",
+     "authorIdList": {
+      "authorId": [
+       {
+        "type": "ORCID",
+        "value": "0000-0001-8168-0842"
+       }
+      ]
+     },
+     "authorList": {
+      "author": [
+       {
+        "authorAffiliationDetailsList": {
+         "authorAffiliation": [
+          {
+           "affiliation": "Department of Ecology, Evolution and Behavior, University of Minnesota, Minneapolis, MN 55108, USA. ratcl009@umn.edu"
+          }
+         ]
+        },
+        "firstName": "William C",
+        "fullName": "Ratcliff WC",
+        "initials": "WC",
+        "lastName": "Ratcliff"
+       },
+       {
+        "firstName": "R Ford",
+        "fullName": "Denison RF",
+        "initials": "RF",
+        "lastName": "Denison"
+       },
+       {
+        "firstName": "Mark",
+        "fullName": "Borrello M",
+        "initials": "M",
+        "lastName": "Borrello"
+       },
+       {
+        "authorId": {
+         "type": "ORCID",
+         "value": "0000-0001-8168-0842"
+        },
+        "firstName": "Michael",
+        "fullName": "Travisano M",
+        "initials": "M",
+        "lastName": "Travisano"
+       }
+      ]
+     },
+     "authorString": "Ratcliff WC, Denison RF, Borrello M, Travisano M.",
+     "citedByCount": 364,
+     "dataLinksTagsList": {
+      "dataLinkstag": [
+       "altmetrics",
+       "recommended_reviews",
+       "related_data",
+       "wikipedia"
+      ]
+     },
+     "dateOfCompletion": "2012-03-30",
+     "dateOfCreation": "2012-02-07",
+     "dateOfRevision": "2021-10-21",
+     "doi": "10.1073/pnas.1115323109",
+     "electronicPublicationDate": "2012-01-17",
+     "epmcAuthMan": "N",
+     "firstIndexDate": "2012-02-07",
+     "firstPublicationDate": "2012-01-17",
+     "fullTextIdList": {
+      "fullTextId": [
+       "PMC3277146"
+      ]
+     },
+     "fullTextReceivedDate": "2025-02-02",
+     "fullTextUrlList": {
+      "fullTextUrl": [
+       {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1115323109"
+       },
+       {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3277146"
+       },
+       {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3277146?pdf=render"
+       },
+       {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1115323109"
+       }
+      ]
+     },
+     "hasBook": "N",
+     "hasData": "Y",
+     "hasDbCrossReferences": "N",
+     "hasEvaluations": "N",
+     "hasLabsLinks": "Y",
+     "hasPDF": "Y",
+     "hasReferences": "Y",
+     "hasSuppl": "Y",
+     "hasTMAccessionNumbers": "N",
+     "hasTextMinedTerms": "Y",
+     "id": "22307617",
+     "inEPMC": "Y",
+     "inPMC": "Y",
+     "isOpenAccess": "N",
+     "journalInfo": {
+      "dateOfPublication": "2012 Jan",
+      "issue": "5",
+      "journal": {
+       "essn": "1091-6490",
+       "isoabbreviation": "Proc Natl Acad Sci U S A",
+       "issn": "0027-8424",
+       "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+       "nlmid": "7505876",
+       "title": "Proceedings of the National Academy of Sciences of the United States of America"
+      },
+      "journalIssueId": 1902596,
+      "monthOfPublication": 1,
+      "printPublicationDate": "2012-01-01",
+      "volume": "109",
+      "yearOfPublication": 2012
+     },
+     "language": "eng",
+     "meshHeadingList": {
+      "meshHeading": [
+       {
+        "descriptorName": "Saccharomyces cerevisiae",
+        "majorTopic_YN": "N",
+        "meshQualifierList": {
+         "meshQualifier": [
+          {
+           "abbreviation": "CY",
+           "majorTopic_YN": "Y",
+           "qualifierName": "cytology"
+          },
+          {
+           "abbreviation": "GE",
+           "majorTopic_YN": "N",
+           "qualifierName": "genetics"
+          }
+         ]
+        }
+       },
+       {
+        "descriptorName": "Apoptosis",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Genotype",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Genes, Fungal",
+        "majorTopic_YN": "N"
+       },
+       {
+        "descriptorName": "Biological Evolution",
+        "majorTopic_YN": "Y"
+       }
+      ]
+     },
+     "nihAuthMan": "N",
+     "pageInfo": "1595-1600",
+     "pmcid": "PMC3277146",
+     "pmid": "22307617",
+     "pubModel": "Print-Electronic",
+     "pubTypeList": {
+      "pubType": [
+       "research-article",
+       "Research Support, U.S. Gov't, Non-P.H.S.",
+       "Journal Article"
+      ]
+     },
+     "pubYear": "2012",
+     "publicationStatus": "ppublish",
+     "source": "MED",
+     "subsetList": {
+      "subset": [
+       {
+        "code": "IM",
+        "name": "Index Medicus"
+       }
+      ]
+     },
+     "title": "Experimental evolution of multicellularity."
+    }
+   ]
+  },
+  "version": "6.9"
+ }
+}

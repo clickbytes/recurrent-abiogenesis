@@ -33,4 +33,6 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `herron2019`. Found: multicellular structures within about 750 generations in an alga under predation. Not compared: the 60 days in yeast; the abstract held under `ratcliff2012` is of a different paper, of 2024, which the entry has not adopted.
+Compared in version 5.78 with the abstract of `ratcliff2012`, now the paper the entry names (PNAS 109, 1595, PMID 22307617; the record of 2024 that Europe PMC first returned under the title was another paper). Found: yeast under selection, and "We observed the rapid evolution of clustering genotypes that display a novel multicellular life history". Not in the abstract: the 60 days. The article is in PubMed Central and not open, so the figure is not checked, and the clue stays found in part.
+
+The earlier comparison, kept as it was written: Compared in version 5.24 with the abstract of `herron2019`. Found: multicellular structures within about 750 generations in an alga under predation. Not compared: the 60 days in yeast; the abstract held under `ratcliff2012` is of a different paper, of 2024, which the entry has not adopted.

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.77**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.78**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -474,7 +474,7 @@ Every clue now says how its statement stands against what was read of its source
 
 - **[work] Twelve clues were compared with nothing** (eleven from version 5.29, when 4.1 was compared with the virus species list of 2025): 1.2, 1.4, 2.3, 2.4, 2.6, ~~4.1,~~ 4.8, 5.1, 5.6, 5.7, 8.1 and 9.2. For ten the source carries no reading level and no identifier to retrieve it by; 5.7 cites two entries read as abstracts of which no text is held; 9.2 cites nothing by its nature. Twenty-three cited entries carry neither a DOI nor a PMID, and finding those is the first step.
 - **[work] Thirty-five clues are found in part.** Each says under `Against the source` which figure or detail is missing. Most are figures an abstract would not carry and a full text would; the list is the reading list.
-- **[work] Two abstracts are held under a key whose entry has not adopted them**: `legendre2018` (a paper of 2019) and `ratcliff2012` (a paper of 2024). Clues 4.9 and 8.4 are marked in part for that reason.
+- ~~**[work] Two abstracts are held under a key whose entry has not adopted them**~~ **Settled in version 5.78.**: `legendre2018` (a paper of 2019) and `ratcliff2012` (a paper of 2024). Clues 4.9 and 8.4 are marked in part for that reason.
 
 **The rule is general and only the clues carry it.**
 
@@ -987,4 +987,4 @@ Six are found (3.5, 1.3, 11.5, 2.5, 4.4, 10.5). Four stay found in part (1.6, 8.
 - ~~**[work] Clue 8.5, a correction owed:**~~ **Done in version 5.77, corrected to five.** *at least ten times in shellfish* is not in its source, which counts five lineages in four species of molluscs in 2016. Either the later source of the count of ten is found and cited, or the clue is corrected to five.
 - ~~**[work] Clue 12.6, a correction owed:**~~ **Done in version 5.77, narrowed to the SAR11 clade.** *genomes below 1.5 megabases* is given by the source for the SAR11 clade only. Either a size for Prochlorococcus is found in a source, or the clue is narrowed.
 - **[work] Clue 1.6:** which of the five glasses gave the product was not established from the passages read; the results section in full would say.
-- **[work] The two entries that name the wrong paper,** `legendre2018` and `ratcliff2012`, block clues 4.9 and 8.4.
+- ~~**[work] The two entries that name the wrong paper,**~~ **Done in version 5.78: neither named the wrong paper; one had its year a year early.** `legendre2018` and `ratcliff2012`, block clues 4.9 and 8.4.

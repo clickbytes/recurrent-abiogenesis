@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.78
+
+| Change | Cut |
+| --- | --- |
+| **A rejection made in version 5.10 was wrong and is reversed.** The abstract held under `legendre2018` was set aside as a later paper by the same group; it is the paper the entry names, Frontiers in Microbiology 10, 430, and it was the entry's year that was a year early. Clue 4.9 is found: the Pandoravirus gene repertoire remains largely without recognisable homologs, and two isolates 96 percent identical differ mostly by genes without known homologs. `ratcliff2012` is settled as the paper of 2012; its abstract holds the rapid evolution of multicellular clusters in yeast and not the 60 days, and the article is not open, so clue 8.4 stays found in part. Counts of the mark: found 44 to 45, found in part 33 to 32 | neutral |
+
 #### Version 5.77
 
 | Change | Cut |
