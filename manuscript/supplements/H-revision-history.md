@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.66
+
+| Change | Cut |
+| --- | --- |
+| **What counts as one event in Q-022 is fixed, as a proposal.** D-0034, taken by the assistant as its part and not confirmed by the author: one event is a first product used as a template for a second round, detected apart; recombination of supplied RNAs is a background, counted and reported, not an event; no rate is fixed in advance and the design must state its floor. Two results would change what the paper says, a rate above the background and a bound below the floor. A positive result is a result about a step and not about a lineage | neutral |
+
 #### Version 5.65
 
 | Change | Cut |

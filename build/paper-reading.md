@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.65. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.66. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -3788,6 +3788,10 @@ Zero events with modern enzymes is a real negative result and must be reported a
 #### Unblocks
 
 Closing this question opens: Q-023.
+
+#### What counts as one event, version 5.66 (1 December 2026)
+
+D-0034, proposed and not yet confirmed by the author, fixes it: one event is a first product used as a template for a second round, with the second-round product detected apart from the first; recombination of the supplied RNAs is counted and reported apart, as a background, and is not an event; and no rate is fixed in advance, the design having to state its detection floor before it is run. Two results would change what the paper says, a rate above the process background and a bound below the stated floor. This removes the two inputs that the question could not be designed without. It does not remove its other blocker, the four papers of Q-021, and it does not make the question something this project can run: it needs a laboratory.
 
 ### Q-023 · Do the laboratory products share a recognisable property?
 

@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.66
+
+| Change | Cut |
+| --- | --- |
+| **What counts as one event in Q-022 is fixed, as a proposal.** D-0034, taken by the assistant as its part and not confirmed by the author: one event is a first product used as a template for a second round, detected apart; recombination of supplied RNAs is a background, counted and reported, not an event; no rate is fixed in advance and the design must state its floor. Two results would change what the paper says, a rate above the background and a bound below the floor. A positive result is a result about a step and not about a lineage | neutral |
+
 #### Version 5.65
 
 | Change | Cut |
@@ -2680,6 +2686,10 @@ Zero events with modern enzymes is a real negative result and must be reported a
 #### Unblocks
 
 Closing this question opens: Q-023.
+
+#### What counts as one event, version 5.66 (1 December 2026)
+
+D-0034, proposed and not yet confirmed by the author, fixes it: one event is a first product used as a template for a second round, with the second-round product detected apart from the first; recombination of the supplied RNAs is counted and reported apart, as a background, and is not an event; and no rate is fixed in advance, the design having to state its detection floor before it is run. Two results would change what the paper says, a rate above the process background and a bound below the stated floor. This removes the two inputs that the question could not be designed without. It does not remove its other blocker, the four papers of Q-021, and it does not make the question something this project can run: it needs a laboratory.
 
 ### Q-023 · Do the laboratory products share a recognisable property?
 
