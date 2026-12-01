@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.95
+
+| Change | Cut |
+| --- | --- |
+| **The test of whether likeness inside a group joined by form is nested or flat is designed, with the power it must show, before its data are opened** (Q-038). Groups: every Rfam family of type ribozyme with at least 20 seed sequences, by that rule. Controls: four cellular RNAs whose likeness must be nested. Statistic: the variance over pairs of the count of differing columns, against shuffles that keep each column, each base pair and the composition of the sequences. Read at the level where no two sequences are more than 80 percent identical. A flat result counts only where a simulated descent of the same size is detected eight times in ten. Four predictions are recorded | neutral |
+
 #### Version 5.94
 
 | Change | Cut |

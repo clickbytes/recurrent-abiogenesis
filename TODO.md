@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.94**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.95**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1204,3 +1204,8 @@ On 1 December 2026 the author asked for the probability of every standing questi
 
 - **[running] Stage one:** the sixteen runs of version 5.79. **[running] Stage two:** 24 further donors, `python analysis/obelisk_fetch_count.py --work WORK2 SRR5949417 SRR5949130 SRR5950321 SRR5949470 SRR5950445 SRR5950366 SRR5949410 SRR5949243 SRR5949382 SRR5950451 SRR5949502 SRR5949539 SRR5950327 SRR5949328 SRR5950339 SRR5950458 SRR5949378 SRR5949278 SRR5950318 SRR5949286 SRR5949295 SRR5950387 SRR5949156 SRR5949341`. Both predictions are in Q-001 (versions 5.79 and 5.94). **Left unresolved if this stops here:** whichever stage has not finished has no count, and the kept files of an unfinished stage are not to be read as a result.
 - **[work] When both are in:** the rows of each `files_new.tsv` into `analysis/obelisk-appearance/reads/files.tsv`, the runs into the list of `analysis/obelisk_read_count.py` (which must learn that SRR5949424 has one file), and the counts set beside the parts of the two predictions.
+
+
+## Q-038, nested or flat: designed and predicted, not yet computed (version 5.95)
+
+- **[work, predicted and not yet computed]** `analysis/nested_or_flat.py` on the seed alignments of Rfam 15.1. The design, the rule, the power it must show and four predictions are in Q-038 under version 5.95. **The result goes beside them, whichever way each comes out; a flat result is not written unless the power is shown.**
