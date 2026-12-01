@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.82
+
+| Change | Cut |
+| --- | --- |
+| **Clue 1.2 is found, on an abstract that three services did not hold.** Acetate and formate make up more than 50 to 90 percent of the dissolved organic carbon in fracture water 2.4 km down, and their isotopes suggest an abiotic synthesis; the clue says the signature *is* abiotic where the source says *suggest*, which is said and not corrected. For the two estimates of this paper that stay not compared (clues 5.1 and 5.6), the abstracts of their sources are withheld by the publisher, by four routes now recorded. Counts of the mark: found 45 to 46, not compared 4 to 3 | neutral |
+
 #### Version 5.81
 
 | Change | Cut |

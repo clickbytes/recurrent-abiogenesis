@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.81**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.82**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1017,7 +1017,7 @@ Closed on 1 December 2026 on the author's instruction: *close what we have, writ
 - **[work] The wording of the hits of steps 1 and 2 in Section 18.1.** Both are met by a rate or an age alone (version 5.64). Changing a criterion is a decision of its own.
 - **[work] Eighteen clues found on an abstract that cite an open full text** (`python analysis/open_fulltext_survey.py` lists them). Nothing in them is missing; the reading would confirm the details.
 - **[work] Four clues found in part whose full text is held and did not settle them:** 1.6 (which of five glasses gave the product), 5.5 (*soon after the Earth became habitable* is our inference), 8.4 (the 60 days; the article is not open), 8.5 (the 4,000 to 8,500 years; its source is not open).
-- **[work] Four clues not compared:** 1.2 (no abstract at either service), 5.1 and 5.6 (this paper's own estimates; `johnson2003` and `vaitilingom2012` unread), 9.2 (this paper's own reasoning).
+- ~~**[work] Four clues not compared:** 1.2 (no abstract at either service), 5.1 and 5.6 (this paper's own estimates; `johnson2003` and `vaitilingom2012` unread), 9.2 (this paper's own reasoning).~~ **Version 5.82: three.** Clue 1.2 is found. For 5.1 and 5.6 the abstracts are withheld by the publisher (**[blocked]**, four routes tried); 9.2 cites nothing and is this paper's reasoning, so *not compared* is its right mark and not a debt.
 - **[work] Two cited entries without an identifier:** `barrick2023` (above) and `ictv2026`, which is a database release.
 - **[work] The snapshot of the bibliography check** predates the DOIs added since version 5.57 and counts them as unseen.
 - **[work] Questions with no measurement yet:** Q-047 (no clade assembled; a prediction is recorded), Q-040, Q-038, Q-048. Q-046 lacks the cultivar of the experiment and an exact 16-nucleotide run, and Section 23.1 is not yet extended with its two halves.

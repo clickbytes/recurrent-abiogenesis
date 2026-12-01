@@ -32,4 +32,4 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 
 ## Against the source
 
-Not compared: the figure is this paper's own estimate, and `johnson2003` carries no reading level and no text of it is held.
+Not compared: the figure is this paper's own estimate, and `johnson2003` carries no reading level and no text of it is held. Looked for again in version 5.82: OpenAlex holds no abstract for it, and the Semantic Scholar service answers that the abstract has been withheld by the publisher; Europe PMC has no record and Crossref no abstract. The article is not open. The source stays unread, by four routes.

@@ -46,11 +46,11 @@
   "statement": {
     "by_state": {
       "clue": {
-        "found": 45,
+        "found": 46,
         "found in part": 32,
         "differs": 0,
         "not found": 0,
-        "not compared": 4
+        "not compared": 3
       },
       "record": {
         "found": 5,
@@ -68,7 +68,7 @@
       }
     },
     "phrases": [
-      "found for 45, found in part for 32 and not compared for 4",
+      "found for 46, found in part for 32 and not compared for 3",
       "Of the eight clues that discriminate, four are found and four found in part",
       "the statement is found for 5, found in part for 11, differs for 1, not found for 1 and not compared for 3",
       "the statement is found for 26, found in part for 8 and not compared for 18"

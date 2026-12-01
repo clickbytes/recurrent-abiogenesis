@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 227 of the 258 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 228 of the 258 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 35 |
-| `abstract` | 155 |
+| `abstract` | 156 |
 | `search extract` | 13 |
 | `secondary` | 24 |
-| `unstated` | 31 |
+| `unstated` | 30 |
 
 ## Entries
 
@@ -232,7 +232,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`schopf2015`** — Schopf, J. W. et al. (2015). Sulfur-cycling fossil bacteria from the 1.8-Ga Duck Creek Formation provide promising evidence of evolution's null hypothesis. Proc. Natl. Acad. Sci. USA 112, 2087-2092. `[abstract]`
 - **`schulz2017`** — Schulz, F. et al. (2017). Giant viruses with an expanded complement of translation system components. Science 356, 82-85.
 - **`schuster1994`** — Schuster, P., Fontana, W., Stadler, P. F. and Hofacker, I. L. (1994). From sequences to shapes and back: a case study in RNA secondary structures. Proc. R. Soc. B 255, 279-284. `[abstract]`
-- **`sherwoodlollar2021`** — Sherwood Lollar, B. et al. (2021). A window into the abiotic carbon cycle. Geochim. Cosmochim. Acta 294, 295-314. (dagger)
+- **`sherwoodlollar2021`** — Sherwood Lollar, B. et al. (2021). A window into the abiotic carbon cycle. Geochim. Cosmochim. Acta 294, 295-314. (dagger) `[abstract]`
 - **`shulgina2021`** — Shulgina, Y. and Eddy, S. R. (2021). A computational screen for alternative genetic codes in over 250,000 genomes. eLife 10, e71402. `[full text]`
 - **`sober2002`** — Sober, E. and Steel, M. (2002). Testing the hypothesis of common ancestry. J. Theor. Biol. DOI 10.1006/jtbi.2002.3086. (Abstract. Likelihood of common against separate ancestry and the loss of information with time.) `[abstract]`
 - **`starnawski2017`** — Starnawski, P. et al. (2017). Microbial community assembly and evolution in subseafloor sediment. Proc. Natl. Acad. Sci. USA 114, 2940-2945. `[abstract]`

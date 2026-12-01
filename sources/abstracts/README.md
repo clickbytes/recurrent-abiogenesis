@@ -36,4 +36,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 **A route for open full texts, found in version 5.71.** The Europe PMC endpoint `.../rest/PMCID/fullTextXML` returned HTTP 500 for PMC11908502 on 1 December 2026, twice; NCBI E-utilities returned the same article at `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMCID&rettype=xml`. Try it before declaring an open full text out of reach.
 
+**A fourth route for abstracts, found in version 5.82.** For journals Europe PMC does not index, the Semantic Scholar Graph API (`https://api.semanticscholar.org/graph/v1/paper/DOI:...?fields=title,abstract,year`) returned an abstract that Europe PMC, Crossref and OpenAlex did not hold (`sherwoodlollar2021`). For two other articles of the same publisher it answered that the abstract is withheld. `three-elsevier-2026-12-01.json` keeps the answers of both services.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

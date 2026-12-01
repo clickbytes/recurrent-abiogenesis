@@ -1,0 +1,147 @@
+{
+ "openalex": {
+  "johnson2003": {
+   "abstract": "",
+   "doi": "10.1016/s0012-821x(03)00545-4",
+   "oa": false,
+   "oa_url": null,
+   "openalex": "https://openalex.org/W2147550006",
+   "title": "Fluxes of fluid and heat from the oceanic crustal reservoir",
+   "year": 2003
+  },
+  "sherwoodlollar2021": {
+   "abstract": "",
+   "doi": "10.1016/j.gca.2020.11.026",
+   "oa": true,
+   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0016703720307018",
+   "openalex": "https://openalex.org/W3107680950",
+   "title": "A window into the abiotic carbon cycle – Acetate and formate in fracture waters in 2.7 billion year-old host rocks of the Canadian Shield",
+   "year": 2020
+  },
+  "vaitilingom2012": {
+   "abstract": "",
+   "doi": "10.1016/j.atmosenv.2012.03.072",
+   "oa": false,
+   "oa_url": null,
+   "openalex": "https://openalex.org/W2071699556",
+   "title": "Long-term features of cloud microbiology at the puy de Dôme (France)",
+   "year": 2012
+  }
+ },
+ "semantic_scholar": {
+  "johnson2003": {
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "2237650768",
+     "name": "H. Johnson"
+    },
+    {
+     "authorId": "2173839",
+     "name": "M. Pruis"
+    }
+   ],
+   "openAccessPdf": {
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0012-821X(03)00545-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0012-821X(03)00545-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+    "license": null,
+    "status": "CLOSED",
+    "url": ""
+   },
+   "paperId": "3a7bd775889d2f7fa92d1efd71d0d501b26cd29d",
+   "title": "Fluxes of fluid and heat from the oceanic crustal reservoir",
+   "year": 2003
+  },
+  "sherwoodlollar2021": {
+   "abstract": "Abstract The recent expansion of studies at hydrothermal submarine vents from investigation of abiotic methane formation to include abiotic production of organics such acetate and formate, and rising interest in processes of abiotic organic synthesis on the ocean-world moons of Saturn and Jupiter, have raised interest in potential Earth analogs for investigation of prebiotic/abiotic processes to an unprecedented level. The deep continental subsurface provides an attractive target to identify analog environments where the influence of abiotic carbon cycling may be investigated, particularly in hydrogeological isolated fracture fluids where the products of chemical water-rock reactions have been less overprinted by the biogeochemical signatures of the planet’s surficial water and carbon cycles. Here we report, for the first time, a comprehensive set of concentration measurements and isotopic signatures for acetate and formate, as well as the dissolved inorganic and organic carbon pools, for saline fracture waters naturally flowing 2.4 km below surface in 2.7 billion year-old rocks on the Canadian Shield. These geologically ancient fluids at the Kidd Creek Observatory were the focus of previous investigations of fracture fluid geochemistry, microbiology and noble gas-derived residence times. Here we show the fracture waters of Kidd Creek contain high concentrations of both acetate and formate with concentrations from 1200 to 1900 µmol/L, and 480 to 1000 µmol/L, respectively. Acetate and formate alone account for more than 50% to 90% of the total DOC – providing a very simple “organic soup”. The unusually elevated concentrations and profoundly 13C-enriched nature of the acetate and formate suggest an important role for abiotic organic synthesis in the deep carbon cycle at this hydrogeologically isolated site. A variety of potential abiotic production reactions are discussed, including a radiolytically driven H, S and C deep cycle that could provide a mechanism for sustaining deep subsurface habitability. Scientific discoveries are beginning to reveal that organic-producing reactions that would have prevailed on Earth before the rise of life, and that may persist today on planets and moons such as Enceladus, Europa and Titan, can be accessed in some specialized geologic settings on Earth that provide valuable natural analog environments for the investigation of abiotic organic chemistry outside the laboratory.",
+   "authors": [
+    {
+     "authorId": "8239253",
+     "name": "B. Sherwood Lollar"
+    },
+    {
+     "authorId": "37642154",
+     "name": "V. Heuer"
+    },
+    {
+     "authorId": "11152524",
+     "name": "J. McDermott"
+    },
+    {
+     "authorId": "31592678",
+     "name": "S. Tille"
+    },
+    {
+     "authorId": "40540874",
+     "name": "O. Warr"
+    },
+    {
+     "authorId": "49739153",
+     "name": "J. Moran"
+    },
+    {
+     "authorId": "6531808",
+     "name": "J. Telling"
+    },
+    {
+     "authorId": "3705659",
+     "name": "K. Hinrichs"
+    }
+   ],
+   "openAccessPdf": {
+    "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.gca.2020.11.026?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.gca.2020.11.026, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+    "license": null,
+    "status": "BRONZE",
+    "url": "https://www.sciencedirect.com/science/article/am/pii/S0016703720307018"
+   },
+   "paperId": "6d508885d45cfe1184f6beb5687dc10dc124d911",
+   "title": "A window into the abiotic carbon cycle – Acetate and formate in fracture waters in 2.7 billion year-old host rocks of the Canadian Shield",
+   "year": 2020
+  },
+  "vaitilingom2012": {
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "35414412",
+     "name": "M. Vaïtilingom"
+    },
+    {
+     "authorId": "90288925",
+     "name": "E. Attard"
+    },
+    {
+     "authorId": "2405324826",
+     "name": "Nicolas Gaiani"
+    },
+    {
+     "authorId": "8937673",
+     "name": "M. Sancelme"
+    },
+    {
+     "authorId": "7752467",
+     "name": "L. Deguillaume"
+    },
+    {
+     "authorId": "88618894",
+     "name": "A. Flossmann"
+    },
+    {
+     "authorId": "2278034",
+     "name": "P. Amato"
+    },
+    {
+     "authorId": "95415795",
+     "name": "A. Delort"
+    }
+   ],
+   "openAccessPdf": {
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ATMOSENV.2012.03.072?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ATMOSENV.2012.03.072, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+    "license": null,
+    "status": "CLOSED",
+    "url": ""
+   },
+   "paperId": "9b75c969b2261ea7ffc853c003de9b5b8714dc1f",
+   "title": "Long-term features of cloud microbiology at the puy de Dôme (France)",
+   "year": 2012
+  }
+ }
+}
