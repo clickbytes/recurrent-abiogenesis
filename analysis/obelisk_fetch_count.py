@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""Fetch runs of PRJNA398089 whole and keep every read that holds an exact 31-mer of Obelisk-alpha.
+
+Question Q-001. This is the step that versions 5.18 and 5.20 ran by hand and that
+analysis/obelisk-appearance/reads/README.md describes as having run outside any script. It is here so
+that the next test, whose prediction is written in Q-001 in the section of version 5.79, can be run
+and repeated from one command.
+
+What it does, for each run named on the command line:
+  1. asks the ENA file report for the run's read files, their sizes and MD5 sums;
+  2. fetches each file in one piece, with no resume, and compares its MD5 with the archive's before
+     anything is read from it (a resumed download gave a right size and a wrong MD5 in versions 5.18
+     and 5.20);
+  3. keeps every read whose sequence holds an exact 31-mer of the element, with its header line:
+         gzip -dc FILE | grep -B1 -F -f seeds.txt > matching/RUN_M.txt
+     run as two processes joined by a pipe and not through a shell;
+  4. appends the file's size and MD5, as fetched and as the archive gives them, to WORK/files_new.tsv,
+     in the columns of analysis/obelisk-appearance/reads/files.tsv, and deletes the read file.
+It counts nothing and decides nothing. The counting is analysis/obelisk_read_count.py, once the runs are
+added to its list and the rows of files_new.tsv to files.tsv.
+
+Two ways this failed on 1 December 2026 before it was a script, kept here because each would fail again:
+  * one run of the sixteen, SRR5949424, has a single read file in the archive and not a pair. Its file
+    is kept as mate 1 and no mate 2 is written, so that a file that does not exist is not recorded as
+    an empty one;
+  * a bare `bash` started from Python on this machine is not the shell the pipeline was written for, and
+    six files were fetched and verified with no output written for any. gzip and grep are therefore
+    found on the path and called directly, and --self-test runs the pipe on a constructed file.
+
+Inputs: analysis/obelisk-appearance/reads/alpha_sanguinis.fa (the reference). Network: the ENA portal
+API and ftp.sra.ebi.ac.uk over HTTPS. Needs gzip and grep on the path. The read files are large
+(about 0.3 to 1.8 GB a run) and are never written inside the repository: WORK must be outside it.
+
+    python analysis/obelisk_fetch_count.py --work DIR RUN [RUN ...]
+    python analysis/obelisk_fetch_count.py --self-test       a constructed file, labelled as such
+"""
+import csv
+import gzip
+import hashlib
+import io
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import threading
+import time
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import obelisk_read_count as orc  # noqa: E402
+
+MATCH = os.path.join(HERE, "obelisk-appearance", "reads", "matching")
+UA = {"User-Agent": "recurrent-abiogenesis-read-count/1.0"}
+LOCK = threading.Lock()
+COLUMNS = ["run", "mate", "bytes_fetched", "md5_fetched", "bytes_archive", "md5_archive", "read_count"]
+
+
+def tools():
+    found = {name: shutil.which(name) for name in ("gzip", "grep")}
+    missing = [n for n, p in found.items() if not p]
+    if missing:
+        raise SystemExit("not on the path: %s" % ", ".join(missing))
+    return found["gzip"], found["grep"]
+
+
+def keep_matching(gz_path, seeds_path, out_path):
+    """gzip -dc | grep -B1 -F -f seeds, as two processes. Returns (gzip's exit, grep's exit)."""
+    gzip_exe, grep_exe = tools()
+    with open(out_path, "wb") as out:
+        p1 = subprocess.Popen([gzip_exe, "-dc", gz_path], stdout=subprocess.PIPE)
+        p2 = subprocess.Popen([grep_exe, "-B1", "-F", "-f", seeds_path], stdin=p1.stdout, stdout=out)
+        p1.stdout.close()
+        rc_grep = p2.wait()
+        rc_gzip = p1.wait()
+    return rc_gzip, rc_grep
+
+
+def write_seeds(path):
+    seeds = sorted(orc.seeds_of(orc.reference()))
+    io.open(path, "w", encoding="ascii", newline="\n").write("\n".join(seeds) + "\n")
+    return len(seeds)
+
+
+def file_report(run):
+    url = ("https://www.ebi.ac.uk/ena/portal/api/filereport?accession=%s&result=read_run"
+           "&fields=run_accession,fastq_ftp,fastq_bytes,fastq_md5,read_count&format=tsv" % run)
+    text = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read().decode("utf-8")
+    rows = list(csv.DictReader(io.StringIO(text), delimiter="\t"))
+    if len(rows) != 1 or rows[0]["run_accession"] != run:
+        raise SystemExit("%s: the archive returned %d rows" % (run, len(rows)))
+    return rows[0]
+
+
+def jobs_of(report):
+    """(run, mate, url, bytes, md5, read_count) for each read file. A single file is mate 1."""
+    out = []
+    for url, size, md5 in zip(report["fastq_ftp"].split(";"), report["fastq_bytes"].split(";"), report["fastq_md5"].split(";")):
+        name = url.rsplit("/", 1)[1]
+        mate = name.rsplit("_", 1)[1].split(".")[0] if "_" in name else "1"
+        if mate not in ("1", "2"):
+            raise SystemExit("%s: a read file this script does not know how to name: %s" % (report["run_accession"], name))
+        out.append((report["run_accession"], mate, "https://" + url, int(size), md5, report["read_count"]))
+    return out
+
+
+def fetch(url, path, md5_archive, log):
+    for attempt in range(4):
+        digest, n = hashlib.md5(), 0
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r, open(path, "wb") as out:
+                while True:
+                    chunk = r.read(1 << 20)
+                    if not chunk:
+                        break
+                    out.write(chunk)
+                    digest.update(chunk)
+                    n += len(chunk)
+            if digest.hexdigest() == md5_archive:
+                return n, digest.hexdigest()
+            log("MD5 differs for %s, attempt %d: %s against the archive's %s, %d bytes" % (os.path.basename(path), attempt + 1, digest.hexdigest(), md5_archive, n))
+        except Exception as e:  # a dropped connection is retried whole, never resumed
+            log("fetch of %s failed, attempt %d: %s" % (os.path.basename(path), attempt + 1, e))
+        time.sleep(10)
+    return None, None
+
+
+def run_all(work, runs):
+    work = os.path.abspath(work)
+    if os.path.commonpath([work, os.path.dirname(HERE)]) == os.path.dirname(HERE):
+        raise SystemExit("WORK must be outside the repository: the read files are large and are not kept")
+    os.makedirs(work, exist_ok=True)
+    seeds_path = os.path.join(work, "seeds.txt")
+    n_seeds = write_seeds(seeds_path)
+    tools()
+
+    def log(message):
+        with LOCK:
+            with io.open(os.path.join(work, "progress.log"), "a", encoding="utf-8") as fh:
+                fh.write("%s %s\n" % (time.strftime("%H:%M:%S"), message))
+
+    jobs = []
+    for run in runs:
+        jobs += jobs_of(file_report(run))
+    log("start: %d files of %d runs, %.2f GB, %d seeds" % (len(jobs), len(runs), sum(j[3] for j in jobs) / 1e9, n_seeds))
+    tsv = os.path.join(work, "files_new.tsv")
+    if not os.path.exists(tsv):
+        io.open(tsv, "w", encoding="utf-8", newline="\n").write("\t".join(COLUMNS) + "\n")
+
+    def job(j):
+        run, mate, url, size, md5, read_count = j
+        out = os.path.join(MATCH, "%s_%s.txt" % (run, mate))
+        marker = os.path.join(work, "%s_%s.done" % (run, mate))
+        if os.path.exists(out) and os.path.exists(marker):
+            return
+        gz = os.path.join(work, "%s_%s.fastq.gz" % (run, mate))
+        got, digest = fetch(url, gz, md5, log)
+        if got is None:
+            log("FAILED to fetch %s_%s" % (run, mate))
+            return
+        rc_gzip, rc_grep = keep_matching(gz, seeds_path, out)
+        os.remove(gz)
+        if rc_gzip != 0 or rc_grep not in (0, 1):   # grep returns 1 when nothing matches, which is a result
+            os.remove(out)
+            log("FAILED to count %s_%s: gzip %d, grep %d" % (run, mate, rc_gzip, rc_grep))
+            return
+        with LOCK:
+            with io.open(tsv, "a", encoding="utf-8", newline="\n") as fh:
+                fh.write("\t".join([run, mate, str(got), digest, str(size), md5, read_count]) + "\n")
+        open(marker, "w").close()
+        log("done %s_%s, %d bytes kept" % (run, mate, os.path.getsize(out)))
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(job, jobs))
+    log("finished")
+    print("See %s and %s. Add the rows to files.tsv and the runs to obelisk_read_count.py." % (tsv, os.path.join(work, "progress.log")))
+
+
+def self_test():
+    """A constructed file, not data: one read that holds a 31-mer of the element and two that do not."""
+    ref = orc.reference()
+    hit, miss = ref[100:200], "ACGT" * 25
+    bad = 0
+    with tempfile.TemporaryDirectory() as d:
+        seeds_path = os.path.join(d, "seeds.txt")
+        write_seeds(seeds_path)
+        gz, out = os.path.join(d, "t.fastq.gz"), os.path.join(d, "t_1.txt")
+        with gzip.open(gz, "wt", newline="\n") as fh:
+            fh.write("@r1/1\n%s\n+\n%s\n@r2/1\n%s\n+\n%s\n@r3/1\n%s\n+\n%s\n" % (miss, "I" * 100, hit, "I" * 100, miss, "I" * 100))
+        rcs = keep_matching(gz, seeds_path, out)
+        kept = orc.kept_reads(out)
+        text = io.open(out, encoding="utf-8", newline="").read()
+        with gzip.open(gz, "wt", newline="\n") as fh:
+            fh.write("@r1/1\n%s\n+\n%s\n" % (miss, "I" * 100))
+        rcs_empty = keep_matching(gz, seeds_path, out)
+        empty_size = os.path.getsize(out)
+    single = jobs_of({"run_accession": "SRR1", "fastq_ftp": "host/x/SRR1.fastq.gz", "fastq_bytes": "5", "fastq_md5": "m", "read_count": "1"})
+    pair = jobs_of({"run_accession": "SRR1", "fastq_ftp": "host/x/SRR1_1.fastq.gz;host/x/SRR1_2.fastq.gz", "fastq_bytes": "5;6", "fastq_md5": "m;n", "read_count": "1"})
+    checks = [("the matching read is kept and the other two are not", rcs == (0, 0) and kept == [("@r2/1", hit)]),
+              ("the kept file has no carriage returns", "\r" not in text),
+              ("a file with no matching read gives an empty file and grep's exit 1", rcs_empty == (0, 1) and empty_size == 0),
+              ("a run with one read file is mate 1 and has no mate 2", [j[1] for j in single] == ["1"]),
+              ("a run with a pair is mates 1 and 2", [j[1] for j in pair] == ["1", "2"])]
+    for name, good in checks:
+        print("  %s %s" % ("ok  " if good else "FAIL", name))
+        bad += not good
+    print("Self-test: %d of %d constructed cases as expected." % (len(checks) - bad, len(checks)))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    if "--self-test" in args:
+        sys.exit(self_test())
+    if len(args) < 3 or args[0] != "--work":
+        raise SystemExit(__doc__)
+    run_all(args[1], args[2:])

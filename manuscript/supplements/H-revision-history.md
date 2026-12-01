@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.80
+
+| Change | Cut |
+| --- | --- |
+| **The pass is closed on the author's word, with the central measurement's next step predicted and not run.** The fetch of the sixteen runs was started three times: once stopped by a run with a single read file, once by a shell that wrote no output for six verified files, and once stopped after nine minutes to close. Nothing is counted and the prediction of version 5.79 stands untested; what was seen before the stop, one run empty and the control's first file holding reads, is said and not recorded as a result. The driver is now a script in the repository with a self-test, and Q-001 gives the command | neutral |
+| `TODO.md` ends with one list of everything left: what waits for the author, what this project can do unaided, and what is blocked | neutral |
+
 #### Version 5.79
 
 | Change | Cut |

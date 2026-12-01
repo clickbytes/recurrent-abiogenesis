@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.79**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.80**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -992,4 +992,39 @@ Six are found (3.5, 1.3, 11.5, 2.5, 4.4, 10.5). Four stay found in part (1.6, 8.
 
 ## The next step of Q-001, predicted and not yet run (version 5.79)
 
-- **[work] Sixteen runs to fetch and count,** 14.5 GB: ten zeros of the survey's table and six donors it does not list. The prediction and what each failure overturns are in Q-001, in the section of version 5.79. **Left unresolved if this stops here:** the fetch has been started or not, and no count exists until `analysis/obelisk-appearance/reads/matching/` holds the files and `analysis/obelisk_read_count.py` lists the runs.
+- **[work, started and stopped in version 5.80; see the last section] Sixteen runs to fetch and count,** 14.5 GB: ten zeros of the survey's table and six donors it does not list. The prediction and what each failure overturns are in Q-001, in the section of version 5.79. **Left unresolved if this stops here:** the fetch has been started or not, and no count exists until `analysis/obelisk-appearance/reads/matching/` holds the files and `analysis/obelisk_read_count.py` lists the runs.
+
+
+## Where this pass stops, and everything that is left (version 5.80)
+
+Closed on 1 December 2026 on the author's instruction: *close what we have, write the rest into the list*. This section is the one place to read; the sections above it are the record of how each item got here.
+
+### Started and not finished
+
+- **[work] The next step of the central measurement (Q-001).** Sixteen runs, 14.5 GB: ten zeros of the survey's table and six donors it does not list. The prediction is committed (version 5.79) and untested. The fetch was started three times and stopped; nothing is counted. To complete: `python analysis/obelisk_fetch_count.py --work WORK SRR5950426 SRR5950375 SRR5950383 SRR5963925 SRR5950464 SRR5950281 SRR5950429 SRR5949267 SRR5950332 SRR5950460 SRR5950270 SRR5949424 SRR5950295 SRR5949484 SRR5949159 SRR5950289`, about three hours, then the steps listed in Q-001 under version 5.80. **Do not write the result before the four parts of the prediction are set beside it.**
+
+### Waiting for the author
+
+- **[decide] Who reads the register a second time.** `python life.py grader > sheet.md` prints the blind sheet, `--key` the authors' grading for afterwards. Until someone does, Figure 8 and every count from the register are self-assessment.
+- **[decide] Whether D-0034 stands.** One event in the closed-vessel experiment (Q-022) is a first product used as a template for a second round; joining of supplied RNAs is counted apart. Proposed by the assistant, not confirmed.
+- **[decide] A DOI for the repository on Zenodo, and preregistration of the Q-001 analysis.** Not done; it puts the work in front of others and cannot be undone.
+- **[decide] `vallejomarin2015`.** The paper identified (Evolution 69, 1487) disagrees with the locator the entry held (New Phytol. 206, 1115). Which was meant?
+- **[decide] `barrick2023`.** Clue 8.9 states a power-law fit over more than 75,000 generations; no paper found holds that figure.
+- Of the 23 decisions put together in version 5.45, all are answered except these: 9 (needs a person), 17 (proposed, above) and 20 (above).
+
+### What this project can do unaided
+
+- **[work] The wording of the hits of steps 1 and 2 in Section 18.1.** Both are met by a rate or an age alone (version 5.64). Changing a criterion is a decision of its own.
+- **[work] Eighteen clues found on an abstract that cite an open full text** (`python analysis/open_fulltext_survey.py` lists them). Nothing in them is missing; the reading would confirm the details.
+- **[work] Four clues found in part whose full text is held and did not settle them:** 1.6 (which of five glasses gave the product), 5.5 (*soon after the Earth became habitable* is our inference), 8.4 (the 60 days; the article is not open), 8.5 (the 4,000 to 8,500 years; its source is not open).
+- **[work] Four clues not compared:** 1.2 (no abstract at either service), 5.1 and 5.6 (this paper's own estimates; `johnson2003` and `vaitilingom2012` unread), 9.2 (this paper's own reasoning).
+- **[work] Two cited entries without an identifier:** `barrick2023` (above) and `ictv2026`, which is a database release.
+- **[work] The snapshot of the bibliography check** predates the DOIs added since version 5.57 and counts them as unseen.
+- **[work] Questions with no measurement yet:** Q-047 (no clade assembled; a prediction is recorded), Q-040, Q-038, Q-048. Q-046 lacks the cultivar of the experiment and an exact 16-nucleotide run, and Section 23.1 is not yet extended with its two halves.
+- **[work] The falsifiers** of the 81 clues and of the twelve open threads (Q-030), which the author's decision not to add a kind of record left standing.
+
+### Blocked
+
+- **[blocked] Full texts that are not open:** 31 cited sources in PubMed Central under a licence that does not give the body, and 34 not there. A browser session or institutional access.
+- **[blocked] The series GSE63586,** whose metadata contradict themselves; only its depositors can say which experiment it is.
+- **[blocked] Everything that needs a laboratory or the field** is in Supplement J, and the paper says in Section 19.2 that none of it was done.
