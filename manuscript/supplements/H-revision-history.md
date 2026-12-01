@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.94
+
+| Change | Cut |
+| --- | --- |
+| **The step of the central measurement that is running had less power than it needs, and a second stage is added before any count is seen.** On the author's instruction to do it with the best power known. Six unlisted donors would find a tenth of carriers with a probability below a half; with 24 more, drawn by a seeded rule and recorded now, it is 0.95, and an empty result bounds the carriers below 10 percent. The run on which the one appearance rests is the shallowest of the sixteen: if it is empty there remains about one chance in three that a level like the lowest seen elsewhere was missed, which is written down before the run is read | neutral |
+
 #### Version 5.93
 
 | Change | Cut |
