@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 22 | work can start now |
-| `proposed` | 8 | raised, not yet argued in the manuscript |
+| `proposed` | 15 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-47 of 161 steps complete across 38 questions.
+47 of 195 steps complete across 45 questions.
 
 ## The dependency graph
 
@@ -38,6 +38,12 @@ Q-023  Do the laboratory products share a recognisable property?
   └─ unblocks Q-024  Does the density of a competence signature predict where…
 Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-020  Which presences and absences in the public data can be…
+Q-042  What is the longest functional structure recoverable twice from…
+  └─ unblocks Q-038  Inside a group joined by its form, is the members'…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
+Q-044  For every lineage with both an assumed and a measured age, what is…
+  └─ unblocks Q-008  Has the rate ever been zero?
+  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-013  Are species boundaries in the simplest organisms set by data or by a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
@@ -46,6 +52,14 @@ Q-031  On a soda lake shore watched through one re-flooding, does a…
   └─ unblocks Q-026  What is the effective exposure of every search ever run?
 Q-032  Has any single particle or microgel been watched keeping an activity…
   └─ unblocks Q-029  Does conditional replication make this paper's category of…
+Q-040  Which features shared by all known life follow from chemistry, and…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
+Q-041  How hard has anyone looked for a genetic code that does not derive…
+  └─ unblocks Q-040  Which features shared by all known life follow from…
+Q-043  Is being left unplaced a property of the object or of the effort…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
+Q-045  Of the candidates closed against a separate origin, what closed…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
@@ -430,6 +444,38 @@ Closes when: For every pair of consecutive master species lists of the Internati
 
 Full entry: [`questions/Q-037.md`](questions/Q-037.md)
 
+### [ ] Q-042 · What is the longest functional structure recoverable twice from independent random pools?
+
+**proposed** · threads T-12 · unblocks Q-038, Q-039
+
+Closes when: Independent in vitro selections from separate random pools, run for a defined activity, with the longest structure recovered more than once reported as a length. Published selections may already supply part of it: every selection that recovered a known motif from a random pool is one trial, and…
+
+- [ ] The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one
+- [ ] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion
+- [ ] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly
+- [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
+- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
+
+> ⚠ A structure recovered twice from random pools under selection is recovered under conditions chosen to recover it. Nature has no experimenter, and a threshold measured this way is an upper bound on what convergence can reach, not a statement that it reaches it anywhere. And a length is not a diagnosis. Even above the threshold, a shared structure at 400 nucleotides is consistent with descent as well as with…
+
+Full entry: [`questions/Q-042.md`](questions/Q-042.md)
+
+### [ ] Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
+
+**proposed** · threads T-10 · unblocks Q-008, Q-039
+
+Closes when: A table, one row per lineage, with: - the **assumed** age in circulation and the publication it comes from; - the **calibration chain** behind it, to its anchor: a fossil of a host, a geological event, a rate borrowed from another domain of life, or another molecular estimate. Section 13.2 already…
+
+- [ ] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side
+- [ ] For each, the assumed age and its publication, read at least as an abstract
+- [ ] Each calibration chain followed to its anchor, and the anchor's kind recorded; chains with no independent anchor counted
+- [ ] The ratio reported per lineage and as a distribution, with the direction of each
+- [ ] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it
+
+> ⚠ The set of lineages with a measured age is small and selected: material is dated where it survives and where someone looked, which is pathogens of humans and their hosts. A ratio measured on that set does not transfer to a viroid, and the entities this paper cares about are precisely those with neither an assumed nor a measured age. For them the answer is already known and is not a ratio: no age at all. And Section…
+
+Full entry: [`questions/Q-044.md`](questions/Q-044.md)
+
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
 **proposed** · threads T-13 · unblocks Q-001
@@ -491,6 +537,69 @@ Closes when: - A published single-object time series with activity and compositi
 > ⚠ Both findings quoted above are **at second hand**: the cobalt result from another agent's report, and the model from a branch audit that this repository has still not integrated. Nothing in this question has been read in full here, and the first step is to fix that rather than to build on it. And an object that keeps an activity through material exchange is a long way from the paper's claim. Adsorption, slow…
 
 Full entry: [`questions/Q-032.md`](questions/Q-032.md)
+
+### [ ] Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
+
+**proposed** · threads T-12, T-07 · unblocks Q-039 · blocked by Q-041
+
+Closes when: Each shared feature placed in one of three classes, with the source that places it: - **forced**: a second beginning in this biosphere would arrive at it, and its presence is no evidence of descent - **contingent**: alternatives exist or are demonstrated, so its presence is evidence of descent -…
+
+- [ ] The table above completed from the records, every cell citing an entry, and marked where the cell is this paper's inference
+- [ ] For each feature in the contingent class: what a second beginning doing it differently would look like in data already held, and which step of the programme would see it
+- [ ] Section 15.2's table given a source per row, or marked as the authors' judgement
+- [ ] The handedness row carried into Q-006 as the measurement it needs: an enantiomeric measurement on an environmental polymer fraction, which Q-006 holds as a step and nobody has reported
+
+> ⚠ **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common…
+
+Full entry: [`questions/Q-040.md`](questions/Q-040.md)
+
+### [ ] Q-041 · How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?
+
+**proposed** · threads T-06, T-07 · unblocks Q-040
+
+Closes when: For the methods that have surveyed codes at scale, taken from their own publications: 1. **What the method takes as given.** Whether it assumes the standard assignment of any codon, the standard set of twenty amino acids, the standard start and stop, or homology to known proteins. 2. **What it…
+
+- [ ] The two or three methods that have surveyed codes at scale identified, with the publications read at least as abstracts
+- [ ] For each: what it assumes, recorded in its authors' words
+- [ ] Whether any publication reports what the method does with sequence that has no detectable homology
+- [ ] Section 2.2's sentence narrowed to what the search supports, or confirmed as written, and the result marked in clue 4.4 under `Against the source`
+- [ ] The spike-in form, if it is cheap: a constructed sequence under a code with no standard assignments, run through a published pipeline, recording what it returns
+
+> ⚠ This asks about a detection limit, so a positive answer gives a weaker statement and not a candidate. It would say that the absence of unrelated codes is partly a property of how codes are read, which is Line 6's argument and proves nothing about what is there. And the question cuts against this paper too. If a code outside the standard one cannot be read, then the paper's own hope of recognising a second lineage…
+
+Full entry: [`questions/Q-041.md`](questions/Q-041.md)
+
+### [ ] Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
+
+**proposed** · threads T-13, T-04 · unblocks Q-039
+
+Closes when: From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. **The unplaced set per release**, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. **Its fate**: of the species…
+
+- [ ] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated
+- [ ] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated
+- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names
+- [ ] Whether the unplaced set is concentrated in small replicators or spread across the catalogue
+- [ ] The consequence written into Section 21, including the case where the set empties steadily
+
+> ⚠ One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge. And an object's placement is not a claim about its origin, which D-0008…
+
+Full entry: [`questions/Q-043.md`](questions/Q-043.md)
+
+### [ ] Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
+
+**proposed** · threads T-13, T-14 · unblocks Q-039
+
+Closes when: For each of the seven, from the record of how it was closed: 1. **What closed it**: a relative found by sequence, a relative found by structure, a control that reproduced the result without life, a reanalysis of the original data, or a direct observation of descent. 2. **Whether the method…
+
+- [ ] The seven identified by name from Supplement D.5 and Section 19.2, with the version that closed each
+- [ ] For each, the four points above filled from the record and from the source that closed it
+- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
+- [ ] Any closure that no outcome could have failed marked as a decision rather than a test
+- [ ] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out
+
+> ⚠ This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases. And the asymmetry runs the other way too. Three of the seven…
+
+Full entry: [`questions/Q-045.md`](questions/Q-045.md)
 
 ### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 
@@ -557,6 +666,24 @@ Closes when: For one group joined by form, a statement of whether the likeness o
 > ⚠ Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a…
 
 Full entry: [`questions/Q-038.md`](questions/Q-038.md)
+
+### [ ] Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
+
+**proposed** · threads T-13, T-12 · blocked by Q-040, Q-042, Q-043, Q-044, Q-045, Q-038
+
+Where it stands: Proposed, with no pass of its own. The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037. The obelisks are the obvious first row, and the run of Q-037 shows the second link does not hold for the viroids: the catalogue…
+
+Closes when: A table of the objects in the register and the index, each against the four links, with the entry that documents each link or the word *none*: 1. **Molecules shared**: the object uses the common bases, backbone and handedness. For most of the register this is documented and trivially true, and…
+
+- [ ] The four columns defined so that each can be filled only from a record or a publication, never from inference
+- [ ] The table filled for the 21 register records, with *none* where a link is undocumented
+- [ ] The same for the candidates of the index of objects placed at formation or maintenance
+- [ ] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more
+- [ ] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone
+
+> ⚠ This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning.…
+
+Full entry: [`questions/Q-039.md`](questions/Q-039.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 

@@ -502,6 +502,17 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.30
+
+| Change | Cut |
+| --- | --- |
+| **The route by which a recent beginning would be invisible is a conjunction of four claims, and this project had been arguing them one at a time.** The author asked on 1 December 2026 for the thesis to be extended as a construct of questions in branches. It is built as twenty questions in four branches and one check, of which thirteen were already here: the molecules are shared but their use may not be, the form would be familiar, the filing would be wrong, the age would be inherited. Q-039 is the keystone and holds the map: is there **one object** for which all four links are documented at once? Stated as a conjunction the route is falsifiable, which no single link is | neutral |
+| **Two measurements the programme has named since version 2.2 had no question holding them**, so nothing scheduled them and nothing recorded what they would cost: the convergence threshold, the longest structure recoverable twice from independent random pools (step 9, W15, now Q-042), and assumed age against measured age with each calibration chain (step 4, W6, now Q-044). Both can fail against the paper, and Q-042's likelier outcome does: a threshold well below 400 nucleotides would take the first two links away from every object this paper holds | against |
+| **Q-045 asks the question the author's hypothesis implies about this paper's own strongest evidence against itself.** Of seven candidates closed historically, none resolved in favour of a separate origin. If likeness can be arrived at twice, a closure that found a relative would close a convergent case the same way. The expected answer is that the number holds, and the question is recorded so that it cannot be used to explain the record away: a closure stands until something specific overturns it | neutral |
+| Q-040 and Q-041 enter the author's own addition, that all organisms share RNA and DNA: the material is shared and may be forced by chemistry, while the use of it, the code and the ribosome, is not. Clue 4.3 is the paper's own best case for it, one molecule taken up twice with two unrelated machines, inside a descent nobody disputes. Q-041 asks the detection question about the one concession the paper makes most completely, that every variant code examined derives from the standard one: a code with no standard assignments has no reference to be compared against | neutral |
+| Q-043 comes from a result of version 5.29 that nobody predicted: the catalogue does not file the viroids wrongly, it declines to file them. Is being unplaced a property of the object or of the effort spent on it, and does the unplaced set empty? If it empties steadily, Section 21's argument from empty categories is weaker than it reads | neutral |
+| Seven identifiers added in one version, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Each new question says why no existing question covers it, and two of the seven close a gap between the programme and the question graph rather than widening anything | neutral |
+
 #### Version 5.29
 
 | Change | Cut |
@@ -1366,10 +1377,11 @@ This supplement exists so that the physical work can be handed over, and so that
 | Bench | **Q-020** Which presences and absences in the public data can be trusted? | data |
 | Bench | **Q-022** In a closed vessel, what is the rate at which a product becomes a template for a second round? | author |
 | Bench | **Q-036** What stands next to each not-yet-living structure on the living side, and has any crossing between them been measured? | data |
+| Bench | **Q-042** What is the longest functional structure recoverable twice from independent random pools? | data |
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-16 of the 30 live questions need data alone. The 11 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+22 of the 37 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 

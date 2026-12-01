@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.29**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.30**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -494,3 +494,15 @@ After the author asked for the strongest reasoning the records allow, with error
 - **[work] The reports this pass could not find by its method.** A reference list holds what a review would cite. The search under the enzymologists' own words ran on 1 December 2026 and its answers were read by title only, eight to a query; Q-027 records them. Two candidates are unread (PMID 23541653 and PMID 30224735), and the literature on double-stranded RNA as an impurity of messenger RNA synthesis, 26 papers under one phrase, has not been read for whether any product is copied again. The search also gives `gholamalipour2018` the title and PMID its entry lacks.
 - **[work] The strongest case the records allow is written nowhere in the repository.** It was given to the author in conversation on 1 December 2026, in five steps with the mark of each, with the three places where assuming error helps and the four where it does not. Whether it belongs in the paper, beside Section 24, is the author's.
 - **[work] A PMID for the source of clue 2.3 turned up in the search for Q-027**: 41678588, a polymerase ribozyme that makes itself and its complement (Science, 2026). `gianni2026` carries no identifier and clue 2.3 is marked not compared. To be checked against the entry, and the clue then compared with the abstract.
+
+## Left open by the construct of version 5.30 (Q-039 to Q-045)
+
+The author asked on 1 December 2026 to extend the thesis as a construct of about twenty questions in branches. It is built, and Q-039 holds the map of all twenty. Seven are new; the other thirteen were already here. Nothing was measured in this version, and these are what the construct leaves.
+
+- **[work] Q-042 first, because it can take two links away.** The convergence threshold has a floor computable from published selections alone, without a bench: for every selection that recovered a known structure from a random pool, the length, the pool size and whether another selection recovered the same structure. If the floor is well below 400 nucleotides, the first two links of the construct fail for every object this paper holds, and Sections 15.2, 15.3 and 16.5 all weaken.
+- **[work] Q-043 is a report the script of Q-037 does not print.** It already follows every species between lists and counts unassignments per rank; the unplaced count per release, and the fate of each unplaced species, need no new input.
+- **[work] Section 15.2's table of where convergence stops carries no source per row.** It is this paper's own judgement and does not say so. Q-040 names it; until then the table should be marked.
+- **[decide] Whether the construct belongs in the paper.** Section 24 lists what would harden the hypothesis in seven kinds and does not state the conjunction. Putting Q-039's four links in Section 24.7, beside the two questions that would do most, is an editorial choice and the author's.
+- **[work] Q-045 has a first pass available from the records alone**: the seven closed candidates are in Supplement D.5 and Section 19.2, and what closed each is recorded. The length each sequence-based closure rested on is the one figure that needs the sources.
+- **[work] Seven questions were added and no clue, record or conjecture.** If any of these questions is answered in a way that bears on the hypothesis, the conjecture it supports or withdraws is W6, W7, W15, W17 or W21, and none of those was touched. Whether the construct needs a conjecture of its own, for the conjunction itself, is not decided.
+
