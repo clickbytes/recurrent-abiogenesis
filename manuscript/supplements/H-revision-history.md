@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.19
+
+| Change | Cut |
+| --- | --- |
+| **The register table was broken in every output, and nothing checked it.** Two records hold a table inside their own text on the level they were lowered to. The table was built by pouring each record's whole section into a cell, so those two rows had 18 and 26 cells under a header of 6. On a screen the table scrolled sideways; on paper it ran as a narrow strip for some thirty pages. A cell now holds the first paragraph and the rest is set out below the table, where the two tables inside it are tables. The build fails on any table with a row that differs from its header, and that has been seen to fail | against |
+| **The print rule of version 5.18.1 set narrow columns one letter to a line.** It was added to stop tables being cut off and was checked only by measuring that nothing overflowed. Found by looking at the pages, which 5.18.1 had not done. Corrected, and the convention that a print is looked at before it is called good is written down | against |
+| **Six figures the paper refers to do not exist.** Where Figures 2 to 7 would stand the manuscript holds a placeholder and a caption, and the placeholders printed their own markup. They print as bracketed notes now. The working list said three figures needed amending; it is six to be drawn | against |
+| The page gains a list of contents and named headings; the PDF gains page numbers, a running title and bookmarks. 155 pages, where the first print had 228 and the second 188 | neutral |
+| Figure 8: a mark too small to hold its number carried it above, on the rule of the row before, where it read as that row's. The number now stands at the mark's right | neutral |
+
 #### Version 5.18.1
 
 | Change | Cut |

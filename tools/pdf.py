@@ -146,7 +146,11 @@ def print_page(exe, html_path, pdf_path):
         args = [exe, "--headless", "--disable-gpu", "--no-first-run",
                 "--no-default-browser-check", "--disable-extensions",
                 "--user-data-dir=" + profile,
+                # no header or footer of the browser's own: the page numbers and
+                # the running title come from the page's print rules
                 "--no-pdf-header-footer", "--print-to-pdf-no-header",
+                # bookmarks from the headings, in browsers that can
+                "--generate-pdf-document-outline",
                 "--print-to-pdf=" + os.path.abspath(pdf_path), url]
         try:
             r = subprocess.run(args, capture_output=True, timeout=900)

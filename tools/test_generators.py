@@ -70,8 +70,20 @@ def test_claims(render=assemble.render_claims):
 
 def test_register():
     recs = records("register")
-    rows = rows_of(assemble.render_register())
+    # the table is the first block; what a record says beyond its first
+    # paragraph is set out after it and may hold tables of its own
+    rendered = assemble.render_register()
+    rows = rows_of(rendered.split("\n\n")[0])
     expect("register table: one row per record", sorted(r[0] for r in rows) == sorted(recs))
+    expect("register table: every row has the six cells of its header",
+           all(len(r) == 6 for r in rows),
+           "rows of %s cells" % sorted({len(r) for r in rows}))
+    for rid, (fm, body) in recs.items():
+        for name in ("Level", "Kill criterion"):
+            blocks = assemble.paragraphs(assemble.raw_section(body, name))
+            for block in blocks[1:]:
+                expect("register: what %s says under %s beyond its first paragraph is rendered"
+                       % (rid, name), block in rendered, block[:50])
     for r in rows:
         fm, body = recs.get(r[0], ({}, ""))
         expect("register table: level of %s" % r[0],
@@ -169,6 +181,24 @@ def test_brief():
     expect("brief: every decision listed", sorted(listed) == sorted(decisions))
 
 
+def test_tables_are_whole():
+    """Every table in the assembled documents has rows that match its header.
+
+    Until version 5.19 nothing asked this, and the register table carried two
+    rows of 18 and 26 cells under a header of 6 for as long as the records
+    behind them held tables of their own.
+    """
+    for name in ("paper.md", "supplements.md", "companion.md"):
+        ragged = assemble.ragged_tables(atoms.read_text(os.path.join(ROOT, "build", name)))
+        expect("build/%s: no table has a row that differs from its header" % name,
+               not ragged, "; ".join(ragged))
+    broken = "## A heading\n\n| a | b |\n| --- | --- |\n| 1 | 2 |\n| 1 | 2 | 3 |\n"
+    expect("the table check notices a row with a cell too many",
+           len(assemble.ragged_tables(broken)) == 1)
+    expect("the table check passes a whole table",
+           assemble.ragged_tables(broken.replace("| 1 | 2 | 3 |", "| 1 | 2 |")) == [])
+
+
 def test_the_tests_can_fail():
     """Swap two columns in the claims renderer and confirm the comparison notices."""
     before = len(problems)
@@ -192,7 +222,7 @@ def test_the_tests_can_fail():
 def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
                  test_provenance, test_physical, test_questions_file, test_references_file,
-                 test_brief, test_the_tests_can_fail):
+                 test_brief, test_tables_are_whole, test_the_tests_can_fail):
         test()
     for p in problems:
         print("  FAIL  %s" % p)

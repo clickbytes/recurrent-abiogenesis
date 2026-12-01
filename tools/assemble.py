@@ -102,12 +102,83 @@ def render_register():
     rows.sort(key=lambda r: (REGISTER_ORDER.index(r[0]["id"][0]), natural(r[0]["id"])))
     out = ["| ID | Entity | Size | Signatures | Level | Kill criterion |",
            "| --- | --- | --- | --- | --- | --- |"]
+    # A cell holds the first paragraph of its section, which is the statement.
+    # Whatever follows it in the record is set out below the table, where a
+    # table inside it can be a table. Until version 5.19 the whole section was
+    # poured into the cell, and the two records whose Level section holds a
+    # table of its own broke the row into 18 and 26 cells in every output.
+    continued = []
     for fm, body in rows:
-        out.append("| %s | %s | %s | %s | %s | %s |" % (
-            fm["id"], atoms.section(body, "Entity"), atoms.section(body, "Size"),
-            atoms.section(body, "Signatures"), atoms.section(body, "Level"),
-            atoms.section(body, "Kill criterion")))
-    return "\n".join(out)
+        cells = []
+        for name in ("Entity", "Size", "Signatures", "Level", "Kill criterion"):
+            blocks = paragraphs(raw_section(body, name))
+            first = blocks[0] if blocks else ""
+            if len(blocks) > 1:
+                first += " *Continued below the table.*"
+                continued.append((fm["id"], name, blocks[1:]))
+            cells.append(first)
+        out.append("| %s | %s |" % (fm["id"], " | ".join(cells)))
+    text = "\n".join(out)
+    for rid, name, blocks in continued:
+        text += "\n\n**%s, %s, continued.**\n\n%s" % (rid, name.lower(), "\n\n".join(blocks))
+    return text
+
+
+def paragraphs(raw):
+    """The blocks of a section, each ready to stand in the assembled text.
+
+    Prose wrapped over several lines becomes one line, because the page is
+    built a line at a time. A table keeps its lines. In a list, a wrapped item
+    is joined to the line that opens it.
+    """
+    out = []
+    for block in re.split(r"\n\s*\n", raw.strip()):
+        lines = [l.rstrip() for l in block.split("\n") if l.strip()]
+        if not lines:
+            continue
+        if all(l.startswith("|") for l in lines):
+            out.append("\n".join(lines))
+        elif re.match(r"^([-*]|\d+\.) ", lines[0]):
+            items = []
+            for l in lines:
+                if re.match(r"^([-*]|\d+\.) ", l) or not items:
+                    items.append(l.strip())
+                else:
+                    items[-1] += " " + l.strip()
+            out.append("\n".join(items))
+        else:
+            out.append(" ".join(" ".join(lines).split()))
+    return out
+
+
+def ragged_tables(text):
+    """Tables in assembled text with a row whose cells do not match its header.
+
+    Returns one sentence per table. A pipe inside a cell is the usual cause,
+    and every reader of the file then sees a different table.
+    """
+    found, heading, lines = [], "(the start)", text.split("\n")
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith("#"):
+            heading = line.lstrip("# ").strip()
+        if line.startswith("|") and i + 1 < len(lines) and lines[i + 1].startswith("| ---"):
+            want = len(line.strip().strip("|").split("|"))
+            j, odd = i + 2, []
+            while j < len(lines) and lines[j].startswith("|"):
+                have = len(lines[j].strip().strip("|").split("|"))
+                if have != want:
+                    odd.append(have)
+                j += 1
+            if odd:
+                found.append("the table under '%s' has %d row(s) of %s cells below a header of %d"
+                             % (heading[:60], len(odd),
+                                " and ".join(str(n) for n in sorted(set(odd))), want))
+            i = j
+            continue
+        i += 1
+    return found
 
 
 def render_novelty():
@@ -292,9 +363,25 @@ def to_html(title, *docs):
         t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
         t = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img alt="\1" src="../\2">', t)
         t = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', t)
+        # A bracket written so that Markdown leaves it alone, as a numbered
+        # entity or behind a backslash, is a bracket on the page. Until version
+        # 5.19 six placeholders for figures not yet drawn printed their markup.
+        t = re.sub(r"&amp;(#\d+;)", r"&\1", t)
+        t = re.sub(r"\\([\[\]])", r"\1", t)
         return t
 
+    used = {}
+
+    def anchor(text):
+        """A stable name for a heading, so that a list of contents can point at it."""
+        base = re.sub(r"[^a-z0-9]+", "-", re.sub(r"[*`~]", "", text).lower()).strip("-")[:60]
+        base = base.rstrip("-") or "section"
+        used[base] = used.get(base, 0) + 1
+        return base if used[base] == 1 else "%s-%d" % (base, used[base])
+
     body = []
+    contents = []       # (level, anchor, text) for the two top levels
+    first_section = None
     for doc in docs:
         lines = doc.split("\n")
         i = 0
@@ -316,7 +403,13 @@ def to_html(title, *docs):
             m = re.match(r"^(#{1,4}) (.+)$", line)
             if m:
                 lvl = len(m.group(1))
-                body.append("<h%d>%s</h%d>" % (lvl, inline(html.escape(m.group(2))), lvl))
+                name = anchor(m.group(2))
+                if lvl == 2 and first_section is None:
+                    first_section = len(body)
+                if lvl <= 2 and first_section is not None:
+                    contents.append((lvl, name, m.group(2)))
+                body.append('<h%d id="%s">%s</h%d>'
+                            % (lvl, name, inline(html.escape(m.group(2))), lvl))
             elif re.match(r"^[-*] ", line):
                 items = []
                 while i < len(lines) and re.match(r"^[-*] ", lines[i]):
@@ -337,6 +430,16 @@ def to_html(title, *docs):
             elif line.strip():
                 body.append("<p>%s</p>" % inline(html.escape(line)))
             i += 1
+
+    # A list of contents before the first section. The page is one long file
+    # and the print of it runs past a hundred pages; without this neither can
+    # be found one's way around.
+    if first_section is not None and len(contents) > 3:
+        items = "".join('<li class="l%d"><a href="#%s">%s</a></li>'
+                        % (lvl, name, inline(html.escape(text)))
+                        for lvl, name, text in contents)
+        body.insert(first_section, '<nav class="contents"><p class="label">Contents</p>'
+                                   '<ul>%s</ul></nav>' % items)
 
     style = """
     :root { color-scheme: light dark }
@@ -364,19 +467,34 @@ def to_html(title, *docs):
     /* Paper. On a screen a wide table scrolls sideways; on paper there is
        nothing to scroll, and the same rule cut the right-hand columns off.
        So in print a table is a table again and long tokens may break. */
-    @page { size: A4; margin: 18mm 16mm 20mm }
+    @page { size: A4; margin: 18mm 16mm 20mm;
+            @bottom-center { content: counter(page) " / " counter(pages);
+                             font: 8pt ui-sans-serif, system-ui, sans-serif; color: #59636e }
+            @top-right { content: "RUNNING-TITLE";
+                         font: 8pt ui-sans-serif, system-ui, sans-serif; color: #59636e } }
+    @page :first { @top-right { content: none } }
     @media print {
       :root { color-scheme: light }
       body { max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.5 }
       table { display: table; overflow: visible; font-size: 7.6pt }
-      th,td { overflow-wrap: anywhere; padding: .2rem .35rem }
-      code, a { overflow-wrap: anywhere }
+      /* break-word and not anywhere: a word is broken only when it cannot fit
+         its column. With anywhere a narrow column was set one letter to a line. */
+      th,td { overflow-wrap: break-word; padding: .2rem .35rem }
+      code, a { overflow-wrap: break-word }
       pre { white-space: pre-wrap }
       tr, img, pre { break-inside: avoid }
       h1,h2,h3,h4 { break-after: avoid }
       a { color: inherit; text-decoration: none }
+      nav.contents { break-after: page; columns: 2; font-size: 9pt }
     }
-    """
+    nav.contents { margin: 2rem 0; font-family: ui-sans-serif, system-ui, sans-serif;
+                   font-size: .9rem; columns: 2; column-gap: 2rem }
+    nav.contents .label { column-span: all; font-weight: 600; margin: 0 0 .4rem }
+    nav.contents ul { list-style: none; margin: 0; padding: 0 }
+    nav.contents li { margin: .12rem 0; break-inside: avoid }
+    nav.contents li.l1 { font-weight: 600; margin-top: .7rem }
+    nav.contents a { text-decoration: none }
+    """.replace("RUNNING-TITLE", re.sub(r'[\\\\"]', "", title))
     return ("<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n"
             "<title>%s</title>\n<style>%s</style></head><body>\n%s\n</body></html>\n"
@@ -417,6 +535,9 @@ def main():
         have = len(atoms.load(folder))
         if rendered != have:
             problems.append("%d %s rows rendered from %d atoms" % (rendered, label, have))
+    for name, text in (("build/paper.md", paper), ("build/supplements.md", sups),
+                       ("build/companion.md", comp)):
+        problems.extend("%s: %s" % (name, p) for p in ragged_tables(text))
     left = ANY_MARKER.search(both)
     if left:
         problems.append("an unrendered marker remains in the output: %s"

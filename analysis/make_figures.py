@@ -111,13 +111,26 @@ LINE_NAMES = {
 }
 
 
+def count_label(cx, cy, r, n):
+    """The number a mark stands for: inside it, or level with it at its right.
+
+    A mark too small to hold its number used to carry it above, where it sat on
+    the rule of the row before and read as belonging to that row.
+    """
+    if r >= 8.5:
+        return ('<text class="count" x="%.1f" y="%.1f" font-size="10" '
+                'text-anchor="middle">%d</text>' % (cx, cy + 3.6, n))
+    return ('<text class="countd" x="%.1f" y="%.1f" font-size="10" '
+            'text-anchor="start">%d</text>' % (cx + r + 3, cy + 3.6, n))
+
+
 def figure_eight():
     rows, by_line, certainty = read_clue_matrix()
     powers = ["2", "1", "0"]
     head = ["discriminates", "partly", "neither"]
     cell_max = max((c[p] for c in by_line.values() for p in powers), default=1)
 
-    left, top, row_h, col_w = 232, 96, 25, 74
+    left, top, row_h, col_w = 232, 108, 25, 74
     width, height = 912, top + 14 * row_h + 92
     parts = ['<rect class="surface" width="%d" height="%d"/>' % (width, height)]
 
@@ -129,9 +142,9 @@ def figure_eight():
     for i, (power, label) in enumerate(zip(powers, head)):
         x = left + i * col_w + col_w / 2
         parts.append('<text class="muted" x="%.1f" y="%d" font-size="11" '
-                     'text-anchor="middle">%s</text>' % (x, top - 26, label))
+                     'text-anchor="middle">%s</text>' % (x, top - 34, label))
         parts.append('<text class="faint" x="%.1f" y="%d" font-size="10" '
-                     'text-anchor="middle">power %s</text>' % (x, top - 12, power))
+                     'text-anchor="middle">power %s</text>' % (x, top - 21, power))
 
     for index, line in enumerate(range(1, 15)):
         y = top + index * row_h
@@ -151,10 +164,7 @@ def figure_eight():
                 r = 4.5 + 9.5 * (n / cell_max) ** 0.5
                 parts.append('<circle class="mark" cx="%.1f" cy="%.1f" r="%.1f"/>'
                              % (cx, y, r))
-                cls = "count" if r >= 8.5 else "countd"
-                dy = 3.6 if r >= 8.5 else -r - 3
-                parts.append('<text class="%s" x="%.1f" y="%.1f" font-size="10" '
-                             'text-anchor="middle">%d</text>' % (cls, cx, y + dy, n))
+                parts.append(count_label(cx, y, r, n))
             else:
                 parts.append('<line class="zero" x1="%.1f" y1="%.1f" x2="%.1f" '
                              'y2="%.1f"/>' % (cx - 4, y, cx + 4, y))
@@ -191,11 +201,7 @@ def figure_eight():
                 r = 4.5 + 9.5 * (n / 29.0) ** 0.5
                 parts.append('<circle class="mark" cx="%.1f" cy="%.1f" r="%.1f"/>'
                              % (cx, ry - 4, r))
-                cls = "count" if r >= 8.5 else "countd"
-                dy = 3.6 if r >= 8.5 else -r - 3
-                parts.append('<text class="%s" x="%.1f" y="%.1f" font-size="10" '
-                             'text-anchor="middle">%d</text>'
-                             % (cls, cx, ry - 4 + dy, n))
+                parts.append(count_label(cx, ry - 4, r, n))
             else:
                 parts.append('<line class="zero" x1="%.1f" y1="%.1f" x2="%.1f" '
                              'y2="%.1f"/>' % (cx - 4, ry - 4, cx + 4, ry - 4))
