@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.79
+
+| Change | Cut |
+| --- | --- |
+| **A prediction for the next step of the central measurement is recorded before any read is fetched.** Ten zeros of the survey's table and one run each of six donors it does not list, drawn by a seeded rule, will have their reads counted. Predicted: the control holds reads; at most one of six later zeros of donor 2071 does; none of three of donor 3034 does; none of the six unlisted donors does. Written down with what each failure would overturn, the one appearance among them, and with the rule by which the bound will be restated | neutral |
+
 #### Version 5.78
 
 | Change | Cut |
@@ -2103,6 +2109,35 @@ Run on 1 December 2026, on the six read files of the three runs named above, 2.7
 **The figure, stated as a bound.** One event in 68.6 donor-years at risk: **at most 0.081 per donor-year at 95 percent**. An outside review of version 5.18, received on the day this was run, pointed out that a number which had fallen at every check was being quoted with a central value in three files. It is right. Until the zeros below are examined the figure is an upper bound and is written as one.
 
 **What is still unexamined.** Nine of the fifteen zeros in the survey's table, none of which carries an event. And the 97 donors the survey reports as without the element: three of six zeros examined held reads, so *without* means below a level the table does not state. An appearance hidden there would raise the count, which is why the bound is on first detections above that level and on nothing wider.
+
+#### Version 5.79: ten zeros and six donors, a prediction written before any read is fetched
+
+Written on 1 December 2026 and committed before a single read file of the runs below was fetched; the commit of this version is the evidence of the order. It is the step listed above as *reads counted in a sample of the runs of donors the survey reports as without the element, and in the nine zeros of its table not yet examined*.
+
+**What will be counted,** by the method of versions 5.18 and 5.20 (every read holding an exact 31-mer of the element, each file fetched whole and its MD5 compared with the archive's before anything is read from it):
+
+| Run | Donor | Date | Why |
+| --- | --- | --- | --- |
+| SRR5950426 | 2068 | 2015-10-05 | a zero of the table with depth at 27 sites of the survey's variant file: **the control**, known to hold reads |
+| SRR5950375, SRR5950383, SRR5963925, SRR5950464, SRR5950281, SRR5950429 | 2071 | 2015-09-16 to 2016-07-06 | the six zeros after the loss in this donor |
+| SRR5949267 | 3034 | 2015-06-23 | the zero before the examined zero that precedes the one appearance |
+| SRR5950332, SRR5950460 | 3034 | 2015-12-11, 2016-02-02 | the two zeros after the loss in this donor |
+| SRR5950270, SRR5949424, SRR5950295, SRR5949484, SRR5949159, SRR5950289 | 2079, 3009, 2083, 3006, 3001, 2085 | one each | donors the table does not list |
+
+The zeros are ten and not nine: the count of nine in version 5.20 left out the control, which is a zero of the table that the variant file had already shown not to be an absence.
+
+**How the six donors were drawn.** From the 97 donors with metatranscriptomes that the survey's table does not list, sorted by number, six by `random.Random(20261201).sample`; for each, the metatranscriptome with the most reads, since the deepest sample is the one most able to show a low level. Drawn before anything was fetched and not to be redrawn.
+
+**The prediction.**
+
+1. **The control holds at least one fragment.** If it holds none, the method is not seeing what the variant file saw and nothing below can be read.
+2. **Donor 2071, six later zeros: at most one holds a fragment.** If two or more do, the loss in donor 2071 falls.
+3. **Donor 3034, three zeros: none holds a fragment.** If the run of 23 June 2015 holds one, **the one appearance falls**: the element was in that donor before the sample that was counted empty, and the first detection of August 2015 is a return. The count of appearances is then zero. If either later run holds one, the loss in donor 3034 falls.
+4. **The six donors the table does not list: none holds a fragment.** If any does, *without the element* in the survey is not an absence at this depth, and both the donor-years at risk and the meaning of a first detection are wrong as now computed. How many of the six do is then the result.
+
+**How the bound will be restated, fixed now.** An appearance is a first detection in a donor preceded by a sample in which the reads were counted and none found; a loss is a last detection followed by such a sample. The bound is the exact Poisson upper limit at 95 percent on the count of appearances over the donor-years at risk, written as a bound and with no central value. If part 4 fails, no bound is restated in the same pass: the denominator is then a question and not a number.
+
+**What this cannot show, whatever it finds.** An exact 31-mer is a floor, so a run with none may hold a diverged variant. Six donors of 97 is a sample, and one run of each is one date. And a first detection, counted empty before, is still an arrival, a bloom from below the floor or a stray read from another library as readily as a beginning.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 

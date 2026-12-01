@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.79
+
+| Change | Cut |
+| --- | --- |
+| **A prediction for the next step of the central measurement is recorded before any read is fetched.** Ten zeros of the survey's table and one run each of six donors it does not list, drawn by a seeded rule, will have their reads counted. Predicted: the control holds reads; at most one of six later zeros of donor 2071 does; none of three of donor 3034 does; none of the six unlisted donors does. Written down with what each failure would overturn, the one appearance among them, and with the rule by which the bound will be restated | neutral |
+
 #### Version 5.78
 
 | Change | Cut |
