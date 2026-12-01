@@ -36,3 +36,31 @@ sufficient, for any length of run. D-0029 records what that cost the paper.
 
 Its note that the raw workbooks of the vesicle experiment could not be downloaded
 is out of date: the functional-memory track later obtained the full deposit.
+
+## review-2026-12-01-v5.18.md
+
+An outside reading of version 5.18 in full, pasted by the author on 1 December 2026 and integrated in version 5.21. It recomputed the arithmetic and the grades of all 81 clues from the tables and found no error in either. What it found was bookkeeping.
+
+| Its point | Acted on |
+| --- | --- |
+| Section 19.1 says one B and one C among the nine | Yes. Struck and corrected; the figure's own note carried the same words and is now computed |
+| Supplement H opens with a count of 47 rows | Yes. Struck; the count is no longer typed there |
+| Supplement D.5 says three of six | Yes. Struck and corrected |
+| Record R2 holds level 3 against its own text | Yes. The field and the cell say 2-3 |
+| D-0009 is counted as in force | Yes. The brief counts superseded decisions apart |
+| The table at the head of the references loses 27 entries to two spellings | Yes. One spelling in the data, the validator rejects another, the table counts every level present |
+| One work under two keys, twice | Yes. The later key carries `sameas`; the validator rejects two unmarked entries with one title |
+| `vasas2015` is 2012 | Yes |
+| The page holds neither its figures nor its bibliography | Yes. Both are inside the page |
+| The companion's five records are not five candidates | Yes. Said beside the table |
+| The obelisk figure is quotable as a rate | Yes, in version 5.20: it is written as an upper bound |
+| Four placeholders print a bare backslash | Out of date when received: repaired in version 5.19, and there are six |
+| Twelve of fifteen zeros unexamined | Out of date when received: nine, after version 5.20 |
+| `legendre2018` is 2019 | **Not yet.** Recorded in `TODO.md` |
+| 27 entries carry no title; 50 no reading level | **Not yet.** Needs the sources; recorded in `TODO.md` |
+| Two works cited in Supplement K are not in the bibliography | **Not yet.** Recorded in `TODO.md` |
+| Clues 3.3, 12.2 and 3.4 name a journal and a year where an entry exists | **Not yet.** Recorded in `TODO.md` |
+| A field for the level that cannot part from the row's prose | **Not yet.** A change to the generator, for its own pass |
+| A lead for Q-021 and Q-027 in a paper already held | Entered in both questions as the review's reading, unchecked |
+
+Its confirmations of clue 4.1, of the attribution of `rnatemplated2025` and of the Sukunaarchaeum figures are its own reading of the sources and are secondary here.

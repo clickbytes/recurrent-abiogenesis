@@ -115,7 +115,7 @@ Two features of this table are the register's principal result.
 | M2 | HDV-like and CPEB3 ribozymes | 70-90 nt | RC, MI, NP | 3 | Sequence evidence that members across domains share neutral-site ancestry |
 | M3 | Twister, pistol, hatchet | 40-70 nt | RC, MI, HF | 3 | A single origin plus transfer, reconstructed from flanking sequence |
 | R1 | Viroids | about 250-400 nt | NC, NH, MI | 3 | Derivation of a family from a named retrozyme lineage |
-| R2 | Retrozymes, described in plants by Cervera et al. 2016, with *Jatropha curcas* among the host genomes carrying them | 150-700 bp | NC, MI | 3 | Proof the circles are transcription products, not autonomous. Downgraded to level 2-3 in version 2.0: the retrozyme long terminal repeat carries a promoter that directs transcription of the locus (Lezzhov et al., 2022; Lezzhov et al., 2025), so the observed RNA pool has two possible sources and RNA-to-RNA replication is inferred rather than separated from transcription |
+| R2 | Retrozymes, described in plants by Cervera et al. 2016, with *Jatropha curcas* among the host genomes carrying them | 150-700 bp | NC, MI | ~~3~~ **2-3. The field and this cell said 3 until version 5.21, while this record's own kill criterion, Section 23.2 and the revision history had said 2-3 since version 2.0.** | Proof the circles are transcription products, not autonomous. Downgraded to level 2-3 in version 2.0: the retrozyme long terminal repeat carries a promoter that directs transcription of the locus (Lezzhov et al., 2022; Lezzhov et al., 2025), so the observed RNA pool has two possible sources and RNA-to-RNA replication is inferred rather than separated from transcription |
 | R3 | Unassigned circular RNA set | median monomer 165 nt | NC, NH, MI, HF, HU | **1** | Per cluster, assignment to a known lineage or proof of cellular origin |
 | R4 | DmlaVdlRNA1, grapevine | 767 nt | NC, NH, MI | 2 | A DNA counterpart, or homology to a known lineage |
 | R5 | CCAV (contested) | small | HF, HU | **1** | Proof it is a host circular RNA, already the leading explanation |
@@ -243,7 +243,7 @@ The register's credibility rests on this section rather than on its candidates.
 
 **Seven cases examined to a conclusion. None resolved in favour of independent origin.** Two closed as artefact, one as experimental error, four as descent. The satellite RNA of cucumber mosaic virus joined this set in version 2.2. Version 2.0 had reopened it on the strength of the abstract's word *unique*; version 2.1 corrected that to unresolved and leaning towards descent on the full text; version 2.2 closes it, because the comparison of the deposited records in Section 23.1 gives 96.23 percent identity to the satellite WL across the internal region, and Section 18.1 had set exactly that as the closing condition. The appearance in serial passage remains unexplained, and the work once cited as closing the case concerns a different satellite and reports no stretch longer than 20 base pairs, leaving the direction of transfer open (Zahid et al., 2015). The base rate is therefore **zero of seven.** This paper states that as an explicit prior against which every open record should be read, and notes that the one case it closed itself was closed against its own interest.
 
-Three of the six closed not because anyone disproved the novelty claim directly, but because wider sampling found the missing relatives. That is the most likely fate of R3 and P1, which look exceptional partly because sampling around them is thin.
+~~Three of the six~~ Three of the seven (**corrected in version 5.21**: the seventh case joined in version 2.2 and this sentence did not follow) closed not because anyone disproved the novelty claim directly, but because wider sampling found the missing relatives. That is the most likely fate of R3 and P1, which look exceptional partly because sampling around them is thin.
 
 One counterweight belongs here. The Asgard archaea were attacked as an artefact of metagenomic assembly, with contamination estimates above 45 percent and a single chimeric protein sufficient to break the key affiliation, and better genomes then confirmed the original finding. Wider sampling does not only dissolve surprising results.
 
@@ -495,12 +495,29 @@ Listed in the form in which they were read. None was read in full, and the notes
 ## Supplement H. Revision history
 
 
-Eight passes, 1.6 to 2.3. Each row is one substantive change, with the version that made it and the direction it cut: **for** the hypothesis, **against** it, or **neutral** where it altered method without favouring either side. This table replaces seven separate changelogs, which together ran to 140 lines and restated the same corrections in several places.
+~~Eight passes, 1.6 to 2.3.~~ **Corrected in version 5.21:** every pass since version 1.6, newest first. Each row is one substantive change, with the version that made it and the direction it cut: **for** the hypothesis, **against** it, or **neutral** where it altered method without favouring either side. This table replaces seven separate changelogs, which together ran to 140 lines and restated the same corrections in several places.
 
-The distribution is the point of keeping the record. Of 47 rows, 12 cut against the hypothesis and 6 cut for it. A reader deciding how much weight to give the paper's own judgement should use that ratio rather than any single section.
+The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut against the hypothesis and 6 cut for it.~~ **Corrected in version 5.21:** that count was typed here at version 2.3 and stood unchanged through every version after it, while the abstract sent readers to it. The count is computed from the rows below and printed in `build/BRIEF.md` and by `python life.py stat`. It is not typed here again. A reader deciding how much weight to give the paper's own judgement should use that ratio rather than any single section.
 ### H.0 Changes by version, newest first
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
+
+#### Version 5.21
+
+| Change | Cut |
+| --- | --- |
+| **An outside review read version 5.18 in full, recomputed its arithmetic and regraded all 81 clues from the tables, and found no error in either.** What it found was prose and fields that had left the records. Kept as `sources/audit/review-2026-12-01-v5.18.md` | neutral |
+| **Section 19.1 said the nine discriminating clues were seven A, one B and one C**, thirteen versions after clue 6.6 went from B to C. Struck. The note inside Figure 8 said the same and is now computed from the clues | against |
+| **Supplement H opened with a count of 47 rows, 12 against and 6 for**, typed at version 2.3, and told the reader to weigh the authors' judgement by it. Struck; the count is printed by the brief and is not typed there again | against |
+| **Record R2 held level 3 in its field while its own text had said 2-3 since version 2.0.** The fourth record on which a level field and the prose beside it parted. Corrected to 2-3 | against |
+| Supplement D.5 said three of six where Section 19.2 says three of seven. Struck and corrected | against |
+| The brief counted a superseded decision among those in force. It counts them apart now | against |
+| **The table at the head of the references lost 27 entries, 13 of them full texts**, because two reading levels were each spelt two ways and the table knew one. The sentence above it said every entry had a level; 50 have none. One spelling in the data, a validator that rejects another, a table that counts every level present | against |
+| Two works stood under two keys each, with two reading levels. The later key now names the entry to cite, and the validator rejects two unmarked entries with one title. Both additions to the validator have been seen to fail | against |
+| `vasas2015` was dated 2015 and is 2012 | against |
+| The page now holds its two figures and its bibliography inside it. Sent on its own it showed neither | neutral |
+| The companion's five records at the third meaning are three candidates, one control and one record at level 2, and the companion says so beside its table | against |
+| Left open and listed in the working list: 27 entries without a title, two works cited and not listed, one further year, three clues that name a journal for a source | neutral |
 
 #### Version 5.20
 

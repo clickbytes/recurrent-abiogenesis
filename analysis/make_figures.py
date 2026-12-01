@@ -205,8 +205,11 @@ def figure_eight():
             else:
                 parts.append('<line class="zero" x1="%.1f" y1="%.1f" x2="%.1f" '
                              'y2="%.1f"/>' % (cx - 4, ry - 4, cx + 4, ry - 4))
-    notes = ("The nine fully discriminating clues are seven A, one B and one C. "
-             "The single C at power 2 rests on one specimen, found once.")
+    # computed: the sentence typed here said one B and one C for thirteen versions
+    # after clue 6.6 had gone from B to C
+    at2 = [(c, certainty[(c, "2")]) for c in "ABC" if certainty[(c, "2")]]
+    notes = ("Of the %d fully discriminating clues, %s."
+             % (sum(n for _, n in at2), ", ".join("%d are %s" % (n, c) for c, n in at2)))
     for i, line in enumerate(wrap(notes, 36)):
         parts.append('<text class="faint" x="%d" y="%.1f" font-size="10">%s</text>'
                      % (mx, my + 24 + 3 * ch + 6 + i * 13, esc(line)))

@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.20. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.21. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1150,7 +1150,7 @@ A state that lasts L, sampled every interval D, is met with probability P = min(
 
 **Figure 8.** The register by line and discriminating power, and the same 81 clues by certainty. **Computed from the clue tables rather than drawn by hand**, by `analysis/make_figures.py`, so a regrading cannot leave the chart behind: the earlier version of this figure was drawn for a superseded clue list and carried that discrepancy for four passes.
 
-Four things in it are the honest summary of the paper. Of 81 clues, **9 discriminate fully, 43 partly and 29 not at all**. The nine that discriminate fully are seven A, one B and one C, not nine A as an earlier illustration brief had them. **Lines 1 and 2 are empty at both higher powers** — the chemistry and the laboratory origins of heredity establish that nothing in the hypothesis requires an unperformed step, and nothing more. And Lines 13 and 14 carry no numbered clues at all, because they are arguments about the instruments; their empty rows are the correct representation of that, not an omission.
+Four things in it are the honest summary of the paper. Of 81 clues, **9 discriminate fully, 43 partly and 29 not at all**. The nine that discriminate fully are ~~seven A, one B and one C~~ seven A and two C (**corrected in version 5.21**: clue 6.6 went from B to C in version 5.8 and this sentence did not follow), not nine A as an earlier illustration brief had them. **Lines 1 and 2 are empty at both higher powers** — the chemistry and the laboratory origins of heredity establish that nothing in the hypothesis requires an unperformed step, and nothing more. And Lines 13 and 14 carry no numbered clues at all, because they are arguments about the instruments; their empty rows are the correct representation of that, not an omission.
 
 The case is strongest where it concerns method, material and theory: what our instruments can see (Line 6), what limits a hereditary system (Lines 11 and 12), what the planet offers (Line 5) and what chemistry does today (Line 1). It is thinnest where it concerns history (Lines 8 and 9), because there the clues work by analogy.
 
@@ -1226,11 +1226,11 @@ Version 3.8 asked the same question of the clues, where it matters more, and the
 
 | Of 81 clues, the best source is | Count | Of the 9 that discriminate |
 | --- | --- | --- |
-| read in full | 6 | 4 |
-| an abstract | 59 | 5 |
+| read in full | 9 | 4 |
+| an abstract | 58 | 5 |
 | a search extract | 2 | 0 |
 | secondary | 0 | 0 |
-| cited, but with no reading level recorded | 13 | 0 |
+| cited, but with no reading level recorded | 11 | 0 |
 | not cited at all, with the reason given in the clue | 1 | 0 |
 
 A reading level of abstract here usually means that the abstract was retrieved and its opening compared with the clue, not that every detail of the clue was checked against it; the annotations in `references.bib` say which.

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.20**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.21**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -424,3 +424,15 @@ What it leaves open, in order of what would change the reading most:
 - **[work] The other elements and cohorts.** The deposit names eight more longitudinal BioProjects and gives content by sample only for this one. The same script would run on any table of the same shape.
 - **[laboratory] A measured detection floor**, Q-001's standing step.
 - **[work] Whether the survey searched all 762 runs.** The denominator rests on its statement that seven donors yielded reads; four runs of those donors are missing from its table, so the table is not a complete list of what was searched. The files that would answer it are named in the deposit's small archive and are empty there, 5,867 placeholders of zero bytes; the full copies are inside an archive of 216 GB. **[decide]** Asking the depositor for the list of runs searched and the depth by run is the author's part: the options are to ask, to fetch the 216 GB, or to leave the denominator resting on the survey's sentence.
+
+## Left open by the outside review of version 5.18 (version 5.21)
+
+The review is `sources/audit/review-2026-12-01-v5.18.md`; `sources/audit/README.md` says point by point what was acted on. These were not, and each says why.
+
+- **[work] 27 bibliography entries have no title, and 50 no reading level.** The review names the ones that carry weight: `hsvd2009`, `gholamalipour2018`, `zetabetaviroid2026`, `hdvwithinhost2016`, `miuvig2019`, `quantmeta2025`, `occupancyfalsepositives2013`, `altmann1994`, `elena2001`, `chao1994`, `karl1989`. A title is not invented; each needs its source found.
+- **[work] `legendre2018`.** The review gives the paper under that key as 2019, Frontiers in Microbiology 10:430, and says a separate 2018 paper of the same group exists which clue 4.9 runs together with it. Not edited in this pass: it is among the items of the section *Stopped part-way in version 5.11*, and stays there with this confirmation.
+- **[work] Two works cited in Supplement K are not in the bibliography**: Tena-Solsona and colleagues 2018 (ENT-050) and Chen and colleagues 2026 (ENT-049). D-0023 says one bibliography.
+- **[work] `rnatemplated2025` has no authors or volume.** The review gives Galls and Fire, RNA 31(5), 663 to 678, May 2025. Secondary until read off the paper.
+- **[work] Clues 3.3, 12.2 and 3.4 name a journal and a year as their source** where the entry they cite has authors.
+- **[work] The level of a register record is written twice**, in a field and in the prose of its row, and R2 is the fourth record on which the two parted. The review asks for a generator in which they cannot. Its own pass.
+- **[work] Check the review's reading of `rnatemplated2025`** on the 1973 and 2001 products against our copy; entered in Q-021 and Q-027 as unchecked.

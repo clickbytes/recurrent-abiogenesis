@@ -8,6 +8,8 @@ Computed from the records, not asserted. The field was added in version 4.3, whe
 
 **Read the fourth row first: it is zero, and it is what the main paper's title claims.** The five records at the third meaning are the laboratory systems; the one at the second is the yeast prion state; the fourteen undetermined are what the register exists to hold, and their status is exactly what has not been established about them.
 
+**Added in version 5.21, after an outside review counted them.** The five records at the third meaning are not five candidates. The register itself enters one of them, K1, as a control on what selection can produce and not as a candidate, and holds another, L4, at level 2. Three of the five are candidates. The table counts records by the meaning of *new* they reach; it does not count support for this document's claim.
+
 So the distribution is the argument of this document in one table. The material is real, it is substantial, and all of it is at the meanings this claim makes and none of it at the meaning the main paper makes.
 
 ### 2.2 The four things that stand

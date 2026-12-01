@@ -361,7 +361,16 @@ def to_html(title, *docs):
         t = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", t)
         t = re.sub(r"~~(.+?)~~", r"<s>\1</s>", t)
         t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
-        t = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img alt="\1" src="../\2">', t)
+        def image(m):
+            # A figure of this repository is set into the page itself. A page
+            # that points at a file beside it shows no figure once it is sent.
+            path = os.path.join(ROOT, *m.group(2).split("/"))
+            if m.group(2).endswith(".svg") and os.path.isfile(path):
+                drawn = atoms.read_text(path)
+                return drawn[drawn.find("<svg"):].strip()
+            return '<img alt="%s" src="../%s">' % (m.group(1), m.group(2))
+
+        t = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", image, t)
         t = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', t)
         # A bracket written so that Markdown leaves it alone, as a numbered
         # entity or behind a backslash, is a bracket on the page. Until version
@@ -455,7 +464,7 @@ def to_html(title, *docs):
             vertical-align: top }
     th { background: #f6f8fa }
     code { font-size: .86em; background: #f6f8fa; padding: .1em .3em; border-radius: 3px }
-    img { max-width: 100%; height: auto }
+    img, svg { max-width: 100%; height: auto }
     hr { border: 0; border-top: 1px solid #d1d9e0; margin: 2.5rem 0 }
     @media screen and (prefers-color-scheme: dark) {
       body { background:#0d1117; color:#e6edf3 }
@@ -518,7 +527,11 @@ def main():
     print("build/companion.md    %6d lines; rendered: %s" % (comp.count("\n"), describe(c3)))
 
     if "--no-html" not in sys.argv:
-        page = to_html("Recurrent Abiogenesis on Earth", paper, "\n---\n", sups)
+        # the bibliography is part of the page: 224 keys cited in it resolved
+        # nowhere a reader of the page could reach
+        listed = os.path.join(ROOT, "build", "references.md")
+        refs = atoms.read_text(listed) if os.path.isfile(listed) else ""
+        page = to_html("Recurrent Abiogenesis on Earth", paper, "\n---\n", sups, "\n---\n", refs)
         atoms.write_text(os.path.join(ROOT, "build", "paper.html"), page)
         print("build/paper.html      %6d bytes" % len(page))
 

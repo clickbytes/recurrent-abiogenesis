@@ -219,6 +219,26 @@ def main():
         for c in atoms.aslist(fm or {}, "clues"):
             if c not in ids["claim"]:
                 fail("refs", "%s rests on unknown clue %s" % (path, c))
+    # The bibliography. A reading level has one spelling, because every count of
+    # how far the sources were read is a count of these strings; and one work has
+    # one entry to cite, because its reading level otherwise depends on the key.
+    import refs as bibliography
+    bib = bibliography.load_bib()
+    levels = ("full text", "abstract", "search extract", "secondary")
+    by_title = {}
+    for key, rec in bib.items():
+        level = rec.get("readinglevel")
+        if level and level not in levels:
+            fail("refs", "references.bib: %s has reading level %r; the levels are %s"
+                 % (key, level, ", ".join(levels)))
+        title = re.sub(r"[^a-z0-9]+", " ", rec.get("title", "").lower()).strip()
+        if title:
+            by_title.setdefault(title, []).append(key)
+    for title, keys in sorted(by_title.items()):
+        unmarked = [k for k in keys if bib[k].get("sameas") not in keys]
+        if len(unmarked) > 1:
+            fail("refs", "references.bib: %s carry one title; all but one need sameas = {the entry to cite}"
+                 % " and ".join(sorted(unmarked)))
     if not failed("refs"):
         ok("refs", "every thread, question, claim and decision reference resolves")
 

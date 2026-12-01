@@ -157,14 +157,18 @@ def render():
     out = ["# References", "",
            "**Generated from `references.bib` by `tools/refs.py --render`. "
            "Do not edit by hand.**", "",
-           "Reading level is recorded for every entry: how far this work read the "
-           "source, not a property of the publication.", ""]
+           "Reading level is how far this work read the source, not a property of the "
+           "publication. It is recorded for %d of the %d entries."
+           % (sum(1 for _, r in rows if r.get("readinglevel")), len(rows)), ""]
     by_level = {}
     for key, rec in rows:
         by_level.setdefault(rec.get("readinglevel", "unstated"), []).append((key, rec))
     out.append("| Reading level | Entries |")
     out.append("| --- | --- |")
-    for level in ("full-text", "abstract", "search-extract", "secondary", "unstated"):
+    # the vocabulary of tools/check.py; until version 5.21 this list spelt two
+    # levels with a hyphen and 27 entries spelt without one fell out of the table
+    known = ("full text", "abstract", "search extract", "secondary", "unstated")
+    for level in known + tuple(sorted(set(by_level) - set(known))):
         if level in by_level:
             out.append("| `%s` | %d |" % (level, len(by_level[level])))
     out += ["", "## Entries", ""]

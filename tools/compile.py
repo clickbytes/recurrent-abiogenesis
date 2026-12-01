@@ -200,7 +200,9 @@ def main(argv):
         % (disc_weak, len(disc)),
         "| Bibliography entries | %d, %d with a reading level |"
         % (len(bib), sum(1 for r in bib.values() if r.get("readinglevel"))),
-        "| Decisions in force | %d |" % len(decisions),
+        "| Decisions in force | %d, and %d superseded |" % (
+            sum(1 for a in decisions if a["fields"].get("status") != "superseded"),
+            sum(1 for a in decisions if a["fields"].get("status") == "superseded")),
         "| Open or proposed questions | %d of %d |"
         % (sum(1 for a in questions
                if a["fields"]["status"] in ("open", "proposed")), len(questions)),

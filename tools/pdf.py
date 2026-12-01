@@ -80,7 +80,7 @@ PROBE = """
 window.addEventListener('load', function () {
   var edge = document.body.getBoundingClientRect().right + 1;
   var bad = [];
-  document.querySelectorAll('table, img, pre').forEach(function (el) {
+  document.querySelectorAll('table, img, svg, pre').forEach(function (el) {
     var r = el.getBoundingClientRect();
     var over = Math.max(r.right - edge, el.scrollWidth - el.clientWidth);
     if (over > 1) {

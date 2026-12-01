@@ -187,8 +187,6 @@
 <text class="countd" x="791.0" y="177.6" font-size="10" text-anchor="start">2</text>
 <circle class="mark" cx="830.1" cy="174.0" r="9.2"/>
 <text class="count" x="830.1" y="177.6" font-size="10" text-anchor="middle">7</text>
-<text class="faint" x="644" y="214.0" font-size="10">The nine fully discriminating clues</text>
-<text class="faint" x="644" y="227.0" font-size="10">are seven A, one B and one C. The</text>
-<text class="faint" x="644" y="240.0" font-size="10">single C at power 2 rests on one</text>
-<text class="faint" x="644" y="253.0" font-size="10">specimen, found once.</text>
+<text class="faint" x="644" y="214.0" font-size="10">Of the 9 fully discriminating clues,</text>
+<text class="faint" x="644" y="227.0" font-size="10">7 are A, 2 are C.</text>
 </svg>
