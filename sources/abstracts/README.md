@@ -16,4 +16,6 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 
 `stage1-2026-12-01.json` holds three abstracts retrieved on 1 December 2026 for the corrections of version 5.31: `krupovic2019` and `gutekunst2018`, both closed, so their abstracts are all that can be read of them here; and `schuster1994`, whose entry carried no identifier, which is why version 5.24 could not compare clue 12.3 with it.
 
+`register-2026-12-01.json` holds the twelve abstracts retrieved on 1 December 2026 for the marking of the register in version 5.33: `bergner2021`, `cervera2016`, `lancaster2010`, `lezzhov2022`, `lezzhov2025`, `moody1994`, `munishkin1991`, `roth2014`, `webb2009`, `weinberg2015`, `wettich2001` and `zetabetaviroid2026`. Each record carries the query, the title, authors, journal, year, DOI, PMID and PMCID that Europe PMC returned, whether it is open access, and the abstract as received; the year of every one agrees with the entry in the bibliography. A thirteenth, `salehiashtiani2006`, returned no record under its title.
+
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.

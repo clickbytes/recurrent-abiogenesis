@@ -8,6 +8,18 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.33
+
+| Change | Cut |
+| --- | --- |
+| **Every register record now says whether its level and its signatures were found in what was read of its source.** D-0032 made the rule general, on the author's instruction of 1 December 2026, and version 5.24 applied it to the clues alone. Of 21 records the statement is found for 5, found in part for 11, differs for 1, not found for 1 and not compared for 3. The three that are not compared are the three that cite no source and could be nothing else. The mark follows the Level cell of the register wherever the statement was not found in full, and Supplement D.9 lists them | neutral |
+| **Record P2 says that no replicative host is demonstrated for ambiviruses, and the abstract of its own source reports that they replicate in fungi.** The paper is titled "Hybrids of RNA viruses and viroid-like elements replicate in fungi" and its abstract says that "fungal ambiviruses are viroid-like elements that undergo rolling circle replication and encode their own viral RdRp". Marked `differs`. It is not corrected here: the full text is closed to this machine, and the pass that marks does not correct | against |
+| **Record R1, viroids, cites one source, a review of their origin, which holds none of the record's size or level.** Marked `not found`. What the review supports is the record's novelty, undetermined: "My analysis reveals no unequivocal evidence for an ancient origin of viroids". The statements of size and of level need a source that gives them | against |
+| **Record R2 gives 150 to 700 bp, and the abstract of its source gives long terminal repeats of about 350 bp around a variable region of 600 to 1000 bp.** The record does not say whether it means the element or the circular RNA, and no abstract held gives a size for the circle, so it is marked found in part and the size is flagged and not decided | neutral |
+| Twelve abstracts that were missing were retrieved from the Europe PMC open API and are kept as received in `sources/abstracts/register-2026-12-01.json`. Four reading levels are raised from search extract to abstract on that reading, and `lancaster2010`, which had none, is given one. The abstract of `salehiashtiani2006` was not found by its title, and record M2 says so | neutral |
+| **Version 5.32 declared that the `Note` of a record and of a conjecture was read by a renderer, and neither is.** Eighteen notes of the register, 7,741 characters, and one of conjecture W21 are rendered by nothing. The table in `tools/atoms.py` now says so, which is the declared gap that version 5.32 made for decisions, threads and entities, and not a silence | neutral |
+| The mark is one mechanism for two kinds. `atoms.statement_tally(kind)`, one renderer that takes a kind, one marker `<!-- statements: kind=K -->` and one check that carries the same five words and the same rule, that a statement other than `not compared` needs a source read as far as a search extract. Five negative cases on the register are seen to fail, 142 comparisons are added, and a renderer that drops the mark from the Level cell and a listing that loses a record are both noticed | neutral |
+
 #### Version 5.32
 
 | Change | Cut |

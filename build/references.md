@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 192 of the 241 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 193 of the 241 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 26 |
-| `abstract` | 123 |
-| `search extract` | 18 |
+| `abstract` | 128 |
+| `search extract` | 14 |
 | `secondary` | 25 |
-| `unstated` | 49 |
+| `unstated` | 48 |
 
 ## Entries
 
@@ -47,7 +47,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`tsvlrna2026`** — A viroid-like RNA can be transmitted among different Trichoderma species affecting their antagonistic capacity `[secondary]`
 - **`nagpal2026`** — Primer- and template-independent RNA polymerization by terminal nucleotidyltransferase TENT4B `[secondary]`
 - **`arizaleta2026`** — Mineralogy of Last Chance Lake: FTIR spectra and diffraction data `[search extract]`
-- **`zetabetaviroid2026`** — Experimental characterization of zeta viruses and discovery of betaviroid-like RNAs expand the diversity of coding circular RNA replicons `[search extract]`
+- **`zetabetaviroid2026`** — Experimental characterization of zeta viruses and discovery of betaviroid-like RNAs expand the diversity of coding circular RNA replicons `[abstract]`
 - **`abrahao2018`** — Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749. `[abstract]`
 - **`abreu2007`** — Abreu, F. et al. (2007). Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment. Int. J. Syst. Evol. Microbiol. 57, 1318-1322. DOI 10.1099/ijs.0.64857-0. (Abstract only.) `[abstract]`
 - **`aguerayarcas2024`** — Aguera y Arcas, B. et al. (2024). Computational life: how well-formed, self-replicating programs emerge from simple interaction. Preprint.
@@ -153,7 +153,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`kvist2013`** — Kvist, S. (2013). Barcoding in the dark? A critical view of the sufficiency of zoological DNA barcoding databases and a plea for broader integration of taxonomic knowledge. Phylogenet. Evol. DOI 10.1016/j.ympev.2013.05.012. (Abstract. Origin of the 15.13 percent coverage figure, for one marker at one historical database state.) `[abstract]`
 - **`lamarck1809`** — Lamarck, J.-B. (1809). Philosophie zoologique. Paris. (dagger)
 - **`lamichhaney2018`** — Lamichhaney, S. et al. (2018). Rapid hybrid speciation in Darwin's finches. Science 359, 224-228. `[abstract]`
-- **`lancaster2010`** — Lancaster, A. K., Bardill, J. P., True, H. L. and Masel, J. (2010). The spontaneous appearance rate of the yeast prion \[PSI+\] and its implications for the evolution of the evolvability properties of the \[PSI+\] system. Genetics 184, 393-400.
+- **`lancaster2010`** — Lancaster, A. K., Bardill, J. P., True, H. L. and Masel, J. (2010). The spontaneous appearance rate of the yeast prion \[PSI+\] and its implications for the evolution of the evolvability properties of the \[PSI+\] system. Genetics 184, 393-400. `[abstract]`
 - **`lauber2013`** — Lauber, C. et al. (2013). The footprint of genome architecture in the largest genome expansion in RNA viruses. PLoS Pathog. 9, e1003500. `[abstract]`
 - **`lee2022`** — Lee, B. D. and Koonin, E. V. (2022). Viroids and viroid-like circular RNAs: do they descend from primordial replicators? Life 12, 103. `[abstract]`
 - **`lee2023`** — Lee, B. D. et al. (2023). Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs. Cell 186, 646-661. (Read through a summarising tool. The abstract gives 4,409 clusters and the results 4,823; both are above the figure quoted in clue 11.7.) `[abstract]`
@@ -204,7 +204,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`raup1983`** — Raup, D. M. and Valentine, J. W. (1983). Multiple origins of life. Proc. Natl. Acad. Sci. USA 80, 2981-2984. `[abstract]`
 - **`raupvalentine1983`** — Multiple origins of life `[secondary]`
 - **`reaves2012`** — Reaves, M. L. et al. (2012). Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells. Science 337, 470-473.
-- **`roth2014`** — A widespread self-cleaving ribozyme class is revealed by bioinformatics `[search extract]`
+- **`roth2014`** — A widespread self-cleaving ribozyme class is revealed by bioinformatics `[abstract]`
 - **`sabin2020`** — Sabin, S. et al. (2020). A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex. Genome Biol. 21, 201. `[abstract]`
 - **`sadiq2022`** — Sadiq, S., Chen, Y.-M., Zhang, Y.-Z. and Holmes, E. C. (2022). Resolving deep evolutionary relationships within the RNA virus phylum Lenarviricota. Virus Evol. DOI 10.1093/ve/veac055. (Full text. 36 of 40 mitovirus representatives with a single reading frame; the source behind clue 3.4.) `[full text]`
 - **`sage2011`** — Sage, R. F. et al. (2011). The C4 plant lineages of planet Earth. J. Exp. Bot. 62, 3155-3169.
@@ -237,8 +237,8 @@ Reading level is how far this work read the source, not a property of the public
 - **`vasas2010`** — Vasas, V., Szathmary, E. and Santos, M. (2010). Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life. Proc. Natl. Acad. Sci. USA 107, 1470-1475.
 - **`vetsigian2006`** — Vetsigian, K., Woese, C. and Goldenfeld, N. (2006). Collective evolution and the genetic code. Proc. Natl. Acad. Sci. USA 103, 10696-10701. `[abstract]`
 - **`villanueva2021`** — Villanueva, L. et al. (2021). Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids. ISME J. 15, 168-182. `[abstract]`
-- **`webb2009`** — Widespread occurrence of self-cleaving ribozymes `[search extract]`
-- **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[search extract]`
+- **`webb2009`** — Widespread occurrence of self-cleaving ribozymes `[abstract]`
+- **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[abstract]`
 - **`weisman2020`** — Weisman, C. M., Murray, A. W. and Eddy, S. R. (2020). Many, but not all, lineage-specific genes can be explained by homology detection failure. PLoS Biol. 18, e3000862. (Read in part, through a summarising tool.)
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
 - **`woese2002`** — Woese, C. R. (2002). On the evolution of cells. Proc. Natl. Acad. Sci. USA 99, 8742-8747.

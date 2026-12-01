@@ -13,8 +13,9 @@ does not need them. Sections are read in the order given by
                                    reaches, from the novelty field
     <!-- physical -->              the questions needing a laboratory, a season
                                    or access, from the needs field
-    <!-- statements -->            how each clue's statement stands against what
-                                   was read of its sources, from the statement field
+    <!-- statements: kind=K -->    how the statement of each clue, record or entry stands
+                                   against what was read of its sources (K is clue,
+                                   record or entity), from the statement field
     <!-- questions-full -->        every question record whole, section by section
                                    (Supplement L)
 
@@ -42,6 +43,7 @@ import atoms  # noqa: E402
 
 ROOT = atoms.ROOT
 CLAIMS_MARKER = re.compile(r"^<!-- claims: thread=(T-\d+) -->$", re.M)
+STATEMENTS_MARKER = re.compile(r"^<!-- statements: kind=(clue|record|entity) -->$", re.M)
 # A marker occupies a line of its own. Anything else that looks like one --
 # a mention of it in prose, inside backticks, in a history row -- is prose.
 # Version 4.4 learned this by rendering a table into the middle of Supplement
@@ -104,34 +106,40 @@ def render_claims(thread):
     return "\n".join(out)
 
 
-def render_statements():
-    """How each clue's statement stands against what was read of its sources (D-0032).
+def render_statements(kind="clue"):
+    """How each record's statement stands against what was read of its sources (D-0032).
 
-    Two tables: the tally, and every clue whose statement was not found in full, with what
-    was compared and what was missing. A reading level says how far a source was read; it
-    never said whether the clue's own words were in it, and clue 11.6 carried a figure its
-    source's abstract does not hold for as long as the clue has existed.
+    Two tables: the tally, and every record of that kind whose statement was not found in
+    full, with what was compared and what was missing. A reading level says how far a source
+    was read; it never said whether the clue's own words were in it, and clue 11.6 carried a
+    figure its source's abstract does not hold for as long as the clue has existed. What a
+    statement is *of* depends on the kind (atoms.STATEMENT_OF): a clue's observation, a
+    register record's level and signatures.
     """
-    every, disc = atoms.statement_tally()
+    every, part = atoms.statement_tally(kind)
+    noun = {"clue": "clues", "record": "records", "entity": "entries"}[kind]
+    what = atoms.STATEMENT_SUBSET[kind][0]
     label = {"found": "found in what was read of its source",
              "found in part": "found in part",
              "differs": "different from what the source says",
              "not found": "not found in what was read",
              "not compared": "not compared with any text"}
-    out = ["| Of %d clues, the statement is | Count | Of the %d that discriminate |"
-           % (sum(every.values()), sum(disc.values())), "| --- | --- | --- |"]
+    out = ["| Of %d %s, the statement is | Count | Of the %d that %s |"
+           % (sum(every.values()), noun, sum(part.values()), what), "| --- | --- | --- |"]
     for state in atoms.STATEMENT:
-        out.append("| %s | %d | %d |" % (label[state], every.get(state, 0), disc.get(state, 0)))
-    rows = [(fm, body) for _, fm, body in atoms.load("claims")
+        out.append("| %s | %d | %d |" % (label[state], every.get(state, 0), part.get(state, 0)))
+    rows = [(fm, body) for _, fm, body in atoms.load(atoms.STATEMENT_FOLDER[kind])
             if fm and fm.get("statement") != "found"]
-    rows.sort(key=lambda r: natural(r[0]["id"]))
-    # The first cell says "clue": a row beginning with a bare clue number is what the
-    # assembler counts to check that every clue was rendered once in its own table.
-    out += ["", "| Clue | Statement | What it was compared with, and what was not found |",
-            "| --- | --- | --- |"]
+    rows.sort(key=lambda r: (REGISTER_ORDER.index(r[0]["id"][0]) if kind == "record" else 0,
+                             natural(r[0]["id"])))
+    # The first cell names the kind: a row beginning with a bare clue number or a register
+    # letter is what the assembler counts to check that every record was rendered once in
+    # its own table, and this listing must not be counted as another.
+    out += ["", "| %s | Statement | What it was compared with, and what was not found |"
+            % kind.capitalize(), "| --- | --- | --- |"]
     for fm, body in rows:
-        out.append("| clue %s | %s | %s |" % (fm["id"], fm.get("statement", ""),
-                                               atoms.section(body, atoms.STATEMENT_SECTION)))
+        out.append("| %s %s | %s | %s |" % (kind, fm["id"], fm.get("statement", ""),
+                                            atoms.section(body, atoms.STATEMENT_SECTION)))
     return "\n".join(out)
 
 
@@ -173,6 +181,12 @@ def render_register():
                 first += " *Continued below the table.*"
                 continued.append((fm["id"], name, blocks[1:]))
             cells.append(first)
+        # The mark follows the Level cell wherever the statement was not found in full
+        # (D-0032): it is the cell the statement is about, and a seventh column would
+        # widen the widest table of the paper, which is what broke the first print.
+        mark = atoms.STATEMENT_MARK.get(fm.get("statement"), "")
+        if mark:
+            cells[3] += " · *%s*" % mark
         out.append("| %s | %s |" % (fm["id"], " | ".join(cells)))
     text = "\n".join(out)
     for rid, name, blocks in continued:
@@ -438,6 +452,12 @@ def assemble(folder):
             return render_claims(m.group(1))
 
         text = CLAIMS_MARKER.sub(claims_sub, text)
+
+        def statements_sub(m):
+            counts["statements"] += 1
+            return render_statements(m.group(1))
+
+        text = STATEMENTS_MARKER.sub(statements_sub, text)
         bare = text
         for name, key, fn in (("questions", "questions", render_questions),
                               ("questions-full", "questions_full", render_questions_full),
@@ -446,8 +466,7 @@ def assemble(folder):
                               ("novelty", "novelty", render_novelty),
                               ("physical", "physical", render_physical),
                               ("entities", "entities", render_entities),
-                              ("provenance", "provenance", render_provenance),
-                              ("statements", "statements", render_statements)):
+                              ("provenance", "provenance", render_provenance)):
             pattern = marker_re(name)
             hits = len(pattern.findall(text))
             if hits:

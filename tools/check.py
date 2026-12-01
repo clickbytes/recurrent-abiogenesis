@@ -61,7 +61,7 @@ REQUIRED = {
     "decision": ["id", "kind", "title", "status", "introduced"],
     "question": ["id", "kind", "title", "status", "threads", "needs"],
     "conjecture": ["id", "kind", "clues"],
-    "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty"],
+    "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty", "statement"],
     "entity": ["id", "kind", "name", "aliases", "role", "stage", "introduced"],
 }
 RETIRED = ["paper.md", "supplements.md", "references.md"]
@@ -170,37 +170,45 @@ def main():
     import refs as _refs
     _bib = _refs.load_bib()
     read = ("full text", "abstract", "search extract")
-    by_state = Counter()
-    for path, fm, body in claims:
-        if not fm or "statement" not in fm:
-            continue  # the frontmatter check has said so
-        state = fm["statement"]
-        if state not in atoms.STATEMENT:
-            fail("statement", "%s has statement %r; the states are %s"
-                 % (path, state, ", ".join(atoms.STATEMENT)))
-            continue
-        by_state[state] += 1
-        if not atoms.section(body, atoms.STATEMENT_SECTION):
-            fail("statement", "%s says nothing under '## %s': what the statement was "
-                              "compared with and what was not found"
-                 % (path, atoms.STATEMENT_SECTION))
-        if state != "not compared" and not any(
-                (_bib.get(k) or {}).get("readinglevel") in read
-                for k in atoms.aslist(fm, "cites")):
-            fail("statement", "%s gives its statement as %r and cites no source read as far "
-                              "as a search extract, so there was nothing to compare it with"
-                 % (path, state))
+    by_kind = {}
+    # D-0032 point 6: the rule is general. The clues from version 5.24, the register from 5.33.
+    for kind, group in (("clue", claims), ("record", records)):
+        by_state = Counter()
+        for path, fm, body in group:
+            if not fm or "statement" not in fm:
+                continue  # the frontmatter check has said so
+            state = fm["statement"]
+            if state not in atoms.STATEMENT:
+                fail("statement", "%s has statement %r; the states are %s"
+                     % (path, state, ", ".join(atoms.STATEMENT)))
+                continue
+            by_state[state] += 1
+            if not atoms.section(body, atoms.STATEMENT_SECTION):
+                fail("statement", "%s says nothing under '## %s': what the statement was "
+                                  "compared with and what was not found"
+                     % (path, atoms.STATEMENT_SECTION))
+            if state != "not compared" and not any(
+                    (_bib.get(k) or {}).get("readinglevel") in read
+                    for k in atoms.aslist(fm, "cites")):
+                fail("statement", "%s gives %s as %r and cites no source read as far "
+                                  "as a search extract, so there was nothing to compare it with"
+                     % (path, atoms.STATEMENT_OF[kind], state))
+        by_kind[kind] = by_state
     es = expect.get("statement", {})
     if not es:
         fail("statement", "manuscript/EXPECT.json has no statement block")
     else:
-        got = {s: by_state[s] for s in atoms.STATEMENT}
-        if got != es.get("by_state"):
-            fail("statement", "by state the atoms give %s, EXPECT.json says %s"
-                 % (got, es.get("by_state")))
+        for kind, by_state in by_kind.items():
+            got = {s: by_state[s] for s in atoms.STATEMENT}
+            want = (es.get("by_state") or {}).get(kind)
+            if got != want:
+                fail("statement", "by state the atoms give %s for the %ss, EXPECT.json says %s"
+                     % (got, kind, want))
     if not failed("statement"):
-        ok("statement", "%d clues: %s" % (sum(by_state.values()), ", ".join(
-            "%d %s" % (by_state[s], s) for s in atoms.STATEMENT)))
+        ok("statement", "; ".join(
+            "%d %ss: %s" % (sum(c.values()), kind, ", ".join(
+                "%d %s" % (c[s], s) for s in atoms.STATEMENT))
+            for kind, c in by_kind.items()))
 
     # counts for conjectures and the register
     if conjectures or records:

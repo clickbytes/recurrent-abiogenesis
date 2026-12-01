@@ -104,6 +104,12 @@ def test_register():
         expect("register table: level of %s" % r[0],
                atoms.section(body, "Level")[:12] in r[4] or r[4][:12] in atoms.section(body, "Level"),
                "rendered %r" % r[4][:40])
+        # D-0032: the mark follows the Level cell where the statement was not found in full,
+        # and nowhere else
+        mark = atoms.STATEMENT_MARK.get(fm.get("statement"), "")
+        expect("register table: mark of %s is %r" % (r[0], mark or "none"),
+               r[4].endswith(" · *%s*" % mark) if mark else " · *" not in r[4],
+               "rendered %r" % r[4][-40:])
 
 
 def test_conjectures():
@@ -150,29 +156,40 @@ def test_provenance():
            "rendered %s, recount %d" % (rows[0][1], full))
 
 
-def test_statements():
-    """The two tables of Section 19.2b against the records, counted here again."""
-    claims = records("claims")
-    tally, listing = assemble.render_statements().split("\n\n")
+def test_statements(kind="clue", folder="claims", render=None):
+    """The two tables of a statements section against the records, counted here again.
+
+    Section 19.2b for the clues and Supplement D.9 for the register records, which are the
+    same renderer asked for another kind.
+    """
+    claims = records(folder)
+    tally, listing = (render or assemble.render_statements)(kind).split("\n\n")
     rows = rows_of(tally)
-    expect("statements table: counts add up to the clues",
+    expect("statements table (%s): counts add up to the records" % kind,
            sum(int(r[1]) for r in rows) == len(claims))
-    disc = sum(1 for fm, _ in claims.values() if str(fm.get("discriminates")) == "2")
-    expect("statements table: discriminating column adds up",
-           sum(int(r[2]) for r in rows) == disc)
+    if kind == "clue":
+        part = sum(1 for fm, _ in claims.values() if str(fm.get("discriminates")) == "2")
+    else:
+        part = sum(1 for fm, _ in claims.values() if str(fm.get("level")) == "3")
+    expect("statements table (%s): the second column adds up" % kind,
+           sum(int(r[2]) for r in rows) == part)
     found = sum(1 for fm, _ in claims.values() if fm.get("statement") == "found")
-    expect("statements table: 'found' recounted", int(rows[0][1]) == found,
+    expect("statements table (%s): 'found' recounted" % kind, int(rows[0][1]) == found,
            "rendered %s, recount %d" % (rows[0][1], found))
-    listed = {r[0].replace("clue ", "", 1): r for r in rows_of(listing)}
+    listed = {r[0].replace(kind + " ", "", 1): r for r in rows_of(listing)}
     want = {cid for cid, (fm, _) in claims.items() if fm.get("statement") != "found"}
-    expect("statements list: every clue not found in full, and no other", set(listed) == want,
-           "differ by %s" % sorted(set(listed) ^ want)[:5])
+    expect("statements list (%s): every record not found in full, and no other" % kind,
+           set(listed) == want, "differ by %s" % sorted(set(listed) ^ want)[:5])
     for cid, r in sorted(listed.items()):
         fm, body = claims[cid]
         expect("statements list: state of %s" % cid, r[1] == fm.get("statement"),
                "rendered %r, record %r" % (r[1], fm.get("statement")))
         expect("statements list: %s says what was compared" % cid,
                r[2] == atoms.section(body, "Against the source") and r[2] != "")
+
+
+def test_statements_of_the_register():
+    test_statements(kind="record", folder="register")
 
 
 def test_physical():
@@ -437,10 +454,36 @@ def test_the_tests_can_fail():
     del problems[before:]
     expect("the comparison notices an entry that gave what would close it up", caught > 0)
 
+    # Version 5.33: the register carries the mark as the clues do. A renderer that leaves it off
+    # the Level cell, and a listing that loses a record, must both be noticed.
+    before = len(problems)
+    keep = assemble.render_register
+    assemble.render_register = lambda: re.sub(r" · \*[a-z ]+\*", "", keep())
+    try:
+        test_register()
+    finally:
+        assemble.render_register = keep
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a register that drops the mark from the Level cell", caught > 0)
+
+    before = len(problems)
+    keep = assemble.render_statements
+
+    def short(kind="clue"):
+        lines = keep(kind).split("\n")
+        return "\n".join(lines[:-1])
+
+    test_statements(kind="record", folder="register", render=short)
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a listing that loses a record", caught > 0)
+
 
 def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
-                 test_provenance, test_statements, test_physical, test_questions_file,
+                 test_provenance, test_statements, test_statements_of_the_register, test_physical,
+                 test_questions_file,
                  test_questions_entries, test_questions_full, test_references_file,
                  test_bibliography_fields,
                  test_brief, test_tables_are_whole, test_editions, test_figures,

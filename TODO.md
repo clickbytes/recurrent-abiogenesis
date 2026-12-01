@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.32**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.33**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -474,7 +474,7 @@ Every clue now says how its statement stands against what was read of its source
 
 **The rule is general and only the clues carry it.**
 
-- **[work] Register records.** Twenty-one records, each with signatures and a level stated from sources; three name no source. No field says whether a record's own sentences were found in what was read. Three records lost their level in version 3.6 for exactly this.
+- ~~**[work] Register records.** Twenty-one records, each with signatures and a level stated from sources; three name no source. No field says whether a record's own sentences were found in what was read.~~ **Done in version 5.33**: see the section at the end of this file.
 - **[work] The index of objects.** A placement on the axis rests on *a statement of its source written in the entry*; whether that statement is the source's or the entry's is not marked.
 - **[work] Figures in the manuscript's own sentences.** Section 25.2 quotes supply and loss values taken from the audit of version 2.6; Section 9.1 builds a ceiling on three half-lives that Q-033 records as *held from an audit*; Section 3.5 and clue 11.6 were the case that started this. A sentence in a section is no record, so no field reaches it. The honest first step is a list, by section, of every figure with its source and the level it was read at.
 - **[work] Conjectures and questions** quote figures too, and Q-032 already says of two of its own that they are at second hand.
@@ -533,3 +533,18 @@ The records that were dropped are rendered, and the validator refuses a heading 
 - **[work] The question index gives an opening only where a question has no `Where it stands`.** Fourteen of the seventeen newer questions now show one. A fuller index is possible and would not be an index.
 - **[work] `to_html` has no case for a fenced block, a blockquote or an image inside a record body.** None exists today. The first one written into a question record will print its markup, and Supplement L now carries every body.
 - **[work] The print of the reading edition and the history were not looked at**, only the main text and the supplements. Their layout does not change with this pass beyond page counts.
+
+
+## Stage three, part one, of the plan of version 5.31: the register carries the mark (version 5.33)
+
+Every one of the 21 records says how its level and its signatures stand against what was read of its source: 5 found, 11 found in part, 1 differs, 1 not found, 3 not compared. `python life.py statements record` lists them and Supplement D.9 renders them. The marking corrected nothing, by its own rule. What it leaves:
+
+- **[work] Record P2: the source reports replication in fungi and the record says no replicative host is demonstrated.** Marked `differs`. A correction owed, in its own pass. It needs the full text of `forgia2023`, which is closed to this machine, to see whether replication is shown for every group the record covers; if it is, HU goes, and a record without HU has one fewer reason to be in this register.
+- **[work] Record R1 rests on a review that holds neither its size nor its level.** Marked `not found`. The primary source of the 250 to 400 nucleotides and of replication, which is the founding literature of viroids, needs to be found and cited, or the record says that its size and level are textbook knowledge held without a source in this repository.
+- **[work] Record R2's size.** 150 to 700 bp is not the figure of the abstract, which gives 1.3 to 1.7 kb for the element; which of the two the record means is not said. `cervera2016` is open access and its full text would settle it.
+- **[work] Record M2's second source, `salehiashtiani2006`, has no abstract at Europe PMC under its title.** The record is marked on `webb2009` alone, and the entry has no identifier. Search by journal and year.
+- **[work] The signatures are the register's own reading.** NC, NH, HU, MI, NP, OR, RC and HF are criteria written in this repository, and a source states a size or a finding, not a signature. For that reason *found* is rare for a record whose signatures matter, and a record can be found in full on its size and level and still not have its signatures compared with anything. A second comparison, of each signature against the literature that would state it, is a different pass and is not planned.
+- **[work] Eleven records are found in part, each for what its abstract lacks, and for five of them the full text is open and was not read in this pass.** Europe PMC reports `cervera2016`, `lezzhov2022` and `lezzhov2025` (R2) and `roth2014` and `weinberg2015` (M3) as open access. Those are the cheapest records to move from *found in part* to *found* or to *differs*: the size of R2, the twister ribozymes' homology-free discovery for M3.
+- **[work] Record L3 is compared with a passage that an entry's annotation quotes from a full text read in version 3.9.** The full text is not held as a file, so the check of the quotation is against the annotation and not against the paper. The file is the first thing to hold if the paper is reachable.
+- **[work] The `Note` of 18 register records and of conjecture W21 is rendered by nothing.** 7,741 characters of the sources of an assignment and the queries that failed to find one. Declared in `atoms.SECTIONS` as NOWHERE, as the decisions are, and unlike them it can be rendered cheaply: a note below each record in Supplement D. `[decide]` together with the decisions.
+- **[work] Stages 3b and 3c** of the plan stand: the index of objects (52 entries; rule: a placement is *unassessed* exactly when the entry is *not compared*) and the figures in the paper's own sentences (a parsable file, `<!-- figures -->`, a check that each number's text occurs in the section it names).

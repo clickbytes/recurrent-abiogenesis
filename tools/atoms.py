@@ -123,19 +123,39 @@ STATEMENT_MARK = {
     "not compared": "not compared with the source",
 }
 STATEMENT_SECTION = "Against the source"
+# What a statement is a statement OF, per kind. The field and its five words are one vocabulary
+# (D-0032 point 6); what is compared differs, and the section says what was.
+STATEMENT_OF = {
+    "clue": "its statement",
+    "record": "its level and its signatures",
+    "entity": "its placement on the axis of D-0030",
+}
+STATEMENT_FOLDER = {"clue": "claims", "record": "register", "entity": "entities"}
+# The second column of the tally of each kind: the part that carries the argument.
+STATEMENT_SUBSET = {
+    "clue": ("discriminate", lambda fm: str(fm.get("discriminates")) == "2"),
+    "record": ("are at level 3", lambda fm: str(fm.get("level")) == "3"),
+    "entity": ("are placed on a step",
+               lambda fm: fm.get("stage") in ("formation", "maintenance", "heredity", "lineage")),
+}
 
 
-def statement_tally():
-    """Clues by how their statement stands against the source: (all, those of power 2)."""
-    every, disc = {}, {}
-    for _, fm, _ in load("claims"):
+def statement_tally(kind="clue"):
+    """Records of one kind by how their statement stands: (all, the part that carries the argument).
+
+    The second column is the clues of power 2, the records at level 3, or the entries placed on a
+    step. Called with no argument it means the clues, as it did before version 5.33.
+    """
+    every, part = {}, {}
+    select = STATEMENT_SUBSET[kind][1]
+    for _, fm, _ in load(STATEMENT_FOLDER[kind]):
         if not fm:
             continue
         state = fm.get("statement", "")
         every[state] = every.get(state, 0) + 1
-        if str(fm.get("discriminates")) == "2":
-            disc[state] = disc.get(state, 0) + 1
-    return every, disc
+        if select(fm):
+            part[state] = part.get(state, 0) + 1
+    return every, part
 
 
 # Where each `## ` section of a record comes out, and nothing else does. One table, because
@@ -165,12 +185,15 @@ SECTIONS = {
     "record": {
         "Entity": "render_register", "Size": "render_register", "Signatures": "render_register",
         "Level": "render_register", "Kill criterion": "render_register",
-        "Note": "render_register",
+        STATEMENT_SECTION: "render_statements",
+        # 18 notes, 7,741 characters, rendered by nothing: the sources of a record's assignment
+        # and the queries that failed to find one. A declared gap, listed in TODO.md.
+        "Note": NOWHERE,
     },
     "conjecture": {
         "What if": "render_conjectures", "Rests on": "render_conjectures",
         "Test": "render_conjectures", "Standing today": "render_conjectures",
-        "Note": "render_conjectures",
+        "Note": NOWHERE,        # W21 only
     },
     "decision": {REST: NOWHERE},        # 97 headings, 55 KB, rendered by nothing: see TODO.md
     "thread": {REST: NOWHERE},

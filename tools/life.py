@@ -19,8 +19,10 @@ Reads through tools/atoms.py. No second parser, no dependencies.
     life grep <pattern>       search the records, not the assembled text
     life diff <ref> [--fm]    what changed in meaning since a tag or commit
     life work [--fm]          group live questions by their first requirement
-    life statements [state]   which clues' own words were found in what was read
-                              of their sources, and which were not (D-0032)
+    life statements [kind] [state]   whether the statement of each clue, register
+                              record or entity was found in what was read of its
+                              source (D-0032); kind is clue (the default), record
+                              or entity
 """
 
 import os
@@ -99,9 +101,10 @@ def cmd_stat(args):
     print("  by strength:                     %s"
           % ", ".join("%s=%d" % kv for kv in sorted(
               Counter(a["fields"]["strength"] for a in claims).items())))
-    every, _ = atoms.statement_tally()
-    print("  statement against the source:    %s"
-          % ", ".join("%s %d" % (s, every.get(s, 0)) for s in atoms.STATEMENT))
+    for kind in ("clue", "record"):
+        every, _ = atoms.statement_tally(kind)
+        print("  statement, the %-6s            %s"
+              % (kind + "s:", ", ".join("%s %d" % (s, every.get(s, 0)) for s in atoms.STATEMENT)))
 
     head("Questions")
     for status, n in sorted(Counter(
@@ -602,23 +605,28 @@ def cmd_statements(args):
     (D-0032). Clue 11.6 carried an interval its source's abstract does not hold
     for as long as the clue existed, under a reading level that was correct.
     """
+    kind = args[0] if args and args[0] in atoms.STATEMENT_FOLDER else "clue"
+    args = args[1:] if args and args[0] in atoms.STATEMENT_FOLDER else args
     rows = []
-    for _, fm, body in atoms.load("claims"):
+    for _, fm, body in atoms.load(atoms.STATEMENT_FOLDER[kind]):
         if fm:
-            rows.append((fm["id"], str(fm.get("certainty")), str(fm.get("discriminates")),
-                         fm.get("statement", ""), atoms.section(body, atoms.STATEMENT_SECTION)))
-    every, disc = atoms.statement_tally()
-    head("%d clues by how the statement stands against its source" % len(rows))
+            grade = (str(fm.get("certainty")) + str(fm.get("discriminates"))
+                     if kind == "clue" else str(fm.get("level", fm.get("stage", ""))))
+            rows.append((fm["id"], grade, "", fm.get("statement", ""),
+                         atoms.section(body, atoms.STATEMENT_SECTION)))
+    every, part = atoms.statement_tally(kind)
+    head("%d %ss by how the statement stands against its source" % (len(rows), kind))
     for state in atoms.STATEMENT:
-        print("  %-16s %3d   of those that discriminate: %d"
-              % (state, every.get(state, 0), disc.get(state, 0)))
+        print("  %-16s %3d   of those that %s: %d"
+              % (state, every.get(state, 0), atoms.STATEMENT_SUBSET[kind][0], part.get(state, 0)))
     want = args[0] if args else None
     shown = [r for r in rows if (r[3] == want if want in atoms.STATEMENT
                                  else r[3] in ("differs", "not found"))]
     print()
     head("%s, in full" % (want if want in atoms.STATEMENT else "differs or not found"))
-    for cid, cert, power, state, note in sorted(shown, key=lambda r: [int(x) for x in r[0].split(".")]):
-        print("  %-6s %s%s  %-14s %s" % (cid, cert, power, state, atoms.one_line(note, 400)))
+    for cid, cert, power, state, note in sorted(
+            shown, key=lambda r: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", r[0])]):
+        print("  %-6s %-5s %-14s %s" % (cid, cert + power, state, atoms.one_line(note, 400)))
     print()
     print("  " + DIM + "life statements <state> lists one state: "
           + ", ".join(atoms.STATEMENT) + OFF)

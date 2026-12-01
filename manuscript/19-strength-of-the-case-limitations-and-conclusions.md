@@ -97,7 +97,7 @@ A reading level is a fact about a source. It says how far the source was read an
 
 **What changed between the two counts, and one error of the comparison itself.** Version 5.24 found four clues that differed from their source. Three were corrected in version 5.26 to the figures of their source's abstract: clue 1.6 to chains averaging 100 to 300 nucleotides, clue 8.8 to isolation within three generations, and clue 11.5, with Section 3.4, to genomes of 64 kilobases. The fourth, clue 6.3, was right. It had been compared with the abstract of a preprint, because the bibliography entry recorded the preprint's title and DOI in place of the paper it cites, and the paper's own abstract gives the clue's figure. So of 81 comparisons one was made against the wrong text, which is the kind of error the comparison exists to catch: a source read is not always the source cited.
 
-<!-- statements -->
+<!-- statements: kind=clue -->
 
 Four things this does and does not mean. *Found* means the words are in the text that was read, which for most clues is an abstract; it does not mean the source is right. *Not found* means the abstract does not contain the assertion; the full paper may. *Differs* is the one state that is a correction owed whatever else is read, because the clue and its own source disagree. And the comparison was made once, by one reader; what can be checked of it is the quotations, each of which is the source's own words.
 

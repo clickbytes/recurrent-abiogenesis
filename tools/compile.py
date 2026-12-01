@@ -202,6 +202,10 @@ def main(argv):
         % sum(atoms.statement_tally()[0].get(s, 0) for s in ("differs", "not found")),
         "| ...whose statement was never compared with a text | **%d** |"
         % atoms.statement_tally()[0].get("not compared", 0),
+        "| Register records whose level and signatures were found in what was read | **%d of %d** |"
+        % (atoms.statement_tally("record")[0].get("found", 0), len(records)),
+        "| ...differing from their source, or absent from it | **%d** |"
+        % sum(atoms.statement_tally("record")[0].get(s, 0) for s in ("differs", "not found")),
         "| Discriminating clues whose sources' reading level is unrecorded or absent | **%d of %d** |"
         % (disc_weak, len(disc)),
         "| Bibliography entries | %d, %d with a reading level |"
