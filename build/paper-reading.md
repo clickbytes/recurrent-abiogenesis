@@ -5060,6 +5060,15 @@ Written on 2 December 2026. The data are the seed alignments of Rfam, release 15
 
 **What this cannot show, whichever way it comes out.** Sequences that fall into two or three variants of a form, each arrived at independently, also vary more than chance from pair to pair: inflation shows structure shared across sites, which is common history or a common sub-form, and this design does not tell those apart. A seed alignment is a curated set of representatives and not a sample of nature. Transfer between hosts leaves nesting just as inheritance does, so *nested* says nothing about how a family came to be scattered. And a family that is one origin whose members have since diverged past the horizon is, to this test, flat.
 
+#### Two amendments to the design of version 5.95, made on constructed alignments before the data were opened
+
+Written on 2 December 2026, with the file of alignments downloaded (its SHA-256 begins `41f014f4ab562862`) and not opened. Both are departures from what version 5.95 says and are recorded as such.
+
+1. **The composition groups are finer than three.** The design said that a residue is shuffled within three groups of sequences by their content of G and C. Tried on constructed alignments of independent sequences of two different compositions, that design called all five nested: the middle group holds sequences of both compositions, and shuffling between them destroys the difference that was to be kept. A residue now moves only within a block of six sequences that are neighbours in G+C content, the blocks cut at a random place for every column. On the same five alignments this calls none nested; with no composition control at all, five of five. `python analysis/nested_or_flat.py --self-test` shows the failure of the first design and the repair.
+2. **The height of the simulated descent that a flat result needs is fixed at 1** substitution per site from root to tip, detected at least eight times in ten. Version 5.95 gave the four heights and the eight in ten, and did not say at which height.
+
+Nothing else is changed. The four predictions stand as written.
+
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 
 **Status:** proposed · **Needs:** data · **Threads:** T-13, T-12
