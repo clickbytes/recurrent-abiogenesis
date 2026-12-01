@@ -354,12 +354,27 @@ def to_html(title, *docs):
     code { font-size: .86em; background: #f6f8fa; padding: .1em .3em; border-radius: 3px }
     img { max-width: 100%; height: auto }
     hr { border: 0; border-top: 1px solid #d1d9e0; margin: 2.5rem 0 }
-    @media (prefers-color-scheme: dark) {
+    @media screen and (prefers-color-scheme: dark) {
       body { background:#0d1117; color:#e6edf3 }
       th { background:#161b22 } th,td { border-color:#2f3742 }
       code { background:#161b22 }
       hr { border-color:#2f3742 }
       a { color:#58a6ff }
+    }
+    /* Paper. On a screen a wide table scrolls sideways; on paper there is
+       nothing to scroll, and the same rule cut the right-hand columns off.
+       So in print a table is a table again and long tokens may break. */
+    @page { size: A4; margin: 18mm 16mm 20mm }
+    @media print {
+      :root { color-scheme: light }
+      body { max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.5 }
+      table { display: table; overflow: visible; font-size: 7.6pt }
+      th,td { overflow-wrap: anywhere; padding: .2rem .35rem }
+      code, a { overflow-wrap: anywhere }
+      pre { white-space: pre-wrap }
+      tr, img, pre { break-inside: avoid }
+      h1,h2,h3,h4 { break-after: avoid }
+      a { color: inherit; text-decoration: none }
     }
     """
     return ("<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n"

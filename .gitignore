@@ -12,3 +12,7 @@ __pycache__/
 
 # build/ IS tracked: the assembled document is the citable artefact,
 # and tools/check.py verifies it matches the sources.
+# The PDFs printed from it by tools/pdf.py are not: a PDF carries the moment
+# it was made, so it cannot be compared with the sources.
+/build/*.pdf
+/build/*.print.html

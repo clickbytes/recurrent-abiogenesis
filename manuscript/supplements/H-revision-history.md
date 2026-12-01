@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.18.1
+
+| Change | Cut |
+| --- | --- |
+| **The paper can be printed.** `python build.py --pdf` prints the built page and the companion to PDF with a browser already installed. Nothing is installed for it, and the PDFs are neither tracked nor checked, because a PDF carries the moment it was made | neutral |
+| **The first print cut the register table of Supplement D off at the edge of the paper.** On a screen a wide table scrolls sideways and on paper it cannot. Laid out at paper width, one table of 128 was wider than the page by 1,422 px; the page now carries print rules and none is. The tool measures this before it prints and refuses a page on which anything would be cut off, and that refusal has been seen on a page with the rules removed | neutral |
+
 #### Version 5.18
 
 | Change | Cut |

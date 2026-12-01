@@ -18,18 +18,33 @@
     code { font-size: .86em; background: #f6f8fa; padding: .1em .3em; border-radius: 3px }
     img { max-width: 100%; height: auto }
     hr { border: 0; border-top: 1px solid #d1d9e0; margin: 2.5rem 0 }
-    @media (prefers-color-scheme: dark) {
+    @media screen and (prefers-color-scheme: dark) {
       body { background:#0d1117; color:#e6edf3 }
       th { background:#161b22 } th,td { border-color:#2f3742 }
       code { background:#161b22 }
       hr { border-color:#2f3742 }
       a { color:#58a6ff }
     }
+    /* Paper. On a screen a wide table scrolls sideways; on paper there is
+       nothing to scroll, and the same rule cut the right-hand columns off.
+       So in print a table is a table again and long tokens may break. */
+    @page { size: A4; margin: 18mm 16mm 20mm }
+    @media print {
+      :root { color-scheme: light }
+      body { max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.5 }
+      table { display: table; overflow: visible; font-size: 7.6pt }
+      th,td { overflow-wrap: anywhere; padding: .2rem .35rem }
+      code, a { overflow-wrap: anywhere }
+      pre { white-space: pre-wrap }
+      tr, img, pre { break-inside: avoid }
+      h1,h2,h3,h4 { break-after: avoid }
+      a { color: inherit; text-decoration: none }
+    }
     </style></head><body>
 <h1>Recurrent Abiogenesis on Earth</h1>
 <p>Nov 29, 2026 · @KeaneV</p>
 <p><strong>What if life is still arising? A hypothesis, its case file, its null model and what would refute it</strong></p>
-<p>Version 5.18. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.</p>
+<p>Version 5.18.1. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.</p>
 <h2>Abstract</h2>
 <p>We propose that life is still arising on Earth, and that the reason we see a single tree of life is that only one beginning ever gained the capacity to evolve without limit. In short: life arises often; life able to evolve without limit arose once. <strong>The proposal is not established by anything in this paper, and the paper says below exactly how far short of it the record falls.</strong></p>
 <p>The question is posed as a rate rather than a verdict. Let <em>r(t)</em> be the rate at which hereditary systems originate per litre-year of suitable setting. The dispute is usually framed as <em>once</em> against <em>now</em>, which forces a claim about the present out of evidence about the past; framed as a rate it becomes a question about the upper bound on <em>r</em> in each epoch, and it admits the possibility that <em>r</em> fell to zero and recovered. No epoch has a bound low enough to exclude origination. <s>The bound for the present is the weakest of all.</s> <strong>For the present there is no bound at all</strong> (corrected in versions 3.4 and 3.9): no search has reported the exposure a bound requires, and for the published searches whose volumes and durations are stated, the detection probability needed to bound even one event per litre-year runs from 5.5 to 219, where the largest possible value is 1. That is the paper&#x27;s claim, and it is weaker than its title.</p>
@@ -1362,6 +1377,11 @@
 <p>The distribution is the point of keeping the record. Of 47 rows, 12 cut against the hypothesis and 6 cut for it. A reader deciding how much weight to give the paper&#x27;s own judgement should use that ratio rather than any single section.</p>
 <h3>H.0 Changes by version, newest first</h3>
 <p>One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.</p>
+<h4>Version 5.18.1</h4>
+<table><thead><tr><th>Change</th><th>Cut</th></tr></thead><tbody>
+<tr><td><strong>The paper can be printed.</strong> <code>python build.py --pdf</code> prints the built page and the companion to PDF with a browser already installed. Nothing is installed for it, and the PDFs are neither tracked nor checked, because a PDF carries the moment it was made</td><td>neutral</td></tr>
+<tr><td><strong>The first print cut the register table of Supplement D off at the edge of the paper.</strong> On a screen a wide table scrolls sideways and on paper it cannot. Laid out at paper width, one table of 128 was wider than the page by 1,422 px; the page now carries print rules and none is. The tool measures this before it prints and refuses a page on which anything would be cut off, and that refusal has been seen on a page with the rules removed</td><td>neutral</td></tr>
+</tbody></table>
 <h4>Version 5.18</h4>
 <table><thead><tr><th>Change</th><th>Cut</th></tr></thead><tbody>
 <tr><td><strong>One of the two first detections was not one.</strong> Counting the reads in the run itself found two fragments of the element in the sample before it, which the survey&#x27;s table gives as zero. The element rose some twentyfold in that donor in eleven days from below what the table records; it did not arrive. Corrected: two appearances in 68.9 donor-years at risk, 0.029 per donor-year (0.004 to 0.105), one of them a first detection</td><td>against</td></tr>

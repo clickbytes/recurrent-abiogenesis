@@ -5,6 +5,10 @@
     python build.py --check    validate only
     python build.py --quick    build without the HTML page; `--check` will then
                                report the page as stale until a full build
+    python build.py --pdf      build, then print build/paper.pdf and
+                               build/companion.pdf with a browser already
+                               installed (tools/pdf.py); the PDFs are not
+                               tracked and not checked
 
 Order matters: validate before building, because a build from invalid
 sources produces a document that looks finished and is not.
@@ -53,6 +57,15 @@ def main():
             if label.startswith("validate"):
                 print("\nValidation failed; not building. Fix the sources first.")
                 return 1
+    # Printed only from a build that succeeded, and never from --quick, which
+    # leaves the page the PDF is printed from stale.
+    if "--pdf" in sys.argv and not only_check:
+        if failed or "--quick" in sys.argv:
+            print("\nNot printing a PDF: %s." % (
+                "the build failed" if failed else "--quick leaves the HTML page stale"))
+            failed.append("pdf")
+        elif run("pdf", ["tools/pdf.py"]) != 0:
+            failed.append("pdf")
     print()
     if failed:
         print("Failed: %s" % ", ".join(failed))
