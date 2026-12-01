@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.65
+
+| Change | Cut |
+| --- | --- |
+| **The 28 clues that no conjecture rests on each say why.** The author's answer to the finding of `life orphans`: yes for the clues. Each carries a `no_conjecture_because` that says what the clue is used for and why no what-if of Section 17 takes it as a premise; nothing is added to the register or the conjectures (D-0011). The validator refuses a clue in no conjecture that gives no reason and a clue in a conjecture that still gives one, and `life orphans` prints the reason under each clue. Two new cases in `tools/test_check.py`, both seen to fail. The 19 questions that unblock nothing are left as they are, the author having answered for the clues | neutral |
+
 #### Version 5.64
 
 | Change | Cut |

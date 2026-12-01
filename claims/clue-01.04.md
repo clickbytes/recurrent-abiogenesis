@@ -7,6 +7,7 @@ discriminates: 0
 strength: S3
 status: recorded
 statement: not compared
+no_conjecture_because: "Documents that a starting material, carbon-nitrogen compounds including uracil, forms today. A premise of Line 1 about supply, and no conjecture is a what-if about supply alone."
 introduced: v1.7-or-earlier
 cites: [meng2025]
 sources:

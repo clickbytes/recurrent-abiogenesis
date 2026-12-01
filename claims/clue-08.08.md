@@ -7,6 +7,7 @@ discriminates: 0
 strength: none
 status: recorded
 statement: found in part
+no_conjecture_because: "A case of speciation within recorded history, which Line 8 offers as repetition. One of its figures is not in the abstract of its source, so it cannot carry a conjecture."
 introduced: v1.7-or-earlier
 cites: [gutekunst2018, lamichhaney2018, vallejomarin2015]
 sources:

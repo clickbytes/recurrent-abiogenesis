@@ -7,6 +7,7 @@ discriminates: 1
 strength: S1
 status: recorded
 statement: found in part
+no_conjecture_because: "A case of repetition, a contagious cancer living on as a lineage and arising independently several times. A case of Line 8; W10 rests on other clues."
 introduced: v1.7-or-earlier
 cites: [baezortega2019, metzger2016]
 sources:

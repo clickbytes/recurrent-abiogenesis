@@ -7,6 +7,7 @@ discriminates: 1
 strength: none
 status: recorded
 statement: found in part
+no_conjecture_because: "A long laboratory run in which fitness keeps rising, a case of evolution without a ceiling in Line 8. A measurement, and not a premise of any what-if."
 introduced: v1.7-or-earlier
 cites: [lenski2023, barrick2023]
 sources:

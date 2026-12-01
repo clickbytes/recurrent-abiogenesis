@@ -7,6 +7,7 @@ discriminates: 0
 strength: none
 status: recorded
 statement: found in part
+no_conjecture_because: "A case of an innovation arising a second time, organelles in two lineages. It belongs to Line 8's argument that life repeats itself; W10 rests on 8.1, 8.2, 8.6 and 10.7, and this case is not among them."
 introduced: v1.7-or-earlier
 cites: [nowack2008, coale2024]
 sources:

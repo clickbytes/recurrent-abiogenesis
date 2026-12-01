@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.64**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.65**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -920,4 +920,11 @@ What remains for the author, of the 23 items of the list: 3, 9, 10, 16 to 18 and
 - **Item 16, the hits of steps 1 and 2 of the programme: read against numbers.** Both are met by the rate or the age alone; see Q-047 and Q-046 and `analysis/programme_steps.py`.
 - **Item 18, the rate model: left as a known defect.** Section 25.2 already says it is not repaired.
 - **[work] The wording of the hits of steps 1 and 2 in Section 18.1 is owed** in its own pass, since changing a criterion is a decision; this pass found the gap and did not fill it.
-- **Item 10, the 28 clues that no conjecture rests on: the author said yes, each is to get a conjecture or a written reason.** Done in the next version.
+- **Item 10, the 28 clues that no conjecture rests on: the author said yes, each is to get a conjecture or a written reason.** Done in version 5.65 as a written reason for each; the 19 questions that unblock nothing are left as they are.
+
+
+## Taken by the author on 1 December 2026, sixth set (version 5.65)
+
+- **Item 10, the clues that no conjecture rests on: each says why** (`no_conjecture_because`, checked). The questions that unblock nothing are not touched.
+
+What remains for the author, of the 23 items of the list: 9 (a second grader of the register), 17 (what counts as one event in Q-022), 20 (a DOI for the repository and preregistration), the twelve cited entries without an identifier, and the full texts.

@@ -7,6 +7,7 @@ discriminates: 0
 strength: S1
 status: recorded
 statement: not compared
+no_conjecture_because: "A laboratory demonstration that a ribozyme copies itself and its complement. Evidence of the kind the paper labels S1, a step done in a flask, which Line 2 reports as measurement; no what-if takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [gianni2026]
 sources:

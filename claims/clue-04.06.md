@@ -7,6 +7,7 @@ discriminates: 0
 strength: S2
 status: recorded
 statement: found
+no_conjecture_because: "A difference between two domains of cells in the lipids of their membranes, used by Line 4 as a strain on the single-tree picture. Its standard explanation is divergence, and no conjecture takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [villanueva2021, koonin2005]
 sources:

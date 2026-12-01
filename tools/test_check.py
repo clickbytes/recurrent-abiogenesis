@@ -68,6 +68,18 @@ CASES = [
          rel="claims/clue-01.01.md",
          find="certainty: A\n", repl="",
          says="clue-01.01.md"),
+    # A clue in no conjecture must say why, and one that is in a conjecture must not still say
+    # it is in none (version 5.65). Both cases depend on a fact about the data, that 1.3 is in no
+    # conjecture and 1.1 is in W12, so they stop testing if those move; the second names its
+    # own premise in `says`, and the first fails by removing a field and not by relying on it.
+    dict(check="orphans",
+         rel="claims/clue-01.03.md",
+         find='no_conjecture_because: "', repl='note_only: "',
+         says="clue-01.03.md is in no conjecture and gives no no_conjecture_because"),
+    dict(check="orphans",
+         rel="claims/clue-01.01.md",
+         find="certainty: A\n", repl='certainty: A\nno_conjecture_because: "a reason that is now false"\n',
+         says="clue-01.01.md says no conjecture rests on it"),
     dict(check="grades",
          rel="claims/clue-01.01.md",
          find="discriminates: 0", repl="discriminates: 2",

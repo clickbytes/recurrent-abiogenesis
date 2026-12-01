@@ -7,6 +7,7 @@ discriminates: 1
 strength: S1
 status: recorded
 statement: found in part
+no_conjecture_because: "Counts separate recruitments of cellular proteins into virus particles. It supports Line 4's reading of viruses; the conjecture on viruses as second genealogies, W4, rests on 4.1, 4.2 and 7.3, and this clue is a count and not a premise of it."
 introduced: v1.9
 cites: [krupovic2017]
 sources:

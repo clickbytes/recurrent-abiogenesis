@@ -7,6 +7,7 @@ discriminates: 1
 strength: none
 status: recorded
 statement: not compared
+no_conjecture_because: "A statement of how far ancestry has been tested by sequence, only for living organisms and a few recent remains. A limit of method under Line 9; W17, on the catalogue as an instrument, rests on 4.1, 4.5, 6.6 and 9.1."
 introduced: v1.7-or-earlier
 cites: []
 uncited_because: "the source is this paper's own reasoning or a property of the method, not a publication"

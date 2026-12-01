@@ -7,6 +7,7 @@ discriminates: 0
 strength: S1
 status: recorded
 statement: found in part
+no_conjecture_because: "A laboratory demonstration that one RNA replicator diversified into a network of lineages. Evidence of the kind the paper labels S1, which Line 2 reports as measurement; no what-if takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [mizuuchi2022]
 sources:

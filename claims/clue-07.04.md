@@ -7,6 +7,7 @@ discriminates: 0
 strength: S3
 status: recorded
 statement: found
+no_conjecture_because: "A statement about how an estimate was made, that the age of LUCA comes from duplications older than LUCA. Line 7 uses it to show that the age is a product of a model; it bears on method and not on any what-if."
 introduced: v1.7-or-earlier
 cites: [moody2024]
 sources:

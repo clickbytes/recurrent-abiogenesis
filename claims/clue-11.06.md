@@ -7,6 +7,7 @@ discriminates: 1
 strength: S2
 status: recorded
 statement: found in part
+no_conjecture_because: "A measured slow rate of division in buried sea-floor microbes. Line 11 uses it to show how slow cells can be, and no conjecture takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [starnawski2017]
 sources:

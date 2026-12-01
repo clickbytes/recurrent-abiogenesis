@@ -7,6 +7,7 @@ discriminates: 0
 strength: none
 status: recorded
 statement: found in part
+no_conjecture_because: "The sporadic distribution of one ribozyme across divergent organisms. Line 12 reports it as a pattern; W7 and W15 rest on 12.1 to 12.5, and no conjecture takes this distribution as a premise."
 introduced: v1.7-or-earlier
 cites: [salehiashtiani2001]
 sources:

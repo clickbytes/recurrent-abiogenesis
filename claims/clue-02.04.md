@@ -7,6 +7,7 @@ discriminates: 0
 strength: S1
 status: recorded
 statement: not compared
+no_conjecture_because: "A laboratory demonstration of growth, reproduction and loose variation in vesicles made without biochemistry. Evidence of the kind the paper labels S1, which Line 2 reports as measurement; no what-if takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [katla2025]
 sources:

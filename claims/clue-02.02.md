@@ -7,6 +7,7 @@ discriminates: 0
 strength: S1
 status: recorded
 statement: found in part
+no_conjecture_because: "A laboratory demonstration that replicators arise from mixtures. Evidence of the kind the paper labels S1, a step done in a flask, which Line 2 reports as measurement; no what-if takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [liu2020, schaeffer2022]
 sources:

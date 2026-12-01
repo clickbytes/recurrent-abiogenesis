@@ -7,6 +7,7 @@ discriminates: 0
 strength: none
 status: recorded
 statement: found in part
+no_conjecture_because: "A case of convergence between cells, genome reduction under the same conditions. Line 12 reports it; W7, on convergence, rests on 12.1 to 12.5, which are about molecules and folds."
 introduced: v1.7-or-earlier
 cites: [giovannoni2005, grote2012]
 sources:

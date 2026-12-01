@@ -7,6 +7,7 @@ discriminates: 0
 strength: none
 status: recorded
 statement: found
+no_conjecture_because: "A case of repetition, a symbiont splitting into interdependent lineages more than once. A case of Line 8; W10 rests on other clues."
 introduced: v1.7-or-earlier
 cites: [lukasik2018]
 sources:

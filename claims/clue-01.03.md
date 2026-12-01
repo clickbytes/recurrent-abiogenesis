@@ -7,6 +7,7 @@ discriminates: 0
 strength: S3
 status: recorded
 statement: found in part
+no_conjecture_because: "Documents that a starting material, a reactive phosphorus mineral, forms today. A premise of Line 1 about supply, and no conjecture of Section 17 is a what-if about supply alone."
 introduced: v1.7-or-earlier
 cites: [hess2021]
 sources:

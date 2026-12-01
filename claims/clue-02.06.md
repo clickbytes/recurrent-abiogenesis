@@ -7,6 +7,7 @@ discriminates: 0
 strength: none
 status: recorded
 statement: not compared
+no_conjecture_because: "An analogy from artificial life, graded C with no discriminating power. It says only that self-replication is not peculiar to chemistry, and no conjecture rests on an analogy."
 introduced: v1.7-or-earlier
 cites: [aguerayarcas2024]
 sources:

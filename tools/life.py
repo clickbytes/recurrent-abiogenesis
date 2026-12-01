@@ -60,7 +60,7 @@ if os.environ.get("NO_COLOR") or not sys.stdout.isatty():
 # written without them.
 NOT_STATEMENTS = frozenset((
     "id", "kind", "title", "name", "entity", "line", "sources",
-    "uncited_because", "threads", "claims",
+    "uncited_because", "no_conjecture_because", "threads", "claims",
 ))
 
 
@@ -322,11 +322,19 @@ def cmd_orphans(args):
                            key=lambda a: [int(x) for x in a["id"].split(".")])
     head("Claims no conjecture rests on: %d of %d" % (len(orphan_claims), len(claims)))
     print("  " + DIM + "Not a defect in itself — an observation can stand alone. It does\n"
-          "  mean the claim carries no weight in any argument as recorded." + OFF)
+          "  mean the claim carries no weight in any argument as recorded, so\n"
+          "  from version 5.65 each says why (no_conjecture_because), and the\n"
+          "  validator refuses one that does not." + OFF)
+    unexplained = 0
     for a in orphan_claims:
         f = a["fields"]
         print("  %-6s %s%s %-4s %s" % (a["id"], f["certainty"], f["discriminates"],
               f["strength"], atoms.one_line(title_of(a), 80)))
+        if f.get("no_conjecture_because"):
+            print("         " + DIM + atoms.one_line(f["no_conjecture_because"], 100) + OFF)
+        else:
+            unexplained += 1
+    print("  %d of %d give no reason." % (unexplained, len(orphan_claims)))
 
     threads = [a for a in index.values() if a["kind"] == "thread"]
     with_q = set()

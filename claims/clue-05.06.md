@@ -7,6 +7,7 @@ discriminates: 0
 strength: S3
 status: recorded
 statement: not compared
+no_conjecture_because: "Our own estimate of how few cells cloud water holds. It is computed in this paper and not drawn from a source, so no conjecture can rest on it without a source it lacks."
 introduced: v1.7-or-earlier
 cites: [vaitilingom2012]
 sources:

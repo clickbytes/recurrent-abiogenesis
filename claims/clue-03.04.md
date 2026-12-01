@@ -7,6 +7,7 @@ discriminates: 1
 strength: S2
 status: recorded
 statement: found in part
+no_conjecture_because: "A size and composition observation about the smallest RNA viruses. Line 3 uses it to show how little a replicator can consist of; it is a tendency and not a rule, as the clue says, so no what-if takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [sadiq2022]
 sources:

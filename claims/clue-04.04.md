@@ -7,6 +7,7 @@ discriminates: 1
 strength: S2
 status: recorded
 statement: found in part
+no_conjecture_because: "Documents that the genetic code varies across lineages. Line 4 uses it as a strain on the picture of one code; it is a fact about the code and no conjecture takes the variants as a premise."
 introduced: v1.7-or-earlier
 cites: [shulgina2021, kachale2023, borges2022]
 sources:

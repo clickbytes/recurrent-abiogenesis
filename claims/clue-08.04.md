@@ -7,6 +7,7 @@ discriminates: 0
 strength: none
 status: recorded
 statement: found in part
+no_conjecture_because: "A laboratory case of repetition, multicellular forms evolving from single cells within weeks. A case of Line 8; W10 rests on other clues."
 introduced: v1.7-or-earlier
 cites: [ratcliff2012, herron2019]
 sources:

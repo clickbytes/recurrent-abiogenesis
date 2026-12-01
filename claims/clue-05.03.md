@@ -7,6 +7,7 @@ discriminates: 0
 strength: S3
 status: recorded
 statement: found
+no_conjecture_because: "Records a place where liquid water is present and no life was detected, a limit of the habitable. A fact of Line 5 about room, and no conjecture rests on a limit."
 introduced: v1.7-or-earlier
 cites: [belilla2019]
 sources:

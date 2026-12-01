@@ -7,6 +7,7 @@ discriminates: 0
 strength: S2
 status: recorded
 statement: not compared
+no_conjecture_because: "A feature of unknown function, large RNA cages made by bacteria and phages, used by Line 4 as a strain. With no known function nothing can be built on it."
 introduced: v1.7-or-earlier
 cites: [kretsch2025, ling2025]
 sources:

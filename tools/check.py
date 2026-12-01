@@ -380,6 +380,25 @@ def main():
         for c in atoms.aslist(fm or {}, "clues"):
             if c not in ids["claim"]:
                 fail("refs", "%s rests on unknown clue %s" % (path, c))
+    # A clue that no conjecture rests on says why (version 5.65, the author's answer to the
+    # finding of `life orphans`: 28 of 81 clues carried no weight in any argument as recorded
+    # and nothing said so). A clue that a conjecture does rest on must not still say it
+    # rests on none, or the reason outlives the thing it explains.
+    resting = set()
+    for _, fm, _ in conjectures:
+        resting |= set(atoms.aslist(fm or {}, "clues"))
+    n_reasons = 0
+    for path, fm, _ in claims:
+        if not fm or fm.get("kind") != "clue":
+            continue
+        reason = str(fm.get("no_conjecture_because", "")).strip()
+        if fm.get("id") in resting and reason:
+            fail("orphans", "%s says no conjecture rests on it (no_conjecture_because), and a conjecture does" % path)
+        elif fm.get("id") not in resting and not reason:
+            fail("orphans", "%s is in no conjecture and gives no no_conjecture_because" % path)
+        n_reasons += 1 if reason else 0
+    if not failed("orphans"):
+        ok("orphans", "%d clues are in no conjecture and each says why" % n_reasons)
     # The bibliography. A reading level has one spelling, because every count of
     # how far the sources were read is a count of these strings; and one work has
     # one entry to cite, because its reading level otherwise depends on the key.

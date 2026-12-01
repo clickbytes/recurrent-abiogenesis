@@ -18,7 +18,7 @@ Records are the source of truth; the manuscript's tables are rendered from them.
 | register record | `register/<ID>.md` | `id, kind, entity, origin, level, signatures, novelty, statement` |
 | decision | `decisions/D-NNNN.md` | `id, kind, title, status, introduced` |
 
-Also set `introduced:` to the version that adds it, `cites:` on a clue, and `uncited_because:` whenever `cites` is empty. `tools/check.py` holds the authoritative list in its `REQUIRED` table.
+Also set `introduced:` to the version that adds it, `cites:` on a clue, and `uncited_because:` whenever `cites` is empty. A clue that no conjecture lists also needs `no_conjecture_because:` (version 5.65), and the validator refuses one that a conjecture does list and that still carries it. `tools/check.py` holds the authoritative list in its `REQUIRED` table.
 
 ## Body structure, because the renderer reads it by heading
 

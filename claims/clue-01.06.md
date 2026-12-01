@@ -7,6 +7,7 @@ discriminates: 0
 strength: S3
 status: recorded
 statement: found in part
+no_conjecture_because: "A laboratory result that RNA chains form on a mineral surface. A premise of Line 1 about supply, and no conjecture takes the chain length as a premise."
 introduced: v1.7-or-earlier
 cites: [jerome2022]
 sources:

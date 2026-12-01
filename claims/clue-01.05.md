@@ -7,6 +7,7 @@ discriminates: 0
 strength: S3
 status: recorded
 statement: found in part
+no_conjecture_because: "A measured condition, a phosphate concentration in one named lake at named dates. A premise of Line 1 about conditions that exist today, and no conjecture rests on a concentration."
 introduced: v1.7-or-earlier
 cites: [haas2024]
 sources:
