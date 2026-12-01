@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.14**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.15**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -16,7 +16,7 @@ The one current list. Everything below it is either the standing work list of ea
 
 **Needs the author.**
 
-- Q-034: which reading of *rung* is meant for prokaryotes and eukaryotes.
+- ~~Q-034: which reading of *rung* is meant for prokaryotes and eukaryotes.~~ Answered 1 December 2026: integration, and more than one case. Q-034 is open with two steps left, neither needing the author.
 - Q-029: whether the paper claims the third or the fourth meaning of *new*; with it, whether the abstract and the fourteen lines are reorganised by step of the axis.
 - D-0030 (the axis) and D-0031 (what shows propagation) were taken under general approval and stand until the author says otherwise.
 - The older `[decide]` items of section 1 below.
@@ -399,3 +399,14 @@ Asked by the author: is the framework that compiles the paper complete and consi
 - **Tests for the generators.** `python tools/test_generators.py` reads every rendered table back and compares it with the fields of the records by an independent path, and breaks one renderer in memory to confirm the comparison notices. It covers the tables of clues, conjectures, register, objects, novelty, provenance and handover, the open-questions file, the rendered bibliography and the computed lines of the brief. **Not covered:** the prose cells of the tables, which are copied text, and the HTML page.
 - **Counts in prose.** The paragraph of Supplement K that counts candidates beyond formation is bound in `manuscript/EXPECT.json` to three numbers computed from the entries. The abstract's paragraph on the index carries no number. Other sentences with numbers, in the history and in decisions, are dated statements and are not bound.
 - **The brief's compiler.** `tools/compile.py` now stops with a message when the version line, the history rows or the audit table cannot be read, where it used to write "unknown" and carry on.
+
+## The author's answers of 1 December 2026, entered in version 5.15
+
+Four thoughts given in conversation after the top-down summary. Each is in a record now.
+
+- **That species today may come from different lineages, and that the forming of genes may be common.** The first half is contradicted by what the records already hold and Q-035 says why; the second half is a real lead and is Q-035, proposed.
+- **What to do first: left to this project.** The one measurement that can be run from here is Q-001 in a narrowed form. Its event, its denominator and a dated prediction are written in Q-001 before any table is opened.
+- **The gels: whether related kinds exist, whether the links between not-yet-life and life can be joined, and what a gel's successor would be today.** Q-036, proposed, with the table of counterparts drawn from the index of objects and the place where the chain breaks.
+- **Prokaryotes and eukaryotes as two separate beings, or more such cases.** The answer to Q-034's first step: the integration reading, generalised.
+
+Not decided by these answers: which claim the paper makes (Q-029).

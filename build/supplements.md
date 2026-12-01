@@ -435,6 +435,15 @@ The distribution is the point of keeping the record. Of 47 rows, 12 cut against 
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.15
+
+| Change | Cut |
+| --- | --- |
+| **The author's reading of Q-034 is recorded: integration, and more than one case.** The two kinds of cell as lines that developed apart and joined, with clue 8.3 as later cases of the same step. Recorded beside it: the partners were separate lineages and not separate beginnings, so the question reaches the third meaning of *new* and no further | neutral |
+| **Q-035 is raised from the author's thought that genes may form commonly.** The half of that thought which reads the small share of DNA in common with other kingdoms as a sign of separate beginnings is contradicted by what the paper already holds on genes without detectable relatives, and the question says so. The other half, that new genes arise from sequence that was not a gene, is a lead for a measured rate | against |
+| **Q-036 is raised from the author's question about the successor of a gel.** It lays the objects of the index side by side as counterparts, not made by a lineage against living, step by step. On the present records the chain breaks between maintenance and heredity | neutral |
+| **Q-001 has its event defined and a dated prediction, before any table is opened.** An appearance is a first detection in a donor against a calibrated prior negative, which is not an origin. The prediction is zero to three qualifying appearances and, more likely still, that the public tables cannot support the depth condition at all | neutral |
+
 #### Version 5.14
 
 | Change | Cut |
@@ -1138,10 +1147,11 @@ This supplement exists so that the physical work can be handed over, and so that
 | Bench | **Q-016** What distinguishes an RNA that yields a single product from one that sustains successive generations? | -- |
 | Bench | **Q-020** Which presences and absences in the public data can be trusted? | data |
 | Bench | **Q-022** In a closed vessel, what is the rate at which a product becomes a template for a second round? | author |
+| Bench | **Q-036** What stands next to each not-yet-living structure on the living side, and has any crossing between them been measured? | data |
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-12 of the 26 live questions need data alone. The 10 above need an instrument, a season or access. A further 4 wait on a decision or on another person, and are in J.4.
+14 of the 28 live questions need data alone. The 11 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 

@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 19 | work can start now |
-| `proposed` | 7 | raised, not yet argued in the manuscript |
+| `open` | 20 | work can start now |
+| `proposed` | 8 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-35 of 129 steps complete across 34 questions.
+37 of 135 steps complete across 36 questions.
 
 ## The dependency graph
 
@@ -50,7 +50,7 @@ Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-014, Q-027, Q-034, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-034, Q-014, Q-027, Q-035, Q-036, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -63,7 +63,7 @@ Where it stands: The design is standard in virome work and the adjacent rates ar
 
 Closes when: A fitted appearance rate with an interval, against a measured detection floor — including a rate indistinguishable from zero, which would be the first real upper bound on origination in the present.
 
-- [ ] **The event defined before anything is counted**: first detection, colonisation of a host, activation of material already present, appearance of a variant, or acquisition of a propagation route. These are different events and the model must say which
+- [x] **The event defined before anything is counted** (defined in version 5.15, in the section of that version below): first detection, colonisation of a host, activation of material already present, appearance of a variant, or acquisition of a propagation route. These are different events and the model must say which
 - [ ] Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
 - [x] Qualifying public series identified with accessions (v2.6)
 - [ ] Detection floor measured by matched-matrix spike-in dilution
@@ -370,6 +370,22 @@ Closes when: Two separate tests on the same material: recovery of a known target
 
 Full entry: [`questions/Q-019.md`](questions/Q-019.md)
 
+### [ ] Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
+
+**open** · threads T-07, T-08
+
+Where it stands: Proposed, with no literature pass of its own. What the records already hold that bears on it, none of it read for this question: - clue 8.3: organelles arising a second time (Paulinella's chromatophore, the nitrogen-fixing UCYN-A), which is the integration step observed again in living lineages; - clue 9.1: Parakaryon myojinensis, one cell that fits neither plan; - the atlas's case 19, Lokiarchaeum, "innovation…
+
+Closes when: The author saying which reading is meant. If the first, the answer is already in Section 3 and the question closes as answered. If the second, it becomes a conjecture: that the transition to the eukaryotic cell is a case of the third meaning that this paper can study, because it is the…
+
+- [x] [decide] The author states which reading of *rung* is meant. Answered on 1 December 2026: the second, integration, and wider than the one case. In the author's words, perhaps these were two separate beings that developed separately, or, as the better hypothesis, perhaps there were more such examples
+- [ ] If integration: state what an observation of the step would look like under the test of Section 4.3, and which of its four parts the organelle cases of clue 8.3 meet
+- [ ] If integration: read the sources of clue 8.3 in full; they are held at abstract level only
+
+> ⚠ Under either reading this question concerns the second or third meaning of *new* and not the fourth. An integration of two existing lineages is a transition inside life; it cannot count toward the claim that life arises again from matter that was never alive.
+
+Full entry: [`questions/Q-034.md`](questions/Q-034.md)
+
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
 **proposed** · threads T-13 · unblocks Q-001
@@ -463,21 +479,37 @@ Closes when: A search of enzymology papers for reactions in which an RNA became 
 
 Full entry: [`questions/Q-027.md`](questions/Q-027.md)
 
-### [ ] Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
+### [ ] Q-035 · Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?
 
-**proposed** · threads T-07, T-08
+**proposed** · threads T-08, T-10
 
-Where it stands: Proposed, with no literature pass of its own. What the records already hold that bears on it, none of it read for this question: - clue 8.3: organelles arising a second time (Paulinella's chromatophore, the nitrogen-fixing UCYN-A), which is the integration step observed again in living lineages; - clue 9.1: Parakaryon myojinensis, one cell that fits neither plan; - the atlas's case 19, Lokiarchaeum, "innovation…
+Where it stands: Proposed, with no literature pass of its own. The records hold the *control* side of it already, the null model for genes without detectable relatives used in Section 14 and Section 19, and nothing on the rate of gene birth itself.
 
-Closes when: The author saying which reading is meant. If the first, the answer is already in Section 3 and the question closes as answered. If the second, it becomes a conjecture: that the transition to the eukaryotic cell is a case of the third meaning that this paper can study, because it is the…
+Closes when: - A statement, from sources read at least as abstracts, of whether a rate of gene birth has been measured in any lineage, with its denominator. - A decision on where it enters the paper: as a clue under Line 8, as a fourth measured rate in Section 4, or not at all. - Which of the four meanings of…
 
-- [ ] [decide] The author states which reading of *rung* is meant
-- [ ] If integration: state what an observation of the step would look like under the test of Section 4.3, and which of its four parts the organelle cases of clue 8.3 meet
-- [ ] If integration: read the sources of clue 8.3 in full; they are held at abstract level only
+- [ ] Find and read the primary reports on genes arising from non-genic sequence, and record whether any gives a rate
+- [ ] Decide where it enters: Line 8, Section 4, or nowhere
+- [ ] State which meaning of *new* it reaches, and say so wherever it is cited
 
-> ⚠ Under either reading this question concerns the second or third meaning of *new* and not the fourth. An integration of two existing lineages is a transition inside life; it cannot count toward the claim that life arises again from matter that was never alive.
+> ⚠ This lead is attractive because it sounds like the hypothesis. It is evidence about how much novelty arises *inside* life, which the standard view also expects. It cannot count toward the claim that life arises again from matter that was never alive.
 
-Full entry: [`questions/Q-034.md`](questions/Q-034.md)
+Full entry: [`questions/Q-035.md`](questions/Q-035.md)
+
+### [ ] Q-036 · What stands next to each not-yet-living structure on the living side, and has any crossing between them been measured?
+
+**proposed** · threads T-03, T-05
+
+Where it stands: Proposed. On the present records the chain breaks between maintenance and heredity: nothing that is not already alive is documented to pass a state on. FM-007 looked for the step before that, a natural gel keeping a measured function after its active material had been replaced, and found no case.
+
+Closes when: - The table above completed from the records, each cell citing the entry of the index it rests on, and marked where a cell is empty. - For each pair of neighbouring steps, a statement of whether any single study follows one object across, under the criterion of D-0031 (turnover measured, histories…
+
+- [ ] Complete the table from the index of objects, cell by cell, with the empty cells marked
+- [ ] For each neighbouring pair, search for one study that follows a single object across the step
+- [ ] Say what measurement on a natural gel would fill the first empty cell, in the terms of D-0031
+
+> ⚠ A table of counterparts invites the reading that the left column *becomes* the right one. Nothing in the records shows that. A living counterpart can be the producer of the non-living structure, its user, or merely something that looks alike, and the report cited above keeps those three apart.
+
+Full entry: [`questions/Q-036.md`](questions/Q-036.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 
