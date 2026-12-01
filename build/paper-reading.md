@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.62. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.63. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -24,7 +24,7 @@ We give the three rates of birth that have been measured, assemble fourteen line
 
 **Retracted across versions 3.6, 3.9 and 4.0, and it is the paper's largest retraction. Under that rule no system in this paper reaches the standard, laboratory or natural.** Two of the three rested on abstracts in which the product's provenance was inferred from its sequence. The third was read in full, and its copying in trans and its identified non-replicating precursor are in different reactions, while the paper's own test requires them in one experiment. The paper therefore offers no observed acquisition of the capacity to replicate.
 
-Five results run against the hypothesis and are stated here rather than left to a critic. Of seven historical candidates for independent origin, **six are examined to a conclusion and one was reopened in version 5.60**, **none resolved in favour of independent origin**, and the last of the six was closed by a comparison this paper proposed and then ran on itself. Of two sequence analyses the authors carried out, both moved their own best material towards ordinary descent. A literature search against twelve questions the paper had called unasked found four of them already answered, one duplicating a published proposal, and one borrowed from another field. And the model of *r* removes the paper's own scale argument from its support.
+Five results run against the hypothesis and are stated here rather than left to a critic. Of seven historical candidates for independent origin, **six are examined to a conclusion and one was reopened in version 5.60**, **none resolved in favour of independent origin**, and the last of the six was closed by a comparison this paper proposed and then ran on itself. Of two sequence analyses the authors carried out, both moved their own best material towards ordinary descent. A literature search against twelve questions the paper had called unasked found four of them already answered, one duplicating a published proposal, and one borrowed from another field. And the model of *r* removes the paper's own scale argument from its support. **No bench experiment, field observation or sample collection was made for this paper** (version 5.63): what would have to be done by hand is in Supplement J, and the physical work of others that was inexact or wrong is recorded where the paper cites it (Section 19.2).
 
 A sixth belongs with them because it is the largest. Six questions were put to a full literature audit, and it **overturned four of this paper's claims, corrected one of its calculations, and supplied a measurement it had said did not exist** (Supplement I). What was overturned: that the number of independent origins cannot be recovered from sequence and the question is decidable only prospectively — wrong in both halves; that nobody has recorded a replicator appearing in a host that had previously tested negative — false, and the counterexample is a hop plantation sampled over three seasons; that imprecise vocabulary explains a half-century dispute — not supported, since half the primary literature already makes the distinction this paper claims to introduce; and that the register's entities are documented as lacking relatives — none of the sixteen carries the double dated search the paper's own rules require, and a quarter of one record's marker families have strong structural hits. The audit also found that the multiplicative form of the rate model cannot represent the paper's own central claim, since no finite supply term describes a route that exists only because the biosphere exists.
 
@@ -622,9 +622,7 @@ It also costs the hypothesis its most romantic form. A beginning that happens in
 
 That no second form of life has been found is true. How much that weighs depends on what our methods could have found.
 
-&#91;Figure not drawn: the matrix is the authors' judgement of 6 classes against 8 methods, and no record of its 48 cells exists in this document set\]
-
-**Figure 4.** Detectability matrix. Dark cells: the method registers the class. Pale cells: partial signal, or a shape without identity. Empty cells: the method is blind. Our judgement, not a measurement.
+**Figure 4 withdrawn in version 5.63, on the author's decision.** The matrix was the authors' judgement of 6 classes against 8 methods, and no record of its 48 cells exists in this document set; it was never drawn. The sentence below no longer cites it.
 
 A second lineage built on DNA would show up in shotgun sequencing as abundant sequence with no relatives and no ribosomal genes, and nothing of the kind has been reported at cellular abundance. Anything built differently yields no reads at all. Rungs 1 and 2 of Section 3 fall entirely in the blind rows.
 
@@ -679,7 +677,7 @@ A replicating lineage is maintained against decay and is not bounded this way, s
 
 One priority claim is also withdrawn. Version 3.4 presented the rate framing as this paper's own. **Chen and Kipping analysed in 2018 what a hypothetical laboratory bound would imply for inference about abiogenesis**, so the idea is not new; what is still missing from the literature, and this is the part that holds up, is any such bound actually measured.
 
-For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. For the lower rows of Figure 4, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.
+For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. For the classes that the methods named in this section do not register, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.
 
 This line carries two of the eight clues with discriminating power 2, and it is where the case is strongest. **Version 5.31: clue 6.6 was the third, and its source read in full supports neither half of what it asserted.** It is also the line that proves the least: showing that a search would have missed something is not evidence that the something is there.
 
@@ -949,6 +947,8 @@ The answer appears to depend entirely on length. At the scale of a functional mo
 
 ### 15.3 What this line gives the hypothesis, and what it takes away
 
+**The length is kept as a ceiling on what is certain (added in version 5.63, on the author's decision).** The threshold in length that Sections 15.2, 15.3 and 16.5 use may be the wrong variable: the abstracts of published selections hold two motifs of similar size that were reached with very different ease, which a length does not separate (Q-042). The paper keeps the length as the ceiling on what independent origins are certain to reach, and does not replace it by an abundance per motif.
+
 It gives two things. First, an independent origin inside today's biosphere would not look alien: it would use the same bases, the same handedness and the same small repertoire of folds, which answers the objection that no second form of life has ever been spotted. Second, it removes the need to explain why obelisks and viroids share a motif without sharing ancestry; repeated invention of a short motif is the expected outcome, not an anomaly.
 
 It takes away the hope of an easy diagnosis. If forms converge at small scale, then a newly arisen replicator and a degenerate fragment of an existing genome will look alike, and the only thing that separates them is the question in Section 2.1: is there a precursor, or not? Convergence makes the hypothesis more plausible and harder to prove at the same time.
@@ -1164,6 +1164,8 @@ The seven clues that carry most weight:
 **No clue is evidence.** Every one has a standard explanation that has not been excluded. By our own grading, 29 of 81 clues have no discriminating power at all, and **only 8 have full discriminating power, of which one rests on a single specimen** (version 5.31: the one that rested on our own inference about how pipelines behave is clue 6.6, regraded when its source was read in full).
 
 **Nothing has been seen to arise in nature, and by the paper's own test nothing has been seen to arise in the laboratory either.** No experiment in this paper links an identified non-replicating precursor to the propagation of its own product within one experiment, which is what Section 4.3 requires (versions 3.6 and 3.9). H0a is supported by entities whose origin is unknown, not by an observed origin. The three measured birth rates in Section 4 are all S1: new heredity from the parts of old heredity.
+
+**No bench experiment, field observation or sample collection was made for this paper, and part of the physical work it leans on was inexact or wrong (added in version 5.63, on the author's instruction).** What it reports was done on public sequence data and published reports. Nothing was done in a laboratory or in the field, and Supplement J lists what would have to be, rendered from the questions that need hands. Two tests the paper specifies are therefore described as work not done: the search of a host plant's small RNAs for the locus of a satellite RNA (Section 18.4), which also waits for the depositors to say which experiment its two libraries are, and the watching of a soda-lake shore through one re-flooding (Q-031), which needs travel, equipment and a season. Of the physical work of others that the paper cites, some was inexact or wrong and is recorded as such: the arsenic-for-phosphorus claim was retracted and the nanobacteria were mineral (Supplement D.5); and the full texts of four papers that the programme would need could not be reached (Q-021). Where a figure rests on a measurement nobody made, the paper says so where the figure stands (Section 4.2, for the rates).
 
 **Nothing is dated.** The claim that anything arose recently rests on no measured age. Step 1 of the programme exists to change that.
 
@@ -4990,6 +4992,10 @@ The question's smaller step is a floor, *the longest structure that any two inde
 
 - [x] A first search for published selections, with its queries, kept as received
 - [ ] The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
+
+#### Decided in version 5.63: the length stays as a ceiling
+
+The author decided on 1 December 2026 to keep the quantity of this question as a **length, a ceiling on what is certain**, and not to replace it by a per-motif abundance, which would have been a new question and a reformulation of a falsifier. Section 15.3 says that the threshold in length may be the wrong variable, as the first pass found: two motifs of similar size reached with very different ease. What stays open is the per-motif abundance as a measurement of difficulty, which no question holds.
 
 ### Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
 

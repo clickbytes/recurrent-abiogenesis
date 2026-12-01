@@ -26,6 +26,8 @@ The answer appears to depend entirely on length. At the scale of a functional mo
 
 ### 15.3 What this line gives the hypothesis, and what it takes away
 
+**The length is kept as a ceiling on what is certain (added in version 5.63, on the author's decision).** The threshold in length that Sections 15.2, 15.3 and 16.5 use may be the wrong variable: the abstracts of published selections hold two motifs of similar size that were reached with very different ease, which a length does not separate (Q-042). The paper keeps the length as the ceiling on what independent origins are certain to reach, and does not replace it by an abundance per motif.
+
 It gives two things. First, an independent origin inside today's biosphere would not look alien: it would use the same bases, the same handedness and the same small repertoire of folds, which answers the objection that no second form of life has ever been spotted. Second, it removes the need to explain why obelisks and viroids share a motif without sharing ancestry; repeated invention of a short motif is the expected outcome, not an anomaly.
 
 It takes away the hope of an easy diagnosis. If forms converge at small scale, then a newly arisen replicator and a degenerate fragment of an existing genome will look alike, and the only thing that separates them is the question in Section 2.1: is there a precursor, or not? Convergence makes the hypothesis more plausible and harder to prove at the same time.

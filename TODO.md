@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.62**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.63**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -902,3 +902,13 @@ What remains for the author, of the 23 items of the list: 3, 5, 6, 8, 9, 10, 12,
 - **Item 22, the word *stage*: leave both, defined separately.** One sentence in Section 27.3.
 
 What remains for the author, of the 23 items of the list: 3, 5, 8, 9, 10, 15 to 20, the twelve cited entries without an identifier, and the full texts.
+
+
+## Taken by the author on 1 December 2026, fourth set (version 5.63)
+
+- **Item 5, the Y-Sat line and the field observation: described as work not done, which is what the paper now says in Section 19.2 and the abstract.** The author's instruction was that physical work that has to be done is to be described, and so is the part that did not take place or was inexact or wrong. The explanation of what the two are was given in the session: Y-Sat is the search of Section 18.4 for the locus that gave rise to a satellite RNA of a plant virus, in public data; Q-031 is the soda-lake shore.
+- **Item 8, marking a computed figure: nothing changes.**
+- **Item 15, Q-042's quantity: the length stays as a ceiling,** with a sentence in Section 15.3.
+- **Item 19, Figures 2, 4 and 5: Figure 4 withdrawn; 2 and 5 stay as missing data.** The table of 50 rates and the seven counts are what would let them be drawn.
+
+What remains for the author, of the 23 items of the list: 3, 9, 10, 16 to 18 and 20, the twelve cited entries without an identifier, and the full texts.

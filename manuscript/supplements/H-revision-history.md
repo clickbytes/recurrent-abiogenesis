@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.63
+
+| Change | Cut |
+| --- | --- |
+| **The paper now says that no bench experiment, field observation or sample collection was made for it, and that part of the physical work it leans on was inexact or wrong.** The author's instruction on decision 5: Section 19.2 and the abstract state it, naming the two specified tests that are work not done (the search for the locus of a satellite RNA, Section 18.4, and the watching of a soda-lake shore, Q-031) and the physical work of others that was retracted or mineral (D.5) or unreachable in full text (Q-021) | against |
+| **Figure 4 is withdrawn.** The detectability matrix of Section 9 had no record of its 48 cells and was never drawn; its caption and placeholder are struck and dated, and the sentence that cited it now says *the classes that the methods named in this section do not register*. Figures 2 and 5 stay as missing data | against |
+| **The length stays as a ceiling in Q-042** (decision 15), said in Section 15.3 with the doubt that it may be the wrong variable. A computed figure is not marked separately (decision 8): nothing changes | neutral |
+
 #### Version 5.62
 
 | Change | Cut |

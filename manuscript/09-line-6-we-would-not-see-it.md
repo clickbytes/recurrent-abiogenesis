@@ -3,9 +3,11 @@
 
 That no second form of life has been found is true. How much that weighs depends on what our methods could have found.
 
-&#91;Figure not drawn: the matrix is the authors' judgement of 6 classes against 8 methods, and no record of its 48 cells exists in this document set\]
+~~&#91;Figure not drawn: the matrix is the authors' judgement of 6 classes against 8 methods, and no record of its 48 cells exists in this document set\]~~
 
-**Figure 4.** Detectability matrix. Dark cells: the method registers the class. Pale cells: partial signal, or a shape without identity. Empty cells: the method is blind. Our judgement, not a measurement.
+~~**Figure 4.** Detectability matrix. Dark cells: the method registers the class. Pale cells: partial signal, or a shape without identity. Empty cells: the method is blind. Our judgement, not a measurement.~~
+
+**Figure 4 withdrawn in version 5.63, on the author's decision.** The matrix was the authors' judgement of 6 classes against 8 methods, and no record of its 48 cells exists in this document set; it was never drawn. The sentence below no longer cites it.
 
 A second lineage built on DNA would show up in shotgun sequencing as abundant sequence with no relatives and no ribosomal genes, and nothing of the kind has been reported at cellular abundance. Anything built differently yields no reads at all. Rungs 1 and 2 of Section 3 fall entirely in the blind rows.
 
@@ -53,7 +55,7 @@ A replicating lineage is maintained against decay and is not bounded this way, s
 
 One priority claim is also withdrawn. Version 3.4 presented the rate framing as this paper's own. **Chen and Kipping analysed in 2018 what a hypothetical laboratory bound would imply for inference about abiogenesis**, so the idea is not new; what is still missing from the literature, and this is the part that holds up, is any such bound actually measured.
 
-For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. For the lower rows of Figure 4, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.
+For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. ~~For the lower rows of Figure 4,~~ For the classes that the methods named in this section do not register, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.
 
 This line carries ~~three of the nine~~ two of the eight clues with discriminating power 2, and it is where the case is strongest. **Version 5.31: clue 6.6 was the third, and its source read in full supports neither half of what it asserted.** It is also the line that proves the least: showing that a search would have missed something is not evidence that the something is there.
 
