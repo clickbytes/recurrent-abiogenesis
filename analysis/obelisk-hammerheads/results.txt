@@ -1,0 +1,7 @@
+input Supplementary_table_1_stringent_Obelisk_clustering_011724.tsv, 8469903 bytes, sha256 1120f550d830d50606aa068db334b4076997517c26694c0b3f887bf7c3e0d9a6
+expected sha256 1120f550d830d50606aa068db334b4076997517c26694c0b3f887bf7c3e0d9a6: match
+7202 obelisks in the table; 198 carry a mark in the ObV-HHR3 column (values: Ob_HHR3)
+in 25 clusters at 80 percent identity and 36 at 95 percent
+lengths: min 951, median 987, max 1296
+sequences with a letter outside A C G T U N: 0
+wrote Ob_HHR3.fa

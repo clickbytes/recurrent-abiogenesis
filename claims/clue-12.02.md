@@ -32,7 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: "A subset of obelisks includes a variant hammerhead self-cleaving ribozyme", and no detectable similarity to known agents. Not in the abstract: that the variants are of type III, and that they occur in both polarities.
+Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: "A subset of obelisks includes a variant hammerhead self-cleaving ribozyme", and no detectable similarity to known agents. Not in the abstract: that the variants are of type III, and that they occur in both polarities. **Version 5.169:** read in the author's manuscript of the Cell article (PMC11949080). Of type III: found, as hits to the Rfam model RF00008 that "slightly differed" from it, so that the authors built a model of their own. Of both polarities: found for some obelisks only, "a bidirectional pair". The statement is therefore still *found in part*.
 
 ## What would end it
 

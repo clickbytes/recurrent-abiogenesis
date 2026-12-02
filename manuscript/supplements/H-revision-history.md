@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.169
+
+| Change | Cut |
+| --- | --- |
+| **The obelisks that carry the variant hammerhead are public and are now held:** 198 of 7,202 in the table the source of clue 12.2 deposits, in 25 clusters at 80 percent identity, free to use with attribution. The full text of the source says that the hammerheads are of type III by the Rfam model, that they differ from it so that its authors built a model of their own, and that only some obelisks hold a bidirectional pair; clue 12.2's statement stays *found in part*. The pair still cannot be aligned here: the aligner is missing, and the table does not give the position of the hammerhead | neutral |
+
 #### Version 5.168
 
 | Change | Cut |
