@@ -1458,7 +1458,7 @@
     "misleads": "either",
     "seen": [
       {
-        "file": "TODO.md",
+        "file": "tasks/archive/TODO-through-5.200.md",
         "phrase": "The English version links the Polish file as its original, so the two are not independent.",
         "says": "An entry was compared with a file and with its translation, which are one source and not two."
       }

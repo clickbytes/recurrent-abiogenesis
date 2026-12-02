@@ -60,4 +60,4 @@ On this machine git needs `-c safe.directory=D:/Git/life` on every call, unless 
 
 ## 7. Leave a state that can be resumed
 
-`TODO.md` reordered if priorities moved, and **anything left unresolved written down before the next thread opens** — the rule at the top of `CLAUDE.md`, which exists because this project lost a fully specified plan twice by not following it.
+A task for **anything left unresolved, made before the next thread opens** (`python life.py new task`), and the tasks this pass finished closed with a line saying by what — the rule at the top of `CLAUDE.md`, which exists because this project lost a fully specified plan twice by not following it.

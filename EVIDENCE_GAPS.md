@@ -1249,7 +1249,7 @@ Part of the material was written in Polish and part in English. A term can shift
 
 - Would push the reading: either way.
 - On record here:
-  - An entry was compared with a file and with its translation, which are one source and not two. `TODO.md`: "The English version links the Polish file as its original, so the two are not independent."
+  - An entry was compared with a file and with its translation, which are one source and not two. `tasks/archive/TODO-through-5.200.md`: "The English version links the Polish file as its original, so the two are not independent."
 - Looked for across the sources: never.
 - What would check it: The two versions of each such file read side by side by someone who reads both. Needs person.
 

@@ -12,7 +12,7 @@ This repository has lost work twice by not doing that: a plan specified down to 
 
 So, in order:
 
-1. Before starting something new, record what is being left. `TODO.md` is the working list; the revision history is the permanent record with the version that raised it.
+1. Before starting something new, record what is being left: a task, `python life.py new task T-NNNN "TITLE" --sort work|decide|blocked --needs data`, with the item written in its file. `TODO.md` is the list generated from the tasks; the revision history is the permanent record with the version that raised it.
 2. Record it even when it looks trivially resumable. The hop-viroid plan looked trivially resumable.
 3. If what is being left is a *question* rather than a task, it belongs in the open-questions graph, with what would close it.
 4. Never let a new record, clue or section enter while a comparison already named in the programme stands undone. This rule is in the paper itself, at the end of Section 23.
@@ -23,7 +23,7 @@ A measured gap, recorded as Q-030, and the reason this section exists rather tha
 
 **What was never done is not a kind of record here.** Experiments never performed, experiments performed whose data are incomplete, data that exist and were never analysed, retrieval that failed — all of it lives in prose, scattered across the manuscript, the questions, `TODO.md` and commit messages, in several formats. It cannot be counted, checked or queried, and it drifts. The two losses described above are exactly this failure, and nothing in the structure prevents a third.
 
-Until a kind exists, three obligations stand in its place, and they are the minimum:
+From version 5.200 one part of it is a kind: a thing owed is a task with a status (D-0045), so what is left undone can be counted and listed. The attempts never made, the data never analysed and the retrieval that failed are still prose. For those, three obligations stand in the place of a kind, and they are the minimum:
 
 - **An attempt that was not made is recorded where the thing it would have established is claimed**, with what it would measure and what its absence costs. Section 4.2 does this for rates; most of the rest does not.
 - **An attempt that failed to complete records how it failed and what would complete it.** A full text that could not be fetched records the routes tried, as Q-021 does. Data that returned an error record the error.
@@ -71,7 +71,7 @@ Two further gaps measured at the same time, both inside existing kinds:
 - **The author's part**: a decision about scope, a judgement about which variant of the hypothesis to keep, contact with depositors or other people, and anything that puts material in front of others.
 - **My part**: analysis, verification, drafting, and keeping the record consistent. **Inventing a criterion is my part, not the author's** — asking the author to invent one was a misfiling, and the criterion turned out to be already written in Section 1.4.
 - **Every question carries a `needs` field**: `data`, `access`, `laboratory`, `field`, `author` or `person`. `data` is the only value that means this project can do it unaided, and the field exists because the division of labour was stated in these conventions and recorded nowhere, so every question read alike. `python life.py work` prints the partition; Supplement J renders the handover for everything that needs hands.
-- Where a question needs the author rather than more work, it is marked `[decide]` in `TODO.md` and is not quietly resolved by guessing. A `[decide]` is put as a choice between stated options with their costs, never as an open problem.
+- Where something needs the author rather than more work, it is a task of sort `decide` and is not quietly resolved by guessing. It is put as a choice between stated options with their costs, never as an open problem.
 
 ## Where things live
 
@@ -84,13 +84,14 @@ The repository was restructured in `v3.0` into a research compendium. The split 
 - A conjecture and the clues it rests on: `conjectures/`. An entity whose descent is undemonstrated: `register/`.
 - The index of objects: `entities/`, one entry per object named in the register, the atlas (`sources/atlas/`) or the track, with namespaced aliases (D-0028). It makes no claim about origin. `stage` places an object on the four-step axis of D-0030 (formation, maintenance, heredity, lineage) only on a statement of its source written in the entry; a register-only entry stays `unassessed`.
 - A fork in the thinking is a **question**: `questions/`, with `blocks` and `blocked_by`; `OPEN_QUESTIONS.md` is generated.
+- A thing owed is a **task**: `tasks/`, one file each, with a `status` (open, done, dropped, superseded), a `sort` (work, decide, blocked), a `needs` as for questions, and `checked`, which says whether anyone has confirmed it since it was written (D-0045). `TODO.md` is generated from them and `python life.py tasks` lists them. A task is closed with `python life.py set T-NNNN status done` and a line in its file saying by what; it is never deleted. Tasks are in no part of the paper. The list as it was written by hand until version 5.200 is kept whole in `tasks/archive/`, and the 316 tasks made from it say what it said and are unchecked until someone looks (`python life.py tasks unchecked`).
 - What is lacking is `EVIDENCE_GAPS.md`, generated (D-0036): what the case does not show, the work never performed, the sources not read in full, the statements not found in their sources, and every way a result may be inexact with whether it was ever looked for. One list in it is kept by hand because no record holds it, `manuscript/PRECISION.json`. Every case it says was met here quotes words from the file it names, and the `precision` check compares them. **A way of being inexact that a pass meets is added there, with the phrase that records it;** the file names gaps and corrects none.
 - The narrative is `manuscript/`, one file per section, in the order given by `ORDER.txt`. A second document, `manuscript/companion/`, states the claim the records actually support, from the same records and the same checks (D-0023), and since version 5.100 is the article on the classification of candidates (D-0035); its tables are taken from Q-036 by the marker `table:` and never typed into it: **the output is split and the record is not.** A branch is for a method, never for a claim — every finding of the last ten versions came from both claims sharing one register.
 - Code is `analysis/` and `tools/`; output is `build/`. All of it runs on the standard library.
 
 `python build.py` validates and then builds. Validate before building: a build from invalid sources produces a document that looks finished and is not.
 
-**Never hand-edit a generated file.** `README.md`, `OPEN_QUESTIONS.md`, `EVIDENCE_GAPS.md`, `build/` and `figures/*.svg` are output. Editing them is work the next build discards.
+**Never hand-edit a generated file.** `README.md`, `TODO.md`, `OPEN_QUESTIONS.md`, `EVIDENCE_GAPS.md`, `build/` and `figures/*.svg` are output. Editing them is work the next build discards.
 
 **A regrading is three edits, all in data.** The atom, `manuscript/EXPECT.json`, and the sentence that quotes the count. The validator says which of the three disagrees; none of them is code.
 

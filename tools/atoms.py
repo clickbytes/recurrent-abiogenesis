@@ -401,10 +401,6 @@ PRECISION_LOOKED = ("never", "in part", "throughout")
 PRECISION_PHRASE_MIN = 12
 # A case met here is quoted from a source of this repository, never from something a generator writes.
 PRECISION_NOT_A_SOURCE = ("build/", "EVIDENCE_GAPS.md", "OPEN_QUESTIONS.md", "figures/")
-# A file a case quotes that has since been replaced by a generated one: the case is read in what it was written
-# against. TODO.md was written by hand until version 5.200 and is now generated from tasks/; manuscript/PRECISION.json
-# still names it, and is changed in a pass of its own.
-PRECISION_MOVED = {"TODO.md": "tasks/archive/TODO-through-5.200.md"}
 
 
 def load_precision():
@@ -464,7 +460,7 @@ def precision_problems(rows):
                 out.append("%s quotes %s, which is not a source of this repository" % (key, rel))
                 continue
             if rel not in texts:
-                p = os.path.join(ROOT, *PRECISION_MOVED.get(rel, rel).split("/"))
+                p = os.path.join(ROOT, *rel.split("/"))
                 texts[rel] = " ".join(read_text(p).split()) if os.path.isfile(p) else None
             if texts[rel] is None:
                 out.append("%s names %s, which does not exist" % (key, rel))

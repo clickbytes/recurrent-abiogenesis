@@ -8,12 +8,13 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 433, against 250, for 26, mixed 3** of 712 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 434, against 250, for 26, mixed 3** of 713 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.200
 
 - *(neutral)* D-0044: a version is closed on the branch `next` and released by its merge into the main branch, which the author approves; the pipeline sets the tag and nobody pushes one
 - *(neutral)* `README.md` is generated from a template and the records and checked like every other output
+- *(neutral)* D-0045: a thing owed is a record, the task, with a status, and the list of outstanding work is generated from the tasks
 
 ### Version 5.199
 
@@ -84,7 +85,7 @@ Across the whole history: **neutral 433, against 250, for 26, mixed 3** of 712 r
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
 | Bibliography entries | 348, 319 with a reading level |
-| Decisions in force | 42, and 1 superseded |
+| Decisions in force | 43, and 1 superseded |
 | Open or proposed questions | 30 of 50 |
 
 Five things follow from the table and are stated plainly, because a reader who misses them will waste effort:
@@ -159,6 +160,7 @@ Dated, numbered, never deleted. A reformulation that contradicts one of these ne
 - **D-0042** Line 8 is kept as an analogy and is no longer counted as evidence
 - **D-0043** Steps towards life is the lead article; Recurrent Abiogenesis on Earth remains the research programme
 - **D-0044** A version is closed on the branch next and released by its merge into the main branch; the pipeline sets the tag
+- **D-0045** Outstanding work is a kind of record, the task, and the list of it is generated
 
 ## 5. The register
 
@@ -229,6 +231,9 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 
 ## 7. What needs the author, not more work
 
+- *(decide)* Turn on the site: Pages with source GitHub Actions, and the repository variable PUBLISH_SITE set to true
+- *(decide)* Protect the main branch against a direct push, so that only a pull request the author approves reaches it
+- *(decide)* The line 'Nov 29, 2026 · @KeaneV' under the paper's title: keep it or remove it
 - *(decide)* A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI)
 - *(decide)* Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the
 - *(decide)* An independent second reader of the register: python life.py grader > sheet.md; sent to no one

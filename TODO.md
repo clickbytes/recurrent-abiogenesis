@@ -10,10 +10,13 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-316 open: 52 decide, 17 blocked, 247 work. 316 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+324 open: 55 decide, 17 blocked, 252 work. 314 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
-## Waiting for the author's decision (52)
+## Waiting for the author's decision (55)
 
+- [**T-0319**](tasks/T-0319.md) [author] Turn on the site: Pages with source GitHub Actions, and the repository variable PUBLISH_SITE set to true
+- [**T-0318**](tasks/T-0318.md) [author] Protect the main branch against a direct push, so that only a pull request the author approves reaches it
+- [**T-0317**](tasks/T-0317.md) [author] The line 'Nov 29, 2026 · @KeaneV' under the paper's title: keep it or remove it
 - [**T-0300**](tasks/T-0300.md) [author] A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI)
 - [**T-0288**](tasks/T-0288.md) [author] Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the
 - [**T-0287**](tasks/T-0287.md) [author] An independent second reader of the register: python life.py grader > sheet.md; sent to no one
@@ -87,10 +90,15 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (247)
+## Work that can be done (252)
 
-- [**T-0316**](tasks/T-0316.md) [data] What it has to settle, each a thing that went wrong on 2 December 2026: two branches took version numbers
-- [**T-0315**](tasks/T-0315.md) [data] What must move together when it is done: .github/workflows/release.yml, tools/release.py (which refuses a tag
+- [**T-0326**](tasks/T-0326.md) [data] The rebuild of the repository's form: what is done and what is left (D-0044, D-0045)
+- [**T-0325**](tasks/T-0325.md) [data] The popular summary takes rows about tooling for the project's errors, and reads as a report
+- [**T-0324**](tasks/T-0324.md) [data] analysis/test_obelisk_cohort_recover.py is not among the suites of python build.py --test
+- [**T-0323**](tasks/T-0323.md) [data] The site carries no popular summary: its job builds and prints again and does not write tldr.pdf
+- [**T-0322**](tasks/T-0322.md) [data] Look at the 48 unmarked items of the old list's recent sections for work that was never marked
+- [**T-0321**](tasks/T-0321.md) [data] Go through the tasks migrated from the hand-written list and mark each done, superseded or still open
+- [**T-0320**](tasks/T-0320.md) [author] Rename the main branch from master to main, as the last stage of the rebuild (D-0044)
 - [**T-0314**](tasks/T-0314.md) [data] The sentence that a donor with a first detection of alpha 'is no more likely to be positive again' says more
 - [**T-0313**](tasks/T-0313.md) [data] I did not read how an 'own' fragment is told from 'any'
 - [**T-0312**](tasks/T-0312.md) [data] Time at risk ends at the first positive run, but the event lies somewhere between the last empty run and it
@@ -337,4 +345,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 - [**T-0001**](tasks/T-0001.md) [data] The second, blind grading
 
-Not listed: 0 done, 0 dropped, 0 superseded.
+Not listed: 2 done, 0 dropped, 0 superseded.
