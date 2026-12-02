@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.174. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.175. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -6811,7 +6811,7 @@ A bound from published work would be enough to start: the longest structure that
 
 #### Steps
 
-- [ ] The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one
+- [ ] The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one (version 5.175: one length from random sequence in an abstract, 93 nucleotides, for the class I ligase, with its pool size and the independence of its recovery not stated)
 - [x] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion (version 5.128: `analysis/pool_arithmetic.py`; the basis is the number of positions that must be right, about 21 to 30 for a laboratory pool)
 - [x] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly (version 5.128: beyond any laboratory pool if more than eight and three in a hundred of their positions must be right together; how many must is not held here)
 - [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
@@ -6867,6 +6867,20 @@ One copy of every sequence of 40 nucleotides weighs some tens of kilograms; of 1
 **What this does to the question.** The author decided in version 5.63 that the quantity stays a length, as a ceiling on what is certain, and that stands: this pass changes no criterion. It gives the ceiling its basis and says what the basis is a ceiling on. In length the certain part ends near 40 nucleotides, for a sequence every position of which must be right. Above that, nothing is certain from length alone in either direction, and the interval the paper calls unmeasured is an interval in constrained positions.
 
 **What it does not show.** A real motif is easier to find than a run of fixed letters: it accepts several letters at many positions, its parts can sit apart, and it can be built in more than one way; the count is a bound from the hard side. And a structure made of several small parts, each within reach, joined afterwards, is not counted at all.
+
+#### A second search for published selections (version 5.175)
+
+Written on 2 December 2026. The first search (version 5.41) held no abstract that gave both the length of a structure and its recovery from more than one selection. This one asked for the recurrence in other words and for the class I ligase by name.
+
+**The queries.** Six, fixed before any was run, confined to abstracts, to the Europe PMC open API, journals only, in two orders, the first ten records of each; 7 different records, in `sources/abstracts/q042-2026-12-02.json`. They find 1, 0, 5, 0, 0 and 1 records: the title of the first paper on ligases from random sequence; a general query for *independently* or *repeatedly* with random sequence and ribozyme, which finds nothing; the class I ligase, which finds five; and three more, on random-sequence ligases and polymerases, on the abundance of functional RNAs in random sequence, and on the hammerhead with *independent* or *convergent*, which find nothing, nothing and the HDV ribozyme study that the first search already held.
+
+**One abstract gives a length.** `ekland1995`: "Seven families of RNA ligases, previously isolated from random RNA sequences, fall into three classes on the basis of secondary structure and regiospecificity of ligation." And: "The most complex of these ribozymes has a minimal catalytic domain of 93 nucleotides." And on what that implies: "The fact that such a large and complex ligase emerged from a very limited sampling of sequence space implies the existence of a large number of distinct RNA structures of equivalent complexity and activity." A later abstract on the same ribozyme says that "The class I ligase was among the first ribozymes to have been isolated from random sequences" (`bagby2009`) and gives nothing of its length or of a pool.
+
+**What it does and does not give the floor.** It gives a structure of 93 nucleotides, the minimal catalytic domain, that came out of random sequence. It does not say that two selections recovered it independently: seven families fell into three classes, which says that several families share a class, and the abstract does not say whether the families came from separate selections. It does not give the pool size, which is in the full text and is closed. So the longest structure that has been recovered from random sequence at all is, from abstracts, 93 nucleotides, and the longest recovered twice by independent selections is still not stated in any abstract found.
+
+**Where that puts the interval of the question.** Section 15.2 says that the hammerhead core, a few tens of nucleotides, is recoverable, and the first search put the longest recovery in an abstract at a pseudoknot of 14 conserved pairs. A catalytic domain of 93 nucleotides is above both, below the 399 of a viroid and far below the 1,500 of ribosomal RNA. It moves the lower end of the unmeasured interval up, and does so on one abstract, once, with the independence of the recovery not stated. The arithmetic of version 5.128 stands beside it: its ceiling is on how many positions must be right together, about 21 to 30 for a laboratory pool, and a 93-nucleotide domain recovered from a small sample of sequence space is what a function that is tolerant of most of its positions would give. The authors say the same in their own terms: "a large number of distinct RNA structures of equivalent complexity and activity".
+
+**What the pass leaves undone.** The step stays unchecked: it asks for the activity, the pool size, the length and whether another selection recovered the same structure, for each selection, and this gives one length for one selection. Section 15.2 is not edited by this pass, which found a gap and does not fill it; the consequence is entered in the working list.
 
 ### Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
 

@@ -535,7 +535,7 @@ The question: Line 12 turns on a length. At the scale of a short motif, independ
 
 Closes when: Independent in vitro selections from separate random pools, run for a defined activity, with the longest structure recovered more than once reported as a length. Published selections may already supply part of it: every selection that recovered a known motif from a random pool is one trial, and…
 
-- [ ] The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one
+- [ ] The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one (version 5.175: one length from random sequence in an abstract, 93 nucleotides, for the class I ligase, with its pool size and the independence of its recovery not stated)
 - [x] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion (version 5.128: `analysis/pool_arithmetic.py`; the basis is the number of positions that must be right, about 21 to 30 for a laboratory pool)
 - [x] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly (version 5.128: beyond any laboratory pool if more than eight and three in a hundred of their positions must be right together; how many must is not held here)
 - [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor

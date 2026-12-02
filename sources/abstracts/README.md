@@ -57,3 +57,5 @@ The API was reached after page fetches of the same articles had failed behind br
 `q032-2026-12-02.json` holds the fetch of the literature pass of Q-032 (version 5.171) on 2 December 2026: six queries confined to abstracts, fixed before any was run, in the service's own order, the first 10 records of each as received; 14 records. The order by citations was not run, since each query returned fewer than ten. The first attempt stopped after repeated errors of the service in its second order and wrote nothing.
 
 `q014-2026-12-02.json` holds the fetch of the literature pass of Q-014 (version 5.172) on 2 December 2026: six queries confined to abstracts, fixed before any was run, each in the service's own order and ordered by citations, the first 10 records of each as received; 31 different records. Nine abstracts are quoted in Q-014.
+
+`q042-2026-12-02.json` holds the second search of Q-042 (version 5.175) on 2 December 2026: six queries confined to abstracts, fixed before any was run, each in the service's own order and ordered by citations, the first 10 records of each as received; 7 different records.

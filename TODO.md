@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.174**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.175**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1219,6 +1219,10 @@ The variance test called two of four known cases of descent nested, so by its ow
 - **[done in version 5.163: Section 15.3 is corrected where it stood and the conjecture's standing no longer says strengthened]** **Line 12 and conjecture W7** lean on likeness without shared sequence as a sign of repeated arrival. This result says that such an absence is also what known descent looks like at a distance. The sections are not edited in this pass, which found the gap.
 - **[done in version 5.165: under the second method RF00008 is not told at the level read, p 0.0133, and nested at 90 percent]** **Seen and not read:** the hammerhead family of clue 12.7 crosses the threshold at the level read (1.52, 14 sequences).
 
+
+## Q-042 after the second search (version 5.175)
+
+- **[work] Section 15.2 says only that the hammerhead core, a few tens of nucleotides, is recoverable.** An abstract now gives a ligase of 93 nucleotides recovered from random sequence (`ekland1995`). Whether the section should say so, and what the 93 does to the unmeasured interval it names, is the step of Q-042 that asks for the consequence in Sections 15.2, 15.3 and 16.5, and is a pass of its own. The full text of that paper, closed, would give the pool size and whether the families were independent.
 
 ## Q-038 after the second method (version 5.165)
 

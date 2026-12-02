@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 312 of the 341 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 314 of the 343 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 57 |
-| `abstract` | 218 |
+| `abstract` | 220 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -60,6 +60,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`allen2026`** — DNA Topoisomerase VI: Structure, Function and Mechanism `[abstract]`
 - **`altmann1994`** — RNA cleavage and chain elongation by Escherichia coli DNA-dependent RNA polymerase in a binary enzyme.RNA complex `[abstract]`
 - **`baezortega2019`** — Baez-Ortega, A. et al. (2019). Somatic evolution and global expansion of an ancient transmissible cancer lineage. Science 365, eaau9923. `[abstract]`
+- **`bagby2009`** — A class I ligase ribozyme with reduced Mg2+ dependence: Selection, sequence analysis, and identification of functional tertiary interactions `[abstract]`
 - **`barreat2025`** — Endogenous viral elements in termite genomes reveal extensive diversity of deltaviruses and provide insights into their origins `[abstract]`
 - **`barrick2023`** — Barrick, J. E. et al. (2023). Fitness in the long-term evolution experiment with Escherichia coli. J. Vis. Exp. 198, e65342. `[abstract]`
 - **`becraft2021`** — Becraft, E. D. et al. (2021). Evolutionary stasis of a deep subsurface microbial lineage. ISME J. 15, 2830-2842. `[abstract]`
@@ -110,6 +111,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`dvorak2014`** — Dvorak, P. et al. (2014). Synechococcus: 3 billion years of global dominance. Mol. Ecol. 23, 5538-5551. `[abstract]`
 - **`edwards2012`** — The deep subsurface biosphere in igneous ocean crust: frontier habitats for microbiological exploration `[abstract]`
 - **`eigen1971`** — Eigen, M. (1971). Selforganization of matter and the evolution of biological macromolecules. Naturwissenschaften 58, 465-523.
+- **`ekland1995`** — Structurally complex and highly active RNA ligases derived from random RNA sequences `[abstract]`
 - **`elena2001`** — Phylogenetic analysis of viroid and viroid-like satellite RNAs from plants: a reassessment `[full text]`
 - **`endo2025`** — Endo, N. et al. (2025). Extracellular rRNA Profiling Reveals the Sinking and Cell Lysis Dynamics of Marine Microeukaryotes. Environ. Microbiol. DOI 10.1111/1462-2920.70164. (Full text. Source of the 83.1 ± 6.5 percent recovery in Section 20.2, of the cell-free 18S rRNA abundances, and of the ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours used in Section 25.2.) `[full text]`
 - **`erb2012`** — GFAJ-1 is an arsenate-resistant, phosphate-dependent organism `[abstract]`

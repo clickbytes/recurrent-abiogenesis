@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.175
+
+| Change | Cut |
+| --- | --- |
+| **The longest structure recovered from random sequence that an abstract gives is 93 nucleotides, a ligase's minimal catalytic domain** (Q-042, a second search). It raises the lower end of the unmeasured interval above the hammerhead core and the 14 pairs of the first search; it does not say that two selections recovered it, or what the pool was. The abstract itself concludes that such a large structure from a very limited sampling implies many distinct structures of equivalent complexity, which is the reading of the arithmetic of version 5.128, that how many positions must be right decides | against |
+| Section 15.2 still says only that a hammerhead core of a few tens of nucleotides is recoverable; the consequence of the 93 is entered in the working list and not applied here | neutral |
+
 #### Version 5.174
 
 | Change | Cut |

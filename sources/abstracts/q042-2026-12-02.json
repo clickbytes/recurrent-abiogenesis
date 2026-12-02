@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-02",
+  "service": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "page_size": 10,
+  "restricted_to": "SRC:MED",
+  "runs": [
+    {
+      "sort": "the service's own order",
+      "queries": [
+        {
+          "query": "TITLE:\"ligases derived from random RNA sequences\"",
+          "hit_count": 1,
+          "records": [
+            {
+              "title": "Structurally complex and highly active RNA ligases derived from random RNA sequences.",
+              "authors": "Ekland EH, Szostak JW, Bartel DP.",
+              "journal": "Science (New York, N.Y.)",
+              "year": "1995",
+              "doi": "10.1126/science.7618102",
+              "pmid": "7618102",
+              "pmcid": null,
+              "cited_by": 256,
+              "open_access": "N",
+              "abstract": "Seven families of RNA ligases, previously isolated from random RNA sequences, fall into three classes on the basis of secondary structure and regiospecificity of ligation. Two of the three classes of ribozymes have been engineered to act as true enzymes, catalyzing the multiple-turnover transformation of substrates into products. The most complex of these ribozymes has a minimal catalytic domain of 93 nucleotides. An optimized version of this ribozyme has a kcat exceeding one per second, a value far greater than that of most natural RNA catalysts and approaching that of comparable protein enzymes. The fact that such a large and complex ligase emerged from a very limited sampling of sequence space implies the existence of a large number of distinct RNA structures of equivalent complexity and activity."
+            }
+          ]
+        },
+        {
+          "query": "(ABSTRACT:\"random sequence\" OR ABSTRACT:\"random RNA\" OR ABSTRACT:\"random pool\") AND ABSTRACT:\"in vitro selection\" AND ABSTRACT:ribozyme AND (ABSTRACT:independently OR ABSTRACT:repeatedly OR ABSTRACT:\"multiple times\" OR ABSTRACT:\"several times\")",
+          "hit_count": 0,
+          "records": []
+        },
+        {
+          "query": "ABSTRACT:\"class I ligase\" AND (ABSTRACT:isolated OR ABSTRACT:selected OR ABSTRACT:evolved) AND ABSTRACT:RNA",
+          "hit_count": 5,
+          "records": [
+            {
+              "title": "An RNA polymerase ribozyme that synthesizes its own ancestor.",
+              "authors": "Tjhung KF, Shokhirev MN, Horning DP, Joyce GF.",
+              "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+              "year": "2020",
+              "doi": "10.1073/pnas.1914282117",
+              "pmid": "31988127",
+              "pmcid": "PMC7022166",
+              "cited_by": 97,
+              "open_access": "N",
+              "abstract": "The RNA-based organisms from which modern life is thought to have descended would have depended on an RNA polymerase ribozyme to copy functional RNA molecules, including copying the polymerase itself. Such a polymerase must have been capable of copying structured RNAs with high efficiency and high fidelity to maintain genetic information across successive generations. Here the class I RNA polymerase ribozyme was evolved in vitro for the ability to synthesize functional ribozymes, resulting in the markedly improved ability to synthesize complex RNAs using nucleoside 5'-triphosphate (NTP) substrates. The polymerase is descended from the class I ligase, which contains the same catalytic core as the polymerase. The class I ligase can be synthesized by the improved polymerase as three separate RNA strands that assemble to form a functional ligase. The polymerase also can synthesize the complement of each of these three strands. Despite this remarkable level of activity, only a very small fraction of the assembled ligases retain catalytic activity due to the presence of disabling mutations. Thus, the fidelity of RNA polymerization should be considered a major impediment to the construction of a self-sustained, RNA-based evolving system. The propagation of heritable information requires both efficient and accurate synthesis of genetic molecules, a requirement relevant to both laboratory systems and the early history of life on Earth."
+            },
+            {
+              "title": "Crystal structure of an RNA polymerase ribozyme in complex with an antibody fragment.",
+              "authors": "Piccirilli JA, Koldobskaya Y.",
+              "journal": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
+              "year": "2011",
+              "doi": "10.1098/rstb.2011.0144",
+              "pmid": "21930583",
+              "pmcid": "PMC3158925",
+              "cited_by": 7,
+              "open_access": "N",
+              "abstract": "All models of the RNA world era invoke the presence of ribozymes that can catalyse RNA polymerization. The class I ligase ribozyme selected in vitro 15 years ago from a pool of random RNA sequences catalyses formation of a 3',5'-phosphodiester linkage analogous to a single step of RNA polymerization. Recently, the three-dimensional structure of the ligase was solved in complex with U1A RNA-binding protein and independently in complex with an antibody fragment. The RNA adopts a tripod arrangement and appears to use a two-metal ion mechanism similar to protein polymerases. Here, we discuss structural implications for engineering a true polymerase ribozyme and describe the use of the antibody framework both as a portable chaperone for crystallization of other RNAs and as a platform for exploring steps in evolution from the RNA world to the RNA-protein world."
+            },
+            {
+              "title": "A class I ligase ribozyme with reduced Mg2+ dependence: Selection, sequence analysis, and identification of functional tertiary interactions.",
+              "authors": "Bagby SC, Bergman NH, Shechner DM, Yen C, Bartel DP.",
+              "journal": "RNA (New York, N.Y.)",
+              "year": "2009",
+              "doi": "10.1261/rna.1912509",
+              "pmid": "19946040",
+              "pmcid": "PMC2779684",
+              "cited_by": 14,
+              "open_access": "N",
+              "abstract": "The class I ligase was among the first ribozymes to have been isolated from random sequences and represents the catalytic core of several RNA-directed RNA polymerase ribozymes. The ligase is also notable for its catalytic efficiency and structural complexity. Here, we report an improved version of this ribozyme, arising from selection that targeted the kinetics of the chemical step. Compared with the parent ribozyme, the improved ligase achieves a modest increase in rate enhancement under the selective conditions and shows a sharp reduction in [Mg(2+)] dependence. Analysis of the sequences and kinetics of successful clones suggests which mutations play the greatest part in these improvements. Moreover, backbone and nucleobase interference maps of the parent and improved ligase ribozymes complement the newly solved crystal structure of the improved ligase to identify the functionally significant interactions underlying the catalytic ability and structural complexity of the ligase ribozyme."
+            },
+            {
+              "title": "Kinetic framework for ligation by an efficient RNA ligase ribozyme.",
+              "authors": "Bergman NH, Johnston WK, Bartel DP.",
+              "journal": "Biochemistry",
+              "year": "2000",
+              "doi": "10.1021/bi992654u",
+              "pmid": "10715133",
+              "pmcid": null,
+              "cited_by": 47,
+              "open_access": "N",
+              "abstract": "The class I RNA ligase ribozyme, isolated previously from random sequences, performs an efficient RNA ligation reaction. It ligates two substrate RNAs, promoting the attack of the 3'-hydroxyl of one substrate upon the 5'-triphosphate of the other substrate with release of pyrophosphate. This ligation reaction has similarities to the reaction catalyzed by RNA polymerases. Using data from steady-state kinetic measurements and pulse-chase/pH-jump experiments, we have constructed minimal kinetic frameworks for two versions of the class I ligase, named 207t and 210t. For both ligases, as well as for the self-ligating parent ribozyme, the rate constant for the chemical step (k(c)) is log-linear with pH in the range 5.7-8.0. At physiological pH, the k(c) is 100 min(-1), a value similar to those reported for the fastest naturally occurring ribozymes. At higher pH, product release is limiting for both 207t and 210t. The 210t ribozyme, with its faster product release, attains multiple-turnover rates (k(cat) = 360 min(-1), pH 9.0) exceeding those of 207t and other reported ribozyme reactions. The kinetic framework for the 210t ribozyme describes the limits of this catalysis and suggests how key steps can be targeted for improvement using design or combinatorial approaches."
+            },
+            {
+              "title": "Metal ion requirements for structure and catalysis of an RNA ligase ribozyme.",
+              "authors": "Glasner ME, Bergman NH, Bartel DP.",
+              "journal": "Biochemistry",
+              "year": "2002",
+              "doi": "10.1021/bi012179b",
+              "pmid": "12069603",
+              "pmcid": null,
+              "cited_by": 27,
+              "open_access": "N",
+              "abstract": "The class I ligase, a ribozyme previously isolated from random sequence, catalyzes a reaction similar to RNA polymerization, positioning its 5'-nucleotide via a Watson-Crick base pair, forming a 3',5'-phosphodiester bond between its 5'-nucleotide and the substrate, and releasing pyrophosphate. Like most ribozymes, it requires metal ions for structure and catalysis. Here, we report the ionic requirements of this self-ligating ribozyme. The ligase requires at least five Mg(2+) for activity and has a [Mg(2+)](1/2) of 70-100 mM. It has an unusual specificity for Mg(2+); there is only marginal activity in Mn(2+) and no detectable activity in Ca(2+), Sr(2+), Ba(2+), Zn(2+), Co(2+), Cd(2+), Pb(2+), Co(NH(3))(6)(3+), or spermine. All tested cations other than Mg(2+), including Mn(2+), inhibit the ribozyme. Hill analysis in the presence of inhibitory cations suggested that Ca(2+) and Co(NH(3))(6)(3+) inhibit by binding at least two sites, but they appear to productively fill a subset of the required sites. Inhibition is not the result of a significant structural change, since the ribozyme assumes a nativelike structure when folded in the presence of Ca(2+) or Co(NH(3))(6)(3+), as observed by hydroxyl-radical mapping. As further support for a nativelike fold in Ca(2+), ribozyme that has been prefolded in Ca(2+) can carry out the self-ligation very quickly upon the addition of Mg(2+). Ligation rates of the prefolded ribozyme were directly measured and proceed at 800 min(-1) at pH 9.0."
+            }
+          ]
+        },
+        {
+          "query": "(ABSTRACT:\"random-sequence\" OR ABSTRACT:\"random sequence\") AND (ABSTRACT:ligase OR ABSTRACT:polymerase OR ABSTRACT:aminoacyl) AND ABSTRACT:ribozyme AND ABSTRACT:nucleotides AND ABSTRACT:\"selection\"",
+          "hit_count": 0,
+          "records": []
+        },
+        {
+          "query": "ABSTRACT:\"functional RNAs\" AND ABSTRACT:\"random sequences\" AND (ABSTRACT:frequency OR ABSTRACT:abundance OR ABSTRACT:probability) AND ABSTRACT:\"sequence space\"",
+          "hit_count": 0,
+          "records": []
+        },
+        {
+          "query": "ABSTRACT:\"in vitro selection\" AND ABSTRACT:\"hammerhead\" AND (ABSTRACT:\"random\" OR ABSTRACT:\"pool\") AND (ABSTRACT:independent OR ABSTRACT:convergent OR ABSTRACT:\"multiple origins\")",
+          "hit_count": 1,
+          "records": [
+            {
+              "title": "Unbiased in vitro selection reveals the unique character of the self-cleaving antigenomic HDV RNA sequence.",
+              "authors": "Nehdi A, Perreault JP.",
+              "journal": "Nucleic acids research",
+              "year": "2006",
+              "doi": "10.1093/nar/gkj463",
+              "pmid": "16432262",
+              "pmcid": null,
+              "cited_by": 22,
+              "open_access": "N",
+              "abstract": "In order to revisit the architecture of the catalytic center of the antigenomic hepatitis delta virus (HDV) ribozyme we developed an unbiased in vitro selection procedure that efficiently selected novel variants from a relatively small set of sequences. Using this procedure we examined all possible variants from a pool of HDV ribozymes that had been randomized at 25 positions (4(25)). The isolated set of sequences shows more variability than do the natural variants. Nucleotide variations were found at all randomized positions, even at positions when the general belief was that the specific base was absolutely required for catalytic activity. Covariation analysis supports the presence of several base pairs, although it failed to propose any new tertiary contacts. HDV ribozyme appears to possess a greater number of constraints, in terms of sequences capable of supporting the catalysed cleavage, than do other catalytic RNAs. This supports the idea that the appearance of this catalytic RNA structure has a low probability (i.e. is a rare event), which may explain why to date it has been found in nature only in the HDV. These contrasts with the hammerhead self-cleaving motif that is proposed to have multiple origins, and that is widespread among different organisms. Thus, just because a self-cleaving RNA motif is small does not imply that it occurs easily."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sort": "CITED desc",
+      "queries": [
+        {
+          "query": "TITLE:\"ligases derived from random RNA sequences\"",
+          "hit_count": 1,
+          "records": [
+            {
+              "title": "Structurally complex and highly active RNA ligases derived from random RNA sequences.",
+              "authors": "Ekland EH, Szostak JW, Bartel DP.",
+              "journal": "Science (New York, N.Y.)",
+              "year": "1995",
+              "doi": "10.1126/science.7618102",
+              "pmid": "7618102",
+              "pmcid": null,
+              "cited_by": 256,
+              "open_access": "N",
+              "abstract": "Seven families of RNA ligases, previously isolated from random RNA sequences, fall into three classes on the basis of secondary structure and regiospecificity of ligation. Two of the three classes of ribozymes have been engineered to act as true enzymes, catalyzing the multiple-turnover transformation of substrates into products. The most complex of these ribozymes has a minimal catalytic domain of 93 nucleotides. An optimized version of this ribozyme has a kcat exceeding one per second, a value far greater than that of most natural RNA catalysts and approaching that of comparable protein enzymes. The fact that such a large and complex ligase emerged from a very limited sampling of sequence space implies the existence of a large number of distinct RNA structures of equivalent complexity and activity."
+            }
+          ]
+        },
+        {
+          "query": "(ABSTRACT:\"random sequence\" OR ABSTRACT:\"random RNA\" OR ABSTRACT:\"random pool\") AND ABSTRACT:\"in vitro selection\" AND ABSTRACT:ribozyme AND (ABSTRACT:independently OR ABSTRACT:repeatedly OR ABSTRACT:\"multiple times\" OR ABSTRACT:\"several times\")",
+          "hit_count": 0,
+          "records": []
+        },
+        {
+          "query": "ABSTRACT:\"class I ligase\" AND (ABSTRACT:isolated OR ABSTRACT:selected OR ABSTRACT:evolved) AND ABSTRACT:RNA",
+          "hit_count": 5,
+          "records": [
+            {
+              "title": "An RNA polymerase ribozyme that synthesizes its own ancestor.",
+              "authors": "Tjhung KF, Shokhirev MN, Horning DP, Joyce GF.",
+              "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+              "year": "2020",
+              "doi": "10.1073/pnas.1914282117",
+              "pmid": "31988127",
+              "pmcid": "PMC7022166",
+              "cited_by": 97,
+              "open_access": "N",
+              "abstract": "The RNA-based organisms from which modern life is thought to have descended would have depended on an RNA polymerase ribozyme to copy functional RNA molecules, including copying the polymerase itself. Such a polymerase must have been capable of copying structured RNAs with high efficiency and high fidelity to maintain genetic information across successive generations. Here the class I RNA polymerase ribozyme was evolved in vitro for the ability to synthesize functional ribozymes, resulting in the markedly improved ability to synthesize complex RNAs using nucleoside 5'-triphosphate (NTP) substrates. The polymerase is descended from the class I ligase, which contains the same catalytic core as the polymerase. The class I ligase can be synthesized by the improved polymerase as three separate RNA strands that assemble to form a functional ligase. The polymerase also can synthesize the complement of each of these three strands. Despite this remarkable level of activity, only a very small fraction of the assembled ligases retain catalytic activity due to the presence of disabling mutations. Thus, the fidelity of RNA polymerization should be considered a major impediment to the construction of a self-sustained, RNA-based evolving system. The propagation of heritable information requires both efficient and accurate synthesis of genetic molecules, a requirement relevant to both laboratory systems and the early history of life on Earth."
+            },
+            {
+              "title": "Kinetic framework for ligation by an efficient RNA ligase ribozyme.",
+              "authors": "Bergman NH, Johnston WK, Bartel DP.",
+              "journal": "Biochemistry",
+              "year": "2000",
+              "doi": "10.1021/bi992654u",
+              "pmid": "10715133",
+              "pmcid": null,
+              "cited_by": 47,
+              "open_access": "N",
+              "abstract": "The class I RNA ligase ribozyme, isolated previously from random sequences, performs an efficient RNA ligation reaction. It ligates two substrate RNAs, promoting the attack of the 3'-hydroxyl of one substrate upon the 5'-triphosphate of the other substrate with release of pyrophosphate. This ligation reaction has similarities to the reaction catalyzed by RNA polymerases. Using data from steady-state kinetic measurements and pulse-chase/pH-jump experiments, we have constructed minimal kinetic frameworks for two versions of the class I ligase, named 207t and 210t. For both ligases, as well as for the self-ligating parent ribozyme, the rate constant for the chemical step (k(c)) is log-linear with pH in the range 5.7-8.0. At physiological pH, the k(c) is 100 min(-1), a value similar to those reported for the fastest naturally occurring ribozymes. At higher pH, product release is limiting for both 207t and 210t. The 210t ribozyme, with its faster product release, attains multiple-turnover rates (k(cat) = 360 min(-1), pH 9.0) exceeding those of 207t and other reported ribozyme reactions. The kinetic framework for the 210t ribozyme describes the limits of this catalysis and suggests how key steps can be targeted for improvement using design or combinatorial approaches."
+            },
+            {
+              "title": "Metal ion requirements for structure and catalysis of an RNA ligase ribozyme.",
+              "authors": "Glasner ME, Bergman NH, Bartel DP.",
+              "journal": "Biochemistry",
+              "year": "2002",
+              "doi": "10.1021/bi012179b",
+              "pmid": "12069603",
+              "pmcid": null,
+              "cited_by": 27,
+              "open_access": "N",
+              "abstract": "The class I ligase, a ribozyme previously isolated from random sequence, catalyzes a reaction similar to RNA polymerization, positioning its 5'-nucleotide via a Watson-Crick base pair, forming a 3',5'-phosphodiester bond between its 5'-nucleotide and the substrate, and releasing pyrophosphate. Like most ribozymes, it requires metal ions for structure and catalysis. Here, we report the ionic requirements of this self-ligating ribozyme. The ligase requires at least five Mg(2+) for activity and has a [Mg(2+)](1/2) of 70-100 mM. It has an unusual specificity for Mg(2+); there is only marginal activity in Mn(2+) and no detectable activity in Ca(2+), Sr(2+), Ba(2+), Zn(2+), Co(2+), Cd(2+), Pb(2+), Co(NH(3))(6)(3+), or spermine. All tested cations other than Mg(2+), including Mn(2+), inhibit the ribozyme. Hill analysis in the presence of inhibitory cations suggested that Ca(2+) and Co(NH(3))(6)(3+) inhibit by binding at least two sites, but they appear to productively fill a subset of the required sites. Inhibition is not the result of a significant structural change, since the ribozyme assumes a nativelike structure when folded in the presence of Ca(2+) or Co(NH(3))(6)(3+), as observed by hydroxyl-radical mapping. As further support for a nativelike fold in Ca(2+), ribozyme that has been prefolded in Ca(2+) can carry out the self-ligation very quickly upon the addition of Mg(2+). Ligation rates of the prefolded ribozyme were directly measured and proceed at 800 min(-1) at pH 9.0."
+            },
+            {
+              "title": "A class I ligase ribozyme with reduced Mg2+ dependence: Selection, sequence analysis, and identification of functional tertiary interactions.",
+              "authors": "Bagby SC, Bergman NH, Shechner DM, Yen C, Bartel DP.",
+              "journal": "RNA (New York, N.Y.)",
+              "year": "2009",
+              "doi": "10.1261/rna.1912509",
+              "pmid": "19946040",
+              "pmcid": "PMC2779684",
+              "cited_by": 14,
+              "open_access": "N",
+              "abstract": "The class I ligase was among the first ribozymes to have been isolated from random sequences and represents the catalytic core of several RNA-directed RNA polymerase ribozymes. The ligase is also notable for its catalytic efficiency and structural complexity. Here, we report an improved version of this ribozyme, arising from selection that targeted the kinetics of the chemical step. Compared with the parent ribozyme, the improved ligase achieves a modest increase in rate enhancement under the selective conditions and shows a sharp reduction in [Mg(2+)] dependence. Analysis of the sequences and kinetics of successful clones suggests which mutations play the greatest part in these improvements. Moreover, backbone and nucleobase interference maps of the parent and improved ligase ribozymes complement the newly solved crystal structure of the improved ligase to identify the functionally significant interactions underlying the catalytic ability and structural complexity of the ligase ribozyme."
+            },
+            {
+              "title": "Crystal structure of an RNA polymerase ribozyme in complex with an antibody fragment.",
+              "authors": "Piccirilli JA, Koldobskaya Y.",
+              "journal": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
+              "year": "2011",
+              "doi": "10.1098/rstb.2011.0144",
+              "pmid": "21930583",
+              "pmcid": "PMC3158925",
+              "cited_by": 7,
+              "open_access": "N",
+              "abstract": "All models of the RNA world era invoke the presence of ribozymes that can catalyse RNA polymerization. The class I ligase ribozyme selected in vitro 15 years ago from a pool of random RNA sequences catalyses formation of a 3',5'-phosphodiester linkage analogous to a single step of RNA polymerization. Recently, the three-dimensional structure of the ligase was solved in complex with U1A RNA-binding protein and independently in complex with an antibody fragment. The RNA adopts a tripod arrangement and appears to use a two-metal ion mechanism similar to protein polymerases. Here, we discuss structural implications for engineering a true polymerase ribozyme and describe the use of the antibody framework both as a portable chaperone for crystallization of other RNAs and as a platform for exploring steps in evolution from the RNA world to the RNA-protein world."
+            }
+          ]
+        },
+        {
+          "query": "(ABSTRACT:\"random-sequence\" OR ABSTRACT:\"random sequence\") AND (ABSTRACT:ligase OR ABSTRACT:polymerase OR ABSTRACT:aminoacyl) AND ABSTRACT:ribozyme AND ABSTRACT:nucleotides AND ABSTRACT:\"selection\"",
+          "hit_count": 0,
+          "records": []
+        },
+        {
+          "query": "ABSTRACT:\"functional RNAs\" AND ABSTRACT:\"random sequences\" AND (ABSTRACT:frequency OR ABSTRACT:abundance OR ABSTRACT:probability) AND ABSTRACT:\"sequence space\"",
+          "hit_count": 0,
+          "records": []
+        },
+        {
+          "query": "ABSTRACT:\"in vitro selection\" AND ABSTRACT:\"hammerhead\" AND (ABSTRACT:\"random\" OR ABSTRACT:\"pool\") AND (ABSTRACT:independent OR ABSTRACT:convergent OR ABSTRACT:\"multiple origins\")",
+          "hit_count": 1,
+          "records": [
+            {
+              "title": "Unbiased in vitro selection reveals the unique character of the self-cleaving antigenomic HDV RNA sequence.",
+              "authors": "Nehdi A, Perreault JP.",
+              "journal": "Nucleic acids research",
+              "year": "2006",
+              "doi": "10.1093/nar/gkj463",
+              "pmid": "16432262",
+              "pmcid": null,
+              "cited_by": 22,
+              "open_access": "N",
+              "abstract": "In order to revisit the architecture of the catalytic center of the antigenomic hepatitis delta virus (HDV) ribozyme we developed an unbiased in vitro selection procedure that efficiently selected novel variants from a relatively small set of sequences. Using this procedure we examined all possible variants from a pool of HDV ribozymes that had been randomized at 25 positions (4(25)). The isolated set of sequences shows more variability than do the natural variants. Nucleotide variations were found at all randomized positions, even at positions when the general belief was that the specific base was absolutely required for catalytic activity. Covariation analysis supports the presence of several base pairs, although it failed to propose any new tertiary contacts. HDV ribozyme appears to possess a greater number of constraints, in terms of sequences capable of supporting the catalysed cleavage, than do other catalytic RNAs. This supports the idea that the appearance of this catalytic RNA structure has a low probability (i.e. is a rare event), which may explain why to date it has been found in nature only in the HDV. These contrasts with the hammerhead self-cleaving motif that is proposed to have multiple origins, and that is widespread among different organisms. Thus, just because a self-cleaving RNA motif is small does not imply that it occurs easily."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
