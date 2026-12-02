@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.152
+
+| Change | Cut |
+| --- | --- |
+| **Design of a literature pass, committed before any query is run** (Q-044): lineages of microbes and viruses with an age measured from dated material and an assumed age set against it in the same abstract. Five queries, a rule for what enters, and a rule for reading the result against the forecast of 1 December, with a number put on *systematic*: three quarters. The assumed age is taken from the abstract that gives the measured one or not at all. The party that wrote the design expects a mixed result and says so | neutral |
+
 #### Version 5.151.1
 
 | Change | Cut |
