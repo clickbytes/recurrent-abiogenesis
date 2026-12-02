@@ -45,8 +45,26 @@ def entropy(ps):
     return -sum(p * math.log2(p) for p in ps if p > 0)
 
 
-def load(path=FILE):
-    """{question: (weight, [(branch, probability, cut, ground, outcome)])}"""
+def files():
+    """Every file of forecasts, in the order of the days they are named for. FILE is the first, of the day
+    on which every question then live was given one; a question raised later has its own in a later file."""
+    folder = os.path.join(HERE, "forecasts")
+    return sorted(os.path.join(folder, n) for n in os.listdir(folder) if n.startswith("forecasts-") and n.endswith(".tsv"))
+
+
+def load(path=None):
+    """{question: (weight, [(branch, probability, cut, ground, outcome)])}, from one file or from all of them."""
+    out = {}
+    for one in ([path] if path else files()):
+        held = load_one(one)
+        both = sorted(set(held) & set(out))
+        if both:
+            raise SystemExit("%s has forecasts in two files" % ", ".join(both))
+        out.update(held)
+    return out
+
+
+def load_one(path):
     with io.open(path, encoding="utf-8") as fh:
         lines = [l.rstrip("\n").split("\t") for l in fh if l.strip()]
     head, out = lines[0], {}
@@ -91,7 +109,8 @@ def report():
     missing, extra = sorted(set(live) - set(f)), sorted(set(f) - set(live))
     if missing or extra:
         raise SystemExit("forecasts and live questions disagree: no forecast for %s; forecast for a question not live: %s" % (missing, extra))
-    print("Forecasts of 1 December 2026 for the %d live questions of the graph, %d branches." % (len(f), sum(len(b) for _, b in f.values())))
+    print("Forecasts for the %d live questions of the graph, %d branches: written on 1 December 2026, and for a" % (len(f), sum(len(b) for _, b in f.values())))
+    print("question raised since, on the day its file is named for (%s)." % ", ".join(os.path.basename(p) for p in files()))
     print("A probability is a dated judgement with its ground, not a measurement.")
     print()
     rows = []

@@ -1,0 +1,4 @@
+question	weight	branch	probability	cut	ground
+Q-049	2	a cohort design has a ceiling set by its calibration and is far beyond the present cohort; a closed vessel can tell with controls several times its size	0.70	neutral	written on 2 December 2026 before the simulation was run; the reasoning is in Q-049 under version 5.105
+Q-049	2	neither design can tell the pictures apart at a size that could be reached	0.25	against	judgement
+Q-049	2	a cohort of the present size could tell them apart	0.05	for	judgement

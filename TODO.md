@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.104**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.105**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1281,3 +1281,8 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 - **[work] A test with the power the prediction asked for.** Presence in a table of organisms finds a host only if it is seen in nearly every sample. Two things would do better and neither is tried: the organisms counted in the metatranscriptome reads themselves, which are 36 GB and were not kept; and the element's abundance set against each organism's abundance, not presence, across the 32 samples that hold it.
 - **[work] The organism the badly made test named,** *Clostridiaceae bacterium JC118*: commoner among the carriers, 5 of 7 against 4 of 30 with one sample each, and not going with the element inside any donor. A thing seen on seven donors. The other cohorts in which the element was reported would say whether it is more.
 - **[work] The other elements of the cohort were not asked.**
+
+
+## Q-049, which measurements can tell the two pictures apart: designed, not yet run (version 5.105)
+
+- **[work, expected and not yet computed]** `python analysis/two_pictures.py`. The model, the rule and expectations E1 to E4 are in Q-049 under version 5.105. **The tables go beside them, whichever way each comes out.**

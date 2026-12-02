@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.105
+
+| Change | Cut |
+| --- | --- |
+| **A question is opened on which measurements can tell the paper's two pictures apart at all** (Q-049), and a simulation of two designs is written with what is expected of it before it is run. Five measurements of the programme are listed as unable to, as a matter of kind and on the record: the age of a clade, a precursor not found beyond two centuries, the appearance of an element known in advance, likeness among distant members, and the organisms that go with an element. Two designs might, as a matter of amount: a cohort with every circular RNA catalogued, whose test turns on a share that only a calibration can give, and a closed vessel with controls | against |
+| A question raised after the forecasts of 1 December 2026 gets its forecast in a file of its own date; the forecasts program reads every dated file and refuses a question forecast twice | neutral |
+
 #### Version 5.104
 
 | Change | Cut |

@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **40 questions are open**, with 146 of their 195 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
+- **41 questions are open**, with 149 of their 199 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 26 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 40 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 41 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 25 | 88 |
+| data | public data, published literature, or this repository itself | 26 | 91 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -436,6 +436,14 @@ The 40 open questions, by the first thing each needs. A question is listed once,
   - The count against replication alone stated, whichever way it comes out
   - Conjectures W8 and W9 brought to what it shows, in their own pass
 
+**Q-049. Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?**
+
+- Closes when: A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a matter of kind, the reason is given from the record.
+- Not done:
+  - The simulation run, and its tables set beside what was expected
+  - The calibration that the first design needs, specified against a real database: which known lineages, hidden how
+  - The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own
+
 ## 4. Sources not read in full
 
 How far the best source under each clue was read (the table of Section 19.2a):
@@ -671,7 +679,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 40 of the 40 open questions (`analysis/forecasts/forecasts-2026-12-01.tsv`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 0 questions, so how good the forecasts are is not yet known for any of them.
+Forecasts were written for 41 of the 41 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 0 questions, so how good the forecasts are is not yet known for any of them.
 
 The questions of the functional-memory track are not among them and have no forecast.
 

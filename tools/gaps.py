@@ -154,7 +154,7 @@ def forecasts(live):
     ids = [q["id"] for q in live]
     scored = sorted((q for q, (_, branches) in table.items() if any(b[4] for b in branches)), key=natural)
     return ([q for q in ids if q in table], [q for q in ids if q not in table], scored,
-            os.path.relpath(fc.FILE, ROOT).replace(os.sep, "/"))
+            os.path.relpath(os.path.dirname(fc.FILE), ROOT).replace(os.sep, "/") + "/")
 
 
 def precision():

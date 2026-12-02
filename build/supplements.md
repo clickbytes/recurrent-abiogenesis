@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.105
+
+| Change | Cut |
+| --- | --- |
+| **A question is opened on which measurements can tell the paper's two pictures apart at all** (Q-049), and a simulation of two designs is written with what is expected of it before it is run. Five measurements of the programme are listed as unable to, as a matter of kind and on the record: the age of a clade, a precursor not found beyond two centuries, the appearance of an element known in advance, likeness among distant members, and the organisms that go with an element. Two designs might, as a matter of amount: a cohort with every circular RNA catalogued, whose test turns on a share that only a calibration can give, and a closed vessel with controls | against |
+| A question raised after the forecasts of 1 December 2026 gets its forecast in a file of its own date; the forecasts program reads every dated file and refuses a question forecast twice | neutral |
+
 #### Version 5.104
 
 | Change | Cut |
@@ -1972,7 +1979,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-25 of the 40 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+26 of the 41 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -5162,3 +5169,63 @@ Not run. The only doubled system with a source read here is replication, at the 
 #### Caveat
 
 Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.
+
+### Q-049 · Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?
+
+**Status:** open · **Needs:** data · **Threads:** T-06, T-13
+
+#### The question
+
+The paper sets two pictures against each other. In one, beginnings are frequent and get stuck: new lineages keep starting and nearly all stay small. In the other they were few and long ago: everything seen now descends from old lineages, and what appears in a sample has arrived from somewhere else.
+
+The search programme of Section 18.1 was put together one step at a time, and what each step could tell was found afterwards. Version 5.64 found that two of its steps are met by a rate or an age alone, whichever picture is true; version 5.96 that the one method tried for a third misses descent that is known; version 5.97 that the one rate measured follows an element whose sequence was known in advance, which makes its appearance an arrival or a return under either picture. So the question is asked before any more data are fetched: **for each measurement, what does each picture predict, and is the difference larger than the noise at a size that can be reached?**
+
+#### What would close it
+
+A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a matter of kind, the reason is given from the record.
+
+#### Where it stands
+
+Open. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run.
+
+#### Steps
+
+- [x] The two pictures written as a model with parameters, and the designs to be simulated named (version 5.105)
+- [ ] The simulation run, and its tables set beside what was expected
+- [ ] The calibration that the first design needs, specified against a real database: which known lineages, hidden how
+- [ ] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own
+
+#### Caveat
+
+A simulation says what a design could see if the world were like the model. Every input here is a parameter and none is measured. It can show that a design cannot tell the pictures apart; it cannot show that one which could, will.
+
+#### Version 5.105: the model, the two designs and what is expected, written before the simulation is run
+
+Written on 2 December 2026. `analysis/two_pictures.py` has been run on nine constructed cases and on nothing else.
+
+**What cannot tell the pictures apart, as a matter of kind. These are already on record, and no amount of data changes them.**
+
+| Measurement | Why it cannot | Where |
+| --- | --- | --- |
+| The age of a clade (step 1) | At the rates held, every clade that can be dated is young under both pictures | D-0037, Q-047 |
+| A precursor not found (step 2), for anything older than about two centuries | The threshold can no longer find a precursor that was real | D-0037, Q-046 |
+| The appearance of an element whose sequence is known in advance (step 11, as run) | Such an element exists elsewhere, so its appearance in a host is an arrival or a return under both | Q-001, Section 4.2 |
+| Likeness among the distant members of a group, nested or flat | The one method tried does not see descent where descent is known | Q-038 |
+| Which organisms come and go with an element | It bears on what appeared, not on which picture holds, and the test made had little power | Q-017 |
+
+**What might, as a matter of amount. Two designs are simulated.**
+
+**Design 1: a cohort watched, with every circular RNA catalogued at each visit** (the step of Q-001 that has not been taken). An appearance is a lineage seen in a host where it was not seen before. Under both pictures lineages arrive from elsewhere. Of the arrivals a share has a relative that can still be recognised in what has been sequenced; the rest arrive as orphans, because their relatives were never sampled or have diverged past recognition. Under the first picture there are beginnings as well, and a beginning never has a relative. So the orphans are a fixed share of the arrivals under the second picture, and that share plus the beginnings under the first. **The share is not known, and everything turns on it.** It can be estimated by a calibration: hide each of a number of known lineages from the database in turn, and ask whether a relative of it is still found. The test is then whether orphans are commoner among the appearances than among the calibration lineages.
+
+**Design 2: a closed vessel, with controls** (step 10; Q-022). Events in the test vessels come at some rate under the first picture and not at all under the second, on top of a background of things carried in, which the controls have too. The test is whether the count in the test vessels is larger than the controls' exposure allows.
+
+**The rule.** A design *can tell the pictures apart at a stated amount* if its test says that something begins in at least four simulated cases of five under the first picture, and in no more than one of twenty under the second.
+
+**What is expected, written before the tables are made.**
+
+- **E1. The calibration puts a ceiling on design 1 that no number of appearances lifts.** With a calibration on twenty lineages, one beginning for every ten arrivals or fewer is never told, whatever share of arrivals has a relative.
+- **E2. One beginning for every thirty arrivals is told only in the most favourable corner:** nearly every arrival with a relative (0.95) and a calibration on a thousand lineages.
+- **E3. No case is told with fewer than thirty appearances.** The cohort of Q-001 has one, of one element.
+- **E4. For the vessel:** with no background and controls of the same exposure as the tests, about eight beginnings must be expected; with controls ten times as large, about three; and with as much background as beginnings and controls of the same size, about thirty.
+
+**What the simulation leaves out.** Appearances are taken as independent. The calibration lineages are taken to be like the arriving ones, which is the assumption a real calibration would have to defend. An arrival and a beginning are taken to be detected equally. And a beginning is taken never to have a recognisable relative, which is the hypothesis's own account of one.
