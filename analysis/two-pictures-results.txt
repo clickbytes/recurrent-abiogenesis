@@ -1,0 +1,66 @@
+Design 1, a cohort watched and every circular RNA catalogued. The number of appearances at which the
+test tells picture A from picture B four times in five, and the power with appearances without limit.
+  share of arrivals   beginnings for     calibration   appearances   power with appearances
+  with a relative     every arrival      lineages      needed        without limit
+  0.50                0.03               20            never         0.07
+  0.50                0.03               100           never         0.06
+  0.50                0.03               1000          never         0.22
+  0.50                0.10               20            never         0.05
+  0.50                0.10               100           never         0.19
+  0.50                0.10               1000          10000         0.89
+  0.50                0.30               20            never         0.24
+  0.50                0.30               100           never         0.69
+  0.50                0.30               1000          300           1.00
+  0.50                1.00               20            never         0.72
+  0.50                1.00               100           100           1.00
+  0.50                1.00               1000          30            1.00
+  0.80                0.03               20            never         0.06
+  0.80                0.03               100           never         0.12
+  0.80                0.03               1000          never         0.53
+  0.80                0.10               20            never         0.07
+  0.80                0.10               100           never         0.48
+  0.80                0.10               1000          1000          1.00
+  0.80                0.30               20            never         0.41
+  0.80                0.30               100           100           0.99
+  0.80                0.30               1000          100           1.00
+  0.80                1.00               20            30            0.96
+  0.80                1.00               100           30            1.00
+  0.80                1.00               1000          30            1.00
+  0.95                0.03               20            never         0.00
+  0.95                0.03               100           never         0.26
+  0.95                0.03               1000          3000          0.97
+  0.95                0.10               20            never         0.00
+  0.95                0.10               100           1000          0.86
+  0.95                0.10               1000          100           1.00
+  0.95                0.30               20            never         0.72
+  0.95                0.30               100           30            1.00
+  0.95                0.30               1000          30            1.00
+  0.95                1.00               20            10            1.00
+  0.95                1.00               100           10            1.00
+  0.95                1.00               1000          10            1.00
+
+The same test with the calibration taken as exact, under picture B, where nothing begins: how often it
+says that something does. A test that is right says so 5 times in 100 or fewer.
+  calibration on   20 lineages, share with a relative 0.8, 1000 appearances: 0.42; with the calibration's own uncertainty: 0.02
+  calibration on  100 lineages, share with a relative 0.8, 1000 appearances: 0.32; with the calibration's own uncertainty: 0.04
+  calibration on 1000 lineages, share with a relative 0.8, 1000 appearances: 0.11; with the calibration's own uncertainty: 0.04
+
+Design 2, a closed vessel with controls. The number of beginnings that must be expected in the test
+vessels for the test to tell picture A from picture B four times in five.
+  background events for    controls' exposure     beginnings expected,
+  every beginning          over the tests'        needed
+  0.0                      1                      8
+  0.0                      3                      5
+  0.0                      10                     3
+  0.3                      1                      12
+  0.3                      3                      8
+  0.3                      10                     8
+  1.0                      1                      20
+  1.0                      3                      20
+  1.0                      10                     12
+  3.0                      1                      50
+  3.0                      3                      30
+  3.0                      10                     30
+
+With no background at all and controls of the same size, the count that first rejects is 5 in the tests
+and none in the controls: 0.0312. One event against none is 0.50.

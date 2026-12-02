@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.105**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.106**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1285,4 +1285,13 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 
 ## Q-049, which measurements can tell the two pictures apart: designed, not yet run (version 5.105)
 
-- **[work, expected and not yet computed]** `python analysis/two_pictures.py`. The model, the rule and expectations E1 to E4 are in Q-049 under version 5.105. **The tables go beside them, whichever way each comes out.**
+- **[done in version 5.106: no measurement in hand can tell the pictures apart; the cohort design turns on a calibration that has not been made; see Q-049]** `python analysis/two_pictures.py`. The model, the rule and expectations E1 to E4 are in Q-049 under version 5.105. **The tables go beside them, whichever way each comes out.**
+
+
+## After the simulation of the two pictures (version 5.106)
+
+Every item of the order of work fixed in version 5.93 has now been taken once: the central measurement, the nested-or-flat test, the article, the hits of steps 1 and 2, whether the element or its host appeared, and this simulation. What they leave, in the order of what each costs:
+
+- **[work] The calibration that the cohort design needs** (Q-049, its third step): for a class of circular RNA with many known lineages, hide each of a hundred or more from the database in turn and ask whether a relative of it is still found at thresholds fixed beforehand. It is work on public sequences. Until it exists, counting orphans in any cohort cannot tell the pictures apart, and a count taken against an estimate used as exact would find beginnings where there are none.
+- **[work] The verdict of Q-049 entered where the programme lists its steps,** in Section 18.1, in a pass of its own: which steps cannot tell the pictures apart, and what the two that might would need.
+- **[work] The catalogue at every visit** (Q-001), only after the calibration.

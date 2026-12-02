@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **41 questions are open**, with 149 of their 199 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 26 need public data alone.
+- **41 questions are open**, with 148 of their 199 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 26 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 41 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 26 | 91 |
+| data | public data, published literature, or this repository itself | 26 | 90 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -440,7 +440,6 @@ The 41 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a matter of kind, the reason is given from the record.
 - Not done:
-  - The simulation run, and its tables set beside what was expected
   - The calibration that the first design needs, specified against a real database: which known lineages, hidden how
   - The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own
 
@@ -1092,6 +1091,7 @@ Counts that are not independent are treated as if they were; many comparisons ar
 - On record here:
   - A table of the paper counted repeated estimates of one entity as separate measurements. `manuscript/supplements/B-the-error-load-calculation.md`: "repeated estimates for one entity are not independent tests, so 50 estimates do not carry the evidential weight of 50 measurements"
   - A design of the paper had to say that fields of one event are not separate observations. `questions/Q-026.md`: "Image fields from one rainfall are nested inside one event and do not count separately"
+  - A simulation made here shows that an estimate used as if it were exact finds an effect where there is none, 11 to 42 times in 100. `questions/Q-049.md`: "Taking the calibration for the truth says that something begins when nothing does."
 - Looked for across the sources: never.
 - What would check it: For the source of each clue that discriminates: its unit of analysis, its number of comparisons and whether an interval is given. Needs access.
 

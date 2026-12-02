@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-70 of 229 steps complete across 49 questions.
+71 of 229 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -492,12 +492,12 @@ Full entry: [`questions/Q-046.md`](questions/Q-046.md)
 
 **open** · threads T-06, T-13
 
-Where it stands: Open. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run.
+Where it stands: Open. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages…
 
 Closes when: A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a…
 
 - [x] The two pictures written as a model with parameters, and the designs to be simulated named (version 5.105)
-- [ ] The simulation run, and its tables set beside what was expected
+- [x] The simulation run, and its tables set beside what was expected (version 5.106: three of four expectations held in whole or in part, one failed)
 - [ ] The calibration that the first design needs, specified against a real database: which known lineages, hidden how
 - [ ] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own
 

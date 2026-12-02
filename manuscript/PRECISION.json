@@ -826,6 +826,11 @@
         "file": "questions/Q-026.md",
         "phrase": "Image fields from one rainfall are nested inside one event and do not count separately",
         "says": "A design of the paper had to say that fields of one event are not separate observations."
+      },
+      {
+        "file": "questions/Q-049.md",
+        "phrase": "Taking the calibration for the truth says that something begins when nothing does.",
+        "says": "A simulation made here shows that an estimate used as if it were exact finds an effect where there is none, 11 to 42 times in 100."
       }
     ],
     "looked_for": "never",

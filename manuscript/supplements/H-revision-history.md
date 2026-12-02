@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.106
+
+| Change | Cut |
+| --- | --- |
+| **Of the measurements the programme names, none in hand can tell the paper's two pictures apart** (Q-049). Five cannot as a matter of kind. A cohort with every circular RNA catalogued can, only through a calibration of how often an arriving lineage has a recognisable relative: with twenty calibration lineages nothing short of one beginning for every arrival is told, with a hundred three for every ten, with a thousand one for every ten. No amount of watching lifts that ceiling. The cohort this project has holds one appearance of an element known in advance, which the design does not count | against |
+| A test that takes a calibration's estimate as exact says that something begins 11 to 42 times in 100 when nothing does. A closed vessel needs controls several times its own exposure, or five events before its test speaks; with background, thirty to fifty beginnings must be expected. The order of work that follows is the calibration before any further fetching | neutral |
+| Four expectations were written before the simulation was run: two held, one held in two parts of three, and one failed, that no case would be told with fewer than thirty appearances | neutral |
+
 #### Version 5.105
 
 | Change | Cut |
