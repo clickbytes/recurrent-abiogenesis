@@ -1,11 +1,13 @@
 """Metadata-only fixtures for selective cohort recovery. Run this file directly."""
 import csv
 import os
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I drops the script's own directory
 from obelisk_cohort_recover import acquisition_lock, inputs, prepare
 
 

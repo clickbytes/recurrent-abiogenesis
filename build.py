@@ -62,6 +62,7 @@ SUITES = [
     ("tldr",      ["tools/tldr.py", "--self-test"]),
     ("site",      ["tools/site.py", "--self-test"]),
     ("init",      ["init.py", "--self-test"]),
+    ("cohort recovery", ["analysis/test_obelisk_cohort_recover.py"]),
 ]
 
 

@@ -238,10 +238,6 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - *(decide)* Confirm or change the working definition of one event in the closed-vessel experiment (D-0034, proposed by
 - *(decide)* A DOI, the registration of the analysis of Q-001, and making the repository public
 - *(decide)* Whether thread T-12 ends for the eight families found nested; kept open by version 5.167 for the objects its
-- *(decide)* An independent second reader of the register: the blind sheet is python life.py grader > sheet.md; it has
-- *(decide)* Confirm or change the working definition of one event in the closed-vessel experiment (D-0034, proposed by
-- *(decide)* A DOI, the registration of the analysis of Q-001 and making the repository public (item 3 above)
-- *(decide)* Whether thread T-12, the line on few possible forms, ends for the eight families found nested; kept open by
 - *(decide)* What is this paper about — V10 or V12?
 - *(decide)* The two inputs Q-022 cannot be designed without
 - *(decide)* Repairing the rate model
@@ -250,9 +246,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - *(decide)* Does the Y-Sat line stay in scope?
 - *(decide)* Do the ladder and H0b stay at all?
 - *(decide)* Should the main text keep its memory of earlier versions?
-- *(decide)* An independent second grading of the register
 - *(decide)* Whether life orphans findings are defects
-- *(decide)* A DOI for the repository, and preregistration of the Q-001 analysis
 - *(decide)* Is this paper about new units of propagation, or about abiogenesis in the strong sense?
 - *(decide)* Does Line 11 assert incapacity or removal?
 - *(decide)* Is a field observation in this project's scope at all?
@@ -267,11 +261,6 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - *(decide)* Item 21 of the author's decisions
 - *(decide)* Whether the candidates are what D.5 means
 - *(decide)* Whether the candidates are what D.5 means
-- *(decide)* Confirm or change it
-- *(decide)* Who reads it
-- *(decide)* Who reads the register a second time
-- *(decide)* Whether D-0034 stands
-- *(decide)* A DOI for the repository on Zenodo, and preregistration of the Q-001 analysis
 - *(decide)* vallejomarin2015
 - *(decide)* barrick2023
 - *(decide)* Is the hypothesis made broader?
@@ -280,9 +269,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - *(decide)* The rule proposed for the third column of the table of candidates
 - *(decide)* The entry rule in four parts
 - *(decide)* The entry rule in four parts
-- *(decide)* A DOI and preregistration; whether this repository is made public; who reads the register
 - *(decide)* Whether the list is rendered into the paper
-- *(decide)* Who reads it
 - *(decide)* Its title
 
 ## 8. Outside audits held in the repository
