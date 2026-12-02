@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.128.1
+
+| Change | Cut |
+| --- | --- |
+| The list of steps of Q-045 said that three things were not done which versions 5.39 to 5.60 had done: the seven closed candidates named, each set against a source read as an abstract, and the one closure by *likely* marked and then reopened. The lines are ticked with the versions. One step stays open, the lengths against a floor that is not measured | neutral |
+| Whether to read the whole cohort for the two elements is put in `TODO.md` as a choice of three with what each costs and buys, and with this project's recommendation not to | neutral |
+
 #### Version 5.128
 
 | Change | Cut |

@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.128.1
+
+| Change | Cut |
+| --- | --- |
+| The list of steps of Q-045 said that three things were not done which versions 5.39 to 5.60 had done: the seven closed candidates named, each set against a source read as an abstract, and the one closure by *likely* marked and then reopened. The lines are ticked with the versions. One step stays open, the lengths against a floor that is not measured | neutral |
+| Whether to read the whole cohort for the two elements is put in `TODO.md` as a choice of three with what each costs and buys, and with this project's recommendation not to | neutral |
+
 #### Version 5.128
 
 | Change | Cut |
@@ -5357,10 +5364,10 @@ Q-039 asks whether any object satisfies all four links of invisibility. If the a
 
 #### Steps
 
-- [ ] The seven identified by name from Supplement D.5 and Section 19.2, with the version that closed each
-- [ ] For each, the four points above filled from the record and from the source that closed it
+- [x] The seven identified by name from Supplement D.5 and Section 19.2, with the version that closed each (version 5.39, by name and by the year D.5 gives; this line stood unticked until version 5.128.1)
+- [x] For each, the four points above filled from the record and from the source that closed it (versions 5.39 to 5.60: from D.5 for all seven, and from a source read as an abstract for each, the sources confirmed by the author; no full text of a closing source has been read)
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
-- [ ] Any closure that no outcome could have failed marked as a decision rather than a test
+- [x] Any closure that no outcome could have failed marked as a decision rather than a test (version 5.39: one, the fourth domain in metagenomes, which version 5.60 reopened)
 - [x] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out (version 5.60)
 
 #### Caveat
@@ -5392,9 +5399,9 @@ The seven are the rows of Supplement D.5. What the table says of each is what D.
 #### Steps taken
 
 - [x] The seven identified by name from Supplement D.5, with the year each closed
-- [ ] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two)
+- [x] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two; from an abstract for each by version 5.60)
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
-- [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
+- [x] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here; reopened in version 5.60)
 - [x] The base rate restated in Section 19.2 (version 5.60: zero of six closed, one open, in the section too)
 
 #### Added in version 5.41: a selection that bears on the HDV ribozyme

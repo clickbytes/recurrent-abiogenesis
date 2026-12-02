@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 7 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-83 of 234 steps complete across 49 questions.
+88 of 234 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -711,15 +711,15 @@ The question: The strongest single statement against this paper is its own: **ze
 
 Closes when: For each of the seven, from the record of how it was closed: 1. **What closed it**: a relative found by sequence, a relative found by structure, a control that reproduced the result without life, a reanalysis of the original data, or a direct observation of descent. 2. **Whether the method…
 
-- [ ] The seven identified by name from Supplement D.5 and Section 19.2, with the version that closed each
-- [ ] For each, the four points above filled from the record and from the source that closed it
+- [x] The seven identified by name from Supplement D.5 and Section 19.2, with the version that closed each (version 5.39, by name and by the year D.5 gives; this line stood unticked until version 5.128.1)
+- [x] For each, the four points above filled from the record and from the source that closed it (versions 5.39 to 5.60: from D.5 for all seven, and from a source read as an abstract for each, the sources confirmed by the author; no full text of a closing source has been read)
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
-- [ ] Any closure that no outcome could have failed marked as a decision rather than a test
+- [x] Any closure that no outcome could have failed marked as a decision rather than a test (version 5.39: one, the fourth domain in metagenomes, which version 5.60 reopened)
 - [x] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out (version 5.60)
 - [x] The seven identified by name from Supplement D.5, with the year each closed
-- [ ] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two)
+- [x] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two; from an abstract for each by version 5.60)
 - [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
-- [ ] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here)
+- [x] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here; reopened in version 5.60)
 - [x] The base rate restated in Section 19.2 (version 5.60: zero of six closed, one open, in the section too)
 
 > ⚠ This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases. And the asymmetry runs the other way too. Three of the seven…
