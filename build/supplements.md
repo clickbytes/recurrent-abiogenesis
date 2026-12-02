@@ -537,6 +537,20 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.190
+
+Made on the branch `research/cryoconite-simulations`, from `master` at version 5.187; versions 5.188 and 5.189 are on `integration/unify-research` and are not in it.
+
+| Change | Cut |
+| --- | --- |
+| **E3 of Q-050 failed.** It was expected, in writing before any run, that sorting of carbon-rich particles and growth of carbon in aggregates could not be told apart from the means of size fractions; in the simulation 41 of 46 such cases were told apart. The expectation was the assistant's, and the question it bears on is a new one, so the result moves no claim of the paper | against |
+| **Numbers brought from an outside conversation are not found in their source.** The per-fraction carbon ranges for Qaanaaq (0.81–1.19 and 2.10–4.54 percent, for 30–100 and 250–1000 µm) were not seen in what was read: the full text answered 403, and the abstract gives other classes, 30–249 and over 250 µm, and no percentages. The model keeps a synthetic target | against |
+| **Three defects of the assistant's own specifications, found at review, two of them after a first run had been seen**: the blind test drew its true world from the stream that draws the model's first parameter (found before any model ran); production was added to every object alike, and merging was normalised by the largest weight, so that neither growth nor sorting could enrich large granules; the persistence model had no rule by which an unbroken watch could answer that an object persisted. Each is struck and corrected in its `SPEC.md`, and both runs are kept | against |
+| A new thread, cryoconite, opened from the author's conversation with another assistant, with what it leaves written down first (the cohort count of Q-001 is not finished and not abandoned). Q-050 asks whether large cryoconite granules are richer in carbon by growth or by sorting. The map of simulations from that conversation is judged in the working list: three to do, two conditional, five not done with the reason | neutral |
+| Five sources on cryoconite with their reading levels: two of Uetake and colleagues at abstract, the preprint of the second and the papers of Takeuchi and colleagues (Ürümqi) and of Irvine-Fynn and colleagues (Svalbard) in full. The Ürümqi paper prints 25 percent for 147 of 547; its age of 3.5 years rests on its own stated assumption of one layer a year; the Svalbard paper tracks the movement of granules and not their breakage, and states no deposit of its frames | neutral |
+| A shared simulation core, `simulations/lib`, standard library only, each of its nine test cases seen to fail on a broken copy; three models, `granule-growth-or-sorting`, `fragment-inheritance` and `persistence-through-exchange`, specified with dated expectations before any code, written by smaller agents to the specifications, reviewed, and each README checked line by line against an actual run. Fragment inheritance: no design reaches the target once measurement noise equals the spread between parents, and noisy measurements give confident wrong answers. Persistence: function alone never decides; an unbroken watch, or labels sampled faster than turnover, do | neutral |
+| The paths check no longer walks `external/`, which git ignores and which now holds a worktree of another branch; `test_check.py` 92 of 92. This change went into the commit of the results, because the commit gate refused it alone while the build was stale | neutral |
+
 #### Version 5.187
 
 | Change | Cut |
