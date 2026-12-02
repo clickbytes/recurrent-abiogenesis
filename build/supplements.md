@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.138
+
+| Change | Cut |
+| --- | --- |
+| **Design and prediction for a count not yet made** (Q-045): how many positions the HDV ribozyme and the ribozyme of the CPEB3 gene share, their two consensus structures set stem upon stem, with a gate and a reading rule written before either sequence or structure was fetched. Two measures were tried on constructed cases and dropped first: letters alone cannot see it, since two identical sequences of 70 letters stand only about 31 above their shuffles, and a column-by-column setting of structures could not tell one fold from another. The prediction: 0.25 that the gate is not passed, 0.41 that the largest figure is below 21, 0.23 that it is 21 to 29, 0.11 that it is 30 or more | neutral |
+
 #### Version 5.137
 
 | Change | Cut |
@@ -5709,6 +5715,37 @@ One step of this question has waited for the floor of Q-042, which is not measur
 
 - **The satellite RNA: 306 identical positions of 318.** That is ten times what any pool is expected to hold. A second finding of the same sequence by chance is out of reach by the count, and nothing held here supports selection bringing two beginnings to the same 306 letters. The closure by descent does not depend on the floor.
 - **The HDV ribozyme: a structure of 70 to 90 nucleotides, related "structurally and biochemically".** How many positions the two ribozymes share is not counted in anything held here. If they share more than about 30 that must be right together, the count says descent as it does for the satellite; if the likeness is of fold with few letters in common, the count says nothing, and the selection of version 5.41 that found the structure rare is the only evidence on that side. **So the step is closed for one case and narrowed for the other: what it waits for is a count of shared positions in two sequences that are public, and not the floor of Q-042.**
+
+#### Design and prediction for the count of shared positions (version 5.138, 2 December 2026)
+
+**Written before either family's sequences or structure were fetched.** What had been looked at is the description the Rfam database gives of two of its families, release 15.1: RF00094, HDV_ribozyme, with 33 seed rows, and RF00622, CPEB3_ribozyme, with 14. Nothing of their content.
+
+**What is to be counted.** The script is `analysis/ribozyme_shared_positions.py`, and its header holds the measure, the gate and the reading rule in full. In short: the consensus structure of each family is read into stems; if the two families have the same pattern of stems, stem is set against stem and the unpaired stretch between two stems against the stretch in the same place; for each sequence of the one family against each of the other, the positions set together that hold the same letter are counted; the count is taken again with the letters of the second sequence in random order, to learn what unrelated sequences share by the same procedure; and the figure read is *k*, the number of positions that had to be the same, beyond chance, to give the count.
+
+**The gate.** The two families must have the same pattern of stems, three or more, after stems of up to three pairs are set aside in both. If they do not, the two structures cannot be set helix upon helix by this rule, nothing by structure is a result, and the step stays open.
+
+**The reading rule, on the largest *k* of any pair.** The thresholds are those of the count of version 5.128, what a laboratory pool of random sequences is expected to hold.
+
+- 30 or more: more shared positions than any such pool holds. The count says descent, as it does for the satellite RNA.
+- 21 to 29: inside the range the count leaves open.
+- Below 21: the letters shared do not by themselves decide between descent and a second finding of the same fold, and the closure rests on what the fold and the chemistry show, which this does not measure.
+
+**Two measures were tried on constructed cases and dropped, before any data.** Letters alone, aligned by the function Section 23.1 uses: two identical sequences of 70 letters stand only about 31 above their shuffles, because such an alignment finds some 39 shared letters in 70 between sequences with nothing in common; it cannot see what is asked. And a setting of the two structures column by column, by whether a column opens a pair, closes one or is unpaired: on two made-up structures of one fold it set partners against partners for 0.69 of the paired columns, and on a made-up structure of another fold for 0.75, so it could not tell the two apart. Both are in the script's header.
+
+**What the measure reads on constructed cases.** Pairs built to match at 0, at 21 and at 30 positions, and at random elsewhere, read a median *k* of 1.5, 19.9 and 29.7; single pairs fall about four to either side. A *k* within four of a threshold is on neither side of it, and the largest of several hundred pairs stands a few positions above the typical one by chance alone.
+
+**The prediction.**
+
+| Outcome | Probability | Cut | Ground |
+| --- | --- | --- | --- |
+| The gate is not passed | 0.25 | neutral | two families drawn by curators at different times need not be drawn alike; judgement |
+| The largest *k* is below 21 | 0.41 | neutral | the source found for the closure says "structurally and biochemically related" and its abstract gives no figure of identity; and, from memory of the literature and from no text held here, ribozymes of this fold keep the fold with few letters in common |
+| It is 21 to 29 | 0.23 | neutral | the catalytic core may be shared letter for letter, and the largest of several hundred pairs is taken |
+| It is 30 or more | 0.11 | against | judgement |
+
+*Against* is against a separate origin of this ribozyme: the closure of Supplement D.5 would then stand on the count as well.
+
+**What it will not show.** Positions that are the same are not positions that must be the same, so *k* is an upper bound on what descent or a second finding has to account for. Paired positions that changed together are not the same letter at all: a likeness of structure can be complete with few letters shared, and this count would call it nothing. And the direction, which the source postulates, is not touched by any count of this kind.
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

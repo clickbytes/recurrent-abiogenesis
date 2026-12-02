@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.138
+
+| Change | Cut |
+| --- | --- |
+| **Design and prediction for a count not yet made** (Q-045): how many positions the HDV ribozyme and the ribozyme of the CPEB3 gene share, their two consensus structures set stem upon stem, with a gate and a reading rule written before either sequence or structure was fetched. Two measures were tried on constructed cases and dropped first: letters alone cannot see it, since two identical sequences of 70 letters stand only about 31 above their shuffles, and a column-by-column setting of structures could not tell one fold from another. The prediction: 0.25 that the gate is not passed, 0.41 that the largest figure is below 21, 0.23 that it is 21 to 29, 0.11 that it is 30 or more | neutral |
+
 #### Version 5.137
 
 | Change | Cut |
