@@ -301,3 +301,13 @@ Table N2. Smallest design (fewest samples) with correct >= 80 percent and wrong 
   p_miss 0.3, p_false 0.02: none does
   p_miss 0.3, p_false 0.1: none does
 ```
+
+## The result of the extension beside the expectations (coordinator, version 5.192)
+
+Written on 2 December 2026 after the run above; the expectations Z1 to Z3 (in `SPEC.md`) were not changed.
+
+- **Z1 holds.** With `p_false_break` 0 and `p_miss_break` 0.3, wrong answers are 13.7 percent at 3 samples, 5.3 at 7, and 0.0 at 13 and at 31, where about 15 and a few percent were expected.
+- **Z2 holds.** With `p_miss_break` 0 and `p_false_break` 0.02, wrong answers rise with the number of samples: 2.0, 8.3, 11.7 and 22.3 percent at 3, 7, 13 and 31, where about 1 and above 15 were expected.
+- **Z3 holds.** With `p_false_break` 0.1 no design reaches the target; wrong answers are 9.0 percent at 3 samples and 48.3 at 31.
+
+**What it prescribes.** The unbroken-watch rule is robust to missed breaks if the watch is dense (0.3 missed per interval costs nothing from 13 samples) and fragile to false alarms the denser it is, because every interval of an unbroken object is another chance of a false break. A record offered for the second step on the strength of an unbroken watch needs the false-break rate of its method stated: at 0.02 per interval three samples do, at 0.1 no number does.

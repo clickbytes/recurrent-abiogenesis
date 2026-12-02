@@ -8,6 +8,17 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.192
+
+| Change | Cut |
+| --- | --- |
+| **E3 of Q-050, recorded as failed in version 5.190, is not stable.** It failed in a model in which every world starts from one known carbon level. With the level unknown to the classifier, means alone leave 22.5 percent of the cases wrong or unresolved in absolute form and 42.5 percent in relative form, which is more than the third that was expected; the spread of carbon between single small particles brings the latter to 12.5. The verdict of 5.190 is kept as it was written | against |
+| **Two readings of the assistant's own were wrong.** The reading of 5.190 that growth leaves the smallest fraction as it was (a prediction of 1.0, found 1.23: it holds aggregates of two or three particles); and the prediction that world C reaches a mean ratio of 3.3 (2.79, still rising). H3 failed strongly (0 of 80 wrong, against more than 20 percent), because of the known starting level. Four of eight expectations of Q-050 failed, in whole or part | against |
+| **The noise-aware classifier did not help.** For fragment inheritance, with measurement noise twice the spread between parents, the confidently wrong answers fell from 57 to 43 percent at 40 granules and from 54 to 51 at 80, where 25 or less was expected; at the lower noise it lost 18.5 points of correct answers where under 10 was expected. Noise lowers the ICC toward zero, a bias that a standard error does not see | against |
+| Noisy continuity for persistence: the three expectations held. An unbroken watch is robust to missed breaks if dense, and the denser it is the more false breaks it meets: at 0.02 per interval the wrong answers rise from 2.0 percent at 3 samples to 22.3 at 31, and at 0.1 no design reaches the target | neutral |
+| A weak observation, flagged as post hoc: at the two sites whose totals the paper's text gives, the whole holds about 1.3 and 1.55 percent carbon and the smallest fraction at most 1.19, the side of sorting in this model. Two of five sites; it is a reason to run a variant of the growth rule, not a finding | neutral |
+| The extensions were written by smaller agents to specifications and expectations that were committed first; each README output block was compared with a fresh run by a script, six of six matching | neutral |
+
 #### Version 5.191
 
 | Change | Cut |

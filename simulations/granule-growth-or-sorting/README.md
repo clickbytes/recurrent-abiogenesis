@@ -130,3 +130,110 @@ Table 3. Blind test, means plus spread of single small particles (SYNTHETIC)
 - Any measurement of carbon added to granules over time, or of which particles stick together, so that beta and g are not free parameters.
 
 None of this is in the repository yet; the model by itself says nothing about real glaciers.
+
+## Comparison with the published ranges (`--published`, version 5.192)
+
+```sh
+python simulations/granule-growth-or-sorting/run.py --published
+```
+
+The ranges are those found in the full text of Uetake et al. (2016), over five sites: 0.81 to 1.19 percent total carbon in granules of 30 to 100 µm and 2.10 to 4.54 percent in granules of 250 to 1000 µm, the model's smallest and largest fractions. The pairing by site is in the paper's Table S1, not held, so the ratio at one site lies anywhere between 2.10/1.19 = 1.76 and 4.54/0.81 = 5.60, the window used. The starting population is not fitted to the absolute levels; the comparison is on the ratio. Two choices were made after the first run was seen and are marked in `scenario.json`: the prior of `g` is extended to 0.004, and the window is used to condition the blind test. Tables P1 to P4 run on the shared starting level; table P5 draws the starting carbon level per case, lognormally with a standard deviation of 0.5 in the logarithm, so that the classifier does not know it. The expectations H1 to H8 are in `questions/Q-050.md`, written before the runs that they concern. About 25 seconds on one core. All numbers are synthetic.
+
+### Expected output of --published
+
+```
+granule-growth-or-sorting --published: ALL NUMBERS BELOW ARE SYNTHETIC
+seed=20261202  window for the ratio of the largest to the smallest fraction: 1.76 - 5.6
+published ranges [ranges over five sites found in uetake2016 (full text, 2016, FEMS Microbiology Ecology); the per-site values, its Table S1, are not held]:
+  30-100 um: 0.81 - 1.19 percent carbon; 250-1000 um: 2.1 - 4.54 percent; ratio of centres 3.32
+
+Table P1. Ratio of largest to smallest fraction, extended grids (SYNTHETIC)
+  replicates per row: 20
+  world param     value  ratio mean  valid  in window  >= centre
+  B     beta     0.5000       1.867     19         11          0
+  B     beta     1.0000       2.066     19         17          0
+  B     beta     1.5000       2.039      6          5          0
+  C     g        0.0010       1.603     18          6          0
+  C     g        0.0020       2.072     20         17          0
+  C     g        0.0030       2.310     19         17          0
+  C     g        0.0040       2.786     19         19          4
+
+Table P2. Prior draws whose observed ratio falls in the window (SYNTHETIC)
+  extended prior: beta [0.25, 1.5], g [0.0001, 0.004]
+  world   kept (library)  tries  share %    kept (test)  tries  share %
+  A                    0    300      0.0              1    300      0.3
+  B                   50     98     51.0             40     75     53.3
+  C                   50     76     65.8             40     88     45.5
+  D                   50     87     57.5             40     77     51.9
+  (tries stop at 300 per world; a world with fewer than 10 kept in the library is left out of the classifier)
+
+Table P3a. Conditional blind test, fraction means alone (SYNTHETIC)
+  worlds in the classifier: B, C, D; left out: A
+  true \ answer            B           C           D  unresolved
+  B                       40           0           0           0
+  C                        0          40           0           0
+  D                        5           0          35           0
+  B and C cases unresolved or wrong: 0 of 80 (0.0 percent)
+
+Table P3b. Conditional blind test, means plus spread of single small particles (SYNTHETIC)
+  worlds in the classifier: B, C, D; left out: A
+  true \ answer            B           C           D  unresolved
+  B                       40           0           0           0
+  C                        0          40           0           0
+  D                        5           0          35           0
+  B and C cases unresolved or wrong: 0 of 80 (0.0 percent)
+
+Table P4. Mean carbon share of each fraction relative to the population's, default priors (SYNTHETIC)
+  replicates per world: 30; sieve edges [30.0, 100.0, 250.0, 1000.0] um
+  world       fraction 0      fraction 1      fraction 2
+  A         1.015 (n=29)    0.994 (n=29)    1.005 (n=28)
+  B         0.598 (n=29)    1.041 (n=30)    1.148 (n=16)
+  C         1.227 (n=29)    1.782 (n=30)    1.866 (n=30)
+  D         0.666 (n=29)    1.634 (n=28)    1.860 (n=20)
+
+Table P5. Conditional blind test with the starting carbon level unknown (SYNTHETIC)
+  starting shares multiplied per case by a lognormal factor, sd 0.5 in the logarithm
+  kept in the library / tries: A 0/300, B 50/100, C 50/81, D 50/101
+  worlds in the classifier: B, C, D; left out: A
+  absolute means alone  
+    true \ answer            B           C           D  unresolved
+    B                       33           1           3           3
+    C                        0          29           8           3
+    D                        5           4          31           0
+    B and C cases unresolved or wrong: 18 of 80 (22.5 percent)
+  absolute means + spread
+    true \ answer            B           C           D  unresolved
+    B                       32           1           7           0
+    C                        0          34           5           1
+    D                        5           3          32           0
+    B and C cases unresolved or wrong: 14 of 80 (17.5 percent)
+  relative means alone  
+    true \ answer            B           C           D  unresolved
+    B                       28           4           0           8
+    C                        8          18           7           7
+    D                        2           9          24           5
+    B and C cases unresolved or wrong: 34 of 80 (42.5 percent)
+  relative means + spread
+    true \ answer            B           C           D  unresolved
+    B                       35           2           1           2
+    C                        1          35           4           0
+    D                        5           5          29           1
+    B and C cases unresolved or wrong: 10 of 80 (12.5 percent)
+```
+
+## The result beside the expectations (coordinator, version 5.192)
+
+Written on 2 December 2026 after the run above; the expectations were not changed. H1 to H5 were written before Tables P1 to P4 were run, H6 to H8 before Table P5.
+
+- **H1 holds in part.** World B does not reach the centre of the window: its mean ratio stays between 1.87 and 2.07, no replicate reaches 3.32, and at `beta` 1.5 only 6 of 20 replicates have a largest fraction at all. World C **did not reach it either**: its mean ratio rises 1.60, 2.07, 2.31, 2.79 over `g` of 0.001 to 0.004 and is still rising at the top of the grid, with 4 of 19 replicates at or above 3.32. The prediction that C reaches a mean ratio of 3.3 failed.
+- **H2 holds.** Of draws from the extended prior, 0 of 300 for world A fall in the window (1 of 300 in the second set), against 51, 66 and 58 percent for B, C and D.
+- **H3 failed, and strongly.** Among simulations in the window, fraction means alone leave **0 of 80** B and C cases wrong or unresolved, against more than 20 percent expected. Direction: against the expectation. Table P5 shows the size of this depended on the known starting level (H6).
+- **H4 cannot be read.** It asked that the spread halve a share that is zero; the spread changed nothing in Table P3.
+- **H5 holds for B and fails for C.** B's smallest fraction is 0.60 of the population's carbon share, as predicted. C's is 1.23, where 0.97 to 1.03 was predicted: the 30 to 100 µm fraction holds aggregates of two or three starting particles, which grow in world C, so small objects are not left alone. In C every fraction is richer than the population (1.23, 1.78, 1.87); in B the smallest is poorer and the largest slightly richer (0.60, 1.04, 1.15); in D the smallest is poorer and the middle one richer (0.67, 1.63, 1.86).
+- **H6 holds.** With the starting level unknown, means alone in absolute form leave 18 of 80, 22.5 percent, wrong or unresolved.
+- **H7 holds.** In relative form, 34 of 80, 42.5 percent.
+- **H8 fails as stated and holds in one form.** The spread takes the absolute form from 22.5 to 17.5 percent, not half; it takes the relative form from 42.5 to 12.5 percent, under a third of it.
+
+**A reading made after these results, not predicted.** What separates B from C in this model is where the smallest fraction stands against the starting population: poorer in B (0.60), richer in C (1.23). The starting level of a real population is not given by the published ranges, but the paper's totals over all sizes are in its text: 47 g m-2 of granules holding 0.73 g m-2 of carbon at QA4, 1.55 percent, and 6.2 g m-2 holding 0.08 g m-2 at QA1, about 1.3 percent (1.2 to 1.4 given the rounding of 0.08). Every small-fraction value over the five sites is at most 1.19 percent, so at those two sites the smallest fraction is poorer than the whole, by a factor of at most 0.77 at QA4. In this model that is the side of sorting. **It is weak:** two of five sites, a bulk of the material of 30 µm and over only, a post hoc look, and a model in which the growth rule is one of several that could be written; a rule that let only larger granules grow would leave the smallest fraction near 1 in world C. It is a reason to run that variant, not a finding about glaciers.
+
+**What it does not show.** The model's priors and its truth are the same model, so every figure here is the best a classifier could do with that observation, not an estimate for a glacier.

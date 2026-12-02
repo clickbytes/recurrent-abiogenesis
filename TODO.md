@@ -29,6 +29,10 @@ Not done, with the reason: *mineral filter* (the public adsorption data measure 
 - **[work]** Q-050: the blind test again with the two size classes the source's abstract gives (30–249 and over 250 µm), which is the resolution actually published; and the fraction means per world printed, to check the reading made after the result.
 - **[work]** Fragment inheritance: print R against F and S separately, so that its E2 can be read; a classifier told the measurement noise, to see whether the confident wrong answers become *unresolved*.
 - **[work]** Persistence: continuity observed with error, since an error-free watch decides by construction.
+- **Done in version 5.192:** the comparison with the published ranges, a per-world confusion matrix and an error-aware classifier for fragment inheritance, and noisy continuity for persistence; the results are beside their expectations in `questions/Q-050.md` and the READMEs of the models.
+- **[work]** Q-050: a growth rule in which only granules above a size grow; the model's separation of sorting from growth rests on where the smallest fraction stands, which that rule changes.
+- **[work]** Fragment inheritance: a classifier told the measurement noise and correcting for the attenuation of the ICC; the error-aware one was silent more often and not less wrong, because the noise is a bias and not a spread.
+- **[blocked]** Tables S1 and S3 of the Supporting Information of uetake2016: per-site carbon by fraction, and totals for all five sites; two sites can be read from the text.
 - **[decide]** Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the measurement a record must hold for the second step: an unbroken watch of the object, or labelled material sampled faster than it is replaced.
 - **[decide]** Whether this branch is merged into `integration/unify-research`, and pushed; nothing of it has been pushed.
 

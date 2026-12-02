@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-144 of 248 steps complete across 50 questions.
+146 of 250 steps complete across 50 questions.
 
 ## The dependency graph
 
@@ -599,8 +599,10 @@ Closes when: A simulation (`simulations/granule-growth-or-sorting/` on the branc
 - [x] The model, with a self-test: in world A the carbon share of every fraction equals that of the starting population (version 5.190)
 - [x] The blind test of the four worlds on fraction means alone (version 5.190; result below)
 - [ ] ~~The blind test again with only the two size classes the source's abstract gives, 30–249 and over 250 µm, which is the resolution actually published~~ (version 5.191: the full text reports six cut-offs and gives its ranges for 30–100 and 250–1000 µm, the classes the model already uses; the step is not needed in that form)
-- [ ] Why the means discriminate: print the mean carbon share of each fraction per world and check the reading given below, which was made after the result
-- [ ] The Qaanaaq means set against it, the result written beside the expectations below whichever way it came out
+- [x] Why the means discriminate: the mean carbon share of each fraction per world (version 5.192, Table P4 of `--published`; the reading was half wrong)
+- [x] The published ranges set against it, the result written beside the expectations (version 5.192; the per-site values are still not held)
+- [ ] A variant of the growth rule in which only granules above a size grow, because what separates sorting from growth in the model is where the smallest fraction stands against the starting level, and that depends on this rule
+- [ ] The starting level against the source's own totals over all sizes for all five sites (its Table S3, Supporting Information, not held): two sites can be read from its text
 
 > ⚠ The simulation is synthetic: its rates are parameters and its time has no calibration. It can say what fraction means could or could not tell apart, and how strong a sorting would have to be to reproduce them; it cannot say which process happened on the glacier. The species names attached to cryoconite cyanobacteria are uncertain between publications, and this question is posed so that it does not depend on them.
 

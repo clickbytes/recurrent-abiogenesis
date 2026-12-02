@@ -537,6 +537,17 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.192
+
+| Change | Cut |
+| --- | --- |
+| **E3 of Q-050, recorded as failed in version 5.190, is not stable.** It failed in a model in which every world starts from one known carbon level. With the level unknown to the classifier, means alone leave 22.5 percent of the cases wrong or unresolved in absolute form and 42.5 percent in relative form, which is more than the third that was expected; the spread of carbon between single small particles brings the latter to 12.5. The verdict of 5.190 is kept as it was written | against |
+| **Two readings of the assistant's own were wrong.** The reading of 5.190 that growth leaves the smallest fraction as it was (a prediction of 1.0, found 1.23: it holds aggregates of two or three particles); and the prediction that world C reaches a mean ratio of 3.3 (2.79, still rising). H3 failed strongly (0 of 80 wrong, against more than 20 percent), because of the known starting level. Four of eight expectations of Q-050 failed, in whole or part | against |
+| **The noise-aware classifier did not help.** For fragment inheritance, with measurement noise twice the spread between parents, the confidently wrong answers fell from 57 to 43 percent at 40 granules and from 54 to 51 at 80, where 25 or less was expected; at the lower noise it lost 18.5 points of correct answers where under 10 was expected. Noise lowers the ICC toward zero, a bias that a standard error does not see | against |
+| Noisy continuity for persistence: the three expectations held. An unbroken watch is robust to missed breaks if dense, and the denser it is the more false breaks it meets: at 0.02 per interval the wrong answers rise from 2.0 percent at 3 samples to 22.3 at 31, and at 0.1 no design reaches the target | neutral |
+| A weak observation, flagged as post hoc: at the two sites whose totals the paper's text gives, the whole holds about 1.3 and 1.55 percent carbon and the smallest fraction at most 1.19, the side of sorting in this model. Two of five sites; it is a reason to run a variant of the growth rule, not a finding | neutral |
+| The extensions were written by smaller agents to specifications and expectations that were committed first; each README output block was compared with a fresh run by a script, six of six matching | neutral |
+
 #### Version 5.191
 
 | Change | Cut |
@@ -7748,8 +7759,10 @@ A simulation (`simulations/granule-growth-or-sorting/` on the branch `research/c
 - [x] The model, with a self-test: in world A the carbon share of every fraction equals that of the starting population (version 5.190)
 - [x] The blind test of the four worlds on fraction means alone (version 5.190; result below)
 - [ ] ~~The blind test again with only the two size classes the source's abstract gives, 30–249 and over 250 µm, which is the resolution actually published~~ (version 5.191: the full text reports six cut-offs and gives its ranges for 30–100 and 250–1000 µm, the classes the model already uses; the step is not needed in that form)
-- [ ] Why the means discriminate: print the mean carbon share of each fraction per world and check the reading given below, which was made after the result
-- [ ] The Qaanaaq means set against it, the result written beside the expectations below whichever way it came out
+- [x] Why the means discriminate: the mean carbon share of each fraction per world (version 5.192, Table P4 of `--published`; the reading was half wrong)
+- [x] The published ranges set against it, the result written beside the expectations (version 5.192; the per-site values are still not held)
+- [ ] A variant of the growth rule in which only granules above a size grow, because what separates sorting from growth in the model is where the smallest fraction stands against the starting level, and that depends on this rule
+- [ ] The starting level against the source's own totals over all sizes for all five sites (its Table S3, Supporting Information, not held): two sites can be read from its text
 
 #### Caveat
 
@@ -7771,7 +7784,7 @@ Run on 2 December 2026, `python simulations/granule-growth-or-sorting/run.py`, s
 - **E3 failed.** Of 46 cases of sorting or growth, 5 (10.9 percent) came out wrong or unresolved on fraction means alone, against more than a third expected. Over all four worlds, 84 of 100 correct, 12 wrong, 4 unresolved. **Direction: against the expectation, and for this question being answerable from the kind of measurement published,** in the model.
 - **E4 held.** With the spread of carbon between single small particles added, 1 of 46 (2.2 percent); over all worlds 95 correct, 4 wrong, 1 unresolved.
 
-**A reading made after the result, not tested:** sorting takes carbon-rich particles out of the smallest fraction, which becomes poorer than the population, while growth adds carbon only in aggregates and leaves single particles as they were; the pattern across three fractions, not the ratio alone, would then carry the difference. The step above that prints each fraction's mean per world checks it.
+~~**A reading made after the result, not tested:** sorting takes carbon-rich particles out of the smallest fraction, which becomes poorer than the population, while growth adds carbon only in aggregates and leaves single particles as they were; the pattern across three fractions, not the ratio alone, would then carry the difference. The step above that prints each fraction's mean per world checks it.~~ **Corrected in version 5.192:** checked, and half of it is wrong. Sorting does make the smallest fraction poorer than the population (0.60 of its share); growth does not leave it alone, it makes it richer (1.23), because the 30 to 100 µm fraction holds aggregates of two or three starting particles, which grow. See the section of version 5.192 below.
 
 **What the result does not show.** The reference library of the classifier is drawn from the same model and the same priors as the truth, so 84 of 100 is the ceiling of what fraction means can do here, not an estimate for a glacier, where each site is one realisation from an unknown starting population and the model may be wrong. The blind test used three fractions, 30–100–250–1000 µm; the source's abstract gives two.
 
@@ -7794,3 +7807,20 @@ The first part (Tables P1 to P4 of `--published`) showed that in the model every
 - **H6.** With the starting level unknown, fraction means alone in absolute form leave more than 20 percent of the B and C cases wrong or unresolved.
 - **H7.** In relative form, means alone still leave more than 10 percent: the relative pattern carries only a modest part of what the absolute level carried.
 - **H8.** Adding the spread of carbon between single small particles brings the share, in either form, to less than half of the value it has without it.
+
+#### Version 5.192: the result of the comparison with the published ranges, beside H1 to H8
+
+Run on 2 December 2026, `python simulations/granule-growth-or-sorting/run.py --published`, every input synthetic; the output and its reading are in the model's README. The full text of uetake2016 was supplied by the author. The window on the ratio of the largest to the smallest fraction is 1.76 to 5.60.
+
+- **H1 held in part.** World B does not reach the centre of the window (mean ratio 1.87 to 2.07, no replicate at 3.32 or more, and at `beta` 1.5 only 6 of 20 replicates have a largest fraction). World C **did not** reach a mean of 3.3 either: 1.60, 2.07, 2.31, 2.79 over `g` of 0.001 to 0.004, still rising.
+- **H2 held.** World A falls in the window in 0 of 300 draws; B, C and D in 51, 66 and 58 percent.
+- **H3 failed, strongly.** Among simulations in the window, means alone leave 0 of 80 B and C cases wrong or unresolved, where more than 20 percent was expected. **Against the expectation.**
+- **H4 cannot be read:** its baseline is zero.
+- **H5 held for B (0.60) and failed for C (1.23, where 0.97 to 1.03 was expected).**
+- **H6 held.** With the starting carbon level unknown, means alone in absolute form leave 22.5 percent of the B and C cases wrong or unresolved.
+- **H7 held.** In relative form, 42.5 percent.
+- **H8 failed as stated.** The spread takes the absolute form from 22.5 to 17.5 percent and the relative one from 42.5 to 12.5.
+
+**What this does to the verdict of version 5.190.** E3 was recorded as failed (5 of 46 wrong or unresolved, a third expected). That figure came from a model in which every world starts from one known carbon level, which a real population does not give. With the level unknown, means alone leave 22.5 percent in absolute form and **42.5 percent in relative form, which is more than a third: E3 would hold there.** So whether the kind of measurement published can tell sorting from growth depends on whether the starting level is known, and the verdict of 5.190 is not stable; the spread of carbon between single small particles is what restores it (12.5 percent in relative form). **Direction: for the expectation that the means alone are not enough, and for the spread being the measurement that is missing.**
+
+**What the data say, if anything, and how weak it is.** What separates sorting from growth in the model is where the smallest fraction stands against the population: 0.60 of it in B, 1.23 in C. In the paper's text, at the two sites whose totals it gives, the whole is 1.55 percent carbon at QA4 (0.73 g m-2 in 47 g m-2) and about 1.3 percent at QA1 (0.08 in 6.2, 1.2 to 1.4 given the rounding), and the smallest fraction is at most 1.19 percent at any site: poorer than the whole, the side of sorting in this model. Two sites of five, material of 30 µm and over only, a post hoc look, and a model whose growth rule is one of several. **A reason to run the variant in the steps above, and not a finding about glaciers.**

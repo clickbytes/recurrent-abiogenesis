@@ -222,3 +222,14 @@ sd_measure=1.0 n_granules=80: first: does not reach, aware: does not reach
 sd_measure=2.0 n_granules=40: first: does not reach, aware: does not reach
 sd_measure=2.0 n_granules=80: first: does not reach, aware: does not reach
 ```
+
+## The result of the extension beside the expectations (coordinator, version 5.192)
+
+Written on 2 December 2026 after the run above; the expectations Y1 to Y3 (in `SPEC.md`) were not changed.
+
+- **Y1 failed.** At `sd_measure` 2.0 the share of confidently wrong answers with the noise-aware classifier is 43.2 percent at 40 granules and 51.3 at 80, against 57.0 and 54.2 for the first classifier; 25 percent or less was expected. Unresolved rose from 2.0 to 23.7 and from 0.3 to 11.2.
+- **Y2 failed.** At `sd_measure` 1.0 and 80 granules, correct answers fall from 78.0 to 59.5 percent, 18.5 points, where less than 10 was expected. Wrong answers fall from 17.0 to 3.8 percent and unresolved rise from 5.0 to 36.7.
+- **Y3 holds.** No design reaches 80 percent correct with 5 percent or fewer wrong, with either classifier. The aware classifier reaches the wrong-answer limit at 80 granules and `sd_measure` 1.0 (3.8 percent) and not the correct-answer one (59.5).
+- **X1, read per world.** At `sd_measure` 1.0, R is told from the others (180 of 215 correct at 40 granules, 199 of 215 at 80), and F is the hard case: 62 of 186 answered R at 40 granules and 63 of 186 at 80. At `sd_measure` 2.0, R is the answer for most cases of every true world: F to R 147 of 186 at 40 granules and 171 of 186 at 80, S to R 129 of 199 and 122 of 199.
+
+**A reading made after the result, not tested.** Measurement noise lowers the ICC toward 0 whatever the world, so F and S read as R. That is a bias, and a bootstrap standard error measures a spread around the biased value, so it cannot reveal it: the aware classifier became less often wrong only by becoming silent more often. A classifier told the measurement noise, correcting for the attenuation, is the next step and has not been written.
