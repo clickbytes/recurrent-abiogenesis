@@ -141,3 +141,84 @@ Written by the coordinating assistant on 2 December 2026, after the run above; t
 - **E4 holds, and more than was expected.** No design reaches the target at `sd_measure` twice `sd_parent`, nor at `sd_measure` equal to it. At twice, 48 to 62 percent of answers are confidently **wrong**, not unresolved: a noisy measurement of fragments does not stay silent, it misleads. That is a property of this classifier's thresholds as much as of the measurement, and a classifier that knew the noise would say *unresolved* more often.
 
 **What it prescribes.** To say what carries a fragment's capacity to bind grains, a record needs fragments known to come from one parent, measured at least twice over the time in which an inherited sheath would be replaced, on several tens of parents, with a measurement error clearly smaller than the differences between parents. Irvine-Fynn et al. (2011) tracked the movement of 50 granules a day on Svalbard and not their breakage; no record read here follows fragments.
+
+## Extension of version 5.192
+
+Specified in `SPEC.md` ("Extension of version 5.192"), whose expectations Y1 to Y3 were written before the run. Two additions: X1, the confusion matrix per true world for n_granules in {40, 80} x sd_measure in {1.0, 2.0} at two time points (t = 0, 4); X2, a noise-aware classifier (bootstrap standard errors, `n_boot` = 100 resamples of the parents, drawn from the case's `observer` stream, so the dynamics stream is untouched) run on the same 600 cases per design beside the first classifier, with the same thresholds, nothing retuned. Self-test S6 (added to `--self-test`): with `sd_measure` = 0 and `sd_regrow` = 0 the bootstrap SE of an F-world ICC is 0 and the aware classifier answers F. The parameters are under the `extension` key of `scenario.json`; the default run is unchanged. All numbers are synthetic.
+
+```sh
+python simulations/fragment-inheritance/run.py --extension     # about 35 s on one core
+python simulations/fragment-inheritance/run.py --self-test     # now also S6
+```
+
+This README does not say whether Y1 to Y3 held.
+
+### Expected output of --extension
+
+```
+fragment-inheritance, extension of version 5.192 (all numbers synthetic)
+
+n_blind=600 cases per design, n_boot=100 bootstrap resamples of the parents, thresholds as in the default scenario (icc_threshold=0.4, fall_threshold=0.25), time points=[0.0, 4.0]
+
+X1. Confusion matrices (counts of cases; rows true world, columns answer)
+sd_measure=1.0 n_granules=40 time points=2  [synthetic]
+first classifier:
+true        ans F      ans S      ans R  ans unres
+F              84         15         62         25
+S               0        154         37          8
+R               0         34        180          1
+noise-aware classifier:
+true        ans F      ans S      ans R  ans unres
+F              32          0         18        136
+S               0         86         23         90
+R               0          7        186         22
+
+sd_measure=1.0 n_granules=80 time points=2  [synthetic]
+first classifier:
+true        ans F      ans S      ans R  ans unres
+F              93          5         63         25
+S               0        176         18          5
+R               0         16        199          0
+noise-aware classifier:
+true        ans F      ans S      ans R  ans unres
+F              27          1          8        150
+S               0        118         13         68
+R               0          1        212          2
+
+sd_measure=2.0 n_granules=40 time points=2  [synthetic]
+first classifier:
+true        ans F      ans S      ans R  ans unres
+F               4         23        147         12
+S               1         69        129          0
+R               0         42        173          0
+noise-aware classifier:
+true        ans F      ans S      ans R  ans unres
+F               0          3        119         64
+S               0         15        131         53
+R               0          6        184         25
+
+sd_measure=2.0 n_granules=80 time points=2  [synthetic]
+first classifier:
+true        ans F      ans S      ans R  ans unres
+F               0         13        171          2
+S               0         77        122          0
+R               0         19        196          0
+noise-aware classifier:
+true        ans F      ans S      ans R  ans unres
+F               0          1        149         36
+S               0         12        157         30
+R               0          1        213          1
+
+X2. First and noise-aware classifier on the same cases (percent)
+sd_meas n_gran  1st corr 1st wrong 1st unres   aw corr  aw wrong  aw unres
+   1.00     40      69.7      24.7       5.7      50.7       8.0      41.3
+   1.00     80      78.0      17.0       5.0      59.5       3.8      36.7
+   2.00     40      41.0      57.0       2.0      33.2      43.2      23.7
+   2.00     80      45.5      54.2       0.3      37.5      51.3      11.2
+
+Target: correct >= 80% and wrong <= 5%  [synthetic]
+sd_measure=1.0 n_granules=40: first: does not reach, aware: does not reach
+sd_measure=1.0 n_granules=80: first: does not reach, aware: does not reach
+sd_measure=2.0 n_granules=40: first: does not reach, aware: does not reach
+sd_measure=2.0 n_granules=80: first: does not reach, aware: does not reach
+```
