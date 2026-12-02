@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 23 | work can start now |
-| `proposed` | 17 | raised, not yet argued in the manuscript |
+| `open` | 24 | work can start now |
+| `proposed` | 16 | raised, not yet argued in the manuscript |
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-65 of 224 steps complete across 48 questions.
+67 of 225 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-043, Q-014, Q-035, Q-036, Q-045, Q-046, Q-047, Q-048, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-043, Q-046, Q-014, Q-035, Q-036, Q-045, Q-047, Q-048, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -469,6 +469,25 @@ Closes when: From the twelve master species lists already held and checksummed f
 
 Full entry: [`questions/Q-043.md`](questions/Q-043.md)
 
+### [ ] Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
+
+**open** · threads T-03, T-06
+
+Where it stands: ~~Not run.~~ **Run in versions 5.44 and 5.52, and this section was not brought up to it until version 5.102.** The thresholds and the prediction above were written on 1 December 2026 before any comparison of the real query was made. No candidate precursor was found in the helper, and none in four assemblies of other cultivars of the host; both were predicted. The cultivar of the experiment has not been searched,…
+
+Closes when: The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as **"no stretch of 40 nucleotides at…
+
+- [x] Thresholds, method and prediction recorded before the comparison
+- [x] The query compared with the three genomic RNAs of CMV-Fny (version 5.44: none)
+- [x] The query's 16-nucleotide words searched in the assemblies (version 5.52: none)
+- [x] Each candidate examined for whether it is itself a replicator (version 5.102: there was no candidate to examine, in the helper or in the four assemblies)
+- [x] The result entered in Section 23.1, whichever way it comes out (version 5.102)
+- [ ] The cultivar of the experiment, Ky 14, searched in the same way, if an assembly of it is deposited; none of the four assemblies named above is of it
+
+> ⚠ The second instance of step 2, the series GSE63586, is not in this question: it is blocked by a contradiction in the depositors' metadata that only they can resolve, and `TODO.md` holds it. The paper's own helper was a molecularly cloned derivative of Fny and the public records may differ from it at some positions, so the identity of a hit has to be read with that in mind. A reference of another cultivar cannot…
+
+Full entry: [`questions/Q-046.md`](questions/Q-046.md)
+
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
 **proposed** · threads T-13 · unblocks Q-001
@@ -721,24 +740,6 @@ Closes when: For each of the seven, from the record of how it was closed: 1. **W
 > ⚠ This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases. And the asymmetry runs the other way too. Three of the seven…
 
 Full entry: [`questions/Q-045.md`](questions/Q-045.md)
-
-### [ ] Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
-
-**proposed** · threads T-03, T-06
-
-Where it stands: Not run. The thresholds and the prediction above were written on 1 December 2026 before any comparison of the real query was made.
-
-Closes when: The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as **"no stretch of 40 nucleotides at…
-
-- [x] Thresholds, method and prediction recorded before the comparison
-- [x] The query compared with the three genomic RNAs of CMV-Fny (version 5.44: none)
-- [x] The query's 16-nucleotide words searched in the assemblies (version 5.52: none)
-- [ ] Each candidate examined for whether it is itself a replicator
-- [ ] The result entered in Section 23.1, whichever way it comes out
-
-> ⚠ The second instance of step 2, the series GSE63586, is not in this question: it is blocked by a contradiction in the depositors' metadata that only they can resolve, and `TODO.md` holds it. The paper's own helper was a molecularly cloned derivative of Fny and the public records may differ from it at some positions, so the identity of a hit has to be read with that in mind. A reference of another cultivar cannot…
-
-Full entry: [`questions/Q-046.md`](questions/Q-046.md)
 
 ### [ ] Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
 

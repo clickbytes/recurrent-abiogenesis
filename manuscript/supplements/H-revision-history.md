@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.102
+
+| Change | Cut |
+| --- | --- |
+| **The record of the precursor search was behind its own results in three places, and is brought up to them.** Question Q-046 said *Not run* where it states how it stands, though both halves of the comparison were run in versions 5.44 and 5.52. Section 23.1 had not been extended by them, which the question lists as a step. And Section 18.1 still said that the comparison had not been run for this paper. The results themselves are unchanged: no candidate precursor in the helper virus or in four assemblies of the host species, a known satellite 96 percent identical, and the case closed as descent | neutral |
+| What the two negatives can say is written into Section 23.1 with them: the cultivar of the experiment was not searched, a precursor diverged beyond the threshold is not seen, and by the hit of step 2 as restated in D-0037 the case is not one. Q-046 moves from proposed to open with one step left, the cultivar itself | neutral |
+
 #### Version 5.101
 
 | Change | Cut |

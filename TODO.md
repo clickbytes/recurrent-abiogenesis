@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.101**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.102**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1267,5 +1267,5 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 
 ## After the hits of steps 1 and 2 were restated (version 5.101)
 
-- **[work] The record of the precursor search is behind its results.** Q-046 still says *Not run* under *Where it stands*, though both halves were run in versions 5.44 and 5.52; Section 23.1 has not been extended by them, which Q-046 lists as a step; and the paragraph after the table of Section 18.1 still says the comparison has not been run for this paper. One pass, the next.
+- **[done in version 5.102]** ~~The record of the precursor search is behind its results. Q-046 still says *Not run* under *Where it stands*, though both halves were run in versions 5.44 and 5.52; Section 23.1 has not been extended by them, which Q-046 lists as a step; and the paragraph after the table of Section 18.1 still says the comparison has not been run for this paper. One pass, the next.~~ What is left of Q-046 is the cultivar of the experiment, which no assembly named there covers.
 - **[work] A rate for the obelisks** (step 3 of the programme). Until one is held, the time in which a negative of step 2 would count cannot be computed for them, and D-0037 says so.

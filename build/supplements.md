@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.102
+
+| Change | Cut |
+| --- | --- |
+| **The record of the precursor search was behind its own results in three places, and is brought up to them.** Question Q-046 said *Not run* where it states how it stands, though both halves of the comparison were run in versions 5.44 and 5.52. Section 23.1 had not been extended by them, which the question lists as a step. And Section 18.1 still said that the comparison had not been run for this paper. The results themselves are unchanged: no candidate precursor in the helper virus or in four assemblies of the host species, a known satellite 96 percent identical, and the case closed as descent | neutral |
+| What the two negatives can say is written into Section 23.1 with them: the cultivar of the experiment was not searched, a precursor diverged beyond the threshold is not seen, and by the hit of step 2 as restated in D-0037 the case is not one. Q-046 moves from proposed to open with one step left, the cultivar itself | neutral |
+
 #### Version 5.101
 
 | Change | Cut |
@@ -4910,7 +4917,7 @@ On 1 December 2026 the author confirmed the candidate sources of versions 5.54, 
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-03, T-06
+**Status:** open · **Needs:** data · **Threads:** T-03, T-06
 
 #### The question
 
@@ -4952,15 +4959,16 @@ The table of every alignment reaching the thresholds, or the statement that ther
 
 #### Where it stands
 
-Not run. The thresholds and the prediction above were written on 1 December 2026 before any comparison of the real query was made.
+~~Not run.~~ **Run in versions 5.44 and 5.52, and this section was not brought up to it until version 5.102.** The thresholds and the prediction above were written on 1 December 2026 before any comparison of the real query was made. No candidate precursor was found in the helper, and none in four assemblies of other cultivars of the host; both were predicted. The cultivar of the experiment has not been searched, because none of the assemblies named here is of it, so the question as it is put, about the host, is not answered. The result is in Section 23.1 from version 5.102, and by the hit of step 2 as restated in D-0037 the case is not one.
 
 #### Steps
 
 - [x] Thresholds, method and prediction recorded before the comparison
 - [x] The query compared with the three genomic RNAs of CMV-Fny (version 5.44: none)
 - [x] The query's 16-nucleotide words searched in the assemblies (version 5.52: none)
-- [ ] Each candidate examined for whether it is itself a replicator
-- [ ] The result entered in Section 23.1, whichever way it comes out
+- [x] Each candidate examined for whether it is itself a replicator (version 5.102: there was no candidate to examine, in the helper or in the four assemblies)
+- [x] The result entered in Section 23.1, whichever way it comes out (version 5.102)
+- [ ] The cultivar of the experiment, Ky 14, searched in the same way, if an assembly of it is deposited; none of the four assemblies named above is of it
 
 #### Caveat
 

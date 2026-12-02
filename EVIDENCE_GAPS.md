@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **40 questions are open**, with 149 of their 194 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
+- **40 questions are open**, with 148 of their 195 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 25 | 91 |
+| data | public data, published literature, or this repository itself | 25 | 90 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -416,8 +416,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as "no stretch of 40 nucleotides at 85 percent was found in the helper or in these four assemblies…
 - Not done:
-  - Each candidate examined for whether it is itself a replicator
-  - The result entered in Section 23.1, whichever way it comes out
+  - The cultivar of the experiment, Ky 14, searched in the same way, if an assembly of it is deposited; none of the four assemblies named above is of it
 
 **Q-047. Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?**
 
@@ -1178,6 +1177,8 @@ A digit, an accession number or a table heading is wrong in print; or the paper 
 - Would push the reading: either way.
 - On record here:
   - One source the register once rested on was retracted. `manuscript/19-strength-of-the-case-limitations-and-conclusions.md`: "the arsenic-for-phosphorus claim was retracted"
+  - A source's text gives ten substitutions where its own figure and the deposited sequences give eleven, and this paper carried the ten through two checks. `manuscript/23-the-author-s-own-analyses-and-what-they-cost-the.md`: "The count of substitutions in this paper was wrong."
+  - A source's figure labels one sequence with the name that another deposited record carries. `manuscript/23-the-author-s-own-analyses-and-what-they-cost-the.md`: "A record identifier was confused in the source."
 - Looked for across the sources: never.
 - What would check it: Each cited source asked, at Crossref and at Europe PMC, for a correction or a retraction notice. It needs no access and has not been done. Needs data.
 

@@ -999,6 +999,16 @@
         "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
         "phrase": "the arsenic-for-phosphorus claim was retracted",
         "says": "One source the register once rested on was retracted."
+      },
+      {
+        "file": "manuscript/23-the-author-s-own-analyses-and-what-they-cost-the.md",
+        "phrase": "The count of substitutions in this paper was wrong.",
+        "says": "A source's text gives ten substitutions where its own figure and the deposited sequences give eleven, and this paper carried the ten through two checks."
+      },
+      {
+        "file": "manuscript/23-the-author-s-own-analyses-and-what-they-cost-the.md",
+        "phrase": "A record identifier was confused in the source.",
+        "says": "A source's figure labels one sequence with the name that another deposited record carries."
       }
     ],
     "looked_for": "never",
