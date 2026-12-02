@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.177
+
+| Change | Cut |
+| --- | --- |
+| Four items of the working list that still asked the author which paper a clue means are struck and dated: for two of them the bibliography settled the question in versions 5.74 and 5.93, for one five of six entries were settled and one stays, and for one the entry records that the held locator disagrees and what the identity now rests on. The record and the report of it had parted | neutral |
+
 #### Version 5.176
 
 | Change | Cut |

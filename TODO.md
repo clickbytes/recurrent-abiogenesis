@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.176**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.177**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -946,8 +946,8 @@ What remains for the author, of the 23 items of the list: 9 (a second grader of 
 Five of the twelve entries without an identifier have one now (`aguerayarcas2024`, `ghafari2021`, `kiguchi2025`, `kretsch2025`, `meng2025`). Seven remain: `barrick2023`, `gianni2026`, `ictv2026`, `katla2025`, `ling2025`, `schaeffer2022`, `vallejomarin2015`; the queries are in `sources/abstracts/identifiers-12-2026-12-01/README.md`.
 
 - **[work] The pass that marks is owed for the five.** Their abstracts were seen and no reading level was changed. Clues 2.6, 4.8 and 1.4 are *not compared* and now have an abstract to be compared with (and 1.4 states *uracil*, which the abstract of `meng2025` does not hold); the change moves counts in `manuscript/EXPECT.json` and Section 19.2a and 19.2b, so it is its own version.
-- **[decide] `katla2025`:** is the paper of PNAS 2025 the one clue 2.4 means, or is there another with heritable variation? The held title says *heritable variation*; the abstract of that paper does not.
-- **[decide] The titles of the other six,** as the held ones may be paraphrases, as four of the five were.
+- ~~**[decide] `katla2025`:** is the paper of PNAS 2025 the one clue 2.4 means, or is there another with heritable variation? The held title says *heritable variation*; the abstract of that paper does not.~~ **Settled in version 5.74, and the entry of the bibliography says how: the paper is the one the clue means. Its open full text holds, in the significance statement, vesicles reproducing "exhibiting a loose form of heritable variation", which is the clue's wording; its abstract does not. Reading level set to full text.**
+- ~~**[decide] The titles of the other six,** as the held ones may be paraphrases, as four of the five were.~~ **Settled for five of the six: `barrick2023` (version 5.93), `gianni2026`, `ling2025`, `schaeffer2022` and `vallejomarin2015` (versions 5.73 and 5.74) had their identifiers and titles corrected, the held ones having been paraphrases. `ictv2026` is the one still without a reading level in its entry.**
 
 
 ## The pass that marks, for three clues (version 5.69)
@@ -961,14 +961,14 @@ Five of the twelve entries without an identifier have one now (`aguerayarcas2024
 
 Four entries remain without an identifier: `barrick2023`, `katla2025`, `ictv2026`, `ling2025`; the queries are in `sources/abstracts/identifiers-12-2026-12-01/README.md`. Five clues remain *not compared*: 1.2 (no abstract at either service), 2.4 (`katla2025`, no paper shown to be the one cited), 5.1 and 5.6 (this paper's own estimates, with the sources of `johnson2003` and `vaitilingom2012` unread) and 9.2 (this paper's own reasoning).
 
-- **[decide]** The locator held for `vallejomarin2015`, *New Phytol.* 206, 1115-1125, disagrees with the paper identified. Which is the one meant?
+- ~~**[decide]** The locator held for `vallejomarin2015`, *New Phytol.* 206, 1115-1125, disagrees with the paper identified. Which is the one meant?~~ **Half settled in version 5.73: the paper was identified by its DOI (Evolution 2015, 69, 1487-1500) and the entry records that the held locator disagrees with it, so that its identity rests on the first author, the year and the figure the clue uses. Which paper the author meant by the old locator is the author's to say, and nothing hangs on it now that the entry says what it rests on.**
 
 
 ## Two more identifiers (version 5.74)
 
 Two entries remain without an identifier: `barrick2023` and `ictv2026`. Four clues remain *not compared*: 1.2 (no abstract at either service), 5.1 and 5.6 (this paper's own estimates, the sources of `johnson2003` and `vaitilingom2012` unread) and 9.2 (this paper's own reasoning).
 
-- **[decide]** `barrick2023`: which paper does clue 8.9 mean, with a power-law fit for more than 75,000 generations of the long-term evolution experiment? A search found the earlier fits to 50,000 and to 60,000 generations and the 2023 methods paper, none with that figure.
+- ~~**[decide]** `barrick2023`: which paper does clue 8.9 mean, with a power-law fit for more than 75,000 generations of the long-term evolution experiment? A search found the earlier fits to 50,000 and to 60,000 generations and the 2023 methods paper, none with that figure.~~ **Settled in version 5.93: the locator the entry already held, J. Vis. Exp. 198, e65342, is the DOI 10.3791/65342, and the paper is one of methods whose abstract does not hold the figure of more than 75,000 generations. The clue cites `lenski2023` beside it, and its statement stays *found in part*.**
 
 
 ## What can be read in full from here (version 5.75)
