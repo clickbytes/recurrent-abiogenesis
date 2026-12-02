@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.167
+
+| Change | Cut |
+| --- | --- |
+| Whether the line on few possible forms ends for the families found nested is decided: it does not. The ender, read as the thread words it, is met for eight families, and not shown for the objects the clues rest on: of four hammerhead families one is nested, one is not told and two have too few sequences, and the HDV ribozyme has too few at the level read. The thread stays open and its status is not changed; what would end it for the two objects is named | neutral |
+
 #### Version 5.166
 
 | Change | Cut |
