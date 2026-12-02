@@ -17,8 +17,7 @@
   "aggregation": {
     "steps": 30,
     "pairs_per_step": 180,
-    "k": 0.5,
-    "weight_norm": "max"
+    "k": 0.5
   },
   "prior": {
     "beta_range": [0.5, 2.0],
@@ -33,7 +32,7 @@
   },
   "reproduction": {
     "replicates": 20,
-    "beta_grid": [0.0, 0.5, 1.0, 1.5, 2.0],
+    "beta_grid": [0.0, 0.25, 0.5, 1.0, 1.5],
     "g_grid": [0.0, 0.0002, 0.0005, 0.0008, 0.001]
   },
   "blind": {

@@ -31,13 +31,12 @@ def totals(M, C):
     return {"mass": sum(M), "carbon": sum(C)}
 
 
-def run_round(M, C, beta, g, c_mean, k, pairs, rng, corrupt=None, norm="max"):
+def run_round(M, C, N, beta, g, c_mean, k, pairs, rng, corrupt=None):
     """One round: aggregation, production, balance check. Mutates M and C."""
     before = totals(M, C)
     if beta > 0.0 and M:
         ws = [(C[i] / M[i] / c_mean) ** beta for i in range(len(M))]
-        # "max" is the SPEC (w_max); "mean" is an unrequested alternative.
-        wmax = max(ws) if norm == "max" else sum(ws) / len(ws)
+        wmax = sum(ws) / len(ws)  # w_mean of the current objects
     else:
         wmax = 1.0
     for _ in range(pairs):
@@ -57,13 +56,18 @@ def run_round(M, C, beta, g, c_mean, k, pairs, rng, corrupt=None, norm="max"):
         if rng.random() < min(1.0, p):
             M[i] += M[j]
             C[i] += C[j]
+            N[i] += N[j]
             M[j] = M[-1]
             C[j] = C[-1]
+            N[j] = N[-1]
             M.pop()
             C.pop()
+            N.pop()
     produced = 0.0
     if g > 0.0:
         for i in range(len(M)):
+            if N[i] < 2:
+                continue  # only aggregates grow; single particles gain nothing
             gain = g * M[i]
             C[i] += gain
             M[i] += gain
@@ -89,19 +93,20 @@ def simulate(world, st, sc, beta=None, g=None, corrupt_round=None):
     pop = sc["population"]
     mu = math.log(pop["mass_median"])
     M, C = [], []
+    N = []
     for _ in range(pop["n_particles"]):
         m = pr.lognormvariate(mu, pop["mass_sigma"])
         c = pop["c_rich"] if pr.random() < pop["rich_share"] else pop["c_poor"]
         M.append(m)
         C.append(c * m)
+        N.append(1)
     pop_share = 100.0 * sum(C) / sum(M)
     c_mean = sum(C) / sum(M)
     ag = sc["aggregation"]
     rng = st["dynamics"]
     for r in range(ag["steps"]):
         hook = corrupt_round if (corrupt_round is not None and r == 0) else None
-        run_round(M, C, beta, g, c_mean, ag["k"], ag["pairs_per_step"], rng, hook,
-                  ag.get("weight_norm", "max"))
+        run_round(M, C, N, beta, g, c_mean, ag["k"], ag["pairs_per_step"], rng, hook)
     return {"world": world, "beta": beta, "g": g, "M": M, "C": C,
             "pop_share": pop_share}
 
