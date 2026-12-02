@@ -1,5 +1,13 @@
 # Working in this repository
 
+**While the repository is being rebuilt (from 2 December 2026; the stages and their state are at the top of [TODO.md](TODO.md)), three things hold for every agent and every checkout:**
+
+- **Push no version tag.** A pushed tag `v*` is a public release at once. Versions are closed on the branch `next`, and by one agent at a time.
+- **Merge nothing into `master` that changes the paper without a version line and a row in the revision history.** Bring a research branch into `next` instead, rebuild after the merge (`python build.py`), and never join the files under `build/` by hand.
+- **Say before moving a branch another checkout has open.** The checkouts under `external/` each hold a branch; `git worktree list` shows which.
+
+This paragraph is removed when the rebuild is through, and the rules it stands in for are then below.
+
 - Keep each auxiliary research track on a permanent, named `research/` branch. Continue on its existing branch for subsequent iterations. Keep its remote branch after integration.
 - Keep each simulation in `simulations/<model>/` on the branch that develops it. A model README registers that branch's version in the [simulation catalogue](simulations/README.md).
 - Commit useful working files alongside the analysis they support. Include scripts, input data suitable for redistribution, checksums, source notes and results needed to reproduce the work. For externally hosted originals, record a durable source and its version or checksum.
