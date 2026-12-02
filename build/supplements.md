@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.160
+
+| Change | Cut |
+| --- | --- |
+| The census of core systems that exist in two unrelated versions (Q-048, step 6 of the programme) is designed before any source is fetched: thirteen systems with the part of each that is compared, four words for a row, a rule that counts a row only on a source's own words, fifteen queries, and a prediction row by row from memory. What a hit would not mean is written beforehand: two unrelated versions are what two origins give and also what one origin gives with a later replacement | neutral |
+
 #### Version 5.159
 
 | Change | Cut |
@@ -6802,7 +6808,7 @@ Nothing is dated by this. The question stays as it was: no clade has been assemb
 
 ### Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-07, T-08
+**Status:** open · **Needs:** data · **Threads:** T-07, T-08
 
 #### The question
 
@@ -6818,11 +6824,11 @@ A table of core cellular systems, one row each, with: the system; whether it exi
 
 #### Where it stands
 
-Not run. The only doubled system with a source read here is replication, at the level of an abstract.
+Not run. The only doubled system with a source read here is replication, at the level of an abstract. **Version 5.160:** the design is fixed, at the end of this record; no source has been fetched.
 
 #### Steps
 
-- [ ] The list of core systems fixed before any is classified, with the reason for each
+- [x] The list of core systems fixed before any is classified, with the reason for each (version 5.160: thirteen systems, the rule for the count, the queries and a prediction row by row, committed before any source was fetched)
 - [ ] Each system classified, with a source and its reading level, and structure told from sequence
 - [ ] The search near the root for genes entering from outside the tree set out as its own part
 - [ ] The count against replication alone stated, whichever way it comes out
@@ -6831,6 +6837,85 @@ Not run. The only doubled system with a source read here is replication, at the 
 #### Caveat
 
 Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.
+
+#### The design, fixed before any source was fetched (version 5.160)
+
+Written on 2 December 2026. Nothing was fetched or read for this question before this section was committed. What this project already held is one abstract, of the paper on replication named above.
+
+**The list.** Thirteen systems, each a machinery of several parts that a cell living on its own cannot do without. The list is this project's own and is taken from no source. For each, the part that is compared is named, because a system of twenty proteins can be the same in its core and different at its edges.
+
+| | System | The part compared | Why it is on the list |
+| --- | --- | --- | --- |
+| 1 | Copying of DNA | The copying polymerase, the primase, the helicase that opens the fork | Every cell copies its genome |
+| 2 | Transcription | The RNA polymerase of several subunits | Every cell reads its genes into RNA |
+| 3 | The ribosome | Its RNAs and the proteins found in all cells | Every cell makes protein on it |
+| 4 | Loading of amino acids on transfer RNA | The enzymes that do it, one per amino acid | Without them the code is not read |
+| 5 | Recombination | The protein that exchanges strands | Repair of broken DNA in every cell |
+| 6 | Repair by cutting out a damaged stretch | The enzymes that recognise and cut | Named in this question from memory, as part of repair |
+| 7 | Correction of mismatches | The enzymes that recognise and cut | The same |
+| 8 | Untangling of DNA | The enzyme that passes one double strand through another | Copied chromosomes cannot part without it |
+| 9 | Packaging of the chromosome | The main protein that wraps or bends DNA | Named in this question from memory |
+| 10 | Membrane lipids | The glycerol phosphate backbone and the enzyme that sets its handedness | Named in this question from memory; every cell has a membrane |
+| 11 | Export of proteins through the membrane | The channel and the particle that brings proteins to it | Every cell puts proteins into and across its membrane |
+| 12 | Coupling of energy at the membrane | The rotary enzyme that makes ATP | The common currency of energy |
+| 13 | Division | The machinery that pinches the cell in two | Every cell divides |
+
+**What is left out, and said now.** Systems not found in every cell, such as swimming and the cell wall, are not core and are not counted, whatever they show. The whole of metabolism is left out of the list: there the unit is a single enzyme, and the count depends on how finely a reader cuts. If the literature holds a count of single enzymes that exist in unrelated versions, it is reported as a line of its own and is not added to the systems. Segregation of chromosomes, folding and breakdown of proteins are left out because this project could not name beforehand one part to compare. A list of thirteen is a choice: the result is a count out of these thirteen and of nothing wider.
+
+**The four words.** Each row gets one, on a source's own words and at the level the source was read:
+
+- *one version*: a source says the part compared is shared by descent across bacteria, archaea and eukaryotes;
+- *two distantly related*: a source says the versions share a fold or a family but are separate branches of it;
+- *two unrelated*: a source says the part compared is not related between the versions. The row then says whether the source shows that by structure or infers it from the absence of a match in sequence, or does not say;
+- *not classified*: no source reached says any of these. What this project remembers is then given beside it, marked as memory, and is not counted.
+
+A row with more than one part compared takes the word of its majority, and the parts are listed.
+
+**The rule for the count.** A row counts as doubled only if it is *two unrelated* on a source read at the level of an abstract or better. The count is given three ways: all such rows; those where the unrelatedness is shown by structure; and those where the two versions divide bacteria from archaea, which is the only division conjecture W9 is about. The programme's hit is "more doubled systems than replication alone", so one row beyond row 1 is a hit and none is a miss.
+
+**What a hit would and would not mean,** written before the count. Two unrelated versions of a system are what two origins give. They are also what one origin gives if the ancestor lacked that system and its descendants each acquired one, or if one version displaced the other in a branch. The census cannot tell these apart, as the caveat of this record says. A hit keeps conjecture W9 alive and does not confirm it; a miss leaves replication as a single oddity.
+
+**The queries,** fixed now, to be sent to the Europe PMC open API, journals only, each in the service's own order and ordered by citations, the first 10 records of each kept:
+
+| Row | Query |
+| --- | --- |
+| 1 | `"DNA replication" AND (bacterial OR bacteria) AND (archaeal OR archaea) AND (unrelated OR "non-homologous" OR "evolved twice" OR independently)` |
+| 2 | `"RNA polymerase" AND multisubunit AND archaea AND bacteria AND (eukaryotes OR eukaryotic) AND (homologous OR conserved OR "common ancestor")` |
+| 3 | `"ribosomal proteins" AND (universal OR "universally conserved") AND bacteria AND archaea AND (eukarya OR eukaryotes)` |
+| 4 | `"aminoacyl-tRNA synthetases" AND "class I" AND "class II" AND (unrelated OR "lysyl-tRNA synthetase") AND (archaea OR evolution)` |
+| 5 | `RecA AND RadA AND Rad51 AND (homologous OR homologs OR universal) AND archaea` |
+| 6 | `"nucleotide excision repair" AND archaea AND (bacterial OR UvrABC) AND (eukaryotic OR XPF OR XPB) AND (homologs OR unrelated OR "non-homologous")` |
+| 7 | `"mismatch repair" AND archaea AND (MutS OR MutL) AND (EndoMS OR NucS OR lack)` |
+| 8 | `"topoisomerase VI" AND (gyrase OR "type IIA") AND (unrelated OR homologous OR "type IIB") AND (archaea OR evolution)` |
+| 9 | `(histone OR histones) AND archaea AND (HU OR "nucleoid-associated") AND bacteria AND chromatin AND (unrelated OR homologous OR "non-homologous" OR evolution)` |
+| 10 | `("glycerol-1-phosphate" OR "sn-glycerol-1-phosphate") AND dehydrogenase AND "glycerol-3-phosphate" AND archaea AND (homologous OR unrelated OR "non-homologous" OR "lipid divide")` |
+| 11 | `(SecY OR Sec61) AND "signal recognition particle" AND (universal OR "universally conserved") AND archaea AND bacteria` |
+| 12 | `("ATP synthase" OR ATPase) AND ("F-type" OR F1Fo) AND ("A-type" OR "V-type" OR A1Ao) AND (homologous OR "common ancestor" OR evolution) AND archaea` |
+| 13 | `"cell division" AND archaea AND FtsZ AND (ESCRT OR Cdv) AND (unrelated OR homologous OR "non-homologous" OR distinct)` |
+| Single enzymes | `("analogous enzymes" OR "non-homologous isofunctional enzymes") AND (independent OR "systematic analysis")` |
+| The root | `("last universal common ancestor" OR LUCA) AND ("non-orthologous gene displacement" OR unrelated) AND (replication OR membrane) AND (independently OR twice)` |
+
+A query that returns nothing to the point is recorded as such. A source found outside these queries may be used and is marked as found outside them.
+
+**The prediction, from memory, dated 2 December 2026.** The forecast written on 1 December stands as it was: 0.60 that more core systems than replication exist in two unrelated versions. Row by row, what this project expects to find said, none of it from a source read here:
+
+| Row | Expected word |
+| --- | --- |
+| 1 Copying of DNA | two unrelated |
+| 2 Transcription | one version |
+| 3 The ribosome | one version |
+| 4 Loading of amino acids | one version in two classes that every cell has; one amino acid served by either class |
+| 5 Recombination | one version |
+| 6 Cutting out a damaged stretch | two unrelated |
+| 7 Correction of mismatches | two unrelated |
+| 8 Untangling of DNA | two distantly related |
+| 9 Packaging of the chromosome | two unrelated |
+| 10 Membrane lipids | two unrelated |
+| 11 Export of proteins | one version |
+| 12 Coupling of energy | one version, or two distantly related |
+| 13 Division | two unrelated |
+
+So memory expects six rows of thirteen, five beyond replication. Under the rule above, which counts only what a source says at the level of an abstract, the prediction is that at least three rows beyond replication will count, with probability 0.6, and that at least one will, with probability 0.85. That second figure is higher than the forecast of 1 December, which was set with one case in mind, and both are kept.
 
 ### Q-049 · Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?
 

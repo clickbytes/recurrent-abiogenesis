@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 22 | work can start now |
-| `proposed` | 9 | raised, not yet argued in the manuscript |
+| `open` | 23 | work can start now |
+| `proposed` | 8 | raised, not yet argued in the manuscript |
 | `answered` | 15 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-126 of 238 steps complete across 49 questions.
+127 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-046, Q-014, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-046, Q-048, Q-014, Q-036, Q-047, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -460,6 +460,24 @@ Closes when: The table of every alignment reaching the thresholds, or the statem
 
 Full entry: [`questions/Q-046.md`](questions/Q-046.md)
 
+### [ ] Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
+
+**open** · threads T-07, T-08
+
+Where it stands: Not run. The only doubled system with a source read here is replication, at the level of an abstract. **Version 5.160:** the design is fixed, at the end of this record; no source has been fetched.
+
+Closes when: A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or…
+
+- [x] The list of core systems fixed before any is classified, with the reason for each (version 5.160: thirteen systems, the rule for the count, the queries and a prediction row by row, committed before any source was fetched)
+- [ ] Each system classified, with a source and its reading level, and structure told from sequence
+- [ ] The search near the root for genes entering from outside the tree set out as its own part
+- [ ] The count against replication alone stated, whichever way it comes out
+- [ ] Conjectures W8 and W9 brought to what it shows, in their own pass
+
+> ⚠ Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.
+
+Full entry: [`questions/Q-048.md`](questions/Q-048.md)
+
 ### [ ] Q-018 · Which appearance events survive a change in the definition of a lineage?
 
 **proposed** · threads T-11, T-13 · unblocks Q-001 · blocked by Q-013
@@ -601,24 +619,6 @@ Closes when: For each named clade, one row: how many sequences are held and unde
 > ⚠ A within-host rate applied to a lineage is an assumption, and a molecular clock for a recombining or host-switching RNA may not exist at all. Nothing in this question dates an origin: it dates, or fails to date, a clade, and a clade is what is left of descent after the horizon.
 
 Full entry: [`questions/Q-047.md`](questions/Q-047.md)
-
-### [ ] Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
-
-**proposed** · threads T-07, T-08
-
-Where it stands: Not run. The only doubled system with a source read here is replication, at the level of an abstract.
-
-Closes when: A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or…
-
-- [ ] The list of core systems fixed before any is classified, with the reason for each
-- [ ] Each system classified, with a source and its reading level, and structure told from sequence
-- [ ] The search near the root for genes entering from outside the tree set out as its own part
-- [ ] The count against replication alone stated, whichever way it comes out
-- [ ] Conjectures W8 and W9 brought to what it shows, in their own pass
-
-> ⚠ Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.
-
-Full entry: [`questions/Q-048.md`](questions/Q-048.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 

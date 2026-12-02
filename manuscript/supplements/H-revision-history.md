@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.160
+
+| Change | Cut |
+| --- | --- |
+| The census of core systems that exist in two unrelated versions (Q-048, step 6 of the programme) is designed before any source is fetched: thirteen systems with the part of each that is compared, four words for a row, a rule that counts a row only on a source's own words, fifteen queries, and a prediction row by row from memory. What a hit would not mean is written beforehand: two unrelated versions are what two origins give and also what one origin gives with a later replacement | neutral |
+
 #### Version 5.159
 
 | Change | Cut |

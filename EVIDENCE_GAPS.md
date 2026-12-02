@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **31 questions are open**, with 100 of their 154 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
+- **31 questions are open**, with 99 of their 154 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 7 |
-| data | public data, published literature, or this repository itself | 15 | 53 |
+| data | public data, published literature, or this repository itself | 15 | 52 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -339,7 +339,6 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or inferred from the absence of a sequence match, which Q-045's…
 - Not done:
-  - The list of core systems fixed before any is classified, with the reason for each
   - Each system classified, with a source and its reading level, and structure told from sequence
   - The search near the root for genes entering from outside the tree set out as its own part
   - The count against replication alone stated, whichever way it comes out
