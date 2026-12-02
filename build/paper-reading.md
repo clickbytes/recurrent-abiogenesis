@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.165. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.166. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -6319,7 +6319,25 @@ Eight of ten are nested, none is flat within power, two cannot be told. The six 
 - **Clue 12.7**, graded 0, ends, by its own words, if a tree of the hammerhead sequences shows nested descent from one progenitor. This test is not a tree and joins nothing: it reads each family by itself. Of four hammerhead families, two can be read at the level, type II nested and type III not told, and two have too few sequences. So the ender is **not met**, and not shown to be unmeetable.
 - **Clue 12.2**, graded 1, ends if the hammerheads of obelisks and of viroids are shown related by descent. The test asks about the members of one family. **Whether the type III family holds the sequences of obelisks and of viroids has not been looked at**, and without it the test says nothing of the clue's pair. That is a step of its own, entered in the working list, and the clue is not regraded here.
 
-**What is left of this question.** One step: whether `lee2023` already reports it. The question is marked answered with that step unchecked.
+**What is left of this question.** One step: whether `lee2023` already reports it. The question is marked answered with that step unchecked. **Version 5.166:** a second step is added, for the pair of clue 12.2; see the end of this record.
+
+#### What the seed of the type III hammerhead holds (version 5.166)
+
+Written on 2 December 2026, as the step that version 5.165 entered in the working list for clue 12.2: does the type III hammerhead family of Rfam hold the hammerheads of obelisks and of viroids together? It is a reading of the file already held, the seed alignments of Rfam 15.1 (SHA-256 begins `41f014f4ab562862`), and no new data.
+
+**What the family is.** Rfam family RF00008, described in the file as "Hammerhead ribozyme (type III)", its seed marked *Published; PMID:7969422*. It has 85 sequences.
+
+**What its members are called.** The file gives each member only a GenBank accession and a range. It carries no organism and no description of a member: the file holds no per-sequence annotation lines for this family. Eighty-two of the 85 are accessions of the older kind: one of the form of `D00685`, two of `Y`, two of `J`, six of `M`, eleven of `AF` and sixty of `AJ`. The other three are identifiers of RNAcentral, which this project did not read.
+
+**What follows, and what it rests on.** Obelisks were reported in 2024. This project knows, from the form of an accession and not from any record read here, that accessions of the kinds `D`, `J`, `M`, `Y`, `AF` and `AJ` were assigned in the 1980s to the early 2000s. So 82 of the 85 members are old deposits, from before obelisks were reported, and cannot be obelisks. Whether they are the hammerheads of viroids is not said by the file; that they come from the plant viroids and satellites that the 1994 paper concerned is likely and not shown here. The three RNAcentral members are of unknown origin.
+
+**So the answer is:** by the accessions, the seed of the type III family holds no member that can be told to be an obelisk. It was assembled from older records, and a test inside it reads viroid-type hammerheads and perhaps three others. The nesting found there (version 5.165) is not a test of the pair that clue 12.2 is about, and the ender of that clue is neither met nor tested.
+
+**What would test it,** entered as a step of this question: the hammerheads of obelisks aligned together with those of viroids and read by the second method, with the obelisk sequences taken from the source of clue 12.2, which this repository holds as an abstract. That needs the sequences, a design written before it is run, and the same controls. It is not done here: the pass that finds a gap does not fill it.
+
+**What it does not change.** The result of version 5.165 stands as it was written, including that it joins nothing across families.
+
+- [ ] The pair of clue 12.2: the hammerheads of obelisks and of viroids aligned together and read by the second method, with the obelisk sequences taken from the source of clue 12.2 and a design written before it is run (entered in version 5.166)
 
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 

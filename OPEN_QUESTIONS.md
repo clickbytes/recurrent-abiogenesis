@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-135 of 238 steps complete across 49 questions.
+135 of 239 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -651,6 +651,7 @@ Closes when: For one group joined by form, a statement of whether the likeness o
 - [x] The test run on the chosen group, and the result recorded whichever way it comes out (version 5.96 for the first method, which gave no verdict; version 5.165 for the second: eight of ten readable families nested)
 - [x] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested (version 5.165: stated, and applied to none; 12.2 needs one more step, of what the type III family holds)
 - [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
+- [ ] The pair of clue 12.2: the hammerheads of obelisks and of viroids aligned together and read by the second method, with the obelisk sequences taken from the source of clue 12.2 and a design written before it is run (entered in version 5.166)
 
 > ⚠ Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a…
 

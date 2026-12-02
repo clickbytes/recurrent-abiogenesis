@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.166
+
+| Change | Cut |
+| --- | --- |
+| The test of version 5.165 is not a test of the pair that clue 12.2 is about. The seed of the type III hammerhead family holds 85 members, of which 82 have accessions of the 1980s to early 2000s, before obelisks were reported, and three are of unread origin; so by the accessions it holds no obelisk. The clue's ender is neither met nor tested, and a step is added for the two kinds of hammerhead aligned together. The accessions' dates are known from their form and not from a record read | neutral |
+
 #### Version 5.165
 
 | Change | Cut |
