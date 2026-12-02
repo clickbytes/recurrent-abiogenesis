@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.162
+
+| Change | Cut |
+| --- | --- |
+| The two conjectures about the root, and the programme's step 6, are brought to what the census of version 5.161 shows. That the common ancestor had neighbours of separate origin stands as it did: not excluded, and not supported over one ancestor with later loss. That there was never a single ancestor is not tested by the census at all; its own test, a model of the root as a community, has not been run. Section 18 now says that the step's hit is weaker than it sounds | against |
+
 #### Version 5.161
 
 | Change | Cut |
@@ -6841,7 +6847,7 @@ Not run. The only doubled system with a source read here is replication, at the 
 - [x] Each system classified, with a source and its reading level, and structure told from sequence (version 5.161: eleven of thirteen classified on an abstract's words, two left unclassified)
 - [x] The search near the root for genes entering from outside the tree set out as its own part (version 5.161: nothing found, and no method that could show one; with the queries)
 - [x] The count against replication alone stated, whichever way it comes out (version 5.161: four of thirteen, three beyond replication, one of them dividing bacteria from archaea)
-- [ ] Conjectures W8 and W9 brought to what it shows, in their own pass
+- [x] Conjectures W8 and W9 brought to what it shows, in their own pass (version 5.162: both stand as they did; the census does not test W8, and for W9 it gives a hit that every source explains inside one descent)
 
 #### Caveat
 

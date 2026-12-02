@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.162
+
+| Change | Cut |
+| --- | --- |
+| The two conjectures about the root, and the programme's step 6, are brought to what the census of version 5.161 shows. That the common ancestor had neighbours of separate origin stands as it did: not excluded, and not supported over one ancestor with later loss. That there was never a single ancestor is not tested by the census at all; its own test, a model of the root as a community, has not been run. Section 18 now says that the step's hit is weaker than it sounds | against |
+
 #### Version 5.161
 
 | Change | Cut |

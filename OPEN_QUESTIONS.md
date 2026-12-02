@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 16 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-130 of 238 steps complete across 49 questions.
+131 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -863,7 +863,7 @@ Closes when: A table of core cellular systems, one row each, with: the system; w
 - [x] Each system classified, with a source and its reading level, and structure told from sequence (version 5.161: eleven of thirteen classified on an abstract's words, two left unclassified)
 - [x] The search near the root for genes entering from outside the tree set out as its own part (version 5.161: nothing found, and no method that could show one; with the queries)
 - [x] The count against replication alone stated, whichever way it comes out (version 5.161: four of thirteen, three beyond replication, one of them dividing bacteria from archaea)
-- [ ] Conjectures W8 and W9 brought to what it shows, in their own pass
+- [x] Conjectures W8 and W9 brought to what it shows, in their own pass (version 5.162: both stand as they did; the census does not test W8, and for W9 it gives a hit that every source explains inside one descent)
 
 > ⚠ Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.
 
