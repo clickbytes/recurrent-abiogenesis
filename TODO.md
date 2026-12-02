@@ -1257,7 +1257,7 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 `build/companion.md` is the article of D-0035, assembled from `manuscript/companion/`. What it still wants, in the order of what each costs:
 
 - **[work] Its length.** The assembled article is about 11,300 words with its tables, on 2 December 2026, where six to eight thousand were aimed at. Sections 5 to 7 are the old companion kept whole, about 3,600 words, and are where it could be shortened; nothing was cut in the pass that wrote it.
-- **[work] A print that has been looked at.** `python build.py --pdf`, then the pages as images; its main table has seven columns and has not been seen on paper. The printed files in `build/` are from 1 December 2026 and are of the old companion.
+- **[done in part on 2 December 2026]** ~~A print that has been looked at. `python build.py --pdf`, then the pages as images; its main table has seven columns and has not been seen on paper. The printed files in `build/` are from 1 December 2026 and are of the old companion.~~ Printed at version 5.106: 21 pages, 8 tables, none wider than the page. Pages 1, 4, 5 and 6 were looked at as images: the title and contents, and the seven-column table, which runs over three pages with its head repeated and reads. **The other seventeen pages were not looked at.**
 - **[work] The six rows that rest on the author's second manuscript,** each compared with its own source: the figures of two were found in the full text of their source, one was not, and three were not looked for.
 - **[work] The supplements of the two papers** (the item of version 5.99).
 - **[work] Sources for the three examples that justify the rule:** the bottle, the dye and the flame are this document's own.
