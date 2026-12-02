@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "status": "synthetic: every value below is an assumption chosen for the model, none is read from a source",
+  "seed": 20261202,
+  "horizon": 60,
+  "n_units": 100,
+  "F0": 10.0,
+  "sd_drift": 0.1,
+  "sd_new": 1.0,
+  "sd_measure": 0.5,
+  "sd_label": 0.03,
+  "gap": 6.0,
+  "grid": {
+    "n_samples": [3, 7, 13, 31],
+    "observe_label": [false, true],
+    "observe_continuity": [false, true],
+    "turnover": [0.005, 0.03, 0.15]
+  },
+  "n_blind": 300,
+  "accept": {
+    "correct_min": 0.8,
+    "wrong_max": 0.05
+  },
+  "classifier": {
+    "function_zero_frac": 0.25,
+    "label_floor": 0.1,
+    "label_zero": 0.08,
+    "label_min_drop": 0.2,
+    "label_tol_sd": 3.5,
+    "label_tol_var_floor": 0.0025
+  },
+  "self_test": {
+    "replicates": 400,
+    "s2_times": [10, 30, 50],
+    "s2_turnover": 0.03,
+    "s3_n_blind": 40
+  }
+}
