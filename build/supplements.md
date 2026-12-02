@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.182
+
+| Change | Cut |
+| --- | --- |
+| The fetch of the whole cohort is restarted with the archive's file report asked for once for the whole project and not for each run, after its first start spent half an hour listing at 16 seconds a request. The listing gives 1,492 files of 762 runs, 458.27 GB. Nothing had been fetched before the restart; the design of version 5.180 stands and no kept read has been opened | neutral |
+
 #### Version 5.181
 
 | Change | Cut |
@@ -3176,6 +3182,8 @@ Written on 2 December 2026, with the fetch of version 5.179 running. **What has 
 **What would count as each answer.** The cohort is read to give each element a denominator. If C2 and C3 hold, the first element is in about a tenth of the donors and its appearances are few: the picture of version 5.16, an element that stays once present, holds. If C3 fails upward, the element is commoner than the survey's seven donors and the rate of appearance is a rate of showing up in what was not looked at before. If C4 holds, the second element is not the two-donor, one-date appearance that versions 5.120 to 5.123 took it to be, and that appearance is an artefact of how the survey assembled.
 
 **What it cannot show.** Exact 31-mers miss a divergent variant and a read short of one. An own fragment of another cluster's relative, which the cluster has (version 5.115), is counted by the any-fragment column and not by the own column. A count of fragments in a sample is not an abundance. The cohort is one cohort, and the 300 appearances the test of step 11 needs lie some two orders of magnitude beyond it, which is why this question's answer does not change Section 18; what it gives is the denominator and a check on the earlier counts of the two elements.
+
+**Version 5.182, a note on the fetch of version 5.179.** The fetch was started at about 11:40 on 2 December 2026 and spent more than half an hour asking the archive for the files of each run separately, about 16 seconds a request, which for 762 runs is three and a half hours before a single file is fetched. It was stopped and restarted at 11:49 with the file report of the whole project asked for in one request, which the script now does when it is given more than twenty runs; the listing gave 1,492 files of the 762 runs, 458.27 GB, and the fetch began at once. Nothing had been fetched by the first start. The self-test now has eleven constructed cases.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 

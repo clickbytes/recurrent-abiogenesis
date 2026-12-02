@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.182
+
+| Change | Cut |
+| --- | --- |
+| The fetch of the whole cohort is restarted with the archive's file report asked for once for the whole project and not for each run, after its first start spent half an hour listing at 16 seconds a request. The listing gives 1,492 files of 762 runs, 458.27 GB. Nothing had been fetched before the restart; the design of version 5.180 stands and no kept read has been opened | neutral |
+
 #### Version 5.181
 
 | Change | Cut |

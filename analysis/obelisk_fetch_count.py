@@ -109,9 +109,27 @@ def write_seeds(path, name="alpha"):
     return len(seeds)
 
 
-def file_report(run):
+PROJECT = "PRJNA398089"
+FIELDS = "run_accession,fastq_ftp,fastq_bytes,fastq_md5,read_count"
+
+
+def parse_reports(text):
+    """{run: row} from the archive's file report as tab-separated text."""
+    return dict((r["run_accession"], r) for r in csv.DictReader(io.StringIO(text), delimiter="\t"))
+
+
+def project_reports():
+    """The file report of the whole project in one request. A request for each run took about 16 seconds each
+    on 2 December 2026, which for 762 runs is three and a half hours before a single file is fetched."""
+    url = "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=%s&result=read_run&fields=%s&format=tsv&limit=0" % (PROJECT, FIELDS)
+    return parse_reports(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=600).read().decode("utf-8"))
+
+
+def file_report(run, reports=None):
+    if reports and run in reports:
+        return reports[run]
     url = ("https://www.ebi.ac.uk/ena/portal/api/filereport?accession=%s&result=read_run"
-           "&fields=run_accession,fastq_ftp,fastq_bytes,fastq_md5,read_count&format=tsv" % run)
+           "&fields=%s&format=tsv" % (run, FIELDS))
     text = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read().decode("utf-8")
     rows = list(csv.DictReader(io.StringIO(text), delimiter="\t"))
     if len(rows) != 1 or rows[0]["run_accession"] != run:
@@ -177,9 +195,10 @@ def run_all(work, runs, name="alpha"):
             with io.open(os.path.join(work, "progress.log"), "a", encoding="utf-8") as fh:
                 fh.write("%s %s\n" % (time.strftime("%H:%M:%S"), message))
 
+    reports = project_reports() if len(runs) > 20 else {}
     jobs = []
     for run in runs:
-        jobs += jobs_of(file_report(run))
+        jobs += jobs_of(file_report(run, reports))
     log("start: %d files of %d runs, %.2f GB, %d seeds" % (len(jobs), len(runs), sum(j[3] for j in jobs) / 1e9, n_seeds))
     tsv = os.path.join(work, "files_new.tsv")
     if not os.path.exists(tsv):
@@ -237,7 +256,10 @@ def self_test():
     alpha_seeds, alpha_dir = element("alpha")
     delta_seeds, delta_dir = element("delta")
     both_seeds, both_dir = element("both")
-    checks = [("both elements at once: the seeds are the union of the two and the folder is its own",
+    parsed = parse_reports("run_accession\tfastq_ftp\tfastq_bytes\tfastq_md5\tread_count\nSRR1\thost/SRR1_1.fastq.gz;host/SRR1_2.fastq.gz\t5;6\tm;n\t9\nSRR2\thost/SRR2.fastq.gz\t7\tq\t3\n")
+    checks = [("a whole project's report is read once into one row for each run, and a run given there needs no request of its own",
+               sorted(parsed) == ["SRR1", "SRR2"] and file_report("SRR2", parsed) is parsed["SRR2"] and len(jobs_of(parsed["SRR1"])) == 2),
+              ("both elements at once: the seeds are the union of the two and the folder is its own",
                both_seeds == (alpha_seeds | delta_seeds) and len(both_seeds) == len(alpha_seeds) + len(delta_seeds)
                and both_dir.endswith(os.path.join("reads-cohort", "matching")) and both_dir not in (alpha_dir, delta_dir)),
               ("the matching read is kept and the other two are not", rcs == (0, 0) and kept == [("@r2/1", hit)]),
