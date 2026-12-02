@@ -1820,6 +1820,14 @@ The search programme of Section 18.1 was put together one step at a time, and wh
 
 *Where it stands:* **Answered in version 5.112, and against the programme as it stood.** No measurement the programme has in hand can tell the two pictures apart. Five cannot as a matter of kind. The step it marked as most decisive had a hit, a rate above zero, that arrival meets under either picture; it is restated (D-0038). What could tell them apart is a cohort with every lineage catalogued, read against a calibration made on the same class, or a closed vessel with controls larger than itself, and neither exists. One task is left: the calibration on the class a cohort would catalogue. **Done in version 5.115, on the obelisks:** 1,441 of the 1,744 clusters of the survey that named them still have a recognisable relative when hidden (0.826), and a sequence with no relative never met the test at that threshold. So a calibration exists for one class, and the catalogue of every cluster at each visit of a cohort does not. The account of how this was reached follows, as it was written. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages at the least, and that calibration has not been made. A closed vessel can, with controls several times its own exposure and three to eight beginnings expected in it. Neither is in hand. **A first calibration was made in version 5.111, on the viroids:** with names joined into lineages, 30 of 38 still have a relative when hidden, nine in ten in one family and none of five in the other. The share is not one number, and a calibration cannot be borrowed from one class for another. *What would close it:* A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a matter of kind, the reason is given from the record. *Caveat:* A simulation says what a design could see if the world were like the model. Every input here is a parameter and none is measured. It can show that a design cannot tell the pictures apart; it cannot show that one which could, will. *Full record: Supplement L.*
 
+**Q50. Does the carbon enrichment of large cryoconite granules require organic matter to be added, or can sorting of particles already rich in carbon produce it?** *Status: proposed.* Cryoconite granules are dark aggregates of mineral dust, organic matter and microorganisms, filamentous cyanobacteria among them, on the surface of glaciers. They are a candidate for the classification by steps (Q-036, D-0035): they form, and it has been proposed that they break and that their fragments grow again, which would put a question of the third step, a difference passed on, to an object that is not a cell.
+
+A report brought to this repository from a conversation with another assistant on 2 December 2026 states that on a Greenland glacier near Qaanaaq, at five sites, granules of 250 to 1000 µm held a larger share of total carbon (2.10–4.54 percent, the range of site means) than granules of 30 to 100 µm (0.81–1.19 percent). **These numbers have not been compared with their source in this repository; they are a secondary report and are marked `not compared` until the source is read.**
+
+Aggregation alone does not enrich: a hundred particles each holding 1 percent carbon make a granule holding 1 percent. So the difference needs either organic matter added inside the granule as it grows, or a sorting in which particles already rich in carbon stick together more readily or survive the sieve better. **The question is whether the published measurements, which are means of whole size fractions, can tell these apart at all,** and if not, which measurement could.
+
+*Where it stands:* Proposed in version 5.190. The source has not yet been identified in this repository and nothing has been run. *What would close it:* A simulation (`simulations/granule-growth-or-sorting/` on the branch `research/cryoconite-simulations`) of four worlds from one starting population, A random aggregation, B aggregation favouring carbon-rich particles, C carbon added within growing granules, D both, each passed through an observer that sieves as the source did and reports fraction means; then a blind test in which the world is hidden and recovered from the observed means, giving a table of hits, errors and *unresolved*. The question closes when that table exists and the Qaanaaq means, read from their source with a reading level, are set against it: either the means discriminate B from C, or they do not and the measurement that would is named. *Caveat:* The simulation is synthetic: its rates are parameters and its time has no calibration. It can say what fraction means could or could not tell apart, and how strong a sorting would have to be to reproduce them; it cannot say which process happened on the glacier. The species names attached to cryoconite cyanobacteria are uncertain between publications, and this question is posed so that it does not depend on them. *Full record: Supplement L.*
+
 ### 22.2 The data that has never been searched for them
 
 | Body of data | What it holds | Which question |
@@ -2859,7 +2867,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 | Access | **Q-034** Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity? | -- |
 
-13 of the 29 live questions need data alone. The 14 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+14 of the 30 live questions need data alone. The 14 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -7960,3 +7968,42 @@ Version 5.115 found that among the obelisks a sequence with no relative meets th
 At 40 columns and 85 percent, and at 60 columns and 90 percent, no decoy of the 50 species finds a relative, of either kind. At 30 columns and 80 percent none of 50 read backwards does, and one of 50 with its letters in random order (0.02, interval 0.00 to 0.11). Against that, 47 of the 50 species found one.
 
 So the doubt of version 5.115 is withdrawn for the viroids. The two classes differ in this as well: a threshold that chance meets among 7,202 sequences of about a thousand nucleotides is one it hardly meets among viroids of a third that length. **A threshold has to be tried on decoys in the database it is used on.** With 50 species the control cannot see a rate of chance below about seven in a hundred, which is the upper end of the interval for none of 50.
+
+### Q-050 · Does the carbon enrichment of large cryoconite granules require organic matter to be added, or can sorting of particles already rich in carbon produce it?
+
+**Status:** proposed · **Needs:** data · **Threads:** T-03, T-06
+
+#### The question
+
+Cryoconite granules are dark aggregates of mineral dust, organic matter and microorganisms, filamentous cyanobacteria among them, on the surface of glaciers. They are a candidate for the classification by steps (Q-036, D-0035): they form, and it has been proposed that they break and that their fragments grow again, which would put a question of the third step, a difference passed on, to an object that is not a cell.
+
+A report brought to this repository from a conversation with another assistant on 2 December 2026 states that on a Greenland glacier near Qaanaaq, at five sites, granules of 250 to 1000 µm held a larger share of total carbon (2.10–4.54 percent, the range of site means) than granules of 30 to 100 µm (0.81–1.19 percent). **These numbers have not been compared with their source in this repository; they are a secondary report and are marked `not compared` until the source is read.**
+
+Aggregation alone does not enrich: a hundred particles each holding 1 percent carbon make a granule holding 1 percent. So the difference needs either organic matter added inside the granule as it grows, or a sorting in which particles already rich in carbon stick together more readily or survive the sieve better. **The question is whether the published measurements, which are means of whole size fractions, can tell these apart at all,** and if not, which measurement could.
+
+#### What would close it
+
+A simulation (`simulations/granule-growth-or-sorting/` on the branch `research/cryoconite-simulations`) of four worlds from one starting population, A random aggregation, B aggregation favouring carbon-rich particles, C carbon added within growing granules, D both, each passed through an observer that sieves as the source did and reports fraction means; then a blind test in which the world is hidden and recovered from the observed means, giving a table of hits, errors and *unresolved*. The question closes when that table exists and the Qaanaaq means, read from their source with a reading level, are set against it: either the means discriminate B from C, or they do not and the measurement that would is named.
+
+#### Where it stands
+
+Proposed in version 5.190. The source has not yet been identified in this repository and nothing has been run.
+
+#### Steps
+
+- [ ] Identify the Qaanaaq source and read the per-fraction carbon and nitrogen values from it, with a quotation and a reading level; mark each number found or not found
+- [ ] The shared core `simulations/lib/` with tests seen to fail on broken copies
+- [ ] The model, with a self-test: in world A the carbon share of every fraction equals that of the starting population
+- [ ] The blind test of the four worlds on fraction means alone
+- [ ] The Qaanaaq means set against it, the result written beside the expectations below whichever way it came out
+
+#### Caveat
+
+The simulation is synthetic: its rates are parameters and its time has no calibration. It can say what fraction means could or could not tell apart, and how strong a sorting would have to be to reproduce them; it cannot say which process happened on the glacier. The species names attached to cryoconite cyanobacteria are uncertain between publications, and this question is posed so that it does not depend on them.
+
+#### Version 5.190: what is expected, written on 2 December 2026 before anything is run
+
+- **E1.** In world A the carbon share of every sieved fraction equals that of the starting population, within the sampling noise of the replicates. This is arithmetic, and a failure is a fault in the code.
+- **E2.** Worlds B and C can each reproduce a larger share of carbon in the largest fraction than in the smallest, B only if the starting population varies in carbon between particles.
+- **E3.** On fraction means alone the blind test will not separate B from C well: more than a third of the B and C cases will come out *unresolved* or wrong. The expectation is that the published kind of measurement does not discriminate.
+- **E4.** What separates B from C in the simulation is the spread of carbon between single small particles, which a fraction mean does not keep.

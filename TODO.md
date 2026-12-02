@@ -10,6 +10,23 @@ Three kinds of item, marked throughout:
 
 ---
 
+## A new thread, cryoconite, and the simulations for it (version 5.190, branch `research/cryoconite-simulations`)
+
+Opened on 2 December 2026 from a conversation the author held with another assistant, which moved from the article and Q-001 to cryoconite granules on glaciers, then to a simulation platform. **What is being left while this opens:** the read of the whole cohort for Q-001 (block A below, and on `integration/unify-research` its later state) is not finished and is not abandoned; its count and the six expectations C1 to C6 still come first for the article. This branch was made from `master` at version 5.187, so the work of versions 5.188 and 5.189 on `integration/unify-research` is not in it.
+
+**The map of simulations from that conversation, judged here.** Worth doing, in this order:
+- **[work]** *Growth or sorting* (Q-050): whether large granules hold more carbon because organic matter is added as they grow, or because particles already rich in carbon stick together. Data: published means of size fractions, five sites near Qaanaaq, source not yet read here.
+- **[work]** *Fragment inheritance*: when a granule breaks, what carries the capacity to bind grains to its fragments, transferred filaments, an inherited sheath or recolonisation. No field data follow fragments; the output is which observation would tell the carriers apart.
+- **[work]** *Persistence through exchange*: what measurement shows that one object kept a function while its material was replaced, rather than a new object forming in its place. This is the second step of the article; the output is the minimal measurement.
+
+Conditional, only once a numerical dataset is found: *filaments and grains* (cyanobacteria binding dust, published mostly as images), *rock pores* (concentration in pores; first step only, a crowded field).
+
+Not done, with the reason: *mineral filter* (the public adsorption data measure how much binds at equilibrium, not how long it stays, and bear weakly on the steps); *wet and dry cycles* (first step only, a crowded field); *A/B chains* (rates invented; a technical test only); *100,000 years of growing complexity* (without calibrated rates a long run shows only what was written into its rules); the *Rust, Snakemake and Parquet stack* proposed in the same conversation (the standard library is enough until a measured run says otherwise). *Frequent and stuck against few and long ago* was already done, Q-049.
+
+**How the work is divided.** The assistant coordinating writes the specifications, the expectations before each run, every record, and reviews and merges; smaller agents implement the shared core and each model to a specification, in their own worktrees, and others run the self-tests and compare the documented outputs with the real ones. No agent writes to the records.
+
+---
+
 ## Stopped here, and what was left half done (version 5.187)
 
 Written on 2 December 2026 on the author's instruction to finish what could be finished, bring every document up to date, push, and put into this file whatever was left or interrupted. It takes precedence over the older block below it where the two differ.

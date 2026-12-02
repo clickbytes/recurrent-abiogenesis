@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 24 | work can start now |
-| `proposed` | 5 | raised, not yet argued in the manuscript |
+| `proposed` | 6 | raised, not yet argued in the manuscript |
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-139 of 239 steps complete across 49 questions.
+139 of 244 steps complete across 50 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-050, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -583,6 +583,24 @@ Closes when: For each named clade, one row: how many sequences are held and unde
 > ⚠ A within-host rate applied to a lineage is an assumption, and a molecular clock for a recombining or host-switching RNA may not exist at all. Nothing in this question dates an origin: it dates, or fails to date, a clade, and a clade is what is left of descent after the horizon.
 
 Full entry: [`questions/Q-047.md`](questions/Q-047.md)
+
+### [ ] Q-050 · Does the carbon enrichment of large cryoconite granules require organic matter to be added, or can sorting of particles already rich in carbon produce it?
+
+**proposed** · threads T-03, T-06
+
+Where it stands: Proposed in version 5.190. The source has not yet been identified in this repository and nothing has been run.
+
+Closes when: A simulation (`simulations/granule-growth-or-sorting/` on the branch `research/cryoconite-simulations`) of four worlds from one starting population, A random aggregation, B aggregation favouring carbon-rich particles, C carbon added within growing granules, D both, each passed through an observer…
+
+- [ ] Identify the Qaanaaq source and read the per-fraction carbon and nitrogen values from it, with a quotation and a reading level; mark each number found or not found
+- [ ] The shared core `simulations/lib/` with tests seen to fail on broken copies
+- [ ] The model, with a self-test: in world A the carbon share of every fraction equals that of the starting population
+- [ ] The blind test of the four worlds on fraction means alone
+- [ ] The Qaanaaq means set against it, the result written beside the expectations below whichever way it came out
+
+> ⚠ The simulation is synthetic: its rates are parameters and its time has no calibration. It can say what fraction means could or could not tell apart, and how strong a sorting would have to be to reproduce them; it cannot say which process happened on the glacier. The species names attached to cryoconite cyanobacteria are uncertain between publications, and this question is posed so that it does not depend on them.
+
+Full entry: [`questions/Q-050.md`](questions/Q-050.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 

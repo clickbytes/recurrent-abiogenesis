@@ -67,7 +67,7 @@ Across the whole history: **neutral 407, against 232, for 26, mixed 3** of 668 r
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
 | Bibliography entries | 343, 314 with a reading level |
 | Decisions in force | 40, and 1 superseded |
-| Open or proposed questions | 29 of 49 |
+| Open or proposed questions | 30 of 50 |
 
 Five things follow from the table and are stated plainly, because a reader who misses them will waste effort:
 
@@ -191,6 +191,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - **Q-044** (open) For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on? — unblocks Q-008
 - **Q-046** (open) Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 - **Q-047** (proposed) Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
+- **Q-050** (proposed) Does the carbon enrichment of large cryoconite granules require organic matter to be added, or can sorting of particles already rich in carbon produce it?
 
 **Wave 2.**
 - **Q-001** (open) At what rate do replicon lineages appear and disappear in nature? — unblocks Q-007, Q-010
