@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.157
+
+| Change | Cut |
+| --- | --- |
+| **The genome of the tobacco cultivar in which the satellite RNA appeared is in no public archive** (Q-046). Two archives were asked for every assembly of the species and their answers are kept: eight records of four named cultivars, none of them Ky 14. One assembly that the earlier screen had not named was fetched and screened by the same script at the same thresholds: 4.17 billion nucleotides, no candidate precursor, as in the other four. The step that asks for the cultivar itself cannot be done from data and is marked as needing a laboratory | neutral |
+
 #### Version 5.156.1
 
 | Change | Cut |

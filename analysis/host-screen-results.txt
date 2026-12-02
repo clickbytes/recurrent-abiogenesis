@@ -11,3 +11,8 @@ GCF_000715135.1.fna.gz: 3643471356 nt scanned, 379 word hits, 7 near-misses (30 
 
 Query DQ975201.1 positions 11 to 328, 318 nt, 606 distinct words of 16 nt on both strands; 12 workers; candidate = local alignment of at least 40 columns at at least 85% identity, or an ungapped window of 40 with at least 34 identical.
 GCA_000715095.1.fna.gz: 3735815445 nt scanned, 378 word hits, 7 near-misses (30 columns at 80 percent, not counted), 0 candidate precursors, 385 s
+
+Run of analysis/host_screen.py on 2 December 2026 on a fifth assembly, GCA_965120285.1 (ZY300_genome_v1.0), fetched from the NCBI genomes server as GCA_965120285.1_ZY300_genome_v1.0_genomic.fna.gz, 1285120269 bytes, sha256 34c13fb896b4780b0e9f17f0a05e9eb9926504591740b174dd497fbd14736bf0, and named ZY300.fna.gz for the run (version 5.157).
+
+Query DQ975201.1 positions 11 to 328, 318 nt, 606 distinct words of 16 nt on both strands; 12 workers; candidate = local alignment of at least 40 columns at at least 85% identity, or an ungapped window of 40 with at least 34 identical.
+ZY300.fna.gz: 4174803700 nt scanned, 405 word hits, 5 near-misses (30 columns at 80 percent, not counted), 0 candidate precursors, 355 s

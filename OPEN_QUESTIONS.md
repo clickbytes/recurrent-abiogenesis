@@ -454,7 +454,7 @@ Closes when: The table of every alignment reaching the thresholds, or the statem
 - [x] The query's 16-nucleotide words searched in the assemblies (version 5.52: none)
 - [x] Each candidate examined for whether it is itself a replicator (version 5.102: there was no candidate to examine, in the helper or in the four assemblies)
 - [x] The result entered in Section 23.1, whichever way it comes out (version 5.102)
-- [ ] The cultivar of the experiment, Ky 14, searched in the same way, if an assembly of it is deposited; none of the four assemblies named above is of it
+- [ ] The cultivar of the experiment, Ky 14, searched in the same way, if an assembly of it is deposited; none of the four assemblies named above is of it (version 5.157: none is deposited at NCBI or at the European Nucleotide Archive as of 2 December 2026; a fifth assembly of another cultivar was screened, with no candidate. The step needs a sequence of Ky 14 that does not exist)
 
 > ⚠ The second instance of step 2, the series GSE63586, is not in this question: it is blocked by a contradiction in the depositors' metadata that only they can resolve, and `TODO.md` holds it. The paper's own helper was a molecularly cloned derivative of Fny and the public records may differ from it at some positions, so the identity of a hit has to be read with that in mind. A reference of another cultivar cannot…
 

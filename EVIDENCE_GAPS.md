@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **31 questions are open**, with 102 of their 154 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 17 need public data alone.
+- **31 questions are open**, with 102 of their 154 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 16 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -74,12 +74,12 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
-| laboratory | bench work: enzymes, read-outs, controls | 10 | 29 |
+| laboratory | bench work: enzymes, read-outs, controls | 11 | 30 |
 | field | travel and a season | 1 | 6 |
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 8 |
-| data | public data, published literature, or this repository itself | 17 | 56 |
+| data | public data, published literature, or this repository itself | 16 | 55 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -161,6 +161,12 @@ The 31 open questions, by the first thing each needs. A question is listed once,
   - [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
   - The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
   - The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
+
+**Q-046. Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?**
+
+- Closes when: The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as "no stretch of 40 nucleotides at 85 percent was found in the helper or in these four assemblies…
+- Not done:
+  - The cultivar of the experiment, Ky 14, searched in the same way, if an assembly of it is deposited; none of the four assemblies named above is of it (version 5.157: none is deposited at NCBI or at the European Nucleotide Archive as of 2 December 2026; a…
 
 ### Needs field: travel and a season
 
@@ -320,12 +326,6 @@ The 31 open questions, by the first thing each needs. A question is listed once,
   - For each, the assumed age and its publication read at least as an abstract (the abstracts of `bos2014` and `sabin2020` are held; the publication that gives *70,000 years* as an assumed age and not as an estimate of `bos2014` is not identified)
   - Each calibration chain followed to its anchor
   - The ratio per lineage and as a distribution (one lineage only so far)
-
-**Q-046. Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?**
-
-- Closes when: The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as "no stretch of 40 nucleotides at 85 percent was found in the helper or in these four assemblies…
-- Not done:
-  - The cultivar of the experiment, Ky 14, searched in the same way, if an assembly of it is deposited; none of the four assemblies named above is of it
 
 **Q-047. Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?**
 

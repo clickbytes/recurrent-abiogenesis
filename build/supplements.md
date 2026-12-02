@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.157
+
+| Change | Cut |
+| --- | --- |
+| **The genome of the tobacco cultivar in which the satellite RNA appeared is in no public archive** (Q-046). Two archives were asked for every assembly of the species and their answers are kept: eight records of four named cultivars, none of them Ky 14. One assembly that the earlier screen had not named was fetched and screened by the same script at the same thresholds: 4.17 billion nucleotides, no candidate precursor, as in the other four. The step that asks for the cultivar itself cannot be done from data and is marked as needing a laboratory | neutral |
+
 #### Version 5.156.1
 
 | Change | Cut |
@@ -2388,10 +2394,11 @@ This supplement exists so that the physical work can be handed over, and so that
 | Bench | **Q-022** In a closed vessel, what is the rate at which a product becomes a template for a second round? | author |
 | Bench | **Q-036** What stands next to each not-yet-living structure on the living side, and has any crossing between them been measured? | data |
 | Bench | **Q-042** What is the longest functional structure recoverable twice from independent random pools? | data |
+| Bench | **Q-046** Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host? | -- |
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-17 of the 31 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+16 of the 31 live questions need data alone. The 13 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -6511,7 +6518,7 @@ Run as designed in version 5.138, on the two seed alignments, which were fetched
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 
-**Status:** open · **Needs:** data · **Threads:** T-03, T-06
+**Status:** open · **Needs:** laboratory · **Threads:** T-03, T-06
 
 #### The question
 
@@ -6562,7 +6569,7 @@ The table of every alignment reaching the thresholds, or the statement that ther
 - [x] The query's 16-nucleotide words searched in the assemblies (version 5.52: none)
 - [x] Each candidate examined for whether it is itself a replicator (version 5.102: there was no candidate to examine, in the helper or in the four assemblies)
 - [x] The result entered in Section 23.1, whichever way it comes out (version 5.102)
-- [ ] The cultivar of the experiment, Ky 14, searched in the same way, if an assembly of it is deposited; none of the four assemblies named above is of it
+- [ ] The cultivar of the experiment, Ky 14, searched in the same way, if an assembly of it is deposited; none of the four assemblies named above is of it (version 5.157: none is deposited at NCBI or at the European Nucleotide Archive as of 2 December 2026; a fifth assembly of another cultivar was screened, with no candidate. The step needs a sequence of Ky 14 that does not exist)
 
 #### Caveat
 
@@ -6606,6 +6613,35 @@ The author asked on 1 December 2026 whether the hit that Section 18.1 names for 
 The reading of version 5.64 is acted on. A negative of this question's kind is a hit only for a replicon dated to within the time in which the threshold could still find its precursor, and only for the host that was searched. The thresholds of this question are not changed.
 
 For this case the first condition holds by construction: the satellite appeared in the experiment that reported it. The second does not: the cultivar of the experiment is none of the four assemblies. And a precursor that replicated was found, a known satellite 96 percent identical along the internal region (Section 23.1). **By the restated hit this case is not one,** which is what Section 18.1 already said of it.
+
+#### The cultivar of the experiment is in no archive, and a fifth assembly was screened (version 5.157)
+
+The last step of this question asks for the cultivar of the experiment, Ky 14, to be searched in the same way if an assembly of it is deposited.
+
+**None is.** Two archives were asked on 2 December 2026 for every genome assembly of *Nicotiana tabacum*: the datasets service of NCBI, by the species' taxon number, and the European Nucleotide Archive, by the same. Their answers are kept in `analysis/data/tobacco-assemblies-ncbi-2026-12-02.json` and `analysis/data/tobacco-assemblies-ena-2026-12-02.tsv`. NCBI returns eight records:
+
+| Accession | Name | Cultivar | Level | Released |
+| --- | --- | --- | --- | --- |
+| GCA_000715075.2 | ASM71507v2 | K326 | Chromosome | 2023-11-13 |
+| GCA_000715095.1 | Ntab-BX | Basma Xanthi | Scaffold | 2014-05-29 |
+| GCA_000715135.1 | Ntab-TN90 | TN90 | Scaffold | 2014-05-29 |
+| GCA_002210045.1 | Nitab4.5 | K326 | Scaffold | 2017-06-28 |
+| GCA_062076612.1 | ASM62076612v1 | HY204 | Complete Genome | 2026-11-05 |
+| GCA_965120285.1 | ZY300_genome_v1.0 | none named | Scaffold | 2025-02-07 |
+| GCF_000715075.1 | ASM71507v2 | K326 | Chromosome | 2023-11-13 |
+| GCF_000715135.1 | Ntab-TN90 | TN90 | Scaffold | 2014-05-29 |
+
+The European archive returns the same assemblies, seven rows. Neither holds the words Ky 14 or Kentucky anywhere in its answer. The cultivars named are K326, TN90, Basma Xanthi and HY204, and one assembly, ZY300 by its name, names none.
+
+**One assembly had not been screened, and now is.** Version 5.52 screened four. The list above holds a fifth that it did not name, GCA_965120285.1, released in 2025. It was fetched and screened by `analysis/host_screen.py` with the query and the thresholds fixed in this question before any comparison:
+
+| Assembly | Nucleotides scanned | Hits of a 16-nucleotide word | Near-misses, not counted | Candidate precursors |
+| --- | --- | --- | --- | --- |
+| GCA_965120285.1 (ZY300_genome_v1.0) | 4,174,803,700 | 405 | 5 | 0 |
+
+**No candidate precursor, as in the other four.** The sixth record of the list, GCA_002210045.1, is an earlier assembly of K326, a cultivar already screened in a later one, and was not screened.
+
+**Where that leaves the step.** It cannot be done from data: the genome it asks for has not been deposited by anyone. It stays open and is marked as needing a laboratory, since what would close it is a sequence of Ky 14 itself. What the five screens say is unchanged from version 5.52: no stretch of 40 nucleotides at 85 percent in five assemblies of four or five other cultivars, which is an absence in the species as sampled and not in the host of the experiment.
 
 ### Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
 
