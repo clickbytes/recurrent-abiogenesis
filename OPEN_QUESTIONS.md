@@ -671,7 +671,7 @@ Where it stands: Proposed. On the present records the chain breaks between maint
 
 Closes when: - The table above completed from the records, each cell citing the entry of the index it rests on, and marked where a cell is empty. - For each pair of neighbouring steps, a statement of whether any single study follows one object across, under the criterion of D-0031 (turnover measured, histories…
 
-- [x] Complete the table from the index of objects, cell by cell, with the empty cells marked (version 5.99: the table as it stands, in the last section; five rows rest on the author's second manuscript and say so)
+- [x] Complete the table from the index of objects, cell by cell, with the empty cells marked (version 5.99: the table as it stands, in the last section; ~~five~~ six rows rest on the author's second manuscript and say so, a count corrected in version 5.100)
 - [ ] For each neighbouring pair, search for one study that follows a single object across the step
 - [ ] Say what measurement on a natural gel would fill the first empty cell, in the terms of D-0031
 - [ ] For each object placed at formation or maintenance, the transition named before the object is called a precursor: the capacity it lacks, what would supply it, the observation that would show a state passed on under D-0031, and the result that ends the reading. Q-016 has this for one RNA and nothing has it for the rest (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)

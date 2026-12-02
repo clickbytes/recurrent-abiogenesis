@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.100
+
+| Change | Cut |
+| --- | --- |
+| **The companion document is the article** (decision D-0035): *Steps towards life: where each candidate stops*. The question in four steps, each middle step in a weak and a strong form with the number that tells them apart; the rule for what enters; sixteen rows classified; the two measurements that exist, with what each rests on; and the measurements that would enter a candidate. Its statement of result is the one the main paper's Section 1 already carries: listed objects and no candidate in nature, and no row with both strong forms or with either in a single object that was followed | against |
+| The companion's own claim, that new units of propagation keep forming out of existing life, is not withdrawn. It is Section 5 of the article, with what it does not reach in Section 6 and its measurement in Section 7, renumbered by replacement and otherwise as it stood. Its last section, which set two claims side by side, sets three | neutral |
+| The article's tables are not typed into it. A new marker takes the nth table under a named heading of a question record, the build stops if the heading or the table is not there, and a test compares each with the record line for line; the comparison was seen to fail on an altered table. Every quotation in the new sections was compared by script with the two full texts held, and sixteen figures with the record they come from | neutral |
+| A count in version 5.99 was wrong: six rows of the table as it stands rest on the author's second manuscript alone, not five. Corrected in Q-036 where it stood | neutral |
+
 #### Version 5.99
 
 | Change | Cut |

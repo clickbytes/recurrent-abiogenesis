@@ -185,9 +185,9 @@ CASES = [
     # The companion is assembled from the same records, so a defect in its
     # prose must fail the build too. Added with the companion in v4.4.
     dict(check="text",
-         rel="manuscript/companion/01-the-claim.md",
-         find="## 1. The claim", repl="## 1. The claim %d",
-         says="01-the-claim.md"),
+         rel="manuscript/companion/01-the-question-in-steps.md",
+         find="## 1. The question, in steps", repl="## 1. The question, in steps %d",
+         says="01-the-question-in-steps.md"),
     # The merged method directories, under the validator from v5.1.1. One
     # case per rule: a local link that leads nowhere, and a reference to a
     # record the main register does not hold.

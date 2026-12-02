@@ -20,12 +20,15 @@ does not need them. Sections are read in the order given by
                                    record or entity), from the statement field
     <!-- questions-full -->        every question record whole, section by section
                                    (Supplement L)
+    <!-- table: Q-NNN #n @ H -->   the nth table under the heading H of one question record,
+                                   as it stands there (the article takes its tables this way)
 
 Output:
 
     build/paper.md          the assembled manuscript
     build/supplements.md    the assembled supplements
-    build/companion.md      the third-meaning claim, from the same records
+    build/companion.md      the article on the classification of candidates (D-0035), which
+                            holds the third-meaning claim as its Section 5; from the same records
     build/paper.html        the paper and supplements, in one page
 
 Tables are generated, not stored: editing an atom changes the manuscript
@@ -56,6 +59,10 @@ def marker_re(name):
 
 
 ANY_MARKER = re.compile(r"^<!--.*-->$", re.M)
+# A table that stands in a question record, set into a document as it stands there: the nth table
+# under one `## ` heading of the record (D-0035, the article). The heading is given in full, so that a
+# table cannot be taken from a section that was renamed or lost without the build saying so.
+TABLE_MARKER = re.compile(r"^<!-- table: (Q-\d{3}) #(\d+) @ (.+?) -->$", re.M)
 
 # The header of the clue tables, and so the one table that is set as cards.
 CLAIM_HEAD = ["No.", "Clue", "Reading under the hypothesis", "Standard explanation",
@@ -84,6 +91,30 @@ def raw_section(body, name):
     """Section text with its line structure kept, for multi-paragraph prose."""
     m = re.search(r"^## %s\s*\n(.*?)(?=^## |\Z)" % re.escape(name), body, re.S | re.M)
     return m.group(1).strip() if m else ""
+
+
+def tables_under(body, heading):
+    """The tables of one `## ` section of a record, each as its lines, in the order they stand."""
+    out, run = [], []
+    for line in raw_section(body, heading).split("\n") + [""]:
+        if line.startswith("|"):
+            run.append(line)
+        elif run:
+            out.append("\n".join(run))
+            run = []
+    return out
+
+
+def render_record_table(qid, number, heading):
+    """One table of a question record, for the marker `<!-- table: Q-NNN #n @ heading -->`."""
+    path = os.path.join(ROOT, "questions", qid + ".md")
+    if not os.path.isfile(path):
+        raise SystemExit("a table marker names %s, which is not a question record" % qid)
+    found = tables_under(atoms.frontmatter(path)[1], heading)
+    if not 1 <= number <= len(found):
+        raise SystemExit("a table marker asks for table %d under the heading %r of %s, which holds %d"
+                         % (number, heading, qid, len(found)))
+    return found[number - 1]
 
 
 def render_claims(thread):
@@ -473,7 +504,7 @@ def assemble(folder):
     parts, bare_parts, counts = [], [], {
         "claims": 0, "questions": 0, "questions_full": 0, "conjectures": 0,
         "register": 0, "novelty": 0, "physical": 0,
-        "entities": 0, "provenance": 0, "statements": 0, "numbers": 0}
+        "entities": 0, "provenance": 0, "statements": 0, "numbers": 0, "tables": 0}
     for name in read_order(folder):
         path = os.path.join(ROOT, folder, name)
         if not os.path.exists(path):
@@ -493,6 +524,15 @@ def assemble(folder):
 
         text = STATEMENTS_MARKER.sub(statements_sub, text)
         bare = text
+
+        def table_sub(m):
+            counts["tables"] += 1
+            return render_record_table(m.group(1), int(m.group(2)), m.group(3))
+
+        # A table taken from a question may hold rows that look like a record's, so it is left out
+        # of the text in which rows are counted, as the question markers are.
+        text = TABLE_MARKER.sub(table_sub, text)
+        bare = TABLE_MARKER.sub("", bare)
         for name, key, fn in (("questions", "questions", render_questions),
                               ("questions-full", "questions_full", render_questions_full),
                               ("conjectures", "conjectures", render_conjectures),

@@ -96,6 +96,22 @@ def _(m):
     return "Two" in one and "y" in one and "Two" not in rest and "One" in rest and "Three" in rest
 
 
+@case("the tables of one section of a record are found in order, and no table of another section is taken")
+def _(m):
+    body = ("## A\ntext\n\n| x | y |\n| --- | --- |\n| 1 | 2 |\n\nmore\n\n| p |\n| --- |\n| q |\n\n"
+            "## B\n\n| z |\n| --- |\n| 9 |\n")
+    found = m.tables_under(body, "A")
+    return (len(found) == 2 and found[0] == "| x | y |\n| --- | --- |\n| 1 | 2 |" and found[1].endswith("| q |")
+            and m.tables_under(body, "B") == ["| z |\n| --- |\n| 9 |"] and m.tables_under(body, "C") == [])
+
+
+@case("a table marker is a line naming a record, a number and a heading, and naming it in prose is not one")
+def _(m):
+    hit = m.TABLE_MARKER.search("<!-- table: Q-036 #2 @ The table as it stands -->")
+    return (hit is not None and hit.groups() == ("Q-036", "2", "The table as it stands")
+            and m.TABLE_MARKER.search("see <!-- table: Q-036 #2 @ x --> here") is None)
+
+
 def broken_copies():
     """A stand-in for the module in which one helper is wrong, for each helper tested."""
     import types
@@ -115,6 +131,7 @@ def broken_copies():
     out["strike_out"] = with_(strike_out=lambda text: text)
     out["question_lead"] = with_(question_lead=lambda body: ("", ""))
     out["split_supplement"] = with_(split_supplement=lambda text, letter: (text, ""))
+    out["tables_under"] = with_(tables_under=lambda body, heading: [])
     return out
 
 

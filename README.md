@@ -19,7 +19,7 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 | --- | --- |
 | [`build/paper.html`](build/paper.html) | the whole thing, assembled, one page |
 | [`build/paper.md`](build/paper.md) | the manuscript |
-| [`build/companion.md`](build/companion.md) | **the third-meaning claim, assembled from the same records** — what the material here does support, which is not what the title claims (D-0023) |
+| [`build/companion.md`](build/companion.md) | **the article: steps towards life, and where each candidate stops** — a classification of candidates by what has been measured in each, assembled from the same records (D-0035). The narrower claim the records support (D-0023) is its Section 5 |
 | [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) | where the thinking forks, and what closing each fork unblocks |
 | [`TODO.md`](TODO.md) | outstanding work, marked for whether it needs work, a decision, or an answer from outside |
 | [`build/BRIEF.md`](build/BRIEF.md) | **the whole state of the project as one pasteable brief, generated** — what it holds, what it has already killed, and what it needs. Start here if you are auditing it |
@@ -27,7 +27,7 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 
 Start with the abstract. It states the claim, then the results that run against it, which now outnumber what supports it: **no origin has been observed, no rate measured and no bound set**, and the abstract says so.
 
-Then read [`build/companion.md`](build/companion.md), which is four pages. The register was joined to the paper's own taxonomy of novelty in v4.3, and **no record reaches the meaning of *new* that the title claims** while six reach weaker ones. The companion states the claim those six do support, from the same records, so the two can be judged separately. Which of them is the paper is an open decision, with its costs in `questions/Q-029.md`.
+Then read [`build/companion.md`](build/companion.md), which is the article and is short. It asks the question in steps, classifies sixteen candidates by what has been measured in each, and finds listed objects and no candidate in nature (D-0035). The register was joined to the paper's own taxonomy of novelty in v4.3, and **no record reaches the meaning of *new* that the title claims** while six reach weaker ones. The companion states the claim those six do support, from the same records, so the two can be judged separately. Which of them is the paper is an open decision, with its costs in `questions/Q-029.md`.
 
 ## Research branches
 
@@ -91,7 +91,7 @@ The split is by **how durable a thing is**, because that is what went wrong befo
 | `register/` | entities whose descent is undemonstrated, each naming its source where one is known | signatures and level change as searches are run |
 | `entities/` | the index of objects: one entry per object named in the register, the atlas or the functional-memory track | names, aliases and a step on the axis where a source states one; no claim about origin (D-0028, D-0030) |
 | `decisions/` | the decisions that reformulated the hypothesis | **dated, numbered, never deleted**; a new one supersedes an old one |
-| `manuscript/companion/` | the companion document, same records, its own claim | assembled to `build/companion.md`; shares every check |
+| `manuscript/companion/` | the article (D-0035), same records; its tables are taken from Q-036 by a marker; the companion's own claim is its Section 5 | assembled to `build/companion.md`; shares every check |
 | `manuscript/` | the narrative, one file per section | four tables are **markers**, rendered from the records at build time; `EXPECT.json` holds what the prose asserts about them |
 | [`analysis/`](analysis/README.md) | research scripts, available inputs and reproduction status | runs on the Python standard library |
 | `figures/` | generated SVG | Figure 1 is a schematic. Figure 8 reads the grade counts from `claims/` |

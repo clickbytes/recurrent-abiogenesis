@@ -1,7 +1,12 @@
 # Assembly order for build/companion.md. One file per line, comments with #.
 00-front.md
-01-the-claim.md
-02-what-supports-it.md
-03-what-it-does-not-reach.md
-04-what-would-measure-it.md
-05-what-it-would-cost-to-adopt.md
+00a-abstract.md
+01-the-question-in-steps.md
+02-the-candidates.md
+03-the-second-step.md
+04-the-third-step.md
+05-the-third-step-inside-life.md
+06-what-none-of-this-reaches.md
+07-what-would-measure-it.md
+08-what-the-steps-cost.md
+09-method-and-record.md

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.99**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.100**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1250,3 +1250,16 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 - **[work] The supplements of both papers were not read.** The vesicle paper's Figures S1 to S11 and Table S1 hold the series this repository analysed from the deposit; the droplet paper's supplement holds the fits behind the constants, of which one table was read.
 - **[work] The fitted solubility.** The figure of 2 to 3.5 replacements moves in proportion to it. The supplement may give the spread of the fit; nothing here does.
 - **[work] One operator.** The vesicle paper says that handling moves the reading and that one person made every transfer. Whether sister wells were pipetted one after the other, which would make part of their resemblance the hand, is not in the main text.
+
+
+## The article exists (version 5.100)
+
+`build/companion.md` is the article of D-0035, assembled from `manuscript/companion/`. What it still wants, in the order of what each costs:
+
+- **[work] Its length.** The assembled article is about 11,300 words with its tables, on 2 December 2026, where six to eight thousand were aimed at. Sections 5 to 7 are the old companion kept whole, about 3,600 words, and are where it could be shortened; nothing was cut in the pass that wrote it.
+- **[work] A print that has been looked at.** `python build.py --pdf`, then the pages as images; its main table has seven columns and has not been seen on paper. The printed files in `build/` are from 1 December 2026 and are of the old companion.
+- **[work] The six rows that rest on the author's second manuscript,** each compared with its own source: the figures of two were found in the full text of their source, one was not, and three were not looked for.
+- **[work] The supplements of the two papers** (the item of version 5.99).
+- **[work] Sources for the three examples that justify the rule:** the bottle, the dye and the flame are this document's own.
+- **[decide, the author's] Who reads it.** The first specialist who is sent it is to be asked to fill the blind sheet (`python life.py grader`), as decided in version 5.93. Sending it to anyone is the author's.
+- **[decide, the author's] Its title,** *Steps towards life: where each candidate stops*, was given in this pass and is easy to change: it is the first line of `manuscript/companion/00-front.md`.

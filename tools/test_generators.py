@@ -280,6 +280,23 @@ def test_gaps(text=None):
            len(re.findall(r"^- Looked for across the sources: (never|in part|throughout)\.", ways, re.M)) == len(prec))
 
 
+def test_record_tables():
+    """Every table a document takes from a question record is that record's table, line for line."""
+    taken = 0
+    for folder, built in (("manuscript", "build/paper.md"), ("manuscript/supplements", "build/supplements.md"),
+                          ("manuscript/companion", "build/companion.md")):
+        out = atoms.read_text(os.path.join(ROOT, *built.split("/")))
+        for name in assemble.read_order(folder):
+            source = atoms.read_text(os.path.join(ROOT, *folder.split("/"), name))
+            for qid, number, heading in assemble.TABLE_MARKER.findall(source):
+                taken += 1
+                _, body = atoms.frontmatter(os.path.join(ROOT, "questions", qid + ".md"))
+                found = assemble.tables_under(body, heading)
+                expect("%s: table %s of %s under %r is the record's" % (built, number, qid, heading[:50]),
+                       len(found) >= int(number) and found[int(number) - 1] in out)
+    expect("the article takes its tables from the record", taken > 0)
+
+
 def test_questions_entries(render=assemble.render_questions):
     """Section 22 gives each question its opening and the three sections that say where it stands.
 
@@ -587,6 +604,16 @@ def test_the_tests_can_fail():
     del problems[before:]
     expect("the comparison notices a question missing from EVIDENCE_GAPS.md", caught > 0)
     before = len(problems)
+    keep_tables = assemble.tables_under
+    assemble.tables_under = lambda body, heading: [t + " |" for t in keep_tables(body, heading)]
+    try:
+        test_record_tables()
+    finally:
+        assemble.tables_under = keep_tables
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a table in the article that is not the record's", caught > 0)
+    before = len(problems)
     test_gaps(text=real.replace("- Looked for across the sources: never.", "- Looked for across the sources: surely.", 1))
     caught = len(problems) - before
     del problems[before:]
@@ -598,7 +625,7 @@ def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
                  test_provenance, test_statements, test_statements_of_the_register, test_numbers,
                  test_physical,
-                 test_questions_file, test_gaps,
+                 test_questions_file, test_gaps, test_record_tables,
                  test_questions_entries, test_questions_full, test_references_file,
                  test_bibliography_fields,
                  test_brief, test_tables_are_whole, test_editions, test_figures,
