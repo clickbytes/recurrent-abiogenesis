@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.139.1
+
+| Change | Cut |
+| --- | --- |
+| The front page of the repository said that seven historical candidates were examined to a conclusion and none survived. It now says what Section 19.2 says: none resolved in favour of an independent origin, six were examined to a conclusion, one was reopened (version 5.60), and one of the six was closed on a likeness that does not tell descent from a second finding (version 5.139). The page is kept by hand and had followed neither correction | neutral |
+
 #### Version 5.139
 
 | Change | Cut |

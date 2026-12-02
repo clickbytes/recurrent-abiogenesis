@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.139**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.139.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1365,4 +1365,4 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 ## After the count of positions two ribozymes share (version 5.139)
 
 - **[work] What a count of letters cannot see.** Paired positions that changed together between the HDV ribozyme and the CPEB3 ribozyme are not the same letter and were not counted. A comparison by a model of the fold would count them; it needs a tool that is not on this machine.
-- **[work] The front page of the repository** says of seven historical candidates that none survived an examination to a conclusion. Version 5.60 corrected the paper to six concluded and one reopened, and version 5.139 adds that one of the six was closed on a likeness that does not tell descent from a second finding. `README.md` has followed neither.
+- ~~**[work] The front page of the repository** says of seven historical candidates that none survived an examination to a conclusion. Version 5.60 corrected the paper to six concluded and one reopened, and version 5.139 adds that one of the six was closed on a likeness that does not tell descent from a second finding. `README.md` has followed neither.~~ **Done in version 5.139.1.**
