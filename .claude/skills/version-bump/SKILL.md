@@ -36,9 +36,7 @@ In `manuscript/supplements/H-revision-history.md`, a table with a **Cut** column
 ```sh
 python build.py
 python build.py --check
-python tools/test_check.py
-python tools/test_generators.py
-python tools/hooks/test_gate_end_to_end.py
+python build.py --test
 python tools/release.py --decide
 ```
 
