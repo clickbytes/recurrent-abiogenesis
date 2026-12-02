@@ -654,7 +654,7 @@ def main():
     # both are checked. The scan covers everything a reader is shown.
     token = re.compile(r"%[sd](?![\w])|%\(\w+\)[sd]|\bVSN\b")
     separator = re.compile(r"^\|(?:\s*:?-{3,}:?\s*\|)+\s*$")
-    scan = [os.path.join(ROOT, n) for n in ("README.md", "TODO.md")]
+    scan = [os.path.join(ROOT, n) for n in ("README.md", "TODO.md", "docs/GUIDE.md", "tools/readme-template.md")]
     for sub in ("manuscript", os.path.join("manuscript", "supplements"),
                 os.path.join("manuscript", "companion"), "claims",
                 "threads", "decisions", "questions", "conjectures", "register"):
@@ -827,7 +827,7 @@ def main():
     guide_links = 0
     if "--sources-only" not in sys.argv:
         analysis_dir = Path(ROOT, "analysis")
-        for guide in ("README.md", "CLAUDE.md", "analysis/README.md"):
+        for guide in ("README.md", "CLAUDE.md", "docs/GUIDE.md", "analysis/README.md"):
             full = Path(ROOT, guide)
             if not full.is_file():
                 fail("paths", "missing guide %s" % guide)
@@ -880,7 +880,8 @@ def main():
                  os.path.join(ROOT, "build", "references.md"),
                  os.path.join(ROOT, "build", "BRIEF.md"),
                  os.path.join(ROOT, "OPEN_QUESTIONS.md"),
-                 os.path.join(ROOT, "EVIDENCE_GAPS.md")]
+                 os.path.join(ROOT, "EVIDENCE_GAPS.md"),
+                 os.path.join(ROOT, "README.md")]
     generated += sorted(str(p) for p in Path(ROOT, "figures").glob("*.svg"))
     if os.path.exists(generated[0]) and "--sources-only" not in sys.argv:
         before = {p: atoms.read_text(p) for p in generated if os.path.exists(p)}
@@ -889,12 +890,12 @@ def main():
         # because it reads the assembled state.
         steps = (["tools", "questions.py"], ["tools", "gaps.py"], ["tools", "refs.py", "--render"],
                  ["analysis", "make_figures.py"], ["tools", "assemble.py"],
-                 ["tools", "compile.py"])
+                 ["tools", "compile.py"], ["tools", "readme.py"])
         runs = [subprocess.run(py + [os.path.join(ROOT, *s[:2])] + s[2:],
                                capture_output=True, text=True, cwd=ROOT) for s in steps]
         if any(r.returncode for r in runs):
             fail("build", "the build itself failed: %s"
-                 % "".join(r.stdout + r.stderr for r in runs).strip()[-300:])
+                 % "".join(r.stdout + r.stderr for r in runs if r.returncode).strip()[-300:])
         else:
             stale = [os.path.relpath(p, ROOT).replace(os.sep, "/") for p in before
                      if atoms.read_text(p) != before[p]]

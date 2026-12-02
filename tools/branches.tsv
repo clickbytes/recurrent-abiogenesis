@@ -1,0 +1,9 @@
+branch	title	link	scope	status
+research/functional-memory-before-template-replication	Functional memory before template replication	research/functional-memory/README.md	History-dependent chemical organisation, material renewal and transmission.	Integrated in v5.1 as a method directory (D-0024). The remote branch remains and is where the track continues.
+research/source-audits	Source audits	analysis/archive/README.md	Inputs, working files and provenance for the source checks.	Integrated in v5.1. The remote branch remains.
+research/fm-english-synthesis	English functional-memory synthesis	research/functional-memory/FM-002-SYNTHESIS.md	English reports, comparison with living systems and the FM-006 reanalysis.	Integrated in v5.1 through the functional-memory branch, which already contained it. The remote branch remains.
+research/marine-microgels	Marine microgels	research/functional-memory/reports/k02-single-gel-renewal.md	Single-gel function and material renewal, with a sinking-particle analysis.	Integrated in v5.1 through the functional-memory branch, which already contained it. The remote branch remains.
+research/cryoconite-simulations	Cryoconite simulations	simulations/README.md	Cryoconite granules on glaciers and the simulations for them, such as whether large granules hold more carbon by growth or by sorting (Q-050).	See TODO.md.
+research/sampling-phase-and-object-records	Sampling phase and object records	https://github.com/clickbytes/recurrent-abiogenesis/tree/research/sampling-phase-and-object-records/simulations/sampling-cadence	Sampling cadence against a recurring signal of unknown phase, and object records.	Merged in v5.195; see TODO.md.
+integration/unify-research	Integration of the research branches	TODO.md	Integration of the research branches, including the Q-001 cohort analysis.	See TODO.md.
+next	Working branch for versions	TODO.md	The one working branch on which versions are closed, before they reach the main branch.	See TODO.md.

@@ -32,6 +32,8 @@ STEPS = [
     # every briefing written by hand instead asserted something the records
     # had already withdrawn.
     ("brief",            ["tools/compile.py"]),
+    # The README is generated from a template and the same records.
+    ("readme",           ["tools/readme.py"]),
 ]
 
 

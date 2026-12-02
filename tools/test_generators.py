@@ -385,6 +385,48 @@ def test_brief():
     expect("brief: every decision listed", sorted(listed) == sorted(decisions))
 
 
+def readme_state_numbers(text):
+    """The numbers of the README's state table, read back from the text."""
+    def cell(label):
+        m = re.search(r"^\| %s \| (.+) \|$" % re.escape(label), text, re.M)
+        return m.group(1) if m else ""
+    got = {}
+    m = re.match(r"(\d+), of which (\d+) at the top", cell("Records in the register"))
+    got["records"], got["level4"] = (int(m.group(1)), int(m.group(2))) if m else (None, None)
+    m = re.match(r"(\d+): (\d+) discriminate fully, (\d+) partly, (\d+) not", cell("Graded clues"))
+    got["clues"], got["power"] = (int(m.group(1)), tuple(int(m.group(i)) for i in (2, 3, 4))) if m else (None, None)
+    m = re.match(r"(\d+) of (\d+)", cell("Open or proposed questions"))
+    got["questions"] = (int(m.group(1)), int(m.group(2))) if m else None
+    m = re.match(r"(\d+) in force, (\d+) superseded", cell("Decisions"))
+    got["decisions"] = (int(m.group(1)), int(m.group(2))) if m else None
+    m = re.search(r"of (\d+) \|$", cell("Changes in the revision history, by the direction each cut") + " |")
+    got["history"] = int(m.group(1)) if m else None
+    return got
+
+
+def test_readme(text=None):
+    if text is None:
+        text = atoms.read_text(os.path.join(ROOT, "README.md"))
+    got = readme_state_numbers(text)
+    recs, clues = records("register"), records("claims")
+    expect("readme: register count", got["records"] == len(recs))
+    expect("readme: records at level 4",
+           got["level4"] == sum(1 for fm, _ in recs.values() if str(fm.get("level")) == "4"))
+    expect("readme: clue count", got["clues"] == len(clues))
+    power = tuple(sum(1 for fm, _ in clues.values() if str(fm.get("discriminates")) == k) for k in "210")
+    expect("readme: discriminating fully / partly / not", got["power"] == power)
+    qs = records("questions")
+    expect("readme: open questions",
+           got["questions"] == (sum(1 for fm, _ in qs.values() if fm.get("status") in ("open", "proposed")), len(qs)))
+    ds = records("decisions")
+    sup = sum(1 for fm, _ in ds.values() if fm.get("status") == "superseded")
+    expect("readme: decisions", got["decisions"] == (len(ds) - sup, sup))
+    expect("readme: history total", got["history"] == len(brief.read_history_rows()))
+    front = atoms.read_text(os.path.join(ROOT, "manuscript", "00-front.md"))
+    version = re.search(r"Version ([\d.]+)\. Hypothesis paper", front).group(1)
+    expect("readme: names the version of the front matter", ("Version **%s**" % version) in text)
+
+
 def test_tables_are_whole():
     """Every table in the assembled documents has rows that match its header.
 
@@ -503,6 +545,14 @@ def test_the_tests_can_fail():
     caught = len(problems) - before
     del problems[before:]
     expect("the comparison notices a renderer that swaps grade and strength", caught > 0)
+
+    # The README's numbers must be the records': a stale count in it must be noticed.
+    before = len(problems)
+    real_readme = atoms.read_text(os.path.join(ROOT, "README.md"))
+    test_readme(text=re.sub(r"^\| Graded clues \| \d+:", "| Graded clues | 999:", real_readme, count=1, flags=re.M))
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a README whose clue count is not the records'", caught > 0)
 
     # D-0032: a renderer that leaves the mark off the source must be noticed too.
     before = len(problems)
@@ -635,7 +685,7 @@ def main():
                  test_questions_file, test_gaps, test_record_tables,
                  test_questions_entries, test_questions_full, test_references_file,
                  test_bibliography_fields,
-                 test_brief, test_tables_are_whole, test_editions, test_figures,
+                 test_brief, test_readme, test_tables_are_whole, test_editions, test_figures,
                  test_the_tests_can_fail):
         test()
     for p in problems:

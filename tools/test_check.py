@@ -419,6 +419,13 @@ STALE_OUTPUT_CASES = [
          says="build/paper-reading.md"),
     dict(check="build", sources_only=False, rel="EVIDENCE_GAPS.md",
          find="# Evidence gaps:", repl="# Evidence gaps (stale copy):", says="EVIDENCE_GAPS.md"),
+    # A hand-edited README is regenerated and reported by name; a template naming a marker
+    # that does not exist stops the build with the marker's name.
+    dict(check="build", sources_only=False, rel="README.md",
+         find="## Citing", repl="## Citing (edited by hand)", says="README.md"),
+    dict(check="build", sources_only=False, rel="tools/readme-template.md",
+         find="<!-- readme:read -->", repl="<!-- readme:nowhere -->",
+         says="the template names the marker 'nowhere'"),
 ]
 
 BUILD_CASE = dict(
