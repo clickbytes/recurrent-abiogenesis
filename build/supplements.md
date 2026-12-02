@@ -238,7 +238,7 @@ The register's credibility rests on this section rather than on its candidates.
 | Giant viruses as a fourth domain | A domain ancestral to or parallel with the three known | The topology was artefactual; universal genes were independently acquired from eukaryotic hosts | ~~2015~~ 2014 (**corrected in version 5.60** to the year of the paper) | `yutin2014`: that the universal genes were independently acquired from the eukaryotic hosts, and that the analysis refutes the fourth-domain hypothesis; it does not say that the topology was artefactual |
 | Fourth domain in metagenomes | Novel deep branches in two marker genes | ~~Resolved as likely uncharacterised viruses or ancient paralogs~~ **Reopened in version 5.60:** the only source found lists three possibilities, likely uncharacterised viruses, ancient paralogs and novel cellular lineages, and resolves none | ~~2011~~ open | `wu2011`: **lists three possibilities and resolves none**, which is why this row is reopened |
 | HDV originated in humans | A replicator that arose within its host | Dismantled by deltaviruses across vertebrates and invertebrates, and by envelope borrowing from unrelated viruses | 2018-2021 | `wille2018`, `bergner2021`, `barreat2025`, `mckellar2026`: deltaviruses in birds, mammals and termites, and helpers beyond hepatitis B. None says the human origin was refuted, and the last two are of 2025 and 2026 |
-| HDV ribozyme as sui generis | A catalytic element without cellular counterpart | ~~Descent in the opposite direction, from a mammalian host ribozyme~~ **Corrected in version 5.60:** a cellular relative of the HDV ribozyme was found in the human genome (the CPEB3 ribozyme), which closes the claim of no cellular counterpart; the direction of descent is a postulate of its authors | 2006-2022 | `salehiashtiani2006`: the CPEB3 ribozyme "is structurally and biochemically related to the human hepatitis delta virus (HDV) ribozymes"; "We postulate that HDV arose from the human transcriptome." |
+| HDV ribozyme as sui generis | A catalytic element without cellular counterpart | ~~Descent in the opposite direction, from a mammalian host ribozyme~~ **Corrected in version 5.60:** a cellular relative of the HDV ribozyme was found in the human genome (the CPEB3 ribozyme), which closes the claim of no cellular counterpart; the direction of descent is a postulate of its authors. **Version 5.139:** by a count made here the two share the fold and at most about 16 positions beyond chance, fewer than a pool of random sequences is expected to hold, so the letters do not say whether the counterpart is a relative by descent or a second finding of the fold (question Q-045) | 2006-2022 | `salehiashtiani2006`: the CPEB3 ribozyme "is structurally and biochemically related to the human hepatitis delta virus (HDV) ribozymes"; "We postulate that HDV arose from the human transcriptome." |
 | CMV satellite RNA | A new hereditary system appearing de novo in serial passage | The appearance was real. The deposited sequence lies 11 substitutions and one single-nucleotide indel from the known satellite WL, with 96.23 percent identity across the internal region once primer-derived ends are excluded (Section 23.1). On this paper's own criterion in Section 18.1 that closes it as descent. The appearance itself is still unexplained, and contamination was neither shown nor excluded | 2026, by the comparison in Section 23.1 | Section 23.1, on the deposited records; `hajimorad2009` |
 
 ~~**Seven cases examined to a conclusion.**~~ **Corrected in version 5.60: six cases examined to a conclusion, and one reopened.** **None resolved in favour of independent origin.** Two closed as artefact, one as experimental error, ~~four~~ three as descent, and the fourth domain in metagenomes, which was the fourth of them, is reopened (its row, above). The satellite RNA of cucumber mosaic virus joined this set in version 2.2. Version 2.0 had reopened it on the strength of the abstract's word *unique*; version 2.1 corrected that to unresolved and leaning towards descent on the full text; version 2.2 closes it, because the comparison of the deposited records in Section 23.1 gives 96.23 percent identity to the satellite WL across the internal region, and Section 18.1 had set exactly that as the closing condition. The appearance in serial passage remains unexplained, and the work once cited as closing the case concerns a different satellite and reports no stretch longer than 20 base pairs, leaving the direction of transfer open (Zahid et al., 2015). The base rate is therefore ~~**zero of seven.**~~ **zero of six closed, with one case open (corrected in version 5.60).** This paper states that as an explicit prior against which every open record should be read, and notes that the one case it closed itself was closed against its own interest.
@@ -536,6 +536,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 ### H.0 Changes by version, newest first
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
+
+#### Version 5.139
+
+| Change | Cut |
+| --- | --- |
+| **One of the three historical candidates closed as descent was closed on a likeness that does not tell descent from a second finding** (Q-045, now answered). The ribozyme of hepatitis delta virus and its counterpart in the human genome, set stem upon stem by a rule written before the data were fetched, share at most 16.3 positions beyond chance over 462 pairs, where a pool of random sequences is expected to hold 21 to 30 and relatives inside either family stand at 23 to 88. The claim that the ribozyme has no cellular counterpart stays closed; that the counterpart is a relative by descent is not shown by the letters. The outcome is the one the prediction gave its largest share, 0.41 | for |
+| It does not show that the fold was found twice: a second finding is not excluded by the letters, and no more. Paired positions that changed together are not counted, and the setting of the two structures has been checked by no one who works on this ribozyme | neutral |
 
 #### Version 5.138
 
@@ -2233,7 +2240,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-24 of the 38 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+23 of the 37 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -5602,7 +5609,7 @@ The table asked for was built from what the paper already holds, and **it cannot
 
 ### Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
 
-**Status:** open · **Needs:** data · **Threads:** T-13, T-14
+**Status:** answered · **Needs:** data · **Threads:** T-13, T-14
 
 #### The question
 
@@ -5625,6 +5632,12 @@ Then the base rate restated in the form the evidence supports, which may be: sev
 
 **The expected answer is that the number holds.** The nanobacteria closed on a control that reproduced the particles from calcium carbonate without life, which is a demonstration and not an inference (clue 3.7, found in its sources). The satellite RNA closed on a 96 percent match across the internal region, which this project computed itself and which is far above any convergence threshold (Section 23.1). If five or six of the seven are of that kind, this question strengthens the prior rather than weakening it, and that is the result.
 
+#### Where it stands
+
+**Answered in version 5.139. The number holds, and for one case it does not mean what the paper took it to mean.** Of the seven candidates, six have reached a conclusion and one was reopened in version 5.60; none resolved in favour of an independent origin. For two of the six, the nanobacteria and the satellite RNA, the closing evidence is held here and tells the two readings apart: a control that reproduced the particles without life, and 306 identical positions of 318. For one, the HDV ribozyme, what closed it is a counterpart of the same fold, and the count of version 5.139 finds at most about 16 shared positions beyond chance, fewer than a pool of random sequences is expected to hold. That finding is consistent with descent and with a second finding of the fold. So in one case of the six, the method that closes a case by finding a relative closed it on a likeness that could not have told a convergent case from a descended one. For the other three the closing evidence is read here as abstracts and no more.
+
+What is left is work: the closing papers read in full, and what a count of letters cannot see, paired positions that changed together.
+
 #### Why it belongs in the construct
 
 Q-039 asks whether any object satisfies all four links of invisibility. If the answer is yes for some object, the next thing a reader will ask is why the seven before it closed. This question answers that in advance, and it is the one node of the construct that can only hurt the hypothesis or leave it where it is.
@@ -5636,7 +5649,7 @@ Q-039 asks whether any object satisfies all four links of invisibility. If the a
 - [x] The lengths on which each sequence-based closure rested, against the floor of Q-042 (version 5.131.1: set against the arithmetic of version 5.128, the floor not being measured; decisive for the satellite at 306 of 318 positions, and for the HDV ribozyme narrowed to a count of shared positions that is not held)
 - [x] Any closure that no outcome could have failed marked as a decision rather than a test (version 5.39: one, the fourth domain in metagenomes, which version 5.60 reopened)
 - [x] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out (version 5.60)
-- [ ] The positions that the HDV ribozyme and the ribozyme of the human CPEB3 gene share, counted from the two public sequences, which is what the closure of that case by a relative turns on (named in version 5.131.1)
+- [x] The positions that the HDV ribozyme and the ribozyme of the human CPEB3 gene share, counted from the two public sequences, which is what the closure of that case by a relative turns on (named in version 5.131.1; designed in version 5.138 before the data were fetched, counted in version 5.139: at most about 16 beyond chance, under what a pool of random sequences holds)
 
 #### Caveat
 
@@ -5746,6 +5759,26 @@ One step of this question has waited for the floor of Q-042, which is not measur
 *Against* is against a separate origin of this ribozyme: the closure of Supplement D.5 would then stand on the count as well.
 
 **What it will not show.** Positions that are the same are not positions that must be the same, so *k* is an upper bound on what descent or a second finding has to account for. Paired positions that changed together are not the same letter at all: a likeness of structure can be complete with few letters shared, and this count would call it nothing. And the direction, which the source postulates, is not touched by any count of this kind.
+
+#### The count (version 5.139)
+
+Run as designed in version 5.138, on the two seed alignments, which were fetched after that version was committed. The saved run is `analysis/ribozyme-positions/results.txt`.
+
+**The gate was passed.** The consensus structure of the CPEB3 family has four stems, of 6, 7, 3 and 7 pairs, whose strands come in the order 1 2 3 3 1 4 4 2. That of the HDV family has five, of 7, 7, 3, 2 and 12 pairs; with its stem of two pairs set aside, as the rule allows, the order is the same. The four stems were set 6 against 7, 7 against 7, 3 against 3 and 7 against 12 pairs.
+
+**The result.** Each of the 14 different sequences of the one family was set against each of the 33 of the other, 462 pairs. The positions compared were 62 to 67, and those holding the same letter 22 to 34. The largest *k* is 16.3: 34 positions shared of 65 compared, where the same procedure finds 23.6 with the letters of one sequence in random order. The median *k* over all pairs is 9.1 and the smallest 0.5.
+
+**By the rule written beforehand: below 21.** The letters the two ribozymes share do not by themselves decide between descent and a second finding of the same fold. The largest figure is 4.7 under the threshold, a little more than the four positions by which a single pair wanders on constructed cases, and it is the largest of 462.
+
+**For scale.** Inside each family, where the sequences are relatives, the same figure on the family's own columns runs from 39.6 to 76.6 among the CPEB3 sequences (median 53.8, on 78 columns) and from 23.1 to 88.0 among those of HDV (median 41.0, on 90 columns). By this figure the least alike pair inside either family shares more than the most alike pair between them.
+
+**The prediction** gave 0.41 to this outcome, the largest of its four shares. It gave 0.25 to the gate not being passed, and the gate was passed.
+
+**Added after the result was seen, and not part of the test: where the shared letters lie.** Summed over the 462 pairs, the share of compared positions that hold the same letter stands above what shuffled letters give in four places: the first stem (0.52 against 0.38), the third (0.49 against 0.32), the unpaired stretch that the third stem closes (0.64 against 0.44), and the stretch between the fourth stem and the closing strand of the second (0.82 against 0.43, on four positions). In the second stem and the fourth it does not (0.24 against 0.25, and 0.33 against 0.31). So the likeness of letters is not nothing and is not spread evenly: every one of the 462 pairs has a positive *k*, and it sits in a few places. Whether those are the places the chemistry needs is not read here from any text held.
+
+**What it does to the closure.** Supplement D.5 closes the claim that the HDV ribozyme has no cellular counterpart, and that stands: a counterpart of the same fold exists. What does not follow is that the counterpart is a relative by descent. This question's own second point reads: *A relative found at a length above the convergence threshold of Q-042 distinguishes them; below it, the same finding is consistent with both.* This one is below. Of the three cases closed as descent, the satellite RNA is closed by its letters, 306 of 318, and the HDV ribozyme by a fold with at most about 16 letters beyond chance.
+
+**What it does not show.** That the fold was found twice. A pool that can hold 16 positions is a reason why a second finding is not excluded by the letters, and no more; the selection of version 5.41 reads the structure as rare. Paired positions that changed together are not counted at all. And the count rests on this script's setting of two structures drawn by the database's curators, by a rule written before they were seen and checked by no one who works on this ribozyme.
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

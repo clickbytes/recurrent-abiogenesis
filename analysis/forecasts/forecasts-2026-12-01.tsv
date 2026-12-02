@@ -87,8 +87,8 @@ Q-043	1	another code's catalogue differs	0.15	neutral	judgement
 Q-044	2	fewer than five lineages are found with both ages, too few to say	0.60	neutral	the first pass found one pair
 Q-044	2	a systematic excess of assumed over measured age	0.30	for	the time-dependent rate effect in clue 10.5's sources
 Q-044	2	no excess	0.10	against	judgement
-Q-045	2	at least one closure rests on a method that cannot tell descent from convergence	0.50	for	one of seven was reopened in version 5.60
-Q-045	2	every remaining closure discriminates	0.50	against	judgement
+Q-045	2	at least one closure rests on a method that cannot tell descent from convergence	0.50	for	one of seven was reopened in version 5.60	yes
+Q-045	2	every remaining closure discriminates	0.50	against	judgement	no
 Q-046	1	no precursor in the cultivar of the experiment either	0.85	neutral	none in the helper or four assemblies; an absence is expected beyond two centuries
 Q-046	1	a precursor is found	0.15	against	judgement
 Q-047	2	every clade that can be dated is bounded below a thousand years	0.80	neutral	the prediction recorded in version 5.64

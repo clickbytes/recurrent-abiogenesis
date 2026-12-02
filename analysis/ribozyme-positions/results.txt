@@ -1,0 +1,53 @@
+Shared positions of two families of ribozymes (question Q-045)
+Design, gate and reading rule written in version 5.138, before either sequence or structure was fetched.
+
+RF00622 CPEB3_ribozyme: 14 rows, 14 different sequences of 69 to 78 letters; 80 columns, 78 kept
+    its structure on the kept columns: 4 stems of 6, 7, 3, 7 pairs, pattern 1 2 3 3 1 4 4 2
+    4283 bytes, sha256 810b5d0a46ded9c385308ee28b84f1011f0da4c0d6c112de2e8959fcf4413087
+RF00094 HDV_ribozyme: 33 rows, 33 different sequences of 87 to 100 letters; 115 columns, 90 kept
+    its structure on the kept columns: 5 stems of 7, 7, 3, 2, 12 pairs, pattern 1 2 3 4 3 1 4 5 5 2
+    6459 bytes, sha256 8c57496d4865836fbc31b475544b213dd4cb14668282e5aeba1dc072f5bda53d
+
+THE GATE IS PASSED: a common pattern of 4 stems, 1 2 3 3 1 4 4 2; stems set aside: those of 2 pairs or fewer.
+    stems set against each other, in pairs of each family: 6 and 7, 7 and 7, 3 and 3, 7 and 12
+    unpaired stretches set against each other, in columns: 12 and 2, 2 and 2, 0 and 0, 7 and 8, 0 and 0, 3 and 6, 4 and 3, 4 and 5, 0 and 2
+
+By structure: every different sequence of CPEB3_ribozyme against every one of HDV_ribozyme, 462 pairs, 200 shuffles each, seed 20261202
+  The ten pairs of largest k
+       k  shared  compared  by chance  pair
+    16.3      34        65       23.6  URS0002617738_9598/1-69 | AB037947.1/685-775
+    15.7      34        66       24.0  URS0002617738_9598/1-69 | AF104264.1/691-778
+    15.7      34        66       24.0  URS0002617738_9598/1-69 | AF425645.1/687-774
+    15.7      34        66       24.0  URS0002617738_9598/1-69 | M84917.1/684-773
+    15.6      34        67       24.0  AAFR03024585.1/20274-20351 | AB037947.1/685-775
+    15.6      34        67       24.0  AAFR03024585.1/20274-20351 | L22063.1/691-781
+    15.3      34        66       24.4  URS0002617738_9598/1-69 | AJ309877.1/318-405
+    14.9      33        66       23.4  URS0002617738_9598/1-69 | X04451.1/684-772
+    14.8      32        64       22.3  AAGJ04021094.1/6040-5967 | M28267.1/687-775
+    14.8      32        64       22.3  AAGJ04021094.1/6040-5967 | M92448.1/681-769
+  Largest k: 16.3. Median over all pairs: 9.1. Smallest: 0.5.
+  Positions shared, as counted: 22 to 34, of 62 to 67 compared.
+
+READING, by the rule written beforehand. The largest k is below 21: the letters shared do not by themselves decide between descent and a second finding of the same fold.
+
+For scale, on a family's own columns: pairs inside each family, which are relatives.
+  CPEB3_ribozyme: 91 pairs, k from 39.6 to 76.6, median 53.8, on 78 columns
+  HDV_ribozyme: 528 pairs, k from 23.1 to 88.0, median 41.0, on 90 columns
+
+By letters alone, printed and not read (the header says why): each sequence of CPEB3_ribozyme against each of HDV_ribozyme
+  the first three sequences of the one against all of the other: excess over shuffles from -8.0 to 3.0, median -2.0
+
+Everything below was added after the lines above had been seen (version 5.139). It is not part of the test.
+Where the shared letters lie: each part of the layout, summed over the 462 pairs; the share of compared
+positions that hold the same letter, and the same share with the second sequence's letters in random order.
+  part        size                 shared  shuffled  compared in one pair
+  stem 1      6 and 7 pairs          0.52      0.38    11.9
+  stem 2      7 and 7 pairs          0.24      0.25    13.9
+  stem 3      3 and 3 pairs          0.49      0.32     6.0
+  stem 4      7 and 12 pairs         0.33      0.31    12.9
+  stretch 1   12 and 2 columns       0.91      0.83     1.8
+  stretch 2   2 and 2 columns        0.33      0.23     2.0
+  stretch 4   7 and 8 columns        0.64      0.44     7.0
+  stretch 6   3 and 6 columns        0.33      0.41     3.0
+  stretch 7   4 and 3 columns        0.32      0.43     2.8
+  stretch 8   4 and 5 columns        0.82      0.43     4.0

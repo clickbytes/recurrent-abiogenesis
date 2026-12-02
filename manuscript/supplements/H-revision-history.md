@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.139
+
+| Change | Cut |
+| --- | --- |
+| **One of the three historical candidates closed as descent was closed on a likeness that does not tell descent from a second finding** (Q-045, now answered). The ribozyme of hepatitis delta virus and its counterpart in the human genome, set stem upon stem by a rule written before the data were fetched, share at most 16.3 positions beyond chance over 462 pairs, where a pool of random sequences is expected to hold 21 to 30 and relatives inside either family stand at 23 to 88. The claim that the ribozyme has no cellular counterpart stays closed; that the counterpart is a relative by descent is not shown by the letters. The outcome is the one the prediction gave its largest share, 0.41 | for |
+| It does not show that the fold was found twice: a second finding is not excluded by the letters, and no more. Paired positions that changed together are not counted, and the setting of the two structures has been checked by no one who works on this ribozyme | neutral |
+
 #### Version 5.138
 
 | Change | Cut |

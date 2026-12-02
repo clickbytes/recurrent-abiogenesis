@@ -277,6 +277,11 @@
         "file": "questions/Q-049.md",
         "phrase": "The calibration on viroids of version 5.111 had no such control",
         "says": "A threshold for a relative was used here without asking how often a sequence with no relative meets it; at the loosest threshold a decoy meets it in 5 to 12 cases in 100."
+      },
+      {
+        "file": "questions/Q-045.md",
+        "phrase": "it cannot see what is asked",
+        "says": "A measure about to be used here was first run on constructed cases in which a known thing must appear, and did not see it: two identical sequences stood barely above unrelated ones. It was dropped before any data were fetched."
       }
     ],
     "looked_for": "never",

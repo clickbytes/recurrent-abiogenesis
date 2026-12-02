@@ -74,6 +74,12 @@ What the measure cannot see, said before it is run
   * Taking the largest of several hundred pairs raises the figure by chance.
   * For scale, the pairs inside each family are counted on the family's own columns: those are relatives.
 
+Added in version 5.139, after the result had been seen
+    Where the shared letters lie: for each stem and each unpaired stretch, the share of compared positions
+    that hold the same letter, summed over all pairs, beside the same share for shuffled letters. It is
+    printed under a line that says it is not part of the test, and uses a random sequence of its own, so
+    that the lines of the test are the same with and without it.
+
 Usage
     python analysis/ribozyme_shared_positions.py              the count, from the two files kept
     python analysis/ribozyme_shared_positions.py --self-test  constructed cases, labelled as such
@@ -230,10 +236,11 @@ def layout(structure_a, kept_a, structure_b, kept_b):
     return aside, list(zip(sa, sb)), list(zip(stretches(sa, kept_a), stretches(sb, kept_b)))
 
 
-def count_shared(letters_a, letters_b, plan):
-    """(shared, compared) for two sequences given as {column: letter}, by the layout."""
+def parts(letters_a, letters_b, plan):
+    """[(shared, compared)] for each stem and then each unpaired stretch of the layout, for two sequences
+    given as {column: letter}."""
     _, stem_pairs, stretch_pairs = plan
-    shared = compared = 0
+    out = []
     for stem_a, stem_b in stem_pairs:
         n = min(len(stem_a), len(stem_b))
         best = None
@@ -248,16 +255,43 @@ def count_shared(letters_a, letters_b, plan):
                         s += x == y
             if best is None or s > best[0]:
                 best = (s, c)
-        shared += best[0]
-        compared += best[1]
+        out.append(best)
     for stretch_a, stretch_b in stretch_pairs:
         xa = "".join(letters_a.get(c, "") for c in stretch_a)
         xb = "".join(letters_b.get(c, "") for c in stretch_b)
         if xa and xb:
             columns, _ = align(xa, xb)
-            compared += sum(1 for q, r, _ in columns if q != "-" and r != "-")
-            shared += sum(1 for q, r, _ in columns if q == r and q != "-")
-    return shared, compared
+            out.append((sum(1 for q, r, _ in columns if q == r and q != "-"),
+                        sum(1 for q, r, _ in columns if q != "-" and r != "-")))
+        else:
+            out.append((0, 0))
+    return out
+
+
+def count_shared(letters_a, letters_b, plan):
+    """(shared, compared) over the whole layout."""
+    got = parts(letters_a, letters_b, plan)
+    return sum(s for s, _ in got), sum(c for _, c in got)
+
+
+def where(rows_a, rows_b, plan, rng):
+    """For each part of the layout: positions shared and compared, summed over every pair, and the same with
+    the second sequence's letters in random order, once for each pair."""
+    names = ["stem %d" % (n + 1) for n in range(len(plan[1]))] + ["stretch %d" % (n + 1) for n in range(len(plan[2]))]
+    real = [[0, 0] for _ in names]
+    shuffled = [[0, 0] for _ in names]
+    for _, row_a in rows_a:
+        letters_a = as_letters(row_a)
+        for _, row_b in rows_b:
+            letters_b = as_letters(row_b)
+            occupied = sorted(letters_b)
+            pool = [letters_b[c] for c in occupied]
+            rng.shuffle(pool)
+            for store, other in ((real, letters_b), (shuffled, dict(zip(occupied, pool)))):
+                for n, (s, c) in enumerate(parts(letters_a, other, plan)):
+                    store[n][0] += s
+                    store[n][1] += c
+    return names, real, shuffled
 
 
 def as_letters(row):
@@ -419,6 +453,18 @@ def report():
             excesses.append(by_letters(ungapped(row_a), ungapped(row_b), rng, 40)[2])
     print("  the first three sequences of the one against all of the other: excess over shuffles from %.1f to %.1f, median %.1f" % (
         min(excesses), max(excesses), median(excesses)))
+    if plan is not None:
+        print()
+        print("Everything below was added after the lines above had been seen (version 5.139). It is not part of the test.")
+        print("Where the shared letters lie: each part of the layout, summed over the %d pairs; the share of compared" % (len(rows_a) * len(rows_b)))
+        print("positions that hold the same letter, and the same share with the second sequence's letters in random order.")
+        names, real, shuffled = where(rows_a, rows_b, plan, random.Random(SEED + 1))
+        sizes = ["%d and %d pairs" % (len(a), len(b)) for a, b in plan[1]] + ["%d and %d columns" % (len(a), len(b)) for a, b in plan[2]]
+        print("  part        size                 shared  shuffled  compared in one pair")
+        for name, size, (s, c), (ss, sc) in zip(names, sizes, real, shuffled):
+            if c:
+                print("  %-10s  %-19s  %6.2f  %8.2f  %6.1f" % (name, size, s / float(c), ss / float(sc) if sc else 0.0,
+                                                           c / float(len(rows_a) * len(rows_b))))
 
 
 def self_test():
@@ -495,6 +541,10 @@ def self_test():
         got = sorted(by_structure(*(built(k_true) + (plan, rng, 120)))[0] for _ in range(15))
         check("fifteen built pairs that had to match at %d positions read a median k of %.1f (from %.1f to %.1f)" % (
             k_true, got[7], got[0], got[-1]), abs(got[7] - k_true) <= 5.0)
+    a, b = built(8)
+    got = parts(as_letters(a), as_letters(b), plan)
+    check("the parts of a layout add up to the whole, one for each stem and each stretch",
+          len(got) == len(plan[1]) + len(plan[2]) and (sum(s for s, _ in got), sum(c for _, c in got)) == count_shared(as_letters(a), as_letters(b), plan))
     a, b = built(len(reference))
     k, shared, compared, p = by_structure(a, b, plan, rng, 120)
     check("a pair that matches wherever it is set together reads nearly all of it (k %.1f of %d set together)" % (k, len(reference)),

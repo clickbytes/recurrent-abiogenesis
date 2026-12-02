@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **38 questions are open**, with 127 of their 190 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
+- **37 questions are open**, with 126 of their 179 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 23 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 38 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 37 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 38 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 11 |
-| data | public data, published literature, or this repository itself | 24 | 78 |
+| data | public data, published literature, or this repository itself | 23 | 77 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -375,12 +375,6 @@ The 38 open questions, by the first thing each needs. A question is listed once,
   - Each calibration chain followed to its anchor
   - The ratio per lineage and as a distribution (one lineage only so far)
 
-**Q-045. Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?**
-
-- Closes when: For each of the seven, from the record of how it was closed: 1. What closed it: a relative found by sequence, a relative found by structure, a control that reproduced the result without life, a reanalysis of the original data, or a direct observation of descent. 2. Whether the method distinguishes descent from convergence. A relative found at a length…
-- Not done:
-  - The positions that the HDV ribozyme and the ribozyme of the human CPEB3 gene share, counted from the two public sequences, which is what the closure of that case by a relative turns on (named in version 5.131.1)
-
 **Q-046. Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?**
 
 - Closes when: The table of every alignment reaching the thresholds, or the statement that there is none, with the helper, the assemblies and their dates, and the result for D. Section 23.1 is then extended by what it says whichever way it comes out. A negative result reads as "no stretch of 40 nucleotides at 85 percent was found in the helper or in these four assemblies…
@@ -642,7 +636,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 38 of the 38 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 3 questions: Q-030, Q-039, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 37 of the 37 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 4 questions: Q-030, Q-039, Q-045, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 
@@ -804,6 +798,7 @@ No run in which nothing should appear, or none in which a known thing must appea
   - A count the paper uses comes from a paragraph that names no control for an artefact that would give the same mark. `questions/Q-016.md`: "the paragraph names no control for extensions made while the library was prepared"
   - One test the paper specifies has no control until the depositors of a dataset answer. `manuscript/supplements/J-what-would-have-to-be-done-by-hand.md`: "currently leaves Section 18.4 without a control"
   - A threshold for a relative was used here without asking how often a sequence with no relative meets it; at the loosest threshold a decoy meets it in 5 to 12 cases in 100. `questions/Q-049.md`: "The calibration on viroids of version 5.111 had no such control"
+  - A measure about to be used here was first run on constructed cases in which a known thing must appear, and did not see it: two identical sequences stood barely above unrelated ones. It was dropped before any data were fetched. `questions/Q-045.md`: "it cannot see what is asked"
 - Looked for across the sources: never.
 - What would check it: A field on each clue and record saying which controls its source reports, filled from the full text. Needs access, data.
 
