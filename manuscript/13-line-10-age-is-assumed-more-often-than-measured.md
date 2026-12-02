@@ -19,6 +19,8 @@ When those calibrations were tested against each other, the rate of 16S rRNA evo
 
 This is the version of the argument that survives review. It does not shorten the tree. It says that for most microbial and replicator lineages, no number of years has ever been measured, and that the figures in circulation inherit assumptions from eukaryotes, from geology, or from host fossils.
 
+**Tested in version 5.153, and the test does not favour the stronger reading (question Q-044).** A literature pass by a rule committed beforehand found seven cases in which an abstract gives an age measured from dated material and says what earlier age it replaces. The measured age is the younger in three, the older in three, and the two agree in one. The tuberculosis bacteria of clue 10.3, whose age fell more than tenfold, are the largest fall and not the pattern; a virus of horses and the virus of smallpox moved the other way, to about twice the earlier figure. So this section keeps the claim above, that most ages in circulation were never measured, and does not claim that they would fall if they were.
+
 ### 13.3 Clues
 
 <!-- claims: thread=T-10 -->

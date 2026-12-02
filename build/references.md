@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 253 of the 282 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 259 of the 288 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 55 |
-| `abstract` | 161 |
+| `abstract` | 167 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -102,8 +102,10 @@ Reading level is how far this work read the source, not a property of the public
 - **`endo2025`** — Endo, N. et al. (2025). Extracellular rRNA Profiling Reveals the Sinking and Cell Lysis Dynamics of Marine Microeukaryotes. Environ. Microbiol. DOI 10.1111/1462-2920.70164. (Full text. Source of the 83.1 ± 6.5 percent recovery in Section 20.2, of the cell-free 18S rRNA abundances, and of the ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours used in Section 25.2.) `[full text]`
 - **`erb2012`** — GFAJ-1 is an arsenate-resistant, phosphate-dependent organism `[abstract]`
 - **`fares2020`** — Impact of wet-dry cycling on the phase behavior and compartmentalization properties of complex coacervates `[full text]`
+- **`ferrari2020`** — Variola virus genome sequenced from an eighteenth-century museum specimen supports the recent origin of smallpox `[abstract]`
 - **`fontana1998`** — Fontana, W. and Schuster, P. (1998). Continuity in evolution: on the nature of transitions. Science 280, 1451-1455. `[abstract]`
 - **`forgia2023`** — Forgia, M. et al. (2023). Hybrids of RNA viruses and viroid-like elements replicate in fungi. Nat. Commun. 14, 2591. `[full text]`
+- **`forni2023`** — Analysis of variola virus molecular evolution suggests an old origin of the virus consistent with historical records `[abstract]`
 - **`gago2009`** — Gago, S. et al. (2009). Extremely high mutation rate of a hammerhead viroid. Science 323, 1308. `[abstract]`
 - **`rnatemplated2025`** — A general RNA-templated RNA extension activity of {E. coli} RNA polymerase `[full text]`
 - **`garciaruiz2017`** — García-Ruiz, J. M. et al. (2017). Biomimetic mineral self-organization from silica-rich spring waters. Sci Adv 3, e1602285. `[abstract]`
@@ -116,6 +118,8 @@ Reading level is how far this work read the source, not a property of the public
 - **`griesemer2000`** — The units of evolutionary transition `[secondary]`
 - **`grote2012`** — Grote, J. et al. (2012). Streamlining and core genome conservation among highly divergent members of the SAR11 clade. mBio 3, e00252-12. `[abstract]`
 - **`grudziska2003`** — Grudzińska, M. (2003). Spread of hop latent viroid in the same hop plants over three seasons, IHGC proceedings. (Full text, table 1. The acquisition record that falsified this paper's claim in Q1; two of nine previously negative plants positive in 2002.) `[full text]`
+- **`gryseels2020`** — A near full-length HIV-1 genome from 1966 recovered from formalin-fixed paraffin-embedded tissue `[abstract]`
+- **`guellil2022`** — Ancient herpes simplex 1 genomes reveal recent viral structure in Eurasia `[abstract]`
 - **`gutekunst2018`** — Gutekunst, J. et al. (2018). Clonal genome evolution and rapid invasive spread of the marbled crayfish. Nat. Ecol. Evol. 2, 567-573. `[abstract]`
 - **`haasdata2023`** — Water and sediment biogeochemistry of Last Chance Lake and Goodenough Lake `[full text]`
 - **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake `[search extract]`
@@ -174,6 +178,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lamichhaney2018`** — Lamichhaney, S. et al. (2018). Rapid hybrid speciation in Darwin's finches. Science 359, 224-228. `[abstract]`
 - **`lancaster2010`** — Lancaster, A. K., Bardill, J. P., True, H. L. and Masel, J. (2010). The spontaneous appearance rate of the yeast prion \[PSI+\] and its implications for the evolution of the evolvability properties of the \[PSI+\] system. Genetics 184, 393-400. `[abstract]`
 - **`lauber2013`** — Lauber, C. et al. (2013). The footprint of genome architecture in the largest genome expansion in RNA viruses. PLoS Pathog. 9, e1003500. `[full text]`
+- **`lebrasseur2024`** — Equine herpesvirus 4 infected domestic horses associated with Sintashta spoke-wheeled chariots around 4,000 years ago `[abstract]`
 - **`lee2022`** — Lee, B. D. and Koonin, E. V. (2022). Viroids and viroid-like circular RNAs: do they descend from primordial replicators? Life 12, 103. `[abstract]`
 - **`lee2023`** — Lee, B. D. et al. (2023). Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs. Cell 186, 646-661. (Read through a summarising tool. The abstract gives 4,409 clusters and the results 4,823; both are above the figure quoted in clue 11.7.) `[abstract]`
 - **`viroiddb2022`** — {ViroidDB}: a database of viroids and viroid-like circular {RNAs} `[secondary]`
@@ -197,6 +202,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`mackenzie2003`** — MacKenzie, D. I. et al. (2003). Estimating site occupancy, colonization, and local extinction when a species is detected imperfectly. Ecology. DOI 10.1890/02-3090. (Abstract. The multi-season occupancy model recommended for Q1, with detection probability as a separate parameter.) `[abstract]`
 - **`mackenzie2026`** — MacKenzie, L. E., Black, D. J. and Pal, R. (2026). Circularly polarized luminescence as a contingency assay for 'mirror life' bio-hazards. R. Soc. Open Sci. DOI 10.1098/rsos.260921. (Abstract, with an earlier author version in full. The primary reference the paper lacked; it proposes a screen and reports no detection.) `[abstract]`
 - **`machatzke2026`** — DNA affects the phenotype of fuel-dependent coacervate droplets `[full text]`
+- **`majander2024`** — Redefining the treponemal history through pre-Columbian genomes from Brazil `[abstract]`
 - **`mani2023`** — Gene birth in a model of non-genic adaptation `[abstract]`
 - **`martel2008`** — Martel, J. and Young, J. D. (2008). Purported nanobacteria in human blood as calcium carbonate nanoparticles. Proc. Natl. Acad. Sci. USA 105, 5549-5554. `[abstract]`
 - **`matsubara2022`** —  `[secondary]`

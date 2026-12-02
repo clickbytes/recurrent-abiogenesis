@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.152. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.153. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -814,6 +814,8 @@ When those calibrations were tested against each other, the rate of 16S rRNA evo
 
 This is the version of the argument that survives review. It does not shorten the tree. It says that for most microbial and replicator lineages, no number of years has ever been measured, and that the figures in circulation inherit assumptions from eukaryotes, from geology, or from host fossils.
 
+**Tested in version 5.153, and the test does not favour the stronger reading (question Q-044).** A literature pass by a rule committed beforehand found seven cases in which an abstract gives an age measured from dated material and says what earlier age it replaces. The measured age is the younger in three, the older in three, and the two agree in one. The tuberculosis bacteria of clue 10.3, whose age fell more than tenfold, are the largest fall and not the pattern; a virus of horses and the virus of smallpox moved the other way, to about twice the earlier figure. So this section keeps the claim above, that most ages in circulation were never measured, and does not claim that they would fall if they were.
+
 ### 13.3 Clues
 
 | No. | Clue | Reading under the hypothesis | Standard explanation | Grade | Tag | Source |
@@ -1045,7 +1047,7 @@ Twenty-five conjectures follow from the hypothesis. Each names the clues behind 
 | W3 | New hereditary entities form from the debris of the biosphere. | 2.1, 3.3, 3.5, 5.4 | Closed, filtered microcosms sequenced for months; a replicon whose precursor did not itself replicate counts as a hit, under the rule of Section 4.3. | Best supported and cheapest to test. This is S2, the claim the paper turns on. Section 20 specifies a field version of the test. |
 | W4 | Viruses are the visible second genealogies. | 4.1, 4.2, 7.3 | Show that a realm-defining gene family is young, or has no ancestor in any cell or older replicator. | Multiple origins are accepted by most of the field; independence from cells is not. One leading account has virus particles arising on about twenty occasions, with cellular ancestors identified for several (Krupovic and Koonin 2017), the other derives viruses whole from ancient cells (Caetano-Anolles et al. 2023). Only the replication genes remain candidates for independence, and they are thought ancient. |
 | W5 | Heredity on carriers other than nucleic acid is common. | 3.1, 3.2, 3.7, 6.4 | Screen environmental samples for self-propagating protein states and other templated assemblies. | One confirmed carrier, found only through disease, and now known to be widespread in wild yeast and in one bacterium. |
-| W6 | The ages of simple entities are overestimated wherever they are assumed. | 10.1 to 10.7 | Audit of assumed against measured ages; dating from time-stamped samples. | Reframed around calibration rather than clock speed. The reverse error is also recorded. |
+| W6 | The ages of simple entities are overestimated wherever they are assumed. | 10.1 to 10.7 | Audit of assumed against measured ages; dating from time-stamped samples. | Reframed around calibration rather than clock speed. The reverse error is also recorded. **Audited in version 5.153 (question Q-044), from abstracts:** of seven cases with both an assumed and a measured age, the measured age is the younger in three, the older in three, and the two agree in one. No systematic excess of assumed over measured age. |
 | W7 | Each origin converges on the same chemistry and the same small repertoire of folds. | 12.1 to 12.5 | Independent in vitro selections from separate random pools. | Strengthened by Line 12: the same reorganisation of the genetic code has now been reached three times by divergent means. Demonstrated for short motifs. |
 | W8 | There was never a single LUCA. | 7.6, 7.7 | Model the root as a community and compare its fit with a single ancestor. | Defensible for a single cell; common descent of the universal genes stands, on sequence similarity. |
 | W9 | LUCA had neighbours of separate origin. | 7.1, 7.5, 4.3 | Gene families entering the tree from outside near the root; census of core systems in two unrelated versions. | Neighbours are in the published reconstruction; their origin is unknown and may be unknowable. |
@@ -1780,7 +1782,7 @@ The two differ in a way that can be measured over time. If being unplaced is a p
 
 *Where it stands:* **Answered in version 5.140, and the sentence this question opened on was this project's misreading.** The set of species with no taxon at a rank does not empty steadily (version 5.38), so being unplaced is not simply a stage of work. But the one case the paper cared about, the viroids taken out of a realm in 2019, was the correction of a clerical error: the committee's document says their inclusion had never been proposed, intended or discussed. They are left out of the realm of RNA viruses by its criterion, a polymerase of the virus's own, which is a property of the object, and no realm has been proposed for them, which is a matter of effort. Of the other 221 movements out of a placement in ten years, 218 are tailed phages left without an order or a family when the committee abolished its families made by form, as not monophyletic, or promoted a family to an order. What is left is work: 14 of the seventeen proposals named were not fetched (**corrected in version 5.147** from eleven, a miscount), those fetched have since been read in their bodies, and no catalogue other than this one was looked at. *What would close it:* From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. **The unplaced set per release**, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. **Its fate**: of the species unplaced at a rank in one release, how many are placed in the next, how many stay unplaced, and how many are abolished. A half-life, if the numbers support one. 3. **Which way across the boundary**: species placed after being unplaced against species unplaced after being placed. The viroids went the second way in 2019, and whether that is rare is unknown. 4. **The share of the unplaced that are small replicators**, so that the question of whether this is about these objects or about the catalogue as a whole can be answered. The script of Q-037 already follows every species between lists and already counts first assignments and unassignments per rank; this is a report it does not print rather than a new analysis. *Caveat:* One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge. And an object's placement is not a claim about its origin, which D-0008 already bars this project from counting. A viroid with no realm is a viroid nobody has placed, not a viroid shown to be unrelated to anything. *Full record: Supplement L.*
 
-**Q44. For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?** *Status: proposed.* Line 10 says that age is assumed more often than measured. Section 13.2 gives the strong form of the argument, which survived review: a molecular clock needs a calibration, bacteria have almost none of their own, and for most microbial and replicator lineages **no number of years has ever been measured**. The sources are read in full or at abstract level and say it in their own words: "Because bacteria do not have a robust fossil record", and a caution against "the assumption of a universal molecular clock" (clue 10.2, A2, found in its source).
+**Q44. For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?** *Status: open.* Line 10 says that age is assumed more often than measured. Section 13.2 gives the strong form of the argument, which survived review: a molecular clock needs a calibration, bacteria have almost none of their own, and for most microbial and replicator lineages **no number of years has ever been measured**. The sources are read in full or at abstract level and say it in their own words: "Because bacteria do not have a robust fossil record", and a caution against "the assumption of a universal molecular clock" (clue 10.2, A2, found in its source).
 
 The paper then names the measurement that would turn the argument into a number. It is step 4 of the programme and conjecture W6, and it has been named since version 2.2: compile every lineage for which both an assumed and a measured age exist, and plot one against the other. **No question has ever held it.** That is why it is added: the programme names it, Line 10 rests on it, and nothing in the question graph schedules it or records what it would cost.
 
@@ -6552,7 +6554,7 @@ So the text proposes a realm for viruses that copy themselves with a polymerase 
 
 ### Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-10
+**Status:** open · **Needs:** data · **Threads:** T-10
 
 #### The question
 
@@ -6581,11 +6583,11 @@ And then the count that matters most: how many lineages have an assumed age with
 
 #### Steps
 
-- [ ] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side
-- [ ] For each, the assumed age and its publication, read at least as an abstract
+- [x] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side (version 5.152 fixed the rule; version 5.153 found seven rows of six lineages with both ages in one abstract)
+- [ ] For each, the assumed age and its publication, read at least as an abstract (version 5.153: the assumed age is the measuring abstract's own account of what it replaces; the publication each comes from is named in no abstract and was not sought)
 - [ ] Each calibration chain followed to its anchor, and the anchor's kind recorded; chains with no independent anchor counted
-- [ ] The ratio reported per lineage and as a distribution, with the direction of each
-- [ ] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it
+- [x] The ratio reported per lineage and as a distribution, with the direction of each (version 5.153: three younger, three older, one in agreement; a factor where both are numbers)
+- [x] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it (version 5.153)
 
 #### Caveat
 
@@ -6647,6 +6649,44 @@ The names in the fifth are from memory, and are every microbe and virus this pro
 **What is known beforehand, and is said so that it can be weighed.** The party that wrote this design remembers studies of this kind that moved an age down and others that moved one up, and expects a mixed result. The rule above was written with that expectation in mind and is not made easier or harder by it: it is the forecast's own three branches with a number put on *systematic*.
 
 **What the pass cannot show.** A measured age of this kind is the age of the diversity that was sampled, which Section 13.2 already says. Abstracts report a revision when there is one to report, in either direction, and are silent when a date came out as expected, so agreement is under-counted. And every figure is an abstract's, read no further.
+
+#### The literature pass, run as designed (version 5.153)
+
+Run on 2 December 2026 by the rule of version 5.152, which was committed before any query was sent. The five queries find 92, 40, 73, 77 and 819 records; the first 25 of each make 83 different records, kept as received in `sources/abstracts/q044-2026-12-02.json`. Every abstract was searched for a date, and 28 were read whole. No full text was read.
+
+**Rows with both ages in one abstract.** Seven, of six lineages.
+
+| Lineage | The measured age, in the abstract's words | What the abstract sets it against | Direction | Source |
+| --- | --- | --- | --- | --- |
+| The tuberculosis bacteria | "we estimate a most recent common ancestor date for the MTBC of between 2190 and 4501 before present" | "their most recent common ancestor followed human migrations out of Africa approximately 70,000 years before present" | the measured age is the **younger**, 16 to 32 times | `sabin2020` |
+| The pandemic lineage of HIV-1 | "date the origin of the pandemic lineage of HIV-1 to a time period around the turn of the 20th century (1881 to 1918)" | "did not significantly alter root and internal node age estimates based on post-1978 HIV-1 sequences" | the two **agree** | `gryseels2020` |
+| Variola virus, modern and historic strains | "confirming a later date around the seventeenth century" | "resolve a previous controversy regarding the common ancestor between modern and historic strains" | the measured age is the **younger**, no figure for the earlier date | `ferrari2020` |
+| Herpes simplex virus 1 | "to estimate the age of sampled modern Eurasian HSV-1 diversity to 4.68 (3.87 to 5.65) ka" | "has suggested the virus codiverged with human migrations out of Africa, although a much younger origin has also been proposed" | the measured age is the **younger**, no figure for the older date | `guellil2022` |
+| Variola virus as a human pathogen | "We thus estimate that VARV emerged earlier than 3800 ya" | "a relatively recent origin of the virus as a human pathogen (~1700 years ago, ya)" | the measured age is the **older**, more than twice | `forni2023` |
+| The subspecies of Treponema pallidum | "placing the divergence of modern T. pallidum subspecies firmly in pre-Columbian times" | "the sudden onset of the first syphilis epidemic in the late 15th century in Europe and its hypothesized arrival from the Americas with Columbus' expeditions" | the measured age is the **older**, no figure | `majander2024` |
+| Two subclades of equine herpesvirus 4 | "to nearly a thousand years ago" | "considerably revise the diversification time of the two EHV-4 subclades from the 16th century based solely on modern data" | the measured age is the **older**, about twice | `lebrasseur2024` |
+
+**The count.** Of seven, the measured age is the younger in three, the older in three, and the two agree in one.
+
+**By the rule written beforehand: no excess.** There are five rows or more, and the measured age is the younger in three of seven, which is fewer than three quarters. The forecast of 1 December gave 0.10 to this branch, 0.60 to there being too few to say, and 0.30 to a systematic excess of assumed over measured age. The branch thought least likely is the one that came. It is not entered in the forecast file while the question is open.
+
+**What it does to Line 10.** The one case this paper held, the tuberculosis bacteria, whose age fell more than tenfold when it was measured, is the largest fall in the table and is not the pattern. Where an age was measured from dated material and the abstract says what it replaced, it moved down as often as up. In two of the three that rose, the earlier and younger figure was itself a molecular estimate: one made from modern genomes alone, and one made from ancient genomes without allowing for rates that slow with time. So the reverse error, which conjecture W6 names, is as common here as the error Line 10 argues from. What stands of Line 10 is its weaker form, which Section 13.2 already calls the one that survives review: that most ages in circulation were never measured. That they would fall if measured is not supported by this table.
+
+**Rows with a measured age and nothing set against it,** which the rule does not count:
+
+| Lineage | The measured age, in the abstract's words | PMID |
+| --- | --- | --- |
+| A citrus pathogen, Xanthomonas citri | "Xci originated in Southern Asia ~11,500 years ago" | 37474518 |
+| The louse-borne relapsing fever bacterium | "We estimated the divergence from its closest tick-borne relative to 6000 to 4000 years ago" | 40403067 |
+| Streptococcus pyogenes | "most extant lineages diversified globally within the past ~5,500 years" | 41974680 |
+| The plague bacterium | "indicating that this happened before approximately 5,700 years ago" | 42310115 |
+| The plague bacterium, an early expansion | "we resolved a trans‑Eurasian polytomy dated to ~5.3 ka BP" | 42649197 |
+| The capripoxviruses | "major capripoxvirus lineages diverged ∼11,500 to 3700 years ago" | 42685183 |
+| Human parvovirus B19 | "the most recent common ancestor of all present B19V lineages existed around 12,000 years ago" | 42710491 |
+| Variola virus, in a review | "VARV, which emerged in approximately 300 AD" | 35215981 |
+| The plague bacterium, the lineage of the Black Death | "here dated to the first half of the fourteenth century" | 35705810 |
+
+**What the pass cannot show,** as the design said. A measured age is the age of what was sampled. Abstracts name what they revise and are silent when a date came out as expected, so agreement is under-counted: the one row that agrees says so because its authors were testing for a bias. Two rows are of the same virus and point opposite ways, the second being a reanalysis of the data behind the first kind of estimate. Seven rows are few. And the assumed ages are the measuring papers' own account of what they replaced; the publications those figures come from were not sought, and no calibration chain was followed.
 
 ### Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
 

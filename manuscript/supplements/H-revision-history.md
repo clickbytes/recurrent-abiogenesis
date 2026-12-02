@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.153
+
+| Change | Cut |
+| --- | --- |
+| **Where an age was measured from dated material, it moved down as often as up** (Q-044, run by the rule committed in version 5.152). Seven abstracts give both a measured age and the earlier age it replaces: the measured age is the younger in three, the older in three, and the two agree in one. The tuberculosis bacteria of clue 10.3, whose age fell more than tenfold, are the largest fall and not the pattern. Section 13.2 keeps that most ages in circulation were never measured and no longer suggests that they would fall if they were; conjecture W6 says the same | against |
+| The forecast of 1 December gave this outcome 0.10, the least of its three branches | neutral |
+| The pass is of abstracts. Agreement is under-counted, because an abstract names what it revises; two of the seven rows are of one virus and point opposite ways; the publications behind the assumed ages were not sought and no calibration chain was followed, so the question stays open | neutral |
+
 #### Version 5.152
 
 | Change | Cut |

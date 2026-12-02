@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.153
+
+| Change | Cut |
+| --- | --- |
+| **Where an age was measured from dated material, it moved down as often as up** (Q-044, run by the rule committed in version 5.152). Seven abstracts give both a measured age and the earlier age it replaces: the measured age is the younger in three, the older in three, and the two agree in one. The tuberculosis bacteria of clue 10.3, whose age fell more than tenfold, are the largest fall and not the pattern. Section 13.2 keeps that most ages in circulation were never measured and no longer suggests that they would fall if they were; conjecture W6 says the same | against |
+| The forecast of 1 December gave this outcome 0.10, the least of its three branches | neutral |
+| The pass is of abstracts. Agreement is under-counted, because an abstract names what it revises; two of the seven rows are of one virus and point opposite ways; the publications behind the assumed ages were not sought and no calibration chain was followed, so the question stays open | neutral |
+
 #### Version 5.152
 
 | Change | Cut |
@@ -6056,7 +6064,7 @@ So the text proposes a realm for viruses that copy themselves with a polymerase 
 
 ### Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-10
+**Status:** open · **Needs:** data · **Threads:** T-10
 
 #### The question
 
@@ -6085,11 +6093,11 @@ And then the count that matters most: how many lineages have an assumed age with
 
 #### Steps
 
-- [ ] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side
-- [ ] For each, the assumed age and its publication, read at least as an abstract
+- [x] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side (version 5.152 fixed the rule; version 5.153 found seven rows of six lineages with both ages in one abstract)
+- [ ] For each, the assumed age and its publication, read at least as an abstract (version 5.153: the assumed age is the measuring abstract's own account of what it replaces; the publication each comes from is named in no abstract and was not sought)
 - [ ] Each calibration chain followed to its anchor, and the anchor's kind recorded; chains with no independent anchor counted
-- [ ] The ratio reported per lineage and as a distribution, with the direction of each
-- [ ] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it
+- [x] The ratio reported per lineage and as a distribution, with the direction of each (version 5.153: three younger, three older, one in agreement; a factor where both are numbers)
+- [x] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it (version 5.153)
 
 #### Caveat
 
@@ -6151,6 +6159,44 @@ The names in the fifth are from memory, and are every microbe and virus this pro
 **What is known beforehand, and is said so that it can be weighed.** The party that wrote this design remembers studies of this kind that moved an age down and others that moved one up, and expects a mixed result. The rule above was written with that expectation in mind and is not made easier or harder by it: it is the forecast's own three branches with a number put on *systematic*.
 
 **What the pass cannot show.** A measured age of this kind is the age of the diversity that was sampled, which Section 13.2 already says. Abstracts report a revision when there is one to report, in either direction, and are silent when a date came out as expected, so agreement is under-counted. And every figure is an abstract's, read no further.
+
+#### The literature pass, run as designed (version 5.153)
+
+Run on 2 December 2026 by the rule of version 5.152, which was committed before any query was sent. The five queries find 92, 40, 73, 77 and 819 records; the first 25 of each make 83 different records, kept as received in `sources/abstracts/q044-2026-12-02.json`. Every abstract was searched for a date, and 28 were read whole. No full text was read.
+
+**Rows with both ages in one abstract.** Seven, of six lineages.
+
+| Lineage | The measured age, in the abstract's words | What the abstract sets it against | Direction | Source |
+| --- | --- | --- | --- | --- |
+| The tuberculosis bacteria | "we estimate a most recent common ancestor date for the MTBC of between 2190 and 4501 before present" | "their most recent common ancestor followed human migrations out of Africa approximately 70,000 years before present" | the measured age is the **younger**, 16 to 32 times | `sabin2020` |
+| The pandemic lineage of HIV-1 | "date the origin of the pandemic lineage of HIV-1 to a time period around the turn of the 20th century (1881 to 1918)" | "did not significantly alter root and internal node age estimates based on post-1978 HIV-1 sequences" | the two **agree** | `gryseels2020` |
+| Variola virus, modern and historic strains | "confirming a later date around the seventeenth century" | "resolve a previous controversy regarding the common ancestor between modern and historic strains" | the measured age is the **younger**, no figure for the earlier date | `ferrari2020` |
+| Herpes simplex virus 1 | "to estimate the age of sampled modern Eurasian HSV-1 diversity to 4.68 (3.87 to 5.65) ka" | "has suggested the virus codiverged with human migrations out of Africa, although a much younger origin has also been proposed" | the measured age is the **younger**, no figure for the older date | `guellil2022` |
+| Variola virus as a human pathogen | "We thus estimate that VARV emerged earlier than 3800 ya" | "a relatively recent origin of the virus as a human pathogen (~1700 years ago, ya)" | the measured age is the **older**, more than twice | `forni2023` |
+| The subspecies of Treponema pallidum | "placing the divergence of modern T. pallidum subspecies firmly in pre-Columbian times" | "the sudden onset of the first syphilis epidemic in the late 15th century in Europe and its hypothesized arrival from the Americas with Columbus' expeditions" | the measured age is the **older**, no figure | `majander2024` |
+| Two subclades of equine herpesvirus 4 | "to nearly a thousand years ago" | "considerably revise the diversification time of the two EHV-4 subclades from the 16th century based solely on modern data" | the measured age is the **older**, about twice | `lebrasseur2024` |
+
+**The count.** Of seven, the measured age is the younger in three, the older in three, and the two agree in one.
+
+**By the rule written beforehand: no excess.** There are five rows or more, and the measured age is the younger in three of seven, which is fewer than three quarters. The forecast of 1 December gave 0.10 to this branch, 0.60 to there being too few to say, and 0.30 to a systematic excess of assumed over measured age. The branch thought least likely is the one that came. It is not entered in the forecast file while the question is open.
+
+**What it does to Line 10.** The one case this paper held, the tuberculosis bacteria, whose age fell more than tenfold when it was measured, is the largest fall in the table and is not the pattern. Where an age was measured from dated material and the abstract says what it replaced, it moved down as often as up. In two of the three that rose, the earlier and younger figure was itself a molecular estimate: one made from modern genomes alone, and one made from ancient genomes without allowing for rates that slow with time. So the reverse error, which conjecture W6 names, is as common here as the error Line 10 argues from. What stands of Line 10 is its weaker form, which Section 13.2 already calls the one that survives review: that most ages in circulation were never measured. That they would fall if measured is not supported by this table.
+
+**Rows with a measured age and nothing set against it,** which the rule does not count:
+
+| Lineage | The measured age, in the abstract's words | PMID |
+| --- | --- | --- |
+| A citrus pathogen, Xanthomonas citri | "Xci originated in Southern Asia ~11,500 years ago" | 37474518 |
+| The louse-borne relapsing fever bacterium | "We estimated the divergence from its closest tick-borne relative to 6000 to 4000 years ago" | 40403067 |
+| Streptococcus pyogenes | "most extant lineages diversified globally within the past ~5,500 years" | 41974680 |
+| The plague bacterium | "indicating that this happened before approximately 5,700 years ago" | 42310115 |
+| The plague bacterium, an early expansion | "we resolved a trans‑Eurasian polytomy dated to ~5.3 ka BP" | 42649197 |
+| The capripoxviruses | "major capripoxvirus lineages diverged ∼11,500 to 3700 years ago" | 42685183 |
+| Human parvovirus B19 | "the most recent common ancestor of all present B19V lineages existed around 12,000 years ago" | 42710491 |
+| Variola virus, in a review | "VARV, which emerged in approximately 300 AD" | 35215981 |
+| The plague bacterium, the lineage of the Black Death | "here dated to the first half of the fourteenth century" | 35705810 |
+
+**What the pass cannot show,** as the design said. A measured age is the age of what was sampled. Abstracts name what they revise and are silent when a date came out as expected, so agreement is under-counted: the one row that agrees says so because its authors were testing for a bias. Two rows are of the same virus and point opposite ways, the second being a reanalysis of the data behind the first kind of estimate. Seven rows are few. And the assumed ages are the measuring papers' own account of what they replaced; the publications those figures come from were not sought, and no calibration chain was followed.
 
 ### Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
 

@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 23 | work can start now |
-| `proposed` | 10 | raised, not yet argued in the manuscript |
+| `open` | 24 | work can start now |
+| `proposed` | 9 | raised, not yet argued in the manuscript |
 | `answered` | 13 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-114 of 238 steps complete across 49 questions.
+117 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -39,6 +39,8 @@ Q-023  Do the laboratory products share a recognisable property?
   └─ unblocks Q-024  Does the density of a competence signature predict where…
 Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-020  Which presences and absences in the public data can be…
+Q-044  For every lineage with both an assumed and a measured age, what is…
+  └─ unblocks Q-008  Has the rate ever been zero?
 Q-018  Which appearance events survive a change in the definition of a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-031  On a soda lake shore watched through one re-flooding, does a…
@@ -49,8 +51,6 @@ Q-038  Inside a group joined by its form, is the members' likeness nested,…
   └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-042  What is the longest functional structure recoverable twice from…
   └─ unblocks Q-038  Inside a group joined by its form, is the members'…
-Q-044  For every lineage with both an assumed and a measured age, what is…
-  └─ unblocks Q-008  Has the rate ever been zero?
 Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
@@ -252,6 +252,28 @@ Closes when: E in litre-years, or an equivalent unit, for each published search 
 > ⚠ Exposure is not volume: it needs the suitable fraction and the detection floor, and both are the subject of other questions (Q-020, Section 25.1). An exposure computed from volume alone would reproduce the error of the scale argument, which Section 8.1 already concedes.
 
 Full entry: [`questions/Q-026.md`](questions/Q-026.md)
+
+### [ ] Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
+
+**open** · threads T-10 · unblocks Q-008
+
+The question: Line 10 says that age is assumed more often than measured. Section 13.2 gives the strong form of the argument, which survived review: a molecular clock needs a calibration, bacteria have almost none of their own, and for most microbial and replicator lineages **no number of years has ever been measured**. The sources are read in full or at abstract level and say it in their own words: "Because bacteria do not have…
+
+Closes when: A table, one row per lineage, with: - the **assumed** age in circulation and the publication it comes from; - the **calibration chain** behind it, to its anchor: a fossil of a host, a geological event, a rate borrowed from another domain of life, or another molecular estimate. Section 13.2 already…
+
+- [x] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side (version 5.152 fixed the rule; version 5.153 found seven rows of six lineages with both ages in one abstract)
+- [ ] For each, the assumed age and its publication, read at least as an abstract (version 5.153: the assumed age is the measuring abstract's own account of what it replaces; the publication each comes from is named in no abstract and was not sought)
+- [ ] Each calibration chain followed to its anchor, and the anchor's kind recorded; chains with no independent anchor counted
+- [x] The ratio reported per lineage and as a distribution, with the direction of each (version 5.153: three younger, three older, one in agreement; a factor where both are numbers)
+- [x] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it (version 5.153)
+- [x] The set of lineages fixed in advance, from the record: one, the tuberculosis bacterium (clue 10.3)
+- [ ] For each, the assumed age and its publication read at least as an abstract (the abstracts of `bos2014` and `sabin2020` are held; the publication that gives *70,000 years* as an assumed age and not as an estimate of `bos2014` is not identified)
+- [ ] Each calibration chain followed to its anchor
+- [ ] The ratio per lineage and as a distribution (one lineage only so far)
+
+> ⚠ The set of lineages with a measured age is small and selected: material is dated where it survives and where someone looked, which is pathogens of humans and their hosts. A ratio measured on that set does not transfer to a viroid, and the entities this paper cares about are precisely those with neither an assumed nor a measured age. For them the answer is already known and is not a ratio: no age at all. And Section…
+
+Full entry: [`questions/Q-044.md`](questions/Q-044.md)
 
 ### [ ] Q-004 · Does protein-state heredity occur outside cells?
 
@@ -561,28 +583,6 @@ Closes when: Independent in vitro selections from separate random pools, run for
 > ⚠ A structure recovered twice from random pools under selection is recovered under conditions chosen to recover it. Nature has no experimenter, and a threshold measured this way is an upper bound on what convergence can reach, not a statement that it reaches it anywhere. And a length is not a diagnosis. Even above the threshold, a shared structure at 400 nucleotides is consistent with descent as well as with…
 
 Full entry: [`questions/Q-042.md`](questions/Q-042.md)
-
-### [ ] Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
-
-**proposed** · threads T-10 · unblocks Q-008
-
-The question: Line 10 says that age is assumed more often than measured. Section 13.2 gives the strong form of the argument, which survived review: a molecular clock needs a calibration, bacteria have almost none of their own, and for most microbial and replicator lineages **no number of years has ever been measured**. The sources are read in full or at abstract level and say it in their own words: "Because bacteria do not have…
-
-Closes when: A table, one row per lineage, with: - the **assumed** age in circulation and the publication it comes from; - the **calibration chain** behind it, to its anchor: a fossil of a host, a geological event, a rate borrowed from another domain of life, or another molecular estimate. Section 13.2 already…
-
-- [ ] The set of lineages fixed in advance: those with a measured age from dated material, which is the limiting side
-- [ ] For each, the assumed age and its publication, read at least as an abstract
-- [ ] Each calibration chain followed to its anchor, and the anchor's kind recorded; chains with no independent anchor counted
-- [ ] The ratio reported per lineage and as a distribution, with the direction of each
-- [ ] The result written into Section 13 and into W6, whichever way it comes out, and the figure that Section 13.2 currently argues without replaced by it
-- [x] The set of lineages fixed in advance, from the record: one, the tuberculosis bacterium (clue 10.3)
-- [ ] For each, the assumed age and its publication read at least as an abstract (the abstracts of `bos2014` and `sabin2020` are held; the publication that gives *70,000 years* as an assumed age and not as an estimate of `bos2014` is not identified)
-- [ ] Each calibration chain followed to its anchor
-- [ ] The ratio per lineage and as a distribution (one lineage only so far)
-
-> ⚠ The set of lineages with a measured age is small and selected: material is dated where it survives and where someone looked, which is pathogens of humans and their hosts. A ratio measured on that set does not transfer to a viroid, and the entities this paper cares about are precisely those with neither an assumed nor a measured age. For them the answer is already known and is not a ratio: no age at all. And Section…
-
-Full entry: [`questions/Q-044.md`](questions/Q-044.md)
 
 ### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 

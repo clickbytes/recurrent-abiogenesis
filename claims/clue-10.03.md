@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstracts of `bos2014` and `sabin2020`: about 
 ## What would end it
 
 It ends as a general clue if other lineages measured from dated material do not fall, and for this lineage if older strains are found in older remains: the figure is the age of what was sampled.
+
+**Version 5.153:** other lineages were looked for, by a rule committed beforehand (question Q-044). Of six further cases in which an abstract gives an age measured from dated material and the earlier age it replaces, the age fell in two, rose in three and was unchanged in one. So this clue has ended as a general one, on the first half of the sentence above: other lineages measured from dated material do not fall as a rule. It stands as the one case it reports. The grade is unchanged.
