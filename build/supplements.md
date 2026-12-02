@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.122
+
+| Change | Cut |
+| --- | --- |
+| **A second appearance by counted reads, of a second element, and it is brief** (Q-001). The survey's delta, counted in the ten metatranscriptomes of the two donors it was assembled in: in one donor, two samples counted and found empty, then 1,848 fragments two weeks later, six fragments six weeks after that, and none later. It falls on the day of the other donor's densest sample; on the other date the two share, that donor holds 563 fragments and this one none. It adds an event and no rate, since the element was counted in two donors of 104, and it is what arrival gives under either picture | neutral |
+| The other first assembly of that element was not an appearance: 563 fragments six weeks before it. Of the four first assemblies in the cohort, three are now known not to be appearances and one is, which is what version 5.118 said of a catalogue made from assemblies | neutral |
+| All five expectations of version 5.119 held, one of them on six fragments; four were not bold. Nineteen read files agree with the archive; thirteen attempts ended short and were repeated whole | neutral |
+
 #### Version 5.121
 
 | Change | Cut |
@@ -2282,7 +2290,7 @@ So the question survives in a form two steps narrower than it was first written:
 - [x] Reads counted in a sample of the runs of donors the survey reports as without the element, and in the nine zeros of its table not yet examined (version 5.97: the zeros were ten; one held two fragments and one loss moved; none of thirty donors holds a fragment)
 - [ ] Detection floor measured by matched-matrix spike-in dilution
 - [x] A first catalogue of the whole class from the survey's own assemblies, with the test of the restated hit of step 11 applied to it (designed in version 5.117; run in version 5.118: two clusters, four first assemblies, and neither of the two that can be checked is an appearance)
-- [ ] The reads of the second cluster counted in the ten metatranscriptomes of the two donors it was assembled in, by the rule of version 5.79
+- [x] The reads of the second cluster counted in the ten metatranscriptomes of the two donors it was assembled in, by the rule of version 5.79 (version 5.122: in the first sample of one donor; an appearance and a loss in the other)
 - [ ] Per-visit catalogue built with the circularity and strand-co-occurrence detector
 - [ ] Appearance and loss rates fitted with detection probability as a separate parameter
 - [ ] Each appearance tested for a precursor that itself replicated
@@ -2572,6 +2580,43 @@ Written on 2 December 2026. The catalogue of version 5.118 holds two first assem
 - **D5.** Fewer than one kept fragment in ten is a read of a relative.
 
 **What it cannot show.** Whether one date in two donors of one site is a shared batch, if both donors hold the element on other dates too: no batch is in the tables held. And an element below one fragment in a sample: for each empty sample the program gives how many fragments the content of the donor's first positive sample would have put there.
+
+#### Version 5.122: the reads of the second element. One of its two first assemblies is an appearance, and the element is gone again within five months
+
+Fetched and counted on 2 December 2026 after the design and the expectations of version 5.119 were committed and pushed; the saved run is `analysis/obelisk-appearance/reads-delta/results.txt`. Nineteen read files of the ten runs, each with the archive's size and MD5.
+
+| Run | Donor | Date | Reads | Fragments with a 31-mer of the element | Of them the element's own | In the catalogue of version 5.118 |
+| --- | --- | --- | --- | --- | --- | --- |
+| SRR5949389 | 4016 | 2014-11-12 | 8,876,351 | 563 | 552 | before the first assembly |
+| SRR5949418 | 4016 | 2014-12-23 | 4,224,493 | 2,951 | 2,825 | assembled, the first |
+| SRR5949451 | 4016 | 2015-03-17 | 8,494,779 | 139 | 138 | nothing assembled |
+| SRR5949345 | 4016 | 2015-05-12 | 4,136,508 | 58 | 58 | nothing assembled |
+| SRR5949244 | 4016 | 2015-07-29 | 8,006,206 | 2,545 | 2,477 | assembled, the second |
+| SRR5949306 | 4022 | 2014-11-12 | 11,259,465 | 0 | 0 | before the first assembly |
+| SRR5949168 | 4022 | 2014-12-09 | 3,947,010 | 0 | 0 | before the first assembly |
+| SRR5949419 | 4022 | 2014-12-23 | 13,784,439 | 1,848 | 1,817 | assembled, the only one |
+| SRR5949183 | 4022 | 2015-02-04 | 4,008,478 | 6 | 6 | nothing assembled |
+| SRR5949365 | 4022 | 2015-05-14 | 3,242,229 | 0 | 0 | nothing assembled |
+
+| Expectation | Result | |
+| --- | --- | --- |
+| D1. Each run in which the survey assembled the element holds at least 20 fragments | 2,951, 2,545 and 1,848 | held: the seeds and the fetch work |
+| D2. In at least one donor a sample before the first assembly holds fragments | donor 4016, 563 fragments six weeks before | held |
+| D3. Of the four samples after a first assembly with nothing assembled, at least two hold fragments | three of four: 139, 58 and 6 | held |
+| D4. In donor 4022 fragments are found on a date other than 23 December 2014 | six fragments on 4 February 2015 | held, on six fragments |
+| D5. Fewer than one kept fragment in ten is a read of a relative | 237 of 8,110 | held |
+
+**In donor 4016 the first assembly was not an appearance.** The element is in the donor's first sample, and in all five, over eight and a half months. It was there six weeks before the survey first assembled it, and it was assembled in the two samples where it is densest. That is the third first assembly of four in this cohort known not to be an appearance.
+
+**In donor 4022 it is an appearance by the rule of version 5.79, and then a loss.** Two samples counted and found empty, of 11.3 and 3.9 million reads; at the content of the first positive sample they would have held about 1,500 and 530 fragments. Then 1,848 fragments two weeks after the second empty sample, six fragments six weeks later, and none fourteen weeks after that. The element came between 9 and 23 December 2014 and was nearly gone by February.
+
+**The shared date.** The appearance falls on the day of donor 4016's densest sample, at a fifth of that sample's content, in two donors whose samples carry one site letter. Two things in the counts speak against a batch shared by the two samples. On the other date the two donors share, 12 November 2014, donor 4016 holds 563 fragments and donor 4022 none in 11.3 million reads. And donor 4022 holds its six fragments on a date on which donor 4016 has no sample. Neither excludes it: no batch is in the tables held, and the expectation D4 held on six fragments.
+
+**What it adds to this question.** A second appearance by counted reads, of a second element, and like the first it is brief: the first element was in donor 3034 at one visit, absent at the next, and back as two fragments. Both elements were known beforehand and both are in another donor of the cohort at the time, which is what arrival gives under either picture. **It adds an event and no rate:** this element was counted in two donors of the 104, the two in whom it had been assembled, and the first element is in seven donors by its reads and was assembled in four.
+
+**And to step 11.** The element that appears here has a relative when hidden, and the first is an orphan. Two events test nothing.
+
+**What it does not show.** Where the element came from. Whether any of the other 102 donors holds it below what assembly sees. Whether the two samples of 23 December 2014 were prepared together. And the expectations held; four of the five were not bold.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 

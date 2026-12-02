@@ -13,4 +13,28 @@ python analysis/obelisk_delta_count.py --self-test
 
 **How the reads are kept.** By `python analysis/obelisk_fetch_count.py --element delta --work DIR RUN ...`, which fetches each read file whole from `https://ftp.sra.ebi.ac.uk/vol1/fastq/`, compares its MD5 with the archive's, keeps every read that holds an exact 31-mer of the element in `matching/RUN_M.txt` with its header line, and deletes the read file. `files.tsv` gives size and MD5 of each file as fetched, beside the archive's.
 
-**Nothing had been fetched when this was written,** on 2 December 2026: the design and what is expected are in Q-001 under version 5.119.
+~~**Nothing had been fetched when this was written,** on 2 December 2026: the design and what is expected are in Q-001 under version 5.119.~~ The result is in Q-001 under version 5.122.
+
+**What was fetched.** Nineteen read files of the ten runs, 5.80 GB, on 2 December 2026, by `python analysis/obelisk_fetch_count.py --element delta --work DIR` with the ten runs named in `analysis/obelisk_delta_count.py`. `files.tsv` gives size and MD5 of each as fetched beside the archive's own, and they agree for all nineteen. Thirteen attempts ended short or were refused by the archive and were repeated whole, never resumed. One run, SRR5949389, has a single read file in the archive and is counted on it. The read files are not kept here; the reads that hold a 31-mer of the element are, in `matching/`, and `results.txt` is the saved run.
+
+| File | SHA-256 |
+| --- | --- |
+| `matching/SRR5949168_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949168_2.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949183_1.txt` | `32ddb95f64992b9ae08a3bed14c10a5bd06199a8246d5fe27f28f1d76d43c779` |
+| `matching/SRR5949183_2.txt` | `0db63cdf4e0f361c1355e1640f5eee3a992c221b67bccb5f23565fcd6236915d` |
+| `matching/SRR5949244_1.txt` | `60c75c3be8cebde8339148d612e2f41d6b2f33973bce46a090228c5866af1063` |
+| `matching/SRR5949244_2.txt` | `fb5babc324d02cf228e9dfb64702b0b3e8e8d6bed14c76deaf998dec7c6d7f10` |
+| `matching/SRR5949306_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949306_2.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949345_1.txt` | `39f54260c2dd1781be1737d0a3975791397161cabab0a65a02b6be0cb6afe7b2` |
+| `matching/SRR5949345_2.txt` | `16fe88d14db911a12ed81b8e3d2109c0e555d50386419c827c49f03d58ca30e0` |
+| `matching/SRR5949365_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949365_2.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949389_1.txt` | `96a680decb89eb1d78f2ecc72ea5d2db01c6a969413186a72c8808ff9e36ae95` |
+| `matching/SRR5949418_1.txt` | `a33f265f7c43633aec9cf38ff5a35704d3db27886adfa092426509eebb6a863b` |
+| `matching/SRR5949418_2.txt` | `d7b2be10584040c0efc1d127e52be00f72ee452ec8c7220bc10c4c2cc957ff2c` |
+| `matching/SRR5949419_1.txt` | `ef3d1e61212502796e035563c09e27de0cda632aae4d898fa68db7fc07a10dc1` |
+| `matching/SRR5949419_2.txt` | `9a58aad99b882175e76aa6179586f0c667d495303764d3e55e7dd97c019affcc` |
+| `matching/SRR5949451_1.txt` | `59c9d8dc7001f402e925c8605f8c347b488c74d221d0f9f6c00faf4728f7f22d` |
+| `matching/SRR5949451_2.txt` | `6515425e634bb0bc77bbf22a17b593481609037518393d9946df8b9360038339` |

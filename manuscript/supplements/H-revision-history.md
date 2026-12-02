@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.122
+
+| Change | Cut |
+| --- | --- |
+| **A second appearance by counted reads, of a second element, and it is brief** (Q-001). The survey's delta, counted in the ten metatranscriptomes of the two donors it was assembled in: in one donor, two samples counted and found empty, then 1,848 fragments two weeks later, six fragments six weeks after that, and none later. It falls on the day of the other donor's densest sample; on the other date the two share, that donor holds 563 fragments and this one none. It adds an event and no rate, since the element was counted in two donors of 104, and it is what arrival gives under either picture | neutral |
+| The other first assembly of that element was not an appearance: 563 fragments six weeks before it. Of the four first assemblies in the cohort, three are now known not to be appearances and one is, which is what version 5.118 said of a catalogue made from assemblies | neutral |
+| All five expectations of version 5.119 held, one of them on six fragments; four were not bold. Nineteen read files agree with the archive; thirteen attempts ended short and were repeated whole | neutral |
+
 #### Version 5.121
 
 | Change | Cut |

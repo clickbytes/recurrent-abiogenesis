@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **40 questions are open**, with 147 of their 197 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
+- **40 questions are open**, with 146 of their 197 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 25 | 89 |
+| data | public data, published literature, or this repository itself | 25 | 88 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -229,7 +229,6 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 - Not done:
   - Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
   - Detection floor measured by matched-matrix spike-in dilution
-  - The reads of the second cluster counted in the ten metatranscriptomes of the two donors it was assembled in, by the rule of version 5.79
   - Per-visit catalogue built with the circularity and strand-co-occurrence detector
   - Appearance and loss rates fitted with detection probability as a separate parameter
   - Each appearance tested for a precursor that itself replicated
@@ -957,6 +956,7 @@ Every method has a level under which a thing that is present reads as absent. A 
   - In one donor a sample counted and found empty in 15 million reads was followed by a detection three months later. `questions/Q-001.md`: "a sample counted and found empty was followed by a detection in a donor already known to carry the element"
   - The test for a host of the one element followed would have missed an organism seen in eight tenths of the samples two times in three. `questions/Q-017.md`: "A table of organisms lists what its method detects, and a host at the abundance this element has may be under it."
   - A first assembly of an element in a donor followed samples in which the survey's own count of reads already had it, in both cases that could be checked. `questions/Q-001.md`: "what assembly records as a first is a crossing of its own threshold"
+  - A second element was counted at 563 fragments in a sample six weeks before the sample in which it was first assembled. `questions/Q-001.md`: "It was there six weeks before the survey first assembled it"
 - Looked for across the sources: in part. Computed for every run of the measurement made here (analysis/obelisk_power.py). Not stated by, and not computed for, the surveys the clues cite.
 - What would check it: For each cited absence: the depth of the run and the level it could have shown. Needs data.
 
@@ -1416,6 +1416,7 @@ A rate from one event, a fraction from six cases: the interval is wide and the n
 - On record here:
   - The one rate measured here rests on a single event. `questions/Q-001.md`: "From one event the rate is"
   - The one appearance measured here is of a lineage that would have counted as an orphan; one element chosen in advance cannot be read as a share. `questions/Q-049.md`: "It is one element, chosen because it was known, and it tests nothing."
+  - A second appearance was counted in the two donors chosen because the element had been assembled in them; with no count in the other 102 it has no denominator. `questions/Q-001.md`: "It adds an event and no rate:"
 - Looked for across the sources: in part. The one rate measured here is quoted with its exact interval and never alone.
 - What would check it: More events, which means more donors and more dates than any deposit read here holds. Needs data.
 

@@ -1,0 +1,27 @@
+The element: cluster 000005 of the survey's table, 7 sequences, 2748 seeds of 31 nucleotides.
+Read files: 19, of 10 runs; size and MD5 as fetched differ from the archive's for 0.
+Counted on one read file, because the archive holds one: SRR5949389.
+
+  run         donor  date        reads      mates kept   fragments  the element's own  content    in the catalogue
+  SRR5949389  4016   2014-11-12  8876351    563/-        563        552                6.34e-05   before the first assembly
+  SRR5949418  4016   2014-12-23  4224493    2951/2903    2951       2825               6.99e-04   assembled: the first
+  SRR5949451  4016   2015-03-17  8494779    139/138      139        138                1.64e-05   between the two assemblies
+  SRR5949345  4016   2015-05-12  4136508    58/58        58         58                 1.40e-05   between the two assemblies
+  SRR5949244  4016   2015-07-29  8006206    2544/2510    2545       2477               3.18e-04   assembled: the second
+  SRR5949306  4022   2014-11-12  11259465   0/0          0          0                  0.00e+00   before the first assembly
+  SRR5949168  4022   2014-12-09  3947010    0/0          0          0                  0.00e+00   before the first assembly
+  SRR5949419  4022   2014-12-23  13784439   1845/1840    1848       1817               1.34e-04   assembled: the only one
+  SRR5949183  4022   2015-02-04  4008478    6/6          6          6                  1.50e-06   after the assembly
+  SRR5949365  4022   2015-05-14  3242229    0/0          0          0                  0.00e+00   after the assembly
+
+By the rule of version 5.79, counting every fragment that holds a 31-mer of the element:
+  donor 4016: first detected 2014-11-12 (SRR5949389, 563 fragments): present at the first sample.
+      after it: 2014-12-23 2951, 2015-03-17 139, 2015-05-12 58, 2015-07-29 2545
+  donor 4022: first detected 2014-12-23 (SRR5949419, 1848 fragments): appearance. Before it, counted and empty: 2014-11-12: 1509.5 expected at the content of the first positive, chance of none 0.00; 2014-12-09: 529.2 expected at the content of the first positive, chance of none 0.00.
+      after it: 2015-02-04 6, 2015-05-14 0
+
+By the rule of version 5.79, counting only the fragments that are the element's own:
+  donor 4016: first detected 2014-11-12 (SRR5949389, 552 fragments): present at the first sample.
+      after it: 2014-12-23 2825, 2015-03-17 138, 2015-05-12 58, 2015-07-29 2477
+  donor 4022: first detected 2014-12-23 (SRR5949419, 1817 fragments): appearance. Before it, counted and empty: 2014-11-12: 1484.2 expected at the content of the first positive, chance of none 0.00; 2014-12-09: 520.3 expected at the content of the first positive, chance of none 0.00.
+      after it: 2015-02-04 6, 2015-05-14 0

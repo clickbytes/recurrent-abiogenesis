@@ -553,6 +553,11 @@
         "file": "questions/Q-001.md",
         "phrase": "what assembly records as a first is a crossing of its own threshold",
         "says": "A first assembly of an element in a donor followed samples in which the survey's own count of reads already had it, in both cases that could be checked."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "It was there six weeks before the survey first assembled it",
+        "says": "A second element was counted at 563 fragments in a sample six weeks before the sample in which it was first assembled."
       }
     ],
     "looked_for": "in part",
@@ -1542,6 +1547,11 @@
         "file": "questions/Q-049.md",
         "phrase": "It is one element, chosen because it was known, and it tests nothing.",
         "says": "The one appearance measured here is of a lineage that would have counted as an orphan; one element chosen in advance cannot be read as a share."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "It adds an event and no rate:",
+        "says": "A second appearance was counted in the two donors chosen because the element had been assembled in them; with no count in the other 102 it has no denominator."
       }
     ],
     "looked_for": "in part",

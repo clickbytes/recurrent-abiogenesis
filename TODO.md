@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.121**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.122**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1332,10 +1332,15 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 ## After the catalogue by assembly (version 5.118)
 
-- **[designed in version 5.119, with five expectations; expected and not yet fetched: `python analysis/obelisk_fetch_count.py --element delta --work DIR` with the ten runs named in `analysis/obelisk_delta_count.py`, then `python analysis/obelisk_delta_count.py`]** The reads of the second cluster, delta, counted in the ten metatranscriptomes of donors 4016 and 4022, by the rule of version 5.79, with a prediction first. Its two first assemblies fall on one date in two donors of one site, and nothing held says whether the samples before them were empty.
+- **[done in version 5.122: in the first sample of one donor; an appearance and a loss in the other; all five expectations held]** The reads of the second cluster, delta, counted in the ten metatranscriptomes of donors 4016 and 4022, by the rule of version 5.79, with a prediction first. Its two first assemblies fall on one date in two donors of one site, and nothing held says whether the samples before them were empty.
 - **[work] The catalogue by counted reads for the class,** which is what step 11 needs: every cluster in every sample. In this cohort the class is two clusters by assembly; what counting reads of all 1,744 would find is not known, and it means reading all 762 metatranscriptomes.
 
 ## After the four sources were read through (version 5.120)
 
 - **[work] The supplements of the six sources of the rows taken from the second manuscript.** None was read. Three hold the figures and videos their texts point to, and one the data of its paper.
 - **[for the author] The second manuscript's two days for the longer RNA are in its source.** Version 5.109 recorded them as differing; that was this record's error and is withdrawn (Q-036, version 5.120).
+
+## After the reads of the second element (version 5.122)
+
+- **[work] The second element in the other 102 donors.** It was counted in the two donors it was assembled in. The first element is in seven donors by its reads and was assembled in four, so donors that hold the second below what assembly sees are to be expected and were not looked for. Without them there is no denominator and no rate.
+- **[access] Whether the two samples of 23 December 2014 were prepared together.** The batch of a sample is not in the archive's table held here; the cohort's own metadata may have it.
