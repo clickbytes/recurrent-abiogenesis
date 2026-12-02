@@ -10,6 +10,12 @@ Three kinds of item, marked throughout:
 
 ---
 
+## A branch that holds corrections the main line does not (found 2 December 2026)
+
+- **[work]** `research/sampling-phase-and-object-records` (remote only, ten commits, based on version 5.61) was checked when the branches were brought level and **left unmerged**. It is not a side line that can simply stay: it holds corrections of 1 December 2026 that this line lacks. Clue 11.6 is corrected there from the full text of its source (generation time from months to tens of years over 0 to 7 m, the old sentence struck, `statement: found`) and here still reads `found in part`; Section 3 and Section 14 carry the same correction; Section 25 there strikes the reading of the three ribosome half-lives as a measured coupling, because dilution changes the chemical matrix as well as microbial abundance; Q-005 there has an archive check and a prediction with its result (833 wells, 81 without a kingdom). Also absent here: `analysis/activity_wells.py` with its workbook, three analyses and four reports under `research/functional-memory/`, and the `sampling-cadence` model. A trial merge conflicts in seven files besides the generated ones: `claims/clue-11.06.md`, Section 19, `manuscript/EXPECT.json`, `questions/Q-026.md`, `questions/Q-033.md`, `analysis/README.md`, `OPEN_QUESTIONS.md`. It wants a pass of its own, corrections first.
+
+---
+
 ## Lead article and blind review (D-0043)
 
 - **[done]** The author selected *Steps towards life* for development and publication preparation. The other manuscript remains the separate record of the research programme.
