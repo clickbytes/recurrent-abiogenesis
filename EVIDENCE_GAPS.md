@@ -364,7 +364,7 @@ Every clue, register record and entry of the index says whether its statement wa
 | | found | found in part | differs | not found | not compared |
 | --- | --- | --- | --- | --- | --- |
 | Clues | 48 | 30 | 0 | 0 | 3 |
-| Register records | 5 | 11 | 1 | 1 | 3 |
+| Register records | 5 | 12 | 0 | 1 | 3 |
 | Entries of the index of objects | 26 | 8 | 0 | 0 | 18 |
 
 ### The 33 clues not found whole
@@ -450,7 +450,7 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Compared in version 5.33 with the abstracts of `roth2014` and `weinberg2015`, retrieved for this pass. Found: "Nearly 2,700 twister ribozymes were identified", present "in many species of bacteria and eukarya", which is RC in a weaker form than the record's; and three further classes, "twister sister, pistol and hatchet". Not in the abstracts: the size of 40 to 70 nucleotides, level 3, and whether the discovery was…
 - **P1** (found in part). Obelisks
   - Against the source: Compared in version 5.33 with the abstract of `zheludev2024`. Found: that they are "a class of heritable RNA elements", that they "form their own phylogenetic group without detectable similarity to known biological agents", and that "We establish Streptococcus sanguinis as a cellular host of a specific obelisk", which is why the record carries no HU. Not in the abstract: the size range of 730 to 1340 nucleotides,…
-- **P2** (differs). Ambiviruses
+- **P2** (found in part). Ambiviruses
   - Against the source: Compared in version 5.33 with the abstract of `forgia2023`. The record's HU, no replicative host demonstrated, is not what the source reports. The title of the paper is "Hybrids of RNA viruses and viroid-like elements replicate in fungi", and the abstract says "fungal ambiviruses are viroid-like elements that undergo rolling circle replication and encode their own viral RdRp". Replication in fungi is reported as…
 - **P3** (found in part). Zeta viruses
   - Against the source: Compared in version 5.33 with the abstract of `zetabetaviroid2026`, a preprint, retrieved for this pass. Found, and it is why the level is 2-3 and not 3: "Existence of both circular RNA polarity strands, absence of DNA forms, and self-cleavage activity of ribozymes were experimentally confirmed for both zeta viruses and betaviroid-like RNAs, providing data consistent with symmetric rolling-circle replication"; and…

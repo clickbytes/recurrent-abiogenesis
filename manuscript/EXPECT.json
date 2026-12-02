@@ -27,9 +27,9 @@
   "register": {
     "total": 21,
     "natural": 16,
-    "host_unknown": 7,
+    "host_unknown": 6,
     "phrases": [
-      "Seven of the sixteen natural records carry the host-unknown flag HU",
+      "Six of the sixteen natural records carry the host-unknown flag HU",
       "No system in this paper's register reaches level 4",
       "not one of them reaches abiogenesis in the strong sense"
     ],
@@ -54,8 +54,8 @@
       },
       "record": {
         "found": 5,
-        "found in part": 11,
-        "differs": 1,
+        "found in part": 12,
+        "differs": 0,
         "not found": 1,
         "not compared": 3
       },
@@ -70,7 +70,7 @@
     "phrases": [
       "found for 48, found in part for 30 and not compared for 3",
       "Of the six clues that discriminate, four are found and two found in part",
-      "the statement is found for 5, found in part for 11, differs for 1, not found for 1 and not compared for 3",
+      "the statement is found for 5, found in part for 12, differs for 0, not found for 1 and not compared for 3",
       "the statement is found for 26, found in part for 8 and not compared for 18"
     ]
   },

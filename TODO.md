@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-289 open: 39 decide, 13 blocked, 237 work. 285 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+288 open: 39 decide, 13 blocked, 236 work. 284 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (39)
 
@@ -70,7 +70,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (237)
+## Work that can be done (236)
 
 - [**T-0326**](tasks/T-0326.md) [data] The rebuild of the repository's form: what is done and what is left (D-0044, D-0045)
 - [**T-0325**](tasks/T-0325.md) [data] The popular summary takes rows about tooling for the project's errors, and reads as a report
@@ -166,7 +166,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0187**](tasks/T-0187.md) [data] The question index gives an opening only where a question has no Where it stands
 - [**T-0186**](tasks/T-0186.md) [data] to_html has no case for a fenced block, a blockquote or an image inside a record body
 - [**T-0185**](tasks/T-0185.md) [data] The print of the reading edition and the history were not looked at
-- [**T-0184**](tasks/T-0184.md) [data] Record P2: the source reports replication in fungi and the record says no replicative host is demonstrated
 - [**T-0183**](tasks/T-0183.md) [data] Record R1 rests on a review that holds neither its size nor its level
 - [**T-0182**](tasks/T-0182.md) [data] Record R2's size
 - [**T-0181**](tasks/T-0181.md) [data] Record M2's second source, salehiashtiani2006, has no abstract at Europe PMC under its title
@@ -310,4 +309,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 - [**T-0001**](tasks/T-0001.md) [data] The second, blind grading
 
-Not listed: 15 done, 0 dropped, 22 superseded.
+Not listed: 16 done, 0 dropped, 22 superseded.
