@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Reads of Obelisk-alpha counted in four runs, against the survey's table.
+"""Reads of Obelisk-alpha counted in 47 runs, against the survey's table.
+
+(Four runs in version 5.18, three more in 5.20, and forty in the version that records the third
+test and the second stage of the sample of donors: THIRD and FOURTH below.)
 
 Question Q-001. The appearance count of analysis/obelisk_appearance.py rests on
 a 0 in the survey's per-sample table being an absence, and version 5.17 showed
@@ -50,6 +53,48 @@ RUNS = [("SRR5949120", "2071", "positive, the control", 49),
         ("SRR5949284", "2025", "0 in the table; loss and the return", 0),
         ("SRR5949586", "2071", "0 in the table; a loss", 0),
         ("SRR5950377", "3034", "0 in the table; a loss", 0)]
+
+# The third test, predicted in version 5.79 before any of its read files was fetched: ten zeros of the
+# survey's table, and one run each of six donors the table does not list. run, donor, date, role.
+THIRD = [("SRR5950426", "2068", "2015-10-05", "control: a zero with depth in the variant file"),
+         ("SRR5950375", "2071", "2015-09-16", "a zero after the loss"),
+         ("SRR5950383", "2071", "2016-01-19", "a zero after the loss"),
+         ("SRR5963925", "2071", "2016-01-27", "a zero after the loss"),
+         ("SRR5950464", "2071", "2016-02-02", "a zero after the loss"),
+         ("SRR5950281", "2071", "2016-02-29", "a zero after the loss"),
+         ("SRR5950429", "2071", "2016-07-06", "a zero after the loss"),
+         ("SRR5949267", "3034", "2015-06-23", "the zero before the examined zero"),
+         ("SRR5950332", "3034", "2015-12-11", "a zero after the loss"),
+         ("SRR5950460", "3034", "2016-02-02", "a zero after the loss"),
+         ("SRR5950270", "2079", "2015-11-03", "a donor the table does not list"),
+         ("SRR5949424", "3009", "2015-01-06", "a donor the table does not list"),
+         ("SRR5950295", "2083", "2016-06-28", "a donor the table does not list"),
+         ("SRR5949484", "3006", "2014-11-25", "a donor the table does not list"),
+         ("SRR5949159", "3001", "2014-08-05", "a donor the table does not list"),
+         ("SRR5950289", "2085", "2016-06-01", "a donor the table does not list")]
+
+# The second stage of the sample of donors, drawn and predicted in version 5.94 before any count of
+# either stage was seen: the deepest run of each of 24 further donors the table does not list.
+FOURTH = [("SRR5949417", "3002", "2015-01-06"), ("SRR5949130", "6009", "2015-04-28"),
+          ("SRR5950321", "3031", "2015-11-23"), ("SRR5949470", "2014", "2014-08-13"),
+          ("SRR5950445", "2072", "2016-02-17"), ("SRR5950366", "4031", "2015-12-01"),
+          ("SRR5949410", "3015", "2015-07-08"), ("SRR5949243", "4040", "2015-08-04"),
+          ("SRR5949382", "6017", "2015-04-03"), ("SRR5950451", "6028", "2015-10-08"),
+          ("SRR5949502", "3030", "2015-07-28"), ("SRR5949539", "4024", "2015-01-27"),
+          ("SRR5950327", "4043", "2015-11-20"), ("SRR5949328", "2027", "2014-12-17"),
+          ("SRR5950339", "3037", "2015-09-10"), ("SRR5950458", "2097", "2016-02-08"),
+          ("SRR5949378", "5009", "2015-03-31"), ("SRR5949278", "2042", "2014-09-03"),
+          ("SRR5950318", "6035", "2016-06-29"), ("SRR5949286", "2041", "2014-08-28"),
+          ("SRR5949295", "5013", "2015-04-09"), ("SRR5950387", "6033", "2016-01-05"),
+          ("SRR5949156", "4008", "2014-08-05"), ("SRR5949341", "4030", "2015-05-12")]
+
+# Runs counted on one read file, each with the reason. A fragment of such a run is seen only if the
+# mate that was read holds a 31-mer of the element, so its count is a lower floor than a paired run's.
+ONE_FILE = {"SRR5949424": "the archive holds one read file for this run",
+            "SRR5949378": "the archive holds one read file for this run",
+            "SRR5950339": "the archive holds one read file for this run",
+            "SRR5950451": "the archive holds one read file for this run",
+            "SRR5950270": "the archive lists a second read file and serves none at its address"}
 
 
 def reverse_complement(s):
@@ -103,10 +148,24 @@ def element_kmers(sequence, seeds):
     return sum(1 for i in range(len(sequence) - K + 1) if sequence[i:i + K] in seeds)
 
 
-def count(run, seeds):
+def count(run, seeds, data=None, one_file=None):
+    """Kept reads of one run: ([mate 1, mate 2], fragments, fewest element 31-mers in a kept read).
+
+    A run recorded as counted on one file gives None for its second mate; a second file found for
+    such a run, or a file missing for any other, stops the count."""
+    data = DATA if data is None else data
+    one_file = ONE_FILE if one_file is None else one_file
     mates, fragments, weakest = [], set(), None
     for mate in ("1", "2"):
-        reads = kept_reads(os.path.join(DATA, "matching", "%s_%s.txt" % (run, mate)))
+        path = os.path.join(data, "matching", "%s_%s.txt" % (run, mate))
+        if mate == "2" and run in one_file:
+            if os.path.exists(path):
+                raise SystemExit("%s: a second file is kept for a run recorded as counted on one" % run)
+            mates.append(None)
+            continue
+        if not os.path.exists(path):
+            raise SystemExit("%s_%s: no kept file, and the run is not recorded as counted on one" % (run, mate))
+        reads = kept_reads(path)
         good = 0
         for header, sequence in reads:
             if set(sequence) - set("ACGTN"):
@@ -130,6 +189,13 @@ def files_agree():
     head, rows = rows[0], rows[1:]
     bad = [r for r in rows if dict(zip(head, r))["bytes_fetched"] != dict(zip(head, r))["bytes_archive"]
            or dict(zip(head, r))["md5_fetched"] != dict(zip(head, r))["md5_archive"]]
+    # every run that is counted has a row for each file it is counted on, and no other
+    have = sorted((dict(zip(head, r))["run"], dict(zip(head, r))["mate"]) for r in rows)
+    want = sorted((run, mate) for run in [r[0] for r in RUNS + THIRD + FOURTH]
+                  for mate in (("1",) if run in ONE_FILE else ("1", "2")))
+    if have != want:
+        raise SystemExit("files.tsv and the runs counted differ: %s"
+                         % sorted(set(have) ^ set(want)))
     return len(rows), bad
 
 
@@ -184,6 +250,90 @@ def report():
         print("  %-48s %s" % (text, "held" if held else "FAILED"))
     print("  %-48s %d fragments" % ("SRR5949586, on which no prediction was made:",
                                     result["SRR5949586"]))
+
+    def show(mate):
+        return "%6s" % ("-" if mate is None else mate)
+
+    print("\nThe third test, predicted in version 5.79 before any of its read files was fetched:")
+    print("  run         donor  date        role                                            "
+          "mate 1  mate 2  pairs")
+    third = {}
+    for run, donor, when, role in THIRD:
+        mates, pairs, _weakest = count(run, seeds)
+        third[run] = pairs
+        print("  %s  %s   %s  %-46s  %s  %s  %5d" % (run, donor, when, role, show(mates[0]), show(mates[1]), pairs))
+    for run in sorted(ONE_FILE):
+        print("  %s is counted on one read file: %s." % (run, ONE_FILE[run]))
+    control = third["SRR5950426"]
+    later_2071 = [r for r, d, _w, role in THIRD if d == "2071"]
+    zeros_3034 = [r for r, d, _w, role in THIRD if d == "3034"]
+    unlisted = [r for r, _d, _w, role in THIRD if role == "a donor the table does not list"]
+    held_2071 = [r for r in later_2071 if third[r]]
+    held_3034 = [r for r in zeros_3034 if third[r]]
+    held_six = [r for r in unlisted if third[r]]
+    parts = [("1. the control holds at least one fragment", control >= 1, "%d fragments" % control),
+             ("2. donor 2071, six later zeros: at most one holds a fragment", len(held_2071) <= 1,
+              "%d of %d hold one%s" % (len(held_2071), len(later_2071),
+                                      ": " + ", ".join(held_2071) if held_2071 else "")),
+             ("3. donor 3034, three zeros: none holds a fragment", not held_3034,
+              "%d of %d hold one%s" % (len(held_3034), len(zeros_3034),
+                                      ": " + ", ".join(held_3034) if held_3034 else "")),
+             ("4. six donors the table does not list: none holds a fragment", not held_six,
+              "%d of %d hold one%s" % (len(held_six), len(unlisted),
+                                      ": " + ", ".join(held_six) if held_six else ""))]
+    for text, held, detail in parts:
+        print("  %-62s %-6s %s" % (text, "held" if held else "FAILED", detail))
+
+    # Added after the count was seen, and so exploratory: whose version of the element the two
+    # fragments of SRR5950332 carry. A read's 31-mers that are not the reference's are its variants.
+    def kmers_of(run):
+        out = set()
+        for mate in ("1", "2"):
+            path = os.path.join(DATA, "matching", "%s_%s.txt" % (run, mate))
+            if os.path.exists(path):
+                for _header, sequence in kept_reads(path):
+                    for i in range(len(sequence) - K + 1):
+                        out.add(sequence[i:i + K])
+                        out.add(reverse_complement(sequence[i:i + K]))
+        return out
+
+    others = [("this donor's positive sample of August 2015 (SRR5949435)", kmers_of("SRR5949435")),
+              ("donor 2071 (SRR5949120)", kmers_of("SRR5949120")),
+              ("donor 2025 (SRR5949284)", kmers_of("SRR5949284")),
+              ("donor 2068 (SRR5950426)", kmers_of("SRR5950426"))]
+    print("\nExploratory, added after the count was seen: the two fragments in SRR5950332 (donor 3034,")
+    print("11 December 2015), mate by mate. For each: its 31-mers that are the reference's and those that")
+    print("are not, and how many of each occur in the kept reads of four other samples.")
+    for mate in ("1", "2"):
+        for header, sequence in kept_reads(os.path.join(DATA, "matching", "SRR5950332_%s.txt" % mate)):
+            kmers = [sequence[i:i + K] for i in range(len(sequence) - K + 1)]
+            ref = [k for k in kmers if k in seeds]
+            var = [k for k in kmers if k not in seeds]
+            print("  %s/%s: %d the reference's, %d not" % (fragment(header), mate, len(ref), len(var)))
+            for name, held_there in others:
+                print("      %-58s %2d of the reference's, %2d of the others"
+                      % (name, sum(k in held_there for k in ref), sum(k in held_there for k in var)))
+    print("One mate of one fragment shares variants with this donor's own earlier sample and with no other")
+    print("sample counted, which is what presence in the donor predicts. The earlier sample holds 11")
+    print("fragments and covers little of the element, so most of the comparison cannot be made. A stray")
+    print("read from this donor's own earlier library is not excluded: the archive's read names do not")
+    print("carry the run and the lane.")
+
+    print("\nThe second stage of the sample of donors, drawn and predicted in version 5.94 before any")
+    print("count of either stage was seen: the deepest run of each of 24 further unlisted donors.")
+    print("  run         donor  date        mate 1  mate 2  pairs")
+    fourth = {}
+    for run, donor, when in FOURTH:
+        mates, pairs, _weakest = count(run, seeds)
+        fourth[run] = pairs
+        print("  %s  %s   %s  %s  %s  %5d" % (run, donor, when, show(mates[0]), show(mates[1]), pairs))
+    held_24 = [r for r in fourth if fourth[r]]
+    print("  %-62s %-6s %s" % ("none of the 24 holds a fragment", "held" if not held_24 else "FAILED",
+                               "%d of %d hold one%s" % (len(held_24), len(fourth),
+                                                       ": " + ", ".join(held_24) if held_24 else "")))
+    print("Of the 30 donors the survey's table does not list, asked once each: %d hold at least one"
+          % (len(held_six) + len(held_24)))
+    print("fragment of the element in the run asked.")
     return 0
 
 
@@ -201,6 +351,34 @@ def self_test():
               ("a read shorter than 31 cannot match", element_kmers(ref[:30], seeds) == 0),
               ("both header styles give one fragment",
                fragment("@SRR1.7/1") == fragment("@SRR1.7/2") == fragment("@SRR1.7 7 length=101"))]
+    # a run counted on one read file, and a run whose second file is simply missing
+    import shutil
+    import tempfile
+    work = tempfile.mkdtemp()
+    try:
+        os.mkdir(os.path.join(work, "matching"))
+        for name in ("ONE_1.txt", "PAIR_1.txt"):
+            with io.open(os.path.join(work, "matching", name), "w", encoding="utf-8", newline="\n") as fh:
+                fh.write("@X.1/1\n" + inside + "\n")
+        mates, pairs, weakest = count("ONE", seeds, data=work, one_file={"ONE": "constructed"})
+        checks.append(("a run recorded as counted on one file is counted on it",
+                       (mates, pairs, weakest) == ([1, None], 1, 10)))
+        try:
+            count("PAIR", seeds, data=work, one_file={})
+            stopped = False
+        except SystemExit:
+            stopped = True
+        checks.append(("a run with a file missing and no record of why is refused", stopped))
+        with io.open(os.path.join(work, "matching", "ONE_2.txt"), "w", encoding="utf-8", newline="\n") as fh:
+            fh.write("")
+        try:
+            count("ONE", seeds, data=work, one_file={"ONE": "constructed"})
+            stopped = False
+        except SystemExit:
+            stopped = True
+        checks.append(("a second file found for a run recorded as counted on one is refused", stopped))
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
     bad = 0
     for name, good in checks:
         print("  %s %s" % ("ok  " if good else "FAIL", name))

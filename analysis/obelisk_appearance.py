@@ -116,7 +116,10 @@ def load():
         sys.path.insert(0, HERE)
     import obelisk_read_count
     seeds = obelisk_read_count.seeds_of(obelisk_read_count.reference())
-    for run, _donor, _role, _implied in obelisk_read_count.RUNS:
+    # Forty more were counted for the third test and the second stage of the sample of donors
+    # (versions 5.79 and 5.94): the rest of the table's zeros, and one run each of thirty donors
+    # the table does not list.
+    for run in [r[0] for r in obelisk_read_count.RUNS + obelisk_read_count.THIRD + obelisk_read_count.FOURTH]:
         runs[run]["pairs_counted"] = obelisk_read_count.count(run, seeds)[1]
     return runs, listed, unknown
 
@@ -177,6 +180,34 @@ def poisson_interval(k, level=0.95):
 
 
 FIRST_TEST = ("SRR5949120", "SRR5949435", "SRR5949222", "SRR5949148")
+# the seven runs counted by version 5.20: those four and the three the return and the losses rested on
+SEVEN = FIRST_TEST + ("SRR5949284", "SRR5949586", "SRR5950377")
+
+
+def by_rule(by):
+    """Appearances and losses by the rule fixed in version 5.79, before the third test was fetched.
+
+    An appearance is a first detection in a donor preceded by a sample in which the reads were
+    counted and none found; a loss is a last detection followed by such a sample. A detection is a
+    positive of the table, depth in the variant file, or a fragment counted in the run. Returns
+    ([(donor, the empty sample before, the first detection)], [(donor, the last detection, the empty
+    sample after)]).
+    """
+    def present(r):
+        return r["content"] > 0 or r.get("variant_sites", 0) > 0 or r.get("pairs_counted", 0) > 0
+
+    appearances, losses = [], []
+    for donor, rows in sorted(by.items()):
+        seen = [r for r in rows if present(r)]
+        if not seen:
+            continue
+        before = [r for r in rows if r["date"] < seen[0]["date"]]
+        after = [r for r in rows if r["date"] > seen[-1]["date"]]
+        if before and before[-1].get("pairs_counted") == 0:
+            appearances.append((donor, before[-1], seen[0]))
+        if after and after[0].get("pairs_counted") == 0:
+            losses.append((donor, seen[-1], after[0]))
+    return appearances, losses
 
 
 def analyse(by, min_reads=0, evidence=("variant", "reads")):
@@ -192,6 +223,8 @@ def analyse(by, min_reads=0, evidence=("variant", "reads")):
                 or ("variant" in evidence and r.get("variant_sites", 0) > 0)
                 or ("reads" in evidence and r.get("pairs_counted", 0) > 0)
                 or ("reads-first" in evidence and r["run"] in FIRST_TEST
+                    and r.get("pairs_counted", 0) > 0)
+                or ("reads-seven" in evidence and r["run"] in SEVEN
                     and r.get("pairs_counted", 0) > 0))
 
     appear, lose, risk_n, risk_days, pairs = [], [], 0, 0, 0
@@ -329,10 +362,40 @@ def report():
     print("\nThe same count under what earlier versions knew:")
     for label, evidence in (("every 0 of the table an absence (version 5.16)", ()),
                             ("the variant file honoured (version 5.17)", ("variant",)),
-                            ("and the reads of four runs (version 5.18)", ("variant", "reads-first"))):
+                            ("and the reads of four runs (version 5.18)", ("variant", "reads-first")),
+                            ("and the reads of seven runs (version 5.20)", ("variant", "reads-seven"))):
         ap, lo_, n, d, _ = analyse(by, evidence=evidence)
         print("  %-48s %d appearances, %d losses, %d intervals at risk, %.1f donor-years."
               % (label, len(ap), len(lo_), n, d / 365.25))
+
+    def what(r):
+        if r["content"] > 0:
+            return "content %.2e in the table" % r["content"]
+        if r.get("pairs_counted", 0) > 0:
+            return "%d fragments counted, 0 in the table" % r["pairs_counted"]
+        return "depth in the variant file, 0 in the table"
+
+    rule_appear, rule_lose = by_rule(by)
+    print("\nBy the rule fixed in version 5.79, before the third test was fetched (an appearance is a")
+    print("first detection in a donor preceded by a sample counted and found empty; a loss is a last")
+    print("detection followed by such a sample):")
+    print("  appearances: %d" % len(rule_appear))
+    for donor, a, b in rule_appear:
+        print("    donor %s  %s (%s, 0 fragments of %d reads) -> %s (%s)"
+              % (donor, a["date"], a["run"], a["reads"], b["date"], what(b)))
+    print("  losses: %d" % len(rule_lose))
+    for donor, a, b in rule_lose:
+        print("    donor %s  %s (%s) -> %s (%s, 0 fragments of %d reads)"
+              % (donor, a["date"], what(a), b["date"], b["run"], b["reads"]))
+    lo, hi = poisson_interval(len(rule_appear))
+    print("  the bound: at most %.3f appearances per donor-year at 95 percent (%d in %.1f donor-years"
+          % (hi / years, len(rule_appear), years))
+    print("  at risk; exact Poisson, written as a bound and with no central value).")
+    unlisted = [r for r in runs.values() if "pairs_counted" in r and r["donor"] not in
+                {runs[x]["donor"] for x in listed}]
+    print("  donors the table does not list, asked once each in their deepest run: %d, of which %d"
+          % (len(unlisted), sum(1 for r in unlisted if r["pairs_counted"])))
+    print("  hold a fragment of the element.")
     print("\nSensitivity of the denominator to a minimum depth for the earlier sample")
     print("(the definition written beforehand gave no depth condition for a donor that")
     print("is never positive; these rows are added after seeing that, and say so):")
@@ -368,7 +431,18 @@ def self_test():
     trusted = analyse(gap, evidence=())
     # a 0 in the table with fragments counted in the run: the donor's first sample is positive
     early = {"g": [dict(r("g", 1, 10 ** 7, 0.0), pairs_counted=2), r("g", 10, 10 ** 7, 1e-5)]}
-    checks = [("a contradicted zero is neither a loss nor an appearance",
+    # the rule of version 5.79: h is lost, seen again in the reads of a zero, and lost later;
+    # i is first seen after a zero nobody counted; j after a zero counted and found empty
+    ruled = {"h": [r("h", 1, 10 ** 7, 1e-5), dict(r("h", 10, 10 ** 7, 0.0), pairs_counted=0),
+                   dict(r("h", 20, 10 ** 7, 0.0), pairs_counted=2),
+                   dict(r("h", 30, 10 ** 7, 0.0), pairs_counted=0)],
+             "i": [r("i", 1, 10 ** 7, 0.0), r("i", 10, 10 ** 7, 1e-5)],
+             "j": [dict(r("j", 1, 10 ** 7, 0.0), pairs_counted=0), r("j", 10, 10 ** 7, 1e-5)]}
+    rule_appear, rule_lose = by_rule(ruled)
+    checks = [("by the rule, a loss is counted from the last detection and not from the first zero",
+               [(d, a["run"], b["run"]) for d, a, b in rule_lose] == [("h", "h-20", "h-30")]),
+              ("by the rule, a first detection counts only after a zero that was counted",
+               [(d, a["run"], b["run"]) for d, a, b in rule_appear] == [("j", "j-1", "j-10")]),("a contradicted zero is neither a loss nor an appearance",
                held[0] == [] and held[1] == [] and held[2] == 0),
               ("the same zero, trusted, is one loss and one appearance",
                len(trusted[0]) == 1 and len(trusted[1]) == 1 and trusted[2] == 1),

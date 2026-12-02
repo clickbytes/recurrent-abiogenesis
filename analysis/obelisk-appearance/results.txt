@@ -5,16 +5,26 @@ Positive samples: 28.
 Runs in the survey's variant file: 29. Runs the table gives as 0 that have depth there: 1.
   SRR5950426  donor 2068  2015-10-05  depth at 27 of 59 called sites, at most 4  -> counted as present, content unknown
 The other 14 runs the table gives as 0 are not in the variant file. What put a run into that file is not stated, so this does not show they held no reads.
-Runs the table gives as 0 whose reads were counted in the run itself: 5.
+Runs the table gives as 0 whose reads were counted in the run itself: 15.
   SRR5949148  donor 3034  2015-07-08  0 fragments of the element  -> an absence, checked
   SRR5949222  donor 2071  2015-06-15  2 fragments of the element  -> counted as present
+  SRR5949267  donor 3034  2015-06-23  0 fragments of the element  -> an absence, checked
   SRR5949284  donor 2025  2014-08-28  9 fragments of the element  -> counted as present
   SRR5949586  donor 2071  2015-08-19  0 fragments of the element  -> an absence, checked
+  SRR5950281  donor 2071  2016-02-29  0 fragments of the element  -> an absence, checked
+  SRR5950332  donor 3034  2015-12-11  2 fragments of the element  -> counted as present
+  SRR5950375  donor 2071  2015-09-16  0 fragments of the element  -> an absence, checked
   SRR5950377  donor 3034  2015-09-17  0 fragments of the element  -> an absence, checked
-Of the table's 15 zeros, 6 have been examined against other evidence and 3 of those held reads. The other 9 are untested.
+  SRR5950383  donor 2071  2016-01-19  0 fragments of the element  -> an absence, checked
+  SRR5950426  donor 2068  2015-10-05  5 fragments of the element  -> counted as present
+  SRR5950429  donor 2071  2016-07-06  0 fragments of the element  -> an absence, checked
+  SRR5950460  donor 3034  2016-02-02  0 fragments of the element  -> an absence, checked
+  SRR5950464  donor 2071  2016-02-02  0 fragments of the element  -> an absence, checked
+  SRR5963925  donor 2071  2016-01-27  0 fragments of the element  -> an absence, checked
+Of the table's 15 zeros, 15 have been examined against other evidence and 4 of those held reads. The other 0 are untested.
 
 Consecutive sample pairs on different dates: 640.
-At risk (earlier sample has no reads of the element): 614 intervals, 68.6 donor-years.
+At risk (earlier sample has no reads of the element): 613 intervals, 68.5 donor-years.
 
 Appearances against a calibrated prior negative: 1
   donor 3034  2015-07-08 (0 of 10366532 reads) -> 2015-08-04 (content 2.58e-06, about 13 reads)  expected in the earlier sample 27  first detection in this donor; the zero was checked by counting reads
@@ -23,19 +33,33 @@ Losses against a calibrated later negative: 2
   donor 3034  2015-08-04 (content 2.58e-06) -> 2015-09-17 (0 of 15289941 reads)  expected 39; the zero was checked by counting reads
 
 Rate, per donor-year at risk (exact Poisson 95% interval):
-  all appearances as defined   1 events / 68.6 donor-years = 0.015  (0.000 to 0.081)
-  first detections only        1 events / 68.6 donor-years = 0.015  (0.000 to 0.081)
+  all appearances as defined   1 events / 68.5 donor-years = 0.015  (0.000 to 0.081)
+  first detections only        1 events / 68.5 donor-years = 0.015  (0.000 to 0.081)
 
 The same count under what earlier versions knew:
   every 0 of the table an absence (version 5.16)   4 appearances, 4 losses, 617 intervals at risk, 69.2 donor-years.
   the variant file honoured (version 5.17)         3 appearances, 3 losses, 616 intervals at risk, 69.0 donor-years.
   and the reads of four runs (version 5.18)        2 appearances, 3 losses, 615 intervals at risk, 68.9 donor-years.
+  and the reads of seven runs (version 5.20)       1 appearances, 2 losses, 614 intervals at risk, 68.6 donor-years.
+
+By the rule fixed in version 5.79, before the third test was fetched (an appearance is a
+first detection in a donor preceded by a sample counted and found empty; a loss is a last
+detection followed by such a sample):
+  appearances: 1
+    donor 3034  2015-07-08 (SRR5949148, 0 fragments of 10366532 reads) -> 2015-08-04 (content 2.58e-06 in the table)
+  losses: 2
+    donor 2071  2015-06-26 (content 6.33e-06 in the table) -> 2015-08-19 (SRR5949586, 0 fragments of 8558161 reads)
+    donor 3034  2015-12-11 (2 fragments counted, 0 in the table) -> 2016-02-02 (SRR5950460, 0 fragments of 13884537 reads)
+  the bound: at most 0.081 appearances per donor-year at 95 percent (1 in 68.5 donor-years
+  at risk; exact Poisson, written as a bound and with no central value).
+  donors the table does not list, asked once each in their deepest run: 30, of which 0
+  hold a fragment of the element.
 
 Sensitivity of the denominator to a minimum depth for the earlier sample
 (the definition written beforehand gave no depth condition for a donor that
 is never positive; these rows are added after seeing that, and say so):
-  lowest positive content observed   1.09e-06 -> at least    2748624 reads: 543 intervals, 60.6 donor-years, 1 events, rate 0.017 (0.000 to 0.092)
-  median positive content observed   1.88e-05 -> at least     159362 reads: 609 intervals, 68.3 donor-years, 1 events, rate 0.015 (0.000 to 0.082)
+  lowest positive content observed   1.09e-06 -> at least    2748624 reads: 542 intervals, 60.4 donor-years, 1 events, rate 0.017 (0.000 to 0.092)
+  median positive content observed   1.88e-05 -> at least     159362 reads: 608 intervals, 68.2 donor-years, 1 events, rate 0.015 (0.000 to 0.082)
 
 Cross-check against the deposit's per-donor summary (sheet 2 of the same table).
 Reads of the element per sample: implied here as content x archive reads; the

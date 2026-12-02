@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.96**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.97**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1202,8 +1202,8 @@ On 1 December 2026 the author asked for the probability of every standing questi
 
 ## The step of Q-001, with its power and a second stage (version 5.94)
 
-- **[running] Stage one:** the sixteen runs of version 5.79. **[running] Stage two:** 24 further donors, `python analysis/obelisk_fetch_count.py --work WORK2 SRR5949417 SRR5949130 SRR5950321 SRR5949470 SRR5950445 SRR5950366 SRR5949410 SRR5949243 SRR5949382 SRR5950451 SRR5949502 SRR5949539 SRR5950327 SRR5949328 SRR5950339 SRR5950458 SRR5949378 SRR5949278 SRR5950318 SRR5949286 SRR5949295 SRR5950387 SRR5949156 SRR5949341`. Both predictions are in Q-001 (versions 5.79 and 5.94). **Left unresolved if this stops here:** whichever stage has not finished has no count, and the kept files of an unfinished stage are not to be read as a result.
-- **[work] When both are in:** the rows of each `files_new.tsv` into `analysis/obelisk-appearance/reads/files.tsv`, the runs into the list of `analysis/obelisk_read_count.py` (which must learn that SRR5949424 has one file), and the counts set beside the parts of the two predictions.
+- **[done in version 5.97]** Both stages were fetched and counted: 75 files of forty runs; the result is in Q-001 beside the predictions of versions 5.79 and 5.94.
+- **[blocked] The second read file of SRR5950270.** The archive lists it and serves an empty directory at its address. The run is counted on its first file. Routes not tried: the same run from the SRA in its own format, which needs a tool that is not on this machine.
 
 
 ## Q-038, nested or flat: designed and predicted, not yet computed (version 5.95)
@@ -1218,3 +1218,12 @@ The variance test called two of four known cases of descent nested, so by its ow
 - **[work] A method that passes the gate.** What failed is sensitivity among distant members. Candidates, none tried: a null that keeps column and pair composition and not the composition of sequences, read beside this one; the count restricted to slowly changing columns; the agreement of the tree from one half of the columns with the tree from the other; and the full alignments in place of the curated seeds. Each is to be tried on the four controls first, and on constructed alignments before that.
 - **[work] Line 12 and conjecture W7** lean on likeness without shared sequence as a sign of repeated arrival. This result says that such an absence is also what known descent looks like at a distance. The sections are not edited in this pass, which found the gap.
 - **[work] Seen and not read:** the hammerhead family of clue 12.7 crosses the threshold at the level read (1.52, 14 sequences).
+
+
+## Q-001 after the third test (version 5.97)
+
+Four predictions held and one failed: a sample of donor 3034 counted as a zero holds two fragments, three months after a sample counted and found empty.
+
+- **[work] What the December fragments are.** One mate shares variants with the donor's own August sample and with no other sample counted. Two things would say more: the reads of the August run that hold a diverged stretch and were not kept by the exact match, and which libraries shared a sequencing run with the December one. The archive's read names do not carry the run and the lane; the submitted files or the depositors would.
+- **[work] The same pattern before the appearance.** Two empty samples and then a detection is what the one appearance rests on, and the same donor now shows that pattern without a beginning. Whether Section 4.2 should still call it an appearance is a change of wording for its own pass.
+- **[work] The exact match in a diverged copy.** Most stretches of donor 3034's reads are not the reference's. A count that allows a mismatch, beside this one, would say how much the floor loses in such a donor.

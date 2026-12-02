@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.97
+
+| Change | Cut |
+| --- | --- |
+| **The third test of the central measurement: four predictions held and one failed** (Q-001). Forty runs were counted, 36 GB, with the predictions of versions 5.79 and 5.94 committed before any was fetched. The control holds the element. In donor 2071 none of six later samples does. **In donor 3034 one of three does: two fragments on 11 December 2015, after a sample of 17 September counted and found empty in 15.3 million reads.** The loss in that donor falls as it was counted and stands, by the rule fixed beforehand, from the later date | against |
+| **A sample counted and found empty was followed by a detection in a donor already known to carry the element.** The one appearance this paper has rests on the same pattern in a donor not known to carry it. The appearance stands: the sample before it that had not been counted is empty too, in a run that would have shown a low level two times in three, which was written down before it was read | against |
+| **None of thirty donors that the survey reports as without the element holds a fragment**, each asked once in its deepest sample. It is the first check of that word in the reads. The bound is restated by the rule fixed beforehand and is unchanged: at most 0.081 per donor-year at 95 percent, now on 68.5 donor-years. All fifteen zeros of the survey's table have been examined and four held the element | neutral |
+| How exact it is, said beside the result: one read file the archive lists could not be had and its run is counted on the other; four runs have one file in the archive; seven downloads went wrong, one of them at the full size with a different checksum, and were fetched again. The count of losses now follows the rule of version 5.79, a last detection followed by an empty sample, and no longer the first zero after a positive | neutral |
+
 #### Version 5.96
 
 | Change | Cut |

@@ -1,5 +1,5 @@
 Reference: Obelisk-alpha, 1167 nt, 2334 distinct 31-mers on both strands of the circle.
-Read files fetched: 14; size and MD5 equal to the archive's for 14.
+Read files fetched: 89; size and MD5 equal to the archive's for 89.
 
   run         donor  role                                 table implies  mate 1  mate 2  pairs  fewest element 31-mers in a kept read
   SRR5949120  2071   positive, the control                           49      45      45     46  1
@@ -33,3 +33,91 @@ The prediction of version 5.18, written before the three further runs were opene
   SRR5949284 holds at least one fragment           held
   SRR5950377 holds none                            held
   SRR5949586, on which no prediction was made:     0 fragments
+
+The third test, predicted in version 5.79 before any of its read files was fetched:
+  run         donor  date        role                                            mate 1  mate 2  pairs
+  SRR5950426  2068   2015-10-05  control: a zero with depth in the variant file       5       3      5
+  SRR5950375  2071   2015-09-16  a zero after the loss                                0       0      0
+  SRR5950383  2071   2016-01-19  a zero after the loss                                0       0      0
+  SRR5963925  2071   2016-01-27  a zero after the loss                                0       0      0
+  SRR5950464  2071   2016-02-02  a zero after the loss                                0       0      0
+  SRR5950281  2071   2016-02-29  a zero after the loss                                0       0      0
+  SRR5950429  2071   2016-07-06  a zero after the loss                                0       0      0
+  SRR5949267  3034   2015-06-23  the zero before the examined zero                    0       0      0
+  SRR5950332  3034   2015-12-11  a zero after the loss                                2       2      2
+  SRR5950460  3034   2016-02-02  a zero after the loss                                0       0      0
+  SRR5950270  2079   2015-11-03  a donor the table does not list                      0       -      0
+  SRR5949424  3009   2015-01-06  a donor the table does not list                      0       -      0
+  SRR5950295  2083   2016-06-28  a donor the table does not list                      0       0      0
+  SRR5949484  3006   2014-11-25  a donor the table does not list                      0       0      0
+  SRR5949159  3001   2014-08-05  a donor the table does not list                      0       0      0
+  SRR5950289  2085   2016-06-01  a donor the table does not list                      0       0      0
+  SRR5949378 is counted on one read file: the archive holds one read file for this run.
+  SRR5949424 is counted on one read file: the archive holds one read file for this run.
+  SRR5950270 is counted on one read file: the archive lists a second read file and serves none at its address.
+  SRR5950339 is counted on one read file: the archive holds one read file for this run.
+  SRR5950451 is counted on one read file: the archive holds one read file for this run.
+  1. the control holds at least one fragment                     held   5 fragments
+  2. donor 2071, six later zeros: at most one holds a fragment   held   0 of 6 hold one
+  3. donor 3034, three zeros: none holds a fragment              FAILED 1 of 3 hold one: SRR5950332
+  4. six donors the table does not list: none holds a fragment   held   0 of 6 hold one
+
+Exploratory, added after the count was seen: the two fragments in SRR5950332 (donor 3034,
+11 December 2015), mate by mate. For each: its 31-mers that are the reference's and those that
+are not, and how many of each occur in the kept reads of four other samples.
+  SRR5950332.3341496/1: 6 the reference's, 56 not
+      this donor's positive sample of August 2015 (SRR5949435)    0 of the reference's,  0 of the others
+      donor 2071 (SRR5949120)                                     1 of the reference's,  0 of the others
+      donor 2025 (SRR5949284)                                     6 of the reference's, 19 of the others
+      donor 2068 (SRR5950426)                                     0 of the reference's,  0 of the others
+  SRR5950332.7905976/1: 51 the reference's, 11 not
+      this donor's positive sample of August 2015 (SRR5949435)    0 of the reference's,  0 of the others
+      donor 2071 (SRR5949120)                                    44 of the reference's, 11 of the others
+      donor 2025 (SRR5949284)                                    31 of the reference's,  0 of the others
+      donor 2068 (SRR5950426)                                     0 of the reference's,  0 of the others
+  SRR5950332.3341496/2: 34 the reference's, 31 not
+      this donor's positive sample of August 2015 (SRR5949435)    6 of the reference's, 14 of the others
+      donor 2071 (SRR5949120)                                    34 of the reference's,  0 of the others
+      donor 2025 (SRR5949284)                                    25 of the reference's,  0 of the others
+      donor 2068 (SRR5950426)                                     0 of the reference's,  0 of the others
+  SRR5950332.7905976/2: 66 the reference's, 0 not
+      this donor's positive sample of August 2015 (SRR5949435)    0 of the reference's,  0 of the others
+      donor 2071 (SRR5949120)                                    66 of the reference's,  0 of the others
+      donor 2025 (SRR5949284)                                    66 of the reference's,  0 of the others
+      donor 2068 (SRR5950426)                                    35 of the reference's,  0 of the others
+One mate of one fragment shares variants with this donor's own earlier sample and with no other
+sample counted, which is what presence in the donor predicts. The earlier sample holds 11
+fragments and covers little of the element, so most of the comparison cannot be made. A stray
+read from this donor's own earlier library is not excluded: the archive's read names do not
+carry the run and the lane.
+
+The second stage of the sample of donors, drawn and predicted in version 5.94 before any
+count of either stage was seen: the deepest run of each of 24 further unlisted donors.
+  run         donor  date        mate 1  mate 2  pairs
+  SRR5949417  3002   2015-01-06       0       0      0
+  SRR5949130  6009   2015-04-28       0       0      0
+  SRR5950321  3031   2015-11-23       0       0      0
+  SRR5949470  2014   2014-08-13       0       0      0
+  SRR5950445  2072   2016-02-17       0       0      0
+  SRR5950366  4031   2015-12-01       0       0      0
+  SRR5949410  3015   2015-07-08       0       0      0
+  SRR5949243  4040   2015-08-04       0       0      0
+  SRR5949382  6017   2015-04-03       0       0      0
+  SRR5950451  6028   2015-10-08       0       -      0
+  SRR5949502  3030   2015-07-28       0       0      0
+  SRR5949539  4024   2015-01-27       0       0      0
+  SRR5950327  4043   2015-11-20       0       0      0
+  SRR5949328  2027   2014-12-17       0       0      0
+  SRR5950339  3037   2015-09-10       0       -      0
+  SRR5950458  2097   2016-02-08       0       0      0
+  SRR5949378  5009   2015-03-31       0       -      0
+  SRR5949278  2042   2014-09-03       0       0      0
+  SRR5950318  6035   2016-06-29       0       0      0
+  SRR5949286  2041   2014-08-28       0       0      0
+  SRR5949295  5013   2015-04-09       0       0      0
+  SRR5950387  6033   2016-01-05       0       0      0
+  SRR5949156  4008   2014-08-05       0       0      0
+  SRR5949341  4030   2015-05-12       0       0      0
+  none of the 24 holds a fragment                                held   0 of 24 hold one
+Of the 30 donors the survey's table does not list, asked once each: 0 hold at least one
+fragment of the element in the run asked.
