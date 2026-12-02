@@ -519,7 +519,7 @@ Full entry: [`questions/Q-046.md`](questions/Q-046.md)
 
 **proposed** · threads T-13 · unblocks Q-001
 
-Where it stands: Proposed in conversation, not yet written into the manuscript. The 90 percent threshold the paper leans on comes from the taxonomy of viroids and was never calibrated for detecting ancestry.
+Where it stands: **A first pass is designed in version 5.132, in the section of that version below, on records held since version 5.110.** As this section was first written: Proposed in conversation, not yet written into the manuscript. The 90 percent threshold the paper leans on comes from the taxonomy of viroids and was never calibrated for detecting ancestry.
 
 Closes when: A threshold sweep: recompute the cluster counts this paper relies on at several identity cutoffs, and report which conclusions survive. Separately, whether a discontinuity exists in the pairwise identity distribution at all.
 

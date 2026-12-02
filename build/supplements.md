@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.132
+
+| Change | Cut |
+| --- | --- |
+| **A question proposed since version 3.0 gets its first pass designed, on records held since version 5.110** (Q-013): are the boundaries between named viroids in the data or in the threshold. A sweep of the threshold and a test for a gap, with what would count as each answer fixed beforehand and four expectations on record, the first that the number of groups keeps moving with the threshold | neutral |
+
 #### Version 5.131.1
 
 | Change | Cut |
@@ -3066,7 +3072,7 @@ A threshold sweep: recompute the cluster counts this paper relies on at several 
 
 #### Where it stands
 
-Proposed in conversation, not yet written into the manuscript. The 90 percent threshold the paper leans on comes from the taxonomy of viroids and was never calibrated for detecting ancestry.
+**A first pass is designed in version 5.132, in the section of that version below, on records held since version 5.110.** As this section was first written: Proposed in conversation, not yet written into the manuscript. The 90 percent threshold the paper leans on comes from the taxonomy of viroids and was never calibrated for detecting ancestry.
 
 #### Steps
 
@@ -3081,6 +3087,25 @@ This cuts both ways and must be reported as such. Morphology under-splits, which
 #### Unblocks
 
 Closing this question opens: Q-001.
+
+#### Version 5.132: a sweep and a test for a gap, designed before the program is run on the records
+
+Written on 2 December 2026. This question has stood proposed since version 3.0 with no pass of its own, and it blocks Q-001. The records it needs have been in the repository since version 5.110: the 16,427 viroid sequences of the calibration of Q-049, each with the name of organism the database gives it. Version 5.111 already found one thing that bears on it: the database holds one species under two names.
+
+**What is computed** (`analysis/species_thresholds.py`, whose header states it). A sample of at most thirty records of each name. For every pair, an estimate of how alike the two sequences are, from the words of ten letters they share, each sequence read as a circle and on both strands. The sweep: at thresholds from 0.70 to 0.99 the sample is joined into groups by single links and the groups are counted, with how many names are split over groups and how many groups hold two names. The gap: for each name with five records or more, the least likeness between two of its own records, set against the greatest likeness of any of them to a record of another name.
+
+**What the estimate is.** It is not an alignment. On constructed sequences changed at 3, 10 and 20 letters in a hundred it returned 0.968, 0.899 and 0.798; under about 0.65 it cannot tell one value from another.
+
+**What would count as each answer,** fixed now. *Set by the data:* a step of the sweep between 0.75 and 0.97 over which the number of groups changes by a tenth or less, and most names with a gap. *Set by the threshold:* no such step, and most names without a gap.
+
+**What is expected.**
+
+- **T1.** No step of the sweep between 0.75 and 0.97 leaves the number of groups within a tenth: the count keeps moving with the threshold.
+- **T2.** At 0.90, which is the threshold the taxonomy of viroids uses and this paper leans on, at least a fifth of the names with five records or more have a record that is as like a record of another name. The threshold would join them.
+- **T3.** Fewer than half of those names have a gap.
+- **T4.** More than a tenth of them hold two of their own records under 0.90. The threshold would split them.
+
+**What it cannot show.** The names are the database's, which is the thing in question, and the double names found in version 5.111 will count against a gap whatever the biology. Single links join groups through one intermediate record. The sample is thirty of a name. And the question's third step, a screen for pairs of one form and unlike sequence, is touched only by the count of names with two records under 0.80.
 
 ### Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.131.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.132**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1344,3 +1344,7 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 - **[work] The second element in the other 97 donors** (102 when this was written; five were counted once each in version 5.125 and hold none). It was counted in the two donors it was assembled in. The first element is in seven donors by its reads and was assembled in four, so donors that hold the second below what assembly sees are to be expected and were not looked for. Without them there is no denominator and no rate.
 - ~~**[access] Whether the two samples of 23 December 2014 were prepared together.** The batch of a sample is not in the archive's table held here; the cohort's own metadata may have it.~~ **[work, designed in version 5.123]** It has the order and the date of receipt. ~~Expected and not yet run: `python analysis/obelisk_delta_count.py --batch`, then the neighbours fetched and counted.~~ Read in version 5.124: different orders, no neighbour by order and date. ~~Expected and not yet fetched: the five samples of other donors received on that date, named in `analysis/obelisk-appearance/reads-delta/neighbours.tsv`.~~ **Done in version 5.125:** none of the five holds a fragment, and the appearance stands by the criterion; the stool sample is the donor's own by its organisms. Not ruled out: a contamination of that one RNA preparation alone.
+
+## The sweep of thresholds: designed, not yet run (version 5.132)
+
+- **[work, expected and not yet computed]** `python analysis/species_thresholds.py`. The design and expectations T1 to T4 are in Q-013 under version 5.132. **The result goes beside them, whichever way each comes out.**

@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.132
+
+| Change | Cut |
+| --- | --- |
+| **A question proposed since version 3.0 gets its first pass designed, on records held since version 5.110** (Q-013): are the boundaries between named viroids in the data or in the threshold. A sweep of the threshold and a test for a gap, with what would count as each answer fixed beforehand and four expectations on record, the first that the number of groups keeps moving with the threshold | neutral |
+
 #### Version 5.131.1
 
 | Change | Cut |
