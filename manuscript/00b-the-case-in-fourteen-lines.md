@@ -2,7 +2,7 @@
 
 
 1. **The raw material forms today.** Amino acids and organic acids are made without life in present-day rock.
-2. **Heredity starts by itself.** Replicating molecules arise from mixtures that contained none.
+2. **New hereditary states appear in existing life.** The rate of a yeast prion-state switch is measurable. Tracing a new independent capacity for propagation requires a different experiment.
 3. **Heredity exists on other carriers.** Prions evolve without any nucleic acid.
 4. **Our drawers strain.** Viruses have no common root, and the genetic code is not one code.
 5. **There is room and time.** The planet samples about 10^16 times more litre-years each year than all experiments ever run.

@@ -14,15 +14,16 @@ Three kinds of item, marked throughout:
 
 - **[done]** The author selected *Steps towards life* for development and publication preparation. The other manuscript remains the separate record of the research programme.
 - **[ready, not sent]** The [sixteen-case worksheet](review/steps/worksheet.md) is ready to hand off without the [author key](review/steps-author-key.md). The independent classification and the original register's independent grading are both still outstanding.
-- **[next study, provisional until independent review]** Start with the existing natural marine microgel case. The [source audit and measurement gap](research/functional-memory/reports/k02-single-gel-renewal.md#next-study-after-the-steps-classification--2026-12-02) distinguish bulk exchange from measured constituent replacement on the same gel and identify the missing parent–offspring record. No new formation row was added.
+- **[ready for design review]** The [natural microgel adhesion study](research/functional-memory/reports/k02-adhesion-study.md) specifies how to distinguish persistence through material replacement from decay, including an inconclusive outcome and a separate daughter test. The additional archive documents single observations of field gels and repeat observations of culture gels.
+- The [reviewer shortlist](review/reviewer-candidates.md) is awaiting the author's selection. The [assessment of contemporary origins](analysis/contemporary-origins.md) records separate verdicts for formation, survival and detectability.
 
 ## Stopped here, and what was left half done (version 5.187)
 
 Written on 2 December 2026 on the author's instruction to finish what could be finished, bring every document up to date, push, and put into this file whatever was left or interrupted. It takes precedence over the older block below it where the two differ.
 
-**A. Running: the read of the whole cohort (Q-001).** On 2 December 2026 it moved to native Windows with 250 of 762 runs verified, using six workers. Live work is in ignored `external/cohort-work` under `D:/Git/life`. Retained reads are in ignored `analysis/obelisk-appearance/reads-cohort/matching/`.
-- **Check completeness without opening reads:** `python analysis/obelisk_cohort_count.py --work external/cohort-work --status`. Check failures in PowerShell with `Select-String -Path external/cohort-work/progress.log -Pattern 'FAILED'`.
-- **Resume only after the current downloader exits:** `python analysis/obelisk_fetch_count.py --element both --source sra --workers 6 --work external/cohort-work --metatranscriptomes`. Completed runs are preserved. For accessions that SRA does not serve, use the same work directory with `--source ena`. See the [reproduction guide](analysis/obelisk-appearance/reads-cohort/README.md).
+**A. Q-001 acquisition on 2 December 2026.** The integration checkout is `D:/Git/life/external/integration-worktree`. At handover the existing markers and retained files verified for 308 of 762 runs (302 SRA, six ENA). Six other completed markers had retained-file timestamps outside the validation window. The host process tree showed no active downloader. A single native Windows process resumed the incomplete list with six workers.
+- From the integration checkout, use `python analysis/obelisk_cohort_count.py --work D:/Git/life/external/cohort-work --status`. Retained reads are under this checkout's ignored `analysis/obelisk-appearance/reads-cohort/matching/`. The tools are in the original checkout under `external/cohort-tools/`.
+- Use the verified missing-run list and [acquisition instructions](analysis/obelisk-appearance/reads-cohort/README.md) for recovery. A stale completion marker requires fresh acquisition evidence.
 - **After the downloader exits and all 762 runs verify,** run the counter without `--status`. Record C1–C6, the separate same-date sensitivity, and commit the selected manifest, tally, full report and instructions. The retained reads stay local. This completes the cohort stage, not Q-001.
 
 **B. Left half done, none of it running.**

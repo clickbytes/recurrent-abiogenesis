@@ -1,5 +1,7 @@
 # Independent review worksheet · Steps towards life
 
+Article SHA-256: f53fcbd31a888f26fd4840252a7c0a817f9aa2bc2024c91ac03f49cffd910898
+
 Read the primary sources listed for each of the 16 cases and complete the four fields. Cite the figure, table or passage that supports your judgement. If you cannot access a source, or a measurement is not reported, say so. Distinguish an unmeasured result from a measured negative.
 
 ## Definitions
@@ -22,7 +24,7 @@ Sources: [Chin et al. (1998)](https://doi.org/10.1038/35345)
 
 ## 02. Aster-like nanoparticles
 
-Sources: [Colombet et al. (2019)](https://doi.org/10.3389/fmicb.2019.02376)
+Sources: [Colombet et al. (2019)](https://doi.org/10.3389/fmicb.2019.02376), [Publisher full text](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2019.02376/full), [Fuster et al. (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11436848/)
 
 - Observation unit: ____________________
 - Stage assessment (including weak form or not demonstrated where appropriate): ____________________
@@ -31,7 +33,7 @@ Sources: [Colombet et al. (2019)](https://doi.org/10.3389/fmicb.2019.02376)
 
 ## 03. Vesicles shed by cells
 
-Sources: [Biller et al. (2014)](https://doi.org/10.1126/science.1243457)
+Sources: [Biller et al. (2014)](https://doi.org/10.1126/science.1243457), [University-hosted paper](https://marinesciences.uconn.edu/wp-content/uploads/sites/459/2015/04/Science-2014-Biller-183-6.pdf)
 
 - Observation unit: ____________________
 - Stage assessment (including weak form or not demonstrated where appropriate): ____________________
@@ -49,7 +51,7 @@ Sources: [Wu et al. (2016)](https://doi.org/10.1038/srep28817)
 
 ## 05. Nanobacteria, mineral and fetuin particles
 
-Sources: [Martel and Young (2008)](https://doi.org/10.1073/pnas.0711744105), [Raoult et al. (2008)](https://doi.org/10.1371/journal.ppat.0040041)
+Sources: [Martel and Young (2008)](https://doi.org/10.1073/pnas.0711744105), [Martel and Young full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2291092/), [Raoult et al. (2008)](https://doi.org/10.1371/journal.ppat.0040041)
 
 - Observation unit: ____________________
 - Stage assessment (including weak form or not demonstrated where appropriate): ____________________
@@ -58,7 +60,7 @@ Sources: [Martel and Young (2008)](https://doi.org/10.1073/pnas.0711744105), [Ra
 
 ## 06. Nanobes of Australian sandstone
 
-Sources: [Uwins et al. (1998)](https://doi.org/10.2138/am-1998-11-1242)
+Sources: [Uwins et al. (1998)](https://doi.org/10.2138/am-1998-11-1242), [Society archive PDF](http://www.minsocam.org/MSA/AmMin/TOC/Articles_Free/1998/Uwins_p1541-1550_98.pdf)
 
 - Observation unit: ____________________
 - Stage assessment (including weak form or not demonstrated where appropriate): ____________________
@@ -112,7 +114,7 @@ Sources: [Fares et al. (2020)](https://doi.org/10.1038/s41467-020-19184-z)
 
 ## 12. Droplets in rainwater
 
-Sources: [Agrawal et al. (2024)](https://doi.org/10.1126/sciadv.adn9657)
+Sources: [Agrawal et al. (2024)](https://doi.org/10.1126/sciadv.adn9657), [Agrawal full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11338219/)
 
 - Observation unit: ____________________
 - Stage assessment (including weak form or not demonstrated where appropriate): ____________________
@@ -130,7 +132,7 @@ Sources: [Ianeselli et al. (2022), with supplements](https://doi.org/10.1038/s41
 
 ## 14. Vesicle populations in wells, under selection
 
-Sources: [Sokolskyi and Baum (2026)](https://doi.org/10.1021/acs.langmuir.6c00275), [Dryad data](https://doi.org/10.5061/dryad.fbg79cp99)
+Sources: [Sokolskyi and Baum (2026)](https://doi.org/10.1021/acs.langmuir.6c00275), [Sokolskyi and Baum full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13325874/), [Dryad data](https://doi.org/10.5061/dryad.fbg79cp99)
 
 - Observation unit: ____________________
 - Stage assessment (including weak form or not demonstrated where appropriate): ____________________
@@ -139,7 +141,7 @@ Sources: [Sokolskyi and Baum (2026)](https://doi.org/10.1021/acs.langmuir.6c0027
 
 ## 15. Carbon-sulphur structures; chemical gardens
 
-Sources: [Cosmidis and Templeton (2016)](https://doi.org/10.1038/ncomms12812), [McMahon (2019)](https://doi.org/10.1098/rspb.2019.2410)
+Sources: [Cosmidis and Templeton (2016)](https://doi.org/10.1038/ncomms12812), [McMahon (2019)](https://doi.org/10.1098/rspb.2019.2410), [McMahon figures](https://pubmed.ncbi.nlm.nih.gov/31771469/)
 
 - Observation unit: ____________________
 - Stage assessment (including weak form or not demonstrated where appropriate): ____________________
@@ -148,7 +150,7 @@ Sources: [Cosmidis and Templeton (2016)](https://doi.org/10.1038/ncomms12812), [
 
 ## 16. A prion-like state of yeast
 
-Sources: [Brown and Lindquist (2009)](https://doi.org/10.1101/gad.1839109), [Jarosz et al. (2014)](https://doi.org/10.1016/j.cell.2014.07.025)
+Sources: [Brown and Lindquist (2009)](https://doi.org/10.1101/gad.1839109), [Brown and Lindquist full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2758746/), [Jarosz et al. (2014)](https://doi.org/10.1016/j.cell.2014.07.025)
 
 - Observation unit: ____________________
 - Stage assessment (including weak form or not demonstrated where appropriate): ____________________

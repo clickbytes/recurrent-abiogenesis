@@ -66,6 +66,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -253,6 +254,26 @@ def checked_work(work):
     if inside(resolved, root) and not inside(resolved, os.path.join(root, "external")):
         raise SystemExit("Inside the repository, put large local inputs in ignored external/")
     return work
+
+
+@contextmanager
+def acquisition_lock(work):
+    """Keep one downloader in charge of the receipts, markers and scratch files."""
+    work = checked_work(work)
+    os.makedirs(work, exist_ok=True)
+    # Keep the file in place. The OS releases the lock on exit, including a crash.
+    with open(os.path.join(work, "acquisition.lock"), "a+b") as lock:
+        lock.seek(0)
+        try:
+            if os.name == "nt":
+                import msvcrt
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError as exc:
+            raise SystemExit(f"Cannot acquire the downloader lock in {work}: {exc}") from exc
+        yield
 
 
 def run_all(work, runs, name="alpha", workers=4):
@@ -477,6 +498,14 @@ def self_test():
     hit, miss = ref[100:200], "ACGT" * 25
     bad = 0
     with tempfile.TemporaryDirectory() as d:
+        with acquisition_lock(d):
+            try:
+                with acquisition_lock(d):
+                    second_refused = False
+            except SystemExit:
+                second_refused = True
+        with acquisition_lock(d):
+            pass
         seeds_path = os.path.join(d, "seeds.txt")
         write_seeds(seeds_path)
         gz, out = os.path.join(d, "t.fastq.gz"), os.path.join(d, "t_1.txt")
@@ -500,6 +529,7 @@ def self_test():
     cmd = sra_command("SRR1", "D:/w/seeds.txt", "D:/o/SRR1_1.txt", "D:/w/sra", 7, ("https://x/y", 9, "abc"))
     ignored = os.path.join(os.path.dirname(HERE), "external", "cohort-work")
     checks = [("the checkout can use an ignored local work folder", checked_work(ignored) == ignored),
+              ("a second downloader is refused and the work folder unlocks on exit", second_refused),
               ("the Linux command names the script, the run, the seeds, the output, the work folder and the archive's count",
                cmd[0] == "bash" and cmd[2:] == ["SRR1", "D:/w/seeds.txt", "D:/o/SRR1_1.txt", "D:/w/sra",
                                                 "7", "https://x/y", "9", "abc"] and os.path.basename(cmd[1]) == "sra_filter.sh"),
@@ -553,4 +583,5 @@ if __name__ == "__main__":
         runs = whole_cohort()
     if not runs:
         raise SystemExit(__doc__)
-    (run_all_sra if source == "sra" else run_all)(args[1], runs, name, workers)
+    with acquisition_lock(args[1]):
+        (run_all_sra if source == "sra" else run_all)(args[1], runs, name, workers)

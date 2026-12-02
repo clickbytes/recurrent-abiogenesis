@@ -34,8 +34,9 @@ Assumptions, each a way this could be wrong:
     a vial (found on reading the main text through, version 5.99);
   * the pool between refuellings is taken as it falls from its peak at the constant rate.
 
-What comes out is a LOWER bound on the number, because the experiment ends at 3 hours with the
-droplets still there: it says how many times the material was replaced while they were watched.
+The calculation gives the amount hydrolysed in units of the mean total anhydride pool.
+The peak scenarios bracket a range of estimates. A residence time for material inside an individual
+droplet would require an independent measurement.
 
     python analysis/droplet_turnover.py
     python analysis/droplet_turnover.py --self-test
@@ -61,16 +62,15 @@ def report():
     print("  a molecule in solution, with no droplet: mean life 1/k5 = %.1f minutes" % (1.0 / K5 / 60.0))
     print("  check against the text: from a peak of 7 mM, after one hour %.1f mM is left (the text: 'more than 2 mM')" % (PEAKS[0] - rate * REFUEL))
     print()
-    print("  pool at peak   mean pool over the hour   time a molecule stays   replacements in the %d hours watched" % HOURS)
+    print("  pool at peak   mean pool over the hour   pool turnover time     mean pools hydrolysed in %d hours" % HOURS)
     for peak in PEAKS:
         mean_pool = peak - rate * REFUEL / 2.0
         stay = mean_pool / rate
         print("  %4.0f mM        %.1f mM                   %.2f hours              %.1f" % (peak, mean_pool, stay, HOURS / stay))
     print()
-    print("  The droplets are there at the end, so the number of the second step is AT LEAST these: about two to three and a half.")
+    print("  The droplet phase was present across the observation window. The calculation uses the total anhydride pool.")
     print("  Material lost in the three hours: %.1f mM, against a pool of %.0f to %.0f mM at its peaks." % (rate * HOURS, PEAKS[0], PEAKS[1]))
-    print("  The same molecule outside a droplet lasts %.0f minutes; in the droplet phase it stays %.0f to %.0f minutes."
-          % (1.0 / K5 / 60.0, (PEAKS[0] - rate / 2) / rate * 60, (PEAKS[1] - rate / 2) / rate * 60))
+    print("  Individual droplet residence times were unmeasured.")
     print()
     print("  What this rests on that is not measured: the solubility is a value the paper fitted with its")
     print("  kinetic model; and the droplets were imaged in fresh portions of the reaction every five minutes,")

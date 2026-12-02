@@ -43,7 +43,7 @@ Keywords: abiogenesis; recurrent origins; evolvability; limited heredity; error 
 
 
 1. **The raw material forms today.** Amino acids and organic acids are made without life in present-day rock.
-2. **Heredity starts by itself.** Replicating molecules arise from mixtures that contained none.
+2. **New hereditary states appear in existing life.** The rate of a yeast prion-state switch is measurable. Tracing a new independent capacity for propagation requires a different experiment.
 3. **Heredity exists on other carriers.** Prions evolve without any nucleic acid.
 4. **Our drawers strain.** Viruses have no common root, and the genetic code is not one code.
 5. **There is room and time.** The planet samples about 10^16 times more litre-years each year than all experiments ever run.
@@ -66,9 +66,9 @@ Keywords: abiogenesis; recurrent origins; evolvability; limited heredity; error 
 
 **H0b.** The threshold was crossed once. Of all such beginnings, one gained the capacity to evolve without limit, and every cell descends from it. Whether the threshold can be crossed again is open.
 
-Together: life arises often; life able to evolve without limit arose once.
+Together these propositions pose the strong hypothesis. A present-day origin, a high frequency of origins and exactly one crossing of the threshold each require separate evidence. Section 19.3 gives the current assessment.
 
-**The question as a rate.** H0a and H0b are propositions, and propositions of this kind invite a verdict that the evidence cannot deliver. The underlying question is quantitative and survives better in that form. Let *r(t)* be the rate at which hereditary systems originate per litre-year of suitable setting at time *t*. Four readings of the record are then distinguishable in principle, and only the first is excluded by anything observed:
+**The question as a rate.** Let *r(t)* be the rate at which hereditary systems originate per litre-year of suitable setting at time *t*. Four histories remain compatible with the observations reviewed here.
 
 | Reading | Statement about *r(t)* | Status |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ Together: life arises often; life able to evolve without limit arose once.
 | Continuous | *r* has been non-zero throughout, at a value below every bound measured so far | The claim of this paper |
 | Intermittent | *r* has been non-zero in most epochs and has fallen to zero in some, by sterilisation, by competition, or by loss of a setting | Never considered in this literature, and the weakest form of the paper's claim |
 
-The fourth reading matters more than its novelty suggests. The usual dispute is between *once* and *now*, which forces a claim about the present out of evidence about the past. Intermittency asks instead whether the process ever stopped, which is a question about bounds in each epoch and admits gaps without conceding the point. A single interval with *r* = 0 refutes neither recurrence nor continuity of the process; it records a period when the setting was absent. The paper's claim in this form is therefore: **no epoch, including the present, has a measured upper bound on *r* low enough to exclude origination, and the bound for the present is the weakest of all.** Section 9.1 gives the only bound this paper can compute, Section 22 gives the measurements that would improve it, and Section 2.3 states what would make the bound tight enough to abandon the claim.
+An interval with zero origin rate in an available setting would contradict continuity while allowing recurrence in other epochs. An interval with no suitable setting contributes zero exposure and supplies no estimate of the rate per suitable litre-year. The published searches examined in Section 9.1 supply no measured upper bound for contemporary independent origination. Section 22 gives the missing measurements and Section 2.3 states the threshold at which a bound would change the argument.
 
 Version 1.8 adds a separation that version 1.7 left implicit and that the entity-level clues need. A system that is not derived from the known tree may be recent or it may be ancient, and the two support different claims.
 
@@ -95,9 +95,9 @@ A reviewer of version 1.5 objected that H0a is partly true by definition: if any
 
 | Tag | Claim | Status | What would settle it |
 | --- | --- | --- | --- |
-| S1 | New hereditary systems form from the parts of existing life: its enzymes, its nucleotides, its proteins. | Demonstrated in the laboratory. Not disputed. | Nothing; it is established. The question is only whether it also happens outside a flask. |
-| S2 | They form in nature from the debris of the biosphere, without a parent system of their own kind. | Testable now. Untested. | A replicon appearing in a closed natural sample with no precursor sequence in any genome present. |
-| S3 | They form from matter that was never alive. | Only the ingredients and the setting have been observed. | Organised, self-amplifying chemistry in sterile rock or brine that mineral catalysis does not reproduce. |
+| S1 | New hereditary states form from parts of existing life. | A prion-state switch has a measured rate in living yeast. The ancestry of replication competence is a separate question. | For the stronger reading, connect the identified precursor to the propagation of its own product in one history. |
+| S2 | Hereditary systems form in nature from biosphere debris without a parent system of their own kind. | Unresolved. | A dated precursor, product and descendant with quantified limits on prior presence and import, and evidence about the source of the copying capacity. |
+| S3 | Hereditary systems form from matter that was never alive. | Abiotic ingredients have been observed. | Trace the abiotic material into a system exhibiting heritable variation and follow its descendants. Establish the provenance of the copying capacity. |
 
 Every clue in Sections 5 to 15 is tagged S1, S2 or S3. A clue tagged S1 is strong evidence for a claim nobody contests; it earns its place only as a demonstration that the step is chemically possible. The hypothesis stands or falls on S2, and its boldest form is S3.
 
@@ -1403,9 +1403,11 @@ Of the 18 numbers, the statement is found for 11, found in part for 5, differs f
 
 ### 19.3 Conclusions
 
-The question whether life is still arising on Earth is usually closed by pointing to the single tree of life. This paper has argued that the tree records something narrower: the descendants of the one lineage that became able to evolve without limit.
+The single cellular tree supports shared ancestry of known cells. The number of independent starts and the number of lineages that ever crossed the threshold of open-ended evolution remain unresolved because extinct lineages can leave no sampled descendants.
 
-Below that threshold, hereditary systems exist on several carriers, some have no known ancestry, their ages have not been measured, and the error load of every one of them is pinned within reach of a limit they cannot cross. Theory explains why such systems would stay simple for as long as they exist, and the one case where the limit was crossed shows that crossing it took a specific invention.
+Existing life can produce new hereditary states. The origin of an independently hereditary system in a contemporary natural setting remains an open question. The sampled error loads in Section 3 constrain particular copying systems. They supply no survival fraction for all newly formed systems, since systems that disappeared before sampling are missing from the denominator.
+
+The claim-by-claim reassessment in `analysis/contemporary-origins.md` records the observation, competing explanation and discriminating measurement for each proposition. We retain the measured transition in yeast and incomplete detection of a named element. We withdraw frequent and uninterrupted origination as empirical conclusions. Formation from biosphere debris and formation from abiotic precursors remain separate, unresolved propositions. Q-001 can revise the frequency of first detection for the cohort's named elements. Its original design leaves import and earlier low abundance compatible with a first detection. Three reproducible simulations in the reassessment show how sustained function, family resemblance and enrichment can each arise through competing mechanisms under specified assumptions.
 
 Lamarck was wrong that simple organisms are young because they have not yet climbed. He may have been right that the simplest hereditary things are still being made.
 

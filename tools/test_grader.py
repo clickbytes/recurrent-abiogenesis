@@ -76,7 +76,7 @@ def main():
          all(steps.count("\n- " + field) == 16 for field in
              ("Observation unit:", "Stage assessment", "Justification and source location:",
               "Missing measurement for the next step:")) and steps.count("____________________") == 64)
-    marked_cases = [(name, sources, *SENTINELS) for name, sources, *_ in cases]
+    marked_cases = [(name, sources, *SENTINELS, "ZZEVIDENCE", "ZZMISSING") for name, sources, *_ in cases]
     case("steps worksheet is blind to unit, stage and entry rule",
          steps == grader.steps_sheet(marked_cases) and not leaks(grader.steps_sheet(marked_cases)))
     case("steps key contains the marked grades", leaks(grader.steps_key(marked_cases)) == list(SENTINELS))

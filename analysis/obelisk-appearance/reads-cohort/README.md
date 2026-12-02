@@ -23,6 +23,22 @@ python analysis/obelisk_cohort_count.py --work WORK --missing-runs
 
 Wait for the downloader to exit. If SRA does not serve a run, pass its accession to the ENA route. Retry failures only, preserving completed sets.
 
+If a missing run already has a completion marker, the downloader can skip it. Once all writers and supervisors have exited, create a **new sibling WORK directory**. The recovery command checks the original acquisition lock, selects complete runs against the ordinary matching directory, preserves their marker timestamps, and publishes the new directory in a single rename. It reads acquisition metadata only. The original receipts, counts and markers remain in the previous WORK generation. Both generations refer to the same matching directory, so use only the new one for further downloads. A retry overwrites the incomplete run's matching outputs. Use the same checkout for verification and acquisition.
+
+```powershell
+python analysis/obelisk_cohort_recover.py --work D:/Git/life/external/cohort-work --destination D:/Git/life/external/cohort-recovery-1
+if ($LASTEXITCODE -ne 0) { throw 'Recovery preparation failed' }
+$recovery = 'D:/Git/life/external/cohort-recovery-1'
+python analysis/obelisk_cohort_count.py --work $recovery --status
+$missingRuns = @(python analysis/obelisk_cohort_count.py --work $recovery --missing-runs)
+if ($LASTEXITCODE -eq 2 -and $missingRuns.Count -gt 0) {
+    python analysis/obelisk_fetch_count.py --element both --source ena --work $recovery @missingRuns
+}
+python analysis/obelisk_cohort_count.py --work $recovery --status
+```
+
+An interrupted acquisition can leave one valid mate receipt and one stale marker. If this happens again, prepare another unused sibling from the latest WORK. A fully verified run is always carried forward. Use the same final generation for counting. Run `python analysis/test_obelisk_cohort_recover.py` for the metadata-only recovery fixtures.
+
 ```text
 python analysis/obelisk_fetch_count.py --element both --source ena --work WORK RUN [RUN ...]
 python analysis/obelisk_cohort_count.py --work WORK --status
@@ -32,3 +48,5 @@ python analysis/obelisk_cohort_count.py --work WORK
 The status commands inspect metadata, receipts and markers, not kept reads. Exit status 2 means the full count cannot proceed. The last command requires 762 complete sets and writes the selected `files.tsv`, `by_run.tsv` and `results.txt`. With the same retained files in `matching/`, rerun the counter without `--work` to validate the kept-file hashes against the manifest and regenerate the tally and report. If reconstructing from the archives, use `--work` to generate a new manifest, then compare the counts; source packaging and read headers can differ by transport. `--self-test` tests the counter without touching the cohort.
 
 C1 is recovery out of 28 survey positives. C2–C6 use own fragments across all 762 runs. C6 follows the original date-then-accession order. The separate sensitivity check considers a date positive if any run that day is positive and compares first detections with registered C6. Neither result distinguishes new formation from import or a prior missed detection.
+
+After producing the final manifest and counts, run `python analysis/obelisk_cohort_replay.py`. Use `--matching DIR` if the retained files are elsewhere. The replay shares the pinned references and file-selection rules, independently parses and hashes the selected bytes, reconstructs the circular reference windows on both strands, and compares all four fragment counts against each row in `by_run.tsv`. Exit 0 means every run agrees, 1 reports the differing runs and fields, and 2 means the inputs could not be verified. Run `--self-test` for the constructed fixtures at any time.

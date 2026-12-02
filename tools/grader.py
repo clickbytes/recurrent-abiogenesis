@@ -12,6 +12,7 @@ in the same section, and the signature table of Supplement D.1. If a definition 
 sheet with a hole in it.
 """
 import glob
+import hashlib
 import os
 import re
 
@@ -143,7 +144,7 @@ def steps_cases():
         raise SystemExit("steps grader: expected one Q-036 table in the article's case section")
     qid, number, heading = markers[0]
     article_rows = list(_table_rows(render_record_table(qid, int(number), heading), 7))
-    inputs = list(_table_rows(render_record_table(qid, 1, "Blind review inputs"), 4))
+    inputs = list(_table_rows(render_record_table(qid, 1, "Blind review inputs"), 6))
     names = [row[0] for row in article_rows]
     by_name = {row[0]: row[1:] for row in inputs}
     if len(names) != 16 or len(set(names)) != 16:
@@ -153,13 +154,21 @@ def steps_cases():
 
     out = []
     for name, *_, entry, _refs in article_rows:
-        sources, unit, stage = by_name[name]
-        if not re.fullmatch(r"\[[^\]\n]+\]\(https://[^)\s]+\)(?:, \[[^\]\n]+\]\(https://[^)\s]+\))*", sources):
+        sources, unit, stage, evidence, missing = by_name[name]
+        if not re.fullmatch(r"\[[^\]\n]+\]\(https?://[^)\s]+\)(?:, \[[^\]\n]+\]\(https?://[^)\s]+\))*", sources):
             raise SystemExit("steps grader: expected primary-source links for " + name)
-        if not unit or not stage or not entry:
+        if not all((unit, stage, entry, evidence, missing)):
             raise SystemExit("steps grader: incomplete author key for " + name)
-        out.append((name, sources, unit, stage, entry))
+        out.append((name, sources, unit, stage, entry, evidence, missing))
     return out
+
+
+def steps_revision():
+    """Identify the exact assembled manuscript independently of checkout or line endings."""
+    from assemble import assemble
+
+    article, _, _ = assemble(os.path.join("manuscript", "companion"))
+    return "Article SHA-256: " + hashlib.sha256(article.encode("utf-8")).hexdigest()
 
 
 def steps_sheet(cases=None):
@@ -168,6 +177,7 @@ def steps_sheet(cases=None):
     out = [
         "# Independent review worksheet · Steps towards life",
         "",
+        steps_revision(), "",
         "Read the primary sources listed for each of the 16 cases and complete the four fields. "
         "Cite the figure, table or passage that supports your judgement. If you cannot access a source, "
         "or a measurement is not reported, say so. Distinguish an unmeasured result from a measured negative.",
@@ -211,14 +221,15 @@ def steps_key(cases=None):
     out = [
         "# Author key · Steps towards life",
         "",
+        steps_revision(), "",
         "Keep separate from the independent worksheet until the reviewer has returned their assessment. "
         "These are the authors' readings of Q-036, not independent review results.",
         "",
-        "| ID | Case | Observation unit | Stage assessment | By the article's entry rule |",
-        "| --- | --- | --- | --- | --- |",
+        "| ID | Case | Observation unit | Stage assessment | By the article's entry rule | Justification and source location | Missing measurement for the next step |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
     ]
-    for i, (name, _sources, unit, stage, entry) in enumerate(cases, 1):
-        out.append("| %02d | %s | %s | %s | %s |" % (i, name, unit, stage, entry))
+    for i, (name, _sources, unit, stage, entry, evidence, missing) in enumerate(cases, 1):
+        out.append("| %02d | %s | %s | %s | %s | %s | %s |" % (i, name, unit, stage, entry, evidence, missing))
     return "\n".join(out) + "\n"
 
 
