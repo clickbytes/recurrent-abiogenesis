@@ -94,9 +94,11 @@ def simulate(world, st, sc, beta=None, g=None, corrupt_round=None):
     mu = math.log(pop["mass_median"])
     M, C = [], []
     N = []
+    # Unknown starting level: drawn only when scale_sigma > 0, so no other run changes.
+    scale = math.exp(pr.gauss(0.0, pop["scale_sigma"])) if pop.get("scale_sigma", 0.0) > 0 else 1.0
     for _ in range(pop["n_particles"]):
         m = pr.lognormvariate(mu, pop["mass_sigma"])
-        c = pop["c_rich"] if pr.random() < pop["rich_share"] else pop["c_poor"]
+        c = scale * (pop["c_rich"] if pr.random() < pop["rich_share"] else pop["c_poor"])
         M.append(m)
         C.append(c * m)
         N.append(1)
@@ -286,6 +288,182 @@ def main_run(sc, path, out):
         print(f"wrote {out}")
 
 
+# ------------------------------------------------ comparison with published ranges
+
+def obs_ratio(obs):
+    sh = obs["shares"]
+    if sh[0] is None or sh[-1] is None or sh[0] <= 0:
+        return None
+    return sh[-1] / sh[0]
+
+
+def collect(sc2, world, tag, n_accept, max_tries, lo, hi, seed):
+    """Simulate from the prior until n_accept observations fall in the window."""
+    kept, tries = [], 0
+    while len(kept) < n_accept and tries < max_tries:
+        st = core.streams(seed, f"pub-{tag}-{world}-{tries}")
+        state = simulate(world, st, sc2)
+        obs = observe(state, st["observer"], sc2)
+        tries += 1
+        r = obs_ratio(obs)
+        if r is not None and lo <= r <= hi:
+            kept.append(obs)
+    return kept, tries
+
+
+def published_run(sc, path, out):
+    pub = sc["published"]
+    seed = sc["seed"]
+    lo, hi = pub["ratio_low"], pub["ratio_high"]
+    sc2 = copy.deepcopy(sc)
+    sc2["prior"] = pub["prior_extended"]
+    rows = []
+    print("granule-growth-or-sorting --published: ALL NUMBERS BELOW ARE SYNTHETIC")
+    print(f"seed={seed}  window for the ratio of the largest to the smallest fraction: {lo} - {hi}")
+    print(f"published ranges [{pub['status']}]:")
+    print(f"  30-100 um: {pub['small_range_pct'][0]} - {pub['small_range_pct'][1]} percent carbon; "
+          f"250-1000 um: {pub['large_range_pct'][0]} - {pub['large_range_pct'][1]} percent; "
+          f"ratio of centres {pub['ratio_centre']}")
+    print()
+    # P1
+    print("Table P1. Ratio of largest to smallest fraction, extended grids (SYNTHETIC)")
+    print(f"  replicates per row: {pub['replicates']}")
+    print(f"  {'world':<6}{'param':<7}{'value':>8}{'ratio mean':>12}{'valid':>7}{'in window':>11}{'>= centre':>11}")
+    for world, pname, grid in (("B", "beta", pub["beta_grid"]), ("C", "g", pub["g_grid"])):
+        for val in grid:
+            ratios = []
+            for r in range(pub["replicates"]):
+                st = core.streams(seed, f"pubp1-{world}-{val}-{r}")
+                kw = {"beta": val, "g": 0.0} if world == "B" else {"beta": 0.0, "g": val}
+                state = simulate(world, st, sc2, **kw)
+                x = obs_ratio(observe(state, st["observer"], sc2))
+                if x is not None:
+                    ratios.append(x)
+            if ratios:
+                mean = sum(ratios) / len(ratios)
+                inw = sum(lo <= x <= hi for x in ratios)
+                ge = sum(x >= pub["ratio_centre"] for x in ratios)
+                print(f"  {world:<6}{pname:<7}{val:>8.4f}{mean:>12.3f}{len(ratios):>7d}{inw:>11d}{ge:>11d}")
+                rows.append(dict(table="P1", label=f"{world} {pname}={val}", metric="ratio_mean",
+                                 value=round(mean, 6)))
+            else:
+                print(f"  {world:<6}{pname:<7}{val:>8.4f}{'no valid':>12}")
+    print()
+    # P2 and P3: acceptance and conditional blind test
+    lib, test, tried = {}, {}, {}
+    for w in WORLDS:
+        lib[w], t1 = collect(sc2, w, "lib", pub["n_library"], pub["n_tries"], lo, hi, seed + 1)
+        test[w], t2 = collect(sc2, w, "test", pub["n_test"], pub["n_tries"], lo, hi, seed + 2)
+        tried[w] = (t1, t2)
+    print("Table P2. Prior draws whose observed ratio falls in the window (SYNTHETIC)")
+    print(f"  extended prior: beta {pub['prior_extended']['beta_range']}, g {pub['prior_extended']['g_range']}")
+    print(f"  {'world':<6}{'kept (library)':>16}{'tries':>7}{'share %':>9}   {'kept (test)':>12}{'tries':>7}{'share %':>9}")
+    for w in WORLDS:
+        (t1, t2) = tried[w]
+        a1, a2 = len(lib[w]), len(test[w])
+        print(f"  {w:<6}{a1:>16d}{t1:>7d}{100.0 * a1 / t1:>9.1f}   {a2:>12d}{t2:>7d}{100.0 * a2 / t2:>9.1f}")
+        rows.append(dict(table="P2", label=w, metric="share_library_pct", value=round(100.0 * a1 / t1, 3)))
+    print(f"  (tries stop at {pub['n_tries']} per world; a world with fewer than {pub['min_world']} kept "
+          f"in the library is left out of the classifier)")
+    print()
+    kept_worlds = [w for w in WORLDS if len(lib[w]) >= pub["min_world"]]
+    left_out = [w for w in WORLDS if w not in kept_worlds]
+    b = sc["blind"]
+    for rich, title, tag in (
+            (False, "Table P3a. Conditional blind test, fraction means alone (SYNTHETIC)", "P3a"),
+            (True, "Table P3b. Conditional blind test, means plus spread of single small particles (SYNTHETIC)", "P3b")):
+        library = [(w, o) for w in kept_worlds for o in lib[w]]
+        classify = make_classifier(library, rich, b["k_neighbours"], b["min_majority"])
+        matrix = {w: Counter() for w in kept_worlds}
+        for w in kept_worlds:
+            for o in test[w]:
+                matrix[w][classify(o)] += 1
+        print(title)
+        print(f"  worlds in the classifier: {', '.join(kept_worlds)}; left out: {', '.join(left_out) or 'none'}")
+        cols = kept_worlds + ["unresolved"]
+        print("  " + "true \\ answer".ljust(14) + "".join(f"{c:>12}" for c in cols))
+        for w in kept_worlds:
+            print(f"  {w:<14}" + "".join(f"{matrix[w][c]:>12d}" for c in cols))
+        n_bc = sum(sum(matrix[w].values()) for w in ("B", "C") if w in matrix)
+        bad = sum(v for w in ("B", "C") if w in matrix for a, v in matrix[w].items() if a != w)
+        pct = 100.0 * bad / n_bc if n_bc else float("nan")
+        print(f"  B and C cases unresolved or wrong: {bad} of {n_bc} ({pct:.1f} percent)")
+        print()
+        rows.append(dict(table=tag, label="summary", metric="BC_bad", value=bad))
+        rows.append(dict(table=tag, label="summary", metric="BC_n", value=n_bc))
+    # P4
+    print("Table P4. Mean carbon share of each fraction relative to the population's, default priors (SYNTHETIC)")
+    print(f"  replicates per world: {pub['fraction_means_replicates']}; sieve edges {sc['observer']['sieve_edges_um']} um")
+    nfr = len(sc["observer"]["sieve_edges_um"]) - 1
+    print("  " + "world".ljust(6) + "".join(f"{'fraction ' + str(i):>16}" for i in range(nfr)))
+    for w in WORLDS:
+        acc = [[] for _ in range(nfr)]
+        for r in range(pub["fraction_means_replicates"]):
+            st = core.streams(seed, f"pubp4-{w}-{r}")
+            state = simulate(w, st, sc)
+            sh = observe(state, st["observer"], sc)["shares"]
+            for i, x in enumerate(sh):
+                if x is not None:
+                    acc[i].append(x / state["pop_share"])
+        cells = [f"{sum(a) / len(a):.3f} (n={len(a)})" if a else "none" for a in acc]
+        print(f"  {w:<6}" + "".join(f"{c:>16}" for c in cells))
+        for i, a in enumerate(acc):
+            if a:
+                rows.append(dict(table="P4", label=f"{w} fraction {i}", metric="relative_share",
+                                 value=round(sum(a) / len(a), 6)))
+    print()
+    # P5: the starting carbon level unknown to the classifier
+    sc3 = copy.deepcopy(sc2)
+    sc3["population"]["scale_sigma"] = pub["scale_sigma"]
+    lib3, test3, tried3 = {}, {}, {}
+    for w in WORLDS:
+        lib3[w], t1 = collect(sc3, w, "lib5", pub["n_library"], pub["n_tries"], lo, hi, seed + 3)
+        test3[w], t2 = collect(sc3, w, "test5", pub["n_test"], pub["n_tries"], lo, hi, seed + 4)
+        tried3[w] = (t1, t2)
+    kept3 = [w for w in WORLDS if len(lib3[w]) >= pub["min_world"]]
+    left3 = [w for w in WORLDS if w not in kept3]
+    print("Table P5. Conditional blind test with the starting carbon level unknown (SYNTHETIC)")
+    print(f"  starting shares multiplied per case by a lognormal factor, sd {pub['scale_sigma']} in the logarithm")
+    print("  kept in the library / tries: " + ", ".join(f"{w} {len(lib3[w])}/{tried3[w][0]}" for w in WORLDS))
+    print(f"  worlds in the classifier: {', '.join(kept3)}; left out: {', '.join(left3) or 'none'}")
+
+    def relative(obs):
+        vals = [x for x in obs["shares"] if x is not None]
+        if not vals:
+            return obs
+        mean = sum(vals) / len(vals)
+        return {"shares": [None if x is None else x / mean for x in obs["shares"]],
+                "sd": None if obs["sd"] is None else obs["sd"] / mean}
+
+    for form, tf in (("absolute", lambda o: o), ("relative", relative)):
+        for rich in (False, True):
+            library = [(w, tf(o)) for w in kept3 for o in lib3[w]]
+            classify = make_classifier(library, rich, b["k_neighbours"], b["min_majority"])
+            matrix = {w: Counter() for w in kept3}
+            for w in kept3:
+                for o in test3[w]:
+                    matrix[w][classify(tf(o))] += 1
+            label = f"{form:<8} {'means + spread' if rich else 'means alone  '}"
+            cols = kept3 + ["unresolved"]
+            print(f"  {label}")
+            print("    " + "true \\ answer".ljust(14) + "".join(f"{c:>12}" for c in cols))
+            for w in kept3:
+                print(f"    {w:<14}" + "".join(f"{matrix[w][c]:>12d}" for c in cols))
+            n_bc = sum(sum(matrix[w].values()) for w in ("B", "C") if w in matrix)
+            bad = sum(v for w in ("B", "C") if w in matrix for a, v in matrix[w].items() if a != w)
+            pct = 100.0 * bad / n_bc if n_bc else float("nan")
+            print(f"    B and C cases unresolved or wrong: {bad} of {n_bc} ({pct:.1f} percent)")
+            rows.append(dict(table="P5", label=f"{form} {'spread' if rich else 'means'}",
+                             metric="BC_bad", value=bad))
+    print()
+    if out:
+        meta = {"seed": seed, "scenario_sha256": core.scenario_sha256(path),
+                "commit": core.git_commit(), "scenario": str(path), "synthetic": "true",
+                "mode": "published"}
+        core.write_csv(out, rows, meta)
+        print(f"wrote {out}")
+
+
 # ---------------------------------------------------------------- self-test
 
 def selftest(sc):
@@ -366,6 +544,15 @@ def selftest(sc):
     report("S4 same seed identical; noise_cv leaves state identical",
            same and state_same,
            f"repeat identical {same}; state identical under noise_cv change {state_same}")
+
+    # S5
+    s = copy.deepcopy(sc)
+    s["published"]["prior_extended"] = sc["prior"]
+    kept, tries = collect(s, "A", "s5", 5, 12, 50.0, 60.0, 5)
+    kept2, tries2 = collect(s, "A", "s5b", 5, 12, 0.0, 1000.0, 5)
+    report("S5 conditioning on an impossible window keeps nothing and stops at the cap",
+           len(kept) == 0 and tries == 12 and len(kept2) == 5,
+           f"window 50-60: kept {len(kept)} in {tries} tries; window 0-1000: kept {len(kept2)} in {tries2} tries")
     return ok
 
 
@@ -377,12 +564,16 @@ def main(argv):
         out = args[i + 1]
         del args[i:i + 2]
     do_test = "--self-test" in args
-    args = [a for a in args if a != "--self-test"]
+    do_pub = "--published" in args
+    args = [a for a in args if a not in ("--self-test", "--published")]
     path = Path(args[0]) if args else HERE / "scenario.json"
     sc = json.loads(path.read_text(encoding="utf-8"))
     if do_test:
         return 0 if selftest(sc) else 1
-    main_run(sc, path, out)
+    if do_pub:
+        published_run(sc, path, out)
+    else:
+        main_run(sc, path, out)
     return 0
 
 

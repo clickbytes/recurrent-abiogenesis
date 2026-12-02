@@ -44,6 +44,25 @@
   "selftest": {
     "replicates": 30
   },
+  "published": {
+    "status": "ranges over five sites found in uetake2016 (full text, 2016, FEMS Microbiology Ecology); the per-site values, its Table S1, are not held",
+    "small_range_pct": [0.81, 1.19],
+    "large_range_pct": [2.10, 4.54],
+    "ratio_low": 1.76,
+    "ratio_high": 5.60,
+    "ratio_centre": 3.32,
+    "note": "prior_extended and the window were chosen after the first run was seen: the ratio of world C was still rising at g = 0.001",
+    "prior_extended": {"beta_range": [0.25, 1.5], "g_range": [0.0001, 0.004]},
+    "replicates": 20,
+    "beta_grid": [0.5, 1.0, 1.5],
+    "g_grid": [0.001, 0.002, 0.003, 0.004],
+    "n_tries": 300,
+    "n_library": 50,
+    "n_test": 40,
+    "min_world": 10,
+    "fraction_means_replicates": 30,
+    "scale_sigma": 0.5
+  },
   "target": {
     "status": "synthetic",
     "note": "Placeholder. The coordinator will replace it with values read from the source, with a reading level.",
