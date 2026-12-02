@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Gather what a release of one version holds, into dist/, and say what it is.
+
+    python tools/release.py                 gather for the version on the front page
+    python tools/release.py --tag v5.196    the same, and refuse if the tag names another version
+    python tools/release.py --self-test     the helpers, each also on a broken input
+
+Run after `python build.py --pdf`. Nothing here builds, prints or publishes: it copies
+what the build made, writes the notes from the revision history and lists every file with
+its SHA-256. `.github/workflows/release.yml` runs it and publishes dist/.
+
+The notes are the rows of Supplement H for the version, as written there. Nothing that
+describes this project to an outside reader is written by hand, and a release is read by
+outside readers before anything else is.
+
+What goes in, and why each is there so that nothing that matters stays behind:
+
+    paper.pdf            the whole: main text, supplements, the revision history; the binding
+                         edition, with every withdrawn claim struck and dated
+    paper-reading.pdf    the same without the struck passages and the history; for reading,
+                         never for citing
+    companion.pdf        the lead article, from the same records
+    BRIEF.md             the state in computed numbers, leading with what was overturned
+    EVIDENCE_GAPS.md     what the case does not show and the work never performed
+    OPEN_QUESTIONS.md    the questions, with what would close each
+    inputs.tsv           the inputs that are not committed, with sizes and checksums
+    NOTES.md             the release notes
+    MANIFEST.txt         version, commit, and every file above with its SHA-256
+
+The records, the code, the simulations and the sources held are the repository at the
+tag, which the release carries as its source archive.
+"""
+import hashlib
+import os
+import re
+import shutil
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DIST = os.path.join(ROOT, "dist")
+
+FILES = [
+    ("build/paper.pdf", "paper.pdf"),
+    ("build/paper-reading.pdf", "paper-reading.pdf"),
+    ("build/companion.pdf", "companion.pdf"),
+    ("build/BRIEF.md", "BRIEF.md"),
+    ("EVIDENCE_GAPS.md", "EVIDENCE_GAPS.md"),
+    ("OPEN_QUESTIONS.md", "OPEN_QUESTIONS.md"),
+    ("tools/inputs.tsv", "inputs.tsv"),
+]
+
+
+def read(rel):
+    with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
+        return fh.read()
+
+
+def front_version(front):
+    """The version the front page states, as '5.196'."""
+    found = re.search(r"^Version (\d+(?:\.\d+)+)\.", front, re.M)
+    if not found:
+        raise SystemExit("manuscript/00-front.md: no line beginning 'Version N.N.' was found")
+    return found.group(1)
+
+
+def history_block(history, version):
+    """The rows of the revision history for one version, without the heading."""
+    lines = history.split("\n")
+    heading = "#### Version %s" % version
+    starts = [i for i, l in enumerate(lines) if l.strip() == heading]
+    if len(starts) != 1:
+        raise SystemExit("manuscript/supplements/H-revision-history.md: %d headings read '%s'; "
+                         "a release needs exactly one, with the rows of what changed"
+                         % (len(starts), heading))
+    body = []
+    for l in lines[starts[0] + 1:]:
+        if l.startswith("#"):
+            break
+        body.append(l)
+    text = "\n".join(body).strip()
+    if "|" not in text:
+        raise SystemExit("manuscript/supplements/H-revision-history.md: '%s' has no rows" % heading)
+    return text
+
+
+def cuts(block):
+    """How many rows of a version cut against, for, or neither."""
+    count = {"against": 0, "for": 0, "neutral": 0}
+    for l in block.split("\n"):
+        cells = [c.strip() for c in l.strip().strip("|").split("|")]
+        if len(cells) >= 2 and cells[-1] in count:
+            count[cells[-1]] += 1
+    return count
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def commit():
+    r = subprocess.run(["git", "-c", "safe.directory=*", "rev-parse", "HEAD"], cwd=ROOT,
+                       capture_output=True, text=True)
+    return r.stdout.strip() if r.returncode == 0 and r.stdout.strip() else "unknown"
+
+
+def notes(version, block, head):
+    c = cuts(block)
+    return "\n".join([
+        "Version %s of *Recurrent Abiogenesis on Earth*, built from commit `%s`." % (version, head),
+        "",
+        "**What changed in this version**, as the revision history records it. "
+        "Each row is marked for whether it cut against the hypothesis or a claim of this paper, "
+        "for it, or neither: %d against, %d for, %d neutral."
+        % (c["against"], c["for"], c["neutral"]),
+        "",
+        block,
+        "",
+        "**What is attached.** `paper.pdf` is the whole paper with its supplements and revision "
+        "history, and is the edition to cite: every withdrawn claim stays in it, struck and dated. "
+        "`paper-reading.pdf` leaves the struck passages and the history out and is for reading only. "
+        "`companion.pdf` is the lead article, from the same records. `BRIEF.md` is the state in "
+        "computed numbers; `EVIDENCE_GAPS.md` is what the case does not show and the work never "
+        "performed; `OPEN_QUESTIONS.md` is the questions with what would close each. `inputs.tsv` "
+        "lists the inputs that are not committed, with checksums. `MANIFEST.txt` gives the SHA-256 "
+        "of every file. The records, code, simulations and sources are the source archive below.",
+        "",
+        "Not peer reviewed. These notes are generated by `tools/release.py`.",
+        "",
+    ])
+
+
+def gather(tag):
+    version = front_version(read("manuscript/00-front.md"))
+    if tag and tag != "v" + version:
+        raise SystemExit("the tag is %s and manuscript/00-front.md says Version %s; a release is "
+                         "made from the tag of the version the paper states" % (tag, version))
+    block = history_block(read("manuscript/supplements/H-revision-history.md"), version)
+    missing = [src for src, _ in FILES if not os.path.isfile(os.path.join(ROOT, src))]
+    if missing:
+        raise SystemExit("not gathered, these are missing: %s. Run `python build.py --pdf` first."
+                         % ", ".join(missing))
+    if os.path.isdir(DIST):
+        shutil.rmtree(DIST)
+    os.makedirs(DIST)
+    for src, name in FILES:
+        shutil.copyfile(os.path.join(ROOT, src), os.path.join(DIST, name))
+    head = commit()
+    with open(os.path.join(DIST, "NOTES.md"), "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(notes(version, block, head))
+    names = sorted(os.listdir(DIST))
+    with open(os.path.join(DIST, "MANIFEST.txt"), "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("version %s\ncommit %s\n\n" % (version, head))
+        for name in names:
+            path = os.path.join(DIST, name)
+            fh.write("%s  %10d  %s\n" % (sha256(path), os.path.getsize(path), name))
+    print("dist/ holds version %s from commit %s:" % (version, head[:7]))
+    for name in names + ["MANIFEST.txt"]:
+        print("  %-22s %9d bytes" % (name, os.path.getsize(os.path.join(DIST, name))))
+    return 0
+
+
+def self_test():
+    ok = True
+
+    def case(name, fn, want_fail):
+        nonlocal ok
+        try:
+            fn()
+            failed, why = False, "ran"
+        except (SystemExit, AssertionError) as e:
+            failed, why = True, str(e)[:90]
+        good = failed == want_fail
+        ok = ok and good
+        print("%s  %s: %s" % ("PASS" if good else "FAIL", name, why))
+
+    hist = "# H\n\n#### Version 9.2\n\n| Change | Cut |\n| --- | --- |\n| a | against |\n| b | neutral |\n\n#### Version 9.1\n\n| Change | Cut |\n| --- | --- |\n| c | for |\n"
+
+    def right_block():
+        b = history_block(hist, "9.2")
+        assert "| a | against |" in b and "| c | for |" not in b, "the block of 9.2 holds the wrong rows"
+        assert cuts(b) == {"against": 1, "for": 0, "neutral": 1}, "cuts miscounted: %r" % cuts(b)
+
+    case("history block of one version, and its cuts", right_block, False)
+    case("a version with no heading is refused", lambda: history_block(hist, "9.3"), True)
+    case("a heading written twice is refused",
+         lambda: history_block(hist + "\n#### Version 9.2\n\n| x | for |\n", "9.2"), True)
+    case("a heading with no rows is refused",
+         lambda: history_block("#### Version 9.4\n\nnothing\n\n#### Version 9.3\n", "9.4"), True)
+
+    def right_front():
+        assert front_version("title\n\nVersion 5.18.1. Hypothesis paper.\n") == "5.18.1"
+
+    case("the version on the front page", right_front, False)
+    case("a front page with no version is refused", lambda: front_version("title\n"), True)
+
+    def notes_hold():
+        n = notes("9.2", history_block(hist, "9.2"), "abc")
+        assert "1 against, 0 for, 1 neutral" in n and "| a | against |" in n
+
+    case("the notes carry the rows and the count", notes_hold, False)
+    print("ALL PASS" if ok else "SOME FAILED")
+    return 0 if ok else 1
+
+
+def main():
+    if "--self-test" in sys.argv:
+        return self_test()
+    tag = None
+    if "--tag" in sys.argv:
+        tag = sys.argv[sys.argv.index("--tag") + 1]
+    return gather(tag)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -10,6 +10,19 @@ Three kinds of item, marked throughout:
 
 ---
 
+## A release for every version (begun 2 December 2026, on the author's word)
+
+The author asked that a new version compile itself into a release with a PDF, as a research paper, with nothing that matters left behind; and decided on **one large paper for now**, the split into several to be thought about later.
+
+- **[work, begun]** `tools/release.py` gathers what a release holds and writes its notes from the revision history; `.github/workflows/release.yml` checks, builds, prints and publishes on a version tag, and run by hand publishes nothing. Not yet seen to run on the runner when this line was written.
+- **[work]** The pages of a print are rendered by the run and kept with it; nobody is made to look at them before the release is public. A print is not good until its pages have been looked at.
+- **[work]** The simulations give tables and no figure; a paper with graphics wants generated figures for them.
+- **[work]** Later, the split into several papers from the same records: the lead article, the programme record, a paper on the method of the record, the functional-memory track, a note on what a search can bound. Each a directory with its own order, all in one release.
+- **[author]** The front page says the names and affiliations of the authors are to be supplied. A release is public and carries that line as it stands.
+- **[decide]** A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI). Public and not undone; left until the author calls the paper ready to be shown.
+
+---
+
 ## A branch that held corrections the main line did not (found and merged 2 December 2026, version 5.195)
 
 - **Merged in version 5.195:** `research/sampling-phase-and-object-records`, ten commits based on version 5.61. Clue 11.6 now carries the full-text correction of 1 December 2026 with `statement: found` and keeps the grade A0 of version 5.143; Sections 3, 14 and 25, Q-005, the well analysis, the marine-gel analyses and reports and the `sampling-cadence` model came with it. Seven files conflicted and both sides were kept in each.

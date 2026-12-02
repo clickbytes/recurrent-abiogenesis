@@ -17,6 +17,9 @@ __pycache__/
 /build/*.pdf
 /build/*.print.html
 
+# What tools/release.py gathers for a release; made again by every run
+/dist/
+
 # Inputs fetched by init.py
 external/
 
