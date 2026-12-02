@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.119
+
+| Change | Cut |
+| --- | --- |
+| **The reads of a second element are to be counted, with what is expected written before any read file is fetched** (Q-001). The survey's delta was first assembled on one date in two donors of one site; ten metatranscriptomes of the two donors are to be read by the rule of version 5.79. Five expectations are on record, the second that a sample before a first assembly already holds the element in at least one donor, as it did both times for the first element. The fetch tool takes a second element; its seeds are those of the seven sequences of the cluster | neutral |
+
 #### Version 5.118
 
 | Change | Cut |
@@ -2528,6 +2534,24 @@ Run on 2 December 2026 after the design and the expectations of version 5.117 we
 **What it means for step 11.** A catalogue made from assemblies cannot serve it, because what assembly records as a first is a crossing of its own threshold. The design said before the result that such an appearance would be an upper bound; it is worse than a bound, since it also missed the one event the reads show. The catalogue step 11 needs is the rule of version 5.79 applied to a class: the reads of every cluster counted in every sample.
 
 **What it does not show.** Whether the two first assemblies of the second cluster are appearances. Whether their one date in two donors of one site is a shared batch: the table held has no batch. Which runs the survey searched. And the expectations that held were not bold ones.
+
+#### Version 5.119: the reads of the second cluster in ten samples, a prediction written before any read file is fetched
+
+Written on 2 December 2026. The catalogue of version 5.118 holds two first assemblies of a second cluster, the survey's delta: in donors 4016 and 4022, both on 23 December 2014, both donors of one site. Nothing held says whether the samples before them were empty. For the first element both first assemblies that could be checked followed samples that already held it.
+
+**What is to be fetched and counted.** The ten metatranscriptomes of the two donors, five each: three in which the survey assembled the element, three before a first assembly, and four after one in which nothing was assembled. The seeds are the 31-mers of the seven sequences of the cluster in the survey's table. The rule is the one fixed in version 5.79: a fragment is a pair of reads of which either mate holds an exact 31-mer of the element, and an appearance is a first sample with a fragment, preceded by a sample counted and found to hold none. The programs are `analysis/obelisk_fetch_count.py --element delta` and `analysis/obelisk_delta_count.py`.
+
+**One thing differs from the first element and is said now.** This cluster has a relative in another cluster, and a read of a relative can hold one of its 31-mers. So the count is given twice: every fragment, and only those of which a mate has at least half of its 31-mers the element's.
+
+**What is expected.**
+
+- **D1.** Each of the three runs in which the survey assembled the element holds at least 20 fragments. They are the control: if one does not, the seeds or the fetch are at fault and nothing else is read.
+- **D2. In at least one of the two donors a sample before the first assembly holds fragments,** so that at most one of the two first assemblies stands as an appearance. For the first element neither stood.
+- **D3.** Of the four samples after a first assembly in which nothing was assembled, at least two hold fragments.
+- **D4.** In donor 4022 fragments are found on at least one date other than 23 December 2014. If they are found on that date alone, in the one run of that donor that is three times deeper than its others, a batch shared with donor 4016 is the likelier reading, and that is said now and not after.
+- **D5.** Fewer than one kept fragment in ten is a read of a relative.
+
+**What it cannot show.** Whether one date in two donors of one site is a shared batch, if both donors hold the element on other dates too: no batch is in the tables held. And an element below one fragment in a sample: for each empty sample the program gives how many fragments the content of the donor's first positive sample would have put there.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 

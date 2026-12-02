@@ -32,6 +32,11 @@ API and ftp.sra.ebi.ac.uk over HTTPS. Needs gzip and grep on the path. The read 
 (about 0.3 to 1.8 GB a run) and are never written inside the repository: WORK must be outside it.
 
     python analysis/obelisk_fetch_count.py --work DIR RUN [RUN ...]
+    python analysis/obelisk_fetch_count.py --element delta --work DIR RUN [RUN ...]
+                                                             the same for the survey's delta (version 5.119):
+                                                             its seeds are those of the seven sequences of its
+                                                             cluster, and the kept reads go to
+                                                             obelisk-appearance/reads-delta/matching/
     python analysis/obelisk_fetch_count.py --self-test       a constructed file, labelled as such
 """
 import csv
@@ -78,8 +83,19 @@ def keep_matching(gz_path, seeds_path, out_path):
     return rc_gzip, rc_grep
 
 
-def write_seeds(path):
-    seeds = sorted(orc.seeds_of(orc.reference()))
+def element(name):
+    """(seeds, folder the kept reads go to) for an element: the first one, or the second, delta, added in
+    version 5.119, whose seeds are those of every sequence of its cluster in the survey's table."""
+    if name == "alpha":
+        return orc.seeds_of(orc.reference()), MATCH
+    if name == "delta":
+        import obelisk_delta_count as odc
+        return odc.seeds(), os.path.join(odc.DATA, "matching")
+    raise SystemExit("no element named %s: alpha or delta" % name)
+
+
+def write_seeds(path, name="alpha"):
+    seeds = sorted(element(name)[0])
     io.open(path, "w", encoding="ascii", newline="\n").write("\n".join(seeds) + "\n")
     return len(seeds)
 
@@ -136,13 +152,15 @@ def inside(path, folder):
         return False
 
 
-def run_all(work, runs):
+def run_all(work, runs, name="alpha"):
     work = os.path.abspath(work)
     if inside(work, os.path.dirname(HERE)):
         raise SystemExit("WORK must be outside the repository: the read files are large and are not kept")
     os.makedirs(work, exist_ok=True)
     seeds_path = os.path.join(work, "seeds.txt")
-    n_seeds = write_seeds(seeds_path)
+    n_seeds = write_seeds(seeds_path, name)
+    match = element(name)[1]
+    os.makedirs(match, exist_ok=True)
     tools()
 
     def log(message):
@@ -160,7 +178,7 @@ def run_all(work, runs):
 
     def job(j):
         run, mate, url, size, md5, read_count = j
-        out = os.path.join(MATCH, "%s_%s.txt" % (run, mate))
+        out = os.path.join(match, "%s_%s.txt" % (run, mate))
         marker = os.path.join(work, "%s_%s.done" % (run, mate))
         if os.path.exists(out) and os.path.exists(marker):
             return
@@ -207,7 +225,12 @@ def self_test():
         empty_size = os.path.getsize(out)
     single = jobs_of({"run_accession": "SRR1", "fastq_ftp": "host/x/SRR1.fastq.gz", "fastq_bytes": "5", "fastq_md5": "m", "read_count": "1"})
     pair = jobs_of({"run_accession": "SRR1", "fastq_ftp": "host/x/SRR1_1.fastq.gz;host/x/SRR1_2.fastq.gz", "fastq_bytes": "5;6", "fastq_md5": "m;n", "read_count": "1"})
+    alpha_seeds, alpha_dir = element("alpha")
+    delta_seeds, delta_dir = element("delta")
     checks = [("the matching read is kept and the other two are not", rcs == (0, 0) and kept == [("@r2/1", hit)]),
+              ("the second element has seeds of its own and a folder of its own",
+               len(delta_seeds) > 1000 and not (delta_seeds & alpha_seeds) and delta_dir != alpha_dir
+               and delta_dir.endswith(os.path.join("reads-delta", "matching"))),
               ("the kept file has no carriage returns", "\r" not in text),
               ("a file with no matching read gives an empty file and grep's exit 1", rcs_empty == (0, 1) and empty_size == 0),
               ("a run with one read file is mate 1 and has no mate 2", [j[1] for j in single] == ["1"]),
@@ -226,6 +249,9 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     if "--self-test" in args:
         sys.exit(self_test())
+    name = "alpha"
+    if args[:1] == ["--element"]:
+        name, args = args[1], args[2:]
     if len(args) < 3 or args[0] != "--work":
         raise SystemExit(__doc__)
-    run_all(args[1], args[2:])
+    run_all(args[1], args[2:], name)

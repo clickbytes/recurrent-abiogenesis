@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.119
+
+| Change | Cut |
+| --- | --- |
+| **The reads of a second element are to be counted, with what is expected written before any read file is fetched** (Q-001). The survey's delta was first assembled on one date in two donors of one site; ten metatranscriptomes of the two donors are to be read by the rule of version 5.79. Five expectations are on record, the second that a sample before a first assembly already holds the element in at least one donor, as it did both times for the first element. The fetch tool takes a second element; its seeds are those of the seven sequences of the cluster | neutral |
+
 #### Version 5.118
 
 | Change | Cut |
