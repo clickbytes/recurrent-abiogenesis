@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.173
+
+| Change | Cut |
+| --- | --- |
+| The same sweep of the boundaries between viroid-like RNAs is designed over the 11,378 circular RNAs of the survey that the paper's own counts of clusters come from, with four expectations and a check on the estimate, and its program is committed before it has read the table. The data are public under a licence that allows it; the table was opened for its header and counts of sources only | neutral |
+
 #### Version 5.172
 
 | Change | Cut |
