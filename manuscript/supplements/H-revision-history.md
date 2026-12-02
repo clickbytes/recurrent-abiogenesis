@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.115
+
+| Change | Cut |
+| --- | --- |
+| **A calibration now exists for the class a cohort of people would catalogue, and it is not what was predicted** (Q-049). Of the 1,744 clusters of obelisks, 1,441 still have a recognisable relative when hidden (0.826, interval 0.808 to 0.844); fewer than half was expected. Of four expectations two held and two failed. Read against the simulation by the program, a cohort needs about 300 appearances to tell one beginning for every ten arrivals. Decision D-0038 said no such calibration existed; the catalogue of every cluster at each visit, its other half, still does not | neutral |
+| **The loosest threshold for a relative is met by chance, and the calibration on viroids never asked.** A control added after the result was seen: of 1,744 decoys, none finds a relative at the threshold read, and 87 to 213 do at 30 columns and 80 percent. The figure of 0.94 given for the viroids at that threshold in version 5.111 is not known to be above chance | against |
+| **The element whose appearance this project measured has no recognisable relative among the other clusters.** Hidden, Obelisk-alpha would have counted as an appearance with no relative, the kind the restated hit of step 11 counts; about 17 known clusters in 100 would. One element chosen because it was known tests nothing | neutral |
+| The program committed with the design could not have printed its result: its exact interval overflowed at 1,744 trials. Repaired before the run, with a constructed case, and the saved run for the viroids reproduced exactly | neutral |
+
 #### Version 5.114
 
 | Change | Cut |

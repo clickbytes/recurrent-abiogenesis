@@ -190,7 +190,14 @@ def has_relative(query, hidden, records, index, columns, identity, gapped=GAPPED
 def interval(x, n, level=0.95):
     """The exact (Clopper and Pearson) interval for x of n."""
     def tail_at_least(k, p):
-        return sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(k, n + 1))
+        # in logarithms: with more than about a thousand trials the binomial coefficient is too large for a float
+        if p <= 0.0:
+            return 1.0 if k <= 0 else 0.0
+        if p >= 1.0:
+            return 1.0
+        lp, lq, top = math.log(p), math.log(1 - p), math.lgamma(n + 1)
+        return min(1.0, sum(math.exp(top - math.lgamma(i + 1) - math.lgamma(n - i + 1) + i * lp + (n - i) * lq)
+                            for i in range(k, n + 1)))
 
     def solve(f, target):
         lo, hi = 0.0, 1.0
@@ -416,12 +423,25 @@ def load_obelisks(path=OBELISKS):
     return out
 
 
-def calibrate_clusters(records, index, rng, columns, identity, key):
+def decoy_of(sequence, kind, rng):
+    """A sequence of the same composition that is nobody's relative: the sequence read backwards, which keeps
+    its runs and repeats, or its letters in random order."""
+    if kind == "reversed":
+        return sequence[::-1]
+    letters = list(sequence)
+    rng.shuffle(letters)
+    return "".join(letters)
+
+
+def calibrate_clusters(records, index, rng, columns, identity, key, decoy=None):
     """For every cluster at the level `key` names: hide it, and ask whether a relative is found in another.
-    The centroid is asked first, then up to two other members. Returns [(cluster, members, found)]."""
+    The centroid is asked first, then up to two other members. Returns [(cluster, members, found)].
+    With `decoy`, each sequence asked is replaced by a decoy of itself, which measures how often the test
+    for a relative is met by a sequence that has none."""
     by = {}
     for rec in records:
         by.setdefault(rec[key], []).append(rec)
+    shuffler = random.Random(SEED + 1)
     out = []
     for n, cluster in enumerate(sorted(by)):
         rows = sorted(by[cluster], key=lambda r: (not r["centroid"], r["accession"]))
@@ -429,12 +449,13 @@ def calibrate_clusters(records, index, rng, columns, identity, key):
         queries = rows[:1] + (rest if len(rest) <= OBELISK_QUERIES - 1 else rng.sample(rest, OBELISK_QUERIES - 1))
         found = False
         for q in queries:
-            if has_relative(q["sequence"], cluster, records, index, columns, identity, 0, key)[0]:
+            asked = q["sequence"] if decoy is None else decoy_of(q["sequence"], decoy, shuffler)
+            if has_relative(asked, cluster, records, index, columns, identity, 0, key)[0]:
                 found = True
                 break
         out.append((cluster, len(rows), found))
         if n % 200 == 0:
-            sys.stderr.write("  %s: %d of %d clusters asked\n" % (key, n, len(by)))
+            sys.stderr.write("  %s%s: %d of %d clusters asked\n" % (key, " (%s)" % decoy if decoy else "", n, len(by)))
     return out
 
 
@@ -449,9 +470,11 @@ def report_obelisks():
     print("Every cluster is hidden in turn. The index holds every %dth word, and no alignment with gaps is tried," % OBELISK_STEP)
     print("so each share is a lower bound.")
     first = None
+    shares = []
     for columns, identity in THRESHOLDS:
         rows = calibrate_clusters(records, index, random.Random(SEED), columns, identity, "species")
         x, n = sum(1 for r in rows if r[2]), len(rows)
+        shares.append((columns, identity, x, n, dict((r[0], r[2]) for r in rows)))
         lo, hi = interval(x, n)
         print("\nA relative is %d columns at %.0f percent%s:" % (columns, 100 * identity, " (the threshold read)" if first is None else ""))
         print("  %d of %d clusters at 80 percent still have a relative in another cluster when hidden: %.3f, 95 percent interval %.3f to %.3f"
@@ -470,6 +493,44 @@ def report_obelisks():
     print("\nThe same at the finer level, at the threshold read:")
     print("  %d of %d clusters at 95 percent still have a relative in another such cluster when hidden: %.3f (%.3f to %.3f)"
           % (x, n, x / float(n), lo, hi))
+
+    print("\nEverything below was added after the lines above had been seen, and none of it was predicted.")
+    print("\nHow often the test for a relative is met by a sequence that has none: every sequence asked above is")
+    print("replaced by a decoy of itself and asked again of the same database.")
+    false = {}
+    for columns, identity, x, n, _found in shares:
+        for kind in ("reversed", "shuffled"):
+            rows = calibrate_clusters(records, index, random.Random(SEED), columns, identity, "species", kind)
+            fx = sum(1 for r in rows if r[2])
+            flo, fhi = interval(fx, len(rows))
+            false[(columns, kind)] = fx / float(len(rows))
+            print("  %d columns at %.0f percent, read backwards: " % (columns, 100 * identity) if kind == "reversed"
+                  else "  %d columns at %.0f percent, letters in random order: " % (columns, 100 * identity), end="")
+            print("%d of %d clusters find a relative: %.3f (%.3f to %.3f)" % (fx, len(rows), fx / float(len(rows)), flo, fhi))
+
+    alpha = sorted({r["species"] for r in records if r["accession"].endswith("_000001_000001_000001")})
+    if alpha:
+        print("\nThe cluster of the element whose appearance this project measured (cluster %s, Obelisk-alpha):" % alpha[0])
+        for columns, identity, x, n, found in shares:
+            print("  %d columns at %.0f percent: %s" % (columns, 100 * identity,
+                  "a relative in another cluster" if found[alpha[0]] else "no relative in another cluster"))
+
+    if HERE not in sys.path:
+        sys.path.insert(0, HERE)
+    import two_pictures as tp
+    print("\nRead against the simulation of the two pictures (analysis/two_pictures.py), with the share found and")
+    print("the %d clusters as the calibration: the appearances a cohort needs for the test to tell the pictures" % shares[0][3])
+    print("apart four times in five, and the power with appearances without limit.")
+    print("  a relative is              share   beginnings for    appearances       power with appearances")
+    print("                                     every arrival     needed            without limit")
+    rng = random.Random(tp.SEED)
+    for columns, identity, x, n, _found in shares:
+        rho = x / float(n)
+        for ratio in tp.RATIOS:
+            top = tp.ceiling(rho, ratio, n, rng)
+            need = tp.first_reaching(tp.APPEARANCES, lambda a: tp.cohort_power(rho, ratio, n, a, rng, 600)) if top >= tp.POWER else None
+            print("  %d columns at %.0f percent   %.3f   %-17.2f %-17s %.2f"
+                  % (columns, 100 * identity, rho, ratio, need if need else "more than %d" % tp.APPEARANCES[-1], top))
     return 0
 
 
@@ -510,8 +571,14 @@ def self_test():
               ("with every fourth word indexed a relative is still found, and the lineage field can be another",
                has_relative(a, "x", [dict(records[1], sub="y")], build_index([records[1]], 4), 40, 0.85, 0, "sub")[0]
                and not has_relative(a, "y", [dict(records[1], sub="y")], build_index([records[1]], 4), 40, 0.85, 0, "sub")[0]),
+              ("a decoy keeps the letters and is nobody's relative: read backwards, the sequence that had one has none",
+               sorted(decoy_of(a, "shuffled", random.Random(3))) == sorted(a) and decoy_of(a, "reversed", None) == a[::-1]
+               and not has_relative(decoy_of(a, "reversed", None), "x", [dict(records[1], sub="y")], build_index([records[1]], 4), 40, 0.85, 0, "sub")[0]),
               ("the exact interval for 0 of 10 ends at 0.31", abs(high0 - 0.3085) < 0.001 and low0 == 0.0),
-              ("the exact interval for 5 of 10 is 0.19 to 0.81", abs(low5 - 0.1871) < 0.001 and abs(high5 - 0.8129) < 0.001)]
+              ("the exact interval for 5 of 10 is 0.19 to 0.81", abs(low5 - 0.1871) < 0.001 and abs(high5 - 0.8129) < 0.001),
+              ("with 1,744 trials the interval is still computed: none of 1,744 ends at 1 - 0.025 ** (1 / 1744), and half is symmetric",
+               abs(interval(0, 1744)[1] - (1 - 0.025 ** (1.0 / 1744))) < 1e-6
+               and abs(sum(interval(872, 1744)) - 1.0) < 1e-6 and 0.045 < interval(872, 1744)[1] - interval(872, 1744)[0] < 0.05)]
     bad = 0
     for name, good in checks:
         print("  %s %s" % ("ok  " if good else "FAIL", name))

@@ -1,0 +1,58 @@
+Obelisks read: 7202, in 1744 clusters at 80 percent identity and 2158 at 95 percent, as the survey made them.
+Every cluster is hidden in turn. The index holds every 4th word, and no alignment with gaps is tried,
+so each share is a lower bound.
+
+A relative is 40 columns at 85 percent (the threshold read):
+  1441 of 1744 clusters at 80 percent still have a relative in another cluster when hidden: 0.826, 95 percent interval 0.808 to 0.844
+    clusters of one member    619 of 774: 0.800 (0.770 to 0.827)
+    clusters of two to four   495 of 601: 0.824 (0.791 to 0.853)
+    clusters of five or more  327 of 369: 0.886 (0.849 to 0.917)
+
+A relative is 30 columns at 80 percent:
+  1687 of 1744 clusters at 80 percent still have a relative in another cluster when hidden: 0.967, 95 percent interval 0.958 to 0.975
+    clusters of one member    744 of 774: 0.961 (0.945 to 0.974)
+    clusters of two to four   582 of 601: 0.968 (0.951 to 0.981)
+    clusters of five or more  361 of 369: 0.978 (0.958 to 0.991)
+
+A relative is 60 columns at 90 percent:
+  733 of 1744 clusters at 80 percent still have a relative in another cluster when hidden: 0.420, 95 percent interval 0.397 to 0.444
+    clusters of one member    292 of 774: 0.377 (0.343 to 0.412)
+    clusters of two to four   247 of 601: 0.411 (0.371 to 0.452)
+    clusters of five or more  194 of 369: 0.526 (0.473 to 0.578)
+
+The same at the finer level, at the threshold read:
+  1875 of 2158 clusters at 95 percent still have a relative in another such cluster when hidden: 0.869 (0.854 to 0.883)
+
+Everything below was added after the lines above had been seen, and none of it was predicted.
+
+How often the test for a relative is met by a sequence that has none: every sequence asked above is
+replaced by a decoy of itself and asked again of the same database.
+  40 columns at 85 percent, read backwards: 0 of 1744 clusters find a relative: 0.000 (0.000 to 0.002)
+  40 columns at 85 percent, letters in random order: 0 of 1744 clusters find a relative: 0.000 (0.000 to 0.002)
+  30 columns at 80 percent, read backwards: 213 of 1744 clusters find a relative: 0.122 (0.107 to 0.138)
+  30 columns at 80 percent, letters in random order: 87 of 1744 clusters find a relative: 0.050 (0.040 to 0.061)
+  60 columns at 90 percent, read backwards: 0 of 1744 clusters find a relative: 0.000 (0.000 to 0.002)
+  60 columns at 90 percent, letters in random order: 0 of 1744 clusters find a relative: 0.000 (0.000 to 0.002)
+
+The cluster of the element whose appearance this project measured (cluster 000001, Obelisk-alpha):
+  40 columns at 85 percent: no relative in another cluster
+  30 columns at 80 percent: a relative in another cluster
+  60 columns at 90 percent: no relative in another cluster
+
+Read against the simulation of the two pictures (analysis/two_pictures.py), with the share found and
+the 1744 clusters as the calibration: the appearances a cohort needs for the test to tell the pictures
+apart four times in five, and the power with appearances without limit.
+  a relative is              share   beginnings for    appearances       power with appearances
+                                     every arrival     needed            without limit
+  40 columns at 85 percent   0.826   0.03              more than 10000   0.82
+  40 columns at 85 percent   0.826   0.10              300               1.00
+  40 columns at 85 percent   0.826   0.30              100               1.00
+  40 columns at 85 percent   0.826   1.00              30                1.00
+  30 columns at 80 percent   0.967   0.03              1000              1.00
+  30 columns at 80 percent   0.967   0.10              100               1.00
+  30 columns at 80 percent   0.967   0.30              30                1.00
+  30 columns at 80 percent   0.967   1.00              10                1.00
+  60 columns at 90 percent   0.420   0.03              more than 10000   0.26
+  60 columns at 90 percent   0.420   0.10              3000              0.94
+  60 columns at 90 percent   0.420   0.30              300               1.00
+  60 columns at 90 percent   0.420   1.00              100               1.00

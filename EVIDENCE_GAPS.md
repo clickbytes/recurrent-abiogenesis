@@ -832,6 +832,7 @@ No run in which nothing should appear, or none in which a known thing must appea
 - On record here:
   - A count the paper uses comes from a paragraph that names no control for an artefact that would give the same mark. `questions/Q-016.md`: "the paragraph names no control for extensions made while the library was prepared"
   - One test the paper specifies has no control until the depositors of a dataset answer. `manuscript/supplements/J-what-would-have-to-be-done-by-hand.md`: "currently leaves Section 18.4 without a control"
+  - A threshold for a relative was used here without asking how often a sequence with no relative meets it; at the loosest threshold a decoy meets it in 5 to 12 cases in 100. `questions/Q-049.md`: "The calibration on viroids of version 5.111 had no such control"
 - Looked for across the sources: never.
 - What would check it: A field on each clue and record saying which controls its source reports, filled from the full text. Needs access, data.
 
@@ -1365,6 +1366,7 @@ A program written here reads the wrong column, joins the wrong rows or simulates
   - A cross-check written here doubted the wrong donor. `manuscript/supplements/H-revision-history.md`: "The cross-check of version 5.16 pointed at the wrong donor."
   - The power of a test written here was overstated until an unbelievable result showed it. `questions/Q-038.md`: "A family could therefore be called flat on a power that the data never had."
   - A test written here compared donors given several samples with donors given one, and named an organism for that reason alone. `questions/Q-017.md`: "The second test was badly made, and that is this repository's fault."
+  - An exact interval was computed with a product too large for a float at 1,744 trials; the program stopped with an error and was repaired before the run. `questions/Q-049.md`: "The program committed with the design could not have printed its result"
 - Looked for across the sources: in part. Each analysis program has a self-test on constructed cases, and all pass. None was read by a second person, and the three mistakes above were found by a comparison or by an unbelievable result and not by a test.
 - What would check it: A second person's reading of the programs, or a second implementation of the two measurements the paper quotes. Needs person.
 
@@ -1408,6 +1410,7 @@ A rate from one event, a fraction from six cases: the interval is wide and the n
 - Would push the reading: either way.
 - On record here:
   - The one rate measured here rests on a single event. `questions/Q-001.md`: "From one event the rate is"
+  - The one appearance measured here is of a lineage that would have counted as an orphan; one element chosen in advance cannot be read as a share. `questions/Q-049.md`: "It is one element, chosen because it was known, and it tests nothing."
 - Looked for across the sources: in part. The one rate measured here is quoted with its exact interval and never alone.
 - What would check it: More events, which means more donors and more dates than any deposit read here holds. Needs data.
 

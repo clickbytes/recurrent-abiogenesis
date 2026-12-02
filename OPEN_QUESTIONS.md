@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 6 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-74 of 231 steps complete across 49 questions.
+75 of 231 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -875,7 +875,7 @@ Closes when: A table of the measurements the programme names: what each picture 
 - [x] The calibration that the first design needs, specified against a real database: which known lineages, hidden how (version 5.111: taken once, for the viroids; it has to be made again on the class a cohort would catalogue, and that is not done)
 - [x] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own (version 5.108)
 - [x] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; restated in version 5.112, D-0038)
-- [ ] The calibration made on the class that a cohort of people would catalogue, with lineages defined by sequence before anything is hidden (a residual task; version 5.111 says why the one on viroids cannot be borrowed)
+- [x] The calibration made on the class that a cohort of people would catalogue, with lineages defined by sequence before anything is hidden (a residual task; version 5.111 says why the one on viroids cannot be borrowed; done in version 5.115 on the obelisks: 1,441 of 1,744 clusters keep a relative when hidden)
 
 > ⚠ A simulation says what a design could see if the world were like the model. Every input here is a parameter and none is measured. It can show that a design cannot tell the pictures apart; it cannot show that one which could, will.
 

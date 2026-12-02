@@ -45,7 +45,7 @@ Two measurements made outside the numbered steps cannot tell them apart either: 
 
 **One thing this shows about step 11 that is not repaired here.** Its hit is *any non-zero appearance rate*. Lineages arrive under both pictures, so that hit is met by arrivals alone, as the hits of steps 1 and 2 were met by a rate and an age. ~~Restating it is a decision for a pass of its own.~~ **Restated in version 5.112 (D-0038),** in the table above.
 
-**So no measurement the programme has in hand tells the two pictures apart.** The order of work that follows is the calibration first: how often a lineage that is known has a relative that would still be recognised if it were hidden. Nothing is to be fetched for step 11 before it.
+**So no measurement the programme has in hand tells the two pictures apart.** The order of work that follows is the calibration first: how often a lineage that is known has a relative that would still be recognised if it were hidden. Nothing is to be fetched for step 11 before it. **Made in version 5.115, on the obelisks** (Q-049): on 2 December 2026, 1,441 of the 1,744 clusters of the survey that named them still had a recognisable relative when hidden, and a sequence with no relative never met the test. What step 11 still lacks is the catalogue of every cluster at each visit.
 
 ### 18.2 Where
 

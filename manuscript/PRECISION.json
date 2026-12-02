@@ -272,6 +272,11 @@
         "file": "manuscript/supplements/J-what-would-have-to-be-done-by-hand.md",
         "phrase": "currently leaves Section 18.4 without a control",
         "says": "One test the paper specifies has no control until the depositors of a dataset answer."
+      },
+      {
+        "file": "questions/Q-049.md",
+        "phrase": "The calibration on viroids of version 5.111 had no such control",
+        "says": "A threshold for a relative was used here without asking how often a sequence with no relative meets it; at the loosest threshold a decoy meets it in 5 to 12 cases in 100."
       }
     ],
     "looked_for": "never",
@@ -1411,6 +1416,11 @@
         "file": "questions/Q-017.md",
         "phrase": "The second test was badly made, and that is this repository's fault.",
         "says": "A test written here compared donors given several samples with donors given one, and named an organism for that reason alone."
+      },
+      {
+        "file": "questions/Q-049.md",
+        "phrase": "The program committed with the design could not have printed its result",
+        "says": "An exact interval was computed with a product too large for a float at 1,744 trials; the program stopped with an error and was repaired before the run."
       }
     ],
     "looked_for": "in part",
@@ -1507,6 +1517,11 @@
         "file": "questions/Q-001.md",
         "phrase": "From one event the rate is",
         "says": "The one rate measured here rests on a single event."
+      },
+      {
+        "file": "questions/Q-049.md",
+        "phrase": "It is one element, chosen because it was known, and it tests nothing.",
+        "says": "The one appearance measured here is of a lineage that would have counted as an orphan; one element chosen in advance cannot be read as a share."
       }
     ],
     "looked_for": "in part",
