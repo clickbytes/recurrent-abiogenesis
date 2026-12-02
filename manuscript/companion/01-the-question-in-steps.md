@@ -2,7 +2,7 @@
 
 ### 1.1 Why steps
 
-The main paper's question, in its strong form, is whether hereditary systems arise today from matter that was never alive. Its own Section 19.2 says where that stands: nothing has been seen to arise in nature, and by the paper's own test nothing has been seen to arise in a laboratory either. Its register of entities of undemonstrated descent holds no record at that meaning of *new* (Section 5.4 below). A question that only an event nobody has seen could answer is not yet a programme of work.
+The main paper's question, in its strong form, is whether hereditary systems arise today from matter that was never alive. Its own Section 19.2 says where that stands: nothing has been seen to arise in nature, and by the paper's own test nothing has been seen to arise in a laboratory either. Its register of entities of undemonstrated descent holds no record at that meaning of *new* (Section 5.2 below). A question that only an event nobody has seen could answer is not yet a programme of work.
 
 Asked in steps, it becomes one. The compendium places every object it holds on four steps (decision D-0030):
 
@@ -36,4 +36,4 @@ If the question is asked in steps it needs a rule for what counts, or anything o
 3. It is a candidate **for a beginning** only when both strong forms are measured in the same object in one experiment. This is the rule the main paper already applies to copying and precursor (its Section 4.3): a conclusion that needs two facts needs them from the same experiment.
 4. Whether it is built from the products of known life is reported beside it and decides nothing about its place.
 
-The rule is not a definition of life. It was made by the party that applies it, and it has not been read by anyone else. Three of the four examples that justify it have no source. And one of its words is not yet fixed: both measurements in this document turn out to be of a population in a vessel, and whether a population is an *object* for the purposes of part 2 has not been decided (Section 6.5).
+The rule is not a definition of life. It was made by the party that applies it, and it has not been read by anyone else. Three of the four examples that justify it have no source. And one of its words is not yet fixed: both measurements in this document turn out to be of a population in a vessel, and whether a population is an *object* for the purposes of part 2 has not been decided (Section 6.1).

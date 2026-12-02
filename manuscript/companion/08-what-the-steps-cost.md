@@ -8,7 +8,7 @@ The compendium now holds three statements. This section sets them side by side, 
 | --- | --- | --- | --- |
 | The claim | hereditary systems arise from matter that was never alive, repeatedly, and almost all stall below the threshold of unlimited evolution | replication competence is a state ordinary nucleic acids enter and leave, so new units of propagation keep forming out of existing life | the first steps towards life are still being taken, and for each candidate the step at which it stops can be named |
 | Meaning of *new* | the fourth | the third | reported beside each row, and decides nothing about its place |
-| What the records hold | nothing | the records of Section 5.4 | listed objects and no candidate in nature; one model a candidate as a population |
+| What the records hold | nothing | the records of Section 5.2 | listed objects and no candidate in nature; one model a candidate as a population |
 | Measured | no rate, and none in reach | no rate, and one in reach | two numbers, in two models |
 | A test arrival cannot imitate | none | none | not needed to place an object on a step; needed again before anything is called a beginning |
 | What could make it fail | nothing in reach | nothing in reach | the two measurements of Section 7.1, looked for and not found |
@@ -18,7 +18,7 @@ The compendium now holds three statements. This section sets them side by side, 
 
 **The statement in steps is weaker than the title.** *Recurrent Abiogenesis on Earth* asserts the fourth meaning of *new*. The steps assert that some objects form with no parent of their kind, which nobody doubts, and that it can be measured how far each goes beyond that, which is a programme and not a result. The title stays, by the author's decision; the two are not the same claim and this document does not pretend that they are.
 
-**It leans on a classification that is this project's own.** Section 6.5 says what that costs. A reader who rejects the ordering of the steps loses the table's layout and keeps its cells, which are measurements or their absence.
+**It leans on a classification that is this project's own.** Section 6.1 says what that costs. A reader who rejects the ordering of the steps loses the table's layout and keeps its cells, which are measurements or their absence.
 
 **It keeps the question.** Whether life is still arising from non-living matter is a better question than whether new units of propagation keep forming, and the second is nearer to being already answered by everyone who has studied satellites. The steps do not retreat to the second. They keep the first and say how far any object has been shown to go toward it: for natural objects, one step.
 

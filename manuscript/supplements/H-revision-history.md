@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.107
+
+| Change | Cut |
+| --- | --- |
+| **The article is brought to the length aimed at, and nothing is cut.** Its Sections 5 to 7 held the old companion's statement whole, about 3,600 words. That statement moves to an appendix of the article, renumbered and otherwise as it stood; Section 5 keeps its claim and its table, Section 6 the limits of the classification with a paragraph on those of the narrower claim, and Section 7 the measurements that would enter a candidate with a paragraph on the narrower claim's own. A check in the pass that moved it found every paragraph of the three sections in the new text | neutral |
+
 #### Version 5.106
 
 | Change | Cut |

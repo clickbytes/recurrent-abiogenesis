@@ -10,3 +10,4 @@
 07-what-would-measure-it.md
 08-what-the-steps-cost.md
 09-method-and-record.md
+10-appendix-the-narrower-claim-in-full.md
