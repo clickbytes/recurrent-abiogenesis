@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 15 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-123 of 238 steps complete across 49 questions.
+124 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -122,7 +122,7 @@ The question: Line 11 says **most beginnings cannot evolve without limit**, and 
 Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a beginning is proposed — sediment above all, where the project has recorded that no figure exists. - A test that separates the two readings. The most promising: under incapacity, simple hereditary systems should be **abundant and…
 
 - [ ] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
-- [ ] The three half-lives obtained at full-text level; they are currently held from an audit
+- [x] The three half-lives obtained at full-text level; they are currently held from an audit (done in version 5.35, by the pass on the numbers of the manuscript: all three are in Table 1 of the full text of `endo2025`, and `manuscript/NUMBERS.json` records it. The step stood unticked, and version 5.156 repeated its second half as if it were still so; ticked and corrected in version 5.156.1)
 - [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
 - [x] The *q* ceiling written into Q-026's statement of what a search can bound (version 5.156)

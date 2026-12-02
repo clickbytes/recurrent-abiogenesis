@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **31 questions are open**, with 103 of their 154 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 17 need public data alone.
+- **31 questions are open**, with 102 of their 154 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 17 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -78,7 +78,7 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 | field | travel and a season | 1 | 6 |
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
-| author | a decision about scope, or contact with other people | 2 | 9 |
+| author | a decision about scope, or contact with other people | 2 | 8 |
 | data | public data, published literature, or this repository itself | 17 | 56 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
@@ -201,7 +201,6 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 - Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a beginning is proposed — sediment above all, where the project has recorded that no figure exists. - A test that separates the two readings. The most promising: under incapacity, simple hereditary systems should be abundant and persistent wherever they can exist, because nothing removes…
 - Not done:
   - A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
-  - The three half-lives obtained at full-text level; they are currently held from an audit
   - Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
   - [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
 

@@ -8,13 +8,19 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.156.1
+
+| Change | Cut |
+| --- | --- |
+| Version 5.156 said in three places that the three half-lives it computes from are held from an audit and not from their sources. They were found in the full text of their source in version 5.35, which the list of the manuscript's numbers records. A step of Q-033 asking for exactly that had stood unticked since, and the thread on scale said the same as late as version 5.135; all are corrected where they stood. The half-lives are of ribosomes at 22 °C in the light; the source's table gives longer ones, 8.66 to 62.07 hours, at 10 °C in the dark, which nothing here uses | neutral |
+
 #### Version 5.156
 
 | Change | Cut |
 | --- | --- |
 | **No bound on the rate at which replication begins can be stated from any search, published or proposed** (Q-026, answered). The exposure of each published search held is too small by a factor of 5.5 to 219 even at perfect detection; none looked for the event; and for a product that is not maintained the loss rate takes detection to nothing within days. The paper's own proposed searches are no better placed: the one that is specified can bound only rates above a million events per litre-year, and step 10 of the programme has no volume or duration to compute from and, opened once after years, could detect nothing unmaintained | against |
 | **How rarely a thing can copy itself and still persist** (Q-033, a step open since version 5.23): at the three loss rates held, all of RNA in water, a line of unmaintained units cannot wait longer than 5.7 hours between copyings if each leaves two, nor longer than about 13 days if each leaves a thousand. A thing said to copy itself once in years is either maintained or somewhere whose loss rate nobody has measured | against |
-| Both rest on three half-lives held from an audit and on figures for five searches as the script records them | neutral |
+| ~~Both rest on three half-lives held from an audit and on figures for five searches as the script records them~~ **Corrected in version 5.156.1:** the half-lives were found in the full text of their source in version 5.35; the figures for the five searches are as the script records them | neutral |
 
 #### Version 5.155
 

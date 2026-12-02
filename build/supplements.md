@@ -537,13 +537,19 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.156.1
+
+| Change | Cut |
+| --- | --- |
+| Version 5.156 said in three places that the three half-lives it computes from are held from an audit and not from their sources. They were found in the full text of their source in version 5.35, which the list of the manuscript's numbers records. A step of Q-033 asking for exactly that had stood unticked since, and the thread on scale said the same as late as version 5.135; all are corrected where they stood. The half-lives are of ribosomes at 22 °C in the light; the source's table gives longer ones, 8.66 to 62.07 hours, at 10 °C in the dark, which nothing here uses | neutral |
+
 #### Version 5.156
 
 | Change | Cut |
 | --- | --- |
 | **No bound on the rate at which replication begins can be stated from any search, published or proposed** (Q-026, answered). The exposure of each published search held is too small by a factor of 5.5 to 219 even at perfect detection; none looked for the event; and for a product that is not maintained the loss rate takes detection to nothing within days. The paper's own proposed searches are no better placed: the one that is specified can bound only rates above a million events per litre-year, and step 10 of the programme has no volume or duration to compute from and, opened once after years, could detect nothing unmaintained | against |
 | **How rarely a thing can copy itself and still persist** (Q-033, a step open since version 5.23): at the three loss rates held, all of RNA in water, a line of unmaintained units cannot wait longer than 5.7 hours between copyings if each leaves two, nor longer than about 13 days if each leaves a thousand. A thing said to copy itself once in years is either maintained or somewhere whose loss rate nobody has measured | against |
-| Both rest on three half-lives held from an audit and on figures for five searches as the script records them | neutral |
+| ~~Both rest on three half-lives held from an audit and on figures for five searches as the script records them~~ **Corrected in version 5.156.1:** the half-lives were found in the full text of their source in version 5.35; the figures for the five searches are as the script records them | neutral |
 
 #### Version 5.155
 
@@ -3932,7 +3938,7 @@ So a chamber left for years and opened once has, for anything unmaintained, a *q
 
 **The bound, or its absence.** No finite upper bound on the rate at which replication begins can be stated from any search published or proposed here. The published ones need a detection probability of 5.5 to 219; none of them looked for the event in question, their end point being a sequence and not an acquisition of the capacity to be copied; and for unmaintained products the loss rate takes *q* to nothing at any sampling interval longer than a few half-lives. The absence is the result.
 
-**What this rests on.** The three half-lives are of ribosomal RNA in water and are held from an audit, not from their sources (Q-033). The volumes and times of the five published cases are the figures in the script, taken from their sources as recorded there. No half-life is held for sediment or a mineral surface, which is where step 10 would put its chambers.
+**What this rests on.** ~~The three half-lives are of ribosomal RNA in water and are held from an audit, not from their sources (Q-033).~~ **Corrected in version 5.156.1:** the three half-lives were found in the full text of their source in version 5.35, in its Table 1, and `manuscript/NUMBERS.json` records it. They are of ribosomes in a degradation experiment at 22 °C in the light, in half-strength natural seawater, in seawater diluted to 1 percent and in artificial seawater; the same table gives 8.66, 47.46 and 62.07 hours at 10 °C in the dark, which the script does not use. This section repeated a stale line of Q-033 without looking. The volumes and times of the five published cases are the figures in the script, taken from their sources as recorded there. No half-life is held for sediment or a mineral surface, which is where step 10 would put its chambers.
 
 ### Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
 
@@ -4646,7 +4652,7 @@ Removal is a different mechanism for the same absence, and **no amount of sequen
 #### Steps
 
 - [ ] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
-- [ ] The three half-lives obtained at full-text level; they are currently held from an audit
+- [x] The three half-lives obtained at full-text level; they are currently held from an audit (done in version 5.35, by the pass on the numbers of the manuscript: all three are in Table 1 of the full text of `endo2025`, and `manuscript/NUMBERS.json` records it. The step stood unticked, and version 5.156 repeated its second half as if it were still so; ticked and corrected in version 5.156.1)
 - [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
 - [x] The *q* ceiling written into Q-026's statement of what a search can bound (version 5.156)
@@ -4690,7 +4696,7 @@ So in water, at the loss rates held, a line of unmaintained units cannot wait lo
 
 **The ceiling on *q*.** Written into Q-026 in the same version, with the table: for an unmaintained product in natural water the chance of still being there is 0.0546 after a day and 1.44e-09 after a week, and that is the most any search sampling at that interval can detect.
 
-**What neither does.** Tell removal from incapacity, which is this question. Both are consequences of the loss rate whichever reading is right, and both rest on three half-lives held from an audit.
+**What neither does.** Tell removal from incapacity, which is this question. Both are consequences of the loss rate whichever reading is right, ~~and both rest on three half-lives held from an audit~~ **(corrected in version 5.156.1: the three half-lives were found in the full text of their source in version 5.35)**.
 
 ### Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
 

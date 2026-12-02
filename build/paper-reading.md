@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.156. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.156.1. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -4400,7 +4400,7 @@ So a chamber left for years and opened once has, for anything unmaintained, a *q
 
 **The bound, or its absence.** No finite upper bound on the rate at which replication begins can be stated from any search published or proposed here. The published ones need a detection probability of 5.5 to 219; none of them looked for the event in question, their end point being a sequence and not an acquisition of the capacity to be copied; and for unmaintained products the loss rate takes *q* to nothing at any sampling interval longer than a few half-lives. The absence is the result.
 
-**What this rests on.** The three half-lives are of ribosomal RNA in water and are held from an audit, not from their sources (Q-033). The volumes and times of the five published cases are the figures in the script, taken from their sources as recorded there. No half-life is held for sediment or a mineral surface, which is where step 10 would put its chambers.
+**What this rests on.Corrected in version 5.156.1:** the three half-lives were found in the full text of their source in version 5.35, in its Table 1, and `manuscript/NUMBERS.json` records it. They are of ribosomes in a degradation experiment at 22 °C in the light, in half-strength natural seawater, in seawater diluted to 1 percent and in artificial seawater; the same table gives 8.66, 47.46 and 62.07 hours at 10 °C in the dark, which the script does not use. This section repeated a stale line of Q-033 without looking. The volumes and times of the five published cases are the figures in the script, taken from their sources as recorded there. No half-life is held for sediment or a mineral surface, which is where step 10 would put its chambers.
 
 ### Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
 
@@ -5114,7 +5114,7 @@ Removal is a different mechanism for the same absence, and **no amount of sequen
 #### Steps
 
 - [ ] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
-- [ ] The three half-lives obtained at full-text level; they are currently held from an audit
+- [x] The three half-lives obtained at full-text level; they are currently held from an audit (done in version 5.35, by the pass on the numbers of the manuscript: all three are in Table 1 of the full text of `endo2025`, and `manuscript/NUMBERS.json` records it. The step stood unticked, and version 5.156 repeated its second half as if it were still so; ticked and corrected in version 5.156.1)
 - [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
 - [x] The *q* ceiling written into Q-026's statement of what a search can bound (version 5.156)
@@ -5158,7 +5158,7 @@ So in water, at the loss rates held, a line of unmaintained units cannot wait lo
 
 **The ceiling on *q*.** Written into Q-026 in the same version, with the table: for an unmaintained product in natural water the chance of still being there is 0.0546 after a day and 1.44e-09 after a week, and that is the most any search sampling at that interval can detect.
 
-**What neither does.** Tell removal from incapacity, which is this question. Both are consequences of the loss rate whichever reading is right, and both rest on three half-lives held from an audit.
+**What neither does.** Tell removal from incapacity, which is this question. Both are consequences of the loss rate whichever reading is right, **(corrected in version 5.156.1: the three half-lives were found in the full text of their source in version 5.35)**.
 
 ### Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
 
