@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.109
+
+| Change | Cut |
+| --- | --- |
+| **Four of the six rows of the table of candidates that rested on the author's second manuscript are compared with their own sources** (Q-036). Each open full text was searched for what its row says and its abstract read whole; none was read through, and the table says so row by row. Three rows stand as they were. One said too little: division of a droplet was reported in two ways and not once, and the cell is corrected. One figure of the second manuscript differs from its source, two days against two and a half. Two rows stay on the manuscript alone, their sources not being open | neutral |
+| Four sources enter the bibliography at the level of an abstract with their full texts kept, and ten quotations were compared by script with those texts | neutral |
+
 #### Version 5.108
 
 | Change | Cut |

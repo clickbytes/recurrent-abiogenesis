@@ -9,4 +9,6 @@ They are held so that a quotation written into a clue can be checked against the
 
 `sokolskyi2026-PMC13325874.xml` (version 5.99) is the article on vesicle populations under selection, doi 10.1021/acs.langmuir.6c00275, as NCBI E-utilities returned it on 2 December 2026. Its deposited spreadsheets had been analysed since version 5.85; the text was read through in version 5.99 and is quoted in Q-036.
 
+`fares2020-PMC7592044.xml`, `agrawal2024-PMC11338219.xml`, `ianeselli2022-PMC8755537.xml` and `li2025-PMC12447652.xml` (version 5.109) are the sources of four rows of the table of candidates in Q-036, as NCBI E-utilities returned them on 1 December 2026 in the pass over the author's second manuscript. Each was searched for what its row says and its abstract was read whole; none was read through.
+
 Two earlier full texts are in `sources/abstracts/identifiers-12-2026-12-01/` (versions 5.71 and 5.74).

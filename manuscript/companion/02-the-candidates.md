@@ -28,4 +28,4 @@ The second manuscript's other cases are not candidates for a step. Obelisks and 
 
 ### 2.5 What it does not say
 
-That any object is on its way anywhere: the steps classify what has been measured. That an empty cell is an absence: *not measured* means that nobody looked, and for the natural objects that is nearly every cell beyond the first. That the cells are complete: six rows rest on a manuscript and not on a source read here. And that the two collections agree in their words: the second manuscript's first level, persistence, is this document's second step, and it has no column for formation.
+That any object is on its way anywhere: the steps classify what has been measured. That an empty cell is an absence: *not measured* means that nobody looked, and for the natural objects that is nearly every cell beyond the first. That the cells are complete: two rows rest on a manuscript and not on a source read here, and four on passages of a source that was not read through. And that the two collections agree in their words: the second manuscript's first level, persistence, is this document's second step, and it has no column for formation.

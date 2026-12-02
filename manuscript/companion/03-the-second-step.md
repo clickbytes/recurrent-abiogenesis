@@ -4,7 +4,7 @@
 
 Four rows of the table are droplets, and the first reading entered three of them as keeping a function. Read for the number of Section 1.2, they say less.
 
-**Droplets in rainwater** keep a distinct identity for as long as they keep their RNA. The number is one by construction: that is retention. **Two-polymer droplets through five cycles of drying and wetting** regain the capacity to concentrate a tracer, and a fresh mixture of the same composition does as well; no droplet is followed from one cycle to the next. The property belongs to the composition, and the number is not defined for an object. Both of these rest on the second manuscript's account. In **droplets carrying supplied DNA that does not copy**, the DNA changes how long a droplet lasts and how it recovers; whether a droplet outlasts its own material has not been computed for them.
+**Droplets in rainwater** keep a distinct identity for as long as they keep their RNA. The number is one by construction: that is retention. **Two-polymer droplets through five cycles of drying and wetting** regain the capacity to concentrate a tracer, and a fresh mixture of the same composition does as well; no droplet is followed from one cycle to the next. The property belongs to the composition, and the number is not defined for an object. Both were first taken from the second manuscript's account, and have since been compared with passages of their sources (Agrawal and others 2024; Fares and others 2020). In **droplets carrying supplied DNA that does not copy**, the DNA changes how long a droplet lasts and how it recovers; whether a droplet outlasts its own material has not been computed for them.
 
 That leaves one model in which material is truly consumed and made again.
 
