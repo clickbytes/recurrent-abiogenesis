@@ -8,7 +8,10 @@
 
 Nothing is installed for this. A Chromium-based browser (Edge, Chrome, Brave,
 Chromium) run without a window prints a page to PDF, and one of them is on
-most machines. Set LIFE_BROWSER to the path of one to choose it.
+most machines. Set LIFE_BROWSER to the path of one to choose it, and
+LIFE_BROWSER_ARGS to further arguments for it, separated by spaces: a hosted
+runner's browser aborts in its sandbox and wants --no-sandbox, which is asked
+for there and nowhere else.
 
 What is printed: paper.pdf (everything, as build/paper.html), paper-reading.pdf (the reading
 edition), the same text in three parts (paper-main, paper-supplements, paper-history) and
@@ -34,6 +37,7 @@ import atoms
 
 ROOT = atoms.ROOT
 BUILD = os.path.join(ROOT, "build")
+EXTRA = os.environ.get("LIFE_BROWSER_ARGS", "").split()
 
 
 def candidates():
@@ -122,7 +126,7 @@ def cut_off(exe, html_path):
                                .replace("</body>", PROBE + "</body>"))
     try:
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:
-            r = subprocess.run([exe, "--headless", "--disable-gpu", "--no-first-run",
+            r = subprocess.run([exe, "--headless", "--disable-gpu", "--no-first-run"] + EXTRA + [
                                 "--user-data-dir=" + profile,
                                 "--window-size=%d,1200" % PAPER_WIDTH,
                                 "--virtual-time-budget=8000", "--dump-dom",
@@ -148,7 +152,7 @@ def print_page(exe, html_path, pdf_path):
     # A profile of its own: without one the browser hands the job to a window
     # the user already has open, and prints nothing.
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:
-        args = [exe, "--headless", "--disable-gpu", "--no-first-run",
+        args = [exe, "--headless", "--disable-gpu", "--no-first-run"] + EXTRA + [
                 "--no-default-browser-check", "--disable-extensions",
                 "--user-data-dir=" + profile,
                 # no header or footer of the browser's own: the page numbers and

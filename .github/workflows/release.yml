@@ -50,7 +50,12 @@ jobs:
       - name: Build
         run: python build.py
 
+      # The runner's browser aborts inside its sandbox; the page printed is this
+      # repository's own build and nothing fetched.
       - name: Print
+        env:
+          LIFE_BROWSER: /usr/bin/google-chrome
+          LIFE_BROWSER_ARGS: --no-sandbox
         run: python tools/pdf.py --only=paper,paper-reading,companion
 
       - name: Pages of each print, to be looked at
