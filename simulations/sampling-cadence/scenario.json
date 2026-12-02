@@ -1,0 +1,9 @@
+{
+  "period_hours": 24,
+  "visible_hours": 2,
+  "schedules_hours": {
+    "Same hour each day": [0, 24, 48, 72, 96, 120, 144],
+    "One hour later each day": [0, 25, 50, 75, 100, 125, 150],
+    "Three hours later each day": [0, 27, 54, 81, 108, 135, 162]
+  }
+}
