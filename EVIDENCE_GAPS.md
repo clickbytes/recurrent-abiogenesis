@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **39 questions are open**, with 133 of their 194 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
+- **39 questions are open**, with 132 of their 195 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 39 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 24 | 79 |
+| data | public data, published literature, or this repository itself | 24 | 78 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -248,9 +248,8 @@ The 39 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: A threshold sweep: recompute the cluster counts this paper relies on at several identity cutoffs, and report which conclusions survive. Separately, whether a discontinuity exists in the pairwise identity distribution at all.
 - Not done:
-  - Threshold sweep over the viroid-like cluster set
-  - Gap-or-continuum test for selected groups
-  - Cryptic-pair screen against the claims that a form recurs
+  - The same sweep over the viroid-like RNAs of `lee2023`, which the paper's own counts of clusters come from and whose sequences are not held here
+  - Cryptic-pair screen against the claims that a form recurs (touched in version 5.133: four of 50 names hold two records less alike than 0.80; the screen against the clues that a form recurs is not made)
 
 **Q-014. Could origination happen deep in the crust, with slow transport explaining the geography?**
 
@@ -1213,6 +1212,7 @@ A name, a rank or the word unassigned in a catalogue records what a committee de
 - On record here:
   - Open: whether being left unplaced says anything about the object. `questions/Q-043.md`: "Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?"
   - A calibration made here counted names of organism as lineages, and the database holds one species under two names. `questions/Q-049.md`: "So a species hidden under one name was found under the other,"
+  - Four of fifty names of a database hold two records less alike than 0.80, and 32 of the fifty have a record as like a record of another name as 0.90. `questions/Q-013.md`: "A name can hold unlike things."
 - Looked for across the sources: in part. Q-037 followed the catalogue of viruses through its revisions and is answered. Q-043 is open.
 - What would check it: The report of Q-043: each unplaced object and what became of it. Needs data.
 

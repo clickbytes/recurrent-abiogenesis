@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.132**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.133**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1347,4 +1347,4 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 ## The sweep of thresholds: designed, not yet run (version 5.132)
 
-- **[work, expected and not yet computed]** `python analysis/species_thresholds.py`. The design and expectations T1 to T4 are in Q-013 under version 5.132. **The result goes beside them, whichever way each comes out.**
+- **[done in version 5.133: by the threshold; no stretch of the sweep on which the count of groups holds still, and 22 of 50 names with a gap]** `python analysis/species_thresholds.py`. The design and expectations T1 to T4 are in Q-013 under version 5.132. **The result goes beside them, whichever way each comes out.**

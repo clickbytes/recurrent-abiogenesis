@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.133
+
+| Change | Cut |
+| --- | --- |
+| **Among the named viroids the boundaries are set by the threshold and not by a gap in the records** (Q-013, its first pass after standing proposed since version 3.0). Groups by single links number 25 at 0.85, 39 at 0.90 and 79 at 0.95, with no stretch on which the count holds still; 28 of 50 names have no gap; at the taxonomy's 0.90 the threshold would join 32 of the 50 names to another and split 15. A count of clusters made at one threshold is a number about the threshold. It cuts both ways, and it was made on one database's named viroids and not on the set the paper's own counts come from | against |
+| Four of 50 names hold two records less alike than 0.80, one of them two that share no word of ten letters, and 524 pairs of records of different names are alike at 0.99 or more. All four expectations of version 5.132 held | neutral |
+
 #### Version 5.132
 
 | Change | Cut |

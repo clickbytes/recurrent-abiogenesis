@@ -1150,6 +1150,11 @@
         "file": "questions/Q-049.md",
         "phrase": "So a species hidden under one name was found under the other,",
         "says": "A calibration made here counted names of organism as lineages, and the database holds one species under two names."
+      },
+      {
+        "file": "questions/Q-013.md",
+        "phrase": "A name can hold unlike things.",
+        "says": "Four of fifty names of a database hold two records less alike than 0.80, and 32 of the fifty have a record as like a record of another name as 0.90."
       }
     ],
     "looked_for": "in part",

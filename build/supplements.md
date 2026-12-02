@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.133
+
+| Change | Cut |
+| --- | --- |
+| **Among the named viroids the boundaries are set by the threshold and not by a gap in the records** (Q-013, its first pass after standing proposed since version 3.0). Groups by single links number 25 at 0.85, 39 at 0.90 and 79 at 0.95, with no stretch on which the count holds still; 28 of 50 names have no gap; at the taxonomy's 0.90 the threshold would join 32 of the 50 names to another and split 15. A count of clusters made at one threshold is a number about the threshold. It cuts both ways, and it was made on one database's named viroids and not on the set the paper's own counts come from | against |
+| Four of 50 names hold two records less alike than 0.80, one of them two that share no word of ten letters, and 524 pairs of records of different names are alike at 0.99 or more. All four expectations of version 5.132 held | neutral |
+
 #### Version 5.132
 
 | Change | Cut |
@@ -3064,7 +3071,7 @@ Across the thirty, **none** claims origination from matter that was never alive,
 
 ### Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-13
+**Status:** open · **Needs:** data · **Threads:** T-13
 
 #### What would close it
 
@@ -3076,9 +3083,10 @@ A threshold sweep: recompute the cluster counts this paper relies on at several 
 
 #### Steps
 
-- [ ] Threshold sweep over the viroid-like cluster set
-- [ ] Gap-or-continuum test for selected groups
-- [ ] Cryptic-pair screen against the claims that a form recurs
+- [x] Threshold sweep over the viroid-like cluster set (version 5.133: over the named viroids of one database; 25 groups at 0.85, 39 at 0.90, 79 at 0.95, and no stretch on which the count holds still)
+- [ ] The same sweep over the viroid-like RNAs of `lee2023`, which the paper's own counts of clusters come from and whose sequences are not held here
+- [x] Gap-or-continuum test for selected groups (version 5.133: 22 of 50 names have a gap; the pairs of two names thin out steadily across 0.90)
+- [ ] Cryptic-pair screen against the claims that a form recurs (touched in version 5.133: four of 50 names hold two records less alike than 0.80; the screen against the clues that a form recurs is not made)
 
 #### Caveat
 
@@ -3106,6 +3114,31 @@ Written on 2 December 2026. This question has stood proposed since version 3.0 w
 - **T4.** More than a tenth of them hold two of their own records under 0.90. The threshold would split them.
 
 **What it cannot show.** The names are the database's, which is the thing in question, and the double names found in version 5.111 will count against a gap whatever the biology. Single links join groups through one intermediate record. The sample is thirty of a name. And the question's third step, a screen for pairs of one form and unlike sequence, is touched only by the count of names with two records under 0.80.
+
+#### Version 5.133: the result. No threshold at which the count of groups holds still, and fewer than half of the names stand apart
+
+Run on 2 December 2026 after the design and the expectations of version 5.132 were committed and pushed; the saved run is `analysis/species-thresholds-results.txt`. A sample of 1,182 records of 87 names, 697,971 pairs.
+
+| Expectation | Result | |
+| --- | --- | --- |
+| T1. No step of the sweep between 0.75 and 0.97 leaves the number of groups within a tenth | none does | held |
+| T2. At 0.90, at least a fifth of the names with five records or more have a record as like a record of another name | 32 of 50 | held |
+| T3. Fewer than half of those names have a gap | 22 of 50 have one | held |
+| T4. More than a tenth of them hold two of their own records under 0.90 | 15 of 50 | held |
+
+| Threshold | 0.70 | 0.75 | 0.80 | 0.85 | 0.88 | 0.90 | 0.92 | 0.95 | 0.97 | 0.99 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Groups by single links | 5 | 7 | 14 | 25 | 34 | 39 | 47 | 79 | 148 | 400 |
+| Names split over groups | 0 | 0 | 3 | 3 | 3 | 4 | 7 | 16 | 30 | 48 |
+| Groups holding two names or more | 3 | 3 | 8 | 11 | 14 | 14 | 15 | 20 | 20 | 26 |
+
+**By what was fixed beforehand the answer is: by the threshold.** The number of groups among these records is 25 at 0.85, 39 at 0.90 and 79 at 0.95, and there is no stretch of the sweep on which it holds still. The pairs of records of two different names thin out steadily from 0.80 to 0.99, about 2,300 pairs in each of the bands on either side of 0.90, with no drop at the taxonomy's threshold. Of the 50 names with five records or more, 28 have no gap: some record of theirs is as like a record of another name as two of their own are like each other.
+
+**It cuts both ways, as the caveat of this question said it would.** At 0.90 the threshold would join 32 of the 50 names to another, and split 15. A count of groups made at one threshold is a number about the threshold as much as about the records, in either direction.
+
+**A name can hold unlike things.** Four of the 50 names hold two records less alike than 0.80: under one name two records share no word of ten letters, and under two others the least likeness is 0.56 and 0.57. And 524 pairs of records of *different* names are alike at 0.99 or more, which is the double naming found in version 5.111 seen from the other side.
+
+**What it does not show.** That the same holds of the set the paper's own counts of clusters come from, the viroid-like RNAs of `lee2023`, whose sequences are not held here; the sweep was made on the named viroids of one database. The likeness is an estimate from shared words and not an alignment. Single links join through one intermediate record, which raises the count of names joined. And the names are the database's, so that a gap missing between two names for one species is a finding about the names.
 
 ### Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 

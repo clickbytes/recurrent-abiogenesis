@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 25 | work can start now |
-| `proposed` | 14 | raised, not yet argued in the manuscript |
+| `open` | 26 | work can start now |
+| `proposed` | 13 | raised, not yet argued in the manuscript |
 | `answered` | 7 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-92 of 235 steps complete across 49 questions.
+94 of 236 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -28,6 +28,8 @@ Q-030  Should what was never done be a kind of record, and what else is the…
 Q-033  Is Line 11's mechanism incapacity or removal: do beginnings stall,…
   └─ unblocks Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-009  Does the biosphere raise or lower the rate, and can the…
+Q-013  Are species boundaries in the simplest organisms set by data or by a…
+  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-017  Is an RNA appearing, or is its host?
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-020  Which presences and absences in the public data can be trusted?
@@ -40,8 +42,6 @@ Q-023  Do the laboratory products share a recognisable property?
   └─ unblocks Q-024  Does the density of a competence signature predict where…
 Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-020  Which presences and absences in the public data can be…
-Q-013  Are species boundaries in the simplest organisms set by data or by a…
-  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-018  Which appearance events survive a change in the definition of a…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
 Q-031  On a soda lake shore watched through one re-flooding, does a…
@@ -149,6 +149,23 @@ Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a
 > ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
 
 Full entry: [`questions/Q-033.md`](questions/Q-033.md)
+
+### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
+
+**open** · threads T-13 · unblocks Q-001
+
+Where it stands: **A first pass is designed in version 5.132, in the section of that version below, on records held since version 5.110.** As this section was first written: Proposed in conversation, not yet written into the manuscript. The 90 percent threshold the paper leans on comes from the taxonomy of viroids and was never calibrated for detecting ancestry.
+
+Closes when: A threshold sweep: recompute the cluster counts this paper relies on at several identity cutoffs, and report which conclusions survive. Separately, whether a discontinuity exists in the pairwise identity distribution at all.
+
+- [x] Threshold sweep over the viroid-like cluster set (version 5.133: over the named viroids of one database; 25 groups at 0.85, 39 at 0.90, 79 at 0.95, and no stretch on which the count holds still)
+- [ ] The same sweep over the viroid-like RNAs of `lee2023`, which the paper's own counts of clusters come from and whose sequences are not held here
+- [x] Gap-or-continuum test for selected groups (version 5.133: 22 of 50 names have a gap; the pairs of two names thin out steadily across 0.90)
+- [ ] Cryptic-pair screen against the claims that a form recurs (touched in version 5.133: four of 50 names hold two records less alike than 0.80; the screen against the clues that a form recurs is not made)
+
+> ⚠ This cuts both ways and must be reported as such. Morphology under-splits, which strengthens the detectability line but **undermines this paper's own clues that the same forms recur**. Thresholds over-split, which undermines the cluster scatter. Neither direction favours the hypothesis.
+
+Full entry: [`questions/Q-013.md`](questions/Q-013.md)
 
 ### [ ] Q-017 · Is an RNA appearing, or is its host?
 
@@ -514,22 +531,6 @@ Closes when: The table of every alignment reaching the thresholds, or the statem
 > ⚠ The second instance of step 2, the series GSE63586, is not in this question: it is blocked by a contradiction in the depositors' metadata that only they can resolve, and `TODO.md` holds it. The paper's own helper was a molecularly cloned derivative of Fny and the public records may differ from it at some positions, so the identity of a hit has to be read with that in mind. A reference of another cultivar cannot…
 
 Full entry: [`questions/Q-046.md`](questions/Q-046.md)
-
-### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
-
-**proposed** · threads T-13 · unblocks Q-001
-
-Where it stands: **A first pass is designed in version 5.132, in the section of that version below, on records held since version 5.110.** As this section was first written: Proposed in conversation, not yet written into the manuscript. The 90 percent threshold the paper leans on comes from the taxonomy of viroids and was never calibrated for detecting ancestry.
-
-Closes when: A threshold sweep: recompute the cluster counts this paper relies on at several identity cutoffs, and report which conclusions survive. Separately, whether a discontinuity exists in the pairwise identity distribution at all.
-
-- [ ] Threshold sweep over the viroid-like cluster set
-- [ ] Gap-or-continuum test for selected groups
-- [ ] Cryptic-pair screen against the claims that a form recurs
-
-> ⚠ This cuts both ways and must be reported as such. Morphology under-splits, which strengthens the detectability line but **undermines this paper's own clues that the same forms recur**. Thresholds over-split, which undermines the cluster scatter. Neither direction favours the hypothesis.
-
-Full entry: [`questions/Q-013.md`](questions/Q-013.md)
 
 ### [ ] Q-018 · Which appearance events survive a change in the definition of a lineage?
 
