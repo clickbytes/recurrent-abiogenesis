@@ -16,8 +16,14 @@ permissions:
 
 jobs:
   release:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # Windows, because the page was laid out and its pages looked at with the fonts
+    # and the browser of a Windows machine: on a Linux runner one table of the register
+    # came out two pixels wider than the paper and the print was refused, rightly.
+    runs-on: windows-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,17 +56,16 @@ jobs:
       - name: Build
         run: python build.py
 
-      # The runner's browser aborts inside its sandbox; the page printed is this
-      # repository's own build and nothing fetched.
       - name: Print
-        env:
-          LIFE_BROWSER: /usr/bin/google-chrome
-          LIFE_BROWSER_ARGS: --no-sandbox
         run: python tools/pdf.py --only=paper,paper-reading,companion
 
+      # For a person to look at; a failure to render them does not stop a release,
+      # because the print itself has already been measured.
       - name: Pages of each print, to be looked at
+        continue-on-error: true
         run: |
-          sudo apt-get install -y -q poppler-utils
+          choco install poppler -y --no-progress
+          export PATH="$PATH:/c/ProgramData/chocolatey/bin"
           mkdir pages
           pdftoppm -r 50 -png -f 1 -l 12 build/paper.pdf pages/paper
           pdftoppm -r 50 -png -f 1 -l 6 build/companion.pdf pages/companion
