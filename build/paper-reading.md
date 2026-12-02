@@ -8036,3 +8036,11 @@ Two choices are made after seeing the first run and are marked so: the prior for
 - **H3.** Among simulations in the window, fraction means alone leave more than 20 percent of the B and C cases wrong or unresolved, which is worse than the 10.9 percent unconditional, because conditioning removes the weak cases that were the easy ones.
 - **H4.** Adding the spread of carbon between single small particles halves that share.
 - **H5, the reading of version 5.190, now a prediction.** Relative to the population's carbon share, the smallest fraction in world B is poorer (at most 0.95 of it) and in world C within 0.97 to 1.03 of it, over 30 replicates at the default priors.
+
+#### Version 5.192: a further test, its expectations written on 2 December 2026 after the first part of the comparison was seen and before the next is run
+
+The first part (Tables P1 to P4 of `--published`) showed that in the model every world starts from one known carbon level, 1.46 percent, so the absolute shares of the fractions carry information that a real site does not give: the starting level of a real granule population is not known. The next test removes the leak. The starting carbon shares (`c_rich` and `c_poor`) are multiplied, case by case, by a factor drawn lognormally with a standard deviation of 0.5 in the logarithm, from the stream of parameters; the window on the ratio is unchanged. Four observations are compared: the three fraction shares as they are (absolute) or each divided by the mean of the observed fractions' shares (relative, a quantity the source's own totals give), each with or without the spread of carbon between single small particles.
+
+- **H6.** With the starting level unknown, fraction means alone in absolute form leave more than 20 percent of the B and C cases wrong or unresolved.
+- **H7.** In relative form, means alone still leave more than 10 percent: the relative pattern carries only a modest part of what the absolute level carried.
+- **H8.** Adding the spread of carbon between single small particles brings the share, in either form, to less than half of the value it has without it.
