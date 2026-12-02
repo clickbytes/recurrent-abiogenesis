@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 23 | work can start now |
-| `proposed` | 11 | raised, not yet argued in the manuscript |
-| `answered` | 12 | settled as posed, residual task remains |
+| `proposed` | 10 | raised, not yet argued in the manuscript |
+| `answered` | 13 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-111 of 238 steps complete across 49 questions.
+114 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-046, Q-014, Q-035, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-046, Q-014, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-035, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -600,22 +600,6 @@ Closes when: A depth gradient in unplaceable sequence, and a biogeography that f
 
 Full entry: [`questions/Q-014.md`](questions/Q-014.md)
 
-### [ ] Q-035 · Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?
-
-**proposed** · threads T-08, T-10
-
-Where it stands: Proposed, with no literature pass of its own. The records hold the *control* side of it already, the null model for genes without detectable relatives used in Section 14 and Section 19, and nothing on the rate of gene birth itself.
-
-Closes when: - A statement, from sources read at least as abstracts, of whether a rate of gene birth has been measured in any lineage, with its denominator. - A decision on where it enters the paper: as a clue under Line 8, as a fourth measured rate in Section 4, or not at all. - Which of the four meanings of…
-
-- [ ] Find and read the primary reports on genes arising from non-genic sequence, and record whether any gives a rate
-- [ ] Decide where it enters: Line 8, Section 4, or nowhere
-- [ ] State which meaning of *new* it reaches, and say so wherever it is cited
-
-> ⚠ This lead is attractive because it sounds like the hypothesis. It is evidence about how much novelty arises *inside* life, which the standard view also expects. It cannot count toward the claim that life arises again from matter that was never alive.
-
-Full entry: [`questions/Q-035.md`](questions/Q-035.md)
-
 ### [ ] Q-036 · What stands next to each not-yet-living structure on the living side, and has any crossing between them been measured?
 
 **proposed** · threads T-03, T-05
@@ -808,6 +792,22 @@ Closes when: One lineage observed to acquire replication competence and later to
 > ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
 
 Full entry: [`questions/Q-025.md`](questions/Q-025.md)
+
+### [~] Q-035 · Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?
+
+**answered** · threads T-08, T-10
+
+Where it stands: **Answered in version 5.151, from abstracts.** A rate at which new genes arise from sequence that was not a gene has been measured in three lineages: 51.5 per million years in rice and its relatives, about 12 in mouse, and in fruit flies five to 11 new genes per million years by all routes, of which about one in eight from non-coding sequence. Each is a count of genes that arose and were kept, over a time taken…
+
+Closes when: - A statement, from sources read at least as abstracts, of whether a rate of gene birth has been measured in any lineage, with its denominator. - A decision on where it enters the paper: as a clue under Line 8, as a fourth measured rate in Section 4, or not at all. - Which of the four meanings of…
+
+- [x] Find and read the primary reports on genes arising from non-genic sequence, and record whether any gives a rate (version 5.151, from abstracts: three do, in rice, mouse and fruit flies, each per million years of a lineage's divergence)
+- [x] Decide where it enters: Line 8, Section 4, or nowhere (version 5.151: named in Section 4 in one paragraph and not counted among its rates; no clue, while decision D-0011 stands)
+- [x] State which meaning of *new* it reaches, and say so wherever it is cited (version 5.151: the second, said in Section 4 where it is named)
+
+> ⚠ This lead is attractive because it sounds like the hypothesis. It is evidence about how much novelty arises *inside* life, which the standard view also expects. It cannot count toward the claim that life arises again from matter that was never alive.
+
+Full entry: [`questions/Q-035.md`](questions/Q-035.md)
 
 ### [~] Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 

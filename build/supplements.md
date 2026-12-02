@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.151
+
+| Change | Cut |
+| --- | --- |
+| **A rate at which new genes arise from sequence that was not a gene has been measured, in three lineages** (Q-035, answered from abstracts): 51.5 per million years in rice and its relatives, about 12 in mouse after a recount that removed more than half of earlier claims, and in fruit flies five to 11 new genes per million years by every route, about one in eight of them from non-coding sequence. Each is a count of genes that arose and were kept, over a time taken from a tree; one abstract calls such estimates contentious. It reaches the second meaning of *new* and is no beginning. It is named under the table of Section 4 and not counted with the three rates there, which are rates of appearance | neutral |
+
 #### Version 5.150
 
 | Change | Cut |
@@ -2337,7 +2343,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-20 of the 34 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+19 of the 33 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -4644,7 +4650,7 @@ A step of this question since the author's answer of version 5.15. It is done fr
 
 ### Q-035 · Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-08, T-10
+**Status:** answered · **Needs:** data · **Threads:** T-08, T-10
 
 #### The question
 
@@ -4662,17 +4668,57 @@ Raised by the author on 1 December 2026, in two parts that have to be separated.
 
 #### Where it stands
 
-Proposed, with no literature pass of its own. The records hold the *control* side of it already, the null model for genes without detectable relatives used in Section 14 and Section 19, and nothing on the rate of gene birth itself.
+**Answered in version 5.151, from abstracts.** A rate at which new genes arise from sequence that was not a gene has been measured in three lineages: 51.5 per million years in rice and its relatives, about 12 in mouse, and in fruit flies five to 11 new genes per million years by all routes, of which about one in eight from non-coding sequence. Each is a count of genes that arose and were kept, over a time taken from a tree, and one abstract calls such estimates contentious. It reaches the second meaning of *new*, a new heritable variant inside a lineage that exists, and is not a beginning. It is named in Section 4 beside the three rates and not counted with them.
+
+What is left: the four papers read past their abstracts, and a rate per genome per generation, which was not looked for.
+
+*The standing before version 5.151, kept as it was written:* Proposed, with no literature pass of its own. The records hold the *control* side of it already, the null model for genes without detectable relatives used in Section 14 and Section 19, and nothing on the rate of gene birth itself.
 
 #### Steps
 
-- [ ] Find and read the primary reports on genes arising from non-genic sequence, and record whether any gives a rate
-- [ ] Decide where it enters: Line 8, Section 4, or nowhere
-- [ ] State which meaning of *new* it reaches, and say so wherever it is cited
+- [x] Find and read the primary reports on genes arising from non-genic sequence, and record whether any gives a rate (version 5.151, from abstracts: three do, in rice, mouse and fruit flies, each per million years of a lineage's divergence)
+- [x] Decide where it enters: Line 8, Section 4, or nowhere (version 5.151: named in Section 4 in one paragraph and not counted among its rates; no clue, while decision D-0011 stands)
+- [x] State which meaning of *new* it reaches, and say so wherever it is cited (version 5.151: the second, said in Section 4 where it is named)
 
 #### Caveat
 
 This lead is attractive because it sounds like the hypothesis. It is evidence about how much novelty arises *inside* life, which the standard view also expects. It cannot count toward the claim that life arises again from matter that was never alive.
+
+#### The literature pass: a rate has been measured, in three lineages (version 5.151)
+
+The forecast for this question, written on 1 December 2026, gave 0.80 to a rate of gene birth with its denominator having been measured in some lineage.
+
+**The queries.** Five, fixed before any was run, sent to the Europe PMC open API on 2 December 2026, the first twelve records of each kept as received in `sources/abstracts/q035-2026-12-02.json`:
+
+| Query | Records it finds |
+| --- | --- |
+| `"de novo gene birth" AND rate` | 181 |
+| `"de novo genes" AND "per million years"` | 26 |
+| `"de novo gene origination" AND rate` | 79 |
+| `"de novo originated genes" AND "million years"` | 13 |
+| `"proto-genes" AND "de novo gene birth"` | 42 |
+
+Fifty-three different records came back. Their abstracts were searched for a rate, and four were read whole. No full text was read.
+
+**What the abstracts say.**
+
+| Lineage | The rate, in the abstract's words | What is counted | Source |
+| --- | --- | --- | --- |
+| Rice and its wild relatives | "In recent divergence of Oryza, an average of 51.5 de novo genes per million years were generated and retained." | genes arising from non-coding sequence and kept, in one focal species, with "at least 175 de novo open reading frames" found | `zhang2019`, abstract |
+| Mouse | "an estimated rate of ∼12 de novo genes per million years in mouse" | what is left of earlier claims after a recount, in which about "60% of the remaining 381 putative de novo genes share homology with genes from other vertebrates, originated through gene duplication, and/or share no synteny information with nonrodent mammals" | `casola2018`, abstract |
+| Fruit flies | "the rate of the origin of new functional genes is estimated to be five to 11 genes per million years in the D. melanogaster subgroup" | new genes by every route; origin from non-coding sequence "is responsible for 11.9% of the new genes" | `zhou2008`, abstract |
+
+A fourth abstract, of a paper of 2023 that models the process, says that "estimated rates of de novo gene birth remain contentious" (`mani2023`).
+
+**So the first step is answered: yes.** A rate has been measured, in three lineages, and each has a denominator: per million years of the divergence of a lineage.
+
+**What the time in these rates is.** Not a time of watching. It is the age of a split between species, taken from a tree, and the count is of genes that arose **and were kept**. What arose and was lost is in none of the three. They are rates of survival into the present divided by a time inferred from descent, which is a different quantity from the rate of the yeast prion in Section 4, a count of appearances per cell per generation in a culture that was watched.
+
+**Which meaning of *new* it reaches.** The second: a new heritable variant inside a lineage that exists. The new gene is copied by a cell that was already copying itself. It is the same meaning the prion rate reaches, and Section 4.1 already says of that meaning that it is not the beginning of a living system.
+
+**Where it enters the paper.** Not as a clue: decision D-0011 holds new records back, and Line 8, where it would have gone, is kept as an analogy since version 5.143. Not as a fourth row of the table of Section 4 either, because that table is of rates of appearance and these are counts of survivors. It is named in Section 4 in one dated paragraph under the table, with its meaning of *new* beside it, so that a reader of the rates learns that it exists and why it is not counted with them.
+
+**What the pass did not do.** Read any of the four papers beyond its abstract; two of them are open. Look for a rate per genome per generation, which is what would stand beside the prion rate. Or weigh the dispute the fourth abstract names: one of the three rates here is itself a correction of earlier counts downward by more than half.
 
 ### Q-036 · What stands next to each not-yet-living structure on the living side, and has any crossing between them been measured?
 

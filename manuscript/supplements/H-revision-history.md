@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.151
+
+| Change | Cut |
+| --- | --- |
+| **A rate at which new genes arise from sequence that was not a gene has been measured, in three lineages** (Q-035, answered from abstracts): 51.5 per million years in rice and its relatives, about 12 in mouse after a recount that removed more than half of earlier claims, and in fruit flies five to 11 new genes per million years by every route, about one in eight of them from non-coding sequence. Each is a count of genes that arose and were kept, over a time taken from a tree; one abstract calls such estimates contentious. It reaches the second meaning of *new* and is no beginning. It is named under the table of Section 4 and not counted with the three rates there, which are rates of appearance | neutral |
+
 #### Version 5.150
 
 | Change | Cut |

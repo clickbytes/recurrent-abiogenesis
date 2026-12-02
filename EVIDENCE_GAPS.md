@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **34 questions are open**, with 115 of their 166 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 20 need public data alone.
+- **33 questions are open**, with 112 of their 163 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 19 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 34 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 33 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 34 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 11 |
-| data | public data, published literature, or this repository itself | 20 | 66 |
+| data | public data, published literature, or this repository itself | 19 | 63 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -312,14 +312,6 @@ The 34 open questions, by the first thing each needs. A question is listed once,
   - If integration: read the sources of clue 8.3 in full; they are held at abstract level only (tried in version 5.148 and not reached: one answers 403 to an automated client and is free to a browser, the other is by subscription)
   - A literature pass for an integration followed through its taking-in within one series: a partnership from two free-living lines to a unit that divides as one, with the queries recorded (named in version 5.148)
 
-**Q-035. Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?**
-
-- Closes when: - A statement, from sources read at least as abstracts, of whether a rate of gene birth has been measured in any lineage, with its denominator. - A decision on where it enters the paper: as a clue under Line 8, as a fourth measured rate in Section 4, or not at all. - Which of the four meanings of *new* it reaches. On its face the second, a new heritable…
-- Not done:
-  - Find and read the primary reports on genes arising from non-genic sequence, and record whether any gives a rate
-  - Decide where it enters: Line 8, Section 4, or nowhere
-  - State which meaning of *new* it reaches, and say so wherever it is cited
-
 **Q-037. When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?**
 
 - Closes when: For every pair of consecutive master species lists of the International Committee on Taxonomy of Viruses from 2015 to 2025, the species present in both whose placement at each rank above the genus changed, and for each change whether it was a division, a union, a first assignment to a rank that did not exist before, or a move between existing taxa; per…
@@ -401,7 +393,7 @@ Whether the full text of each of the 127 sources cited by a clue or a register r
 
 The 76 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 278 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 282 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -608,7 +600,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 34 of the 34 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 7 questions: Q-030, Q-039, Q-040, Q-041, Q-043, Q-045, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 33 of the 33 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 8 questions: Q-030, Q-035, Q-039, Q-040, Q-041, Q-043, Q-045, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 

@@ -64,8 +64,8 @@ Q-033	2	cannot be told with data in reach	0.40	neutral	no loss rate exists for s
 Q-033	2	incapacity dominates	0.15	for	judgement
 Q-034	1	the two are a step of integration, and the question closes on Section 3	0.70	neutral	the reading Section 3 already takes
 Q-034	1	a different limit on heredity, which becomes a conjecture	0.30	neutral	judgement
-Q-035	1	a rate of gene birth with its denominator has been measured in some lineage	0.80	neutral	judgement; it would reach the second meaning of new only
-Q-035	1	none has	0.20	neutral	judgement
+Q-035	1	a rate of gene birth with its denominator has been measured in some lineage	0.80	neutral	judgement; it would reach the second meaning of new only	yes
+Q-035	1	none has	0.20	neutral	judgement	no
 Q-036	3	no object is found with a crossing between two steps measured in it	0.85	against	five passes: the two halves are in two different models
 Q-036	3	one is found in the literature	0.15	for	judgement
 Q-037	1	the measured result stands: the catalogue divides more than it joins	0.90	neutral	49 divisions against 17 unions, measured

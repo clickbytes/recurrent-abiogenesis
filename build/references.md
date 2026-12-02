@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 249 of the 278 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 253 of the 282 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 55 |
-| `abstract` | 156 |
+| `abstract` | 160 |
 | `search extract` | 14 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -75,6 +75,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`bos2014`** — Bos, K. I. et al. (2014). Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis. Nature 514, 494-497. `[abstract]`
 - **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[full text]`
 - **`caetanoanolles2023`** — Caetano-Anolles, G., Claverie, J.-M. and Nasir, A. (2023). A critical analysis of the current state of virus taxonomy. Front. Microbiol. 14, 1240993. (Abstract only.) `[abstract]`
+- **`casola2018`** — From De Novo to De Nono: The Majority of Novel Protein-Coding Genes Identified with Phylostratigraphy Are Old Genes or Recent Duplicates `[abstract]`
 - **`catalan2019`** — Catalan, P. et al. (2019). Parsimonious scenario for the emergence of viroid-like replicons de novo. Viruses 11, 425. `[abstract]`
 - **`cazenave1994`** — Cazenave, C. and Uhlenbeck, O. C. (1994). RNA template-directed RNA synthesis by T7 RNA polymerase. Proceedings of the National Academy of Sciences of the United States of America 91, 6972-6976. `[abstract]`
 - **`cervera2016`** — Cervera, A., Urbina, D. and de la Peña, M. (2016). Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs. Genome Biol. 17, 135. DOI 10.1186/s13059-016-1002-4. (Abstract only. The primary description of the class recorded as R2.) `[abstract]`
@@ -196,6 +197,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`mackenzie2003`** — MacKenzie, D. I. et al. (2003). Estimating site occupancy, colonization, and local extinction when a species is detected imperfectly. Ecology. DOI 10.1890/02-3090. (Abstract. The multi-season occupancy model recommended for Q1, with detection probability as a separate parameter.) `[abstract]`
 - **`mackenzie2026`** — MacKenzie, L. E., Black, D. J. and Pal, R. (2026). Circularly polarized luminescence as a contingency assay for 'mirror life' bio-hazards. R. Soc. Open Sci. DOI 10.1098/rsos.260921. (Abstract, with an earlier author version in full. The primary reference the paper lacked; it proposes a screen and reports no detection.) `[abstract]`
 - **`machatzke2026`** — DNA affects the phenotype of fuel-dependent coacervate droplets `[full text]`
+- **`mani2023`** — Gene birth in a model of non-genic adaptation `[abstract]`
 - **`martel2008`** — Martel, J. and Young, J. D. (2008). Purported nanobacteria in human blood as calcium carbonate nanoparticles. Proc. Natl. Acad. Sci. USA 105, 5549-5554. `[abstract]`
 - **`matsubara2022`** —  `[secondary]`
 - **`matsuo2021`** — Proliferating coacervate droplets as the missing link between chemistry and biology in the origins of life `[abstract]`
@@ -287,7 +289,9 @@ Reading level is how far this work read the source, not a property of the public
 - **`yutin2014`** — Origin of giant viruses from smaller DNA viruses not from a fourth domain of cellular life `[abstract]`
 - **`zaher2004`** — Zaher, H. S. and Unrau, P. J. (2004). T7 RNA polymerase mediates fast promoter-independent extension of unstable nucleic acid complexes. Biochemistry 43, 7873-7880. `[abstract]`
 - **`zahid2015`** — Zahid, K. et al. (2015). Nicotiana small RNA sequences support a host genome origin of cucumber mosaic virus satellite RNA. PLoS Genet. 11, e1004906. (Read through a summarising tool.) Not yet merged into the alphabetical list. The note after each says how much was read. These entries are not yet merged into the alphabetical list above. The note after each says how much of the source was read.
+- **`zhang2019`** — Rapid evolution of protein diversity by de novo origination in Oryza `[abstract]`
 - **`zheludev2024`** — Zheludev, I. N. et al. (2024). Viroid-like colonists of human microbiomes. Cell 187, 6521-6536. `[full text]`
+- **`zhou2008`** — On the origin of new genes in Drosophila `[abstract]`
 - **`zhu2009`** — Zhu, T. F. and Szostak, J. W. (2009). Coupled growth and division of model protocell membranes. J Am Chem Soc 131, 5705-5713. `[abstract]`
 - **`dafonseca2016`** — da Fonseca, G. C. et al. (2016). Unusual RNA plant virus integration in the soybean genome leads to the production of small RNAs. Plant Sci. 246, 62-69. DOI 10.1016/j.plantsci.2016.01.011. (Abstract only. Cited in Section 4.1 as the demonstrated counter-example on the direction of transfer.) `[abstract]`
 - **`deoliveiramartins2014`** — de Oliveira Martins, L. and Posada, D. (2014). Testing for universal common ancestry. Syst. Biol. 63, 838-842.
