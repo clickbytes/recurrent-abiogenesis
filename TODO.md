@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.109**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.110**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1296,3 +1296,8 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 - **[done in version 5.108]** ~~The verdict of Q-049 entered where the programme lists its steps, in Section 18.1, in a pass of its own: which steps cannot tell the pictures apart, and what the two that might would need.~~
 - **[work, a decision for its own pass] The hit of step 11.** *Any non-zero appearance rate* is met by arrivals under both pictures (found in version 5.108). A restated hit would have to be an excess of orphans over what a calibration allows, which is the test of Q-049.
 - **[work] The catalogue at every visit** (Q-001), only after the calibration.
+
+
+## The calibration of Q-049, taken once for the viroids: designed, not yet run (version 5.110)
+
+- **[work, expected and not yet computed]** `python analysis/relatedness_calibration.py`. The design, the thresholds and expectations C1 to C5 are in Q-049 under version 5.110. **The result goes beside them, whichever way each comes out.**

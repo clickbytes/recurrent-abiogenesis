@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.110
+
+| Change | Cut |
+| --- | --- |
+| **The calibration that the cohort design needs is taken once, for the viroids, and designed before any sequence is compared** (Q-049, its third step). Each named species with at least five records is hidden in turn from the 16,717 viroid records of the public database, and it is asked whether a relative is still found in another species, at the thresholds of Q-046. Five expectations are on record, the first being that the calibration will itself rest on fewer lineages than the hundred the simulation found to be the least that serves | neutral |
+
 #### Version 5.109
 
 | Change | Cut |
@@ -5324,3 +5330,27 @@ Run on 2 December 2026 after the expectations of version 5.105 were committed; t
 **What it means for the programme, said once.** Of the measurements the programme names, five cannot tell the pictures apart as a matter of kind (version 5.105). Of the two that might, the cohort needs first a calibration of the database, on a hundred known lineages at the least, which is work on data and has not been specified; and the vessel needs a rate of beginnings high enough that three to eight are expected in the exposure run, with controls several times that exposure. Neither is in hand. **The order of the work is therefore the calibration before any further fetching,** which is what Q-020 has said of detection since version 3.2 and is now said of relatedness as well.
 
 **What it does not show.** That either design would work in the world. That beginnings and arrivals are detected alike, or that a beginning has no recognisable relative, both of which are taken for granted here. And nothing about how many appearances a real catalogue would hold: that needs the catalogue.
+
+#### Version 5.110: a first calibration designed, with what is expected, before any sequence is compared
+
+Written on 2 December 2026. The cohort design of version 5.106 turns on one unknown: the share of arriving lineages that have a relative still recognisable in what has been sequenced. This is the third step of this question taken once, for one class in which many lineages are known: the viroids.
+
+**The data** (`analysis/calibration/`, with source and checksum): the 16,717 records of the two viroid families of 200 to 500 nucleotides in the NCBI nucleotide database on that day. What has been looked at is the number of records in each family and that they carry 87 names of organism. No sequence has been compared with another.
+
+**What a lineage is here:** a species, as the record names it, with at least five records. That is a catalogue's decision and not a measurement.
+
+**What is hidden and what is asked.** Every record of one species is hidden. Does any record of any other species hold a stretch that is a relative of one of the hidden species' records? Up to ten records of the hidden species are tried, on both strands, each read as a circle; other species are searched in up to a hundred of their records.
+
+**What a relative is, fixed now.** The two records share an exact word of 16 nucleotides, and along the diagonal of that word there is a window of 40 columns of which at least 85 percent are identical, without gaps; or, for the five records of other species that share most words with the query, a local alignment with gaps reaching the same. These are the thresholds of Q-046. The same is computed at 30 columns and 80 percent and at 60 columns and 90 percent, without the alignment with gaps, to show how much the answer leans on the threshold.
+
+**The program,** `analysis/relatedness_calibration.py`, has been run on eight constructed cases: a relative planted in another species is found, on either strand and across the ends of a circular record; an unrelated record has none; a relative inside the hidden species does not count.
+
+**What is expected, written before the program is run on the records.**
+
+- **C1.** Between 30 and 60 species have at least five records. **So the calibration is itself on fewer than the hundred lineages that version 5.106 found to be the least that serves.**
+- **C2.** At the threshold read, between four and eight species in ten still have a relative when hidden.
+- **C3.** The answer leans on the threshold: at 60 columns and 90 percent fewer than four in ten have one, and at 30 columns and 80 percent more than seven in ten.
+- **C4.** The 95 percent interval at the threshold read is at least 0.25 wide.
+- **C5.** The share is higher in the family *Pospiviroidae* than in *Avsunviroidae*.
+
+**What it will not show, whichever way it comes out.** Viroids are pathogens of crop plants, sought, named and kept by the people who study those crops; a class of circular RNA met in a cohort of people may be sampled quite differently, and its share may be nothing like this one. A species name is not a lineage of the kind a catalogue of appearances would hold. And a relative that shares no exact word of 16 nucleotides is not looked for, so the share found is a lower bound.

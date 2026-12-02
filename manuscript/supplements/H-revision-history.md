@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.110
+
+| Change | Cut |
+| --- | --- |
+| **The calibration that the cohort design needs is taken once, for the viroids, and designed before any sequence is compared** (Q-049, its third step). Each named species with at least five records is hidden in turn from the 16,717 viroid records of the public database, and it is asked whether a relative is still found in another species, at the thresholds of Q-046. Five expectations are on record, the first being that the calibration will itself rest on fewer lineages than the hundred the simulation found to be the least that serves | neutral |
+
 #### Version 5.109
 
 | Change | Cut |

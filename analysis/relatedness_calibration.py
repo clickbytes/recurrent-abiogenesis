@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""If a known lineage were hidden, would a relative of it still be found? (Question Q-049, its third step.)
+
+The cohort design of Q-049 can tell the paper's two pictures apart only if it is known what share of
+arriving lineages has a relative that can still be recognised in what has been sequenced. That share has
+to be estimated by a calibration: hide each known lineage from the database in turn and ask whether a
+relative of it is still found, at thresholds fixed beforehand. This makes that calibration for one class
+in which many lineages are known, the viroids.
+
+Input, under analysis/calibration/ (source, date and checksum in that folder's README):
+
+  viroids.tsv.gz   one line for each nucleotide record of the families Pospiviroidae and Avsunviroidae
+                   of 200 to 500 nucleotides in the NCBI nucleotide database: accession, family, the
+                   organism as the record names it, length, sequence
+
+What is a lineage here: a species, as the record's organism names it. That is a catalogue's decision and
+not a measurement, and it is said in the result. A species enters with at least MIN_RECORDS records.
+
+What is hidden: every record of that species. What is asked: does any record of any other species hold a
+stretch that is a relative of one of the hidden species' records? Up to QUERIES records of the hidden
+species are tried (drawn with a fixed seed), on both strands, each read as a circle.
+
+What a relative is, fixed in Q-049 before any sequence was compared: the two records share an exact word
+of WORD nucleotides, and along the diagonal of that word there is a window of COLUMNS columns with at least
+IDENTITY of them identical, without gaps; or, for the five other-species records that share most words
+with the query, a local alignment with gaps of at least COLUMNS columns at IDENTITY (the thresholds and the
+scoring of Q-046, through analysis/helper_comparison.py). Other species are searched in up to PER_SPECIES
+of their records, drawn with the same seed. Both limits make the share found a lower bound.
+
+What comes out: the number of species with a relative, of the number asked, with an exact 95 percent
+interval; the same at a looser and a stricter threshold; and the same within each family.
+
+Assumptions, each a way this could be wrong: a species name is a lineage; a relative that shares no exact
+word of WORD nucleotides does not exist; the records in the database on the day fetched are what has been
+sequenced; and a viroid, which is a plant pathogen kept in collections, stands for a class of circular RNA
+met in a cohort, which it may not.
+
+    python analysis/relatedness_calibration.py              the result
+    python analysis/relatedness_calibration.py --self-test  constructed cases, labelled as such
+    python analysis/relatedness_calibration.py --fetch      fetch the records again from NCBI
+"""
+import gzip
+import io
+import json
+import math
+import os
+import random
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, "calibration", "viroids.tsv.gz")
+FAMILIES = ("Pospiviroidae", "Avsunviroidae")
+UA = {"User-Agent": "recurrent-abiogenesis-data-check/1.0"}
+EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+SEED = 20261202
+WORD = 16
+MIN_RECORDS = 5
+QUERIES = 10
+PER_SPECIES = 100
+THRESHOLDS = ((40, 0.85), (30, 0.80), (60, 0.90))    # the first is the one read
+GAPPED = 5
+COMP = str.maketrans("ACGT", "TGCA")
+
+
+def revcomp(s):
+    return s.translate(COMP)[::-1]
+
+
+def get(url, params):
+    data = urllib.parse.urlencode(params).encode("ascii")
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=UA), timeout=120) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception as error:
+            last = error
+            time.sleep(3 * (attempt + 1))
+    raise SystemExit("NCBI did not answer: %s" % last)
+
+
+def fetch():
+    """Every record of the two families, 200 to 500 nucleotides, with the organism its summary names."""
+    rows = []
+    for family in FAMILIES:
+        found = json.loads(get(EUTILS + "esearch.fcgi", {"db": "nuccore", "term": '"%s"[Organism] AND 200:500[SLEN]' % family,
+                                                          "usehistory": "y", "retmax": 0, "retmode": "json"}))["esearchresult"]
+        count, env, key = int(found["count"]), found["webenv"], found["querykey"]
+        print("%s: %d records" % (family, count))
+        for start in range(0, count, 400):
+            summary = json.loads(get(EUTILS + "esummary.fcgi", {"db": "nuccore", "WebEnv": env, "query_key": key, "retstart": start,
+                                                                "retmax": 400, "retmode": "json"}))["result"]
+            organism = {summary[u]["accessionversion"]: summary[u].get("organism", "") for u in summary.get("uids", [])}
+            fasta = get(EUTILS + "efetch.fcgi", {"db": "nuccore", "WebEnv": env, "query_key": key, "retstart": start, "retmax": 400,
+                                                 "rettype": "fasta", "retmode": "text"})
+            for block in fasta.split(">")[1:]:
+                lines = block.split("\n")
+                accession = lines[0].split()[0]
+                sequence = "".join(lines[1:]).upper().replace("U", "T")
+                rows.append((accession, family, organism.get(accession, ""), str(len(sequence)), sequence))
+            time.sleep(0.4)
+    os.makedirs(os.path.dirname(DATA), exist_ok=True)
+    with gzip.GzipFile(DATA, "wb", mtime=0) as fh:
+        fh.write(("\n".join("\t".join(r) for r in sorted(rows)) + "\n").encode("utf-8"))
+    print("wrote %d records to %s" % (len(rows), os.path.relpath(DATA, os.path.dirname(HERE))))
+    return 0
+
+
+def load(path=DATA):
+    with gzip.open(path, "rt", encoding="utf-8") as fh:
+        rows = [l.rstrip("\n").split("\t") for l in fh if l.strip()]
+    return [{"accession": a, "family": f, "species": o, "sequence": s} for a, f, o, _n, s in rows
+            if o and set(s) <= set("ACGT")]
+
+
+def words_of(sequence):
+    """Every word of a record read as a circle, with its position."""
+    ring = sequence + sequence[:WORD - 1]
+    return [(ring[i:i + WORD], i) for i in range(len(sequence))]
+
+
+def best_window(a, b, i, j, columns):
+    """Along the diagonal through a[i] and b[j], both read as circles: the most identical columns in any
+    window of `columns`, without gaps. The window is taken within one turn of the shorter circle."""
+    n = min(len(a), len(b))
+    same = [a[(i + k) % len(a)] == b[(j + k) % len(b)] for k in range(-n // 2, n - n // 2)]
+    best = run = sum(same[:columns])
+    for k in range(columns, len(same)):
+        run += same[k] - same[k - columns]
+        best = max(best, run)
+    return best
+
+
+def build_index(records):
+    index = {}
+    for r, rec in enumerate(records):
+        for word, pos in words_of(rec["sequence"]):
+            index.setdefault(word, []).append((r, pos))
+    return index
+
+
+def has_relative(query, hidden, records, index, columns, identity, gapped=GAPPED):
+    """Whether any record of another species than `hidden` is a relative of the query: (found, species, how)."""
+    need = int(math.ceil(columns * identity))
+    shared = {}
+    for strand, seq in (("+", query), ("-", revcomp(query))):
+        for word, i in words_of(seq):
+            for r, j in index.get(word, ()):
+                if records[r]["species"] != hidden:
+                    shared.setdefault((r, strand), []).append((i, j))
+    order = sorted(shared, key=lambda k: -len(shared[k]))
+    for r, strand in order:
+        seq = query if strand == "+" else revcomp(query)
+        target = records[r]["sequence"]
+        seen = set()
+        for i, j in shared[(r, strand)]:
+            diagonal = (i - j) % len(target)
+            if diagonal in seen:
+                continue
+            seen.add(diagonal)
+            if best_window(seq, target, i, j, columns) >= need:
+                return True, records[r]["species"], "a window without gaps"
+    if gapped:
+        if HERE not in sys.path:
+            sys.path.insert(0, HERE)
+        import helper_comparison as hc
+        for r, strand in order[:gapped]:
+            seq = query if strand == "+" else revcomp(query)
+            _score, cols, same = hc.local_align(seq + seq, records[r]["sequence"])[:3]
+            if cols >= columns and same >= identity * cols:
+                return True, records[r]["species"], "an alignment with gaps"
+    return False, "", ""
+
+
+def interval(x, n, level=0.95):
+    """The exact (Clopper and Pearson) interval for x of n."""
+    def tail_at_least(k, p):
+        return sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(k, n + 1))
+
+    def solve(f, target):
+        lo, hi = 0.0, 1.0
+        for _ in range(60):
+            mid = (lo + hi) / 2
+            if f(mid) < target:
+                lo = mid
+            else:
+                hi = mid
+        return (lo + hi) / 2
+    a = (1 - level) / 2
+    low = 0.0 if x == 0 else solve(lambda p: tail_at_least(x, p), a)
+    high = 1.0 if x == n else solve(lambda p: tail_at_least(x + 1, p), 1 - a)
+    return low, high
+
+
+def calibrate(records, rng, columns, identity, gapped=GAPPED):
+    """[(species, family, records, found, relative's species, how)] for every species with enough records."""
+    by = {}
+    for rec in records:
+        by.setdefault(rec["species"], []).append(rec)
+    database = []
+    for species in sorted(by):
+        rows = by[species]
+        database += rows if len(rows) <= PER_SPECIES else rng.sample(rows, PER_SPECIES)
+    index = build_index(database)
+    out = []
+    for species in sorted(by):
+        rows = by[species]
+        if len(rows) < MIN_RECORDS:
+            continue
+        queries = rows if len(rows) <= QUERIES else rng.sample(rows, QUERIES)
+        found = (False, "", "")
+        for q in queries:
+            found = has_relative(q["sequence"], species, database, index, columns, identity, gapped)
+            if found[0]:
+                break
+        out.append((species, rows[0]["family"], len(rows)) + found)
+    return out
+
+
+def report():
+    if not os.path.isfile(DATA):
+        raise SystemExit("%s is missing; fetch it with --fetch" % os.path.relpath(DATA, os.path.dirname(HERE)))
+    records = load()
+    by = {}
+    for rec in records:
+        by.setdefault(rec["species"], 0)
+        by[rec["species"]] += 1
+    asked = sorted(s for s, n in by.items() if n >= MIN_RECORDS)
+    print("Records read: %d, of %d names of organism; %d names have at least %d records and are asked."
+          % (len(records), len(by), len(asked), MIN_RECORDS))
+    print("Names with fewer, and so not asked: %d, holding %d records." % (len(by) - len(asked), sum(n for n in by.values() if n < MIN_RECORDS)))
+    first = None
+    for columns, identity in THRESHOLDS:
+        rows = calibrate(records, random.Random(SEED), columns, identity, GAPPED if (columns, identity) == THRESHOLDS[0] else 0)
+        x, n = sum(1 for r in rows if r[3]), len(rows)
+        lo, hi = interval(x, n)
+        label = "the threshold read" if (columns, identity) == THRESHOLDS[0] else "for comparison, without the alignment with gaps"
+        print("\nA relative is %d columns at %.0f percent (%s):" % (columns, 100 * identity, label))
+        print("  %d of %d species still have a relative when hidden: %.2f, 95 percent interval %.2f to %.2f" % (x, n, x / float(n), lo, hi))
+        for family in FAMILIES:
+            fam = [r for r in rows if r[1] == family]
+            fx = sum(1 for r in fam if r[3])
+            flo, fhi = interval(fx, len(fam)) if fam else (0, 1)
+            print("    %-14s %d of %d: %.2f (%.2f to %.2f)" % (family, fx, len(fam), fx / float(len(fam)) if fam else 0, flo, fhi))
+        if first is None:
+            first = rows
+    print("\nSpecies by species, at the threshold read:")
+    for species, family, n, found, other, how in first:
+        print("  %-44s %-14s %5d records  %s" % (species[:44], family, n, ("relative in %s, by %s" % (other, how)) if found else "none found"))
+    return 0
+
+
+def self_test():
+    """Constructed sequences, not data."""
+    rng = random.Random(11)
+
+    def rand(n):
+        return "".join(rng.choice("ACGT") for _ in range(n))
+
+    def mutate(s, k):
+        s = list(s)
+        for i in rng.sample(range(len(s)), k):
+            s[i] = rng.choice([c for c in "ACGT" if c != s[i]])
+        return "".join(s)
+
+    core = rand(60)
+    a = rand(120) + core + rand(120)
+    b = rand(100) + mutate(core, 5) + rand(140)          # a relative of a: 55 of 60 in the core
+    c = rand(300)                                        # unrelated
+    wrap = core[30:] + rand(240) + core[:30]             # the core lies across the ends of the record
+    records = [{"species": "A", "family": "F", "sequence": a}, {"species": "B", "family": "F", "sequence": b},
+               {"species": "C", "family": "F", "sequence": c}, {"species": "D", "family": "F", "sequence": revcomp(b)},
+               {"species": "E", "family": "F", "sequence": wrap}]
+
+    def ask(query, hidden, keep):
+        db = [r for r in records if r["species"] in keep]
+        return has_relative(query, hidden, db, build_index(db), 40, 0.85)[0]
+    low0, high0 = interval(0, 10)
+    low5, high5 = interval(5, 10)
+    checks = [("a record with a related stretch in another species has a relative", ask(a, "A", "AB")),
+              ("a record with none has none", not ask(c, "C", "ABC")),
+              ("a relative on the other strand is found", ask(a, "A", "AD")),
+              ("a relative lying across the ends of a circular record is found", ask(a, "A", "AE")),
+              ("a relative in the hidden species itself does not count", not has_relative(a, "B", [records[1]], build_index([records[1]]), 40, 0.85)[0]),
+              ("a stretch of 55 in 60 is not a relative at 60 columns and 95 percent",
+               not has_relative(a, "A", records[:2], build_index(records[:2]), 60, 0.95, 0)[0]),
+              ("the exact interval for 0 of 10 ends at 0.31", abs(high0 - 0.3085) < 0.001 and low0 == 0.0),
+              ("the exact interval for 5 of 10 is 0.19 to 0.81", abs(low5 - 0.1871) < 0.001 and abs(high5 - 0.8129) < 0.001)]
+    bad = 0
+    for name, good in checks:
+        print("  %s %s" % ("ok  " if good else "FAIL", name))
+        bad += not good
+    print("Self-test: %d of %d constructed cases as expected." % (len(checks) - bad, len(checks)))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
+    if "--fetch" in sys.argv:
+        sys.exit(fetch())
+    sys.exit(self_test() if "--self-test" in sys.argv else report())
