@@ -209,7 +209,7 @@ The 30 open questions, by the first thing each needs. A question is listed once,
 
 **Q-001. At what rate do replicon lineages appear and disappear in nature?**
 
-- Closes when: A fitted appearance rate with an interval, against a measured detection floor — including a rate indistinguishable from zero, which would be the first real upper bound on origination in the present.
+- Closes when: A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint.
 - Not done:
   - Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
   - Detection floor measured by matched-matrix spike-in dilution

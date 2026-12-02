@@ -71,9 +71,9 @@ independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-03
 
 **open** · threads T-03, T-11 · unblocks Q-007, Q-010 · blocked by Q-017, Q-020
 
-Where it stands: **Whole-cohort stage (version 5.189).** The acquisition is running. The counter checks the complete kept set for each run against the [pinned ENA file inventory and the acquisition receipts](../analysis/obelisk-appearance/reads-cohort/README.md) before opening any retained read. A verified SRA export replaces any ENA remnants for that run. The C1–C6 rules in version 5.180 are unchanged. The frozen metadata have 17…
+Where it stands: **Whole-cohort stage completed, 2 December 2026.** The [verified manifest, per-run counts and registered results](../analysis/obelisk-appearance/reads-cohort/README.md) cover all 762 metatranscriptomes of 104 donors. An independent implementation reproduced the four fragment counts for every run and verified all 768 retained-file digests. The 756 SRA exports and six complete ENA pairs each contributed one input set…
 
-Closes when: A fitted appearance rate with an interval, against a measured detection floor — including a rate indistinguishable from zero, which would be the first real upper bound on origination in the present.
+Closes when: A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint.
 
 - [x] **The event defined before anything is counted** (defined in version 5.15, in the section of that version below): first detection, colonisation of a host, activation of material already present, appearance of a variant, or acquisition of a propagation route. These are different events and the model must say which
 - [ ] Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
