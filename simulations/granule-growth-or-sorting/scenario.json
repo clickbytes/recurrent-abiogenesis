@@ -61,7 +61,8 @@
     "n_test": 40,
     "min_world": 10,
     "fraction_means_replicates": 30,
-    "scale_sigma": 0.5
+    "scale_sigma": 0.5,
+    "variant_growth_min_n": 10
   },
   "target": {
     "status": "synthetic",

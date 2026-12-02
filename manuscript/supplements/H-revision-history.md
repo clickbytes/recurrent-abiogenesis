@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.193
+
+| Change | Cut |
+| --- | --- |
+| **The separation of sorting from growth is weaker than 5.192 left it.** With growth only in granules of ten or more particles and the starting carbon level unknown, means alone leave 60.0 percent (absolute) and 66.2 percent (relative) of the cases wrong or unresolved, against 22.5 and 42.5 when growth was in every aggregate and 1.2 when the level was known; the spread of carbon between single small particles brings them to 46.2 and 28.8. For this question the published kind of measurement is not enough on its own | against |
+| **Two further expectations of the assistant's failed.** That the growth variant would raise world C's mean ratio to the centre of the window (it fell, from 2.79 to 2.44), and that the spread would not help the relative form by more than half (it took it from 66.2 to 28.8). Of the 18 expectations written for the comparison and its variants, seven failed in whole or part | against |
+| **A classifier told the measurement noise was worse at the lower noise.** For fragment inheritance, at measurement noise equal to the spread between parents, its wrong answers were 29.2 and 24.0 percent against 24.7 and 17.0 for the first classifier; at twice that noise it halved them (26.8 and 27.7 against 57.0 and 54.2) by being silent in 42 and 33 percent of the cases. Removing the bias traded it for variance | against |
+| The one observation that survives both growth rules, the smallest fraction standing below the whole in sorting and at or above it in growth, is kept as weak: two of five sites from the paper's text, and the model's own rules. The tables of the Supporting Information that would give all five sites are not held | neutral |
+| The two variants were written by the assistant to expectations committed first; the READMEs of three models hold eight output blocks, each compared with a fresh run by script, eight of eight | neutral |
+
 #### Version 5.192
 
 | Change | Cut |

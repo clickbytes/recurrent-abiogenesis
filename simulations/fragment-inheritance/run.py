@@ -270,6 +270,85 @@ def classify_aware(obs, p, n_boot):
     return "unresolved"
 
 
+def corrected_iccs(obs, sd_measure):
+    """ICC of each time corrected for measurement noise, which is told to the classifier:
+    ICC_true = ICC_obs * V / (V - sd_measure**2), V the variance of all measurements at
+    that time. None where undefined."""
+    out = []
+    for g in obs["groups"]:
+        icc = icc_oneway(g)
+        xs = [x for grp in g for x in grp if x is not None]
+        if icc is None or len(xs) < 2:
+            out.append(None)
+            continue
+        m = sum(xs) / len(xs)
+        v = sum((x - m) ** 2 for x in xs) / len(xs)
+        if v <= sd_measure ** 2:
+            out.append(None)
+            continue
+        out.append(icc * v / (v - sd_measure ** 2))
+    return out
+
+
+def classify_corrected(obs, p):
+    """The first classifier's rules and thresholds, applied to ICCs corrected for the
+    measurement noise the classifier is told (extension of version 5.193)."""
+    iccs = corrected_iccs(obs, p["sd_measure"])
+    if any(v is None for v in iccs):
+        return "unresolved"
+    thr, fall = p["icc_threshold"], p["fall_threshold"]
+    if len(iccs) == 1:
+        return "R" if iccs[0] < thr else "unresolved"
+    if all(v > thr for v in iccs):
+        return "F"
+    if iccs[0] - iccs[-1] > fall:
+        return "S"
+    if iccs[0] < thr:
+        return "R"
+    return "unresolved"
+
+
+def corrected_run(p):
+    x = p["extension"]
+    seed, nb = p["seed"], x["n_blind"]
+    out = ["fragment-inheritance, corrected classifier of version 5.193 (all numbers synthetic)", ""]
+    out.append(f"n_blind={nb} cases per design, time points={x['design_times']}; the classifier is told sd_measure "
+               f"and corrects the ICC for it; thresholds as in the default scenario "
+               f"(icc_threshold={p['icc_threshold']}, fall_threshold={p['fall_threshold']})")
+    out.append("")
+    out.append("C1. Confusion matrices of the corrected classifier (counts; rows true world, columns answer)")
+    rows = []
+    for sdm in x["sd_measure"]:
+        for n in x["n_granules"]:
+            q = dict(p, sd_measure=sdm, n_granules=n)
+            times = x["design_times"]
+            sim = lambda w, st, q=q, times=times: simulate(w, st, q, times)
+            obsf = lambda st, rng, q=q: observe(st, rng, q)
+            r1 = core.blind_test(WORLDS, sim, obsf, lambda o, q=q: classify(o, q), nb, seed)
+            r3 = core.blind_test(WORLDS, sim, obsf, lambda o, q=q: classify_corrected(o, q), nb, seed)
+            rows.append((sdm, n, r1, r3))
+            out.append(f"sd_measure={sdm} n_granules={n} time points={len(times)}  [synthetic]")
+            cols = WORLDS + ["unresolved"]
+            out.append(f"{'true':<6}" + "".join(f"{'ans ' + c[:5]:>11}" for c in cols))
+            for w in WORLDS:
+                row = r3["matrix"].get(w, {})
+                out.append(f"{w:<6}" + "".join(f"{row.get(c, 0):>11d}" for c in cols))
+            out.append("")
+    out.append("C2. First and corrected classifier on the same cases (percent)")
+    out.append(f"{'sd_meas':>7}{'n_gran':>7}{'1st corr':>10}{'1st wrong':>10}{'1st unres':>10}"
+               f"{'cor corr':>10}{'cor wrong':>10}{'cor unres':>10}")
+    for sdm, n, r1, r3 in rows:
+        out.append(f"{sdm:>7.2f}{n:>7d}" + "".join(f"{100 * r[k] / r['n']:>10.1f}" for r in (r1, r3)
+                                                    for k in ("correct", "wrong", "unresolved")))
+    out.append("")
+    tc, tw = p["target_correct"], p["target_wrong"]
+    out.append(f"Target: correct >= {100 * tc:.0f}% and wrong <= {100 * tw:.0f}%  [synthetic]")
+    for sdm, n, r1, r3 in rows:
+        ok = r3["correct"] / r3["n"] >= tc and r3["wrong"] / r3["n"] <= tw
+        out.append(f"sd_measure={sdm} n_granules={n}: corrected: {'reaches' if ok else 'does not reach'}")
+    return out
+
+
 def observe_keep_rng(state, rng, q):
     obs = observe(state, rng, q)
     obs["rng"] = rng
@@ -412,6 +491,18 @@ def self_test(p):
     check("S6 world F, no noise, no regrowth: bootstrap SE == 0, aware classifier answers F",
           worst_se < 1e-9 and answers == {"F"}, f"max SE={worst_se:.2e} answers={sorted(answers)}")
 
+    # S7 (extension of 5.193): with no measurement noise the corrected classifier equals the first
+    q = dict(p, sd_measure=0.0, p_missing=0.0)
+    same, total = 0, 0
+    for i in range(60):
+        for w in WORLDS:
+            st = core.streams(7, f"s7-{w}-{i}")
+            obs = observe(simulate(w, st, q, [0.0, 4.0]), st["observer"], q)
+            total += 1
+            same += classify(obs, q) == classify_corrected(obs, q)
+    check("S7 sd_measure 0: corrected classifier equals the first", same == total,
+          f"{same} of {total} answers equal")
+
     ok = all(results)
     print("ALL PASS" if ok else "SOME FAILED")
     return 0 if ok else 1
@@ -422,6 +513,8 @@ def main():
     ap.add_argument("scenario", nargs="?", default=str(HERE / "scenario.json"))
     ap.add_argument("--self-test", action="store_true")
     ap.add_argument("--out")
+    ap.add_argument("--corrected", action="store_true",
+                    help="classifier told the measurement noise (version 5.193)")
     ap.add_argument("--extension", action="store_true",
                     help="error-aware classifier and per-world confusion (version 5.192)")
     a = ap.parse_args()
@@ -430,6 +523,9 @@ def main():
         sys.exit(self_test(p))
     if a.extension:
         print("\n".join(extension(p)))
+        return
+    if a.corrected:
+        print("\n".join(corrected_run(p)))
         return
     lines, rows = compute(p)
     print("\n".join(lines))

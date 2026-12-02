@@ -31,7 +31,7 @@ def totals(M, C):
     return {"mass": sum(M), "carbon": sum(C)}
 
 
-def run_round(M, C, N, beta, g, c_mean, k, pairs, rng, corrupt=None):
+def run_round(M, C, N, beta, g, c_mean, k, pairs, rng, corrupt=None, gmin=2):
     """One round: aggregation, production, balance check. Mutates M and C."""
     before = totals(M, C)
     if beta > 0.0 and M:
@@ -66,8 +66,8 @@ def run_round(M, C, N, beta, g, c_mean, k, pairs, rng, corrupt=None):
     produced = 0.0
     if g > 0.0:
         for i in range(len(M)):
-            if N[i] < 2:
-                continue  # only aggregates grow; single particles gain nothing
+            if N[i] < gmin:
+                continue  # only aggregates of gmin or more particles grow; the rest gain nothing
             gain = g * M[i]
             C[i] += gain
             M[i] += gain
@@ -108,7 +108,8 @@ def simulate(world, st, sc, beta=None, g=None, corrupt_round=None):
     rng = st["dynamics"]
     for r in range(ag["steps"]):
         hook = corrupt_round if (corrupt_round is not None and r == 0) else None
-        run_round(M, C, N, beta, g, c_mean, ag["k"], ag["pairs_per_step"], rng, hook)
+        run_round(M, C, N, beta, g, c_mean, ag["k"], ag["pairs_per_step"], rng, hook,
+                  ag.get("growth_min_n", 2))
     return {"world": world, "beta": beta, "g": g, "M": M, "C": C,
             "pop_share": pop_share}
 
@@ -311,14 +312,20 @@ def collect(sc2, world, tag, n_accept, max_tries, lo, hi, seed):
     return kept, tries
 
 
-def published_run(sc, path, out):
+def published_run(sc, path, out, variant=False):
     pub = sc["published"]
+    if variant:
+        sc = copy.deepcopy(sc)
+        sc["aggregation"]["growth_min_n"] = pub["variant_growth_min_n"]
     seed = sc["seed"]
     lo, hi = pub["ratio_low"], pub["ratio_high"]
     sc2 = copy.deepcopy(sc)
     sc2["prior"] = pub["prior_extended"]
     rows = []
-    print("granule-growth-or-sorting --published: ALL NUMBERS BELOW ARE SYNTHETIC")
+    print("granule-growth-or-sorting --" + ("variant-growth" if variant else "published")
+          + ": ALL NUMBERS BELOW ARE SYNTHETIC")
+    if variant:
+        print(f"VARIANT: only aggregates of {pub['variant_growth_min_n']} or more starting particles grow in worlds C and D")
     print(f"seed={seed}  window for the ratio of the largest to the smallest fraction: {lo} - {hi}")
     print(f"published ranges [{pub['status']}]:")
     print(f"  30-100 um: {pub['small_range_pct'][0]} - {pub['small_range_pct'][1]} percent carbon; "
@@ -553,6 +560,19 @@ def selftest(sc):
     report("S5 conditioning on an impossible window keeps nothing and stops at the cap",
            len(kept) == 0 and tries == 12 and len(kept2) == 5,
            f"window 50-60: kept {len(kept)} in {tries} tries; window 0-1000: kept {len(kept2)} in {tries2} tries")
+
+    # S6
+    def grown(gmin):
+        s_ = copy.deepcopy(sc)
+        if gmin is not None:
+            s_["aggregation"]["growth_min_n"] = gmin
+        st_ = core.streams(6, "s6")
+        return simulate("C", st_, s_, beta=0.0, g=0.002)
+
+    base, two, ten = grown(None), grown(2), grown(10)
+    report("S6 growth_min_n: default equals 2; 10 gives less produced carbon",
+           base == two and sum(ten["C"]) < sum(base["C"]),
+           f"carbon default {sum(base['C']):.3f}, gmin 2 {sum(two['C']):.3f}, gmin 10 {sum(ten['C']):.3f}")
     return ok
 
 
@@ -565,13 +585,14 @@ def main(argv):
         del args[i:i + 2]
     do_test = "--self-test" in args
     do_pub = "--published" in args
-    args = [a for a in args if a not in ("--self-test", "--published")]
+    do_var = "--variant-growth" in args
+    args = [a for a in args if a not in ("--self-test", "--published", "--variant-growth")]
     path = Path(args[0]) if args else HERE / "scenario.json"
     sc = json.loads(path.read_text(encoding="utf-8"))
     if do_test:
         return 0 if selftest(sc) else 1
-    if do_pub:
-        published_run(sc, path, out)
+    if do_pub or do_var:
+        published_run(sc, path, out, variant=do_var)
     else:
         main_run(sc, path, out)
     return 0

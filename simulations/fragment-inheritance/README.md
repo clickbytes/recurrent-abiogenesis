@@ -233,3 +233,67 @@ Written on 2 December 2026 after the run above; the expectations Y1 to Y3 (in `S
 - **X1, read per world.** At `sd_measure` 1.0, R is told from the others (180 of 215 correct at 40 granules, 199 of 215 at 80), and F is the hard case: 62 of 186 answered R at 40 granules and 63 of 186 at 80. At `sd_measure` 2.0, R is the answer for most cases of every true world: F to R 147 of 186 at 40 granules and 171 of 186 at 80, S to R 129 of 199 and 122 of 199.
 
 **A reading made after the result, not tested.** Measurement noise lowers the ICC toward 0 whatever the world, so F and S read as R. That is a bias, and a bootstrap standard error measures a spread around the biased value, so it cannot reveal it: the aware classifier became less often wrong only by becoming silent more often. A classifier told the measurement noise, correcting for the attenuation, is the next step and has not been written.
+
+## A classifier told the measurement noise (`--corrected`, version 5.193)
+
+```sh
+python simulations/fragment-inheritance/run.py --corrected     # about 2 s on one core
+```
+
+The classifier of the default run, applied to ICCs corrected for the measurement noise it is told (`sd_measure`): `ICC_true = ICC_obs * V / (V - sd_measure^2)`, with `V` the variance of all measurements at that time; the answer is *unresolved* when `V` does not exceed the noise variance. It is not told `sd_regrow` or `sd_parent`. Thresholds are those of the default scenario, not retuned. The designs and the cases are those of `--extension`. The expectations W1 to W3 are in `SPEC.md`, written before the run. Self-test S7: with no noise it equals the first classifier on 180 cases. All numbers are synthetic.
+
+### Expected output of --corrected
+
+```
+fragment-inheritance, corrected classifier of version 5.193 (all numbers synthetic)
+
+n_blind=600 cases per design, time points=[0.0, 4.0]; the classifier is told sd_measure and corrects the ICC for it; thresholds as in the default scenario (icc_threshold=0.4, fall_threshold=0.25)
+
+C1. Confusion matrices of the corrected classifier (counts; rows true world, columns answer)
+sd_measure=1.0 n_granules=40 time points=2  [synthetic]
+true        ans F      ans S      ans R  ans unres
+F             169          8          7          2
+S              70        109          7         13
+R              15         68         84         48
+
+sd_measure=1.0 n_granules=80 time points=2  [synthetic]
+true        ans F      ans S      ans R  ans unres
+F             182          2          1          1
+S              55        137          1          6
+R              13         72        108         22
+
+sd_measure=2.0 n_granules=40 time points=2  [synthetic]
+true        ans F      ans S      ans R  ans unres
+F              94         28         35         29
+S              33         63         21         82
+R               9         35         28        143
+
+sd_measure=2.0 n_granules=80 time points=2  [synthetic]
+true        ans F      ans S      ans R  ans unres
+F             123         24         32          7
+S              44         68         13         74
+R              15         38         44        118
+
+C2. First and corrected classifier on the same cases (percent)
+sd_meas n_gran  1st corr 1st wrong 1st unres  cor corr cor wrong cor unres
+   1.00     40      69.7      24.7       5.7      60.3      29.2      10.5
+   1.00     80      78.0      17.0       5.0      71.2      24.0       4.8
+   2.00     40      41.0      57.0       2.0      30.8      26.8      42.3
+   2.00     80      45.5      54.2       0.3      39.2      27.7      33.2
+
+Target: correct >= 80% and wrong <= 5%  [synthetic]
+sd_measure=1.0 n_granules=40: corrected: does not reach
+sd_measure=1.0 n_granules=80: corrected: does not reach
+sd_measure=2.0 n_granules=40: corrected: does not reach
+sd_measure=2.0 n_granules=80: corrected: does not reach
+```
+
+## The result of the corrected classifier beside the expectations (coordinator, version 5.193)
+
+Written on 2 December 2026 after the run above; the expectations were not changed.
+
+- **W1 holds, narrowly.** At `sd_measure` 2.0 the wrong answers are 26.8 percent at 40 granules and 27.7 at 80, above 25 as expected, against 57.0 and 54.2 for the first classifier.
+- **W2 failed.** At `sd_measure` 1.0 and 80 granules the corrected classifier gets 71.2 percent correct, as expected, and 24.0 percent wrong, where 10 or fewer was expected; the first classifier has 78.0 and 17.0, the error-aware one 59.5 and 3.8.
+- **W3 holds.** No design reaches 80 percent correct with 5 percent or fewer wrong.
+
+**A reading made after the result, not tested.** Knowing the noise removes about half of the confidently wrong answers at the higher noise, by going silent (42.3 and 33.2 percent unresolved), and it makes the classifier **worse** at the lower noise (wrong 29.2 and 24.0 against 24.7 and 17.0): dividing by `V - sd_measure^2` multiplies the sampling error of the ICC, and the thresholds then lie inside it. The attenuation was a bias, as supposed in version 5.192, and removing it trades it for variance. What the design needs is less noise or more fragments per parent, not a cleverer classifier.
