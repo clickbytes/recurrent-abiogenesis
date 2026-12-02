@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **31 questions are open**, with 99 of their 154 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
+- **30 questions are open**, with 95 of their 149 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 14 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 31 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 30 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 7 |
-| data | public data, published literature, or this repository itself | 15 | 52 |
+| data | public data, published literature, or this repository itself | 14 | 48 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -335,15 +335,6 @@ The 31 open questions, by the first thing each needs. A question is listed once,
   - Each clade marked dated or bounded from below only
   - Whether the hit of step 1 can be met by a rate alone, stated for each class
 
-**Q-048. How many core cellular systems exist in two unrelated versions, and are they more than replication alone?**
-
-- Closes when: A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or inferred from the absence of a sequence match, which Q-045's…
-- Not done:
-  - Each system classified, with a source and its reading level, and structure told from sequence
-  - The search near the root for genes entering from outside the tree set out as its own part
-  - The count against replication alone stated, whichever way it comes out
-  - Conjectures W8 and W9 brought to what it shows, in their own pass
-
 ## 4. Sources not read in full
 
 How far the best source under each clue was read (the table of Section 19.2a):
@@ -370,7 +361,7 @@ Whether the full text of each of the 127 sources cited by a clue or a register r
 
 The 76 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 306 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 329 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -577,7 +568,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 31 of the 31 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 10 questions: Q-026, Q-030, Q-035, Q-037, Q-039, Q-040, Q-041, Q-043, Q-045, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 30 of the 30 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 11 questions: Q-026, Q-030, Q-035, Q-037, Q-039, Q-040, Q-041, Q-043, Q-045, Q-048, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 

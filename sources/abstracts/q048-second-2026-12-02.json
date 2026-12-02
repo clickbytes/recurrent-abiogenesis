@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-02",
+  "service": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "page_size": 8,
+  "restricted_to": "SRC:MED",
+  "sort": "CITED desc",
+  "queries": [
+    {
+      "row": "1",
+      "query": "TITLE:\"Did DNA replication evolve twice independently\"",
+      "hit_count": 1,
+      "records": [
+        {
+          "title": "Did DNA replication evolve twice independently?",
+          "authors": "Leipe DD, Aravind L, Koonin EV.",
+          "journal": "Nucleic acids research",
+          "year": "1999",
+          "doi": "10.1093/nar/27.17.3389",
+          "pmid": "10446225",
+          "pmcid": "PMC148579",
+          "cited_by": 244,
+          "open_access": "N",
+          "abstract": "DNA replication is central to all extant cellular organisms. There are substantial functional similarities between the bacterial and the archaeal/eukaryotic replication machineries, including but not limited to defined origins, replication bidirectionality, RNA primers and leading and lagging strand synthesis. However, several core components of the bacterial replication machinery are unrelated or only distantly related to the functionally equivalent components of the archaeal/eukaryotic replication apparatus. This is in sharp contrast to the principal proteins involved in transcription and translation, which are highly conserved in all divisions of life. We performed detailed sequence comparisons of the proteins that fulfill indispensable functions in DNA replication and classified them into four main categories with respect to the conservation in bacteria and archaea/eukaryotes: (i) non-homologous, such as replicative polymerases and primases; (ii) containing homologous domains but apparently non-orthologous and conceivably independently recruited to function in replication, such as the principal replicative helicases or proofreading exonucleases; (iii) apparently orthologous but poorly conserved, such as the sliding clamp proteins or DNA ligases; (iv) orthologous and highly conserved, such as clamp-loader ATPases or 5'-->3' exonucleases (FLAP nucleases). The universal conservation of some components of the DNA replication machinery and enzymes for DNA precursor biosynthesis but not the principal DNA polymerases suggests that the last common ancestor (LCA) of all modern cellular life forms possessed DNA but did not replicate it the way extant cells do. We propose that the LCA had a genetic system that contained both RNA and DNA, with the latter being produced by reverse transcription. Consequently, the modern-type system for double-stranded DNA replication likely evolved independently in the bacterial and archaeal/eukaryotic lineages."
+        }
+      ]
+    },
+    {
+      "row": "4",
+      "query": "ABSTRACT:\"aminoacyl-tRNA synthetases\" AND ABSTRACT:\"two classes\" AND (ABSTRACT:unrelated OR ABSTRACT:\"structurally distinct\" OR ABSTRACT:\"no detectable\" OR ABSTRACT:\"independent\")",
+      "hit_count": 4,
+      "records": [
+        {
+          "title": "Coding of Class I and II Aminoacyl-tRNA Synthetases.",
+          "authors": "Carter CW.",
+          "journal": "Advances in experimental medicine and biology",
+          "year": "2017",
+          "doi": "10.1007/5584_2017_93",
+          "pmid": "28828732",
+          "pmcid": "PMC5927602",
+          "cited_by": 40,
+          "open_access": "N",
+          "abstract": "The aminoacyl-tRNA synthetases and their cognate transfer RNAs translate the universal genetic code. The twenty canonical amino acids are sufficiently diverse to create a selective advantage for dividing amino acid activation between two distinct, apparently unrelated superfamilies of synthetases, Class I amino acids being generally larger and less polar, Class II amino acids smaller and more polar. Biochemical, bioinformatic, and protein engineering experiments support the hypothesis that the two Classes descended from opposite strands of the same ancestral gene. Parallel experimental deconstructions of Class I and II synthetases reveal parallel losses in catalytic proficiency at two novel modular levels-protozymes and Urzymes-associated with the evolution of catalytic activity. Bi-directional coding supports an important unification of the proteome; affords a genetic relatedness metric-middle base-pairing frequencies in sense/antisense alignments-that probes more deeply into the evolutionary history of translation than do single multiple sequence alignments; and has facilitated the analysis of hitherto unknown coding relationships in tRNA sequences. Reconstruction of native synthetases by modular thermodynamic cycles facilitated by domain engineering emphasizes the subtlety associated with achieving high specificity, shedding new light on allosteric relationships in contemporary synthetases. Synthetase Urzyme structural biology suggests that they are catalytically-active molten globules, broadening the potential manifold of polypeptide catalysts accessible to primitive genetic coding and motivating revisions of the origins of catalysis. Finally, bi-directional genetic coding of some of the oldest genes in the proteome places major limitations on the likelihood that any RNA World preceded the origins of coded proteins."
+        },
+        {
+          "title": "The aminoacyl-tRNA synthetases had only a marginal role in the origin of the organization of the genetic code: Evidence in favor of the coevolution theory.",
+          "authors": "Di Giulio M.",
+          "journal": "Journal of theoretical biology",
+          "year": "2017",
+          "doi": "10.1016/j.jtbi.2017.08.005",
+          "pmid": "28801221",
+          "pmcid": null,
+          "cited_by": 15,
+          "open_access": "N",
+          "abstract": "The coevolution theory of the origin of the genetic code suggests that the organization of the genetic code coevolved with the biosynthetic relationships between amino acids. The mechanism that allowed this coevolution was based on tRNA-like molecules on which-this theory-would postulate the biosynthetic transformations between amino acids to have occurred. This mechanism makes a prediction on how the role conducted by the aminoacyl-tRNA synthetases (ARSs), in the origin of the genetic code, should have been. Indeed, if the biosynthetic transformations between amino acids occurred on tRNA-like molecules, then there was no need to link amino acids to these molecules because amino acids were already charged on tRNA-like molecules, as the coevolution theory suggests. In spite of the fact that ARSs make the genetic code responsible for the first interaction between a component of nucleic acids and that of proteins, for the coevolution theory the role of ARSs should have been entirely marginal in the genetic code origin. Therefore, I have conducted a further analysis of the distribution of the two classes of ARSs and of their subclasses-in the genetic code table-in order to perform a falsification test of the coevolution theory. Indeed, in the case in which the distribution of ARSs within the genetic code would have been highly significant, then the coevolution theory would be falsified since the mechanism on which it is based would not predict a fundamental role of ARSs in the origin of the genetic code. I found that the statistical significance of the distribution of the two classes of ARSs in the table of the genetic code is low or marginal, whereas that of the subclasses of ARSs statistically significant. However, this is in perfect agreement with the postulates of the coevolution theory. Indeed, the only case of statistical significance-regarding the classes of ARSs-is appreciable for the CAG code, whereas for its complement-the UNN/NUN code-only a marginal significance is measurable. These two codes codify roughly for the two ARS classes, in particular, the CAG code for the class II while the UNN/NUN code for the class I. Furthermore, the subclasses of ARSs show a statistical significance of their distribution in the genetic code table. Nevertheless, the more sensible explanation for these observations would be the following. The observation that would link the two classes of ARSs to the CAG and UNN/NUN codes, and the statistical significance of the distribution of the subclasses of ARSs in the genetic code table, would be only a secondary effect due to the highly significant distribution of the polarity of amino acids and their biosynthetic relationships in the genetic code. That is to say, the polarity of amino acids and their biosynthetic relationships would have conditioned the evolution of ARSs so that their presence in the genetic code would have been detectable. Even if the ARSs would not have-on their own-influenced directly the evolutionary organization of the genetic code. In other words, the role that ARSs had in the origin of the genetic code would have been entirely marginal. This conclusion would be in perfect accord with the predictions of the coevolution theory. Conversely, this conclusion would be in contrast-at least partially-with the physicochemical theories of the origin of the genetic code because they would foresee an absolutely more active role of ARSs in the origin of the organization of the genetic code."
+        },
+        {
+          "title": "No rosetta stone for a sense-antisense origin of aminoacyl tRNA synthetase classes.",
+          "authors": "Williams TA, Wolfe KH, Fares MA.",
+          "journal": "Molecular biology and evolution",
+          "year": "2009",
+          "doi": "10.1093/molbev/msn267",
+          "pmid": "19037009",
+          "pmcid": null,
+          "cited_by": 13,
+          "open_access": "N",
+          "abstract": "Aminoacyl tRNA synthetases (aaRS) are crucial enzymes that join amino acids to their cognate tRNAs, thereby implementing the genetic code. These enzymes fall into two unrelated structural classes whose evolution has not been explained. The leading hypothesis, proposed by Rodin and Ohno, is that the two classes originated as a pair of sense-antisense genes encoded on opposite strands of a single DNA molecule. This unusual idea obtained its main support from reports of a \"Rosetta stone\": a locus where genes for heat shock protein 70 (HSP70) and an Nicotinamide adenine dinulecotide-specific glutamate dehydrogenase (NAD-GDH), which are structurally homologous to the two classes of aaRS, overlap extensively on complementary DNA strands. This remarkable locus was first characterized in the oomycete Achlya klebsiana and has since been reported in many other species. Here we present evidence that the open reading frames on the antisense strand of HSP70 genes are spurious, and we identify a more probable candidate for the gene encoding the oomycete NAD-GDH enzyme. These results cast extensive doubt on the Rosetta Stone argument."
+        },
+        {
+          "title": "Evidence for class-specific discrimination of a semiconserved base pair by tRNA synthetases.",
+          "authors": "Liu H, Kessler J, Peterson R, Musier-Forsyth K.",
+          "journal": "Biochemistry",
+          "year": "1995",
+          "doi": "10.1021/bi00030a017",
+          "pmid": "7542924",
+          "pmcid": null,
+          "cited_by": 8,
+          "open_access": "N",
+          "abstract": "Aminoacyl-tRNA synthetases have been divided into two classes based on the existence of two structurally distinct active sites. To date, few class-specific tRNA recognition features have been elucidated. High-resolution X-ray structures of representative class I and class II synthetases complexed to cognate tRNA substrates have been solved. In these structures, the class I enzyme approaches the end of the tRNA acceptor stem from the minor-groove side, while the class II synthetase approaches its cognate tRNA from the major-groove side. This distinction is reflected in the different initial sites (2'- or 3'-OH) of amino acid attachment. The role that the semiconserved G1.C72 terminal base pair plays in the aminoacylation of Escherichia coli tRNAs is probed in this in vitro study. We show here that class II alanyl-, prolyl-, and histidyl-tRNA synthetases are sensitive to changes at position 1 x 72. Previous work on class I synthetases and new data presented here with the valine-specific enzyme indicate that class I enzymes show little sensitivity to replacements of G1.C72. This work provides new evidence for class-specific differences in tRNA acceptor stem interactions that appear to be reflected not only in the initial site of aminoacylation but also in the mode of synthetase interaction with the semiconserved G1.C72 base pair proximal to the amino acid attachment site."
+        }
+      ]
+    },
+    {
+      "row": "4",
+      "query": "TITLE:\"lysyl-tRNA synthetase\" AND ABSTRACT:\"class I\" AND (ABSTRACT:archaea OR ABSTRACT:archaeal OR ABSTRACT:euryarchaeal OR ABSTRACT:unrelated)",
+      "hit_count": 7,
+      "records": [
+        {
+          "title": "A euryarchaeal lysyl-tRNA synthetase: resemblance to class I synthetases.",
+          "authors": "Ibba M, Morgan S, Curnow AW, Pridmore DR, Vothknecht UC, Gardner W, Lin W, Woese CR, Söll D.",
+          "journal": "Science (New York, N.Y.)",
+          "year": "1997",
+          "doi": "10.1126/science.278.5340.1119",
+          "pmid": "9353192",
+          "pmcid": null,
+          "cited_by": 145,
+          "open_access": "N",
+          "abstract": "The sequencing of euryarchaeal genomes has suggested that the essential protein lysyl-transfer RNA (tRNA) synthetase (LysRS) is absent from such organisms. However, a single 62-kilodalton protein with canonical LysRS activity was purified from Methanococcus maripaludis, and the gene that encodes this protein was cloned. The predicted amino acid sequence of M. maripaludis LysRS is similar to open reading frames of unassigned function in both Methanobacterium thermoautotrophicum and Methanococcus jannaschii but is unrelated to canonical LysRS proteins reported in eubacteria, eukaryotes, and the crenarchaeote Sulfolobus solfataricus. The presence of amino acid motifs characteristic of the Rossmann dinucleotide-binding domain identifies M. maripaludis LysRS as a class I aminoacyl-tRNA synthetase, in contrast to the known examples of this enzyme, which are class II synthetases. These data question the concept that the classification of aminoacyl-tRNA synthetases does not vary throughout living systems."
+        },
+        {
+          "title": "Archaeal-type lysyl-tRNA synthetase in the Lyme disease spirochete Borrelia burgdorferi.",
+          "authors": "Ibba M, Bono JL, Rosa PA, Söll D.",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "year": "1997",
+          "doi": "10.1073/pnas.94.26.14383",
+          "pmid": "9405621",
+          "pmcid": "PMC24988",
+          "cited_by": 67,
+          "open_access": "N",
+          "abstract": "Lysyl-tRNAs are essential for protein biosynthesis by ribosomal mRNA translation in all organisms. They are synthesized by lysyl-tRNA synthetases (EC 6.1.1.6), a group of enzymes composed of two unrelated families. In bacteria and eukarya, all known lysyl-tRNA synthetases are subclass IIc-type aminoacyl-tRNA synthetases, whereas some archaea have been shown to contain an unrelated class I-type lysyl-tRNA synthetase. Examination of the preliminary genomic sequence of the bacterial pathogen Borrelia burgdorferi, the causative agent of Lyme disease, indicated the presence of an open reading frame with over 55% similarity at the amino acid level to archaeal class I-type lysyl-tRNA synthetases. In contrast, no coding region with significant similarity to any class II-type lysyl-tRNA synthetase could be detected. Heterologous expression of this open reading frame in Escherichia coli led to the production of a protein with canonical lysyl-tRNA synthetase activity in vitro. Analysis of B. burgdorferi mRNA showed that the lysyl-tRNA synthetase-encoding gene is highly expressed, confirming that B. burgdorferi contains a functional class I-type lysyl-tRNA synthetase. The detection of an archaeal-type lysyl-tRNA synthetase in B. burgdorferi and other pathogenic spirochetes, but not to date elsewhere in bacteria or eukarya, indicates that the gene that encodes this enzyme has a common origin with its orthologue from the archaeal kingdom. This difference between the lysyl-tRNA synthetases of spirochetes and their hosts may be readily exploitable for the development of anti-spirochete therapeutics."
+        },
+        {
+          "title": "Functional annotation of class I lysyl-tRNA synthetase phylogeny indicates a limited role for gene transfer.",
+          "authors": "Ambrogelly A, Korencic D, Ibba M.",
+          "journal": "Journal of bacteriology",
+          "year": "2002",
+          "doi": "10.1128/jb.184.16.4594-4600.2002",
+          "pmid": "12142429",
+          "pmcid": "PMC135231",
+          "cited_by": 35,
+          "open_access": "N",
+          "abstract": "Functional and comparative genomic studies have previously shown that the essential protein lysyl-tRNA synthetase (LysRS) exists in two unrelated forms. Most prokaryotes and all eukaryotes contain a class II LysRS, whereas most archaea and a few bacteria contain a less common class I LysRS. In bacteria the class I LysRS is only found in the alpha-proteobacteria and a scattering of other groups, including the spirochetes, while the class I protein is by far the most common form of LysRS in archaea. To investigate this unusual distribution we functionally annotated a representative phylogenetic sampling of LysRS proteins. Class I LysRS proteins from a variety of bacteria and archaea were characterized in vitro by their ability to recognize Escherichia coli tRNA(Lys) anticodon mutants. Class I LysRS proteins were found to fall into two distinct groups, those that preferentially recognize the third anticodon nucleotide of tRNA(Lys) (U36) and those that recognize both the second and third positions (U35 and U36). Strong recognition of U35 and U36 was confined to the pyrococcus-spirochete grouping within the archaeal branch of the class I LysRS phylogenetic tree, while U36 recognition was seen in other archaea and an example from the alpha-proteobacteria. Together with the corresponding phylogenetic relationships, these results suggest that despite its comparative rarity the distribution of class I LysRS conforms to the canonical archaeal-bacterial division. The only exception, suggested from both functional and phylogenetic data, appears to be the horizontal transfer of class I LysRS from a pyrococcal progenitor to a limited number of bacteria."
+        },
+        {
+          "title": "Discrimination of cognate and noncognate substrates at the active site of class II lysyl-tRNA synthetase.",
+          "authors": "Ataide SF, Ibba M.",
+          "journal": "Biochemistry",
+          "year": "2004",
+          "doi": "10.1021/bi0490542",
+          "pmid": "15362869",
+          "pmcid": null,
+          "cited_by": 19,
+          "open_access": "N",
+          "abstract": "Within the two unrelated aminoacyl-tRNA synthetase classes, lysyl-tRNA synthetase (LysRS) is the only example known to exist in both classes. To probe the role of the amino acids responsible for L-lysine binding in the active site of the class II LysRS (LysRS2), we studied the lysS-encoded Escherichia coli protein. On the basis of the structure of L-lysine complexed with E. coli LysRS2 (lysS), residues implicated in amino acid recognition and discrimination were systematically replaced. Steady-state kinetic parameters for these variants showed reductions in the catalytic efficiency (k(cat)/K(M)) of 1-3 orders of magnitude, allowing the assignment of specific roles for key residues in the active site of LysRS2. To further investigate the role of each residue in discrimination against noncognate amino acids, steady-state kinetic parameters were determined for the nonprotein amino acid S-(2-aminoethyl)-L-cysteine, a potent inhibitor of LysRS2. While a number of variants showed reductions of several hundred-fold in efficiency of S-(2-aminoethyl)-L-cysteine utilization, this was uniformly accompanied by similar reductions in the efficiency of lysine utilization. Thus, manipulation of the amino acid binding site only allowed up to a 4-fold improvement in S-(2-aminoethyl)-L-cysteine discrimination. This is in contrast to the highly effective discrimination against S-(2-aminoethyl)-L-cysteine by class I LysRS and correlates with the fundamentally different roles of conserved aromatic residues in the two LysRS active sites. This now provides a mechanistic basis for the proposal that differences in amino acid discrimination have been pivotal in the evolution of two unrelated LysRSs."
+        },
+        {
+          "title": "Discrimination of cognate and noncognate substrates at the active site of class I lysyl-tRNA synthetase.",
+          "authors": "Wang S, Praetorius-Ibba M, Ataide SF, Roy H, Ibba M.",
+          "journal": "Biochemistry",
+          "year": "2006",
+          "doi": "10.1021/bi0523005",
+          "pmid": "16533047",
+          "pmcid": "PMC2527480",
+          "cited_by": 9,
+          "open_access": "N",
+          "abstract": "The aminoacyl-tRNA synthetases are divided into two unrelated structural classes, with lysyl-tRNA synthetase (LysRS) being the only enzyme represented in both classes. On the basis of the structure of l-lysine complexed with Pyrococcus horikoshii class I LysRS (LysRS1) and homology to glutamyl-tRNA synthetase (GluRS), residues implicated in amino acid recognition and noncognate substrate discrimination were systematically replaced in Borrelia burgdorferi LysRS1. The catalytic efficiency of steady-state aminoacylation (k(cat)/K(M)) with lysine by LysRS1 variants fell by 1-4 orders of magnitude compared to that of the wild type. Disruption of putative hydrogen bonding interactions through replacement of G29, T31, and Y269 caused up to 1500-fold reductions in k(cat)/K(M), similar to changes previously observed for comparable variants of class II LysRS (LysRS2). Replacements of W220 and H242, both of which are implicated in hydrophobic interactions with the side chain of lysine, resulted in more dramatic changes with up to 40000-fold reductions in k(cat)/K(M) observed. This indicates that the more compact LysRS1 active site employs both electrostatic and hydrophobic interactions during lysine discrimination, explaining the ability of LysRS1 to discriminate against noncognate substrates accepted by LysRS2. Several of the LysRS1 variants were found to be more specific than the wild type with respect to noncognate amino acid recognition but less efficient in cognate aminoacylation. This indicates that LysRS1 compromises between efficient catalysis and substrate discrimination, in contrast to LysRS2 which is considerably more effective in catalysis but is less specific than its class I counterpart."
+        },
+        {
+          "title": "Comparative modeling of class 1 lysyl tRNA synthetase from Treponema pallidum.",
+          "authors": "Rao VR, Ramanjeneyulu R, Rao DM, Kumar CS.",
+          "journal": "Bioinformation",
+          "year": "2006",
+          "doi": "10.6026/97320630001081",
+          "pmid": "17597860",
+          "pmcid": "PMC1891664",
+          "cited_by": 2,
+          "open_access": "Y",
+          "abstract": "Lysyl tRNA synthetases facilitate amino acylation and play a crucial role in the essential cellular process of translation. They are grouped into two distinct classes (class I and class II). Class I lysyl tRNA synthetase is considered as a drug target for syphilis caused by Treponema pallidum. Comparative genome analysis shows the absence of its sequence homolog in eukaryotes. The structure of class I lysyl tRNA synthetase from Treponema pallidum is unknown and the difficulties in the in vitro culturing of Treponema makes it non-trivial. We used the structural template of class I lysyl tRNA synthetase from the archaea Pyrococcus horikoshii for modeling the Treponema pallidum lysyl tRNA synthetase structure. Thus, we propose the usefulness of the modeled class I lysyl tRNA synthetase for the design of suitable inhibitors towards the treatment of syphilis."
+        },
+        {
+          "title": "Differentiation of Borrelia burgdorferi sensu lato strains using class I lysyl-tRNA synthetase-encoding genes.",
+          "authors": "Mejlhede N, Monthán A, Theisen M, Ibba M.",
+          "journal": "Medical microbiology and immunology",
+          "year": "2003",
+          "doi": "10.1007/s00430-002-0149-7",
+          "pmid": "12736820",
+          "pmcid": null,
+          "cited_by": 0,
+          "open_access": "N",
+          "abstract": "The essential protein lysyl-tRNA synthetase (LysRS) exists in two unrelated forms, a class I and a class II-type aminoacyl-tRNA synthetase. Comparative genome sequence analysis revealed that Borrelia burgdorferi sensu lato, the etiological agent of Lyme disease, contains a class I-type LysRS, whereas its tick and mammalian hosts would be expected to contain a class II-type protein. To investigate the utility of the class I LysRS as a diagnostic target for Lyme disease, the corresponding gene ( lysK) was cloned and sequenced from B. afzelii, B. garinii, and B. hermsii. These lysK sequences were then used to design a primer set that could detect and genotype B. burgdorferisensu strictu, B. afzelii, and B. garinii in one single polymerase chain reaction, while showing no cross reactivity with examples of other Borrelia or spirochetes."
+        }
+      ]
+    },
+    {
+      "row": "6",
+      "query": "ABSTRACT:\"nucleotide excision repair\" AND (ABSTRACT:archaea OR ABSTRACT:archaeal) AND (ABSTRACT:UvrABC OR ABSTRACT:UvrA OR ABSTRACT:Uvr) AND (ABSTRACT:XPF OR ABSTRACT:XPB OR ABSTRACT:XPD OR ABSTRACT:eukaryotic)",
+      "hit_count": 4,
+      "records": [
+        {
+          "title": "The uvrA, uvrB and uvrC genes are required for repair of ultraviolet light induced DNA photoproducts in Halobacterium sp. NRC-1.",
+          "authors": "Crowley DJ, Boubriak I, Berquist BR, Clark M, Richard E, Sullivan L, DasSarma S, McCready S.",
+          "journal": "Saline systems",
+          "year": "2006",
+          "doi": "10.1186/1746-1448-2-11",
+          "pmid": "16970815",
+          "pmcid": "PMC1590041",
+          "cited_by": 71,
+          "open_access": "Y",
+          "abstract": "<h4>Background</h4>Sequenced archaeal genomes contain a variety of bacterial and eukaryotic DNA repair gene homologs, but relatively little is known about how these microorganisms actually perform DNA repair. At least some archaea, including the extreme halophile Halobacterium sp. NRC-1, are able to repair ultraviolet light (UV) induced DNA damage in the absence of light-dependent photoreactivation but this 'dark' repair capacity remains largely uncharacterized. Halobacterium sp. NRC-1 possesses homologs of the bacterial uvrA, uvrB, and uvrC nucleotide excision repair genes as well as several eukaryotic repair genes and it has been thought that multiple DNA repair pathways may account for the high UV resistance and dark repair capacity of this model halophilic archaeon. We have carried out a functional analysis, measuring repair capability in uvrA, uvrB and uvrC deletion mutants.<h4>Results</h4>Deletion mutants lacking functional uvrA, uvrB or uvrC genes, including a uvrA uvrC double mutant, are hypersensitive to UV and are unable to remove cyclobutane pyrimidine dimers or 6-4 photoproducts from their DNA after irradiation with 150 J/m2 of 254 nm UV-C. The UV sensitivity of the uvr mutants is greatly attenuated following incubation under visible light, emphasizing that photoreactivation is highly efficient in this organism. Phylogenetic analysis of the Halobacterium uvr genes indicates a complex ancestry.<h4>Conclusion</h4>Our results demonstrate that homologs of the bacterial nucleotide excision repair genes uvrA, uvrB, and uvrC are required for the removal of UV damage in the absence of photoreactivating light in Halobacterium sp. NRC-1. Deletion of these genes renders cells hypersensitive to UV and abolishes their ability to remove cyclobutane pyrimidine dimers and 6-4 photoproducts in the absence of photoreactivating light. In spite of this inability to repair UV damaged DNA, uvrA, uvrB and uvrC deletion mutants are substantially less UV sensitive than excision repair mutants of E. coli or yeast. This may be due to efficient damage tolerance mechanisms such as recombinational lesion bypass, bypass DNA polymerase(s) and the existence of multiple genomes in Halobacterium. Phylogenetic analysis provides no clear evidence for lateral transfer of these genes from bacteria to archaea."
+        },
+        {
+          "title": "The archaeal Xpf/Mus81/FANCM homolog Hef and the Holliday junction resolvase Hjc define alternative pathways that are essential for cell viability in Haloferax volcanii.",
+          "authors": "Lestini R, Duan Z, Allers T.",
+          "journal": "DNA repair",
+          "year": "2010",
+          "doi": "10.1016/j.dnarep.2010.06.012",
+          "pmid": "20667794",
+          "pmcid": null,
+          "cited_by": 55,
+          "open_access": "N",
+          "abstract": "The XPF/MUS81 family of endonucleases is found in eukaryotes and archaea, in the former they play a critical role in DNA repair and replication fork restart. Hef is a XPF/MUS81 family member found in Euryarchaea and is related to the Fanconi anemia protein FANCM. We have studied the role of Hef in the euryarchaeon Haloferax volcanii. Unlike Xpf in eukaryotes, Hef is not involved in nucleotide excision repair; instead, this function is encoded by the uvrABC genes. Similarly, deletion of hef confers only moderate sensitivity to DNA crosslinking agents, whereas mutation of FANCM in leads to hypersensitivity in eukaryotes. However, Hef is essential for cell viability when the Holliday junction resolvase Hjc is absent, and both the helicase and nuclease activities of Hef are indispensable. By contrast, single mutants of hjc and hef display no significant defects in growth or homologous recombination. This suggests that Hef and Hjc are redundant for the resolution of recombination intermediates, and that Hef is the functional homolog of eukaryotic Mus81. Furthermore, deletion of hef in a recombination-deficient DeltaradA background is highly deleterious but deletion of hjc has no effect. Therefore, Hjc acts exclusively in homologous recombination whereas Hef, in addition to its role in resolving recombination intermediates, can act in a pathway that avoids the use of homologous recombination. We propose that Hef and Hjc provide alternative means to restart stalled DNA replication forks."
+        },
+        {
+          "title": "Repair of UV damage in Halobacterium salinarum.",
+          "authors": "McCready S, Marcello L.",
+          "journal": "Biochemical Society transactions",
+          "year": "2003",
+          "doi": "10.1042/bst0310694",
+          "pmid": "12773185",
+          "pmcid": null,
+          "cited_by": 53,
+          "open_access": "N",
+          "abstract": "Halobacterium is one of the few known Archaea that tolerates high levels of sunlight in its natural environment. Photoreactivation is probably its most important strategy for surviving UV irradiation and we have shown that both of the major UV photoproducts, cyclobutane pyrimidine dimers (CPDs) and (6-4) photoproducts, can be very efficiently repaired by photoreactivation in this organism. There are two putative photolyase gene homologues in the published genome sequence of Halobacterium sp. NRC-1. We have made a mutant deleted in one of these, phr2, and confirmed that this gene codes for a CPD photolyase. (6-4) photoproducts are still photoreactivated in the mutant so we are currently establishing whether the other homologue, phr1, codes for a (6-4) photolyase. We have also demonstrated an excision repair capacity that operates in the absence of visible light but the nature of this pathway is not yet known. There is probably a bacteria-type excision-repair mechanism, since homologues of uvrA, uvrB, uvrC and uvrD have been identified in the Halobacterium genome. However, there are also homologues of eukaryotic nucleotide-excision-repair genes ( Saccharomyces cerevisiae RAD3, RAD25 and RAD2 ) so there may be multiple repair mechanisms for UV damage in Halobacterium."
+        },
+        {
+          "title": "Transcription-coupled repair of UV damage in the halophilic archaea.",
+          "authors": "Stantial N, Dumpe J, Pietrosimone K, Baltazar F, Crowley DJ.",
+          "journal": "DNA repair",
+          "year": "2016",
+          "doi": "10.1016/j.dnarep.2016.03.007",
+          "pmid": "27088618",
+          "pmcid": null,
+          "cited_by": 17,
+          "open_access": "N",
+          "abstract": "Transcription-coupled repair (TCR) is a subpathway of nucleotide excision repair (NER) in which excision repair proteins are targeted to RNA polymerase-arresting lesions located in the transcribed strand of active genes. TCR has been documented in a variety of bacterial and eukaryotic organisms but has yet to be observed in the Archaea. We used Halobacterium sp. NRC-1 and Haloferax volcanii to determine if TCR occurs in the halophilic archaea. Following UV irradiation of exponentially growing cultures, we quantified the rate of repair of cyclobutane pyrimidine dimers in the two strands of the rpoB2B1A1A2 and the trpDFEG operons of Halobacterium sp. NRC-1 and the pts operon of H. volcanii through the use of a Southern blot assay and strand-specific probes. TCR was observed in all three operons and was dependent on the NER gene uvrA in Halobacterium sp. NRC-1, but not in H. volcanii. The halophilic archaea likely employ a novel mechanism for TCR in which an as yet unknown coupling factor recognizes the arrested archaeal RNA polymerase complex and recruits certain NER proteins to complete the process."
+        }
+      ]
+    },
+    {
+      "row": "9",
+      "query": "ABSTRACT:HU AND ABSTRACT:\"histone-like\" AND ABSTRACT:histones AND (ABSTRACT:unrelated OR ABSTRACT:\"no sequence\" OR ABSTRACT:\"structurally\" OR ABSTRACT:homology) AND (ABSTRACT:nucleoid OR ABSTRACT:bacterial)",
+      "hit_count": 2,
+      "records": [
+        {
+          "title": "About the organisation of condensed and decondensed non-eukaryotic DNA and the concept of vegetative DNA (a critical review).",
+          "authors": "Kellenberger E.",
+          "journal": "Biophysical chemistry",
+          "year": "1988",
+          "doi": "10.1016/0301-4622(88)87024-8",
+          "pmid": "3282561",
+          "pmcid": null,
+          "cited_by": 24,
+          "open_access": "N",
+          "abstract": "Experiments are reviewed that allow one to assign naturally occurring DNA-containing plasmas to either of two classes by virtue of their sensitivity to aggregation upon dehydration in organic solvents. The interphase nuclei of higher cells are relatively insensitive, while the DNA plasmas represented by bacterial nucleoids, vegetative bacteriophage and the chromosomes of dinoflagellates are sensitive. In higher cells the bulk of DNA is organised with histones in the form of nucleosomes. In prokaryotes and in the pool of vegetative phage DNA the most abundant histone-like protein HU is not associated with the bulk DNA, but localised in the border region with ribosomes where transcription and translation occur. These experimental results strongly suggest that the two classes of DNA plasmas are distinguishable by a low (1:10) or high (1:1) protein-to-DNA ratio. The hypothesis is formulated that the vegetative DNA (replicating and transcribing), throughout the living world, is nucleosome-free; during evolution, nucleosomes would have been introduced as a simple and adequate means for compacting the resting DNA. Condensation of DNA does not occur with prokaryotic nucleoids, but does take place when DNA is withdrawn from the vegetative phage pool to become packaged into phage heads. Dinoflagellate chromosomes are rather condensed although structurally different from eukaryotic chromosomes (e.g., those from Euglena) and are much more aggregation-sensitive."
+        },
+        {
+          "title": "Addressing the Possibility of a Histone-Like Code in Bacteria.",
+          "authors": "Carabetta VJ.",
+          "journal": "Journal of proteome research",
+          "year": "2021",
+          "doi": "10.1021/acs.jproteome.0c00442",
+          "pmid": "32962352",
+          "pmcid": "PMC8177556",
+          "cited_by": 16,
+          "open_access": "N",
+          "abstract": "Acetylation was initially discovered as a post-translational modification (PTM) on the unstructured, highly basic N-terminal tails of eukaryotic histones in the 1960s. Histone acetylation constitutes part of the \"histone code\", which regulates chromosome compaction and various DNA processes such as gene expression, recombination, and DNA replication. In bacteria, nucleoid-associated proteins (NAPs) are responsible these functions in that they organize and compact the chromosome and regulate some DNA processes. The highly conserved DNABII family of proteins are considered functional homologues of eukaryotic histones despite having no sequence or structural conservation. Within the past decade, a growing interest in N<sup>ε</sup>-lysine acetylation led to the discovery that hundreds of bacterial proteins are acetylated with diverse cellular functions, in direct contrast to the original thought that this was a rare phenomenon. Similarly, other previously undiscovered bacterial PTMs, like serine, threonine, and tyrosine phosphorylation, have also been characterized. In this review, the various PTMs that were discovered among DNABII family proteins, specifically histone-like protein (HU) orthologues, from large-scale proteomic studies are discussed. The functional significance of these modifications and the enzymes involved are also addressed. The discovery of novel PTMs on these proteins begs this question: is there a histone-like code in bacteria?"
+        }
+      ]
+    },
+    {
+      "row": "11",
+      "query": "ABSTRACT:SecY AND ABSTRACT:Sec61 AND (ABSTRACT:homologous OR ABSTRACT:homolog OR ABSTRACT:homologs OR ABSTRACT:conserved OR ABSTRACT:universal)",
+      "hit_count": 23,
+      "records": [
+        {
+          "title": "X-ray structure of a protein-conducting channel.",
+          "authors": "Van den Berg B, Clemons WM, Collinson I, Modis Y, Hartmann E, Harrison SC, Rapoport TA.",
+          "journal": "Nature",
+          "year": "2004",
+          "doi": "10.1038/nature02218",
+          "pmid": "14661030",
+          "pmcid": null,
+          "cited_by": 976,
+          "open_access": "N",
+          "abstract": "A conserved heterotrimeric membrane protein complex, the Sec61 or SecY complex, forms a protein-conducting channel, allowing polypeptides to be transferred across or integrated into membranes. We report the crystal structure of the complex from Methanococcus jannaschii at a resolution of 3.2 A. The structure suggests that one copy of the heterotrimer serves as a functional translocation channel. The alpha-subunit has two linked halves, transmembrane segments 1-5 and 6-10, clamped together by the gamma-subunit. A cytoplasmic funnel leading into the channel is plugged by a short helix. Plug displacement can open the channel into an 'hourglass' with a ring of hydrophobic residues at its constriction. This ring may form a seal around the translocating polypeptide, hindering the permeation of other molecules. The structure also suggests mechanisms for signal-sequence recognition and for the lateral exit of transmembrane segments of nascent membrane proteins into lipid, and indicates binding sites for partners that provide the driving force for translocation."
+        },
+        {
+          "title": "Protein translocation across the eukaryotic endoplasmic reticulum and bacterial plasma membranes.",
+          "authors": "Rapoport TA.",
+          "journal": "Nature",
+          "year": "2007",
+          "doi": "10.1038/nature06384",
+          "pmid": "18046402",
+          "pmcid": null,
+          "cited_by": 746,
+          "open_access": "N",
+          "abstract": "A decisive step in the biosynthesis of many proteins is their partial or complete translocation across the eukaryotic endoplasmic reticulum membrane or the prokaryotic plasma membrane. Most of these proteins are translocated through a protein-conducting channel that is formed by a conserved, heterotrimeric membrane-protein complex, the Sec61 or SecY complex. Depending on channel binding partners, polypeptides are moved by different mechanisms: the polypeptide chain is transferred directly into the channel by the translating ribosome, a ratcheting mechanism is used by the endoplasmic reticulum chaperone BiP, and a pushing mechanism is used by the bacterial ATPase SecA. Structural, genetic and biochemical data show how the channel opens across the membrane, releases hydrophobic segments of membrane proteins laterally into lipid, and maintains the membrane barrier for small molecules."
+        },
+        {
+          "title": "Protein translocation by the Sec61/SecY channel.",
+          "authors": "Osborne AR, Rapoport TA, van den Berg B.",
+          "journal": "Annual review of cell and developmental biology",
+          "year": "2005",
+          "doi": "10.1146/annurev.cellbio.21.012704.133214",
+          "pmid": "16212506",
+          "pmcid": null,
+          "cited_by": 292,
+          "open_access": "N",
+          "abstract": "The conserved protein-conducting channel, referred to as the Sec61 channel in eukaryotes or the SecY channel in eubacteria and archaea, translocates proteins across cellular membranes and integrates proteins containing hydrophobic transmembrane segments into lipid bilayers. Structural studies illustrate how the protein-conducting channel accomplishes these tasks. Three different mechanisms, each requiring a different set of channel binding partners, are employed to move polypeptide substrates: The ribosome feeds the polypeptide chain directly into the channel, a ratcheting mechanism is used by the eukaryotic endoplasmic reticulum chaperone BiP, and a pushing mechanism is utilized by the bacterial ATPase SecA. We review these translocation mechanisms, relating biochemical and genetic observations to the structures of the protein-conducting channel and its binding partners."
+        },
+        {
+          "title": "Mechanisms of Sec61/SecY-mediated protein translocation across membranes.",
+          "authors": "Park E, Rapoport TA.",
+          "journal": "Annual review of biophysics",
+          "year": "2012",
+          "doi": "10.1146/annurev-biophys-050511-102312",
+          "pmid": "22224601",
+          "pmcid": null,
+          "cited_by": 278,
+          "open_access": "N",
+          "abstract": "The Sec61 or SecY channel, a universally conserved protein-conducting channel, translocates proteins across and integrates proteins into the eukaryotic endoplasmic reticulum (ER) membrane and the prokaryotic plasma membrane. Depending on channel-binding partners, polypeptides are moved by different mechanisms. In cotranslational translocation, the ribosome feeds the polypeptide chain directly into the channel. In posttranslational translocation, a ratcheting mechanism is used by the ER-lumenal chaperone BiP in eukaryotes, and a pushing mechanism is utilized by the SecA ATPase in bacteria. In prokaryotes, posttranslational translocation is facilitated through the function of the SecD/F protein. Recent structural and biochemical data show how the channel opens during translocation, translocates soluble proteins, releases hydrophobic segments of membrane proteins into the lipid phase, and maintains the barrier for small molecules."
+        },
+        {
+          "title": "Structure of monomeric yeast and mammalian Sec61 complexes interacting with the translating ribosome.",
+          "authors": "Becker T, Bhushan S, Jarasch A, Armache JP, Funes S, Jossinet F, Gumbart J, Mielke T, Berninghausen O, Schulten K, Westhof E, Gilmore R, Mandon EC, Beckmann R.",
+          "journal": "Science (New York, N.Y.)",
+          "year": "2009",
+          "doi": "10.1126/science.1178535",
+          "pmid": "19933108",
+          "pmcid": "PMC2920595",
+          "cited_by": 227,
+          "open_access": "N",
+          "abstract": "The trimeric Sec61/SecY complex is a protein-conducting channel (PCC) for secretory and membrane proteins. Although Sec complexes can form oligomers, it has been suggested that a single copy may serve as an active PCC. We determined subnanometer-resolution cryo-electron microscopy structures of eukaryotic ribosome-Sec61 complexes. In combination with biochemical data, we found that in both idle and active states, the Sec complex is not oligomeric and interacts mainly via two cytoplasmic loops with the universal ribosomal adaptor site. In the active state, the ribosomal tunnel and a central pore of the monomeric PCC were occupied by the nascent chain, contacting loop 6 of the Sec complex. This provides a structural basis for the activity of a solitary Sec complex in cotranslational protein translocation."
+        },
+        {
+          "title": "Structures of the Sec61 complex engaged in nascent peptide translocation or membrane insertion.",
+          "authors": "Gogala M, Becker T, Beatrix B, Armache JP, Barrio-Garcia C, Berninghausen O, Beckmann R.",
+          "journal": "Nature",
+          "year": "2014",
+          "doi": "10.1038/nature12950",
+          "pmid": "24499919",
+          "pmcid": null,
+          "cited_by": 191,
+          "open_access": "N",
+          "abstract": "The biogenesis of secretory as well as transmembrane proteins requires the activity of the universally conserved protein-conducting channel (PCC), the Sec61 complex (SecY complex in bacteria). In eukaryotic cells the PCC is located in the membrane of the endoplasmic reticulum where it can bind to translating ribosomes for co-translational protein transport. The Sec complex consists of three subunits (Sec61α, β and γ) and provides an aqueous environment for the translocation of hydrophilic peptides as well as a lateral opening in the Sec61α subunit that has been proposed to act as a gate for the membrane partitioning of hydrophobic domains. A plug helix and a so-called pore ring are believed to seal the PCC against ion flow and are proposed to rearrange for accommodation of translocating peptides. Several crystal and cryo-electron microscopy structures revealed different conformations of closed and partially open Sec61 and SecY complexes. However, in none of these samples has the translocation state been unambiguously defined biochemically. Here we present cryo-electron microscopy structures of ribosome-bound Sec61 complexes engaged in translocation or membrane insertion of nascent peptides. Our data show that a hydrophilic peptide can translocate through the Sec complex with an essentially closed lateral gate and an only slightly rearranged central channel. Membrane insertion of a hydrophobic domain seems to occur with the Sec complex opening the proposed lateral gate while rearranging the plug to maintain an ion permeability barrier. Taken together, we provide a structural model for the basic activities of the Sec61 complex as a protein-conducting channel."
+        },
+        {
+          "title": "Conformational transition of Sec machinery inferred from bacterial SecYE structures.",
+          "authors": "Tsukazaki T, Mori H, Fukai S, Ishitani R, Mori T, Dohmae N, Perederina A, Sugita Y, Vassylyev DG, Ito K, Nureki O.",
+          "journal": "Nature",
+          "year": "2008",
+          "doi": "10.1038/nature07421",
+          "pmid": "18923527",
+          "pmcid": "PMC2590585",
+          "cited_by": 181,
+          "open_access": "N",
+          "abstract": "Over 30% of proteins are secreted across or integrated into membranes. Their newly synthesized forms contain either cleavable signal sequences or non-cleavable membrane anchor sequences, which direct them to the evolutionarily conserved Sec translocon (SecYEG in prokaryotes and Sec61, comprising alpha-, gamma- and beta-subunits, in eukaryotes). The translocon then functions as a protein-conducting channel. These processes of protein localization occur either at or after translation. In bacteria, the SecA ATPase drives post-translational translocation. The only high-resolution structure of a translocon available so far is that for SecYEbeta from the archaeon Methanococcus jannaschii, which lacks SecA. Here we present the 3.2-A-resolution crystal structure of the SecYE translocon from a SecA-containing organism, Thermus thermophilus. The structure, solved as a complex with an anti-SecY Fab fragment, revealed a 'pre-open' state of SecYE, in which several transmembrane helices are shifted, as compared to the previous SecYEbeta structure, to create a hydrophobic crack open to the cytoplasm. Fab and SecA bind to a common site at the tip of the cytoplasmic domain of SecY. Molecular dynamics and disulphide mapping analyses suggest that the pre-open state might represent a SecYE conformational transition that is inducible by SecA binding. Moreover, we identified a SecA-SecYE interface that comprises SecA residues originally buried inside the protein, indicating that both the channel and the motor components of the Sec machinery undergo cooperative conformational changes on formation of the functional complex."
+        },
+        {
+          "title": "The Sec translocon mediated protein transport in prokaryotes and eukaryotes.",
+          "authors": "Denks K, Vogt A, Sachelaru I, Petriman NA, Kudva R, Koch HG.",
+          "journal": "Molecular membrane biology",
+          "year": "2014",
+          "doi": "10.3109/09687688.2014.907455",
+          "pmid": "24762201",
+          "pmcid": null,
+          "cited_by": 138,
+          "open_access": "N",
+          "abstract": "Protein transport via the Sec translocon represents an evolutionary conserved mechanism for delivering cytosolically-synthesized proteins to extra-cytosolic compartments. The Sec translocon has a three-subunit core, termed Sec61 in Eukaryotes and SecYEG in Bacteria. It is located in the endoplasmic reticulum of Eukaryotes and in the cytoplasmic membrane of Bacteria where it constitutes a channel that can be activated by multiple partner proteins. These partner proteins determine the mechanism of polypeptide movement across the channel. During SRP-dependent co-translational targeting, the ribosome threads the nascent protein directly into the Sec channel. This pathway is in Bacteria mainly dedicated for membrane proteins but in Eukaryotes also employed by secretory proteins. The alternative pathway, leading to post-translational translocation across the Sec translocon engages an ATP-dependent pushing mechanism by the motor protein SecA in Bacteria and a ratcheting mechanism by the lumenal chaperone BiP in Eukaryotes. Protein transport and biogenesis is also assisted by additional proteins at the lateral gate of SecY/Sec61α and in the lumen of the endoplasmic reticulum or in the periplasm of bacterial cells. The modular assembly enables the Sec complex to transport a vast array of substrates. In this review we summarize recent biochemical and structural information on the prokaryotic and eukaryotic Sec translocons and we describe the remarkably complex interaction network of the Sec complexes."
+        }
+      ]
+    },
+    {
+      "row": "13",
+      "query": "ABSTRACT:FtsZ AND (ABSTRACT:Cdv OR ABSTRACT:\"ESCRT-III\") AND (ABSTRACT:archaea OR ABSTRACT:archaeal) AND (ABSTRACT:unrelated OR ABSTRACT:distinct OR ABSTRACT:\"non-homologous\" OR ABSTRACT:different)",
+      "hit_count": 6,
+      "records": [
+        {
+          "title": "Evolution of diverse cell division and vesicle formation systems in Archaea.",
+          "authors": "Makarova KS, Yutin N, Bell SD, Koonin EV.",
+          "journal": "Nature reviews. Microbiology",
+          "year": "2010",
+          "doi": "10.1038/nrmicro2406",
+          "pmid": "20818414",
+          "pmcid": "PMC3293450",
+          "cited_by": 178,
+          "open_access": "N",
+          "abstract": "Recently a novel cell division system comprised of homologues of eukaryotic ESCRT-III (endosomal sorting complex required for transport III) proteins was discovered in the hyperthermophilic crenarchaeote Sulfolobus acidocaldarius. On the basis of this discovery, we undertook a comparative genomic analysis of the machineries for cell division and vesicle formation in Archaea. Archaea possess at least three distinct membrane remodelling systems: the FtsZ-based bacterial-type system, the ESCRT-III-based eukaryote-like system and a putative novel system that uses an archaeal actin-related protein. Many archaeal genomes encode assortments of components from different systems. Evolutionary reconstruction from these findings suggests that the last common ancestor of the extant Archaea possessed a complex membrane remodelling apparatus, different components of which were lost during subsequent evolution of archaeal lineages. By contrast, eukaryotes seem to have inherited all three ancestral systems."
+        },
+        {
+          "title": "Cdv-based cell division and cell cycle organization in the thaumarchaeon Nitrosopumilus maritimus.",
+          "authors": "Pelve EA, Lindås AC, Martens-Habbena W, de la Torre JR, Stahl DA, Bernander R.",
+          "journal": "Molecular microbiology",
+          "year": "2011",
+          "doi": "10.1111/j.1365-2958.2011.07834.x",
+          "pmid": "21923770",
+          "pmcid": null,
+          "cited_by": 63,
+          "open_access": "N",
+          "abstract": "Cell division is mediated by different mechanisms in different evolutionary lineages. While bacteria and euryarchaea utilize an FtsZ-based mechanism, most crenarchaea divide using the Cdv system, related to the eukaryotic ESCRT-III machinery. Intriguingly, thaumarchaeal genomes encode both FtsZ and Cdv protein homologues, raising the question of their division mode. Here, we provide evidence indicating that Cdv is the primary division system in the thaumarchaeon Nitrosopumilus maritimus. We also show that the cell cycle is differently organized as compared to hyperthermophilic crenarchaea, with a longer pre-replication phase and a shorter post-replication stage. In particular, the time required for chromosome replication is remarkably extensive, 15-18 h, indicating a low replication rate. Further, replication did not continue to termination in a significant fraction of N. maritimus cell populations following substrate depletion. Both the low replication speed and the propensity for replication arrest are likely to represent adaptations to extremely oligotrophic environments. The results demonstrate that thaumarchaea, crenarchaea and euryarchaea display differences not only regarding phylogenetic affiliations and gene content, but also in fundamental cellular and physiological characteristics. The findings also have implications for evolutionary issues concerning the last archaeal common ancestor and the relationship between archaea and eukaryotes."
+        },
+        {
+          "title": "A relay race of ESCRT-III paralogs drives cell division in a hyperthermophilic archaeon.",
+          "authors": "Liu J, Lelek M, Yang Y, Salles A, Zimmer C, Shen Y, Krupovic M.",
+          "journal": "mBio",
+          "year": "2025",
+          "doi": "10.1128/mbio.00991-24",
+          "pmid": "39699168",
+          "pmcid": "PMC11796394",
+          "cited_by": 18,
+          "open_access": "Y",
+          "abstract": "Cell division is a fundamental process ensuring the perpetuation of all cellular life forms. Archaea of the order Sulfolobales divide using a simpler version of the eukaryotic endosomal sorting complexes required for transport (ESCRT) machinery, composed of three ESCRT-III homologs (ESCRT-III, -III-1, and -III-2), AAA+ ATPase Vps4 and an archaea-specific component CdvA. Here, we clarify how these components act sequentially to drive the division of the hyperthermophilic archaeon <i>Saccharolobus islandicus</i>. Our data suggest that ESCRT-III plays an active role during the early stage of membrane constriction during cytokinesis, whereas ESCRT-III-1 and ESCRT-III-2 are indispensable for the \"pre-late\" and \"late\" stages of cytokinesis, respectively. In the <i>escrt-III-1</i> deletion strain, the division is blocked when the mid-cell constriction reaches ~30% of the initial cell diameter (\"pre-late\" stage), yielding \"chain-like\" cellular aggregates. Depletion of ESCRT-III-2 leads to the accumulation of cells connected through narrow membrane bridges (\"late\" stage), consistent with the key role of this protein in the final membrane abscission. We used 3D-single molecule localization microscopy to image ESCRT-III rings of different diameters and show that the decrease in the ESCRT-III ring diameter and membrane constriction are inconsistent with a mechanism exclusively based on spiraling of the ESCRT-III filaments. By contrast, the cone-shaped assemblies of ESCRT-III-1 and ESCRT-III-2 are consistent with spiral formation, highlighting the distinct roles of the three ESCRT-III proteins during the cytokinesis. We propose the \"relay race\" model, whereby the cytokinesis is achieved through a sequential and concerted action of different ESCRT machinery components.<h4>Importance</h4>Two major cytokinesis mechanisms, rooted in contractile FtsZ and endosomal sorting complexes required for transport (ESCRT) rings, respectively, have emerged in the course of evolution. Whereas bacteria rely on the FtsZ-based mechanism, different lineages of archaea use either of the two systems, and eukaryotes have inherited the ESCRT-based cell division machinery from their archaeal ancestors. The mechanism of ESCRT-based cell division in archaea remains poorly understood and mechanistic studies on different archaeal model systems are essential to unravel the natural history of the ESCRT machinery. Here we investigate the interplay between three major ESCRT-III homologs during the division of a hyperthermophilic archaeon <i>Saccharolobus islandicus</i> and propose the \"relay race\" model of cytokinesis."
+        },
+        {
+          "title": "The Nitrosopumilus maritimus CdvB, but not FtsZ, assembles into polymers.",
+          "authors": "Ng KH, Srinivas V, Srinivasan R, Balasubramanian M.",
+          "journal": "Archaea (Vancouver, B.C.)",
+          "year": "2013",
+          "doi": "10.1155/2013/104147",
+          "pmid": "23818813",
+          "pmcid": "PMC3684127",
+          "cited_by": 15,
+          "open_access": "Y",
+          "abstract": "Euryarchaeota and Crenarchaeota are two major phyla of archaea which use distinct molecular apparatuses for cell division. Euryarchaea make use of the tubulin-related protein FtsZ, while Crenarchaea, which appear to lack functional FtsZ, employ the Cdv (cell division) components to divide. Ammonia oxidizing archaeon (AOA) Nitrosopumilus maritimus belongs to another archaeal phylum, the Thaumarchaeota, which has both FtsZ and Cdv genes in the genome. Here, we used a heterologous expression system to characterize FtsZ and Cdv proteins from N. maritimus by investigating the ability of these proteins to form polymers. We show that one of the Cdv proteins in N. maritimus, the CdvB (Nmar_0816), is capable of forming stable polymers when expressed in fission yeast. The N. maritimus CdvB is also capable of assembling into filaments in mammalian cells. However, N. maritimus FtsZ does not assemble into polymers in our system. The ability of CdvB, but not FtsZ, to polymerize is consistent with a recent finding showing that several Cdv proteins, but not FtsZ, localize to the mid-cell site in the dividing N. maritimus. Thus, we propose that it is Cdv proteins, rather than FtsZ, that function as the cell division apparatus in N. maritimus."
+        },
+        {
+          "title": "ESCRT-III mediated cell division in Sulfolobus acidocaldarius - a reconstitution perspective.",
+          "authors": "Härtel T, Schwille P.",
+          "journal": "Frontiers in microbiology",
+          "year": "2014",
+          "doi": "10.3389/fmicb.2014.00257",
+          "pmid": "24926288",
+          "pmcid": "PMC4045173",
+          "cited_by": 12,
+          "open_access": "Y",
+          "abstract": "In the framework of synthetic biology, it has become an intriguing question what would be the minimal representation of cell division machinery. Thus, it seems appropriate to compare how cell division is realized in different microorganisms. In particular, the cell division system of Crenarchaeota lacks certain proteins found in most bacteria and Euryarchaeota, such as FtsZ, MreB or the Min system. The Sulfolobaceae family encodes functional homologs of the eukaryotic proteins vacuolar protein sorting 4 (Vps4) and endosomal sorting complex required for transport-III (ESCRT-III). ESCRT-III is essential for several eukaryotic pathways, e.g., budding of intraluminal vesicles, or cytokinesis, whereas Vps4 dissociates the ESCRT-III complex from the membrane. Cell Division A (CdvA) is required for the recruitment of crenarchaeal ESCRT-III proteins to the membrane at mid-cell. The proteins polymerize and form a smaller structure during constriction. Thus, ESCRT-III mediated cell division in Sulfolobus acidocaldarius shows functional analogies to the Z ring observed in prokaryotes like Escherichia coli, which has recently begun to be reconstituted in vitro. In this short perspective, we discuss the possibility of building such an in vitro cell division system on basis of archaeal ESCRT-III."
+        },
+        {
+          "title": "Molecular structure of the ESCRT-III-based archaeal CdvAB cell division machinery.",
+          "authors": "Drobnič T, Salzer R, Nierhaus T, Jiang MKX, Bellini D, Steindorf A, Albers SV, Baum B, Löwe J.",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "year": "2026",
+          "doi": "10.1073/pnas.2525941123",
+          "pmid": "41543908",
+          "pmcid": "PMC12818579",
+          "cited_by": 1,
+          "open_access": "Y",
+          "abstract": "Most prokaryotes divide using filaments of the tubulin-like FtsZ protein, while some archaea employ instead ESCRT-III-like proteins and their filaments for cell division and cytokinesis. The alternative archaeal system comprises Cdv proteins and is thought to bear some resemblance to ESCRT-III-based membrane remodeling in other domains of life, including eukaryotes, especially during abscission. Here, we present biochemical, crystallographic, and cryo-EM studies of the <i>Sulfolobus</i> Cdv machinery. CdvA, an early non-ESCRT component, adopts a PRC-domain/coiled-coil fold and polymerizes into long double-stranded helical filaments, mainly via hydrophobic interfaces. Monomeric CdvB adopts the canonical ESCRT-III fold in both a closed and a distinct \"semiopen\" conformation. Soluble CdvB2 filaments are composed of subunits in the closed state, appearing to transition to the open, active state only when polymerized on membranes. Short N-terminal amphipathic helices in all CdvB paralogues, B, B1, and B2, mediate membrane binding and are required for liposome recruitment in vitro. We provide a molecular overview of archaeal ESCRT-III-based cytokinesis machinery, the definitive demonstration that CdvB proteins are bona fide ESCRT-III homologues, and reveal the molecular basis for membrane engagement. Thus, we illuminate conserved principles of ESCRT-mediated membrane remodeling and extend them to an anciently diverged archaeal lineage."
+        }
+      ]
+    },
+    {
+      "row": "3",
+      "query": "ABSTRACT:\"ribosomal RNA\" AND ABSTRACT:\"universally conserved\" AND (ABSTRACT:\"three domains\" OR ABSTRACT:\"all domains\") AND ABSTRACT:ribosome",
+      "hit_count": 4,
+      "records": [
+        {
+          "title": "The genetic core of the universal ancestor.",
+          "authors": "Harris JK, Kelley ST, Spiegelman GB, Pace NR.",
+          "journal": "Genome research",
+          "year": "2003",
+          "doi": "10.1101/gr.652803",
+          "pmid": "12618371",
+          "pmcid": "PMC430263",
+          "cited_by": 209,
+          "open_access": "N",
+          "abstract": "Molecular analysis of conserved sequences in the ribosomal RNAs of modern organisms reveals a three-domain phylogeny that converges in a universal ancestor for all life. We used the Clusters of Orthologous Groups database and information from published genomes to search for other universally conserved genes that have the same phylogenetic pattern as ribosomal RNA, and therefore constitute the ancestral genetic core of cells. Our analyses identified a small set of genes that can be traced back to the universal ancestor and have coevolved since that time. As indicated by earlier studies, almost all of these genes are involved with the transfer of genetic information, and most of them directly interact with the ribosome. Other universal genes have either undergone lateral transfer in the past, or have diverged so much in sequence that their distant past could not be resolved. The nature of the conserved genes suggests innovations that may have been essential to the divergence of the three domains of life. The analysis also identified several genes of unknown function with phylogenies that track with the ribosomal RNA genes. The products of these genes are likely to play fundamental roles in cellular processes."
+        },
+        {
+          "title": "Ribosomal RNA expansion segments and their role in ribosome biology.",
+          "authors": "Rauscher R, Polacek N.",
+          "journal": "Biochemical Society transactions",
+          "year": "2024",
+          "doi": "10.1042/bst20231106",
+          "pmid": "38695725",
+          "pmcid": "PMC11346433",
+          "cited_by": 21,
+          "open_access": "Y",
+          "abstract": "Ribosomes are universally conserved cellular machines that catalyze protein biosynthesis. The active sites underly immense evolutionary conservation resulting in virtually identical core structures of ribosomes in all domains of life including organellar ribosomes. However, more peripheral structures of cytosolic ribosomes changed during evolution accommodating new functions and regulatory options. The expansion occurred at the riboprotein level, including more and larger ribosomal proteins and at the RNA level increasing the length of ribosomal RNA. Expansions within the ribosomal RNA occur as clusters at conserved sites that face toward the periphery of the cytosolic ribosome. Recent biochemical and structural work has shed light on how rRNA-specific expansion segments (ESs) recruit factors during translation and how they modulate translation dynamics in the cytosol. Here we focus on recent work on yeast, human and trypanosomal cytosolic ribosomes that explores the role of two specific rRNA ESs within the small and large subunit respectively. While no single regulatory strategy exists, the absence of ESs has consequences for proteomic stability and cellular fitness, rendering them fascinating evolutionary tools for tailored protein biosynthesis."
+        },
+        {
+          "title": "In vitro characterization of the yeast DEAH/RHA RNA helicase Dhr1.",
+          "authors": "Lin R, Elmir E, Reynolds MJ, Johnson AW.",
+          "journal": "The Journal of biological chemistry",
+          "year": "2025",
+          "doi": "10.1016/j.jbc.2025.108366",
+          "pmid": "40024476",
+          "pmcid": "PMC11994318",
+          "cited_by": 4,
+          "open_access": "Y",
+          "abstract": "In eukaryotic ribosome biogenesis, the small subunit (SSU) processome is a metastable intermediate in the assembly of the small (40S) subunit. In the SSU processome, the ribosomal RNA domains are splayed open by the intervention of assembly factors as well as U3 snoRNA. A critical step during the transition from the SSU processome to the nearly mature pre-40S particle is the removal of the U3 snoRNA to allow the formation of the central pseudoknot, a universally conserved structure which connects all domains of the subunit and contributes to its dynamic nature during translation. We previously identified the DEAH/RHA RNA helicase Dhr1 as the enzyme responsible for displacing the U3 snoRNA and the SSU processome factor Utp14 as an activator of Dhr1. Here, we have utilized biochemical and yeast genetic methods to further characterize Dhr1. We show that the N terminus as well as an internal loop within the RecA2 domain are autoinhibitory. We found that Utp14 can activate the ATPase activity of Dhr1 lacking the autoinhibitory N-terminal loop but not full-length Dhr1. We considered the possibility that Utp14 activates Dhr1 by relieving the autoinhibition of the loop within the RecA2 domain. However, our results are more consistent with Utp14 activating Dhr1 by binding to the surface of the RecA1 and RecA2 domains rather than displacing the inhibitory loop. This position of Utp14 is distinct from how G-patch proteins activate other DEXH/RHA helicases and is consistent with our previous conclusion that Utp14 is not a canonical G-patch protein."
+        },
+        {
+          "title": "Sparsomycin inhibits translation through a conserved mechanism across all domains of life.",
+          "authors": "Paranjpe MN, Leroy EC, Syroegin EA, Flemmich L, Thaler J, Gillard M, Bougas A, Kournoutou G, Dinos GP, Renault TT, Micura R, Innis CA, Polikanov YS.",
+          "journal": "Nucleic acids research",
+          "year": "2026",
+          "doi": "10.1093/nar/gkag761",
+          "pmid": "42581761",
+          "pmcid": "PMC13462262",
+          "cited_by": 0,
+          "open_access": "Y",
+          "abstract": "Sparsomycin (SPA) is a broad-spectrum inhibitor of protein synthesis with activity across all three domains of life. Although SPA has long been known to target the ribosomal peptidyl transferase center (PTC), previous structural studies suggested that SPA binds differently to bacterial ribosomes compared to their archaeal and eukaryotic counterparts-an unexpected conclusion given the high evolutionary conservation of the ribosomal catalytic center. Here, we show that SPA inhibits a majority of elongation-competent bacterial ribosomal complexes and present X-ray crystal structures of Thermus thermophilus 70S ribosomes stalled by SPA at the initiation and early elongation stages of translation. These structures reveal that SPA binds to the bacterial ribosome in a manner essentially identical to that observed in archaeal and eukaryotic ribosomes, establishing a unified structural mechanism of SPA action across all domains of life. In this conserved binding mode, SPA occupies the A-site cleft of the PTC and forms an extensive network of interactions with universally conserved ribosomal RNA nucleotides and the CCA-end of the P-site transfer RNA (tRNA), thereby stabilizing the peptidyl-tRNA substrate while sterically blocking accommodation of an incoming aminoacyl-tRNA. By clarifying the mode of action of SPA on the bacterial ribosome, our work provides a structural framework for the rational design of SPA derivatives with improved potency and bacterial specificity."
+        }
+      ]
+    }
+  ]
+}

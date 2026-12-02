@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 23 | work can start now |
+| `open` | 22 | work can start now |
 | `proposed` | 8 | raised, not yet argued in the manuscript |
-| `answered` | 15 | settled as posed, residual task remains |
+| `answered` | 16 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-127 of 238 steps complete across 49 questions.
+130 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-046, Q-048, Q-014, Q-036, Q-047, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-046, Q-014, Q-036, Q-047, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -460,24 +460,6 @@ Closes when: The table of every alignment reaching the thresholds, or the statem
 
 Full entry: [`questions/Q-046.md`](questions/Q-046.md)
 
-### [ ] Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
-
-**open** · threads T-07, T-08
-
-Where it stands: Not run. The only doubled system with a source read here is replication, at the level of an abstract. **Version 5.160:** the design is fixed, at the end of this record; no source has been fetched.
-
-Closes when: A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or…
-
-- [x] The list of core systems fixed before any is classified, with the reason for each (version 5.160: thirteen systems, the rule for the count, the queries and a prediction row by row, committed before any source was fetched)
-- [ ] Each system classified, with a source and its reading level, and structure told from sequence
-- [ ] The search near the root for genes entering from outside the tree set out as its own part
-- [ ] The count against replication alone stated, whichever way it comes out
-- [ ] Conjectures W8 and W9 brought to what it shows, in their own pass
-
-> ⚠ Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.
-
-Full entry: [`questions/Q-048.md`](questions/Q-048.md)
-
 ### [ ] Q-018 · Which appearance events survive a change in the definition of a lineage?
 
 **proposed** · threads T-11, T-13 · unblocks Q-001 · blocked by Q-013
@@ -868,6 +850,24 @@ Closes when: For each of the seven, from the record of how it was closed: 1. **W
 > ⚠ This question is of the kind that can be used to explain away a record, and it must not be. A closure stands until something overturns it, the pass that asks this question corrects nothing by itself (D-0032's rule), and Section 19.2's sentence stays as it is unless a specific closure is shown to rest on evidence that cannot distinguish the two cases. And the asymmetry runs the other way too. Three of the seven…
 
 Full entry: [`questions/Q-045.md`](questions/Q-045.md)
+
+### [~] Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
+
+**answered** · threads T-07, T-08
+
+Where it stands: Not run. The only doubled system with a source read here is replication, at the level of an abstract. **Version 5.160:** the design is fixed, at the end of this record; no source has been fetched. **Version 5.161:** run. Four of thirteen systems are said by a source to exist in two unrelated versions, three of them beyond replication. One step is left, the two conjectures, in a pass of their own.
+
+Closes when: A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or…
+
+- [x] The list of core systems fixed before any is classified, with the reason for each (version 5.160: thirteen systems, the rule for the count, the queries and a prediction row by row, committed before any source was fetched)
+- [x] Each system classified, with a source and its reading level, and structure told from sequence (version 5.161: eleven of thirteen classified on an abstract's words, two left unclassified)
+- [x] The search near the root for genes entering from outside the tree set out as its own part (version 5.161: nothing found, and no method that could show one; with the queries)
+- [x] The count against replication alone stated, whichever way it comes out (version 5.161: four of thirteen, three beyond replication, one of them dividing bacteria from archaea)
+- [ ] Conjectures W8 and W9 brought to what it shows, in their own pass
+
+> ⚠ Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question.
+
+Full entry: [`questions/Q-048.md`](questions/Q-048.md)
 
 ### [~] Q-049 · Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?
 

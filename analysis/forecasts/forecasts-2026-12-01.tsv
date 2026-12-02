@@ -94,5 +94,5 @@ Q-046	1	a precursor is found	0.15	against	judgement
 Q-047	2	every clade that can be dated is bounded below a thousand years	0.80	neutral	the prediction recorded in version 5.64
 Q-047	2	no clade can be assembled or given a rate	0.15	neutral	no rate is held for obelisks or mycoviroids
 Q-047	2	a clade is bounded above a hundred thousand years	0.05	against	needs a rate 179 to 1,213 times lower
-Q-048	2	more core systems than replication exist in two unrelated versions	0.60	for	membrane lipids are a second case in the paper's own clues
-Q-048	2	replication alone	0.40	against	judgement
+Q-048	2	more core systems than replication exist in two unrelated versions	0.60	for	membrane lipids are a second case in the paper's own clues	yes
+Q-048	2	replication alone	0.40	against	judgement	no

@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.161
+
+| Change | Cut |
+| --- | --- |
+| **More core systems than replication exist in two unrelated versions** (Q-048 answered; step 6 of the programme has its count). Of thirteen systems fixed beforehand, four are said by a source to be doubled: the copying of DNA, the correction of mismatches, the packaging of the chromosome and the membrane lipids. The programme's hit is met, and the forecast of 1 December came out yes. Every word is an abstract's | for |
+| The hit thins as it is looked at. Of the three beyond replication, one divides bacteria from archaea, which is the division the conjecture of separate neighbours needs, and its own source puts both versions in the common ancestor. Every abstract that gives a reason for a doubling gives one inside a single descent: invention twice by descendants, an ancestor with several versions and later loss, or an enzyme recruited from another task. None proposes a second beginning | against |
+| Nothing found reports a gene entering the tree from outside it near the root, or a method that could show one; the other half of that conjecture's test has no method behind it, as far as this pass found | against |
+| Two rows are left unclassified because no abstract uses the word the rule asks for, where memory expected them doubled; ten of twenty-five sources came from a fetch added after the first had been read. Both are said in the record | neutral |
+
 #### Version 5.160
 
 | Change | Cut |
