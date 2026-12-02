@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.159
+
+| Change | Cut |
+| --- | --- |
+| **The joining of two lineages into one unit has been watched from its start, once** (Q-034, the literature pass). Version 5.148 said of the two organelle cases that nobody watched, and asked whether any series crosses the taking-in. One does: bacteria that infected a laboratory strain of an amoeba in 1966 were needed by it within five years, and when the infection was repeated by experiment the host came to depend on them in fewer than 200 generations. All of it is from abstracts of papers of 1967 to 2004, none of them open | neutral |
+| No single series holds every part of the test. The amoeba series lacks the partner as it lived before. A series of 2025, read in its open full text, holds both partners beforehand and twenty rounds of passage, but is kept together by a sorter in every round and reaches no dependence. By the rule of one experiment and not two the parts are not added. Both are mergers of lineages that existed and say nothing about a beginning | neutral |
+| The question's last step is the full texts of two sources that an automated client cannot reach; it is marked as needing access and no longer data | neutral |
+
 #### Version 5.158
 
 | Change | Cut |
@@ -2404,8 +2412,9 @@ This supplement exists so that the physical work can be handed over, and so that
 | Bench | **Q-046** Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host? | -- |
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
+| Access | **Q-034** Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity? | -- |
 
-16 of the 31 live questions need data alone. The 13 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+15 of the 31 live questions need data alone. The 14 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -4748,7 +4757,7 @@ So in water, at the loss rates held, a line of unmaintained units cannot wait lo
 
 ### Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
 
-**Status:** open · **Needs:** data · **Threads:** T-07, T-08
+**Status:** open · **Needs:** access · **Threads:** T-07, T-08
 
 #### The question
 
@@ -4782,7 +4791,7 @@ One limit has to be stated beside it. The two partners were separate lineages, n
 - [x] [decide] The author states which reading of *rung* is meant. Answered on 1 December 2026: the second, integration, and wider than the one case. In the author's words, perhaps these were two separate beings that developed separately, or, as the better hypothesis, perhaps there were more such examples
 - [x] If integration: state what an observation of the step would look like under the test of Section 4.3, and which of its four parts the organelle cases of clue 8.3 meet (version 5.148, from the abstracts: both reach the third meaning, both meet continuity best, neither meets the order of events)
 - [ ] If integration: read the sources of clue 8.3 in full; they are held at abstract level only (tried in version 5.148 and not reached: one answers 403 to an automated client and is free to a browser, the other is by subscription)
-- [ ] A literature pass for an integration followed through its taking-in within one series: a partnership from two free-living lines to a unit that divides as one, with the queries recorded (named in version 5.148)
+- [x] A literature pass for an integration followed through its taking-in within one series: a partnership from two free-living lines to a unit that divides as one, with the queries recorded (named in version 5.148; done in version 5.159: one series exists, of bacteria in an amoeba from 1966, and meets the order of events; no single series holds every part of the test)
 
 #### Caveat
 
@@ -4808,11 +4817,65 @@ A step of this question since the author's answer of version 5.15. It is done fr
 | 3. Continuity of the new unit | Met as dependence: "absolutely dependent on its host for growth and survival". That the chromatophore is passed to daughter cells is not in the abstract | Met: "tightly integrated into algal cell architecture and organellar division and that it imports proteins encoded by the algal genome" |
 | 4. Which kind of novelty | The third meaning | The third meaning |
 
-**What it comes to.** Part 4 places both cases, and part 3 is the part they meet best. Part 2 is met by neither: in both, the step is read off its result. So the best-documented cases of this kind of novelty in living lineages stand where every record of the paper stands, short of the order of events, and for the same reason: nobody watched. What would meet part 2 is a partnership followed from two free-living lines to a unit that divides as one, in one series. Whether such a series exists in the literature has not been looked for, and is entered as a step.
+**What it comes to.** Part 4 places both cases, and part 3 is the part they meet best. Part 2 is met by neither: in both, the step is read off its result. So the best-documented cases of this kind of novelty in living lineages stand where every record of the paper stands, short of the order of events, and for the same reason: nobody watched. What would meet part 2 is a partnership followed from two free-living lines to a unit that divides as one, in one series. Whether such a series exists in the literature has not been looked for, and is entered as a step. **Version 5.159:** it was looked for. A series exists for a partnership that is not an organelle, and is set out at the end of this record.
 
 **What it does not touch.** An integration is of two lineages that already existed. Under any outcome of this test it reaches the third meaning and says nothing about a beginning.
 
 **The full texts, tried and not reached.** For `nowack2008` the open literature index holds no full text and lists the publisher's file as free; three addresses of the publisher (two at cell.com, one at sciencedirect.com) each answered 403 to an automated client on 2 December 2026. A person with a browser can open it. For `coale2024` the index lists only the journal's own address, by subscription. The step that asks for both stays open.
+
+#### A partnership followed through its taking-in (version 5.159)
+
+The last step of this question asks whether the literature holds an integration followed in one series: a partnership from two free-living lines to a unit that divides as one. Version 5.148 found that neither organelle case of clue 8.3 has such a series.
+
+**The queries.** Five, fixed before any was run, sent to the Europe PMC open API on 2 December 2026, each twice: in the service's own order, which puts the newest records first, and ordered by citations. The first 12 records of each were kept, journals only: 101 different records, in `sources/abstracts/q034-2026-12-02.json`.
+
+| Query | Records it finds |
+| --- | --- |
+| `"experimental evolution" AND endosymbiosis AND (establishment OR obligate) AND (amoeba OR yeast OR Paramecium)` | 27 |
+| `"synthetic endosymbiosis" OR "engineered endosymbiont" OR "artificial endosymbiosis" OR "engineered endosymbiosis"` | 20 |
+| `"x-bacteria" AND Amoeba AND (symbiosis OR symbiont)` | 24 |
+| `endosymbiosis AND "in the laboratory" AND (established OR establishment) AND (host AND symbiont) AND generations` | 169 |
+| `"obligate" AND endosymbiont AND "newly established" AND (experiment OR experimental)` | 37 |
+
+**A second fetch, added after the first had been seen.** The third query returned papers of one laboratory on bacteria living in an amoeba. That laboratory's papers were then fetched by the author's name, oldest first: 22 records, in `sources/abstracts/q034-jeon-2026-12-02.json`. Twenty-two abstracts of the two fetches were read, and one open full text in part.
+
+**One series exists: bacteria in an amoeba, from 1966.** Set against the four parts of the test as this record states them above.
+
+| Part | What the abstracts say |
+| --- | --- |
+| 1. A trace of origin | In part. The host line without its partner is held, and was there to be used: "A strain of nonsymbiotic A. proteus was infected with endosymbiotic bacteria isolated from another strain of amoeba which had become dependent on the symbionts after a few years of spontaneously established symbiosis" (`ahn1979`). The partner as it lived before is not held. It was "an unidentified strain of Gram-negative, rod-shaped bacteria that spontaneously infected the D strain of Amoeba proteus" (`jeon1995`), and nearly forty years on, "Owing to the difficulty in cultivating the bacteria in vitro, the identity of X-bacteria has not been determined" (`park2004`) |
+| 2. The order of events | Met. "After 5 years of infection, the infective bacteria that were initially harmful to the host cells became harmless, and the nucleus of the host cell became dependent on the infective organisms for its normal functions" (`jeon1972`). Then done again by experiment, with bacteria taken from the first line: "The observed temperature sensitivity develops in fewer than 200 host cell generations (18 months of culture) after the host cells are experimentally infected with the symbionts" (`jeon1978`) |
+| 3. Continuity of the new unit | Met as dependence of the host: "the nucleus of an infected amoeba can form a viable cell with the cytoplasm of a noninfected amoeba only when live endosymbionts are present" (`jeon1976`), and under an antibiotic "no viable amebae became completely free of symbiotes" (`jeon1977`). The bacteria multiply inside, "reaching the maximum carrying number (about 42,000 per amoeba) in fewer than ten cell generations of the hosts" (`ahn1979`). They are not bound to one host: "the latter can live inside amoebae of different strains, indicating that their dependence on the host cells is not yet strain specific" (`jeon1976`). Whether they divide in step with the host is in no abstract |
+| 4. Which kind of novelty | Toward the third meaning: a host line that no longer lives without its partner. A later abstract calls it "mutual dependence for survival" (`jeon1995`). Not the fourth |
+
+A summary of 2004 dates the start: "The X-bacteria which initiated organismic association with the D strain of Amoeba proteus in 1966 as parasites have changed to obligate endosymbionts on which the host depends for survival" (`park2004`).
+
+**What that series lacks.** The first taking-in was not planned: bacteria of unknown origin infected a laboratory strain and were noticed. The repeat by experiment used bacteria from the first line, so it repeats the host's side of the change and not the taking-in of a partner that lived free. The earliest abstract names the host as "a variant strain of Amoeba discoides heavily infected with bacteria" and the later ones as the D strain of *Amoeba proteus*; no abstract says these are one. Every statement in the table is an abstract's. The papers are of 1967 to 2004 and none is open.
+
+**A second series holds what the first lacks, and lacks what it holds** (`gassler2025`, an open full text, read for how the lines were kept and not for its measurements of gene expression). A bacterium that lives free was put by hand into a fungus that carries none, "to establish a de novo cell-in-cell interaction between a free-living bacterium and non-host fungus". Both partners are in the experiment from before, and the lines were followed: "we followed both sorting lines (B+ and B++) from each of the three independent injections for five rounds, extending both lines from one injection to 20 rounds". The bacteria pass into spores, and the passaged line keeps them where the early line lost them: after starvation "R20 germlings consistently maintained bacterial signals in over 65% of individuals across all sampled timepoints throughout the 28-day starvation period", against the second round "with bacterial signals becoming undetectable at all subsequent timepoints".
+
+But the pair is held together by the experimenter. In every round the spores that carry bacteria are picked out by a sorter and only those are grown on: "For every cultivation round, between 50,000 and 100,000 spores were sorted and transferred to solid medium to induce germination." Most spores carry none: "Bacterial spore colonization remained below the levels reported for adaptation of the NH strain with M. rhizoxinica (up to 28%, ref. 30)". And the host does not need its guest: "Under starvation conditions, bacteria-negative (Bneg) spores germinated more successfully than bacteria-positive (Bpos) spores for R20". The paper's own words for where it arrived are "increasingly commensal", and in its abstract "a shift from antagonism to commensalism".
+
+**Two more are made by design and claim less.** Cyanobacteria put into yeast, where "the engineered cyanobacteria perform bioenergetic functions to support the growth of yeast cells under defined photosynthetic conditions" (`cournoyer2022`). And a bacterium injected into human cells in culture, which "grew exponentially within the cytoplasm, however, at a faster pace than its host cell"; its authors call the work "a starting point for engineering a stable, vertically inherited endosymbiosis" (`gabelein2022`). Both from abstracts.
+
+**What it comes to.**
+
+| Part | Amoeba and bacteria, from 1966 | Fungus and implanted bacterium, 2025 |
+| --- | --- | --- |
+| 1. A trace of origin | In part: the host, and not the partner as it lived free | Met: both are in the experiment beforehand |
+| 2. The order of events | Met, and the host's side repeated in 18 months | Met over 20 rounds; the taking-in is done by hand |
+| 3. Continuity of the new unit | Met as the host's dependence | Not met: kept by sorting, and the host does better without |
+| 4. Which kind of novelty | Toward the third meaning | Not reached |
+
+The sentence of version 5.148, that nobody watched, is true of the two organelle cases and not of the kind. The order of events has been watched for a partnership, once by accident and since by design.
+
+What no single series holds is all of it together: both partners known beforehand, the taking-in, and a unit that cannot be parted. The two series cannot be added, by this project's own rule that a conclusion needing two facts needs them from one experiment.
+
+The amoeba series gives one thing that no comparison of living relatives can, a time. A host line came to need a newcomer within five years, and in fewer than 200 generations when it was done on purpose. That is a time for dependence and not for an organelle: no abstract says that genes moved to the host or that the host makes proteins for its guest, which is what the two organelle cases show.
+
+**What it does not touch.** As the caveat of this record says, these are mergers of lineages that existed. The result bears on the third meaning of *new* and says nothing about a beginning. The amoeba case is recorded here only. It is not entered in the register or in the index of objects, by the rule that no new record enters while a comparison already named stands undone (D-0011).
+
+**What is left of this question.** One step, the full texts of the two sources of clue 8.3, which an automated client cannot reach. The question is therefore marked as needing access and no longer data.
 
 ### Q-035 · Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?
 

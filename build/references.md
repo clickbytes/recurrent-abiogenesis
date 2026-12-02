@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 267 of the 296 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 277 of the 306 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 55 |
-| `abstract` | 175 |
+| `full text` | 56 |
+| `abstract` | 184 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -54,6 +54,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`agrawal2024`** — Did the exposure of coacervate droplets to rain make them the first stable protocells? `[full text]`
 - **`aguerayarcas2024`** — Aguera y Arcas, B. et al. (2024). Computational life: how well-formed, self-replicating programs emerge from simple interaction. Preprint. `[abstract]`
 - **`aguilarrangel2023`** — High-resolution mapping reveals the mechanism and contribution of genome insertions and deletions to {RNA} virus evolution `[search extract]`
+- **`ahn1979`** — Growth and electron microscopic studies on an experimentally established bacterial endosymbiosis in amoebae `[abstract]`
 - **`aiewsakun2016`** — Aiewsakun, P. and Katzourakis, A. (2016). Time-dependent rate phenomenon in viruses. J. Virol. 90, 7184-7195. `[full text]`
 - **`alshayeb2022`** — Al-Shayeb, B. et al. (2022). Borgs are giant genetic elements with potential to expand metabolic capacity. Nature 610, 731-736. `[abstract]`
 - **`altmann1994`** — RNA cleavage and chain elongation by Escherichia coli DNA-dependent RNA polymerase in a binary enzyme.RNA complex `[abstract]`
@@ -88,6 +89,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`coale2024`** — Coale, T. H. et al. (2024). Nitrogen-fixing organelle in a marine alga. Science 384, 217-222. `[abstract]`
 - **`cohen2024`** — Natural soda lakes provide compatible conditions for RNA and membrane function that could have enabled the origin of life `[search extract]`
 - **`collins2018`** — Persistence of environmental DNA in marine systems `[abstract]`
+- **`cournoyer2022`** — Engineering artificial photosynthetic life-forms through endosymbiosis `[abstract]`
 - **`darwin1871`** — Darwin, C. (1871). Letter to J. D. Hooker, 1 February 1871.
 - **`davies2005`** — Davies, P. C. W. and Lineweaver, C. H. (2005). Finding a second sample of life on Earth. Astrobiology 5, 154-163.
 - **`davies2009`** — Davies, P. C. W. et al. (2009). Signatures of a shadow biosphere. Astrobiology 9, 241-249. `[abstract]`
@@ -110,6 +112,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`gago2009`** — Gago, S. et al. (2009). Extremely high mutation rate of a hammerhead viroid. Science 323, 1308. `[abstract]`
 - **`rnatemplated2025`** — A general RNA-templated RNA extension activity of {E. coli} RNA polymerase `[full text]`
 - **`garciaruiz2017`** — García-Ruiz, J. M. et al. (2017). Biomimetic mineral self-organization from silica-rich spring waters. Sci Adv 3, e1602285. `[abstract]`
+- **`gassler2025`** — Induced endosymbiosis between a fungus and bacterium reveals a shift from antagonism to commensalism `[full text]`
 - **`ghafari2021`** — Ghafari, M. et al. (2021). A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses. Curr. Biol. 31, 4689-4696. `[full text]`
 - **`gianni2026`** — Gianni, F. et al. (2026). A self-replicating ribozyme of 45 nucleotides. (dagger) `[abstract]`
 - **`giovannoni2005`** — Giovannoni, S. J. et al. (2005). Genome streamlining in a cosmopolitan oceanic bacterium. Science 309, 1242-1245. `[abstract]`
@@ -123,6 +126,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`guellil2022`** — Ancient herpes simplex 1 genomes reveal recent viral structure in Eurasia `[abstract]`
 - **`gutekunst2018`** — Gutekunst, J. et al. (2018). Clonal genome evolution and rapid invasive spread of the marbled crayfish. Nat. Ecol. Evol. 2, 567-573. `[abstract]`
 - **`guthrie2026`** — Substrate-Dependent Variation in Environmental DNA Persistence and Degradation From a Small Mammal `[abstract]`
+- **`gabelein2022`** — Engineering Endosymbiotic Growth of E. coli in Mammalian Cells `[abstract]`
 - **`haasdata2023`** — Water and sediment biogeochemistry of Last Chance Lake and Goodenough Lake `[full text]`
 - **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake `[search extract]`
 - **`haba2025`** — Haba, Y. et al. (2025). The genomic origin of the London Underground mosquito. (dagger)
@@ -146,6 +150,11 @@ Reading level is how far this work read the source, not a property of the public
 - **`izban1998`** — Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016. `[abstract]`
 - **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons `[full text]`
 - **`jenkins2000`** — Testing the extent of sequence similarity among viroids, satellite RNAs, and hepatitis delta virus `[abstract]`
+- **`jeon1972`** — Development of cellular dependence on infective organisms: micrurgical studies in amoebas `[abstract]`
+- **`jeon1995`** — Bacterial endosymbiosis in amoebae `[abstract]`
+- **`jeon1978`** — Temperature sensitivity: a cell character determined by obligate endosymbionts in amoebas `[abstract]`
+- **`jeon1977`** — Effect of chloramphenicol on bacterial endosymbiotes in a strain of Amoeba proteus `[abstract]`
+- **`jeon1976`** — Endosymbiosis in amoebae: recently established endosymbionts have become required cytoplasmic components `[abstract]`
 - **`jerome2022`** — Jerome, C. A. et al. (2022). Catalytic synthesis of polyribonucleic acid on prebiotic rock glasses. Astrobiology 22, 629-636. `[abstract]`
 - **`mirrorimagepcr`** — Mirror-image polymerase chain reaction `[full text]`
 - **`johnson2003`** — Johnson, H. P. and Pruis, M. J. (2003). Fluxes of fluid and heat from the oceanic crustal reservoir. Earth Planet. Sci. Lett. 216, 565-574.
@@ -233,6 +242,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`nyerges2023`** — Nyerges, A. et al. (2023). A swapped genetic code prevents viral infections and gene transfer. Nature 615, 720-727. `[abstract]`
 - **`ohara2016`** — O'Hara, T. D. et al. (2016). Dendrogramma is a siphonophore. Curr. Biol. 26, R457-R458. (dagger)
 - **`ochman1999`** — Ochman, H., Elwyn, S. and Moran, N. A. (1999). Calibrating bacterial evolution. Proc. Natl. Acad. Sci. USA 96, 12638-12643. `[full text]`
+- **`park2004`** — Phylogenetic characterization of Legionella-like endosymbiotic X-bacteria in Amoeba proteus: a proposal for 'Candidatus Legionella jeonii' sp. nov `[abstract]`
 - **`parks2018`** — A standardized bacterial taxonomy based on genome phylogeny substantially revises the tree of life `[abstract]`
 - **`paul1989`** — Turnover of extracellular DNA in eutrophic and oligotrophic freshwater environments of southwest Florida `[abstract]`
 - **`paul1987`** — Dynamics of extracellular DNA in the marine environment `[abstract]`

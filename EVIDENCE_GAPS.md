@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **31 questions are open**, with 101 of their 154 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 16 need public data alone.
+- **31 questions are open**, with 100 of their 154 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -76,10 +76,10 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 | --- | --- | --- | --- |
 | laboratory | bench work: enzymes, read-outs, controls | 11 | 30 |
 | field | travel and a season | 1 | 6 |
-| access | a full text, dataset or credential not open from here | 1 | 3 |
+| access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 7 |
-| data | public data, published literature, or this repository itself | 16 | 55 |
+| data | public data, published literature, or this repository itself | 15 | 53 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -190,6 +190,12 @@ The 31 open questions, by the first thing each needs. A question is listed once,
   - Molecular generations, serial-transfer count and total dilution recorded
   - Any quantitative bound on residual template in the enzyme preparation recorded
 
+**Q-034. Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?**
+
+- Closes when: The author saying which reading is meant. If the first, the answer is already in Section 3 and the question closes as answered. If the second, it becomes a conjecture: that the transition to the eukaryotic cell is a case of the third meaning that this paper can study, because it is the best-documented instance of partners becoming one unit of reproduction.
+- Not done:
+  - If integration: read the sources of clue 8.3 in full; they are held at abstract level only (tried in version 5.148 and not reached: one answers 403 to an automated client and is free to a browser, the other is by subscription)
+
 ### Needs author: a decision about scope, or contact with other people
 
 **Q-029. Does conditional replication make this paper's category of an origin event incoherent?** (also needs data)
@@ -299,13 +305,6 @@ The 31 open questions, by the first thing each needs. A question is listed once,
   - The outcome written into Q-029's criterion, or the absence recorded with its queries
   - For any candidate this question finds: the time for which it keeps its organisation under turnover, recorded as a distribution that includes the objects that did not keep it
 
-**Q-034. Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?**
-
-- Closes when: The author saying which reading is meant. If the first, the answer is already in Section 3 and the question closes as answered. If the second, it becomes a conjecture: that the transition to the eukaryotic cell is a case of the third meaning that this paper can study, because it is the best-documented instance of partners becoming one unit of reproduction.
-- Not done:
-  - If integration: read the sources of clue 8.3 in full; they are held at abstract level only (tried in version 5.148 and not reached: one answers 403 to an automated client and is free to a browser, the other is by subscription)
-  - A literature pass for an integration followed through its taking-in within one series: a partnership from two free-living lines to a unit that divides as one, with the queries recorded (named in version 5.148)
-
 **Q-038. Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?**
 
 - Closes when: For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that share the form and are known not to descend from them —…
@@ -372,7 +371,7 @@ Whether the full text of each of the 127 sources cited by a clue or a register r
 
 The 76 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 296 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 306 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -753,6 +752,7 @@ A conclusion needs two facts together, and they come from different reactions, s
 - On record here:
   - The register's last record at its highest level fell for this reason. `CLAUDE.md`: "The last record at the highest evidentiary level fell because its copying and its precursor were in different reactions of one publication."
   - The vesicle paper measured vesicle size in cuvettes of a millilitre and says the result may not carry to its plates. `sources/fulltext/sokolskyi2026-PMC13325874.xml`: "so these results may not be comparable to the FR experiments"
+  - Two series on the making of a partnership each hold a part of the test that the other lacks, and the question does not add them. `questions/Q-034.md`: "The two series cannot be added"
 - Looked for across the sources: in part. Asked of the register records at the higher levels. Not asked of the clues.
 - What would check it: The same question put to every clue whose statement joins two findings. Needs data.
 
@@ -1252,6 +1252,7 @@ No protocol fixed in advance decided what was searched for. A statement that not
 - Would push the reading: either way.
 - On record here:
   - A decision records a search that found no record of the thing sought. `decisions/D-0031.md`: "and found none"
+  - A literature pass sent every query twice, because the service returns the newest records first and the first run of the pass before it had mostly missed for that reason. `questions/Q-034.md`: "in the service's own order, which puts the newest records first"
 - Looked for across the sources: in part. The conventions ask for the queries beside every absence, and the later ones carry them. Not every earlier absence does.
 - What would check it: Each absence the paper states, with its queries, searched again by a second person. Needs data, person.
 

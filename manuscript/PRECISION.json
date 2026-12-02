@@ -308,6 +308,11 @@
         "file": "sources/fulltext/sokolskyi2026-PMC13325874.xml",
         "phrase": "so these results may not be comparable to the FR experiments",
         "says": "The vesicle paper measured vesicle size in cuvettes of a millilitre and says the result may not carry to its plates."
+      },
+      {
+        "file": "questions/Q-034.md",
+        "phrase": "The two series cannot be added",
+        "says": "Two series on the making of a partnership each hold a part of the test that the other lacks, and the question does not add them."
       }
     ],
     "looked_for": "in part",
@@ -1405,6 +1410,11 @@
         "file": "decisions/D-0031.md",
         "phrase": "and found none",
         "says": "A decision records a search that found no record of the thing sought."
+      },
+      {
+        "file": "questions/Q-034.md",
+        "phrase": "in the service's own order, which puts the newest records first",
+        "says": "A literature pass sent every query twice, because the service returns the newest records first and the first run of the pass before it had mostly missed for that reason."
       }
     ],
     "looked_for": "in part",

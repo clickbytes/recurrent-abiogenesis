@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.159
+
+| Change | Cut |
+| --- | --- |
+| **The joining of two lineages into one unit has been watched from its start, once** (Q-034, the literature pass). Version 5.148 said of the two organelle cases that nobody watched, and asked whether any series crosses the taking-in. One does: bacteria that infected a laboratory strain of an amoeba in 1966 were needed by it within five years, and when the infection was repeated by experiment the host came to depend on them in fewer than 200 generations. All of it is from abstracts of papers of 1967 to 2004, none of them open | neutral |
+| No single series holds every part of the test. The amoeba series lacks the partner as it lived before. A series of 2025, read in its open full text, holds both partners beforehand and twenty rounds of passage, but is kept together by a sorter in every round and reaches no dependence. By the rule of one experiment and not two the parts are not added. Both are mergers of lineages that existed and say nothing about a beginning | neutral |
+| The question's last step is the full texts of two sources that an automated client cannot reach; it is marked as needing access and no longer data | neutral |
+
 #### Version 5.158
 
 | Change | Cut |
