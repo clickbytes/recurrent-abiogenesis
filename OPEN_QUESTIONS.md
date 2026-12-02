@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 22 | work can start now |
-| `proposed` | 8 | raised, not yet argued in the manuscript |
-| `answered` | 16 | settled as posed, residual task remains |
+| `proposed` | 7 | raised, not yet argued in the manuscript |
+| `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-133 of 238 steps complete across 49 questions.
+135 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -45,8 +45,6 @@ Q-031  On a soda lake shore watched through one re-flooding, does a…
   └─ unblocks Q-026  What is the effective exposure of every search ever run?
 Q-032  Has any single particle or microgel been watched keeping an activity…
   └─ unblocks Q-029  Does conditional replication make this paper's category of…
-Q-038  Inside a group joined by its form, is the members' likeness nested,…
-  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-042  What is the longest functional structure recoverable twice from…
   └─ unblocks Q-038  Inside a group joined by its form, is the members'…
 Q-028  Are the three reports of RNA appearing without an added template one…
@@ -57,6 +55,8 @@ Q-030  Should what was never done be a kind of record, and what else is the…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
 Q-026  What is the effective exposure of every search ever run?
   └─ unblocks Q-020  Which presences and absences in the public data can be…
+Q-038  Inside a group joined by its form, is the members' likeness nested,…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-040  Which features shared by all known life follow from chemistry, and…
   └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
@@ -511,24 +511,6 @@ Closes when: - A published single-object time series with activity and compositi
 
 Full entry: [`questions/Q-032.md`](questions/Q-032.md)
 
-### [ ] Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
-
-**proposed** · threads T-12, T-13 · unblocks Q-039
-
-The question: The first link of the hypothesis the author put on 1 December 2026: new beginnings come to look like what already exists, because few forms are possible (Line 12). If that happens, somewhere a group of small replicators is held together by a shared form, a rod-like fold or a self-cleaving motif, while its members do not descend from one another. There is a way to tell the two apart that does not need a date.…
-
-Closes when: For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that…
-
-- [x] One group chosen and the comparison set specified, before any computation (version 5.95 for the first method; version 5.164 for the second, where four families the first took for groups are moved to the controls)
-- [x] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking (version 5.95; again in version 5.164 for the second method)
-- [ ] The test run on the chosen group, and the result recorded whichever way it comes out
-- [ ] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
-- [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
-
-> ⚠ Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a…
-
-Full entry: [`questions/Q-038.md`](questions/Q-038.md)
-
 ### [ ] Q-042 · What is the longest functional structure recoverable twice from independent random pools?
 
 **proposed** · threads T-12 · unblocks Q-038
@@ -655,6 +637,24 @@ Closes when: E in litre-years, or an equivalent unit, for each published search 
 > ⚠ Exposure is not volume: it needs the suitable fraction and the detection floor, and both are the subject of other questions (Q-020, Section 25.1). An exposure computed from volume alone would reproduce the error of the scale argument, which Section 8.1 already concedes.
 
 Full entry: [`questions/Q-026.md`](questions/Q-026.md)
+
+### [~] Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
+
+**answered** · threads T-12, T-13 · unblocks Q-039
+
+The question: The first link of the hypothesis the author put on 1 December 2026: new beginnings come to look like what already exists, because few forms are possible (Line 12). If that happens, somewhere a group of small replicators is held together by a shared form, a rod-like fold or a self-cleaving motif, while its members do not descend from one another. There is a way to tell the two apart that does not need a date.…
+
+Closes when: For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that…
+
+- [x] One group chosen and the comparison set specified, before any computation (version 5.95 for the first method; version 5.164 for the second, where four families the first took for groups are moved to the controls)
+- [x] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking (version 5.95; again in version 5.164 for the second method)
+- [x] The test run on the chosen group, and the result recorded whichever way it comes out (version 5.96 for the first method, which gave no verdict; version 5.165 for the second: eight of ten readable families nested)
+- [x] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested (version 5.165: stated, and applied to none; 12.2 needs one more step, of what the type III family holds)
+- [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
+
+> ⚠ Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a…
+
+Full entry: [`questions/Q-038.md`](questions/Q-038.md)
 
 ### [~] Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 

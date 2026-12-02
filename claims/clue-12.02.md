@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this
 ## What would end it
 
 It ends if the hammerheads of obelisks and of viroids are shown related by descent, by a likeness that is nested (question Q-038). Otherwise it stays as convergence on a motif small enough to be found twice.
+
+**Version 5.165:** the test of question Q-038, a second method, found the likeness inside eight of ten self-cleaving ribozyme families nested at the level read. It reads each family by itself, so it does not meet the ender above, which asks about the hammerheads of obelisks and of viroids together. Whether the type III hammerhead family holds the sequences of both has not been looked at.

@@ -70,9 +70,9 @@ Q-036	3	no object is found with a crossing between two steps measured in it	0.85
 Q-036	3	one is found in the literature	0.15	for	judgement
 Q-037	1	the measured result stands: the catalogue divides more than it joins	0.90	neutral	49 divisions against 17 unions, measured	yes
 Q-037	1	the equivalent for other codes reverses it	0.10	neutral	judgement	no
-Q-038	3	likeness is nested, as descent leaves it	0.65	against	base rate of closed cases; wider sampling has found relatives
-Q-038	3	cannot be told: the sequences are too short or saturated	0.20	neutral	the horizon of Section 14.1
-Q-038	3	flat beyond what form and composition give	0.15	for	judgement
+Q-038	3	likeness is nested, as descent leaves it	0.65	against	base rate of closed cases; wider sampling has found relatives	yes
+Q-038	3	cannot be told: the sequences are too short or saturated	0.20	neutral	the horizon of Section 14.1	no
+Q-038	3	flat beyond what form and composition give	0.15	for	judgement	no
 Q-039	3	no object has all four links	0.90	against	0 of 21 in the first table, the age missing for every one	yes
 Q-039	3	one has	0.10	for	judgement	no
 Q-040	2	most shared features are inherited or frozen, not forced by chemistry	0.50	against	judgement	yes

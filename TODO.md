@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.164**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.165**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1215,10 +1215,19 @@ On 1 December 2026 the author asked for the probability of every standing questi
 
 The variance test called two of four known cases of descent nested, so by its own rule it gives no verdict.
 
-- **[work] A method that passes the gate.** What failed is sensitivity among distant members. Candidates, none tried: a null that keeps column and pair composition and not the composition of sequences, read beside this one; the count restricted to slowly changing columns; the agreement of the tree from one half of the columns with the tree from the other; and the full alignments in place of the curated seeds. Each is to be tried on the four controls first, and on constructed alignments before that.
+- **[done in versions 5.164 and 5.165: a second method, which passed the gate with twelve of twelve controls]** **A method that passes the gate.** What failed is sensitivity among distant members. Candidates, none tried: a null that keeps column and pair composition and not the composition of sequences, read beside this one; the count restricted to slowly changing columns; the agreement of the tree from one half of the columns with the tree from the other; and the full alignments in place of the curated seeds. Each is to be tried on the four controls first, and on constructed alignments before that.
 - **[done in version 5.163: Section 15.3 is corrected where it stood and the conjecture's standing no longer says strengthened]** **Line 12 and conjecture W7** lean on likeness without shared sequence as a sign of repeated arrival. This result says that such an absence is also what known descent looks like at a distance. The sections are not edited in this pass, which found the gap.
-- **[work] Seen and not read:** the hammerhead family of clue 12.7 crosses the threshold at the level read (1.52, 14 sequences).
+- **[done in version 5.165: under the second method RF00008 is not told at the level read, p 0.0133, and nested at 90 percent]** **Seen and not read:** the hammerhead family of clue 12.7 crosses the threshold at the level read (1.52, 14 sequences).
 
+
+## Q-038 after the second method (version 5.165)
+
+Eight of ten readable self-cleaving ribozyme families are nested at the level read, none is flat, two cannot be told. What it leaves:
+
+- **[work] Whether the type III hammerhead family of Rfam holds the sequences of obelisks and of viroids,** which decides whether the test says anything of clue 12.2's pair. The seed alignment names its members; the question is which of them are which. Not done: it was found while writing the consequence for the clues.
+- **[work] Whether `lee2023` reports a test of nestedness inside a cluster,** the last step of Q-038.
+- **[work] Whether thread T-12 ends for the families that are nested,** by the second half of its ender, or whether the limits stated in Q-038 keep it open. A decision of its own, in its own pass, as D-0042 was for thread T-08. Q-039's record still names Q-038 as a blocker.
+- **[work] The 70 percent level,** where the groups lose their nesting faster than the controls. It was counted and not read. A design for reading it would be written before it is run.
 
 ## Q-001 after the third test (version 5.97)
 

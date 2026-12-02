@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `salehiashtiani2001`. Found: spora
 ## What would end it
 
 It ends if a tree of the hammerhead sequences shows nested descent from one progenitor. Its authors state both readings.
+
+**Version 5.165:** the test of question Q-038 is not a tree and joins nothing. Of four hammerhead families two can be read at the level, type II nested and type III not told, so the ender above is not met.

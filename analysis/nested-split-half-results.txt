@@ -1,0 +1,209 @@
+Nested or flat, the second method (Q-038). Rfam seed alignments. Level read: no two sequences more than 80 percent identical.
+Statistic: mean rank, by one half of the columns, of each sequence's nearest neighbour by the other; 0.5 is chance, smaller is structure.
+4 cuts into halves, 300 shuffles, at most 100 sequences. Nested: p < 0.01.
+Flat within power: p >= 0.05, at least 80% of readable controls nested, and matched descents seen in at least 80% of draws.
+
+RF04191 Hairpin-meta2  [Gene; ribozyme;]  48 seed sequences, 330 columns, 48 base pairs  
+    90   14 sequences, 227 units, mean difference 0.25  mean rank 0.152 against 0.340 shuffled  p 0.0033  NESTED
+    80    5 sequences: too few to read
+    70    2 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF04190 Hairpin-meta1  [Gene; ribozyme;]  84 seed sequences, 474 columns, 27 base pairs  
+    90   65 sequences, 288 units, mean difference 0.50  mean rank 0.256 against 0.388 shuffled  p 0.0033  NESTED
+    80   62 sequences, 284 units, mean difference 0.50  mean rank 0.270 against 0.395 shuffled  p 0.0033  NESTED
+    70   46 sequences, 260 units, mean difference 0.51  mean rank 0.405 against 0.415 shuffled  p 0.3854  
+    verdict at the 80 percent level: NESTED
+
+RF00169 Bacteria_small_SRP  [Gene;]  261 seed sequences, 127 columns, 33 base pairs  CONTROL
+    90  100 sequences,  77 units, mean difference 0.49  mean rank 0.081 against 0.236 shuffled  p 0.0033  NESTED
+    80   58 sequences,  77 units, mean difference 0.52  mean rank 0.111 against 0.307 shuffled  p 0.0033  NESTED
+    70   36 sequences,  76 units, mean difference 0.53  mean rank 0.200 against 0.334 shuffled  p 0.0166  
+    verdict at the 80 percent level: NESTED
+
+RF00001 5S_rRNA  [Gene; rRNA;]  712 seed sequences, 230 columns, 34 base pairs  CONTROL
+    90  100 sequences,  97 units, mean difference 0.44  mean rank 0.082 against 0.427 shuffled  p 0.0033  NESTED
+    80  100 sequences,  98 units, mean difference 0.46  mean rank 0.132 against 0.464 shuffled  p 0.0033  NESTED
+    70   73 sequences,  97 units, mean difference 0.48  mean rank 0.221 against 0.478 shuffled  p 0.0033  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF00004 U2  [Gene; snRNA; splicing;]  208 seed sequences, 278 columns, 45 base pairs  NEW CONTROL
+    90  100 sequences, 189 units, mean difference 0.43  mean rank 0.087 against 0.398 shuffled  p 0.0033  NESTED
+    80   74 sequences, 184 units, mean difference 0.46  mean rank 0.125 against 0.427 shuffled  p 0.0033  NESTED
+    70   51 sequences, 181 units, mean difference 0.48  mean rank 0.221 against 0.431 shuffled  p 0.0033  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF00008 Hammerhead_3  [Gene; ribozyme;]  85 seed sequences, 85 columns, 17 base pairs  
+    90   21 sequences,  43 units, mean difference 0.40  mean rank 0.239 against 0.465 shuffled  p 0.0033  NESTED
+    80   14 sequences,  43 units, mean difference 0.42  mean rank 0.351 against 0.492 shuffled  p 0.0133  
+    70    8 sequences: too few to read
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF00163 Hammerhead_1  [Gene; ribozyme;]  29 seed sequences, 124 columns, 14 base pairs  
+    90   29 sequences, 106 units, mean difference 0.33  mean rank 0.282 against 0.368 shuffled  p 0.0133  
+    80   10 sequences: too few to read
+    70    5 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF02276 Hammerhead_II  [Gene; ribozyme;]  24 seed sequences, 81 columns, 17 base pairs  
+    90   20 sequences,  63 units, mean difference 0.35  mean rank 0.236 against 0.433 shuffled  p 0.0033  NESTED
+    80   14 sequences,  59 units, mean difference 0.36  mean rank 0.294 against 0.435 shuffled  p 0.0066  NESTED
+    70    5 sequences: too few to read
+    verdict at the 80 percent level: NESTED
+
+RF02275 Hammerhead_HH9  [Gene; ribozyme;]  33 seed sequences, 85 columns, 18 base pairs  
+    90   12 sequences,  66 units, mean difference 0.19  mean rank 0.409 against 0.496 shuffled  p 0.0963  
+    80    3 sequences: too few to read
+    70    1 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF00009 RNaseP_nuc  [Gene; ribozyme;]  116 seed sequences, 845 columns, 62 base pairs  MOVED CONTROL
+    90   91 sequences, 570 units, mean difference 0.52  mean rank 0.045 against 0.275 shuffled  p 0.0033  NESTED
+    80   70 sequences, 557 units, mean difference 0.54  mean rank 0.061 against 0.303 shuffled  p 0.0033  NESTED
+    70   43 sequences, 502 units, mean difference 0.56  mean rank 0.108 against 0.372 shuffled  p 0.0033  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF00017 Metazoa_SRP  [Gene;]  91 seed sequences, 412 columns, 120 base pairs  NEW CONTROL
+    90   24 sequences, 241 units, mean difference 0.43  mean rank 0.087 against 0.345 shuffled  p 0.0033  NESTED
+    80   18 sequences, 241 units, mean difference 0.46  mean rank 0.151 against 0.328 shuffled  p 0.0033  NESTED
+    70   13 sequences, 238 units, mean difference 0.50  mean rank 0.212 against 0.329 shuffled  p 0.0199  
+    verdict at the 80 percent level: NESTED
+
+RF00002 5_8S_rRNA  [Gene; rRNA;]  61 seed sequences, 207 columns, 25 base pairs  NEW CONTROL
+    90   39 sequences, 143 units, mean difference 0.35  mean rank 0.138 against 0.356 shuffled  p 0.0033  NESTED
+    80   24 sequences, 140 units, mean difference 0.38  mean rank 0.242 against 0.380 shuffled  p 0.0066  NESTED
+    70   13 sequences, 140 units, mean difference 0.44  mean rank 0.295 against 0.471 shuffled  p 0.0066  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF00003 U1  [Gene; snRNA; splicing;]  100 seed sequences, 203 columns, 46 base pairs  NEW CONTROL
+    90   33 sequences, 133 units, mean difference 0.44  mean rank 0.085 against 0.392 shuffled  p 0.0033  NESTED
+    80   20 sequences, 128 units, mean difference 0.48  mean rank 0.147 against 0.400 shuffled  p 0.0033  NESTED
+    70   11 sequences: too few to read
+    verdict at the 80 percent level: NESTED
+
+RF00023 tmRNA  [Gene;]  477 seed sequences, 954 columns, 119 base pairs  CONTROL
+    90  100 sequences, 551 units, mean difference 0.56  mean rank 0.080 against 0.333 shuffled  p 0.0033  NESTED
+    80  100 sequences, 576 units, mean difference 0.56  mean rank 0.062 against 0.233 shuffled  p 0.0033  NESTED
+    70  100 sequences, 604 units, mean difference 0.56  mean rank 0.088 against 0.218 shuffled  p 0.0033  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF00030 RNase_MRP  [Gene; ribozyme;]  66 seed sequences, 1213 columns, 74 base pairs  MOVED CONTROL
+    90   57 sequences, 820 units, mean difference 0.51  mean rank 0.151 against 0.239 shuffled  p 0.0033  NESTED
+    80   41 sequences, 811 units, mean difference 0.55  mean rank 0.141 against 0.291 shuffled  p 0.0033  NESTED
+    70   33 sequences, 803 units, mean difference 0.56  mean rank 0.176 against 0.323 shuffled  p 0.0033  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF00094 HDV_ribozyme  [Gene; ribozyme;]  33 seed sequences, 115 columns, 31 base pairs  
+    90    4 sequences: too few to read
+    80    2 sequences: too few to read
+    70    2 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF02682 HDV-F-prausnitzii  [Gene; ribozyme;]  48 seed sequences, 99 columns, 15 base pairs  
+    90   34 sequences,  72 units, mean difference 0.35  mean rank 0.192 against 0.421 shuffled  p 0.0033  NESTED
+    80   15 sequences,  69 units, mean difference 0.40  mean rank 0.280 against 0.480 shuffled  p 0.0033  NESTED
+    70    8 sequences: too few to read
+    verdict at the 80 percent level: NESTED
+
+RF02688 RAGATH-13  [Gene; ribozyme;]  20 seed sequences, 98 columns, 23 base pairs  
+    90   11 sequences: too few to read
+    80    6 sequences: too few to read
+    70    4 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF00011 RNaseP_bact_b  [Gene; ribozyme;]  114 seed sequences, 604 columns, 105 base pairs  MOVED CONTROL
+    90   72 sequences, 440 units, mean difference 0.35  mean rank 0.094 against 0.260 shuffled  p 0.0033  NESTED
+    80   44 sequences, 366 units, mean difference 0.37  mean rank 0.183 against 0.319 shuffled  p 0.0033  NESTED
+    70   24 sequences, 342 units, mean difference 0.38  mean rank 0.259 against 0.339 shuffled  p 0.0565  
+    verdict at the 80 percent level: NESTED
+
+RF00373 RNaseP_arch  [Gene; ribozyme;]  70 seed sequences, 721 columns, 82 base pairs  MOVED CONTROL
+    90   58 sequences, 522 units, mean difference 0.45  mean rank 0.023 against 0.287 shuffled  p 0.0033  NESTED
+    80   38 sequences, 481 units, mean difference 0.46  mean rank 0.042 against 0.376 shuffled  p 0.0033  NESTED
+    70   22 sequences, 489 units, mean difference 0.47  mean rank 0.060 against 0.373 shuffled  p 0.0033  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF00010 RNaseP_bact_a  [Gene; ribozyme;]  458 seed sequences, 996 columns, 114 base pairs  CONTROL
+    90  100 sequences, 532 units, mean difference 0.39  mean rank 0.072 against 0.329 shuffled  p 0.0033  NESTED
+    80  100 sequences, 530 units, mean difference 0.40  mean rank 0.107 against 0.319 shuffled  p 0.0033  NESTED
+    70   66 sequences, 464 units, mean difference 0.43  mean rank 0.218 against 0.336 shuffled  p 0.0033  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF02678 Hatchet  [Gene; ribozyme;]  155 seed sequences, 228 columns, 26 base pairs  
+    90   68 sequences, 172 units, mean difference 0.46  mean rank 0.147 against 0.231 shuffled  p 0.0066  NESTED
+    80   60 sequences, 172 units, mean difference 0.47  mean rank 0.189 against 0.254 shuffled  p 0.0565  
+    70   46 sequences, 171 units, mean difference 0.49  mean rank 0.248 against 0.407 shuffled  p 0.0033  NESTED
+    matched power: not measurable, 16 draws could be matched
+    verdict at the 80 percent level: CANNOT BE TOLD
+
+RF02679 Pistol  [Gene; ribozyme;]  47 seed sequences, 89 columns, 23 base pairs  
+    90   40 sequences,  63 units, mean difference 0.41  mean rank 0.294 against 0.490 shuffled  p 0.0033  NESTED
+    80   32 sequences,  62 units, mean difference 0.42  mean rank 0.335 against 0.487 shuffled  p 0.0033  NESTED
+    70   20 sequences,  61 units, mean difference 0.44  mean rank 0.517 against 0.492 shuffled  p 0.6944  
+    verdict at the 80 percent level: NESTED
+
+RF02681 Twister-sister  [Gene; ribozyme;]  113 seed sequences, 158 columns, 21 base pairs  
+    90   51 sequences,  89 units, mean difference 0.39  mean rank 0.161 against 0.385 shuffled  p 0.0033  NESTED
+    80   25 sequences,  83 units, mean difference 0.45  mean rank 0.254 against 0.405 shuffled  p 0.0033  NESTED
+    70   17 sequences,  79 units, mean difference 0.48  mean rank 0.409 against 0.426 shuffled  p 0.3854  
+    verdict at the 80 percent level: NESTED
+
+RF02684 Twister-P5  [Gene; ribozyme;]  215 seed sequences, 171 columns, 20 base pairs  
+    90  100 sequences, 105 units, mean difference 0.46  mean rank 0.312 against 0.465 shuffled  p 0.0033  NESTED
+    80  100 sequences, 102 units, mean difference 0.48  mean rank 0.338 against 0.471 shuffled  p 0.0033  NESTED
+    70   71 sequences, 120 units, mean difference 0.51  mean rank 0.429 against 0.483 shuffled  p 0.0066  NESTED
+    verdict at the 80 percent level: NESTED
+
+RF03160 twister-P1  [Gene; ribozyme;]  1613 seed sequences, 189 columns, 22 base pairs  
+    90  100 sequences, 119 units, mean difference 0.42  mean rank 0.234 against 0.420 shuffled  p 0.0033  NESTED
+    80  100 sequences, 100 units, mean difference 0.46  mean rank 0.374 against 0.455 shuffled  p 0.0033  NESTED
+    70  100 sequences, 135 units, mean difference 0.50  mean rank 0.486 against 0.473 shuffled  p 0.7575  
+    verdict at the 80 percent level: NESTED
+
+RF02685 RAGATH-5  [Gene; ribozyme;]  39 seed sequences, 59 columns, 12 base pairs  
+    90   23 sequences,  46 units, mean difference 0.27  mean rank 0.264 against 0.458 shuffled  p 0.0033  NESTED
+    80   11 sequences: too few to read
+    70    5 sequences: too few to read
+    verdict at the 80 percent level: too few sequences at the level read
+
+RF04188 Hovlinc  [Gene; ribozyme;]  74 seed sequences, 194 columns, 47 base pairs  
+    90   32 sequences, 134 units, mean difference 0.34  mean rank 0.099 against 0.353 shuffled  p 0.0033  NESTED
+    80   21 sequences, 134 units, mean difference 0.35  mean rank 0.249 against 0.445 shuffled  p 0.0033  NESTED
+    70    9 sequences: too few to read
+    verdict at the 80 percent level: NESTED
+
+=== Summary
+  RF04191 Hairpin-meta2              ribozyme       too few sequences at the level read  
+  RF04190 Hairpin-meta1              ribozyme       NESTED                               mean rank 0.270 against 0.395, p 0.0033
+  RF00169 Bacteria_small_SRP         control        NESTED                               mean rank 0.111 against 0.307, p 0.0033
+  RF00001 5S_rRNA                    control        NESTED                               mean rank 0.132 against 0.464, p 0.0033
+  RF00004 U2                         new control    NESTED                               mean rank 0.125 against 0.427, p 0.0033
+  RF00008 Hammerhead_3               ribozyme       CANNOT BE TOLD                       mean rank 0.351 against 0.492, p 0.0133
+  RF00163 Hammerhead_1               ribozyme       too few sequences at the level read  
+  RF02276 Hammerhead_II              ribozyme       NESTED                               mean rank 0.294 against 0.435, p 0.0066
+  RF02275 Hammerhead_HH9             ribozyme       too few sequences at the level read  
+  RF00009 RNaseP_nuc                 moved control  NESTED                               mean rank 0.061 against 0.303, p 0.0033
+  RF00017 Metazoa_SRP                new control    NESTED                               mean rank 0.151 against 0.328, p 0.0033
+  RF00002 5_8S_rRNA                  new control    NESTED                               mean rank 0.242 against 0.380, p 0.0066
+  RF00003 U1                         new control    NESTED                               mean rank 0.147 against 0.400, p 0.0033
+  RF00023 tmRNA                      control        NESTED                               mean rank 0.062 against 0.233, p 0.0033
+  RF00030 RNase_MRP                  moved control  NESTED                               mean rank 0.141 against 0.291, p 0.0033
+  RF00094 HDV_ribozyme               ribozyme       too few sequences at the level read  
+  RF02682 HDV-F-prausnitzii          ribozyme       NESTED                               mean rank 0.280 against 0.480, p 0.0033
+  RF02688 RAGATH-13                  ribozyme       too few sequences at the level read  
+  RF00011 RNaseP_bact_b              moved control  NESTED                               mean rank 0.183 against 0.319, p 0.0033
+  RF00373 RNaseP_arch                moved control  NESTED                               mean rank 0.042 against 0.376, p 0.0033
+  RF00010 RNaseP_bact_a              control        NESTED                               mean rank 0.107 against 0.319, p 0.0033
+  RF02678 Hatchet                    ribozyme       CANNOT BE TOLD                       mean rank 0.189 against 0.254, p 0.0565
+  RF02679 Pistol                     ribozyme       NESTED                               mean rank 0.335 against 0.487, p 0.0033
+  RF02681 Twister-sister             ribozyme       NESTED                               mean rank 0.254 against 0.405, p 0.0033
+  RF02684 Twister-P5                 ribozyme       NESTED                               mean rank 0.338 against 0.471, p 0.0033
+  RF03160 twister-P1                 ribozyme       NESTED                               mean rank 0.374 against 0.455, p 0.0033
+  RF02685 RAGATH-5                   ribozyme       too few sequences at the level read  
+  RF04188 Hovlinc                    ribozyme       NESTED                               mean rank 0.249 against 0.445, p 0.0033
+
+Controls of the first method called nested: 4 of 4 readable
+RNase P and RNase MRP, read by the first method as groups, called nested: 4 of 4 readable
+New controls called nested: 4 of 4 readable (of 4 named, 0 not used)
+Sensitivity on all readable controls: 1.00 (flat verdicts need 0.80)
+Ribozyme families taken by the rule: 16; readable at the level: 10; nested 8, flat within power 0, cannot be told 2

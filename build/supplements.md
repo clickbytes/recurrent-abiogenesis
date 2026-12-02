@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.165
+
+| Change | Cut |
+| --- | --- |
+| **Likeness inside a group joined by form is nested, for eight of ten self-cleaving ribozyme families that can be read** (Q-038 answered). The second method, committed before it read any family, calls all twelve RNAs that cells inherit nested, where the first called three of eight, and calls none of the ten families flat. This runs against the reading of Line 12 and conjecture W7, that a shared form without shared sequence is a sign of separate arrival, and is entered in Section 15.3 | against |
+| The result is thin where it is asked to be strong. Nested is not one origin, and an Rfam family is gathered by likeness. The nesting thins with distance: at 70 percent 2 of 6 families against 8 of 11 controls, and the weakest of the eight has half the effect of the median control. The hammerhead family of clue 12.7 is not told at the level read; the prediction that it would be called nested failed | for |
+| The consequence for clues 12.1, 12.2 and 12.7 is stated and applied to none. Clue 12.2 needs one more step, whether the type III family holds the sequences of both obelisks and viroids, which has not been looked at | neutral |
+
 #### Version 5.164
 
 | Change | Cut |
@@ -2450,7 +2458,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 | Access | **Q-034** Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity? | -- |
 
-14 of the 30 live questions need data alone. The 14 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+13 of the 29 live questions need data alone. The 14 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -5691,7 +5699,7 @@ Run as designed in version 5.154, on the file fetched after that version was com
 
 ### Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-12, T-13
+**Status:** answered · **Needs:** data · **Threads:** T-12, T-13
 
 #### The question
 
@@ -5724,8 +5732,8 @@ It is not a test of whether anything is young, and not a test of origin. A group
 
 - [x] One group chosen and the comparison set specified, before any computation (version 5.95 for the first method; version 5.164 for the second, where four families the first took for groups are moved to the controls)
 - [x] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking (version 5.95; again in version 5.164 for the second method)
-- [ ] The test run on the chosen group, and the result recorded whichever way it comes out
-- [ ] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
+- [x] The test run on the chosen group, and the result recorded whichever way it comes out (version 5.96 for the first method, which gave no verdict; version 5.165 for the second: eight of ten readable families nested)
+- [x] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested (version 5.165: stated, and applied to none; 12.2 needs one more step, of what the type III family holds)
 - [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
 
 #### Caveat
@@ -5860,6 +5868,57 @@ Written on 2 December 2026. The alignments are the file of version 5.96, the see
 - **S2.** More than half of the groups readable at the level are called nested: 0.55.
 - **S3.** The hammerhead family that crossed under the first method, RF00008, is called nested: 0.75.
 - **S4.** No group is flat within power: 0.85.
+
+#### Version 5.165: the result of the second method
+
+Run on 2 December 2026 on the seed alignments of Rfam 15.1, after the design and the program of version 5.164 had been committed and pushed, and on no earlier occasion; the saved run is `analysis/nested-split-half-results.txt`. Its self-test of thirteen constructed cases was run before it and passed. The rule, the controls and the groups are as written in version 5.164.
+
+**The controls, at the level read.** Twelve of twelve are called nested: 5S ribosomal RNA, bacterial RNase P of class A, transfer-messenger RNA and the small bacterial SRP RNA; RNase P of the nucleus, of bacteria of class B and of archaea, and RNase MRP; 5.8S ribosomal RNA, U1, U2 and the SRP RNA of animals. Eleven reach the smallest p-value that 300 shuffles can give, 0.0033; one, 5.8S ribosomal RNA, is at 0.0066. The first method called three of the eight it read. The sensitivity is 1.00, so the gate for a *flat* verdict was passed, and nothing was called flat.
+
+**The groups, at the level read.** Sixteen were taken by the rule; ten have twelve sequences or more at 80 percent; six do not.
+
+| Family | Sequences | Mean rank, observed against shuffled | p | Called |
+| --- | --- | --- | --- | --- |
+| Hairpin-meta1 | 62 | 0.270 against 0.395 | 0.0033 | nested |
+| Hammerhead type II (RF02276) | 14 | 0.294 against 0.435 | 0.0066 | nested |
+| HDV-F-prausnitzii (RF02682) | 15 | 0.280 against 0.480 | 0.0033 | nested |
+| Pistol | 32 | 0.335 against 0.487 | 0.0033 | nested |
+| Twister-sister | 25 | 0.254 against 0.405 | 0.0033 | nested |
+| Twister-P5 | 100 | 0.338 against 0.471 | 0.0033 | nested |
+| Twister-P1 | 100 | 0.374 against 0.455 | 0.0033 | nested |
+| Hovlinc | 21 | 0.249 against 0.445 | 0.0033 | nested |
+| Hammerhead type III (RF00008) | 14 | 0.351 against 0.492 | 0.0133 | cannot be told |
+| Hatchet | 60 | 0.189 against 0.254 | 0.0565 | cannot be told |
+
+Eight of ten are nested, none is flat within power, two cannot be told. The six not readable at the level are the hairpin of the second kind, the hammerhead of type I and its ninth form, the HDV ribozyme itself, and the two RAGATH families. Under the scoring written in version 5.164, more than half of the readable groups nested, the result for this question is **nested**.
+
+**The predictions of version 5.164.**
+
+- **S1, at least ten of twelve controls called nested: held**, twelve of twelve.
+- **S2, more than half of the readable groups nested: held**, eight of ten.
+- **S3, the hammerhead family RF00008 called nested: failed.** Its p is 0.0133 at the level read, short of the 0.01 the rule asks. At 90 percent, with 21 sequences, it is nested (0.0033); at 70 it has too few to read. Under the first method it crossed its threshold, which the gate then forbade reading. It is a case where the verdict depends on the level chosen, and the level was fixed beforehand.
+- **S4, no group flat within power: held.**
+
+**The forecast of version 5.92 for this question** is scored on that: nested, forecast 0.65, came out yes; cannot be told, 0.20, no; flat, 0.15, no.
+
+**Hatchet** is a case worth naming. It is nested at 90 percent (0.0066), not at 80 (0.0565), and nested at 70 (0.0033), a pattern that is not monotone. The matched power could not be measured for it, since only 16 draws of known descents could be made to differ from each other as its members do, where the rule asks for 20. So it stands as *cannot be told*, and the rule gave it no chance of being called flat.
+
+**What the result says.** In eight of ten self-cleaving ribozyme families that can be read at the level, the members that are no more than 80 percent alike are still nested: a neighbour by one half of the molecule is a neighbour by the other, more than shuffles that keep the form, the composition and the base pairs allow, at one chance in a hundred. Descent leaves that. So for those families the likeness among members is not flat. An argument from *they share only the form* to *they arose separately*, which is the direction of Line 12 and conjecture W7, gets no support from them, and the test could have given it support: it can call a family flat, and it saw all twelve known descents.
+
+**What it does not say.** Four limits, from the design and from the result.
+
+1. **Nested is not one origin.** The design said so before the run: it is evidence that some members of a family share a history. It does not rule out that a family holds several arrivals, each followed by descent, or variants of the form reached separately, each with its own preferences. A family of 100 sequences with p at the floor can hold two beginnings.
+2. **A family in a database is gathered by likeness.** An Rfam family is a set of sequences chosen to fit a model, and, as this project remembers and has not checked, extended by searching with models built from earlier members. A sequence found because it resembles an earlier member is nested with it by the way it was found. The null keeps the form, the composition and the pairs; it cannot keep how the set was collected, and nothing here says how much of the nesting that accounts for. The first method had the same difficulty.
+3. **The leak.** On constructed independent sequences of two extreme compositions the method calls nested 4 times in 70 where 1 in 100 is promised. Eight verdicts of ten at p below 0.01 are far above what that leak gives, and it still applies to each.
+4. **The level is a choice and the answer moves with it.** Counted from the saved run, though not read for any verdict, at 70 percent the groups are nested in 2 of the 6 that can be read, and the controls in 8 of the 11. Twister-P1, with 100 sequences no more than 70 percent alike, has a mean rank of 0.486 against 0.473, no structure at all. At 80 percent the effect of the groups is also smaller: **added after the result was seen,** the gap between the shuffled and the observed mean rank has a median of 0.146 over the eight nested groups, against 0.204 over the twelve controls, and the weakest group, Twister-P1, has 0.081. So the nesting that is seen is real at the level and thin, and it thins faster with distance than the nesting of the RNAs that every cell inherits. That is the horizon of Section 14.1 once more, and it is read here only as a limit on what the 80 percent result can say about members further apart.
+
+**Consequence for the three clues, stated and not applied.**
+
+- **Clue 12.1** is graded 0 and is about what a random pool returns. A nested likeness among natural members does not touch it.
+- **Clue 12.7**, graded 0, ends, by its own words, if a tree of the hammerhead sequences shows nested descent from one progenitor. This test is not a tree and joins nothing: it reads each family by itself. Of four hammerhead families, two can be read at the level, type II nested and type III not told, and two have too few sequences. So the ender is **not met**, and not shown to be unmeetable.
+- **Clue 12.2**, graded 1, ends if the hammerheads of obelisks and of viroids are shown related by descent. The test asks about the members of one family. **Whether the type III family holds the sequences of obelisks and of viroids has not been looked at**, and without it the test says nothing of the clue's pair. That is a step of its own, entered in the working list, and the clue is not regraded here.
+
+**What is left of this question.** One step: whether `lee2023` already reports it. The question is marked answered with that step unchecked.
 
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 

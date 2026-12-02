@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.165
+
+| Change | Cut |
+| --- | --- |
+| **Likeness inside a group joined by form is nested, for eight of ten self-cleaving ribozyme families that can be read** (Q-038 answered). The second method, committed before it read any family, calls all twelve RNAs that cells inherit nested, where the first called three of eight, and calls none of the ten families flat. This runs against the reading of Line 12 and conjecture W7, that a shared form without shared sequence is a sign of separate arrival, and is entered in Section 15.3 | against |
+| The result is thin where it is asked to be strong. Nested is not one origin, and an Rfam family is gathered by likeness. The nesting thins with distance: at 70 percent 2 of 6 families against 8 of 11 controls, and the weakest of the eight has half the effect of the median control. The hammerhead family of clue 12.7 is not told at the level read; the prediction that it would be called nested failed | for |
+| The consequence for clues 12.1, 12.2 and 12.7 is stated and applied to none. Clue 12.2 needs one more step, whether the type III family holds the sequences of both obelisks and viroids, which has not been looked at | neutral |
+
 #### Version 5.164
 
 | Change | Cut |
