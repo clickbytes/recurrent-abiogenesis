@@ -17,6 +17,8 @@ python analysis/obelisk_delta_count.py --self-test
 
 **What was fetched.** Nineteen read files of the ten runs, 5.80 GB, on 2 December 2026, by `python analysis/obelisk_fetch_count.py --element delta --work DIR` with the ten runs named in `analysis/obelisk_delta_count.py`. `files.tsv` gives size and MD5 of each as fetched beside the archive's own, and they agree for all nineteen. Thirteen attempts ended short or were refused by the archive and were repeated whole, never resumed. One run, SRR5949389, has a single read file in the archive and is counted on it. The read files are not kept here; the reads that hold a 31-mer of the element are, in `matching/`, and `results.txt` is the saved run.
 
+**Added in version 5.123.** `batch.tsv` is five columns of the cohort's metadata table, `metadata/hmp2_metadata_2018-08-20.csv` at `https://g-227ca.190ebd.75bc.data.globus.org/ibdmdb/` (9,074,342 bytes, SHA-256 `656b7bd97660ddb875548805e30bede31f2d1208293f7170d2d5755e33862ec9`, fetched again on 2 December 2026): for each of its 835 metatranscriptome rows the sample, the participant, the laboratory's identifier, the date the sample was received and the number of the order it was processed under. Written by `python analysis/obelisk_delta_count.py --reduce-batch FILE.csv`; its SHA-256 is `6b8b76c6f649590d3a02c7ed1ae81d6463c2b6ee656c239371a44572255862a8`. `neighbours.tsv`, written by `--batch`, names the other donors' samples received on the same date under the same order as the sample of the appearance.
+
 | File | SHA-256 |
 | --- | --- |
 | `matching/SRR5949168_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |

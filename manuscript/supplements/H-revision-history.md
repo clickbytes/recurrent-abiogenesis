@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.123
+
+| Change | Cut |
+| --- | --- |
+| **Version 5.122 said that whether two samples were prepared together could not be learned from here, and it can** (Q-001). The cohort's public metadata gives the order and the date of receipt of every sample. A test is designed before any sample's values are read: the other donors' samples received with the sample of the appearance are to be counted for the element, and the appearance is withdrawn if two or more hold 20 fragments or more. Four expectations are on record | neutral |
+
 #### Version 5.122
 
 | Change | Cut |

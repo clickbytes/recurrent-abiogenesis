@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **40 questions are open**, with 146 of their 197 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
+- **40 questions are open**, with 147 of their 198 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 25 | 88 |
+| data | public data, published literature, or this repository itself | 25 | 89 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -229,6 +229,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 - Not done:
   - Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
   - Detection floor measured by matched-matrix spike-in dilution
+  - The appearance of the second element tested against an artefact of preparation: the other samples received with it, counted (criterion fixed in version 5.123)
   - Per-visit catalogue built with the circularity and strand-co-occurrence detector
   - Appearance and loss rates fitted with detection probability as a separate parameter
   - Each appearance tested for a precursor that itself replicated

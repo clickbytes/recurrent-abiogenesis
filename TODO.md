@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.122**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.123**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1343,4 +1343,4 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 ## After the reads of the second element (version 5.122)
 
 - **[work] The second element in the other 102 donors.** It was counted in the two donors it was assembled in. The first element is in seven donors by its reads and was assembled in four, so donors that hold the second below what assembly sees are to be expected and were not looked for. Without them there is no denominator and no rate.
-- **[access] Whether the two samples of 23 December 2014 were prepared together.** The batch of a sample is not in the archive's table held here; the cohort's own metadata may have it.
+- ~~**[access] Whether the two samples of 23 December 2014 were prepared together.** The batch of a sample is not in the archive's table held here; the cohort's own metadata may have it.~~ **[work, designed in version 5.123]** It has the order and the date of receipt. Expected and not yet run: `python analysis/obelisk_delta_count.py --batch`, then the neighbours fetched and counted.

@@ -32,6 +32,17 @@ What this cannot show
 
     python analysis/obelisk_delta_count.py              the result
     python analysis/obelisk_delta_count.py --self-test  constructed cases, labelled as such
+
+Added in version 5.123, for the question of whether the appearance is an artefact of preparation: the
+cohort's metadata table names, for each metatranscriptome, the order it was processed under and the date
+the sample was received.
+
+  obelisk-appearance/reads-delta/batch.tsv        five columns of that table, every metatranscriptome
+  obelisk-appearance/reads-delta/neighbours.tsv   the other donors' samples received on the same date under
+                                                  the same order as the sample of the appearance
+
+    python analysis/obelisk_delta_count.py --batch                 what the table says of the ten runs; writes neighbours.tsv
+    python analysis/obelisk_delta_count.py --reduce-batch FILE.csv write batch.tsv from the cohort's metadata table
 """
 import io
 import math
@@ -57,6 +68,109 @@ RUNS = [("SRR5949389", "4016", "2014-11-12", "before the first assembly"),
         ("SRR5949419", "4022", "2014-12-23", "assembled: the only one"),
         ("SRR5949183", "4022", "2015-02-04", "after the assembly"),
         ("SRR5949365", "4022", "2015-05-14", "after the assembly")]
+
+
+BATCH = os.path.join(DATA, "batch.tsv")
+NEIGHBOURS = os.path.join(DATA, "neighbours.tsv")
+BATCH_COLUMNS = ("site_sub_coll", "Participant ID", "External ID", "date_of_receipt", "PDO Number")
+THE_APPEARANCE = "SRR5949419"   # donor 4022, 23 December 2014
+ITS_PAIR = "SRR5949418"         # donor 4016, the same date
+MOST = 12                       # at most this many neighbours are fetched, drawn by a seeded rule if there are more
+SEED = 20261202
+
+
+def reduce_batch(csv_path):
+    """Write batch.tsv from the cohort's metadata table: for every metatranscriptome, the sample, the
+    participant, the laboratory's identifier, the date the sample was received and the number of the order
+    it was processed under."""
+    import csv
+    with io.open(csv_path, encoding="utf-8", errors="replace", newline="") as fh:
+        rows = list(csv.reader(fh))
+    head = rows[0]
+    at = [head.index(c) for c in BATCH_COLUMNS]
+    kind = head.index("data_type")
+    out = sorted(tuple(r[i].strip() for i in at) for r in rows[1:] if r[kind] == "metatranscriptomics")
+    io.open(BATCH, "w", encoding="utf-8", newline="\n").write(
+        "\t".join(BATCH_COLUMNS) + "\n" + "\n".join("\t".join(r) for r in out) + "\n")
+    print("wrote %d rows to %s" % (len(out), os.path.relpath(BATCH, os.path.dirname(HERE))))
+    return 0
+
+
+def batches():
+    """{run: (order, date received, donor, date collected)} for the cohort's metatranscriptomes, and the runs
+    the metadata table has no row for. A run's sample is its alias without the suffix _MTX."""
+    import obelisk_appearance as oa
+    with io.open(BATCH, encoding="utf-8") as fh:
+        rows = [l.rstrip("\n").split("\t") for l in fh if l.strip()]
+    by_sample = {}
+    for r in rows[1:]:
+        by_sample.setdefault(r[0], set()).add((r[4], r[3]))
+    out, missing = {}, []
+    for r in oa.read_tsv(os.path.join(oa.DATA, "ena_read_run.tsv")):
+        if r["library_source"] != "METATRANSCRIPTOMIC":
+            continue
+        sample = r["sample_alias"].split("_")[0]
+        found = by_sample.get(sample, set())
+        if len(found) != 1:
+            missing.append(r["run_accession"])
+            continue
+        order, received = list(found)[0]
+        out[r["run_accession"]] = (order, received, oa.donor_of(r["sample_alias"]), r["collection_date"])
+    return out, missing
+
+
+def neighbours_of(table, run, exclude_donors):
+    """The other runs processed under the same order and received on the same date as `run`, of other donors."""
+    key = table[run][:2]
+    return sorted(r for r, v in table.items() if v[:2] == key and v[2] not in exclude_donors and r != run)
+
+
+def batch_report():
+    """What the cohort's metadata says of the preparation of the ten runs, and which other samples were
+    received on the same date under the same order as the sample of the appearance. Writes neighbours.tsv."""
+    import random
+    if not os.path.isfile(BATCH):
+        raise SystemExit("%s is missing; make it with --reduce-batch METADATA.csv" % os.path.relpath(BATCH, os.path.dirname(HERE)))
+    table, missing = batches()
+    orders = {}
+    for run, v in table.items():
+        orders[v[0]] = orders.get(v[0], 0) + 1
+    print("Metatranscriptomes of the cohort with one row in the metadata table: %d; without, or with two that differ: %d."
+          % (len(table), len(missing)))
+    print("Orders they were processed under: %d, holding %s samples." % (len(orders), ", ".join(str(n) for n in sorted(orders.values()))))
+    print("\n  run         donor  collected   received    order")
+    for run, donor, day, role in RUNS:
+        v = table.get(run)
+        print("  %s  %s   %s  %-10s  %-12s %s" % (run, donor, day, v[1] if v else "?", v[0] if v else "?", role))
+    a, b = table.get(THE_APPEARANCE), table.get(ITS_PAIR)
+    if a is None or b is None:
+        raise SystemExit("the metadata table has no single row for one of the two samples of the shared date")
+    print("\nThe two samples of 23 December 2014: the same order %s, the same date of receipt %s."
+          % ("yes" if a[0] == b[0] else "NO", "yes" if a[1] == b[1] else "NO"))
+    first = dict((r[0], table.get(r[0])) for r in RUNS if r[2] == "2014-11-12")
+    pair = list(first.values())
+    if len(pair) == 2 and None not in pair:
+        print("The two samples of 12 November 2014: the same order %s, the same date of receipt %s."
+              % ("yes" if pair[0][0] == pair[1][0] else "NO", "yes" if pair[0][1] == pair[1][1] else "NO"))
+    near = neighbours_of(table, THE_APPEARANCE, {"4016", "4022"})
+    print("Other donors' samples received on that date under that order: %d." % len(near))
+    chosen = near if len(near) <= MOST else sorted(random.Random(SEED).sample(near, MOST))
+    if len(near) > MOST:
+        print("More than %d, so %d are drawn by a seeded rule." % (MOST, MOST))
+    io.open(NEIGHBOURS, "w", encoding="utf-8", newline="\n").write(
+        "run\tdonor\tcollected\treceived\torder\n" + "".join("%s\t%s\t%s\t%s\t%s\n" % (r, table[r][2], table[r][3], table[r][1], table[r][0]) for r in chosen))
+    for r in chosen:
+        print("  %s  donor %s  collected %s" % (r, table[r][2], table[r][3]))
+    return 0
+
+
+def neighbours():
+    """[(run, donor, date collected)] from neighbours.tsv, or nothing if the file is not there."""
+    if not os.path.isfile(NEIGHBOURS):
+        return []
+    with io.open(NEIGHBOURS, encoding="utf-8") as fh:
+        rows = [l.rstrip("\n").split("\t") for l in fh if l.strip()]
+    return [(r[0], r[1], r[2]) for r in rows[1:]]
 
 
 def members():
@@ -107,7 +221,10 @@ def report():
     have = sorted((r["run"], r["mate"]) for r in rows)
     one_file = dict((run, "the archive holds one read file for this run") for run in {r["run"] for r in rows}
                     if [m for rr, m in have if rr == run] == ["1"])
-    want = sorted((run, mate) for run, _, _, _ in RUNS for mate in (("1",) if run in one_file else ("1", "2")))
+    near = neighbours()
+    counted_near = [n for n in near if any(run == n[0] for run, _ in have)]
+    want = sorted((run, mate) for run in [r[0] for r in RUNS] + [n[0] for n in counted_near]
+                  for mate in (("1",) if run in one_file else ("1", "2")))
     if have != want:
         raise SystemExit("files.tsv and the runs to be counted differ: %s" % sorted(set(have) ^ set(want)))
     seed_set = seeds()
@@ -150,6 +267,19 @@ def report():
             print(line)
             later = [s for s in series[first + 1:]]
             print("      after it: %s" % (", ".join("%s %d" % (s[0], s[pick]) for s in later) if later else "no later sample"))
+    if near:
+        print("\nOther donors' samples received on the same date under the same order as the sample of the appearance")
+        print("(neighbours.tsv, written by --batch): %d named, %d counted." % (len(near), len(counted_near)))
+        print("  run         donor  collected   reads      mates kept   fragments  the element's own")
+        for run, donor, day in counted_near:
+            mates, fragments, weakest = orc.count(run, seed_set, DATA, one_file)
+            mine = set()
+            for mate in ("1", "2"):
+                path = os.path.join(DATA, "matching", "%s_%s.txt" % (run, mate))
+                if os.path.exists(path):
+                    mine |= own(path, seed_set)
+            print("  %s  %s   %s  %-9d  %-11s  %-9d  %d"
+                  % (run, donor, day, reads[run], "/".join("-" if m is None else str(m) for m in mates), fragments, len(mine)))
     return 0
 
 
@@ -171,6 +301,9 @@ def self_test():
               ("no fragment in any sample is no detection", verdicts([("2015-01-01", 0), ("2015-02-01", 0)]) == (None, "never detected")),
               ("a read wholly of the element is its own, and one that shares five 31-mers with it is not",
                kept == {"a"} and orc.element_kmers(mixed, seed_set) == 5),
+              ("the neighbours of a sample are the other donors' samples of the same order and date of receipt",
+               neighbours_of({"a": ("P1", "d1", "1", "x"), "b": ("P1", "d1", "2", "x"), "c": ("P1", "d2", "3", "x"),
+                              "d": ("P2", "d1", "4", "x"), "e": ("P1", "d1", "1", "y"), "f": ("P1", "d1", "5", "x")}, "a", {"1"}) == ["b", "f"]),
               ("the ten runs are five of each donor, in order of date",
                [r[1] for r in RUNS] == ["4016"] * 5 + ["4022"] * 5 and all(RUNS[i][2] < RUNS[i + 1][2] for i in (0, 1, 2, 3, 5, 6, 7, 8)))]
     for label, ok in checks:
@@ -183,4 +316,10 @@ def self_test():
 if __name__ == "__main__":
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-    sys.exit(self_test() if "--self-test" in sys.argv else report())
+    if "--self-test" in sys.argv:
+        sys.exit(self_test())
+    if "--reduce-batch" in sys.argv:
+        sys.exit(reduce_batch(sys.argv[sys.argv.index("--reduce-batch") + 1]))
+    if "--batch" in sys.argv:
+        sys.exit(batch_report())
+    sys.exit(report())
