@@ -7,7 +7,7 @@ The steps are ordered by cost. The first seven use data that already exist.
 
 ![The search programme](figures/figure-07-programme.svg)
 
-**Figure 7.** The search programme. Sixteen steps. Those needing only public data are steps 1 to 7, 11, 12, 13 and 16; the rest need a laboratory or field access. Step 11 is the one to mark, not step 1: dating a clade no longer decides how the others are weighted, because the horizon calculated in Section 14.1 means a young clade is produced by one old origin as readily as by a recent one. What a measured appearance rate decides, nothing else in the programme does. From version 5.101 step 1 has no hit of its own (D-0037).
+**Figure 7.** The search programme. Sixteen steps. Those needing only public data are steps 1 to 7, 11, 12, 13 and 16; the rest need a laboratory or field access. Step 11 is the one to mark, not step 1: dating a clade no longer decides how the others are weighted, because the horizon calculated in Section 14.1 means a young clade is produced by one old origin as readily as by a recent one. What a measured appearance rate decides, nothing else in the programme does. From version 5.101 step 1 has no hit of its own (D-0037). From version 5.108: a measured appearance rate decides between the paper's two pictures only where every element is catalogued and the share of arrivals with a recognisable relative has been calibrated (Q-049).
 
 | Step | What to do | A hit would be | Serves |
 | --- | --- | --- | --- |
@@ -29,6 +29,23 @@ The steps are ordered by cost. The first seven use data that already exist.
 | 16 | Audit the primary de novo literature for the three distinctions of Q12. | Most papers stating none of the three, which would explain an unresolved forty-year dispute. | W23 |
 
 Steps 1, 2 and 3 are the ones we would run first. All three can be done with public sequence data and a modest laboratory, and between them they settle whether the entities the hypothesis points to are ~~young,~~ unparented and ceiling-bound, or none of those things. **Version 5.101 (D-0037):** *young* is no longer among them, because at the rates this paper holds it is true of every clade that can be dated. One comparison inside step 2 needs no laboratory ~~and has not been run for this paper~~ **and has been run (corrected in version 5.102):** against the known satellites, then against the helper virus and four assemblies of the host species, all reported in Section 23.1. It was a close match to an existing satellite, and the case is closed as descent. The satellite that appeared in 2009 is deposited as DQ975201, and its distance from each known satellite, from the helper virus and from the host genome can be computed in an afternoon. A close match to an existing satellite along its whole length would close the case as descent. A mosaic of host segments would make it the first natural candidate for the rule of Section 4.3.
+
+**Added in version 5.108: which of these steps can tell the paper's two pictures apart** (question Q-049). The two pictures are that beginnings are frequent and get stuck, and that they were few and long ago. The steps were chosen one at a time, and what each could tell was found afterwards; this was asked of them together, before any more data are fetched.
+
+| Step | Can it tell the two pictures apart | Why, or what it would need |
+| --- | --- | --- |
+| Step 1 | no | at the rates this paper holds, every clade that can be dated is young under both (D-0037) |
+| Step 2 | only within about two centuries of an origin, and only for the host that was searched | the threshold cannot find an older precursor, however real (D-0037) |
+| Step 10 | yes, as a matter of amount | controls of several times the tests' exposure, and three to eight beginnings expected in the exposure that is run; thirty to fifty where three things are carried in for every one that begins |
+| Step 11, as it has been run | no | it follows an element whose sequence was known in advance, and the appearance of such an element is an arrival or a return under both |
+| Step 11, with every circular RNA catalogued at each visit | only through a calibration | how often an arriving lineage has a recognisable relative has to be estimated first, on a hundred known lineages at the least; with twenty, nothing short of one beginning for every arrival is told, and no number of appearances lifts that ceiling |
+| Steps 3 to 9 and 12 to 16 | not asked | they serve other conjectures than the one that sets beginnings against arrivals |
+
+Two measurements made outside the numbered steps cannot tell them apart either: whether likeness among the distant members of a group is nested or flat, where the one method tried does not see descent that is known (Q-038); and which organisms come and go with an element, which bears on what appeared and not on which picture holds (Q-017).
+
+**One thing this shows about step 11 that is not repaired here.** Its hit is *any non-zero appearance rate*. Lineages arrive under both pictures, so that hit is met by arrivals alone, as the hits of steps 1 and 2 were met by a rate and an age. Restating it is a decision for a pass of its own.
+
+**So no measurement the programme has in hand tells the two pictures apart.** The order of work that follows is the calibration first: how often a lineage that is known has a relative that would still be recognised if it were hidden. Nothing is to be fetched for step 11 before it.
 
 ### 18.2 Where
 

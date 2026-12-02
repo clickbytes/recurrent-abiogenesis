@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.108
+
+| Change | Cut |
+| --- | --- |
+| **Section 18.1 now says, beside its table of steps, which of them can tell the paper's two pictures apart** (the result of Q-049, versions 5.105 and 5.106). Steps 1 and 11 as run cannot; step 2 only within about two centuries and for the host searched; step 10 with controls several times its size; step 11 with a full catalogue only through a calibration that has not been made. No measurement the programme has in hand tells the pictures apart, and the section says that the calibration comes before any further fetching | against |
+| **The hit of step 11, any non-zero appearance rate, is met by arrivals under both pictures.** Found in this pass and not repaired in it: restating a criterion is a decision of its own | against |
+
 #### Version 5.107
 
 | Change | Cut |

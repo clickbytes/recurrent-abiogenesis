@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.108
+
+| Change | Cut |
+| --- | --- |
+| **Section 18.1 now says, beside its table of steps, which of them can tell the paper's two pictures apart** (the result of Q-049, versions 5.105 and 5.106). Steps 1 and 11 as run cannot; step 2 only within about two centuries and for the host searched; step 10 with controls several times its size; step 11 with a full catalogue only through a calibration that has not been made. No measurement the programme has in hand tells the pictures apart, and the section says that the calibration comes before any further fetching | against |
+| **The hit of step 11, any non-zero appearance rate, is met by arrivals under both pictures.** Found in this pass and not repaired in it: restating a criterion is a decision of its own | against |
+
 #### Version 5.107
 
 | Change | Cut |
@@ -5207,7 +5214,8 @@ Open. The model, the two designs to be simulated and what is expected of them ar
 - [x] The two pictures written as a model with parameters, and the designs to be simulated named (version 5.105)
 - [x] The simulation run, and its tables set beside what was expected (version 5.106: three of four expectations held in whole or in part, one failed)
 - [ ] The calibration that the first design needs, specified against a real database: which known lineages, hidden how
-- [ ] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own
+- [x] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own (version 5.108)
+- [ ] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; a decision for its own pass)
 
 #### Caveat
 
