@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.143. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.144. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -5713,6 +5713,32 @@ Version 5.140 read the proposals behind the three changes at the realm and left 
 **What this adds.** With version 5.140, the documents name a source outside viruses for the founding genes of two of the realms as first made, Monodnaviria and Varidnaviria, and in both it is a plasmid or a protein of a cell. For Riboviria what is said is that its core is one group and ancient. For Duplodnaviria and Adnaviria nothing was found, in a search and not a reading. Nowhere in these documents is a realm said to have begun from anything that was not already a replicator or a gene.
 
 **One sentence that bears on another line.** The document for Adnaviria opens: "Filamentous viruses infect hosts in all three domains of life but, despite overall similar morphology, virions of these viruses are built from unrelated capsid proteins with different structural folds". The same form, from proteins that are not related: Line 13's point about filing by form, again from the committee.
+
+#### Four of the documents read through, and what the search had missed (version 5.144)
+
+Versions 5.140 and 5.141 searched eight of the committee's documents and did not read them through. Four are now read: the two that made the realms for which the search had found nothing, Duplodnaviria and Adnaviria, the one that made the realm of the deltaviruses, and the one that abolished the order of tailed phages. *Read* here means every paragraph of 120 characters or more; the shorter lines are headings, form fields and list items, and no figure or spreadsheet was opened.
+
+**The search had missed the sentence that matters most for clue 4.1, and it cuts the other way.** Of Adnaviria, version 5.141 recorded *not said in the sentences found*. Read through, the document says of the capsid protein that defines the realm that it has a fold "thus far, not observed in any other proteins", that the members of the realm "do not appear to be evolutionarily related to other known archaeal, bacterial, or eukaryotic viruses", and that the realm is proposed "given the lack of detectable relationship with other viruses". The search looked for words of origin and ancestry; this is a statement of an absence, and it used none of them. So for one realm of the ten the document does not name a source for the founding protein and says that none is known: no protein of a cell and no protein of another virus has that fold, as of 2020.
+
+**Duplodnaviria.** Nothing is said of where its capsid protein came from, which is what the search found. The realm rests on "the absence of shared properties between these viruses and any other virus group", and the document calls itself "an operational move to formalize the obvious evolutionary relationship between Caudovirales and Herpesvirales based on a common VHG."
+
+**The realm of the deltaviruses.** The document names no source either. It describes the genome as "reminiscent of those of viroids but encodes a protein that binds the genomic RNA forming a ribonucleoprotein complex", and gives as the ground for a realm that "HDV is not related to any other classified negative-sense RNA virus (Riboviria: Negarnaviricota) or any other classified virus."
+
+**The abolition of the order of tailed phages.** It adds to what version 5.140 quoted that a tree built from whole proteomes "shows that neither the morphology-based families, nor the order Caudovirales, are monophyletic", and that viruses of archaea fall among the phages in it because "at the root of the tree, no groups of viruses share any protein orthologues".
+
+**Where the ten realms now stand on the consequence clue 4.1 names,** which is where a realm's founding genes came from, by the documents that made or divided them:
+
+| What the documents say | Realms |
+| --- | --- |
+| A source outside viruses is named: plasmids, or proteins of cells | Floreoviria, and Monodnaviria as first made; Varidnaviria and Singelaviria |
+| Replication genes taken from plasmids more than once; the source of the genes that define the realm is not named | Efunaviria, Pleomoviria |
+| No source named; the group is said to be unrelated to other viruses | Volvereviria, Duplodnaviria, Ribozyviria |
+| No source named, and the fold of the defining protein is said to be seen in no other protein | Adnaviria |
+| Said to be one group and ancient; no source outside viruses in the sentences found, in a document searched and not read through | Riboviria |
+
+**Which way this cuts.** Version 5.141 wrote that the consequence had come out the standard way where the documents speak. That stands for three of the ten realms that now exist, and for Monodnaviria as it was first made. For five the documents trace no source for the genes that define the realm, of one they say it is a single ancient group, and for one they report an absence. A protein fold seen nowhere else is what the hypothesis would expect of a beginning; it is also what the standard view expects of a protein that has changed past recognition, or whose relatives have not been sampled, and the document claims neither. It is the first sentence in these documents that the standard explanation of clue 4.1 does not already hold.
+
+**Still searched and not read through:** the documents that made Riboviria, Varidnaviria and Monodnaviria, and the one that promoted the family Autographiviridae.
 
 ### Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
 

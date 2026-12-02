@@ -6,9 +6,9 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 47 |
+| `full text` | 51 |
 | `abstract` | 156 |
-| `search extract` | 21 |
+| `search extract` | 17 |
 | `secondary` | 24 |
 | `unstated` | 29 |
 
@@ -31,7 +31,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`gholamalipour2018`** — 3' end additions by T7 RNA polymerase are RNA self-templated, distributive and diverse in character-RNA-Seq analyses `[secondary]`
 - **`miuvig2019`** — Minimum Information about an Uncultivated Virus Genome (MIUViG) `[search extract]`
 - **`ictvprop2019varidnaviria`** — Taxonomy proposal 2019.003G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.003G.zip `[search extract]`
-- **`ictvprop2019duplodnaviria`** — Taxonomy proposal 2019.004G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.004G.zip `[search extract]`
+- **`ictvprop2019duplodnaviria`** — Taxonomy proposal 2019.004G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.004G.zip `[full text]`
 - **`ictvprop2019monodnaviria`** — Taxonomy proposal 2019.005G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.005G.zip `[search extract]`
 - **`dmiqe2020`** — The digital {MIQE} guidelines update: minimum information for publication of quantitative digital {PCR} experiments for 2020 `[secondary]`
 - **`mizuuchi2020`** — Structural transition of replicable RNAs during in vitro evolution with Qβ replicase `[secondary]`
@@ -53,7 +53,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`zetabetaviroid2026`** — Experimental characterization of zeta viruses and discovery of betaviroid-like RNAs expand the diversity of coding circular RNA replicons `[abstract]`
 - **`abrahao2018`** — Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749. `[abstract]`
 - **`abreu2007`** — Abreu, F. et al. (2007). Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment. Int. J. Syst. Evol. Microbiol. 57, 1318-1322. DOI 10.1099/ijs.0.64857-0. (Abstract only.) `[abstract]`
-- **`ictvprop2021caudovirales`** — Taxonomy proposal 2021.001B to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2021.001B.R.abolish_Caudovirales.zip `[search extract]`
+- **`ictvprop2021caudovirales`** — Taxonomy proposal 2021.001B to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2021.001B.R.abolish_Caudovirales.zip `[full text]`
 - **`agrawal2024`** — Did the exposure of coacervate droplets to rain make them the first stable protocells? `[full text]`
 - **`aguerayarcas2024`** — Aguera y Arcas, B. et al. (2024). Computational life: how well-formed, self-replicating programs emerge from simple interaction. Preprint. `[abstract]`
 - **`aguilarrangel2023`** — High-resolution mapping reveals the mechanism and contribution of genome insertions and deletions to {RNA} virus evolution `[search extract]`
@@ -125,7 +125,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`hajimorad2009`** — Hajimorad, M. R., Ghabrial, S. A. and Roossinck, M. J. (2009). De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts. Arch. Virol. 154, 137-140.
 - **`halfmann2012`** — Halfmann, R. et al. (2012). Prions are a common mechanism for phenotypic inheritance in wild yeasts. Nature 482, 363-368. (dagger) `[full text]`
 - **`harada2026`** — Harada, R. et al. (2026). Sukunaarchaeum mirabile and the limit of genome reduction. (dagger)
-- **`ictvprop2020ribozyviria`** — Taxonomy proposal 2020.012D to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2020.012D.R.Ribozyviria.zip `[search extract]`
+- **`ictvprop2020ribozyviria`** — Taxonomy proposal 2020.012D to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2020.012D.R.Ribozyviria.zip `[full text]`
 - **`herron2019`** — Herron, M. D. et al. (2019). De novo origins of multicellularity in response to predation. Sci. Rep. 9, 2328. `[abstract]`
 - **`hess2021`** — Hess, B. L. et al. (2021). Lightning strikes as a major facilitator of prebiotic phosphorus reduction on early Earth. Nat. Commun. 12, 1535. `[full text]`
 - **`heuer2020`** — Heuer, V. B. et al. (2020). Temperature limits to deep subseafloor life in the Nankai Trough subduction zone. Science 370, 1230-1234. `[abstract]`
@@ -163,7 +163,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`koonin2010`** — Koonin, E. V. and Wolf, Y. I. (2010). The common ancestry of life. Biol. Direct 5, 64.
 - **`kretsch2025`** — Kretsch, R. C. et al. (2025). Naturally ocurring large RNA nanostructures. (dagger) `[abstract]`
 - **`ictvprop2025monodnaviria`** — Taxonomy proposal 2025.002G.Monodnaviria_reorg_4nr to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2025.002G.Monodnaviria_reorg_4nr.zip `[full text]`
-- **`ictvprop2020adnaviria`** — Taxonomy proposal 2020.186B.R.Adnaviria to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2020.186B.R.Adnaviria.zip `[search extract]`
+- **`ictvprop2020adnaviria`** — Taxonomy proposal 2020.186B.R.Adnaviria to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2020.186B.R.Adnaviria.zip `[full text]`
 - **`krupovic2017`** — Krupovic, M. and Koonin, E. V. (2017). Multiple origins of viral capsid proteins from cellular ancestors. Proc. Natl. Acad. Sci. USA 114, E2401-E2410. (Read in part, through a summarising tool.) `[abstract]`
 - **`krupovic2019`** — Krupovic, M., Dolja, V. V. and Koonin, E. V. (2019). Origin of viruses: primordial replicators recruiting capsids from hosts. Nat. Rev. Microbiol. 17, 449-458. `[abstract]`
 - **`kuo2009`** — Kuo, C.-H. and Ochman, H. (2009). Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria. Biol. Direct 4, 35. `[full text]`

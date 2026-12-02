@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.144
+
+| Change | Cut |
+| --- | --- |
+| **The search of version 5.141 had missed a sentence, and it cuts the other way.** Read through, the document that made the realm Adnaviria says the fold of the protein that defines it is "thus far, not observed in any other proteins", and that its members "do not appear to be evolutionarily related to other known archaeal, bacterial, or eukaryotic viruses". For this realm the documents do not name a source for the founding protein and say that none is known. It is the first sentence in them that the standard explanation of clue 4.1 does not already hold; the standard view has two ordinary accounts of it, and the document claims neither | for |
+| Of the ten realms, by the documents that made or divided them: a source outside viruses is named for three; for two only the replication genes are traced, to plasmids; for three no source is named; for one an absence is reported; one is said to be a single ancient group. Version 5.141 had this as *the standard way where the documents speak*, which stands for three | neutral |
+| Four of the eight documents searched are now read through, by every paragraph of 120 characters or more. Four are still only searched | neutral |
+
 #### Version 5.143
 
 | Change | Cut |
