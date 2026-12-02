@@ -1,0 +1,115 @@
+# A draft: for every pull request and every push to `next`, the paper is checked,
+# built and printed, and what tools/release.py gathers is kept as an artifact named
+# `draft`. Nothing is published and nothing is tagged; a release is made only by
+# release.yml, on a push to the main branch that carries a new version.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [next]
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    # Windows, for the same reason as in release.yml: the page was laid out with the
+    # fonts and the browser of a Windows machine.
+    runs-on: windows-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Identity for the tests that commit in a scratch repository
+        run: |
+          git config --global user.name "ci"
+          git config --global user.email "ci@users.noreply.github.com"
+          git config --global --add safe.directory '*'
+
+      # Each on a line of its own and never through a pipe: a pipe returns the
+      # exit code of the filter.
+      - name: Validate, and compare the committed build with the sources
+        run: python build.py --check
+
+      - name: Every check seen to fail
+        run: python tools/test_check.py
+
+      - name: Every rendered table compared with the records
+        run: python tools/test_generators.py
+
+      - name: The helpers of the release
+        run: python tools/release.py --self-test
+
+      - name: The checks of the popular summary
+        run: python tools/tldr.py --self-test
+
+      - name: The checks of the readme
+        run: |
+          if [ -f tools/readme.py ]; then python tools/readme.py --self-test; fi
+
+      - name: Build
+        run: python build.py
+
+      - name: Print
+        run: python tools/pdf.py --only=paper,paper-reading,companion
+
+      - name: Popular summary of five pages
+        continue-on-error: true
+        env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          TLDR_MODEL: ${{ vars.TLDR_MODEL }}
+        run: |
+          # the package and version the tool was written against: the package named
+          # opencode-ai is an older command with other options, and answered with its help
+          npm install -g @opencode/cli@2.0.18
+          python tools/tldr.py
+
+      - name: Pages of each print, to be looked at
+        continue-on-error: true
+        run: |
+          choco install poppler -y --no-progress
+          export PATH="$PATH:/c/ProgramData/chocolatey/bin"
+          mkdir pages
+          pdftoppm -r 50 -png -f 1 -l 12 build/paper.pdf pages/paper
+          pdftoppm -r 50 -png -f 1 -l 6 build/companion.pdf pages/companion
+          pdfinfo build/paper.pdf
+          if [ -f build/tldr.pdf ]; then pdftoppm -r 50 -png build/tldr.pdf pages/tldr; fi
+
+      - name: Gather a draft
+        run: python tools/release.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: draft
+          path: |
+            dist/
+            pages/
+
+      # Only for a pull request into the main branch: what merging it would do.
+      # A refusal fails the job, so that the merge is not made by mistake.
+      - name: What merging this would release
+        if: ${{ github.event_name == 'pull_request' && (github.base_ref == 'master' || github.base_ref == 'main') }}
+        run: |
+          VERSION=$(python tools/release.py --version)
+          if OUTCOME=$(python tools/release.py --decide); then
+            if [ "$OUTCOME" = "release" ]; then
+              echo "Merging this will release version $VERSION." >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "Merging this releases nothing: tooling only (version $VERSION is already tagged and the paper is unchanged)." >> "$GITHUB_STEP_SUMMARY"
+            fi
+          else
+            echo "Merging this would be refused: see the failed step." >> "$GITHUB_STEP_SUMMARY"
+            python tools/release.py --decide
+            exit 1
+          fi
