@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.103
+
+| Change | Cut |
+| --- | --- |
+| **Whether the element or its host is what appeared is put to public data, with a rule and four predictions written before any abundance is read** (Q-017, its first step, open since version 3.2). The cohort publishes the organisms of each sample's metagenome; 742 of 762 metatranscriptome runs have one. Two tests for an organism that goes with the element, each paying for the several hundred species looked at; what the organisms of the one donor did at the one appearance; and the power, by a made-up organism put among the real ones. A result of no candidate is to be read only beside that power | neutral |
+
 #### Version 5.102
 
 | Change | Cut |
@@ -2849,6 +2855,32 @@ Each of the three situations leads to a different next study, so collapsing them
 #### Dependency corrected in version 5.36
 
 Until version 5.36 this question declared itself blocked by Q-001, while Q-001 declared itself blocked by this one. **That was a cycle, and it kept both, with Q-007 and Q-010 that wait on Q-001, out of the work order that `life blocked` prints.** One edge was wrong and it was this one. The first step here is to track a candidate RNA and its host together where paired data exist, and that needs the paired data and not the answer to Q-001; the edge in the other direction is the true one, because what Q-001 would record as an appearance cannot be read until this question has said whether the RNA or its host is the thing that rose. The declaration `blocked_by: [Q-001]` is removed, `blocks: [Q-001]` is added so that the two files say the same thing, and the validator now refuses a cycle in the graph of questions.
+
+#### Version 5.103: the first step designed, with its rule and a prediction, before any abundance is read
+
+Written on 2 December 2026. The one appearance that Q-001 has left, a first detection of Obelisk-alpha in donor 3034 on 4 August 2015, is exactly the event this question is about: if the element lives in a particular organism, the detection may be that organism arriving or blooming. No host of this element is known. The cohort publishes, for nearly every stool sample, a table of the organisms in its metagenome. That is the paired data the first step asks for.
+
+**The inputs** (`analysis/obelisk-appearance/host/`, with sources and checksums): the cohort's table of organisms per metagenome, and six columns of its sample metadata. They have been fetched. What has been looked at is the names of the columns, the number of rows of each kind, and how many metatranscriptome runs have a metagenome of the same sample in the table: 742 of 762. **No abundance has been read.** The element's state in each run is what `analysis/obelisk_appearance.py` already holds: present by the survey's table, its variant file or the reads counted; absent where the reads were counted and none found; unknown otherwise, and then left out.
+
+**What will be computed,** by `analysis/obelisk_cooccurrence.py`, which has been run on constructed cases and not on the data:
+
+1. **Within the donors that carry the element:** for every species, in how many of a donor's samples its presence agrees with the element's, beyond what the species' own frequency in that donor gives. The largest such excess over all species is compared with what comes of shuffling the element's presence among the samples of each donor, taking the largest over species in every shuffle, so that looking at several hundred species is paid for.
+2. **Between donors:** for every species, the share of carrier donors that hold it against the share of the thirty donors counted and found without the element. The largest difference is compared with what comes of shuffling which donors are the carriers.
+3. **The one appearance:** in donor 3034, the species whose presence over its dated samples is the element's own pattern, and the species absent in every sample before the first detection and present in it; the first count beside what shuffling the dates gives.
+4. **The power of the first:** a made-up organism is given the element's own presence, seen in all, in eight tenths or in half of the samples where the element is and in one in twenty where it is not, and is put among the real species. How often statistic 1 finds it is the chance that a host like that would have been found.
+
+**The rule, fixed now.** A species is a *host candidate* if statistic 1 or statistic 2 reaches its value in fewer than 5 percent of shuffles. If none is, the result is *no host candidate at this power*, and the third step of this question applies: the uncertainty is stated, with the power beside it.
+
+**What a host candidate would do to the appearance,** which is why this is worth asking. If the candidate is absent from the donor's samples before 4 August 2015 and present in that one, the appearance reads as the host arriving, and is less than ever a beginning. If the candidate is present before, the element appeared in an organism that was already there, which these tables cannot take further. These are the first and the last of the three situations this question separates; the second, more RNA per host, needs counts that a table of presence does not give.
+
+**The prediction, written before any abundance is read.**
+
+- **R1. No host candidate, by either statistic.** The element is one part in a hundred thousand to a million of a sample's RNA; an organism that hosts it may be rarer than this table lists, or absent from its database; and seven donors carry it.
+- **R2.** In donor 3034 fewer than five species have the element's own pattern, and that count is reached in at least 5 percent of orderings of the dates.
+- **R3.** At least five species are absent in every sample of donor 3034 before the first detection and present in it. If so, *something arrived with it* is true of several organisms at once and singles none out.
+- **R4.** The power for an organism seen in eight tenths of the samples where the element is, is at least 0.8. **If it is below that, a result of no candidate says little, and that is the result.**
+
+**What this cannot show, whichever way it comes out.** That the element has no host: a host below what the table lists is invisible to it. That a candidate is the host: an organism that goes with the element may share a diet, a drug or a season with it. And the samples of one donor are not exchangeable if the donor's community drifts, which makes the shuffle too kind to a species that drifts the same way as the element.
 
 ### Q-018 · Which appearance events survive a change in the definition of a lineage?
 

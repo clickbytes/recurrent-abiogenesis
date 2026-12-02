@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.103
+
+| Change | Cut |
+| --- | --- |
+| **Whether the element or its host is what appeared is put to public data, with a rule and four predictions written before any abundance is read** (Q-017, its first step, open since version 3.2). The cohort publishes the organisms of each sample's metagenome; 742 of 762 metatranscriptome runs have one. Two tests for an organism that goes with the element, each paying for the several hundred species looked at; what the organisms of the one donor did at the one appearance; and the power, by a made-up organism put among the real ones. A result of no candidate is to be read only beside that power | neutral |
+
 #### Version 5.102
 
 | Change | Cut |

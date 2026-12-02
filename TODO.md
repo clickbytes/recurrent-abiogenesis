@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.102**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.103**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1269,3 +1269,8 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 
 - **[done in version 5.102]** ~~The record of the precursor search is behind its results. Q-046 still says *Not run* under *Where it stands*, though both halves were run in versions 5.44 and 5.52; Section 23.1 has not been extended by them, which Q-046 lists as a step; and the paragraph after the table of Section 18.1 still says the comparison has not been run for this paper. One pass, the next.~~ What is left of Q-046 is the cultivar of the experiment, which no assembly named there covers.
 - **[work] A rate for the obelisks** (step 3 of the programme). Until one is held, the time in which a negative of step 2 would count cannot be computed for them, and D-0037 says so.
+
+
+## Q-017, is it the element or its host: designed and predicted, not yet computed (version 5.103)
+
+- **[work, predicted and not yet computed]** `python analysis/obelisk_cooccurrence.py` on the cohort's table of organisms. The design, the rule and predictions R1 to R4 are in Q-017 under version 5.103. **The result goes beside them, whichever way each comes out; a result of no candidate is not written without its power.**
