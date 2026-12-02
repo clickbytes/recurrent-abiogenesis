@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-02",
+  "service": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "page_size": 10,
+  "restricted_to": "SRC:MED",
+  "runs": [
+    {
+      "sort": "the service's own order",
+      "queries": [
+        {
+          "query": "ABSTRACT:\"self-healing\" AND ABSTRACT:catalyst AND ABSTRACT:cobalt AND (ABSTRACT:\"oxygen-evolving\" OR ABSTRACT:\"oxygen evolution\" OR ABSTRACT:\"water oxidation\")",
+          "hit_count": 4,
+          "records": [
+            {
+              "title": "A self-healing catalyst for electrocatalytic and photoelectrochemical oxygen evolution in highly alkaline conditions.",
+              "authors": "Feng C, Wang F, Liu Z, Nakabayashi M, Xiao Y, Zeng Q, Fu J, Wu Q, Cui C, Han Y, Shibata N, Domen K, Sharp ID, Li Y.",
+              "journal": "Nature communications",
+              "year": "2021",
+              "doi": "10.1038/s41467-021-26281-0",
+              "pmid": "34645825",
+              "pmcid": "PMC8514436",
+              "cited_by": 69,
+              "open_access": "Y",
+              "abstract": "While self-healing is considered a promising strategy to achieve long-term stability for oxygen evolution reaction (OER) catalysts, this strategy remains a challenge for OER catalysts working in highly alkaline conditions. The self-healing of the OER-active nickel iron layered double hydroxides (NiFe-LDH) has not been successful due to irreversible leaching of Fe catalytic centers. Here, we investigate the introduction of cobalt (Co) into the NiFe-LDH as a promoter for in situ Fe redeposition. An active borate-intercalated NiCoFe-LDH catalyst is synthesized using electrodeposition and shows no degradation after OER tests at 10 mA cm<sup>-2</sup> at pH 14 for 1000 h, demonstrating its self-healing ability under harsh OER conditions. Importantly, the presence of both ferrous ions and borate ions in the electrolyte is found to be crucial to the catalyst's self-healing. Furthermore, the implementation of this catalyst in photoelectrochemical devices is demonstrated with an integrated silicon photoanode. The self-healing mechanism leads to a self-limiting catalyst thickness, which is ideal for integration with photoelectrodes since redeposition is not accompanied by increased parasitic light absorption."
+            },
+            {
+              "title": "Carbon for engineering of a water-oxidizing catalyst.",
+              "authors": "Najafpour MM, Salimi S.",
+              "journal": "Dalton transactions (Cambridge, England : 2003)",
+              "year": "2015",
+              "doi": "10.1039/c5dt03625a",
+              "pmid": "26586131",
+              "pmcid": null,
+              "cited_by": 1,
+              "open_access": "N",
+              "abstract": "Herein we report that the reaction of KMnO4 with cobalt nanoparticles coated with multiple graphene layers forms a promising catalyst toward water oxidation. The compound was characterized by scanning electron microscopy, energy-dispersive spectroscopy, high resolution transmission electron microscopy, X-ray diffraction, electronic spectroscopy, Fourier transform infrared spectroscopy, and atomic absorption spectroscopy. In addition to the Mn oxide-based characteristics of the catalyst, it is a conductive, self-healing, recycling, highly dispersible, magnetically separable, environmentally friendly, and nano-sized catalyst for water oxidation. The turnover frequency for the catalyst toward water oxidation is 0.1 and 0.05 (mmol O2 per mol Mn s) in the presence of cerium(iv) ammonium nitrate and photo-produced Ru(bpy)3(3+)."
+            },
+            {
+              "title": "Catalytic Oxygen Evolution by Cobalt Oxido Thin Films.",
+              "authors": "Bediako DK, Ullman AM, Nocera DG.",
+              "journal": "Topics in current chemistry",
+              "year": "2016",
+              "doi": "10.1007/128_2015_649",
+              "pmid": "26245626",
+              "pmcid": null,
+              "cited_by": 21,
+              "open_access": "N",
+              "abstract": "The contemporary demand to generate fuels from solar energy has stimulated intense effort to develop water splitting catalysts that can be coupled to light-absorbing materials. Cobalt oxido catalyst (Co-OECs) films deposited from buffered Co(II) solutions have emerged as arguably the most studied class of heterogeneous oxygen evolution catalysts. The interest in these materials stems from their formation by self-assembly, their self-healing properties, and their promising catalytic activity under a variety of conditions. The structure and function of these catalysts are reviewed here together with studies of molecular Co-O cluster compounds, which have proven invaluable in elucidating the chemistry of the Co-OECs."
+            },
+            {
+              "title": "A self-healing oxygen-evolving catalyst.",
+              "authors": "Lutterman DA, Surendranath Y, Nocera DG.",
+              "journal": "Journal of the American Chemical Society",
+              "year": "2009",
+              "doi": "10.1021/ja900023k",
+              "pmid": "19249834",
+              "pmcid": null,
+              "cited_by": 215,
+              "open_access": "N",
+              "abstract": "A cobalt-phosphate water-oxidizing catalyst forms from the oxidation of Co(2+) to Co(3+) in the presence of phosphate. We have employed radioactive (57)Co and (32)P isotopes to probe the dynamics of this catalyst during water-oxidation catalysis. We show that the catalyst is self-healing and that phosphate is the crucial factor responsible for repair."
+            }
+          ]
+        },
+        {
+          "query": "(ABSTRACT:\"single-particle\" OR ABSTRACT:\"single nanoparticle\" OR ABSTRACT:\"single particle\") AND ABSTRACT:catalyst AND (ABSTRACT:isotope OR ABSTRACT:isotopic OR ABSTRACT:labelled OR ABSTRACT:labeled) AND (ABSTRACT:exchange OR ABSTRACT:dissolution OR ABSTRACT:redeposition)",
+          "hit_count": 0,
+          "records": []
+        },
+        {
+          "query": "(ABSTRACT:\"single-particle\" OR ABSTRACT:\"single nanoparticle\" OR ABSTRACT:\"single-molecule\") AND ABSTRACT:catalysis AND (ABSTRACT:\"memory effect\" OR ABSTRACT:\"history-dependent\" OR ABSTRACT:\"dynamic disorder\" OR ABSTRACT:hysteresis)",
+          "hit_count": 7,
+          "records": [
+            {
+              "title": "Single molecule-driven nanomotors reveal the dynamic-disordered chemomechanical transduction of active enzymes.",
+              "authors": "Tang Z, Wu J, Wu S, Tang W, Zhang JR, Zhu W, Zhu JJ, Chen Z.",
+              "journal": "Science advances",
+              "year": "2025",
+              "doi": "10.1126/sciadv.ads0446",
+              "pmid": "39888997",
+              "pmcid": "PMC11784849",
+              "cited_by": 6,
+              "open_access": "Y",
+              "abstract": "Enzymes facilitate the conversion of chemical energy into mechanical work during biochemical reactions, thereby regulating the dynamic metabolic activity of living systems. However, directly observing the energy release facilitated by fluctuating individual enzymes remains a challenge, leading to a contentious debate regarding the underlying reasons for this phenomenon. Here, we aim to overcome this challenge by developing an oscillating nanomotor powered by a single-molecule enzyme, which allows real-time tracking of energy transduction in enzymatic reactions. Through analysis of the shifts in free energy profiles within the nanomotors, our results unveil not only the heterogeneous energy release patterns of individual enzyme molecules but also the dynamic disorder of a particular enzyme in energy release over extended monitoring periods. By exploring six distinct types of single-molecule enzymatic reactions, we provide the direct evidence supporting the argument that the reaction enthalpy governs the enzymatic energy release. This approach has implications for understanding the mechanism of enzymatic catalysis and developing highly efficient nanomotors."
+            },
+            {
+              "title": "Precise Detection, Control and Synthesis of Chiral Compounds at Single-Molecule Resolution.",
+              "authors": "Yang C, Hu W, Guo X.",
+              "journal": "Nano-micro letters",
+              "year": "2023",
+              "doi": "10.1007/s40820-023-01184-5",
+              "pmid": "37698706",
+              "pmcid": "PMC10497494",
+              "cited_by": 4,
+              "open_access": "Y",
+              "abstract": "Chirality, as the symmetric breaking of molecules, plays an essential role in physical, chemical and especially biological processes, which highlights the accurate distinction among heterochiralities as well as the precise preparation for homochirality. To this end, the well-designed structure-specific recognizer and catalysis reactor are necessitated, respectively. However, each kind of target molecules requires a custom-made chiral partner and the dynamic disorder of spatial-orientation distribution of molecules at the ensemble level leads to an inefficient protocol. In this perspective article, we developed a universal strategy capable of realizing the chirality detection and control by the external symmetry breaking based on the alignment of the molecular frame to external stimuli. Specifically, in combination with the discussion about the relationship among the chirality (molecule), spin (electron) and polarization (photon), i.e., the three natural symmetry breaking, single-molecule junctions were proposed to achieve a single-molecule/event-resolved detection and synthesis. The fixation of the molecular orientation and the CMOS-compatibility provide an efficient interface to achieve the external input of symmetry breaking. This perspective is believed to offer more efficient applications in accurate chirality detection and precise asymmetric synthesis via the close collaboration of chemists, physicists, materials scientists, and engineers."
+            },
+            {
+              "title": "Kinetics of Allosteric Inhibition of Single Enzyme by Product Molecules.",
+              "authors": "Kundu P, Saha S, Gangopadhyay G.",
+              "journal": "The journal of physical chemistry. B",
+              "year": "2020",
+              "doi": "10.1021/acs.jpcb.0c08392",
+              "pmid": "33331786",
+              "pmcid": null,
+              "cited_by": 4,
+              "open_access": "N",
+              "abstract": "Single-molecule experiment probed the catalytic conversions of Amplex Red to resorufin by horseradish peroxidase in which the product molecules were found to act as the allosteric inhibitor for the individual enzyme. While broad distributions of the initial reaction velocities and the number of product molecules required to cease the reaction unraveled the underlying dynamic disorder in the reaction pathway, bulk experimental measurements established the particularity of noncompetitive inhibition of the enzyme species. In this work, to rationalize the observed phenomena, we present a stochastic kinetic model of the enzymatic reaction taking into account the inhibitions of the enzyme and enzyme-substrate complex in the circumstance of their structural fluctuations. Starting from a chemical master equation that can further be reduced into a set of ordinary differential equations for the case of single-enzyme kinetics, we derived an analytical expression for the turnover time distribution, the first moment of which yielded the mean turnover time. The inverse of the latter showed excellent agreement with the bulk data of the initial enzymatic velocities measured in the presence of varying inhibitor concentrations. This supports the observed nature of inhibition which we further confirmed by constructing double-reciprocal plots for the inhibited kinetics. In addition, we successfully recovered ensemble data from another experiment that redesigned the aforesaid single-molecule catalysis to investigate the effects of molecular crowders on reaction velocity; the latter was greatly alleviated with increasing the molecular weight of the crowders. On the other hand, the calculated randomness parameter, determined from the higher moment of the turnover time distribution, clearly inferred dynamic disorder in the catalytic turnovers. Our work under a unified framework provides a robust theoretical description for the experimental kinetic study and eradicates the necessity of assuming an alternative mode of inhibition in analyzing the data, not consistent with the experiments, considered earlier."
+            },
+            {
+              "title": "A Revisit to Turnover Kinetics of Individual <i>Escherichia coli</i> β-Galactosidase Molecules.",
+              "authors": "Kundu P, Saha S, Gangopadhyay G.",
+              "journal": "The journal of physical chemistry. B",
+              "year": "2021",
+              "doi": "10.1021/acs.jpcb.1c04299",
+              "pmid": "34270240",
+              "pmcid": null,
+              "cited_by": 2,
+              "open_access": "N",
+              "abstract": "Single-molecule experiments on β-galactosidase from <i>Escherichia coli</i> that catalyzes the hydrolysis of resorufin-β-d-galactopyranoside revealed important observations like fluctuating catalytic rate, memory effects arising from temporal correlations between the enzymatic turnovers and nonexponential waiting time distributions. The root cause of the observed results is intrinsic fluctuations among the different conformers of the active species, during the course of the reaction, thereby imparting dynamic disorder in the system under investigation. Originally, a multistate stochastic kinetic theory was employed that, despite satisfying the measured waiting time distributions and the mean waiting times at different substrate concentrations, yields a constant estimate of the randomness parameter. Inevitably, this manifests a strong disagreement with the substrate-concentration-dependent time variations of the said distribution, which at the same time misinterprets the measured magnitudes of the randomness parameter at lower concentrations. Here, we suggest a dual approach to the single-enzyme reaction, independently, making important improvements over the parent study and the recently suggested two-state stochastic analyses followed by quantitative rationalization of the experimental data. In the first case, an off-pathway mechanism satisfied the Michaelis-Menten equation under the circumstance of prevailing disorder while tested against the single-molecule data. However, recovery of randomness data in the lower-concentration regime, albeit primarily marks a significant refinement, a qualitative agreement at the growing concentrations seems to be reasoned by an account of switching among the limited numbers of discrete conformers. Consequently, in the second case, we circumvented the conventional way of approaching the enzyme catalysis and mapped the dynamics of structural transitions of the biocatalyst with the temporal fluctuations of the spatial distance between the different locations along a coarse-grained polymer chain. Exploiting a general mechanism for dynamic disorder, a reaction-diffusion formalism yielded an analytical expression for the waiting time distribution of the enzymatic turnovers, from which the mean waiting time and the randomness parameter were readily determined. Application of our results to the findings of the experiment on single β-galactosidase shows a quantitative agreement in each case. This soundly validates the usefulness of accounting for a more rigorous microscopic description pertinent to the conformational multiplicity in rationalizing the real-time data over the routine state-based sketch of the reaction system."
+            },
+            {
+              "title": "Poisson indicator and Fano factor for probing dynamic disorder in single-molecule enzyme inhibition kinetics.",
+              "authors": "Chaudhury S.",
+              "journal": "The journal of physical chemistry. B",
+              "year": "2014",
+              "doi": "10.1021/jp506141v",
+              "pmid": "25122511",
+              "pmcid": null,
+              "cited_by": 17,
+              "open_access": "N",
+              "abstract": "We consider a generic stochastic model to describe the kinetics of single-molecule enzyme inhibition reactions in which the turnover events correspond to conversion of substrate into a product by a single enzyme molecule in the presence of an inhibitor. We observe that slow fluctuations between the active and inhibited state of the enzyme or the enzyme substrate complex can induce dynamic disorder, which is manifested in the measurement of the Poisson indicator and the Fano factor as functions of substrate concentrations for different inhibition reactions. For a single enzyme molecule inhibited by the product, we derive a single-molecule Michaelis-Menten equation for the reaction rate, which shows a dependence on the substrate concentration similar to the ensemble enzymatic catalysis rate as obtained from bulk experimental results. The measurement of Fano factor is shown to be able to discriminate reactions following different inhibition mechanisms and also extract kinetic rates."
+            },
+            {
+              "title": "Interpreting single turnover catalysis measurements with constrained mean dwell times.",
+              "authors": "Ochoa MA, Zhou X, Chen P, Loring RF.",
+              "journal": "The Journal of chemical physics",
+              "year": "2011",
+              "doi": "10.1063/1.3657855",
+              "pmid": "22070308",
+              "pmcid": null,
+              "cited_by": 7,
+              "open_access": "N",
+              "abstract": "Observation of a chemical transformation at the single-molecule level yields a detailed view of kinetic pathways contributing to the averaged results obtained in a bulk measurement. Studies of a fluorogenic reaction catalyzed by gold nanoparticles have revealed heterogeneous reaction dynamics for these catalysts. Measurements on single nanoparticles yield binary trajectories with stochastic transitions between a dark state in which no product molecules are adsorbed and a fluorescent state in which one product molecule is present. The mean dwell time in either state gives information corresponding to a bulk measurement. Quantifying fluctuations from mean kinetics requires identifying properties of the fluorescence trajectory that are selective in emphasizing certain dynamic processes according to their time scales. We propose the use of constrained mean dwell times, defined as the mean dwell time in a state with the constraint that the immediately preceding dwell time in the other state is, for example, less than a variable time. Calculations of constrained mean dwell times for a kinetic model with dynamic disorder demonstrate that these quantities reveal correlations among dynamic fluctuations at different active sites on a multisite catalyst. Constrained mean dwell times are determined from measurements of single nanoparticle catalysis. The results indicate that dynamical fluctuations at different active sites are correlated, and that especially rapid reaction events produce particularly slowly desorbing product molecules."
+            },
+            {
+              "title": "Dynamic disorder in single-molecule Michaelis-Menten kinetics: the reaction-diffusion formalism in the Wilemski-Fixman approximation.",
+              "authors": "Chaudhury S, Cherayil BJ.",
+              "journal": "The Journal of chemical physics",
+              "year": "2007",
+              "doi": "10.1063/1.2768059",
+              "pmid": "17867782",
+              "pmcid": null,
+              "cited_by": 11,
+              "open_access": "N",
+              "abstract": "Single-molecule equations for the Michaelis-Menten [Biochem. Z. 49, 333 (1913)] mechanism of enzyme action are analyzed within the Wilemski-Fixman [J. Chem. Phys. 58, 4009 (1973); 60, 866 (1974)] approximation after the effects of dynamic disorder--modeled by the anomalous diffusion of a particle in a harmonic well--are incorporated into the catalytic step of the reaction. The solution of the Michaelis-Menten equations is used to calculate the distribution of waiting times between successive catalytic turnovers in the enzyme beta-galactosidase. The calculated distribution is found to agree qualitatively with experimental results on this enzyme obtained at four different substrate concentrations. The calculations are also consistent with measurements of correlations in the fluctuations of the fluorescent light emitted during the course of catalysis, and with measurements of the concentration dependence of the randomness parameter."
+            }
+          ]
+        },
+        {
+          "query": "(ABSTRACT:microgel OR ABSTRACT:coacervate OR ABSTRACT:droplet OR ABSTRACT:vesicle) AND (ABSTRACT:memory OR ABSTRACT:\"history-dependent\" OR ABSTRACT:hysteresis) AND (ABSTRACT:turnover OR ABSTRACT:\"exchange of\" OR ABSTRACT:\"material exchange\") AND (ABSTRACT:catalytic OR ABSTRACT:autocatalytic)",
+          "hit_count": 0,
+          "records": []
+        },
+        {
+          "query": "ABSTRACT:catalyst AND ABSTRACT:dissolution AND (ABSTRACT:redeposition OR ABSTRACT:\"re-deposition\") AND (ABSTRACT:isotope OR ABSTRACT:\"isotope labelling\" OR ABSTRACT:\"isotope labeling\" OR ABSTRACT:radiolabeled OR ABSTRACT:radiolabelled)",
+          "hit_count": 0,
+          "records": []
+        },
+        {
+          "query": "(ABSTRACT:\"chemical memory\" OR ABSTRACT:\"compositional memory\" OR ABSTRACT:hysteresis) AND (ABSTRACT:\"reaction network\" OR ABSTRACT:\"out-of-equilibrium\" OR ABSTRACT:dissipative) AND (ABSTRACT:bistable OR ABSTRACT:bistability) AND (ABSTRACT:experimental OR ABSTRACT:experimentally OR ABSTRACT:experiments)",
+          "hit_count": 3,
+          "records": [
+            {
+              "title": "Bifurcation of time crystals in driven and dissipative Rydberg atomic gas.",
+              "authors": "Liu B, Zhang LH, Ma Y, Wang QF, Han TY, Zhang J, Zhang ZY, Shao SY, Li Q, Chen HC, Guo GC, Ding DS, Shi BS.",
+              "journal": "Nature communications",
+              "year": "2025",
+              "doi": "10.1038/s41467-025-56712-1",
+              "pmid": "39915483",
+              "pmcid": "PMC11802764",
+              "cited_by": 10,
+              "open_access": "Y",
+              "abstract": "A time crystal is an exotic phase of matter where time-translational symmetry is broken; this phase differs from the spatial symmetry breaking induced in conventional crystals. Lots of experiments report the transition from a thermal equilibrium phase to a time crystal phase. However, there is no experimental method to probe the bifurcation effect of distinct continuous time crystals in quantum many-body systems. Here, in a driven and dissipative many-body Rydberg atom system, we observe multiple continuous dissipative time crystals and emergence of more complex temporal symmetries beyond the single time crystal phase. Bifurcation of time crystals in strongly interacting Rydberg atoms is observed; the process manifests as a transition from a time crystal of long periodicity to a time crystal of short periodicity, or vice versa. By manipulating the driving field parameters, we observe the time crystal's bistability and a hysteresis loop. These investigations indicate new possibilities for control and manipulation of the temporal symmetries of non-equilibrium systems."
+            },
+            {
+              "title": "Raman-induced pulse destabilization and bistability in an all-normal dispersion oscillator.",
+              "authors": "Szczepanek J, Kardaś TM, Radzewicz C, Stepanenko Y.",
+              "journal": "Optics letters",
+              "year": "2020",
+              "doi": "10.1364/ol.384896",
+              "pmid": "32164017",
+              "pmcid": null,
+              "cited_by": 0,
+              "open_access": "N",
+              "abstract": "We report the experimental study of spectral modulations induced by a stimulated Raman scattering process in an all-fiber all-normal dispersion oscillator. With the use of dispersive Fourier transform, we recorded a series of single-shot spectra of consecutive laser pulses. The data indicate that the Raman process destabilizes the long-wavelength part of the laser pulse spectrum without disrupting the single-pulse generation regime. Our experiments revealed also that the oscillator displayed bistable operation for high pump powers. Two stable dissipative soliton mode-locked states were observed, together with output power hysteresis."
+            },
+            {
+              "title": "Unconventional dynamic hysteresis in a periodic assembly of paramagnetic colloids.",
+              "authors": "Tierno P, Johansen TH, Sancho JM.",
+              "journal": "Physical review. E, Statistical, nonlinear, and soft matter physics",
+              "year": "2013",
+              "doi": "10.1103/physreve.87.062301",
+              "pmid": "23848669",
+              "pmcid": null,
+              "cited_by": 0,
+              "open_access": "N",
+              "abstract": "Dynamic hysteresis phenomena are widespread in physical sciences and describe the complex behavior of systems driven out of equilibrium by a periodic forcing. We use here paramagnetic colloids above a stripe-patterned garnet film as the model system to study dynamic hysteresis, the latter induced when the particles are periodically translated by an oscillating magnetic field. In contrast to the expected behavior for a bistable system, we observe that the area of the hysteresis loop decreases by increasing the driving frequency and reduces to zero for frequencies higher than 5-7s(-1). To explain the experimental results, we develop a simple model based on an overdamped Brownian particle driven by a periodic potential with an oscillating amplitude."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

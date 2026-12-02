@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 300 of the 329 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 303 of the 332 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 57 |
-| `abstract` | 206 |
+| `abstract` | 209 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -63,6 +63,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`barreat2025`** — Endogenous viral elements in termite genomes reveal extensive diversity of deltaviruses and provide insights into their origins `[abstract]`
 - **`barrick2023`** — Barrick, J. E. et al. (2023). Fitness in the long-term evolution experiment with Escherichia coli. J. Vis. Exp. 198, e65342. `[abstract]`
 - **`becraft2021`** — Becraft, E. D. et al. (2021). Evolutionary stasis of a deep subsurface microbial lineage. ISME J. 15, 2830-2842. `[abstract]`
+- **`bediako2016`** — Catalytic Oxygen Evolution by Cobalt Oxido Thin Films `[abstract]`
 - **`belilla2019`** — Belilla, J. et al. (2019). Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area. Nat. Ecol. Evol. 3, 1552-1561. `[abstract]`
 - **`bergner2021`** — Diversification of mammalian deltaviruses by host shifting `[abstract]`
 - **`biebricher1986`** — Biebricher, C. K., Eigen, M. and Luce, R. (1986). Template-free RNA synthesis by Q-beta replicase. Nature 321, 89-91. `[abstract]`
@@ -110,6 +111,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`endo2025`** — Endo, N. et al. (2025). Extracellular rRNA Profiling Reveals the Sinking and Cell Lysis Dynamics of Marine Microeukaryotes. Environ. Microbiol. DOI 10.1111/1462-2920.70164. (Full text. Source of the 83.1 ± 6.5 percent recovery in Section 20.2, of the cell-free 18S rRNA abundances, and of the ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours used in Section 25.2.) `[full text]`
 - **`erb2012`** — GFAJ-1 is an arsenate-resistant, phosphate-dependent organism `[abstract]`
 - **`fares2020`** — Impact of wet-dry cycling on the phase behavior and compartmentalization properties of complex coacervates `[full text]`
+- **`feng2021`** — A self-healing catalyst for electrocatalytic and photoelectrochemical oxygen evolution in highly alkaline conditions `[abstract]`
 - **`ferrari2020`** — Variola virus genome sequenced from an eighteenth-century museum specimen supports the recent origin of smallpox `[abstract]`
 - **`fontana1998`** — Fontana, W. and Schuster, P. (1998). Continuity in evolution: on the nature of transitions. Science 280, 1451-1455. `[abstract]`
 - **`forgia2023`** — Forgia, M. et al. (2023). Hybrids of RNA viruses and viroid-like elements replicate in fungi. Nat. Commun. 14, 2591. `[full text]`
@@ -224,6 +226,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lu2024`** — Small-molecule autocatalysis drives compartment growth, competition and reproduction `[abstract]`
 - **`luisi2003`** — Autopoiesis: a review and a reappraisal `[abstract]`
 - **`lukasik2018`** — Lukasik, P. et al. (2018). Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas. Proc. Natl. Acad. Sci. USA 115, E226-E235. `[abstract]`
+- **`lutterman2009`** — A self-healing oxygen-evolving catalyst `[abstract]`
 - **`lopezaguilar2013`** — Probing the sequence and structure of in vitro synthesized antisense and target RNAs from the replication control system of plasmid pMV158 `[abstract]`
 - **`mackenzie2003`** — MacKenzie, D. I. et al. (2003). Estimating site occupancy, colonization, and local extinction when a species is detected imperfectly. Ecology. DOI 10.1890/02-3090. (Abstract. The multi-season occupancy model recommended for Q1, with detection probability as a separate parameter.) `[abstract]`
 - **`mackenzie2026`** — MacKenzie, L. E., Black, D. J. and Pal, R. (2026). Circularly polarized luminescence as a contingency assay for 'mirror life' bio-hazards. R. Soc. Open Sci. DOI 10.1098/rsos.260921. (Abstract, with an earlier author version in full. The primary reference the paper lacked; it proposes a screen and reports no detection.) `[abstract]`

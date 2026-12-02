@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **29 questions are open**, with 90 of their 144 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 13 need public data alone.
+- **29 questions are open**, with 88 of their 144 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 13 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 29 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 7 |
-| data | public data, published literature, or this repository itself | 13 | 43 |
+| data | public data, published literature, or this repository itself | 13 | 41 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -299,9 +299,7 @@ The 29 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: - A published single-object time series with activity and composition measured together, and the exchange of material demonstrated rather than assumed. - Or the recorded absence of one, with the queries used to look for it. Either answer bears on Q-029, which asks what distinguishes a beginning from the permitting of a capacity that already existed. A…
 - Not done:
-  - A literature pass for single-particle and single-microgel activity tracked across material exchange, with the queries recorded
-  - The cobalt-catalyst result obtained in full and its claim stated in the authors' words rather than at second hand
-  - For any candidate: whether the earlier history predicts later activity under equalised conditions, or only under the conditions that produced it
+  - For any candidate: whether the earlier history predicts later activity under equalised conditions, or only under the conditions that produced it (version 5.171: at the level of an ensemble by the archived pass; at the level of a tracked object, no candidate)
   - The outcome written into Q-029's criterion, or the absence recorded with its queries
   - For any candidate this question finds: the time for which it keeps its organisation under turnover, recorded as a distribution that includes the objects that did not keep it
 
@@ -351,7 +349,7 @@ Whether the full text of each of the 127 sources cited by a clue or a register r
 
 The 76 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 329 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 332 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -1232,6 +1230,7 @@ No protocol fixed in advance decided what was searched for. A statement that not
 - Would push the reading: either way.
 - On record here:
   - A decision records a search that found no record of the thing sought. `decisions/D-0031.md`: "and found none"
+  - A literature pass with six narrow queries fixed beforehand found nothing for three of them, which says as much about the queries as about the literature. `questions/Q-032.md`: "Three of the six returned no record"
   - A literature pass sent every query twice, because the service returns the newest records first and the first run of the pass before it had mostly missed for that reason. `questions/Q-034.md`: "in the service's own order, which puts the newest records first"
 - Looked for across the sources: in part. The conventions ask for the queries beside every absence, and the later ones carry them. Not every earlier absence does.
 - What would check it: Each absence the paper states, with its queries, searched again by a second person. Needs data, person.

@@ -1412,6 +1412,11 @@
         "says": "A decision records a search that found no record of the thing sought."
       },
       {
+        "file": "questions/Q-032.md",
+        "phrase": "Three of the six returned no record",
+        "says": "A literature pass with six narrow queries fixed beforehand found nothing for three of them, which says as much about the queries as about the literature."
+      },
+      {
         "file": "questions/Q-034.md",
         "phrase": "in the service's own order, which puts the newest records first",
         "says": "A literature pass sent every query twice, because the service returns the newest records first and the first run of the pass before it had mostly missed for that reason."

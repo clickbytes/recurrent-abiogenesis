@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.170. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.171. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1696,7 +1696,7 @@ The first thing to decide is not whether a structure is present. It is **whether
 
 *Caveat:* This question concerns **boundaries, not heredity.** A boundary forming around dispersed matter is not a hereditary system, and the ladder above says so at every rung: only the transmission of a difference between separate units makes a candidate, and even then where the capacity to transmit came from is a further question. Under the four meanings of *new* in Section 1.4, nothing in this question reaches the fourth without that further evidence. Nor is there any ground to call this site the likeliest place on Earth for a beginning. What distinguishes it is that the **start of a process can be caught there**, the water chemistry before the event is known, and the alternatives can be checked. *Full record: Supplement L.*
 
-**Q32. Has any single particle or microgel been watched keeping an activity while its active material was replaced?** *Status: proposed.* Find published measurements of **one** mineral particle, one microgel or one surface layer whose catalytic or other activity was followed **while the material carrying that activity was exchanged.** Not an ensemble average, and not a composition measured before and after: a single object, tracked.
+**Q32. Has any single particle or microgel been watched keeping an activity while its active material was replaced?** *Status: open.* Find published measurements of **one** mineral particle, one microgel or one surface layer whose catalytic or other activity was followed **while the material carrying that activity was exchanged.** Not an ensemble average, and not a composition measured before and after: a single object, tracked.
 
 The case this project needs is narrower than that and should be stated first, because it is what would make the answer interesting: **new active material enters the object, and its later activity still depends on the object's earlier history even after the conditions have been equalised.**
 

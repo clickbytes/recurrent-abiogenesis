@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.170. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.171. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1668,7 +1668,7 @@ The first thing to decide is not whether a structure is present. It is **whether
 
 *Caveat:* This question concerns **boundaries, not heredity.** A boundary forming around dispersed matter is not a hereditary system, and the ladder above says so at every rung: only the transmission of a difference between separate units makes a candidate, and even then where the capacity to transmit came from is a further question. Under the four meanings of *new* in Section 1.4, nothing in this question reaches the fourth without that further evidence. Nor is there any ground to call this site the likeliest place on Earth for a beginning. What distinguishes it is that the **start of a process can be caught there**, the water chemistry before the event is known, and the alternatives can be checked. *Full record: Supplement L.*
 
-**Q32. Has any single particle or microgel been watched keeping an activity while its active material was replaced?** *Status: proposed.* Find published measurements of **one** mineral particle, one microgel or one surface layer whose catalytic or other activity was followed **while the material carrying that activity was exchanged.** Not an ensemble average, and not a composition measured before and after: a single object, tracked.
+**Q32. Has any single particle or microgel been watched keeping an activity while its active material was replaced?** *Status: open.* Find published measurements of **one** mineral particle, one microgel or one surface layer whose catalytic or other activity was followed **while the material carrying that activity was exchanged.** Not an ensemble average, and not a composition measured before and after: a single object, tracked.
 
 The case this project needs is narrower than that and should be stated first, because it is what would make the answer interesting: **new active material enters the object, and its later activity still depends on the object's earlier history even after the conditions have been equalised.**
 
@@ -5001,7 +5001,7 @@ Raised in version 4.7 from a commissioned analysis kept at `analysis/gdzie-szuka
 
 ### Q-032 · Has any single particle or microgel been watched keeping an activity while its active material was replaced?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-02, T-11
+**Status:** open · **Needs:** data · **Threads:** T-02, T-11
 
 #### The question
 
@@ -5036,9 +5036,9 @@ Either answer bears on Q-029, which asks what distinguishes a beginning from the
 
 #### Steps
 
-- [ ] A literature pass for single-particle and single-microgel activity tracked across material exchange, with the queries recorded
-- [ ] The cobalt-catalyst result obtained in full and its claim stated in the authors' words rather than at second hand
-- [ ] For any candidate: whether the earlier history predicts later activity under equalised conditions, or only under the conditions that produced it
+- [x] A literature pass for single-particle and single-microgel activity tracked across material exchange, with the queries recorded (version 5.171: two passes, the archived one of 30 November and six queries of this version; none follows a single object)
+- [x] The cobalt-catalyst result obtained in full and its claim stated in the authors' words rather than at second hand (version 5.171: the abstract of its source read here; its Fig. 1 and supplement read by the archived pass of 30 November, whose report is not repeated here)
+- [ ] For any candidate: whether the earlier history predicts later activity under equalised conditions, or only under the conditions that produced it (version 5.171: at the level of an ensemble by the archived pass; at the level of a tracked object, no candidate)
 - [ ] The outcome written into Q-029's criterion, or the absence recorded with its queries
 
 #### Caveat
@@ -5062,6 +5062,37 @@ An outside conversation of 1 December 2026 (`sources/audit/outside-chat-2026-12-
 **What this does not do.** It records no object and no result. It names a quantity and a target, and the pass that finds a gap does not fill it.
 
 - [ ] For any candidate this question finds: the time for which it keeps its organisation under turnover, recorded as a distribution that includes the objects that did not keep it
+
+#### The literature pass, and the archived pass that this record had not taken in (version 5.171)
+
+Written on 2 December 2026.
+
+**A pass already made, not recorded here.** The directory `analysis/archive/mineral-function/` holds a pass on this question dated 30 November 2026, brought in with the audit branch, and nothing in this record pointed to it until now. By its own README, not re-checked here: it read three primary records at the figures and methods, and screened the records that cite them. The three: Lutterman and colleagues (2009), where "Reabsorption of the cobalt" is quoted from Fig. 1 and the supplement; a study of iron exchange in a nickel-iron film with an iron-57 tracer (Chung and colleagues, 2020); and a cobalt hydroxide study of 2026 that follows identifiable plates under the microscope. For each it states what keeps the stronger question open. For the first: "The tracer could return from the film's own dissolved inventory." and "Fig. 2b measured incoming phosphate on an electrode series with a destructive endpoint." For the screen: "The three neighbourhoods contained 50, 4 and 1,078 records, respectively." and a union of "1,127 distinct OpenAlex IDs, including 313 without indexed abstracts", of which "None contained both a narrow iron-isotope expression and a local-measurement expression in its indexed text." That was a targeted pass and says so; it does not establish that no record exists.
+
+**The pass made in this version.** Six queries, fixed before any was run, each confined to abstracts, sent to the Europe PMC open API on 2 December 2026, journals only, the first ten records of each kept; the fetch is in `sources/abstracts/q032-2026-12-02.json`.
+
+| Query | Records it finds |
+| --- | --- |
+| `ABSTRACT:"self-healing" AND ABSTRACT:catalyst AND ABSTRACT:cobalt AND (ABSTRACT:"oxygen-evolving" OR ABSTRACT:"oxygen evolution" OR ABSTRACT:"water oxidation")` | 4 |
+| `(ABSTRACT:"single-particle" OR ABSTRACT:"single nanoparticle" OR ABSTRACT:"single particle") AND ABSTRACT:catalyst AND (ABSTRACT:isotope OR ABSTRACT:isotopic OR ABSTRACT:labelled OR ABSTRACT:labeled) AND (ABSTRACT:exchange OR ABSTRACT:dissolution OR ABSTRACT:redeposition)` | 0 |
+| `(ABSTRACT:"single-particle" OR ABSTRACT:"single nanoparticle" OR ABSTRACT:"single-molecule") AND ABSTRACT:catalysis AND (ABSTRACT:"memory effect" OR ABSTRACT:"history-dependent" OR ABSTRACT:"dynamic disorder" OR ABSTRACT:hysteresis)` | 7 |
+| `(ABSTRACT:microgel OR ABSTRACT:coacervate OR ABSTRACT:droplet OR ABSTRACT:vesicle) AND (ABSTRACT:memory OR ABSTRACT:"history-dependent" OR ABSTRACT:hysteresis) AND (ABSTRACT:turnover OR ABSTRACT:"exchange of" OR ABSTRACT:"material exchange") AND (ABSTRACT:catalytic OR ABSTRACT:autocatalytic)` | 0 |
+| `ABSTRACT:catalyst AND ABSTRACT:dissolution AND (ABSTRACT:redeposition OR ABSTRACT:"re-deposition") AND (ABSTRACT:isotope OR ABSTRACT:"isotope labelling" OR ABSTRACT:"isotope labeling" OR ABSTRACT:radiolabeled OR ABSTRACT:radiolabelled)` | 0 |
+| `(ABSTRACT:"chemical memory" OR ABSTRACT:"compositional memory" OR ABSTRACT:hysteresis) AND (ABSTRACT:"reaction network" OR ABSTRACT:"out-of-equilibrium" OR ABSTRACT:dissipative) AND (ABSTRACT:bistable OR ABSTRACT:bistability) AND (ABSTRACT:experimental OR ABSTRACT:experimentally OR ABSTRACT:experiments)` | 3 |
+
+**What happened in the running.** The first attempt completed the six queries in the service's own order and stopped in the second order, ordered by citations, after repeated errors of the service, before writing anything. The second attempt ran the first order only, which is the fetch kept. The order by citations was not run for the result: every query returned fewer than ten records, so it would have returned the same ones.
+
+**What they returned.** Fourteen records, all read as abstracts. **Three of the six returned no record** where the design hoped for one, and two of the others returned records beside the point: seven on the kinetics of single molecules and single nanoparticles that catalyse, none with an exchange of material, and three on time crystals, an optical oscillator and colloids. The four of the first query bear on the question.
+
+- `lutterman2009`, the cobalt-phosphate catalyst, whose abstract says: "We have employed radioactive (57)Co and (32)P isotopes to probe the dynamics of this catalyst during water-oxidation catalysis. We show that the catalyst is self-healing and that phosphate is the crucial factor responsible for repair." So the second-hand statement of this question, that the active layer lost its labelled cobalt and recovered its own atoms, is found at the level of an abstract as *self-healing*, with repair by phosphate; the words about cobalt returning are the archive's report of Fig. 1, not read here.
+- `feng2021`, a nickel-iron-cobalt hydroxide in which cobalt promotes the redeposition of iron: "demonstrating its self-healing ability under harsh OER conditions", where "the presence of both ferrous ions and borate ions in the electrolyte is found to be crucial to the catalyst's self-healing". An electrode, and iron leaving and returning.
+- `bediako2016`, a review of the cobalt oxide films, which lists "their self-healing properties" among their interest.
+
+**None of the fourteen follows a single object.** Each is of an electrode, a film or a molecule in solution. Together with the archived pass, which looked at the neighbourhoods of three papers and at other expressions, the answer to the first step is no, with both passes' limits: the queries here are narrow, three returned nothing, and the screen of the archive reads indexed titles and abstracts, which 313 of its 1,127 records lack.
+
+**What the cobalt precedent is.** The question calls it an object whose "composition turned over while something about the object persisted". The abstract of the source says an electrode film is repaired, and the archive adds that the tracer may have come from the film's own dissolved inventory and that the phosphate measurement used a series of electrodes that were each read destructively. So the precedent is a film on an electrode, as a population, and not one tracked object. That does not make it nothing: it is a record of function restored under turnover of material at the scale of a film.
+
+**The steps, as they now stand.** The first, a literature pass with the queries recorded: done, twice, none found. The second, the cobalt result in the authors' words: done at the abstract here and at Fig. 1 and the supplement by the archived pass, whose reading is its README's report and was not repeated. The third, whether earlier history predicts later activity under equalised conditions, is done at the level of an ensemble by the archive (a difference of activity with the history of preparation at nearby compositions, in films on nickel and on cobalt hosts, and a threefold difference after conditioning of cobalt oxide nanoparticles with iron and testing in a common purified electrolyte, which the authors explain by active area) and not at the level of a tracked object. The fourth, the outcome in the criterion of Q-029, is not done.
 
 ### Q-033 · Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?
 

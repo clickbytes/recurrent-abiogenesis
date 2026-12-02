@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.171
+
+| Change | Cut |
+| --- | --- |
+| **No record that follows a single object keeping an activity while its material is replaced was found, by two passes** (Q-032, proposed to open). One is a pass of 30 November 2026 already in the repository, in `analysis/archive/mineral-function/`, which this question had not recorded and which now is; the other is six narrow queries of this version, three of which returned nothing. The cobalt precedent is an electrode film read as a population, with the tracer possibly returning from the film's own dissolved inventory, and not one tracked object | neutral |
+| The question's own second-hand statement of the cobalt result is found at the level of an abstract as *self-healing*, repaired by phosphate; the words about cobalt returning are the archive's report and were not repeated here | neutral |
+
 #### Version 5.170
 
 | Change | Cut |
