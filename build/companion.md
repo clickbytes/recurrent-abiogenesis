@@ -1,6 +1,6 @@
 # Steps towards life: where each candidate stops
 
-**The article of the compendium *Recurrent Abiogenesis on Earth*, assembled from its records.** Unpublished and not peer reviewed. It was drafted with an AI system, which also read the sources and wrote the programs; the declarations of the main paper (its Section 29) apply here, and the human authors are responsible for the content. Cite the tag you read; the version is the main paper's, in `manuscript/00-front.md`.
+**The article of the compendium *Recurrent Abiogenesis on Earth*, assembled from its records.** Unpublished and not peer reviewed. It was drafted with an AI system, which also read the sources and wrote the programs; the declarations of the main paper (its Section 29) apply here, and the human authors are responsible for the content. Cite the tag you read; the version is the main paper's.
 
 **What this document is.** The main paper asks whether life is still arising on Earth, and by its own account it has nothing toward the strong reading of that question. On 1 December 2026 its hypothesis was restated in steps (decision D-0035): the first steps towards life are still being taken, and the question for each candidate is at which step it stops. This document is that statement worked through. It gives a classification of candidates by what has been measured in each, a rule for what enters it, the two measurements that exist, and the experiment the classification asks for.
 
@@ -8,7 +8,7 @@ It was first written, in version 4.3, as a companion to the main paper, to state
 
 **How it is made.** Everything in it is drawn from the same records, the same register and the same checks as the main paper, so that neither document can drift from the other. Its tables are not typed into it. Each stands in question Q-036 of the compendium and is set here by the build from that record, and a test compares the two line for line. The two papers behind its measured rows were read in full. Six rows of its main table rest on the author's second manuscript and say so. What is lacking, and every way in which the work used here may have been done inexactly, is listed in `EVIDENCE_GAPS.md` at the root of the repository.
 
-**It is not a second paper on a branch.** A branch per hypothesis was considered and rejected. Every finding of the compendium's later versions came from its claims being forced through one register and one criterion: that the claim of Section 5 cannot support the claim of the title, that the taxonomy of novelty was wired to nothing, that three records had carried the highest evidentiary level on abstracts. Two records with two standards of evidence is the failure the repository's structure exists to prevent.
+**It is not a second paper on a branch.** A branch per hypothesis was considered and rejected: the compendium's findings came from its claims being forced through one register and one criterion, and two records with two standards of evidence is the failure its structure exists to prevent.
 
 **The main paper keeps its title and its question.** The author decided that in version 5.60, and nothing here reaches that decision. This document is the one a reader is given first, because it is short, and because it makes a claim that can fail.
 
@@ -358,7 +358,7 @@ And it is the part of the compendium that can be read at a sitting. The main pap
 
 **What is lacking.** `EVIDENCE_GAPS.md`, generated from the records, lists what the case does not show, the work never performed, the sources not read in full, and every way in which a result used here may be inexact.
 
-## Appendix A. The narrower claim in full, as the companion stated it
+## Appendix A. The narrower claim in full
 
 This is the text of the companion document as it stood from version 4.3 to version 5.99, renumbered and otherwise unchanged. Section 5 gives its claim and its table; everything else it said is here.
 

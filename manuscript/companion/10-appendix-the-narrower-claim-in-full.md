@@ -1,4 +1,4 @@
-## Appendix A. The narrower claim in full, as the companion stated it
+## Appendix A. The narrower claim in full
 
 This is the text of the companion document as it stood from version 4.3 to version 5.99, renumbered and otherwise unchanged. Section 5 gives its claim and its table; everything else it said is here.
 
