@@ -16,6 +16,9 @@ __pycache__/
 # it was made, so it cannot be compared with the sources.
 /build/*.pdf
 /build/*.print.html
+# The popular summary: an agent writes it, and two runs never give the same text
+/build/tldr.md
+/build/tldr.rejected.md
 
 # What tools/release.py gathers for a release; made again by every run
 /dist/

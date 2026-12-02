@@ -59,6 +59,22 @@ jobs:
       - name: Print
         run: python tools/pdf.py --only=paper,paper-reading,companion
 
+      - name: The checks of the popular summary
+        run: python tools/tldr.py --self-test
+
+      # Written by an outside agent, so it can fail for reasons that are not the
+      # paper's: the agent is not reached, or its text does not pass the checks. Then
+      # the release goes out without it and its notes say so. The key is the
+      # repository secret OPENCODE_API_KEY and the model the variable TLDR_MODEL.
+      - name: Popular summary of five pages
+        continue-on-error: true
+        env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          TLDR_MODEL: ${{ vars.TLDR_MODEL }}
+        run: |
+          npm install -g opencode-ai
+          python tools/tldr.py
+
       # For a person to look at; a failure to render them does not stop a release,
       # because the print itself has already been measured.
       - name: Pages of each print, to be looked at
@@ -70,6 +86,7 @@ jobs:
           pdftoppm -r 50 -png -f 1 -l 12 build/paper.pdf pages/paper
           pdftoppm -r 50 -png -f 1 -l 6 build/companion.pdf pages/companion
           pdfinfo build/paper.pdf
+          if [ -f build/tldr.pdf ]; then pdftoppm -r 50 -png build/tldr.pdf pages/tldr; fi
 
       - name: Gather for a tag
         if: startsWith(github.ref, 'refs/tags/')
@@ -98,3 +115,4 @@ jobs:
           dist/paper.pdf dist/paper-reading.pdf dist/companion.pdf
           dist/BRIEF.md dist/EVIDENCE_GAPS.md dist/OPEN_QUESTIONS.md
           dist/inputs.tsv dist/MANIFEST.txt
+          $(ls dist/tldr.pdf 2>/dev/null)
