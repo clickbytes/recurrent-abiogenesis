@@ -229,7 +229,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 - Not done:
   - Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
   - Detection floor measured by matched-matrix spike-in dilution
-  - The appearance of the second element tested against an artefact of preparation: the other samples received with it, counted (criterion fixed in version 5.123)
+  - The appearance of the second element tested against an artefact of preparation: the other samples received with it, counted (criterion fixed in version 5.123; version 5.124: the two donors' samples stand under different orders and none shares both order and…
   - Per-visit catalogue built with the circularity and strand-co-occurrence detector
   - Appearance and loss rates fitted with detection probability as a separate parameter
   - Each appearance tested for a precursor that itself replicated

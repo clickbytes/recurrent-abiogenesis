@@ -157,20 +157,36 @@ def batch_report():
     chosen = near if len(near) <= MOST else sorted(random.Random(SEED).sample(near, MOST))
     if len(near) > MOST:
         print("More than %d, so %d are drawn by a seeded rule." % (MOST, MOST))
+    # The second design, of version 5.124, made when the first turned out to have nothing to count: the
+    # other donors' samples received on that date under any other order.
+    by_date = same_date_of(table, THE_APPEARANCE, {"4016", "4022"}, near)
+    print("Other donors' samples received on that date under another order: %d (the second design, of version 5.124)." % len(by_date))
+    chosen2 = by_date if len(by_date) <= MOST else sorted(random.Random(SEED).sample(by_date, MOST))
+    if len(by_date) > MOST:
+        print("More than %d, so %d are drawn by a seeded rule." % (MOST, MOST))
+    listed = [(r, "the same order and date") for r in chosen] + [(r, "the same date, another order") for r in chosen2]
     io.open(NEIGHBOURS, "w", encoding="utf-8", newline="\n").write(
-        "run\tdonor\tcollected\treceived\torder\n" + "".join("%s\t%s\t%s\t%s\t%s\n" % (r, table[r][2], table[r][3], table[r][1], table[r][0]) for r in chosen))
-    for r in chosen:
-        print("  %s  donor %s  collected %s" % (r, table[r][2], table[r][3]))
+        "run\tdonor\tcollected\treceived\torder\tshared\n"
+        + "".join("%s\t%s\t%s\t%s\t%s\t%s\n" % (r, table[r][2], table[r][3], table[r][1], table[r][0], why) for r, why in listed))
+    for r, why in listed:
+        print("  %s  donor %s  collected %s  order %s  %s" % (r, table[r][2], table[r][3], table[r][0], why))
     return 0
 
 
+def same_date_of(table, run, exclude_donors, not_these):
+    """The other donors' runs received on the same date as `run`, whatever their order, leaving out `not_these`."""
+    day = table[run][1]
+    return sorted(r for r, v in table.items() if v[1] == day and v[2] not in exclude_donors and r != run and r not in not_these)
+
+
 def neighbours():
-    """[(run, donor, date collected)] from neighbours.tsv, or nothing if the file is not there."""
+    """[(run, donor, date collected, what it shares with the sample of the appearance)] from neighbours.tsv,
+    or nothing if the file is not there."""
     if not os.path.isfile(NEIGHBOURS):
         return []
     with io.open(NEIGHBOURS, encoding="utf-8") as fh:
         rows = [l.rstrip("\n").split("\t") for l in fh if l.strip()]
-    return [(r[0], r[1], r[2]) for r in rows[1:]]
+    return [(r[0], r[1], r[2], r[5] if len(r) > 5 else "the same order and date") for r in rows[1:]]
 
 
 def members():
@@ -268,18 +284,18 @@ def report():
             later = [s for s in series[first + 1:]]
             print("      after it: %s" % (", ".join("%s %d" % (s[0], s[pick]) for s in later) if later else "no later sample"))
     if near:
-        print("\nOther donors' samples received on the same date under the same order as the sample of the appearance")
+        print("\nOther donors' samples received on the same date as the sample of the appearance")
         print("(neighbours.tsv, written by --batch): %d named, %d counted." % (len(near), len(counted_near)))
-        print("  run         donor  collected   reads      mates kept   fragments  the element's own")
-        for run, donor, day in counted_near:
+        print("  run         donor  collected   reads      mates kept   fragments  the element's own  shares")
+        for run, donor, day, why in counted_near:
             mates, fragments, weakest = orc.count(run, seed_set, DATA, one_file)
             mine = set()
             for mate in ("1", "2"):
                 path = os.path.join(DATA, "matching", "%s_%s.txt" % (run, mate))
                 if os.path.exists(path):
                     mine |= own(path, seed_set)
-            print("  %s  %s   %s  %-9d  %-11s  %-9d  %d"
-                  % (run, donor, day, reads[run], "/".join("-" if m is None else str(m) for m in mates), fragments, len(mine)))
+            print("  %s  %s   %s  %-9d  %-11s  %-9d  %-17d  %s"
+                  % (run, donor, day, reads[run], "/".join("-" if m is None else str(m) for m in mates), fragments, len(mine), why))
     return 0
 
 
@@ -304,6 +320,9 @@ def self_test():
               ("the neighbours of a sample are the other donors' samples of the same order and date of receipt",
                neighbours_of({"a": ("P1", "d1", "1", "x"), "b": ("P1", "d1", "2", "x"), "c": ("P1", "d2", "3", "x"),
                               "d": ("P2", "d1", "4", "x"), "e": ("P1", "d1", "1", "y"), "f": ("P1", "d1", "5", "x")}, "a", {"1"}) == ["b", "f"]),
+              ("and by date alone they are the other donors' samples of that date under any order, less those already named",
+               same_date_of({"a": ("P1", "d1", "1", "x"), "b": ("P1", "d1", "2", "x"), "c": ("P1", "d2", "3", "x"),
+                             "d": ("P2", "d1", "4", "x"), "e": ("P1", "d1", "1", "y"), "f": ("P1", "d1", "5", "x")}, "a", {"1"}, ["b", "f"]) == ["d"]),
               ("the ten runs are five of each donor, in order of date",
                [r[1] for r in RUNS] == ["4016"] * 5 + ["4022"] * 5 and all(RUNS[i][2] < RUNS[i + 1][2] for i in (0, 1, 2, 3, 5, 6, 7, 8)))]
     for label, ok in checks:

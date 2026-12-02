@@ -25,3 +25,7 @@ By the rule of version 5.79, counting only the fragments that are the element's 
       after it: 2014-12-23 2825, 2015-03-17 138, 2015-05-12 58, 2015-07-29 2477
   donor 4022: first detected 2014-12-23 (SRR5949419, 1817 fragments): appearance. Before it, counted and empty: 2014-11-12: 1484.2 expected at the content of the first positive, chance of none 0.00; 2014-12-09: 520.3 expected at the content of the first positive, chance of none 0.00.
       after it: 2015-02-04 6, 2015-05-14 0
+
+Other donors' samples received on the same date as the sample of the appearance
+(neighbours.tsv, written by --batch): 5 named, 0 counted.
+  run         donor  collected   reads      mates kept   fragments  the element's own  shares

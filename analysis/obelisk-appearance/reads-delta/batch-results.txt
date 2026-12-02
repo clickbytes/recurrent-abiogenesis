@@ -1,0 +1,24 @@
+Metatranscriptomes of the cohort with one row in the metadata table: 717; without, or with two that differ: 45.
+Orders they were processed under: 8, holding 71, 90, 90, 91, 93, 93, 94, 95 samples.
+
+  run         donor  collected   received    order
+  SRR5949389  4016   2014-11-12  2014-11-12  PDO-10519    before the first assembly
+  SRR5949418  4016   2014-12-23  2014-12-23  PDO-10519    assembled: the first
+  SRR5949451  4016   2015-03-17  2015-03-17  PDO-10519    between the two assemblies
+  SRR5949345  4016   2015-05-12  2015-05-12  PDO-10519    between the two assemblies
+  SRR5949244  4016   2015-07-29  2015-07-29  PDO-10519    assembled: the second
+  SRR5949306  4022   2014-11-12  2014-11-12  PDO-10520    before the first assembly
+  SRR5949168  4022   2014-12-09  2014-12-09  PDO-10520    before the first assembly
+  SRR5949419  4022   2014-12-23  2014-12-23  PDO-10520    assembled: the only one
+  SRR5949183  4022   2015-02-04  2015-02-04  PDO-10520    after the assembly
+  SRR5949365  4022   2015-05-14  2015-05-14  PDO-10520    after the assembly
+
+The two samples of 23 December 2014: the same order NO, the same date of receipt yes.
+The two samples of 12 November 2014: the same order NO, the same date of receipt yes.
+Other donors' samples received on that date under that order: 0.
+Other donors' samples received on that date under another order: 5 (the second design, of version 5.124).
+  SRR5949414  donor 3015  collected 2014-12-23  order PDO-10517  the same date, another order
+  SRR5949420  donor 4008  collected 2014-12-23  order PDO-10519  the same date, another order
+  SRR5949421  donor 3023  collected 2014-12-23  order PDO-11163  the same date, another order
+  SRR5949606  donor 2041  collected 2014-12-23  order PDO-10515  the same date, another order
+  SRR5949607  donor 2025  collected 2014-12-23  order PDO-10515  the same date, another order

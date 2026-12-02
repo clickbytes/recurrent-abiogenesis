@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.124
+
+| Change | Cut |
+| --- | --- |
+| **The two samples of the shared date were not processed under one order, and the test designed in version 5.123 has nothing to count** (Q-001). Three of its four expectations failed: each donor's five samples stand under an order of their own, and no other donor's sample shares both the order and the date with the sample of the appearance. An artefact touching a whole order is ruled out from inside: the donor's five samples under it hold 0, 0, 1,848, 6 and 0 fragments | neutral |
+| A second design, made after the orders were seen and before any read is fetched: the five other donors' samples received on that date under any order are to be counted, with the criterion kept | neutral |
+
 #### Version 5.123
 
 | Change | Cut |

@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.123. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.124. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -3012,7 +3012,7 @@ So the question survives in a form two steps narrower than it was first written:
 - [ ] Detection floor measured by matched-matrix spike-in dilution
 - [x] A first catalogue of the whole class from the survey's own assemblies, with the test of the restated hit of step 11 applied to it (designed in version 5.117; run in version 5.118: two clusters, four first assemblies, and neither of the two that can be checked is an appearance)
 - [x] The reads of the second cluster counted in the ten metatranscriptomes of the two donors it was assembled in, by the rule of version 5.79 (version 5.122: in the first sample of one donor; an appearance and a loss in the other)
-- [ ] The appearance of the second element tested against an artefact of preparation: the other samples received with it, counted (criterion fixed in version 5.123)
+- [ ] The appearance of the second element tested against an artefact of preparation: the other samples received with it, counted (criterion fixed in version 5.123; version 5.124: the two donors' samples stand under different orders and none shares both order and date, so the five of the same date are to be counted)
 - [ ] Per-visit catalogue built with the circularity and strand-co-occurrence detector
 - [ ] Appearance and loss rates fitted with detection probability as a separate parameter
 - [ ] Each appearance tested for a precursor that itself replicated
@@ -3360,6 +3360,27 @@ Written on 2 December 2026. Version 5.122 said that whether the two samples of 2
 - **B4. None of the neighbours counted holds more than five fragments,** and the appearance stands.
 
 **What it cannot show.** A splash from one sample into the one beside it and no further would leave every neighbour clean. The position of a sample on a plate is not in the table.
+
+#### Version 5.124: the two samples were not processed under one order, and the test as designed has nothing to count
+
+Read on 2 December 2026 after the criterion of version 5.123 was committed and pushed; the saved run is `analysis/obelisk-appearance/reads-delta/batch-results.txt`.
+
+| Expectation | Result | |
+| --- | --- | --- |
+| B1. The two samples of 23 December 2014 share an order and a date of receipt | the same date; donor 4016's under order PDO-10519, donor 4022's under PDO-10520 | failed |
+| B2. So do the two samples of 12 November 2014 | the same date, the same two orders | failed |
+| B3. Between two and twenty other donors' samples were received on that date under that order | none | failed |
+| B4. None of the neighbours counted holds more than five fragments | there is no neighbour to count | cannot be asked |
+
+**What the table says.** The eight orders hold 71 to 95 samples each, and all five samples of a donor stand under one order: donor 4016's under one, donor 4022's under the next. The date of receipt is the date of collection for these ten samples, and no library set or lane is given. By the premise written before the table was read, two samples under different orders were not prepared together.
+
+**And an artefact that touches a whole order is ruled out from inside it.** Donor 4022's five samples were processed under one order and hold 0, 0, 1,848, 6 and 0 fragments. Whatever put the element into the third did not put it into the first two or the last.
+
+**A second design, made because the first has nothing to count, and before anything is fetched.** If samples were handled by the day they came in and not by their order, the neighbours are the other donors' samples received on 23 December 2014 under any order. The table names five, of donors 2025, 2041, 3015, 3023 and 4008; the last stands under donor 4016's order, received on the day of that donor's densest sample. They are to be counted by the same rule and seeds, and the criterion of version 5.123 is kept: withdrawn if two or more hold 20 fragments or more, standing if none holds more than five. **This design was chosen after the orders were seen,** and it is said here before the reads are.
+
+- **B5. None of the five holds more than five fragments.**
+
+**What it adds whichever way it comes out.** Five more donors counted for the element, of the 102 in whom it has not been looked for.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 
