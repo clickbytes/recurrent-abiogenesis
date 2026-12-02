@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.196
+
+| Change | Cut |
+| --- | --- |
+| **A version tag now makes a release.** A workflow validates, runs the test suites, builds, prints and publishes; `tools/release.py` gathers the whole paper, the reading edition, the lead article, the brief, the evidence gaps, the open questions and the list of inputs, writes the notes from the rows of this history and lists every file with its SHA-256. A failed check, a failed test or a table that would be cut off stops it. Decided by the author: one large paper for now | neutral |
+| The row of version 5.195 says three branches with nothing of their own were deleted. They were restored the same day at the same commits: `AGENTS.md` keeps each research branch after integration, the README says each remains, and three links led to them. The deletion had not been checked against either | against |
+| Two attempts of the workflow failed before one passed, and both are kept in the history of the repository: the browser of a Linux runner aborted in its sandbox, and with that runner's fonts one table of the register was two pixels wider than the paper, which the print tool refused | neutral |
+
 #### Version 5.195
 
 | Change | Cut |
