@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.131. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.131.1. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1766,7 +1766,7 @@ The paper then names the measurement that would turn the argument into a number.
 
 *What would close it:* A table, one row per lineage, with: - the **assumed** age in circulation and the publication it comes from; - the **calibration chain** behind it, to its anchor: a fossil of a host, a geological event, a rate borrowed from another domain of life, or another molecular estimate. Section 13.2 already records that the most accurate bacterial calibrations come from endosymbionts dated by their hosts' fossils, which works only for lineages locked to a host; - the **measured** age, where dated material exists, with the material; - the **ratio**, and its direction. And then the count that matters most: how many lineages have an assumed age with **no independent anchor anywhere in the chain**. **A negative result is a real one.** If assumed and measured ages agree wherever both exist, Line 10 is reduced to its weak form, the fourth link of Q-039 fails, and the paper should say so in Section 13 rather than leaving the reader with clue 10.3 alone. *Caveat:* The set of lineages with a measured age is small and selected: material is dated where it survives and where someone looked, which is pathogens of humans and their hosts. A ratio measured on that set does not transfer to a viroid, and the entities this paper cares about are precisely those with neither an assumed nor a measured age. For them the answer is already known and is not a ratio: no age at all. And Section 13.1 stands over this question. None of it touches the common ancestry of sequenced organisms, whose depth rests on the differences between universal genes and on a fossil and isotopic record independent of any clock. *Full record: Supplement L.*
 
-**Q45. Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?** *Status: proposed.* The strongest single statement against this paper is its own: **zero of seven.** Of seven candidates for an independent or non-canonical origin examined historically, none resolved in favour of independent origin. Two closed as artefact, one as experimental error, four as descent, and three of the four closed because wider sampling found the missing relatives (Section 19.2). The paper states it as a prior and tells the reader it is the most likely fate of the register's strongest entries.
+**Q45. Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?** *Status: open.* The strongest single statement against this paper is its own: **zero of seven.** Of seven candidates for an independent or non-canonical origin examined historically, none resolved in favour of independent origin. Two closed as artefact, one as experimental error, four as descent, and three of the four closed because wider sampling found the missing relatives (Section 19.2). The paper states it as a prior and tells the reader it is the most likely fate of the register's strongest entries.
 
 The author's hypothesis of 1 December 2026 implies a question about that record which the paper has never asked. If likeness can be arrived at twice, then finding a relative is not the same as finding an ancestor, and **a method that closes a case by finding a relative would close a convergent case the same way it closes a descended one.** The base rate would then be partly a property of the closing method.
 
@@ -3403,6 +3403,14 @@ Fetched and counted on 2 December 2026 after the second design of version 5.124 
 **What is now ruled out, and what is not.** Ruled out, each by a count: an artefact touching the whole order (the donor's own four other samples), a carry-over to what came in on the same day (the five), a leak from the dense sample into its own order on its own day (donor 4008's sample), and a swap or gross mixing of the two stool samples (the organisms). Not ruled out: a contamination of that one RNA preparation alone, from a source and at a step the tables do not record. The second design was made after the first had failed, and five samples are five.
 
 **What it adds.** Five more donors counted for the element, each in one sample, and none holds it. With the two it was assembled in, seven of the 104 donors have been looked at for it, and it is in two.
+
+#### Decided in version 5.131.1, on the author's delegation: the whole cohort is not read
+
+Version 5.128.1 put a choice with its costs: to stop here, to count the second element in one sample each of thirty more donors (about 25 GB and two hours), or to read all 762 metatranscriptomes (about 500 GB and a day and a half at the speed of 2 December 2026). **It is taken as the first, on the author's delegation of 1 December 2026, and it can be reversed by the author's word.**
+
+The ground. The cohort holds two clusters of the class by assembly; versions 5.115 and 5.118 put the 300 appearances the test of step 11 needs some two orders of magnitude beyond it; so no count of this cohort can change what Section 18 says of that step. The thirty donors would bound how many carry the second element and give no rate. The whole cohort would give each element's rate a denominator, at the cost of the author's connection for a day and a half, and an earlier fetch was stopped on the author's word.
+
+What it leaves undone, said plainly: the second element has been looked for in seven donors of 104, and its one appearance has no rate.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 
@@ -6069,7 +6077,7 @@ The table asked for was built from what the paper already holds, and **it cannot
 
 ### Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-13, T-14
+**Status:** open · **Needs:** data · **Threads:** T-13, T-14
 
 #### The question
 
@@ -6100,9 +6108,10 @@ Q-039 asks whether any object satisfies all four links of invisibility. If the a
 
 - [x] The seven identified by name from Supplement D.5 and Section 19.2, with the version that closed each (version 5.39, by name and by the year D.5 gives; this line stood unticked until version 5.128.1)
 - [x] For each, the four points above filled from the record and from the source that closed it (versions 5.39 to 5.60: from D.5 for all seven, and from a source read as an abstract for each, the sources confirmed by the author; no full text of a closing source has been read)
-- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042
+- [x] The lengths on which each sequence-based closure rested, against the floor of Q-042 (version 5.131.1: set against the arithmetic of version 5.128, the floor not being measured; decisive for the satellite at 306 of 318 positions, and for the HDV ribozyme narrowed to a count of shared positions that is not held)
 - [x] Any closure that no outcome could have failed marked as a decision rather than a test (version 5.39: one, the fourth domain in metagenomes, which version 5.60 reopened)
 - [x] The base rate restated in the form the evidence supports, in Section 19.2, whichever way it comes out (version 5.60)
+- [ ] The positions that the HDV ribozyme and the ribozyme of the human CPEB3 gene share, counted from the two public sequences, which is what the closure of that case by a relative turns on (named in version 5.131.1)
 
 #### Caveat
 
@@ -6134,7 +6143,7 @@ The seven are the rows of Supplement D.5. What the table says of each is what D.
 
 - [x] The seven identified by name from Supplement D.5, with the year each closed
 - [x] For each, the four points filled from the record and from the source that closed it (filled from D.5 for all seven; from a held source for two; from an abstract for each by version 5.60)
-- [ ] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
+- [x] The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured; set against the arithmetic instead in version 5.131.1)
 - [x] Any closure that no outcome could have failed marked as a decision rather than a test (one, the fourth domain in metagenomes, closed by *likely*, is marked here; reopened in version 5.60)
 - [x] The base rate restated in Section 19.2 (version 5.60: zero of six closed, one open, in the section too)
 
@@ -6174,6 +6183,13 @@ The first HDV row of Supplement D.5 says that the claim that HDV originated in h
 #### Resolved in version 5.60: the author confirmed the candidates, and Supplement D.5 is corrected
 
 On 1 December 2026 the author confirmed the candidate sources of versions 5.54, 5.57 and 5.58 as the sources of Supplement D.5. D.5 is corrected on them: every row gains the source read, as an abstract; the giant-virus row gets the year of its paper; the HDV-ribozyme row is corrected to say that the direction of descent is a postulate of its authors while the closure of the claim of no cellular counterpart stands; **the fourth domain in metagenomes is reopened**, because its source lists three possibilities and resolves none. The base rate is **zero of six closed, with one open**, in D.5, Sections 19.2 and 23.1, the abstract and Supplement F. What it does not do: it does not restate which three of the cases closed because wider sampling found relatives, which was never recorded, and it does not replace abstracts by full texts, which would say whether any source of the two HDV rows states that the human origin was refuted.
+
+#### The lengths, set against the arithmetic (version 5.131.1)
+
+One step of this question has waited for the floor of Q-042, which is not measured. Version 5.128 gave Q-042 something else: a count of what a pool of random sequences can hold, about 21 to 30 positions that must be right together for a laboratory pool and 43 for a mole of molecules. The two closures that rest on sequence can be set against that count.
+
+- **The satellite RNA: 306 identical positions of 318.** That is ten times what any pool is expected to hold. A second finding of the same sequence by chance is out of reach by the count, and nothing held here supports selection bringing two beginnings to the same 306 letters. The closure by descent does not depend on the floor.
+- **The HDV ribozyme: a structure of 70 to 90 nucleotides, related "structurally and biochemically".** How many positions the two ribozymes share is not counted in anything held here. If they share more than about 30 that must be right together, the count says descent as it does for the satellite; if the likeness is of fold with few letters in common, the count says nothing, and the selection of version 5.41 that found the structure rare is the only evidence on that side. **So the step is closed for one case and narrowed for the other: what it waits for is a count of shared positions in two sequences that are public, and not the floor of Q-042.**
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

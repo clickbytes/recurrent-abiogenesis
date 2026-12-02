@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.131.1
+
+| Change | Cut |
+| --- | --- |
+| The closure of the satellite RNA by descent does not depend on the floor that Q-042 has not measured: 306 identical positions of 318 are ten times what the arithmetic of version 5.128 lets any pool hold. For the HDV ribozyme the step is narrowed to a count of shared positions in two public sequences, which is not held (Q-045) | neutral |
+| Decided on the author's delegation, and reversible by the author's word: the whole cohort is not read for the two elements. No count of this cohort can change what Section 18 says of step 11, and the fetch would take the author's connection for a day and a half. What it leaves undone is said in Q-001: the second element has been looked for in seven donors of 104, and its one appearance has no rate | neutral |
+
 #### Version 5.131
 
 | Change | Cut |

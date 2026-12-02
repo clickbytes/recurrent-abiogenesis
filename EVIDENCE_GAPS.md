@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **39 questions are open**, with 134 of their 193 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
+- **39 questions are open**, with 133 of their 194 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 39 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 24 | 80 |
+| data | public data, published literature, or this repository itself | 24 | 79 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -390,8 +390,7 @@ The 39 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: For each of the seven, from the record of how it was closed: 1. What closed it: a relative found by sequence, a relative found by structure, a control that reproduced the result without life, a reanalysis of the original data, or a direct observation of descent. 2. Whether the method distinguishes descent from convergence. A relative found at a length…
 - Not done:
-  - The lengths on which each sequence-based closure rested, against the floor of Q-042
-  - The lengths on which each sequence-based closure rested, against the floor of Q-042 (the satellite 318 nt and the HDV ribozyme 70 to 90 nt; the floor is not measured)
+  - The positions that the HDV ribozyme and the ribozyme of the human CPEB3 gene share, counted from the two public sequences, which is what the closure of that case by a relative turns on (named in version 5.131.1)
 
 **Q-046. Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?**
 
