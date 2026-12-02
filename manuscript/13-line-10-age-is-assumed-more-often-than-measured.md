@@ -34,3 +34,5 @@ The lesson of this line is not that things are younger than we think. It is that
 ### 13.5 Simple is not young, and not old
 
 Lamarck read simplicity as youth. The standard view reads it as ancient reduction or ancient stasis. Section 3 gives a third reading: a system may be simple because its rung allows nothing else, and its simplicity then carries no information about its age at all.
+
+**Added in version 5.127, from question Q-039: this line is one link of four, and it is the link no object has.** The route by which a recent beginning could pass unseen asks four things of one object: molecules shared with everything else, a familiar form, a filing by that form, and an age taken over from the group it is filed in. This section argues the last. Of the 21 records of the register and the ten objects of the index placed at formation or maintenance, none has the four documented together, and for every one of them the missing link is this one: for no object of either list is an age in circulation held here together with what it rests on. What this section shows of ages assumed and not measured, it shows of other lineages.

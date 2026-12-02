@@ -1,4 +1,4 @@
-question	weight	branch	probability	cut	ground
+question	weight	branch	probability	cut	ground	outcome
 Q-001	3	a rate indistinguishable from zero against a stated floor: an upper bound	0.60	neutral	one event in 68.6 donor-years so far, and it has fallen at every check
 Q-001	3	appearances that all trace to another host or to a level below the floor	0.30	against	three of six zeros examined held reads
 Q-001	3	at least one appearance that survives every control and traces to nothing	0.10	for	the project's own record: no closed case has gone this way
@@ -73,8 +73,8 @@ Q-037	1	the equivalent for other codes reverses it	0.10	neutral	judgement
 Q-038	3	likeness is nested, as descent leaves it	0.65	against	base rate of closed cases; wider sampling has found relatives
 Q-038	3	cannot be told: the sequences are too short or saturated	0.20	neutral	the horizon of Section 14.1
 Q-038	3	flat beyond what form and composition give	0.15	for	judgement
-Q-039	3	no object has all four links	0.90	against	0 of 21 in the first table, the age missing for every one
-Q-039	3	one has	0.10	for	judgement
+Q-039	3	no object has all four links	0.90	against	0 of 21 in the first table, the age missing for every one	yes
+Q-039	3	one has	0.10	for	judgement	no
 Q-040	2	most shared features are inherited or frozen, not forced by chemistry	0.50	against	judgement
 Q-040	2	several major ones are forced or probable	0.50	for	judgement
 Q-041	2	the surveys of codes assume the standard one and could not find a code not derived from it	0.75	for	clue 4.4's source screens for reassignments of a given code

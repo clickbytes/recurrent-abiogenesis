@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **40 questions are open**, with 146 of their 198 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
+- **39 questions are open**, with 143 of their 193 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 40 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 39 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 25 | 88 |
+| data | public data, published literature, or this repository itself | 24 | 85 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -351,14 +351,6 @@ The 40 open questions, by the first thing each needs. A question is listed once,
   - The test run on the chosen group, and the result recorded whichever way it comes out
   - The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
   - Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
-
-**Q-039. Is there one object for which all four links of the invisibility route are documented at once?**
-
-- Closes when: A table of the objects in the register and the index, each against the four links, with the entry that documents each link or the word *none*: 1. Molecules shared: the object uses the common bases, backbone and handedness. For most of the register this is documented and trivially true, and that is itself the point: it is no evidence either way. 2. Form…
-- Not done:
-  - The same for the candidates of the index of objects placed at formation or maintenance
-  - Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more
-  - If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone
 
 **Q-040. Which features shared by all known life follow from chemistry, and which are inherited?**
 
@@ -671,7 +663,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 40 of the 40 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 1 question: Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 39 of the 39 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 2 questions: Q-039, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 

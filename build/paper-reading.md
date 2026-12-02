@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.126. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.127. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -834,6 +834,8 @@ The lesson of this line is not that things are younger than we think. It is that
 
 Lamarck read simplicity as youth. The standard view reads it as ancient reduction or ancient stasis. Section 3 gives a third reading: a system may be simple because its rung allows nothing else, and its simplicity then carries no information about its age at all.
 
+**Added in version 5.127, from question Q-039: this line is one link of four, and it is the link no object has.** The route by which a recent beginning could pass unseen asks four things of one object: molecules shared with everything else, a familiar form, a filing by that form, and an age taken over from the group it is filed in. This section argues the last. Of the 21 records of the register and the ten objects of the index placed at formation or maintenance, none has the four documented together, and for every one of them the missing link is this one: for no object of either list is an age in circulation held here together with what it rests on. What this section shows of ages assumed and not measured, it shows of other lineages.
+
 ## 14. Line 11: most beginnings cannot evolve without limit
 
 Section 3 set out the theory and the measurement. Here the observations are entered in the register.
@@ -958,6 +960,8 @@ It takes away the hope of an easy diagnosis. If forms converge at small scale, t
 That trade is the honest shape of this line, and it is why the programme in Section 18 is built around precursors and dates rather than around looking for something strange.
 
 One consequence runs against the reading a reviewer of this line first proposed. If short motifs are found again easily, it might seem that the absence of relatives for an obelisk means less than we claimed in clue 3.3. The opposite follows. Convergence is demonstrated at the scale of tens of nucleotides and is impossible at the scale of a ribosomal RNA. An obelisk is about a thousand nucleotides, which is above the demonstrated range by a factor of thirty, so convergence does not explain its lack of relatives and the standard explanation must still rest on divergence beyond recognition. Line 12 does not weaken clue 3.3; it tells us which explanations are left.
+
+**Added in version 5.127, from question Q-039: this line is one link of four.** The route by which a recent beginning could pass unseen asks four things of one object: molecules shared with everything else, a familiar form, a filing by that form, and an age taken over from the group it is filed in. This section argues the second. In the tables of that question a form shared with a group is documented for four of the 21 records of the register, and for three of the four only because the object is the structural family itself. No object of the register or of the index has the four together.
 
 ## 16. If life keeps arising, why do we see one tree?
 
@@ -1478,6 +1482,8 @@ Three consequences follow for this paper. The ribosome convention of Section 7.1
 
 The card is not a contribution to taxonomy and makes no claim about relationships. It is a form for recording what has been shown, and its purpose is to stop the absence of data from counting as evidence of independence.
 
+**Added in version 5.127, from question Q-039: this line is one link of four.** The route by which a recent beginning could pass unseen asks four things of one object: molecules shared with everything else, a familiar form, a filing by that form, and an age taken over from the group it is filed in. This section argues the third. A filing is documented for four of the 21 records of the register, and for the viroids what it documents is an absence: two families of their own and, since 2019, no realm above them, so that there is no group whose age they could take over. Of the ten objects of the index placed at formation or maintenance, nine are filed nowhere. No object of either list has the four together.
+
 ## 22. Open questions, and what has already been asked of them
 
 Sections 18 and 20 give the programme and the one designed experiment. This section is different in kind: it lists questions this paper did not think to ask before version 2.2, with the public material that bears on each. Seven of the first twelve need no new sample. They are ordered by what they would settle, not by cost.
@@ -1693,7 +1699,7 @@ There is a way to tell the two apart that does not need a date. Descent leaves l
 
 *What would close it:* For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that share the form and are known not to descend from them — products of independent selection from random pools where such sets exist, or sequences built to the same constraints of composition and self-complementarity. A group whose members are no more nested among themselves than against that comparison set is a group joined by form. A group that is more nested is a group joined by descent, whatever its form. **Either answer is a result.** Nested likeness would withdraw the reading of a recurring form as a recurring origin, which is this paper's own Line 12 and its clues 12.1, 12.2 and 12.7. Flat likeness would show that a group this literature treats as one family is not one, which is the second link of the hypothesis at a scale below the catalogue. *Caveat:* Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a stated comparison rather than about trees. Q-011's answer stands over this one: no count of clusters or of roots estimates the number of origins. *Full record: Supplement L.*
 
-**Q39. Is there one object for which all four links of the invisibility route are documented at once?** *Status: proposed.* **The construct, and the route it is the keystone of.** The author put a route on 1 December 2026 by which a recent beginning could sit in data already held and be invisible as a beginning: it would be built of the same molecules as everything else, it would converge on a familiar form, it would be filed into a group by that form, and it would inherit that group's assumed age.
+**Q39. Is there one object for which all four links of the invisibility route are documented at once?** *Status: answered.* **The construct, and the route it is the keystone of.** The author put a route on 1 December 2026 by which a recent beginning could sit in data already held and be invisible as a beginning: it would be built of the same molecules as everything else, it would converge on a familiar form, it would be filed into a group by that form, and it would inherit that group's assumed age.
 
 That is a **conjunction of four links**, and this project had been arguing them one at a time. Stated as a conjunction it becomes falsifiable in a way no single link is: each link is documented somewhere in known biology, and no object is known for which all four hold together. This question asks for one.
 
@@ -1722,7 +1728,7 @@ That is a **conjunction of four links**, and this project had been arguing them 
 | | Q-011 Is the number of origins recoverable from sequence at all? | **closed**: not the historical total, ever |
 | | Q-029 Does conditional replication make the category incoherent? | open since v4.1 |
 
-*Where it stands:* Proposed, with no pass of its own. The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037. The obelisks are the obvious first row, and the run of Q-037 shows the second link does not hold for the viroids: the catalogue declines to place them at all rather than placing them wrongly. Whether that is true of obelisks, which have no rank in the catalogue either, is the first thing this question would find out. *What would close it:* A table of the objects in the register and the index, each against the four links, with the entry that documents each link or the word *none*: 1. **Molecules shared**: the object uses the common bases, backbone and handedness. For most of the register this is documented and trivially true, and that is itself the point: it is no evidence either way. 2. **Form shared with a group it is filed in**: a named structural feature it holds in common with that group, and the source that reports it. 3. **Filed by that form rather than by sequence or descent**: the placement, and the method behind it, from the publication or the catalogue that made it. 4. **An age inherited from the group rather than measured**: the age in circulation for the object, and the calibration chain behind it, or the absence of any age. Then, for any object where all four are filled: the test that would separate a recent beginning from a diverged member, which under Section 2.1 is the precursor search and nothing else. **What a complete row would and would not show.** It would show that the route exists, that an object can satisfy every condition of invisibility at once. It would not show that the object is recent, and it is not a candidate origin: the four links are conditions under which a beginning *would* be invisible, not evidence that one is there. An object with all four is an object worth the precursor search, and that is the whole of it. **Either answer is a result.** If no object fills all four, the route is a composite of mechanisms that do not co-occur in anything this project holds, and the paper should say so where it argues them. If several do, the paper has a shortlist for step 2 of the programme that it has never had. *Caveat:* This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning. Every link is a condition on **what we would see**, not on what is there. That is why the table ends at the precursor search rather than at a candidate. *Full record: Supplement L.*
+*Where it stands:* **Answered in version 5.127: no object of the register or of the index has the four links documented at once, 0 of 31, and the link missing in every row is the age.** The two tables and the answer are in the sections below. As this section was first written: The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037. The obelisks are the obvious first row, and the run of Q-037 shows the second link does not hold for the viroids: the catalogue declines to place them at all rather than placing them wrongly. Whether that is true of obelisks, which have no rank in the catalogue either, is the first thing this question would find out. *What would close it:* A table of the objects in the register and the index, each against the four links, with the entry that documents each link or the word *none*: 1. **Molecules shared**: the object uses the common bases, backbone and handedness. For most of the register this is documented and trivially true, and that is itself the point: it is no evidence either way. 2. **Form shared with a group it is filed in**: a named structural feature it holds in common with that group, and the source that reports it. 3. **Filed by that form rather than by sequence or descent**: the placement, and the method behind it, from the publication or the catalogue that made it. 4. **An age inherited from the group rather than measured**: the age in circulation for the object, and the calibration chain behind it, or the absence of any age. Then, for any object where all four are filled: the test that would separate a recent beginning from a diverged member, which under Section 2.1 is the precursor search and nothing else. **What a complete row would and would not show.** It would show that the route exists, that an object can satisfy every condition of invisibility at once. It would not show that the object is recent, and it is not a candidate origin: the four links are conditions under which a beginning *would* be invisible, not evidence that one is there. An object with all four is an object worth the precursor search, and that is the whole of it. **Either answer is a result.** If no object fills all four, the route is a composite of mechanisms that do not co-occur in anything this project holds, and the paper should say so where it argues them. If several do, the paper has a shortlist for step 2 of the programme that it has never had. *Caveat:* This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning. Every link is a condition on **what we would see**, not on what is there. That is why the table ends at the precursor search rather than at a candidate. *Full record: Supplement L.*
 
 **Q40. Which features shared by all known life follow from chemistry, and which are inherited?** *Status: proposed.* Raised by the author on 1 December 2026: all organisms have the same RNA and DNA, so perhaps those arise under particular conditions.
 
@@ -1945,7 +1951,7 @@ Of everything above, two would change the paper's standing more than the rest to
 
 **The second is a question the paper cannot answer about itself: what would someone who wanted this hypothesis to be false do next?** Version 2.2 has an answer, and it is uncomfortable enough to belong here. They would run Q1, find a rate indistinguishable from zero with a floor stated, and publish the first upper bound on origination in the present. That is the same experiment. A hypothesis whose best friend and worst enemy would run the identical measurement is in the healthiest state this subject allows, and getting there is the only thing the twenty-four sections above have actually achieved.
 
-**A third thing, which is a construct and not a question (added in version 5.61, on the author's decision).** The route by which a recent beginning could sit in data already held and be invisible as a beginning is a conjunction of four links: it would be built of the same molecules as everything else, it would converge on a familiar form, it would be filed into a group by that form, and it would inherit that group's assumed age. Each link is documented somewhere in known biology and no object is known for which all four hold together; the sections above argue the links one at a time. In the first table of Q-039 no one of the 21 records of the register has the conjunction, and the link that is missing for every one of them is the age. **It has no conjecture of its own,** because it is a conjunction of arguments already made and not a further claim, and D-0011 does not admit a new record while a comparison named in the programme stands undone. The conjunction fails first at link 4, which no question yet has the means to fill.
+**A third thing, which is a construct and not a question (added in version 5.61, on the author's decision).** The route by which a recent beginning could sit in data already held and be invisible as a beginning is a conjunction of four links: it would be built of the same molecules as everything else, it would converge on a familiar form, it would be filed into a group by that form, and it would inherit that group's assumed age. Each link is documented somewhere in known biology and no object is known for which all four hold together; the sections above argue the links one at a time. In the first table of Q-039 no one of the 21 records of the register has the conjunction, and the link that is missing for every one of them is the age. Its second table, of version 5.127, finds the same of the ten objects of the index placed at formation or maintenance, nine of which are filed nowhere; the question is answered, no, for what the records hold. **It has no conjecture of its own,** because it is a conjunction of arguments already made and not a further claim, and D-0011 does not admit a new record while a comparison named in the programme stands undone. The conjunction fails first at link 4, which no question yet has the means to fill.
 
 ## 25. A model of the rate
 
@@ -2825,7 +2831,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-25 of the 40 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+24 of the 39 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -5530,7 +5536,7 @@ Run on 2 December 2026 on the seed alignments of Rfam 15.1, after the design of 
 
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-13, T-12
+**Status:** answered · **Needs:** data · **Threads:** T-13, T-12
 
 #### The question
 
@@ -5580,7 +5586,7 @@ Then, for any object where all four are filled: the test that would separate a r
 
 #### Where it stands
 
-Proposed, with no pass of its own. The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037.
+**Answered in version 5.127: no object of the register or of the index has the four links documented at once, 0 of 31, and the link missing in every row is the age.** The two tables and the answer are in the sections below. As this section was first written: The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037.
 
 The obelisks are the obvious first row, and the run of Q-037 shows the second link does not hold for the viroids: the catalogue declines to place them at all rather than placing them wrongly. Whether that is true of obelisks, which have no rank in the catalogue either, is the first thing this question would find out.
 
@@ -5588,9 +5594,9 @@ The obelisks are the obvious first row, and the run of Q-037 shows the second li
 
 - [x] The four columns defined so that each can be filled only from a record or a publication, never from inference (version 5.42)
 - [x] The table filled for the 21 register records, with *none* where a link is undocumented (version 5.42, a first table made before its six blockers are closed)
-- [ ] The same for the candidates of the index of objects placed at formation or maintenance
-- [ ] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more
-- [ ] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone
+- [x] The same for the candidates of the index of objects placed at formation or maintenance (version 5.127: the second table, ten objects, none complete)
+- [x] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more (version 5.127: no row of either table is complete, so nothing is carried)
+- [x] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone (version 5.127: a dated paragraph in each)
 
 #### Caveat
 
@@ -5644,6 +5650,39 @@ The author decided on 1 December 2026 that the construct is stated in Section 24
 #### Re-blocked in version 5.61, on the author's decision
 
 Q-039 was blocked by six questions, Q-040, Q-042, Q-043, Q-044, Q-045 and Q-038, and four of them (Q-042, Q-043, Q-044, Q-045) have had a first pass and its table is made. The author decided on 1 December 2026 that it is blocked by **Q-040 and Q-038 only.** The other four stay what they were, questions whose results the table uses, and their edges to this question are cut. Q-042 still blocks Q-038, so that its result reaches this question through that one. **What this does not do:** it does not make the table complete or any of the four answered; it makes the graph say what the question actually waits for.
+
+#### Second table, version 5.127 (2 December 2026): the ten objects of the index placed at formation or maintenance
+
+Made as the first was, from what the repository holds for each link and nothing else, with *none* where it holds nothing. The ten are every entry of the index whose step is formation or maintenance.
+
+| Entry | Object | 1. The molecules are shared | 2. A form shared with the group it is filed in | 3. Filed by that form | 4. An age inherited from the group | Links 2 to 4 documented |
+| --- | --- | --- | --- | --- | --- | --- |
+| ENT-022 | Aster-like nanoparticles | the entry names no nucleic acid | none: filed in no group | none | none | 0 |
+| ENT-023 | Marine microgels and transparent exopolymer particles | not applicable: polymers, "biosphere-derived building blocks" | none: filed in no group | none | none | 0 |
+| ENT-024 | Prochlorococcus extracellular vesicles | not stated in the entry: "Products of known cells" | none: filed in no group | none | none | 0 |
+| ENT-038 | Nanobacteria, mineral and fetuin particles | not applicable: mineral and protein | a form taken for cells: the entry has them found to be mineral and protein complexes "rather than bacterial cells" | none: by the account of a paper read here (`uwins1998`) they were placed among bacteria by a sequence attributed to them, as "members of the alpha2 subgroup of the Proteobacteriaceae", and not by form; the placement did not last | none | 1 |
+| ENT-041 | Mineral-organic particles in incubated natural water | not applicable: "The authors identify them as nonliving" | none: filed in no group | none | none | 0 |
+| ENT-042 | Carbon-sulphur organic structures | not applicable | none: filed in no group | none | none | 0 |
+| ENT-043 | Chemical gardens | not applicable: mineral | none: they "can resemble putative microfossils", which is a likeness to a group they are not filed in | none | none | 0 |
+| ENT-044 | Bacterial extracellular vesicles and other particles | not stated in the entry | none: filed in no group | none | none | 0 |
+| ENT-050 | Droplets fed with a fuel | not applicable: made in a laboratory | none | none | none | 0 |
+| ENT-052 | Droplets carrying supplied DNA that does not copy | the DNA is supplied: "noncopying supplied DNA" | none | none | none | 0 |
+
+**The count.** Rows with links 2, 3 and 4 all documented: **0 of 10.** Rows with link 4: **0 of 10.** Over both tables: **0 of 31.**
+
+**What it says.**
+
+1. **The route is a route for things that are filed, and nine of these ten are filed nowhere.** A particle, a gel or a droplet with no heredity shown has no group of descent to be placed in by its form and no age to take over from one. The rows are empty because the conjunction does not apply to them, which the question's own wording allowed for: the links are conditions on what would be seen of a replicator in a catalogue.
+2. **The one object of the ten that was placed among organisms was placed by a sequence, and the placement did not last.** The nanobacteria were given a place among bacteria on a sequence attributed to them, and were then found to be mineral and protein. That is the opposite of the route: a thing that was not a lineage taken for one, and corrected by measuring what it is made of.
+3. **Over the 31 objects the conjunction is documented for none, and it fails first at the same link.** No object of the register or of the index has an age in circulation, with what it rests on, held here.
+
+#### Answered in version 5.127: no, in what this repository holds
+
+**No object of the register or of the index has the four links documented at once.** Nothing is carried to step 2 of the programme as a precursor search on this ground, since no row is complete. The consequence is stated where the links are argued singly: in Section 13 for the age, Section 15 for the form and Section 21 for the filing, each in a dated paragraph, beside Section 24.7, which has stated the construct since version 5.61.
+
+**What the answer is not.** It is an answer about the records. The fourth column is empty because no question here has yet found an age in circulation for an object of the register together with what that age rests on (Q-044), and an object could have all four links and not be in either table. And a full row would not have shown a beginning: every link is a condition on what would be seen.
+
+**The forecast of 1 December 2026** gave 0.90 to this outcome, on the ground that the first table already had 0 of 21.
 
 ### Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 

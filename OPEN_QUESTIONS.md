@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 24 | work can start now |
-| `proposed` | 16 | raised, not yet argued in the manuscript |
-| `answered` | 6 | settled as posed, residual task remains |
+| `proposed` | 15 | raised, not yet argued in the manuscript |
+| `answered` | 7 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-78 of 234 steps complete across 49 questions.
+81 of 234 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -703,24 +703,6 @@ Closes when: - The table above completed from the records, each cell citing the 
 
 Full entry: [`questions/Q-036.md`](questions/Q-036.md)
 
-### [ ] Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
-
-**proposed** · threads T-13, T-12 · blocked by Q-040, Q-038
-
-Where it stands: Proposed, with no pass of its own. The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037. The obelisks are the obvious first row, and the run of Q-037 shows the second link does not hold for the viroids: the catalogue…
-
-Closes when: A table of the objects in the register and the index, each against the four links, with the entry that documents each link or the word *none*: 1. **Molecules shared**: the object uses the common bases, backbone and handedness. For most of the register this is documented and trivially true, and…
-
-- [x] The four columns defined so that each can be filled only from a record or a publication, never from inference (version 5.42)
-- [x] The table filled for the 21 register records, with *none* where a link is undocumented (version 5.42, a first table made before its six blockers are closed)
-- [ ] The same for the candidates of the index of objects placed at formation or maintenance
-- [ ] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more
-- [ ] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone
-
-> ⚠ This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning.…
-
-Full entry: [`questions/Q-039.md`](questions/Q-039.md)
-
 ### [ ] Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
 
 **proposed** · threads T-13, T-14
@@ -864,6 +846,24 @@ Closes when: One lineage observed to acquire replication competence and later to
 > ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
 
 Full entry: [`questions/Q-025.md`](questions/Q-025.md)
+
+### [~] Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
+
+**answered** · threads T-13, T-12 · blocked by Q-040, Q-038
+
+Where it stands: **Answered in version 5.127: no object of the register or of the index has the four links documented at once, 0 of 31, and the link missing in every row is the age.** The two tables and the answer are in the sections below. As this section was first written: ~~Proposed, with no pass of its own.~~ The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and…
+
+Closes when: A table of the objects in the register and the index, each against the four links, with the entry that documents each link or the word *none*: 1. **Molecules shared**: the object uses the common bases, backbone and handedness. For most of the register this is documented and trivially true, and…
+
+- [x] The four columns defined so that each can be filled only from a record or a publication, never from inference (version 5.42)
+- [x] The table filled for the 21 register records, with *none* where a link is undocumented (version 5.42, a first table made before its six blockers are closed)
+- [x] The same for the candidates of the index of objects placed at formation or maintenance (version 5.127: the second table, ten objects, none complete)
+- [x] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more (version 5.127: no row of either table is complete, so nothing is carried)
+- [x] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone (version 5.127: a dated paragraph in each)
+
+> ⚠ This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning.…
+
+Full entry: [`questions/Q-039.md`](questions/Q-039.md)
 
 ### [~] Q-049 · Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?
 

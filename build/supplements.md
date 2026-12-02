@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.127
+
+| Change | Cut |
+| --- | --- |
+| **The route by which a recent beginning could pass unseen is documented for no object this repository holds** (Q-039, answered). Its four links, shared molecules, a familiar form, a filing by that form and an age taken over from the group, are tabled for the ten objects of the index placed at formation or maintenance as they were for the 21 records of the register: 0 of 31 have them together, and the link missing in every row is the age. Nine of the ten are filed nowhere, so the route does not apply to them; the one that was placed among organisms was placed by a sequence and the placement did not last | against |
+| The consequence is stated where each link is argued alone, which the question had asked for since version 5.30 and no pass had done: a dated paragraph in Section 13 on the age, Section 15 on the form and Section 21 on the filing. The forecast had given 0.90 to this outcome | neutral |
+
 #### Version 5.126
 
 | Change | Cut |
@@ -2131,7 +2138,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-25 of the 40 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+24 of the 39 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -4836,7 +4843,7 @@ Run on 2 December 2026 on the seed alignments of Rfam 15.1, after the design of 
 
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-13, T-12
+**Status:** answered · **Needs:** data · **Threads:** T-13, T-12
 
 #### The question
 
@@ -4886,7 +4893,7 @@ Then, for any object where all four are filled: the test that would separate a r
 
 #### Where it stands
 
-Proposed, with no pass of its own. The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037.
+**Answered in version 5.127: no object of the register or of the index has the four links documented at once, 0 of 31, and the link missing in every row is the age.** The two tables and the answer are in the sections below. As this section was first written: ~~Proposed, with no pass of its own.~~ The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037.
 
 The obelisks are the obvious first row, and the run of Q-037 shows the second link does not hold for the viroids: the catalogue declines to place them at all rather than placing them wrongly. Whether that is true of obelisks, which have no rank in the catalogue either, is the first thing this question would find out.
 
@@ -4894,9 +4901,9 @@ The obelisks are the obvious first row, and the run of Q-037 shows the second li
 
 - [x] The four columns defined so that each can be filled only from a record or a publication, never from inference (version 5.42)
 - [x] The table filled for the 21 register records, with *none* where a link is undocumented (version 5.42, a first table made before its six blockers are closed)
-- [ ] The same for the candidates of the index of objects placed at formation or maintenance
-- [ ] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more
-- [ ] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone
+- [x] The same for the candidates of the index of objects placed at formation or maintenance (version 5.127: the second table, ten objects, none complete)
+- [x] Any complete row carried to step 2 of the programme as the precursor search it calls for, and nothing more (version 5.127: no row of either table is complete, so nothing is carried)
+- [x] If no row is complete: the consequence stated in Sections 13, 15 and 21, each of which argues one link alone (version 5.127: a dated paragraph in each)
 
 #### Caveat
 
@@ -4950,6 +4957,39 @@ The author decided on 1 December 2026 that the construct is stated in Section 24
 #### Re-blocked in version 5.61, on the author's decision
 
 Q-039 was blocked by six questions, Q-040, Q-042, Q-043, Q-044, Q-045 and Q-038, and four of them (Q-042, Q-043, Q-044, Q-045) have had a first pass and its table is made. The author decided on 1 December 2026 that it is blocked by **Q-040 and Q-038 only.** The other four stay what they were, questions whose results the table uses, and their edges to this question are cut. Q-042 still blocks Q-038, so that its result reaches this question through that one. **What this does not do:** it does not make the table complete or any of the four answered; it makes the graph say what the question actually waits for.
+
+#### Second table, version 5.127 (2 December 2026): the ten objects of the index placed at formation or maintenance
+
+Made as the first was, from what the repository holds for each link and nothing else, with *none* where it holds nothing. The ten are every entry of the index whose step is formation or maintenance.
+
+| Entry | Object | 1. The molecules are shared | 2. A form shared with the group it is filed in | 3. Filed by that form | 4. An age inherited from the group | Links 2 to 4 documented |
+| --- | --- | --- | --- | --- | --- | --- |
+| ENT-022 | Aster-like nanoparticles | the entry names no nucleic acid | none: filed in no group | none | none | 0 |
+| ENT-023 | Marine microgels and transparent exopolymer particles | not applicable: polymers, "biosphere-derived building blocks" | none: filed in no group | none | none | 0 |
+| ENT-024 | Prochlorococcus extracellular vesicles | not stated in the entry: "Products of known cells" | none: filed in no group | none | none | 0 |
+| ENT-038 | Nanobacteria, mineral and fetuin particles | not applicable: mineral and protein | a form taken for cells: the entry has them found to be mineral and protein complexes "rather than bacterial cells" | none: by the account of a paper read here (`uwins1998`) they were placed among bacteria by a sequence attributed to them, as "members of the alpha2 subgroup of the Proteobacteriaceae", and not by form; the placement did not last | none | 1 |
+| ENT-041 | Mineral-organic particles in incubated natural water | not applicable: "The authors identify them as nonliving" | none: filed in no group | none | none | 0 |
+| ENT-042 | Carbon-sulphur organic structures | not applicable | none: filed in no group | none | none | 0 |
+| ENT-043 | Chemical gardens | not applicable: mineral | none: they "can resemble putative microfossils", which is a likeness to a group they are not filed in | none | none | 0 |
+| ENT-044 | Bacterial extracellular vesicles and other particles | not stated in the entry | none: filed in no group | none | none | 0 |
+| ENT-050 | Droplets fed with a fuel | not applicable: made in a laboratory | none | none | none | 0 |
+| ENT-052 | Droplets carrying supplied DNA that does not copy | the DNA is supplied: "noncopying supplied DNA" | none | none | none | 0 |
+
+**The count.** Rows with links 2, 3 and 4 all documented: **0 of 10.** Rows with link 4: **0 of 10.** Over both tables: **0 of 31.**
+
+**What it says.**
+
+1. **The route is a route for things that are filed, and nine of these ten are filed nowhere.** A particle, a gel or a droplet with no heredity shown has no group of descent to be placed in by its form and no age to take over from one. The rows are empty because the conjunction does not apply to them, which the question's own wording allowed for: the links are conditions on what would be seen of a replicator in a catalogue.
+2. **The one object of the ten that was placed among organisms was placed by a sequence, and the placement did not last.** The nanobacteria were given a place among bacteria on a sequence attributed to them, and were then found to be mineral and protein. That is the opposite of the route: a thing that was not a lineage taken for one, and corrected by measuring what it is made of.
+3. **Over the 31 objects the conjunction is documented for none, and it fails first at the same link.** No object of the register or of the index has an age in circulation, with what it rests on, held here.
+
+#### Answered in version 5.127: no, in what this repository holds
+
+**No object of the register or of the index has the four links documented at once.** Nothing is carried to step 2 of the programme as a precursor search on this ground, since no row is complete. The consequence is stated where the links are argued singly: in Section 13 for the age, Section 15 for the form and Section 21 for the filing, each in a dated paragraph, beside Section 24.7, which has stated the construct since version 5.61.
+
+**What the answer is not.** It is an answer about the records. The fourth column is empty because no question here has yet found an age in circulation for an object of the register together with what that age rests on (Q-044), and an object could have all four links and not be in either table. And a full row would not have shown a beginning: every link is a condition on what would be seen.
+
+**The forecast of 1 December 2026** gave 0.90 to this outcome, on the ground that the first table already had 0 of 21.
 
 ### Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 
