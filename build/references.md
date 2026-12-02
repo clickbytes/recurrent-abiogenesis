@@ -2,13 +2,13 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 243 of the 272 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 248 of the 277 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 47 |
 | `abstract` | 156 |
-| `search extract` | 16 |
+| `search extract` | 21 |
 | `secondary` | 24 |
 | `unstated` | 29 |
 
@@ -30,6 +30,9 @@ Reading level is how far this work read the source, not a property of the public
 - **`hdvwithinhost2016`** — Evidence of an Exponential Decay Pattern of the Hepatitis Delta Virus Evolution Rate and Fluctuations in Quasispecies Complexity in Long-Term Studies of Chronic Delta Infection `[full text]`
 - **`gholamalipour2018`** — 3' end additions by T7 RNA polymerase are RNA self-templated, distributive and diverse in character-RNA-Seq analyses `[secondary]`
 - **`miuvig2019`** — Minimum Information about an Uncultivated Virus Genome (MIUViG) `[search extract]`
+- **`ictvprop2019varidnaviria`** — Taxonomy proposal 2019.003G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.003G.zip `[search extract]`
+- **`ictvprop2019duplodnaviria`** — Taxonomy proposal 2019.004G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.004G.zip `[search extract]`
+- **`ictvprop2019monodnaviria`** — Taxonomy proposal 2019.005G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.005G.zip `[search extract]`
 - **`dmiqe2020`** — The digital {MIQE} guidelines update: minimum information for publication of quantitative digital {PCR} experiments for 2020 `[secondary]`
 - **`mizuuchi2020`** — Structural transition of replicable RNAs during in vitro evolution with Qβ replicase `[secondary]`
 - **`viroiddiagnostics2022`** — Side-by-Side Comparison of Post-Entry Quarantine and High Throughput Sequencing Methods for Virus and Viroid Diagnosis `[secondary]`
@@ -109,6 +112,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`gianni2026`** — Gianni, F. et al. (2026). A self-replicating ribozyme of 45 nucleotides. (dagger) `[abstract]`
 - **`giovannoni2005`** — Giovannoni, S. J. et al. (2005). Genome streamlining in a cosmopolitan oceanic bacterium. Science 309, 1242-1245. `[abstract]`
 - **`glavin2025`** — Glavin, D. P. et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nat. Astron. 9, 199-213. `[abstract]`
+- **`ictvprop2017riboviria`** — Taxonomy proposal 2017.006G.A.v3.Riboviria to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2017.006G.A.v3.Riboviria.zip `[search extract]`
 - **`ictvprop2019riboviria`** — Taxonomy proposal 2019.009G to the International Committee on Taxonomy of Viruses, first submitted in July 2019. No DOI. Address: https://ictv.global/ictv/proposals/2019.009G.zip `[full text]`
 - **`griesemer2000`** — The units of evolutionary transition `[secondary]`
 - **`grote2012`** — Grote, J. et al. (2012). Streamlining and core genome conservation among highly divergent members of the SAR11 clade. mBio 3, e00252-12. `[abstract]`
@@ -159,6 +163,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`koonin2010`** — Koonin, E. V. and Wolf, Y. I. (2010). The common ancestry of life. Biol. Direct 5, 64.
 - **`kretsch2025`** — Kretsch, R. C. et al. (2025). Naturally ocurring large RNA nanostructures. (dagger) `[abstract]`
 - **`ictvprop2025monodnaviria`** — Taxonomy proposal 2025.002G.Monodnaviria_reorg_4nr to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2025.002G.Monodnaviria_reorg_4nr.zip `[full text]`
+- **`ictvprop2020adnaviria`** — Taxonomy proposal 2020.186B.R.Adnaviria to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2020.186B.R.Adnaviria.zip `[search extract]`
 - **`krupovic2017`** — Krupovic, M. and Koonin, E. V. (2017). Multiple origins of viral capsid proteins from cellular ancestors. Proc. Natl. Acad. Sci. USA 114, E2401-E2410. (Read in part, through a summarising tool.) `[abstract]`
 - **`krupovic2019`** — Krupovic, M., Dolja, V. V. and Koonin, E. V. (2019). Origin of viruses: primordial replicators recruiting capsids from hosts. Nat. Rev. Microbiol. 17, 449-458. `[abstract]`
 - **`kuo2009`** — Kuo, C.-H. and Ochman, H. (2009). Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria. Biol. Direct 4, 35. `[full text]`

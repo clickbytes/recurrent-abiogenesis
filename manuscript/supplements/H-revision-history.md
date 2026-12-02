@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.141
+
+| Change | Cut |
+| --- | --- |
+| **The statement of clue 4.1 is now found in what was read**, where it had been found in part since version 5.29. The half no source had held, that no ancestry is established between the realms of viruses, is in the proposals that made three of them: "it is therefore currently presumed that viruses have several distinct points of origin, i.e., that they cannot be united under a single highest taxon rank on evolutionary grounds". The counts of Section 19.2b are 47 found and 31 found in part, where they were 46 and 32 | neutral |
+| The five documents that made the other realms were fetched and searched, not read through. Where their sentences name what a realm's founding genes came from, it is a plasmid, with a capsid protein from RNA viruses, for Monodnaviria; for Riboviria they say its core is one group and ancient; for Duplodnaviria and Adnaviria nothing was found. Nowhere in them is a realm said to have begun from anything that was not already a replicator or a gene | against |
+
 #### Version 5.140
 
 | Change | Cut |

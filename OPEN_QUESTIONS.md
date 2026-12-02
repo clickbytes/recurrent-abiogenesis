@@ -444,7 +444,7 @@ Closes when: For every pair of consecutive master species lists of the Internati
 
 - [x] The master species lists of 2015 to 2025 obtained, with their checksums, and the change in placement of every species present in two consecutive lists counted by rank and by kind (version 5.29; the section of that version below)
 - [x] The realm counted apart: every taxon that entered, left or divided a realm (version 5.29)
-- [x] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read (version 5.140: the three proposals read through; the one movement out of a realm was the correction of a clerical error, and both divisions were made because the parts proved unrelated to one another)
+- [x] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read (version 5.141: the five documents that made the other realms searched; version 5.140: the three proposals read through; the one movement out of a realm was the correction of a clerical error, and both divisions were made because the parts proved unrelated to one another)
 - [x] The groups this paper relies on reported on their own: viroids, deltaviruses, ambiviruses, narnaviruses and mitoviruses (version 5.29)
 - [x] The prediction scored, each part as held or failed (version 5.29: one failed, three held)
 - [ ] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted

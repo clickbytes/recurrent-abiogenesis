@@ -12,8 +12,8 @@ Everything here is computed from the records, with one exception that is said wh
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
 - **36 questions are open**, with 124 of their 174 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 22 need public data alone.
-- **Of 126 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 75 it is not.
-- **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
+- **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
+- **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
 - **81 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 53 were looked for in part and 3 throughout. For 74 of them a case is already on record in this repository.
 
@@ -407,7 +407,7 @@ How far the best source under each clue was read (the table of Section 19.2a):
 | cited, but with no reading level recorded | 2 | 0 |
 | not cited at all, with the reason given in the clue | 1 | 0 |
 
-Whether the full text of each of the 126 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
+Whether the full text of each of the 127 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
 
 | Europe PMC says | Sources |
 | --- | --- |
@@ -415,12 +415,12 @@ Whether the full text of each of the 126 sources cited by a clue or a register r
 | in PMC, not open | 31 |
 | not in PMC | 34 |
 | no record | 7 |
-| not asked | 3 |
+| not asked | 4 |
 | error | 0 |
 
-The 75 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
+The 76 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 272 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 277 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -428,11 +428,11 @@ Every clue, register record and entry of the index says whether its statement wa
 
 | | found | found in part | differs | not found | not compared |
 | --- | --- | --- | --- | --- | --- |
-| Clues | 46 | 32 | 0 | 0 | 3 |
+| Clues | 47 | 31 | 0 | 0 | 3 |
 | Register records | 5 | 11 | 1 | 1 | 3 |
 | Entries of the index of objects | 26 | 8 | 0 | 0 | 18 |
 
-### The 35 clues not found whole
+### The 34 clues not found whole
 
 - **1.1** (found in part). Tryptophan and other aromatic amino acids formed without life about 175 m below the sea floor in the Atlantis Massif.
   - Against the source: Compared in version 5.24 with the abstract of `menez2018`. Found: aromatic amino acids formed abiotically and preserved at depth beneath the Atlantis Massif. Not in the abstract: tryptophan by name, and the depth of about 175 m.
@@ -448,8 +448,6 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Compared in version 5.24 with the abstracts of `zheludev2024` and `obeliskhotspring2026`, retrieved for this comparison, and with what their entries record as read. Found: "apparently circular" RNAs of about 1 kb "without detectable similarity to known biological agents"; 29,959 kinds; a distinct family in "acidic hot springs in Japan"; Streptococcus sanguinis as "a cellular host of a specific obelisk". Not in the…
 - **3.4** (found in part). Narnaviruses and mitoviruses consist of one RNA under 4,000 nucleotides and, in most cases, one protein: a polymerase. In the survey behind this clue 36 of 40 mitovirus…
   - Against the source: Compared in version 5.24 with what the entry of `sadiq2022` records as read from its full text: 36 of 40 mitovirus representatives with a single reading frame. Its abstract, retrieved for this comparison, holds nothing of the clue. Not recorded as read: the length under 4,000 nucleotides, and that they have no capsid and never leave the cell as a particle.
-- **4.1** (found in part). Official virus taxonomy recognises ten realms, the highest rank, with no established ancestry between them. Three were created in 2026 by dividing one realm whose…
-  - Against the source: Compared in version 5.29 with the master species list of 2025, `ictvmsl2025`, read in full by `analysis/ictv_revisions.py`, which records "Email ratification February 2026 (MSL #41)". Found: ten realms, and three of them, Efunaviria, Pleomoviria and Volvereviria, made in that list by dividing Monodnaviria, whose remainder was renamed Floreoviria. Not in the list: that no ancestry is established between realms, for…
 - **4.2** (found in part). ~~The replication genes that define viral realms have no counterparts in cells.~~ Narrowed in version 5.31 to what the source states. Its scenario is that "different…
   - Against the source: Compared in version 5.24 with the abstract of `krupovic2019` and narrowed in version 5.31 to what that abstract states. Found: the scenario quoted in the clue, and that the classical scenarios "do not explain the provenance of the two key functional modules that are responsible, respectively, for viral genome replication and virion morphogenesis". Not in the abstract, and no longer claimed: that the replication…
 - **4.5** (found in part). Borgs and Inocles are giant extrachromosomal elements of distinct origin, found in archaea and in the mouths of most people.

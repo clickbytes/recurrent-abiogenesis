@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.141
+
+| Change | Cut |
+| --- | --- |
+| **The statement of clue 4.1 is now found in what was read**, where it had been found in part since version 5.29. The half no source had held, that no ancestry is established between the realms of viruses, is in the proposals that made three of them: "it is therefore currently presumed that viruses have several distinct points of origin, i.e., that they cannot be united under a single highest taxon rank on evolutionary grounds". The counts of Section 19.2b are 47 found and 31 found in part, where they were 46 and 32 | neutral |
+| The five documents that made the other realms were fetched and searched, not read through. Where their sentences name what a realm's founding genes came from, it is a plasmid, with a capsid protein from RNA viruses, for Monodnaviria; for Riboviria they say its core is one group and ancient; for Duplodnaviria and Adnaviria nothing was found. Nowhere in them is a realm said to have begun from anything that was not already a replicator or a gene | against |
+
 #### Version 5.140
 
 | Change | Cut |
@@ -4975,7 +4982,7 @@ The first prediction would not support the hypothesis if it held, for the reason
 
 - [x] The master species lists of 2015 to 2025 obtained, with their checksums, and the change in placement of every species present in two consecutive lists counted by rank and by kind (version 5.29; the section of that version below)
 - [x] The realm counted apart: every taxon that entered, left or divided a realm (version 5.29)
-- [x] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read (version 5.140: the three proposals read through; the one movement out of a realm was the correction of a clerical error, and both divisions were made because the parts proved unrelated to one another)
+- [x] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read (version 5.141: the five documents that made the other realms searched; version 5.140: the three proposals read through; the one movement out of a realm was the correction of a clerical error, and both divisions were made because the parts proved unrelated to one another)
 - [x] The groups this paper relies on reported on their own: viroids, deltaviruses, ambiviruses, narnaviruses and mitoviruses (version 5.29)
 - [x] The prediction scored, each part as held or failed (version 5.29: one failed, three held)
 - [ ] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted
@@ -5031,6 +5038,24 @@ A step of this question since version 5.29: *the reason the committee gave for e
 **The realm of 2020.** The document that made Ribozyviria for the deltaviruses was searched and not read through. It gives as the reason for a realm of their own: "HDV is not related to any other classified negative-sense RNA virus (Riboviria: Negarnaviricota) or any other classified virus." One chair of a subcommittee supported the proposal "with the exception of the step to establish a novel realm".
 
 **Not done.** The documents that made the other realms, from 2017 to 2020, were not fetched; the lists of those years name them.
+
+#### The documents that made the other realms (version 5.141)
+
+Version 5.140 read the proposals behind the three changes at the realm and left the documents that *made* the realms unread. The lists name them, and five were fetched on 2 December 2026. Each was searched for its sentences on origin and ancestry and none was read through, so what follows is what those sentences say and no more.
+
+**The sentence the three documents of 2019 share.** The proposals that made Varidnaviria, Duplodnaviria and Monodnaviria open alike: hallmark genes are not shared by all viruses, and "it is therefore currently presumed that viruses have several distinct points of origin, i.e., that they cannot be united under a single highest taxon rank on evolutionary grounds"; and: "These analyses indicate that a substantial majority of currently classified viruses can be assigned to one of four, likely, evolutionarily independent virus realms." That is the half of clue 4.1 that no source read had held, *no established ancestry between them*, in the committee's proposers' own words, with *presumed* and *likely* in them.
+
+| Realm, and the list in which it first stands | Proposal | What its sentences say of where the realm came from |
+| --- | --- | --- |
+| Riboviria, 2018b | 2017.006G.A.v3.Riboviria | of the viruses with RNA of positive sense: "there is no evidence for multiple origins of ssRNA+ viruses that have been isolated from both eukaryotic and prokaryotic hosts, implying that they are most likely monophyletic and ancient"; of those with double-stranded RNA, that they "might have emerged on several occasions, but most likely from different lineages of the more numerous ssRNA+ viruses". A source outside viruses is not named in the sentences found |
+| Monodnaviria, 2019 | 2019.005G | "the replication machinery of CRESS-DNA viruses evolved from that of plasmids on at least three independent occasions"; their capsid proteins "appear to originate from a completely different source", that of RNA viruses; they "apparently evolved on multiple, independent occasions via the same route, namely, recombination between a bacterial plasmid and a cDNA copy of a (+)RNA virus" |
+| Varidnaviria, 2019 | 2019.003G | not said in the sentences found; the document of 2024 that divided it says its capsid proteins were taken from cellular ones (version 5.140) |
+| Duplodnaviria, 2019 | 2019.004G | not said in the sentences found |
+| Adnaviria, 2020 | 2020.186B.R.Adnaviria | not said in the sentences found. On its two orders: "Based on the structural similarity between members of the Ligamenvirales and Tristromaviridae, we infer that they share a common origin" |
+
+**What this adds.** With version 5.140, the documents name a source outside viruses for the founding genes of two of the realms as first made, Monodnaviria and Varidnaviria, and in both it is a plasmid or a protein of a cell. For Riboviria what is said is that its core is one group and ancient. For Duplodnaviria and Adnaviria nothing was found, in a search and not a reading. Nowhere in these documents is a realm said to have begun from anything that was not already a replicator or a gene.
+
+**One sentence that bears on another line.** The document for Adnaviria opens: "Filamentous viruses infect hosts in all three domains of life but, despite overall similar morphology, virions of these viruses are built from unrelated capsid proteins with different structural folds". The same form, from proteins that are not related: Line 13's point about filing by form, again from the committee.
 
 ### Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
 
