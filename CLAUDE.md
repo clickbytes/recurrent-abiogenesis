@@ -34,7 +34,7 @@ From version 5.98 the scattered negative record is gathered in one generated vie
 Two further gaps measured at the same time, both inside existing kinds:
 
 - **The 81 clues carry no falsifier.** Each has what was observed, how it reads under the hypothesis, the standard explanation and a grade. The 21 register records each state a kill criterion. The entities whose descent is undemonstrated say what would retire them; the clues that carry the argument say nothing.
-- **The 14 threads record what they argue and not what would end one.** Each states its line and what it carries; none states a falsifier. Two of the fourteen are marked argument-only and both say why; the twelve open ones record nothing about what would end them.
+- **The 14 threads recorded what they argue and not what would end one, until version 5.135.** Each now carries a section *What would end it* (D-0040), written by this project as a proposal, with where the records stand against it. A result that bears on a thread is set there, and an ender is never reworded after such a result without that being said.
 
 ## How claims are handled
 

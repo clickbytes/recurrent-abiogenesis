@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.135
+
+| Change | Cut |
+| --- | --- |
+| **Each of the fourteen lines of argument now says what would end it** (decision D-0040, on the author's delegation; a gap measured in Q-030 and counted as 0 of 14). Each thread states the finding that would end it as an argument, and where the records stand against that finding. For five the ender points at a question that needs a laboratory or the author; for several no pass has been made at all. They are proposals by the party they bind, written after the lines were argued. The 81 clues still say nothing of what would end them | against |
+
 #### Version 5.134
 
 | Change | Cut |
@@ -4043,7 +4049,7 @@ A decision, because a new kind is a reformulation of the structure and not a pie
 
 - [x] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it (version 5.61: the first, do nothing; the three obligations of `CLAUDE.md` stand in place of a kind)
 - [ ] A falsifier for each of the 81 clues, or a stated reason why a clue needs none
-- [ ] A falsifier and a status rationale for each of the 14 threads; they already record what they argue
+- [x] A falsifier and a status rationale for each of the 14 threads; they already record what they argue (version 5.135, decision D-0040: a section *What would end it* in each thread, with where the records stand against it)
 - [ ] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose
 - [ ] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt
 

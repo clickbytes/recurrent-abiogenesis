@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.135
+
+| Change | Cut |
+| --- | --- |
+| **Each of the fourteen lines of argument now says what would end it** (decision D-0040, on the author's delegation; a gap measured in Q-030 and counted as 0 of 14). Each thread states the finding that would end it as an argument, and where the records stand against that finding. For five the ender points at a question that needs a laboratory or the author; for several no pass has been made at all. They are proposals by the party they bind, written after the lines were argued. The 81 clues still say nothing of what would end them | against |
+
 #### Version 5.134
 
 | Change | Cut |

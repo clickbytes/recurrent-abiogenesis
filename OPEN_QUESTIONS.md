@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 7 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-95 of 236 steps complete across 49 questions.
+96 of 236 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -123,7 +123,7 @@ Closes when: A decision, because a new kind is a reformulation of the structure 
 
 - [x] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it (version 5.61: the first, do nothing; the three obligations of `CLAUDE.md` stand in place of a kind)
 - [ ] A falsifier for each of the 81 clues, or a stated reason why a clue needs none
-- [ ] A falsifier and a status rationale for each of the 14 threads; they already record what they argue
+- [x] A falsifier and a status rationale for each of the 14 threads; they already record what they argue (version 5.135, decision D-0040: a section *What would end it* in each thread, with where the records stand against it)
 - [ ] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose
 - [ ] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt
 

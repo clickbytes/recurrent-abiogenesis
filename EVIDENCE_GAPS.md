@@ -11,10 +11,10 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **39 questions are open**, with 131 of their 195 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
+- **39 questions are open**, with 130 of their 195 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
-- **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
+- **What would end a claim is written down** for 0 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
 - **81 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 53 were looked for in part and 3 throughout. For 74 of them a case is already on record in this repository.
 
 ## 2. What the paper itself says its case does not show
@@ -78,7 +78,7 @@ The 39 open questions, by the first thing each needs. A question is listed once,
 | field | travel and a season | 1 | 6 |
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
-| author | a decision about scope, or contact with other people | 3 | 15 |
+| author | a decision about scope, or contact with other people | 3 | 14 |
 | data | public data, published literature, or this repository itself | 24 | 78 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
@@ -201,7 +201,6 @@ The 39 open questions, by the first thing each needs. A question is listed once,
 - Closes when: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a seventh kind, its schema, its checks, its backfill of about a…
 - Not done:
   - A falsifier for each of the 81 clues, or a stated reason why a clue needs none
-  - A falsifier and a status rationale for each of the 14 threads; they already record what they argue
   - If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose
   - If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt
 
@@ -643,7 +642,7 @@ A record says what would end it if it has a section headed *Kill criterion* or *
 | Kind | Records | Say what would end them |
 | --- | --- | --- |
 | Clues | 81 | 0 |
-| Threads | 14 | 0 |
+| Threads | 14 | 14 |
 | Conjectures | 25 | 25 |
 | Register records | 21 | 21 |
 
