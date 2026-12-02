@@ -1,0 +1,203 @@
+# persistence-through-exchange
+
+All numbers in this model and in the output below are **synthetic**: every input is an assumption chosen for the model (`scenario.json`, `"synthetic": true`), none is read from a source. Nothing here states anything about real objects.
+
+## Question
+
+An object that keeps a function while its material is replaced (persistence, P) is easily confused, in a record, with an object that ended and a new, similar one formed in its place (replacement, R). Which measurement tells P from R, and how much of it is needed? The result is the minimal measurement. The model is specified in `SPEC.md`; files and CLI follow `simulations/granule-growth-or-sorting/SPEC.md`.
+
+## How to run
+
+From the repository root, standard library only:
+
+```sh
+python simulations/persistence-through-exchange/run.py                 # tables
+python simulations/persistence-through-exchange/run.py --self-test     # S1 to S3, exit 1 on any FAIL
+python simulations/persistence-through-exchange/run.py --out r.csv     # tables and every row as CSV (core.write_csv)
+```
+
+An optional first argument is another scenario file. Seed 20261202; 300 blind cases per design, 48 designs. Default run: about 2 seconds on one core.
+
+## Assumptions
+
+- Time is in arbitrary units; the horizon is 60 and the observer samples at integer times, equally spaced, `n_samples` of them, the first at t = 0 and the last at the horizon. The sampling interval is `horizon / (n_samples - 1)`.
+- An object holds 100 units. Each unit is replaced per unit time with probability `turnover`, so the share of original units at time t is `(1 - turnover) ** t` in expectation. This is the discrete-time form; the classifier uses it and not `exp(-turnover * t)`.
+- Function: in P, `F0 + drift`, a random walk with step `sd_drift` per unit time (F0 = 10, sd_drift = 0.1). In R the object ends at `T_end`, uniform over the horizon, function is 0 for `gap` (6 time units, chosen to lie between the intervals of the 7-sample and the 13-sample designs), then a new object with all units new and its own function `Normal(F0, sd_new)` (sd_new = 1) and its own drift. The share of original units is 0 from `T_end` on.
+- The observer always measures function with noise `sd_measure` = 0.5. Optionally it measures the original share with noise `sd_label` = 0.03, clipped to [0, 1], and continuity: for each pair of consecutive samples, whether the gap overlapped the interval between them (perfect, no observer error).
+- The classifier is told the turnover of the design and the nominal `F0` and `n_units`. It is never told the world.
+- The world draws (`T_end` from `params`; units, drift and the new object's function from `dynamics`) are made identically in P and R, so with the same streams the two worlds differ only once the object ends.
+
+## Classifier rules
+
+Applied in this order; every threshold is in `scenario.json` under `classifier`. Let `keep = 1 - turnover`, `t_k` the sample times, `L_k` the measured original share, and `tol(p) = label_tol_sd * sqrt(max(p(1-p), label_tol_var_floor) / n_units + sd_label^2)`.
+
+1. **Function zero.** Any measured function below `function_zero_frac * F0` (0.25 of F0) means R.
+2. **Continuity break.** If continuity is observed and any interval is flagged, R.
+3. **Abrupt fall of the label.** If labels are observed: for a pair of consecutive samples with `L_{k-1} > label_floor` (0.1), let `expected = L_{k-1} * keep ** (t_k - t_{k-1})`. If `L_k <= label_zero` (0.08) and `expected - L_k > tol(expected)`, i.e. decay alone does not account for the fall, R.
+4. **Unbroken record.** If continuity is observed and no interval is flagged anywhere over the horizon (rule 2 did not fire, and rule 3 did not fire), P. In this model R always ends inside the horizon, so an unbroken record excludes R. Added after review; an R signal (rules 1 to 3) still wins.
+5. **Smooth decline.** P if, among samples k >= 1 with `keep ** t_k > label_floor` (those where a decline can be seen above the floor), (a) there is at least one with `keep ** t_k <= 1 - label_min_drop` (0.2), so that the expected decline is large enough to be told from no decline, and (b) every one of them has `abs(L_k - keep ** t_k) <= tol(keep ** t_k)`.
+6. Otherwise `"unresolved"`.
+
+With function only, and no sample inside the gap, P and R look alike and the classifier answers `"unresolved"`: it never answers P from function alone. A consequence worth stating: with turnover 0 the label share stays at 1, rule 5(a) fails, and the answer is `"unresolved"` for both worlds (self-test S1, which is run with continuity not observed, because with continuity observed and no end the unbroken record would answer P under rule 4; the observations are still checked identical with continuity observed).
+
+## Output
+
+1. Blind test (`core.blind_test`) for each design: turnover in {0.005, 0.03, 0.15} × `n_samples` in {3, 7, 13, 31} × labels on/off × continuity on/off. Counts of correct, wrong (confident and wrong) and unresolved.
+2. The smallest design reaching correct >= 80 percent and wrong <= 5 percent: first by number of samples, then by number of kinds of observation. Given per turnover, and for a design that must work at every turnover in the grid.
+
+### Expected output (synthetic), from `--self-test`
+
+```text
+PASS S1 turnover 0, no end: P and R observations identical, classifier unresolved (continuity not observed) -- 50 runs, answers ['unresolved']
+PASS S2 sd_label 0: label share follows (1 - turnover)**t within 3 SE and observer adds nothing -- t=10: mean 0.7381 vs 0.7374, z=+1.04; t=30: mean 0.4013 vs 0.4010, z=+0.32; t=50: mean 0.2172 vs 0.2181, z=-1.30
+PASS S3 same seed gives identical output (and another seed differs) -- 40 blind cases
+```
+
+### Expected output (synthetic), from the default run
+
+```text
+synthetic inputs: synthetic: every value below is an assumption chosen for the model, none is read from a source
+seed 20261202, horizon 60, n_units 100, gap 6.0, n_blind 300 per design (P and R drawn at random)
+
+Table 1. Blind test per design (counts out of n; percent in brackets)
+turnover n_samp interval label contin        correct          wrong     unresolved
+   0.005      3     30.0     0      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+   0.005      3     30.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      3     30.0     1      0    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+   0.005      3     30.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      7     10.0     0      0     88 ( 29.3)      0 (  0.0)    212 ( 70.7)
+   0.005      7     10.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      7     10.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      7     10.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     13      5.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005     13      5.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     13      5.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     13      5.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     31      2.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005     31      2.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     31      2.0     1      0    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+   0.005     31      2.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03      3     30.0     0      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+    0.03      3     30.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03      3     30.0     1      0    262 ( 87.3)     37 ( 12.3)      1 (  0.3)
+    0.03      3     30.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03      7     10.0     0      0     88 ( 29.3)      0 (  0.0)    212 ( 70.7)
+    0.03      7     10.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03      7     10.0     1      0    293 ( 97.7)      7 (  2.3)      0 (  0.0)
+    0.03      7     10.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     13      5.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03     13      5.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     13      5.0     1      0    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+    0.03     13      5.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     31      2.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03     31      2.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     31      2.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     31      2.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15      3     30.0     0      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+    0.15      3     30.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15      3     30.0     1      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+    0.15      3     30.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15      7     10.0     0      0     88 ( 29.3)      0 (  0.0)    212 ( 70.7)
+    0.15      7     10.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15      7     10.0     1      0    253 ( 84.3)     47 ( 15.7)      0 (  0.0)
+    0.15      7     10.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     13      5.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15     13      5.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     13      5.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     13      5.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     31      2.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15     31      2.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     31      2.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     31      2.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+
+Table 2. Smallest design with correct >= 80 percent and wrong <= 5 percent (smaller = fewer samples, then fewer kinds of observation)
+  turnover 0.005: n_samples 3, label 0, continuity 1 (correct 100.0, wrong 0.0, unresolved 0.0)
+  turnover 0.03: n_samples 3, label 0, continuity 1 (correct 100.0, wrong 0.0, unresolved 0.0)
+  turnover 0.15: n_samples 3, label 0, continuity 1 (correct 100.0, wrong 0.0, unresolved 0.0)
+  at every turnover in the grid: n_samples 3, label 0, continuity 1
+
+Table 3. Designs lacking both labels and continuity (function only)
+  reaching the threshold: 0 of 12
+  best correct percent: 49.0; lowest wrong percent: 0.0
+```
+
+### First run, under the rules as first written (superseded)
+
+The rules as first written had no rule by which continuity could answer P: an unbroken record fell through to "unresolved", so continuity alone could not exceed the share of R cases. This was found at review, after this run was seen, and rule 4 above was added in a new commit; nothing else in the rules changed. The first run, kept as it was (the first self-test passed S1 to S3 with 400 replicates in S2; its S2 values were t=10 z=-1.01, t=30 z=-0.65, t=50 z=-2.79):
+
+```text
+synthetic inputs: synthetic: every value below is an assumption chosen for the model, none is read from a source
+seed 20261202, horizon 60, n_units 100, gap 6.0, n_blind 300 per design (P and R drawn at random)
+
+Table 1. Blind test per design (counts out of n; percent in brackets)
+turnover n_samp interval label contin        correct          wrong     unresolved
+   0.005      3     30.0     0      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+   0.005      3     30.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005      3     30.0     1      0    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+   0.005      3     30.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      7     10.0     0      0     88 ( 29.3)      0 (  0.0)    212 ( 70.7)
+   0.005      7     10.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005      7     10.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      7     10.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     13      5.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005     13      5.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005     13      5.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     13      5.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     31      2.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005     31      2.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005     31      2.0     1      0    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+   0.005     31      2.0     1      1    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+    0.03      3     30.0     0      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+    0.03      3     30.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03      3     30.0     1      0    262 ( 87.3)     37 ( 12.3)      1 (  0.3)
+    0.03      3     30.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03      7     10.0     0      0     88 ( 29.3)      0 (  0.0)    212 ( 70.7)
+    0.03      7     10.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03      7     10.0     1      0    293 ( 97.7)      7 (  2.3)      0 (  0.0)
+    0.03      7     10.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     13      5.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03     13      5.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03     13      5.0     1      0    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+    0.03     13      5.0     1      1    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+    0.03     31      2.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03     31      2.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03     31      2.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     31      2.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15      3     30.0     0      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+    0.15      3     30.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15      3     30.0     1      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+    0.15      3     30.0     1      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15      7     10.0     0      0     88 ( 29.3)      0 (  0.0)    212 ( 70.7)
+    0.15      7     10.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15      7     10.0     1      0    253 ( 84.3)     47 ( 15.7)      0 (  0.0)
+    0.15      7     10.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     13      5.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15     13      5.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15     13      5.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     13      5.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     31      2.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15     31      2.0     0      1    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15     31      2.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     31      2.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+
+Table 2. Smallest design with correct >= 80 percent and wrong <= 5 percent (smaller = fewer samples, then fewer kinds of observation)
+  turnover 0.005: n_samples 3, label 1, continuity 0 (correct 99.7, wrong 0.0, unresolved 0.3)
+  turnover 0.03: n_samples 3, label 1, continuity 1 (correct 100.0, wrong 0.0, unresolved 0.0)
+  turnover 0.15: n_samples 7, label 1, continuity 1 (correct 100.0, wrong 0.0, unresolved 0.0)
+  at every turnover in the grid: n_samples 7, label 1, continuity 1
+
+Table 3. Designs lacking both labels and continuity (function only)
+  reaching the threshold: 0 of 12
+  best correct percent: 49.0; lowest wrong percent: 0.0
+```
+
+## Expectations, written 2 December 2026 before anything was run
+
+- E1. Function alone, sampled less often than the gap, cannot tell P from R: wrong or unresolved in most cases.
+- E2. Labels alone separate P from R when turnover is slow relative to the sampling interval, and fail when turnover is so fast that the original share is near 0 before the first sample after `T_end`.
+- E3. Continuity observation alone separates them whenever the gap is longer than the sampling interval, whatever the turnover.
+- E4. No design that lacks both labels and continuity reaches the threshold.
+
+## What observation would be needed to apply this to nature
+
+For a real record, at least: repeated measurements of the same object's function over time, with their times; for the same object, a marker that tells original material from material added later (an isotopic or other label, with its own noise and the turnover it implies, measured and not assumed); and an observation of whether the object was continuously present between measurements, including the length of any possible gap relative to the sampling interval. The turnover and the gap length would have to be known or measured, because the classifier here is told the turnover. None of these is in this model's inputs from any source: all are synthetic here.
