@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.124. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.125. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -421,7 +421,7 @@ The last row is the number the hypothesis actually needs. Nobody has an upper bo
 - Counting the reads found the element in the sample before one of the two first detections.
 - Counting them in three more runs found it in the sample a return was counted from.
 
- **Of the fifteen zeros in the survey's table all have now been examined and four held reads (version 5.97);** the one appearance and the two losses that remain rest on zeros that were counted and found empty. It is written as a bound and not as a rate for that reason. **Added in version 5.122: a second element, by the same rule.** The survey's delta was counted on 2 December 2026 in the ten metatranscriptomes of the two donors it had been assembled in (`analysis/obelisk_delta_count.py`). In one it is in the first sample. In the other it appears: two samples counted and found empty, of 11.3 and 3.9 million reads, then 1,848 fragments two weeks after the second, six fragments six weeks later and none fourteen weeks after that. It was counted in two donors of the 104 and in no other, so it adds an event and no rate.
+ **Of the fifteen zeros in the survey's table all have now been examined and four held reads (version 5.97);** the one appearance and the two losses that remain rest on zeros that were counted and found empty. It is written as a bound and not as a rate for that reason. **Added in version 5.122: a second element, by the same rule.** The survey's delta was counted on 2 December 2026 in the ten metatranscriptomes of the two donors it had been assembled in (`analysis/obelisk_delta_count.py`). In one it is in the first sample. In the other it appears: two samples counted and found empty, of 11.3 and 3.9 million reads, then 1,848 fragments two weeks after the second, six fragments six weeks later and none fourteen weeks after that. It was counted in those two donors and, in version 5.125, in one sample each of the five other donors whose samples were received on the day of the appearance, which hold none in 26.8 million reads; a criterion fixed beforehand for withdrawing the appearance as an artefact of preparation was not met. Seven donors of the 104 have been looked at for it, so it adds an event and no rate.
 
 **What the figure is.** It does not fill the row. The row asks about any lineage, and this follows one whose sequence was known in advance, so what it counts is an arrival, a bloom from below what the method sees, or a stray read, and it bounds nothing about lineages nobody has named. Nobody has an upper bound on the row's quantity still. **Version 5.104:** nor can it be said whether the one appearance is the element or an organism that carries it. The cohort's own tables of the organisms in each sample were asked whether any goes with the element: none does, in a test that would have missed a host seen in eight tenths of the samples two times in three; and thirteen organisms arrive in the sample of the first detection (question Q-017). What the figure gives is a baseline: how often a known element newly shows in a person without anything having begun. The 97 donors counted as never positive are so only above a level the survey's table does not state, and no detection floor was measured. **Version 5.97:** thirty of those 97, drawn by a seeded rule before any count was seen, were asked once each in their deepest sample, on 2 December 2026, and none holds a fragment of the element. Donors carrying it at a level those samples would show are below 10 percent at 95 percent, on the date asked and no other.
 
@@ -3012,7 +3012,7 @@ So the question survives in a form two steps narrower than it was first written:
 - [ ] Detection floor measured by matched-matrix spike-in dilution
 - [x] A first catalogue of the whole class from the survey's own assemblies, with the test of the restated hit of step 11 applied to it (designed in version 5.117; run in version 5.118: two clusters, four first assemblies, and neither of the two that can be checked is an appearance)
 - [x] The reads of the second cluster counted in the ten metatranscriptomes of the two donors it was assembled in, by the rule of version 5.79 (version 5.122: in the first sample of one donor; an appearance and a loss in the other)
-- [ ] The appearance of the second element tested against an artefact of preparation: the other samples received with it, counted (criterion fixed in version 5.123; version 5.124: the two donors' samples stand under different orders and none shares both order and date, so the five of the same date are to be counted)
+- [x] The appearance of the second element tested against an artefact of preparation: the other samples received with it, counted (criterion fixed in version 5.123; version 5.124: the two donors' samples stand under different orders and none shares both order and date, so the five of the same date are to be counted; version 5.125: none of the five holds a fragment, and the appearance stands by the criterion)
 - [ ] Per-visit catalogue built with the circularity and strand-co-occurrence detector
 - [ ] Appearance and loss rates fitted with detection probability as a separate parameter
 - [ ] Each appearance tested for a precursor that itself replicated
@@ -3381,6 +3381,22 @@ Read on 2 December 2026 after the criterion of version 5.123 was committed and p
 - **B5. None of the five holds more than five fragments.**
 
 **What it adds whichever way it comes out.** Five more donors counted for the element, of the 102 in whom it has not been looked for.
+
+#### Version 5.125: the five other samples of that date hold none, and the appearance stands by the criterion fixed beforehand
+
+Fetched and counted on 2 December 2026 after the second design of version 5.124 was committed and pushed; the saved run is `analysis/obelisk-appearance/reads-delta/results.txt`. Ten read files of the five runs, each with the archive's size and MD5.
+
+| Expectation | Result | |
+| --- | --- | --- |
+| B5. None of the five other donors' samples received on 23 December 2014 holds more than five fragments | none holds one: 0 fragments in 2.5, 2.7, 10.4, 4.9 and 6.5 million reads, 26.8 million in all | held |
+
+**By the criterion of version 5.123 the appearance stands as counted.** At the content of donor 4022's sample of that date, the smallest of the five would have held some 330 fragments. One of the five, of donor 4008, was processed under donor 4016's own order and received on the day of that donor's densest sample, with 2,951 fragments; it holds none in 2.7 million reads. So the dense sample left no trace in the one sample that shares both its order and its date.
+
+**Added after the count was seen, and not predicted: is the stool sample the donor's own?** The cohort's table of organisms per metagenome, used for question Q-017, was asked how unlike the metagenome of donor 4022's sample of 23 December is to the donor's thirteen other metagenomes and to donor 4016's fourteen (`python analysis/obelisk_delta_count.py --identity`, saved as `identity-results.txt`). By Bray and Curtis's measure, where 0 is the same and 1 is nothing shared, it stands at a median of 0.26 from the donor's own other samples, which stand at 0.31 from one another, and at 0.67 from donor 4016's, 0.77 from that donor's sample of the same date. **The stool sample is donor 4022's, and no large share of it is donor 4016's.** That is said of the DNA of the sample; the RNA was a separate preparation.
+
+**What is now ruled out, and what is not.** Ruled out, each by a count: an artefact touching the whole order (the donor's own four other samples), a carry-over to what came in on the same day (the five), a leak from the dense sample into its own order on its own day (donor 4008's sample), and a swap or gross mixing of the two stool samples (the organisms). Not ruled out: a contamination of that one RNA preparation alone, from a source and at a step the tables do not record. The second design was made after the first had failed, and five samples are five.
+
+**What it adds.** Five more donors counted for the element, each in one sample, and none holds it. With the two it was assembled in, seven of the 104 donors have been looked at for it, and it is in two.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 

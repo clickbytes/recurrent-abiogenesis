@@ -173,6 +173,60 @@ def batch_report():
     return 0
 
 
+def dissimilarity(a, b):
+    """Bray and Curtis's dissimilarity of two samples given as {species: share}: 0 the same, 1 nothing shared."""
+    total = sum(a.values()) + sum(b.values())
+    if total == 0:
+        return 1.0
+    return 1.0 - 2.0 * sum(min(a[s], b[s]) for s in a if s in b) / total
+
+
+def identity_report():
+    """Added after the count of version 5.125 was seen: is the stool sample of the appearance the donor's own?
+    The cohort's table of organisms per metagenome (obelisk-appearance/host/) is asked how unlike the
+    metagenome of that sample is to the donor's other metagenomes and to those of the other donor. It can
+    show a swap of stool samples, or a gross mixing of two; it says nothing of the RNA library."""
+    import obelisk_cooccurrence as oc
+    table, columns = oc.read_profiles()
+    pairs = oc.read_pairs()
+    by_sample = {}
+    for species, row in table.items():
+        for column, value in row.items():
+            by_sample.setdefault(column, {})[species] = value
+
+    def of(donor):
+        out = {}
+        for sample, ids in pairs.items():
+            if sample.startswith("H" + donor + "C"):
+                held = [i for i in ids if i in by_sample]
+                if len(held) == 1:
+                    out[sample] = by_sample[held[0]]
+        return out
+    mine, other = of("4022"), of("4016")
+    target = "H4022C5"
+    if target not in mine:
+        raise SystemExit("the table of organisms has no metagenome for the sample %s" % target)
+    rest = dict((k, v) for k, v in mine.items() if k != target)
+
+    def middle(values):
+        values = sorted(values)
+        return values[len(values) // 2] if len(values) % 2 else (values[len(values) // 2 - 1] + values[len(values) // 2]) / 2.0
+    to_own = [dissimilarity(mine[target], v) for v in rest.values()]
+    to_other = [dissimilarity(mine[target], v) for v in other.values()]
+    among = [dissimilarity(rest[a], rest[b]) for a in sorted(rest) for b in sorted(rest) if a < b]
+    across = [dissimilarity(a, b) for a in rest.values() for b in other.values()]
+    print("The metagenome of donor 4022's sample of 23 December 2014 (%s), by the cohort's table of organisms," % target)
+    print("%d species in it; donor 4022's other metagenomes in the table: %d; donor 4016's: %d." % (len(mine[target]), len(rest), len(other)))
+    print("Dissimilarity, 0 the same and 1 nothing shared, median and range:")
+    for label, values in (("that sample to donor 4022's other samples", to_own), ("donor 4022's other samples to one another", among),
+                          ("that sample to donor 4016's samples", to_other), ("donor 4022's other samples to donor 4016's", across)):
+        print("  %-45s %.2f (%.2f to %.2f), %d pairs" % (label, middle(values), min(values), max(values), len(values)))
+    same_day = "H4016C9"
+    if same_day in other:
+        print("  that sample to donor 4016's sample of the same date: %.2f" % dissimilarity(mine[target], other[same_day]))
+    return 0
+
+
 def same_date_of(table, run, exclude_donors, not_these):
     """The other donors' runs received on the same date as `run`, whatever their order, leaving out `not_these`."""
     day = table[run][1]
@@ -246,7 +300,8 @@ def report():
     seed_set = seeds()
     print("The element: cluster %s of the survey's table, %d sequences, %d seeds of %d nucleotides."
           % (CLUSTER, len(members()), len(seed_set), orc.K))
-    print("Read files: %d, of %d runs; size and MD5 as fetched differ from the archive's for %d." % (len(rows), len(RUNS), len(bad)))
+    print("Read files: %d, of %d runs; size and MD5 as fetched differ from the archive's for %d."
+          % (len(rows), len({r["run"] for r in rows}), len(bad)))
     if one_file:
         print("Counted on one read file, because the archive holds one: %s." % ", ".join(sorted(one_file)))
     print()
@@ -323,6 +378,9 @@ def self_test():
               ("and by date alone they are the other donors' samples of that date under any order, less those already named",
                same_date_of({"a": ("P1", "d1", "1", "x"), "b": ("P1", "d1", "2", "x"), "c": ("P1", "d2", "3", "x"),
                              "d": ("P2", "d1", "4", "x"), "e": ("P1", "d1", "1", "y"), "f": ("P1", "d1", "5", "x")}, "a", {"1"}, ["b", "f"]) == ["d"]),
+              ("two samples with the same organisms in the same shares are not unlike, and two with none in common wholly so",
+               dissimilarity({"a": 60.0, "b": 40.0}, {"a": 60.0, "b": 40.0}) == 0.0 and dissimilarity({"a": 100.0}, {"b": 100.0}) == 1.0
+               and abs(dissimilarity({"a": 50.0, "b": 50.0}, {"a": 50.0, "c": 50.0}) - 0.5) < 1e-9),
               ("the ten runs are five of each donor, in order of date",
                [r[1] for r in RUNS] == ["4016"] * 5 + ["4022"] * 5 and all(RUNS[i][2] < RUNS[i + 1][2] for i in (0, 1, 2, 3, 5, 6, 7, 8)))]
     for label, ok in checks:
@@ -341,4 +399,6 @@ if __name__ == "__main__":
         sys.exit(reduce_batch(sys.argv[sys.argv.index("--reduce-batch") + 1]))
     if "--batch" in sys.argv:
         sys.exit(batch_report())
+    if "--identity" in sys.argv:
+        sys.exit(identity_report())
     sys.exit(report())

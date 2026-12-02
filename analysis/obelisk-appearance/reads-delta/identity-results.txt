@@ -1,0 +1,8 @@
+The metagenome of donor 4022's sample of 23 December 2014 (H4022C5), by the cohort's table of organisms,
+67 species in it; donor 4022's other metagenomes in the table: 13; donor 4016's: 14.
+Dissimilarity, 0 the same and 1 nothing shared, median and range:
+  that sample to donor 4022's other samples     0.26 (0.14 to 0.63), 13 pairs
+  donor 4022's other samples to one another     0.31 (0.15 to 0.64), 78 pairs
+  that sample to donor 4016's samples           0.67 (0.52 to 0.77), 14 pairs
+  donor 4022's other samples to donor 4016's    0.70 (0.46 to 0.84), 182 pairs
+  that sample to donor 4016's sample of the same date: 0.77

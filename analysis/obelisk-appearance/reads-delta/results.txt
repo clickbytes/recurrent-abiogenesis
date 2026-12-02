@@ -1,5 +1,5 @@
 The element: cluster 000005 of the survey's table, 7 sequences, 2748 seeds of 31 nucleotides.
-Read files: 19, of 10 runs; size and MD5 as fetched differ from the archive's for 0.
+Read files: 29, of 15 runs; size and MD5 as fetched differ from the archive's for 0.
 Counted on one read file, because the archive holds one: SRR5949389.
 
   run         donor  date        reads      mates kept   fragments  the element's own  content    in the catalogue
@@ -27,5 +27,10 @@ By the rule of version 5.79, counting only the fragments that are the element's 
       after it: 2015-02-04 6, 2015-05-14 0
 
 Other donors' samples received on the same date as the sample of the appearance
-(neighbours.tsv, written by --batch): 5 named, 0 counted.
+(neighbours.tsv, written by --batch): 5 named, 5 counted.
   run         donor  collected   reads      mates kept   fragments  the element's own  shares
+  SRR5949414  3015   2014-12-23  2462242    0/0          0          0                  the same date, another order
+  SRR5949420  4008   2014-12-23  2665501    0/0          0          0                  the same date, another order
+  SRR5949421  3023   2014-12-23  10363422   0/0          0          0                  the same date, another order
+  SRR5949606  2041   2014-12-23  4903771    0/0          0          0                  the same date, another order
+  SRR5949607  2025   2014-12-23  6451507    0/0          0          0                  the same date, another order

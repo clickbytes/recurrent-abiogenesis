@@ -1522,6 +1522,11 @@
         "file": "questions/Q-038.md",
         "phrase": "A third amendment, made after the first run on the data had started",
         "says": "Two of the four amendments to the design of one test were made after its data were opened, and are recorded as such."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "This design was chosen after the orders were seen,",
+        "says": "The samples a control was to count were defined again after the first definition turned out to name none; the change was written down before any read was fetched."
       }
     ],
     "looked_for": "in part",

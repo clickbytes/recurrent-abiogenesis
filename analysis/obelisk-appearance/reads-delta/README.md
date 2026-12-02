@@ -19,8 +19,20 @@ python analysis/obelisk_delta_count.py --self-test
 
 **Added in version 5.123.** `batch.tsv` is five columns of the cohort's metadata table, `metadata/hmp2_metadata_2018-08-20.csv` at `https://g-227ca.190ebd.75bc.data.globus.org/ibdmdb/` (9,074,342 bytes, SHA-256 `656b7bd97660ddb875548805e30bede31f2d1208293f7170d2d5755e33862ec9`, fetched again on 2 December 2026): for each of its 835 metatranscriptome rows the sample, the participant, the laboratory's identifier, the date the sample was received and the number of the order it was processed under. Written by `python analysis/obelisk_delta_count.py --reduce-batch FILE.csv`; its SHA-256 is `6b8b76c6f649590d3a02c7ed1ae81d6463c2b6ee656c239371a44572255862a8`. `neighbours.tsv`, written by `--batch`, names the other donors' samples received on the same date under the same order as the sample of the appearance.
 
+**Added in version 5.125.** Ten read files of five further runs, 2.26 GB, fetched on 2 December 2026 by the same command: the other donors' samples received on the date of the appearance, named in `neighbours.tsv`. `files.tsv` now holds 29 rows and all agree with the archive's size and MD5; one attempt ended short and was repeated whole. None of the ten holds a read with a 31-mer of the element, so their kept files are empty. `batch-results.txt` and `identity-results.txt` are the saved runs of `--batch` and `--identity`.
+
 | File | SHA-256 |
 | --- | --- |
+| `matching/SRR5949414_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949414_2.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949420_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949420_2.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949421_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949421_2.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949606_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949606_2.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949607_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `matching/SRR5949607_2.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `matching/SRR5949168_1.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `matching/SRR5949168_2.txt` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `matching/SRR5949183_1.txt` | `32ddb95f64992b9ae08a3bed14c10a5bd06199a8246d5fe27f28f1d76d43c779` |

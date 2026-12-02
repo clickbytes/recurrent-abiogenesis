@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.125
+
+| Change | Cut |
+| --- | --- |
+| **The appearance of the second element stands by a criterion fixed beforehand** (Q-001). The five other donors' samples received on its date hold no fragment of the element in 26.8 million reads, one of them processed under the order of the donor whose densest sample is of that day. An artefact touching an order, a carry-over to what came in that day, and a leak from the dense sample into its own order are each ruled out by a count. Not ruled out: a contamination of that one RNA preparation alone. The design was the second, made after the first had nothing to count | neutral |
+| Added after the count: by the cohort's table of organisms, the metagenome of the sample of the appearance is as like the donor's own other samples as they are like one another (0.26 against 0.31) and unlike the other donor's (0.67). The stool sample was not swapped or grossly mixed. Seven of the 104 donors have now been looked at for the element, and it is in two | neutral |
+
 #### Version 5.124
 
 | Change | Cut |
