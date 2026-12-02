@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 23 | work can start now |
-| `proposed` | 12 | raised, not yet argued in the manuscript |
-| `answered` | 11 | settled as posed, residual task remains |
+| `proposed` | 11 | raised, not yet argued in the manuscript |
+| `answered` | 12 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-107 of 238 steps complete across 49 questions.
+111 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -47,8 +47,6 @@ Q-032  Has any single particle or microgel been watched keeping an activity…
   └─ unblocks Q-029  Does conditional replication make this paper's category of…
 Q-038  Inside a group joined by its form, is the members' likeness nested,…
   └─ unblocks Q-039  Is there one object for which all four links of the…
-Q-041  How hard has anyone looked for a genetic code that does not derive…
-  └─ unblocks Q-040  Which features shared by all known life follow from…
 Q-042  What is the longest functional structure recoverable twice from…
   └─ unblocks Q-038  Inside a group joined by its form, is the members'…
 Q-044  For every lineage with both an assumed and a measured age, what is…
@@ -61,6 +59,8 @@ Q-030  Should what was never done be a kind of record, and what else is the…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
 Q-040  Which features shared by all known life follow from chemistry, and…
   └─ unblocks Q-039  Is there one object for which all four links of the…
+Q-041  How hard has anyone looked for a genetic code that does not derive…
+  └─ unblocks Q-040  Which features shared by all known life follow from…
 
 independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-046, Q-014, Q-035, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
 ```
@@ -542,24 +542,6 @@ Closes when: For one group joined by form, a statement of whether the likeness o
 
 Full entry: [`questions/Q-038.md`](questions/Q-038.md)
 
-### [ ] Q-041 · How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?
-
-**proposed** · threads T-06, T-07 · unblocks Q-040
-
-The question: Section 2.2 states, as the standard view's prediction and as the state of the evidence, that **every variant genetic code examined derives from the standard code by reassignment**. It is one of the strongest statements in the paper against its own hypothesis, and it is a statement about a search. This question asks what the search was. A code is read from sequence by a method, and the methods in use infer the…
-
-Closes when: For the methods that have surveyed codes at scale, taken from their own publications: 1. **What the method takes as given.** Whether it assumes the standard assignment of any codon, the standard set of twenty amino acids, the standard start and stop, or homology to known proteins. 2. **What it…
-
-- [ ] The two or three methods that have surveyed codes at scale identified, with the publications read at least as abstracts
-- [ ] For each: what it assumes, recorded in its authors' words
-- [ ] Whether any publication reports what the method does with sequence that has no detectable homology
-- [ ] Section 2.2's sentence narrowed to what the search supports, or confirmed as written, and the result marked in clue 4.4 under `Against the source`
-- [ ] The spike-in form, if it is cheap: a constructed sequence under a code with no standard assignments, run through a published pipeline, recording what it returns
-
-> ⚠ This asks about a detection limit, so a positive answer gives a weaker statement and not a candidate. It would say that the absence of unrelated codes is partly a property of how codes are read, which is Line 6's argument and proves nothing about what is there. And the question cuts against this paper too. If a code outside the standard one cannot be read, then the paper's own hope of recognising a second lineage…
-
-Full entry: [`questions/Q-041.md`](questions/Q-041.md)
-
 ### [ ] Q-042 · What is the longest functional structure recoverable twice from independent random pools?
 
 **proposed** · threads T-12 · unblocks Q-038
@@ -743,6 +725,24 @@ Closes when: Each shared feature placed in one of three classes, with the source
 > ⚠ **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common…
 
 Full entry: [`questions/Q-040.md`](questions/Q-040.md)
+
+### [~] Q-041 · How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?
+
+**answered** · threads T-06, T-07 · unblocks Q-040
+
+Where it stands: **Answered in version 5.150, from the full texts of the two methods, and it narrows a sentence the paper leaned on.** The surveys that found every variant genetic code to derive from the standard one read a code by first translating the sequence under the standard code and aligning known protein families to it. Their authors say that protein domains "could fail to align in organisms using radically different…
+
+Closes when: For the methods that have surveyed codes at scale, taken from their own publications: 1. **What the method takes as given.** Whether it assumes the standard assignment of any codon, the standard set of twenty amino acids, the standard start and stop, or homology to known proteins. 2. **What it…
+
+- [x] The two or three methods that have surveyed codes at scale identified, with the publications read at least as abstracts (version 5.150: two, both from their full texts, searched and not read through)
+- [x] For each: what it assumes, recorded in its authors' words (version 5.150: a first translation under the standard code, likeness to known protein families, and the twenty amino acids)
+- [x] Whether any publication reports what the method does with sequence that has no detectable homology (version 5.150: both say it would return nothing, and neither reports trying)
+- [x] Section 2.2's sentence narrowed to what the search supports, or confirmed as written, and the result marked in clue 4.4 under `Against the source` (version 5.150: narrowed)
+- [ ] The spike-in form, if it is cheap: a constructed sequence under a code with no standard assignments, run through a published pipeline, recording what it returns (version 5.150: not cheap here; it needs the program that aligns domain models and the collection of models, and neither is on this machine)
+
+> ⚠ This asks about a detection limit, so a positive answer gives a weaker statement and not a candidate. It would say that the absence of unrelated codes is partly a property of how codes are read, which is Line 6's argument and proves nothing about what is there. And the question cuts against this paper too. If a code outside the standard one cannot be read, then the paper's own hope of recognising a second lineage…
+
+Full entry: [`questions/Q-041.md`](questions/Q-041.md)
 
 ### [~] Q-002 · How much of the catalogue has never been tested by sequence?
 

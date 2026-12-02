@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.150
+
+| Change | Cut |
+| --- | --- |
+| **The surveys that found every variant genetic code to derive from the standard one could not have found one that does not** (Q-041, answered from the full texts of the two methods). Both read a code by first translating the sequence under the standard code and aligning known protein families to it; the authors of the larger survey write that protein domains "could fail to align in organisms using radically different genetic codes", and those of the other that a code is found "provided that homologous domains are found". The sentence of Section 2.2 is narrowed from every variant examined to every variant that could be read | for |
+| The same result costs the paper its own step: step 5 of the programme hoped to recognise a second lineage by its code, and a code is read only through proteins already recognised. Section 18.1 now says what that step can and cannot see | against |
+| It shows nothing about whether such a code exists: an absence that could not have been seen is not a presence. The forecast of 1 December, 0.75 for this outcome, is scored. The spike-in that would test it directly was not run; it needs tools that are not on this machine | neutral |
+
 #### Version 5.149
 
 | Change | Cut |

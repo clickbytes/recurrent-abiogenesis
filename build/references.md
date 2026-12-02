@@ -2,13 +2,13 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 248 of the 277 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 249 of the 278 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 55 |
 | `abstract` | 156 |
-| `search extract` | 13 |
+| `search extract` | 14 |
 | `secondary` | 24 |
 | `unstated` | 29 |
 
@@ -94,6 +94,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`diener2016`** — Diener, T. O. (2016). Viroids: "living fossils" of primordial RNAs? Biol. Direct 11, 15. `[full text]`
 - **`drake1991`** — Drake, J. W. (1991). A constant rate of spontaneous mutation in DNA-based microbes. Proc. Natl. Acad. Sci. USA 88, 7160-7164. `[abstract]`
 - **`duchene2016`** — Duchene, S. et al. (2016). Genome-scale rates of evolutionary change in bacteria. Microb. Genom. 2, e000094. (dagger) `[abstract]`
+- **`dutilh2011`** — FACIL: Fast and Accurate Genetic Code Inference and Logo `[search extract]`
 - **`dvorak2014`** — Dvorak, P. et al. (2014). Synechococcus: 3 billion years of global dominance. Mol. Ecol. 23, 5538-5551. `[abstract]`
 - **`eigen1971`** — Eigen, M. (1971). Selforganization of matter and the evolution of biological macromolecules. Naturwissenschaften 58, 465-523.
 - **`elena2001`** — Phylogenetic analysis of viroid and viroid-like satellite RNAs from plants: a reassessment `[full text]`

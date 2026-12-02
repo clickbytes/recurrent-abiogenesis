@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.149. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.150. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -219,7 +219,7 @@ Use of the host's enzymes, nucleotides and membranes does not count as derivatio
 | Age of replicator clades | All clades are old, or derived from old material | **Version 5.101 (D-0037):** this does not separate the two views. At the rates this paper holds every clade that can be dated is younger than that, whichever view is right (Q-047) | No clade has an age measured from dated material. Phylogenetic analyses exist and reach the opposite of co-divergence: one finds that cucumber mosaic virus and its satellite RNA did not coevolve (Kawakubo et al., 2025), which dates a relationship rather than a clade |
 | Error load across entities | Set by lineage history and selection; no particular pattern required | Nothing exceeds about one error per copy, and classes without proofreading are pinned near that limit | Holds across 50 estimates (Section 3.3); both views can accommodate it |
 | Free-living replicators between the error ceiling and the smallest cell | Possible; absence is a sampling matter | Absent, unless the entity has proofreading or borrows a ribosome | Consistent with the hypothesis; nidoviruses show the proofreading route (Section 3.4) |
-| Structure of variant genetic codes | All derive from the standard code by reassignment | Some may never have had it | Every variant examined derives from the standard code |
+| Structure of variant genetic codes | All derive from the standard code by reassignment | Some may never have had it | Every variant examined derives from the standard code **Narrowed in version 5.150 (question Q-041):** every variant that could be read. The two methods that surveyed codes at scale read a code by aligning known protein families to a first translation under the standard code, and the authors of the larger survey write that protein domains "could fail to align in organisms using radically different genetic codes". A code that shares nothing with the standard one, in a genome with no recognisable protein, is not something these surveys could have returned |
 | Entities with a standard translation core and an unrelated remainder | The remainder came from hosts, piecemeal | The remainder is the trace of an absorbed beginning | Examined for giant viruses, and the host-gain explanation won (Section 19.2) |
 | Non-nucleic hereditary carriers in the environment | Protein-state heredity is a cellular mechanism; outside cells it is not expected | Should be common and is simply not searched for | Never searched for |
 | Sequences in metagenomes with no relatives at all | Artefact, or fast-evolving members of known groups | A fraction are separate genealogies | Structure-aware search placed almost all of them in known groups |
@@ -1105,6 +1105,8 @@ The steps are ordered by cost. The first seven use data that already exist.
 | 15 | Search a graded series of settings, from sterile brine to biofilm, with one detector, and trace the result against biological density. | A curve. Monotonic decline favours the standard view, a peak at intermediate density favours this paper, flat refutes both. | W22, W3 |
 | 16 | Audit the primary de novo literature for the three distinctions of Q12. | Most papers stating none of the three, which would explain an unresolved forty-year dispute. | W23 |
 
+**What step 5 can read (version 5.150, question Q-041).** The two methods that have read genetic codes at scale both begin by translating the sequence under the standard code and aligning known protein families to it, and their authors say that this could fail where a code differs radically. So step 5 as written can map departures from the standard code inside the families of proteins already known, and that is all. A lineage with a code of its own and no recognisable protein would return nothing, and step 5 would not see it; it would sit in the residue that step 7 screens for.
+
 Steps 1, 2 and 3 are the ones we would run first. All three can be done with public sequence data and a modest laboratory, and between them they settle whether the entities the hypothesis points to are unparented and ceiling-bound, or none of those things. **Version 5.101 (D-0037):** *young* is no longer among them, because at the rates this paper holds it is true of every clade that can be dated. One comparison inside step 2 needs no laboratory **and has been run (corrected in version 5.102):** against the known satellites, then against the helper virus and four assemblies of the host species, all reported in Section 23.1. It was a close match to an existing satellite, and the case is closed as descent. The satellite that appeared in 2009 is deposited as DQ975201, and its distance from each known satellite, from the helper virus and from the host genome can be computed in an afternoon. A close match to an existing satellite along its whole length would close the case as descent. A mosaic of host segments would make it the first natural candidate for the rule of Section 4.3.
 
 **Added in version 5.108: which of these steps can tell the paper's two pictures apart** (question Q-049). The two pictures are that beginnings are frequent and get stuck, and that they were few and long ago. The steps were chosen one at a time, and what each could tell was found afterwards; this was asked of them together, before any more data are fetched.
@@ -1754,13 +1756,13 @@ So the question is not whether the molecules are shared but **which of the share
 
 *Where it stands:* **Answered in version 5.149, from the records alone, and the answer narrows one of the paper's own sentences.** Of seven features shared by all known life, none can be placed as forced by chemistry on anything held here. Three are shown to be available without life: the bases, polymers forming at all, and a short functional fold. Four are contingent: one handedness, the genetic code, the machinery that reads it and the machinery that copies DNA. So a second beginning would share the building blocks and short folds of known life, and would share its handedness, its code and its machinery only by taking them from the life around it. Section 16.5 said such a system would look like a poorly known relative; it would in its chemistry and not in its genes. What is left: the row on the genetic code waits on Q-041, the row on the reading machinery rests on a sentence of the paper with no entry behind it, and six of the seven rows rest on a source read as an abstract. *What would close it:* Each shared feature placed in one of three classes, with the source that places it: - **forced**: a second beginning in this biosphere would arrive at it, and its presence is no evidence of descent - **contingent**: alternatives exist or are demonstrated, so its presence is evidence of descent - **unmeasured**: no experiment separates the two, with what would And then the consequence stated where the paper argues from likeness: in Section 15.2's table of where convergence stops, which is this paper's own and carries no sources per row, and in Section 16.5. *Caveat:* **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common ancestor. And *forced* is the hardest class to establish. That a structure is recoverable from a random pool at forty nucleotides says nothing about four hundred, which is the gap Q-042 measures. The honest default for every row is **unmeasured**. *Full record: Supplement L.*
 
-**Q41. How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?** *Status: proposed.* Section 2.2 states, as the standard view's prediction and as the state of the evidence, that **every variant genetic code examined derives from the standard code by reassignment**. It is one of the strongest statements in the paper against its own hypothesis, and it is a statement about a search.
+**Q41. How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?** *Status: answered.* Section 2.2 states, as the standard view's prediction and as the state of the evidence, that **every variant genetic code examined derives from the standard code by reassignment**. It is one of the strongest statements in the paper against its own hypothesis, and it is a statement about a search.
 
 This question asks what the search was. A code is read from sequence by a method, and the methods in use infer the meaning of each codon by comparison with known proteins. A code that derives from the standard one is exactly what such a method can resolve. A code that does not share the standard assignments has no reference to be compared against, and whether the method would return it, return nothing, or return an artefact is not stated anywhere in this project's records.
 
 It is Line 6's question applied to the one feature the paper concedes most completely. Clue 6.1 makes the same argument for the handedness of the polymer: the enzymes that sequence are specific to one handedness, so the survey of the biosphere is a survey of what those enzymes read. Nobody has asked it of the code.
 
-*What would close it:* For the methods that have surveyed codes at scale, taken from their own publications: 1. **What the method takes as given.** Whether it assumes the standard assignment of any codon, the standard set of twenty amino acids, the standard start and stop, or homology to known proteins. 2. **What it does with a sequence that shares none of them.** Reported if the publication reports it; recorded as unreported otherwise. 3. **A floor, if one can be computed.** The fraction of a genome that would have to match known proteins for the method to return any code at all. 4. **The statement in Section 2.2 then narrowed to what the search supports**, which may be: every variant code *detectable by comparison with the standard code* derives from it. **A negative result is as useful.** If the methods are shown able to return a code with no standard reference, then Section 2.2's sentence stands as written, and that is a real strengthening of the objection to this paper. *Caveat:* This asks about a detection limit, so a positive answer gives a weaker statement and not a candidate. It would say that the absence of unrelated codes is partly a property of how codes are read, which is Line 6's argument and proves nothing about what is there. And the question cuts against this paper too. If a code outside the standard one cannot be read, then the paper's own hope of recognising a second lineage by its code (step 5 of the programme) is weaker than Section 18 presents it, and that cost belongs in Section 18 wherever this question is answered. *Full record: Supplement L.*
+*Where it stands:* **Answered in version 5.150, from the full texts of the two methods, and it narrows a sentence the paper leaned on.** The surveys that found every variant genetic code to derive from the standard one read a code by first translating the sequence under the standard code and aligning known protein families to it. Their authors say that protein domains "could fail to align in organisms using radically different genetic codes", and that a code is found "provided that homologous domains are found". So the search could not have returned a code that shares nothing with the standard one in a genome with no recognisable protein. Section 2.2 is narrowed to what was examined, and step 5 of the programme, which hoped to recognise a second lineage by its code, is narrowed with it. It shows nothing about whether such a code exists. What is left: a spike-in, which needs tools that are not on this machine, and a search for a third method. *What would close it:* For the methods that have surveyed codes at scale, taken from their own publications: 1. **What the method takes as given.** Whether it assumes the standard assignment of any codon, the standard set of twenty amino acids, the standard start and stop, or homology to known proteins. 2. **What it does with a sequence that shares none of them.** Reported if the publication reports it; recorded as unreported otherwise. 3. **A floor, if one can be computed.** The fraction of a genome that would have to match known proteins for the method to return any code at all. 4. **The statement in Section 2.2 then narrowed to what the search supports**, which may be: every variant code *detectable by comparison with the standard code* derives from it. **A negative result is as useful.** If the methods are shown able to return a code with no standard reference, then Section 2.2's sentence stands as written, and that is a real strengthening of the objection to this paper. *Caveat:* This asks about a detection limit, so a positive answer gives a weaker statement and not a candidate. It would say that the absence of unrelated codes is partly a property of how codes are read, which is Line 6's argument and proves nothing about what is there. And the question cuts against this paper too. If a code outside the standard one cannot be read, then the paper's own hope of recognising a second lineage by its code (step 5 of the programme) is weaker than Section 18 presents it, and that cost belongs in Section 18 wherever this question is answered. *Full record: Supplement L.*
 
 **Q42. What is the longest functional structure recoverable twice from independent random pools?** *Status: proposed.* Line 12 turns on a length. At the scale of a short motif, independent selections arrive at the same structure, demonstrated in a test tube. At the scale of a ribosomal RNA, about 1,500 nucleotides, they cannot: the number of sequences of that length is beyond any pool. Between the two lies a threshold, and **the objects this paper relies on sit in the unmeasured interval**: a viroid at 399 nucleotides, an obelisk at about 1,000.
 
@@ -2847,7 +2849,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-21 of the 35 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+20 of the 34 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -6193,9 +6195,11 @@ All four steps of this question, done from what the repository holds and from no
 
 **The consequence, where the paper argues from likeness.** Section 15.2's table now has a source for each row or is marked as the authors' judgement, and one of its rows is corrected: it cited clue 12.6 for two lineages reaching a small genome independently, which that clue withdrew in version 5.77. Section 16.5 says that a new system "looks like a poorly known relative". By this table that holds for its building blocks and its short folds and no further, and Section 16.5 now says so.
 
+**Version 5.150:** question Q-041, on which the row on the genetic code waited, is answered. The surveys could not have seen a code that shares nothing with the standard one. So that row stays *contingent* on the variants that exist, and whether an unrelated code exists is unmeasured.
+
 ### Q-041 · How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-06, T-07
+**Status:** answered · **Needs:** data · **Threads:** T-06, T-07
 
 #### The question
 
@@ -6214,6 +6218,12 @@ It is Line 6's question applied to the one feature the paper concedes most compl
 
 Every one of these is a departure **measured against** the standard code. None is a search for something with no such reference.
 
+#### Where it stands
+
+**Answered in version 5.150, from the full texts of the two methods, and it narrows a sentence the paper leaned on.** The surveys that found every variant genetic code to derive from the standard one read a code by first translating the sequence under the standard code and aligning known protein families to it. Their authors say that protein domains "could fail to align in organisms using radically different genetic codes", and that a code is found "provided that homologous domains are found". So the search could not have returned a code that shares nothing with the standard one in a genome with no recognisable protein. Section 2.2 is narrowed to what was examined, and step 5 of the programme, which hoped to recognise a second lineage by its code, is narrowed with it.
+
+It shows nothing about whether such a code exists. What is left: a spike-in, which needs tools that are not on this machine, and a search for a third method.
+
 #### What would close it
 
 For the methods that have surveyed codes at scale, taken from their own publications:
@@ -6227,17 +6237,45 @@ For the methods that have surveyed codes at scale, taken from their own publicat
 
 #### Steps
 
-- [ ] The two or three methods that have surveyed codes at scale identified, with the publications read at least as abstracts
-- [ ] For each: what it assumes, recorded in its authors' words
-- [ ] Whether any publication reports what the method does with sequence that has no detectable homology
-- [ ] Section 2.2's sentence narrowed to what the search supports, or confirmed as written, and the result marked in clue 4.4 under `Against the source`
-- [ ] The spike-in form, if it is cheap: a constructed sequence under a code with no standard assignments, run through a published pipeline, recording what it returns
+- [x] The two or three methods that have surveyed codes at scale identified, with the publications read at least as abstracts (version 5.150: two, both from their full texts, searched and not read through)
+- [x] For each: what it assumes, recorded in its authors' words (version 5.150: a first translation under the standard code, likeness to known protein families, and the twenty amino acids)
+- [x] Whether any publication reports what the method does with sequence that has no detectable homology (version 5.150: both say it would return nothing, and neither reports trying)
+- [x] Section 2.2's sentence narrowed to what the search supports, or confirmed as written, and the result marked in clue 4.4 under `Against the source` (version 5.150: narrowed)
+- [ ] The spike-in form, if it is cheap: a constructed sequence under a code with no standard assignments, run through a published pipeline, recording what it returns (version 5.150: not cheap here; it needs the program that aligns domain models and the collection of models, and neither is on this machine)
 
 #### Caveat
 
 This asks about a detection limit, so a positive answer gives a weaker statement and not a candidate. It would say that the absence of unrelated codes is partly a property of how codes are read, which is Line 6's argument and proves nothing about what is there.
 
 And the question cuts against this paper too. If a code outside the standard one cannot be read, then the paper's own hope of recognising a second lineage by its code (step 5 of the programme) is weaker than Section 18 presents it, and that cost belongs in Section 18 wherever this question is answered.
+
+#### The two surveys, in their authors' words (version 5.150)
+
+The forecast for this question was written on 1 December 2026, before either method was read: 0.75 that the surveys of codes assume the standard one and could not find a code not derived from it, 0.25 that they could have found it and did not.
+
+Two methods have read the genetic code of genomes at scale. Both papers are open and both were read from their full texts: `shulgina2021`, held since version 5.76, whose method is named Codetta, and `dutilh2011`, fetched for this pass, whose method is named FACIL. The first was searched for what it takes as given and its passages on method and limits were read; the second was searched in the same way. Neither was read through.
+
+**1. What each takes as given.**
+
+| | Codetta (`shulgina2021`) | FACIL (`dutilh2011`) |
+| --- | --- | --- |
+| A first reading of the sequence under the standard code | "We align Pfam profile HMMs to a six-frame standard genetic code translation of the input DNA/RNA sequence using the HMMER hmmscan program" | protein domain models are run "against a provisional six-frame translation of the DNA" |
+| Likeness to protein families already known | the collection of domain models it aligns to is one "which are expected to align to about 50% of coding regions in a genome" | codes can be identified "provided that homologous domains are found" |
+| The twenty amino acids | each column of a domain model "has a characteristic emission probability for each of the 20 canonical amino acids"; hits to proteins holding the two known further amino acids were left out: "We excluded hits to five classes of Pfam models including mitochondrial proteins, viral proteins, selenoproteins, pyrrolysine-containing proteins" | "The homology-based prediction creates a matrix of 64 codons by 20 AAs for each DNA molecule" |
+
+**2. What each does with a sequence that shares none of this.** Both say it themselves. The first: "Since we rely on a preliminary standard code translation, conserved protein domains could fail to align in organisms using radically different genetic codes." A codon with too little aligned to it is returned without a meaning: such an "assignment tends to happen if the codon is rare, with few aligned Pfam consensus columns on which to base the inference". The second says a code is found "even for organisms that are taxonomically divergent from known species, provided that homologous domains are found." Neither paper reports running the method on a sequence built to share nothing with known proteins.
+
+**3. A floor.** Not computed in what was read. The first paper measures how many aligned positions a codon needs before it is given a meaning, in a supplementary figure that was not read.
+
+**4. What the survey was.** The larger one is described by its authors so: "We surveyed the genetic code usage of over 250,000 bacterial and archaeal genome sequences in GenBank". It is a survey of the meaning of each codon in genomes whose proteins are like proteins already known, read first under the standard code. It can find a codon given a new meaning. It cannot return a code in a genome whose proteins are like none known, and its authors say it could fail on a code that differs radically. So the sentence of Section 2.2, that every variant code examined derives from the standard code, is true of what was examined, and what was examined is what such a method can read. Section 2.2 is narrowed to that.
+
+**The forecast.** The first branch came, on the authors' own words.
+
+**What it costs this paper,** as the Caveat said it would. Step 5 of the programme hopes to recognise a second lineage by its code. By these two papers a code is read only through proteins that are already recognised, so step 5 can map departures inside the known families and nothing outside them. That is now written in Section 18.1.
+
+**What it does not show.** That any such code exists. An absence that could not have been seen is not evidence of a presence, and this is Line 6's argument and no more. And the two methods are the two this project knows of; no search was made for a third.
+
+**Not done.** The spike-in of the last step, a made-up sequence under a code with no standard assignment run through one of these methods. It is not cheap here: it needs the program that aligns the domain models and the collection of models, and neither is on this machine.
 
 ### Q-042 · What is the longest functional structure recoverable twice from independent random pools?
 

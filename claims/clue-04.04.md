@@ -38,6 +38,10 @@ Compared in version 5.76 with the open full text of `shulgina2021`, held in `sou
 
 The earlier comparison, kept as it was written: Compared in version 5.24 with the abstracts of `shulgina2021`, `kachale2023` and `borges2022`. Found: alternative codes; a protist with all three stop codons reassigned in which "UAA serves as the only termination codon"; phage codes "predicted to be incompatible with bacterial translation systems", such recoding having "evolved several times in closely related lineages". Not in the abstracts: the figure of over 30 lineages.
 
+**Version 5.150:** what the clue's source says of its own method, from its full text (question Q-041). The survey reads a code by aligning known protein families to "a six-frame standard genetic code translation" of the sequence, and its authors write: "Since we rely on a preliminary standard code translation, conserved protein domains could fail to align in organisms using radically different genetic codes." So that every variant derives from the standard code is true of the variants such a method can read. The clue's observation is untouched by this; its standard explanation is narrowed.
+
 ## What would end it
 
 As a clue for another origin it ends on what is already the case: every variant derives from the standard code. It would count again only if a code that cannot be so derived were found (question Q-041).
+
+**Version 5.150:** question Q-041 is answered. The surveys behind *every variant derives from the standard code* could not have returned a code that shares nothing with it, on their authors' own words. So the clue has not ended on what is already the case, as this section said: what is the case is that every variant read derives from the standard code, and a code that cannot be so derived has not been looked for by a method able to find one. The grade is unchanged.

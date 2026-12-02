@@ -77,8 +77,8 @@ Q-039	3	no object has all four links	0.90	against	0 of 21 in the first table, th
 Q-039	3	one has	0.10	for	judgement	no
 Q-040	2	most shared features are inherited or frozen, not forced by chemistry	0.50	against	judgement	yes
 Q-040	2	several major ones are forced or probable	0.50	for	judgement	no
-Q-041	2	the surveys of codes assume the standard one and could not find a code not derived from it	0.75	for	clue 4.4's source screens for reassignments of a given code
-Q-041	2	they could have found it and did not	0.25	against	judgement
+Q-041	2	the surveys of codes assume the standard one and could not find a code not derived from it	0.75	for	clue 4.4's source screens for reassignments of a given code	yes
+Q-041	2	they could have found it and did not	0.25	against	judgement	no
 Q-042	2	structures recovered twice stay in the tens of nucleotides	0.70	neutral	first pass on published selections
 Q-042	2	length is the wrong variable and abundance per motif is the right one	0.15	neutral	two motifs of similar size reached with very different ease
 Q-042	2	one of over a hundred nucleotides is recovered twice	0.15	against	judgement
