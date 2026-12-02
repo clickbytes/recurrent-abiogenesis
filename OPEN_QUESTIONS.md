@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 24 | work can start now |
+| `open` | 23 | work can start now |
 | `proposed` | 13 | raised, not yet argued in the manuscript |
-| `answered` | 9 | settled as posed, residual task remains |
+| `answered` | 10 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-100 of 237 steps complete across 49 questions.
+102 of 237 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-030  Should what was never done be a kind of record, and what else is the…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-043, Q-046, Q-014, Q-035, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-045, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-046, Q-014, Q-035, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -444,7 +444,7 @@ Closes when: For every pair of consecutive master species lists of the Internati
 
 - [x] The master species lists of 2015 to 2025 obtained, with their checksums, and the change in placement of every species present in two consecutive lists counted by rank and by kind (version 5.29; the section of that version below)
 - [x] The realm counted apart: every taxon that entered, left or divided a realm (version 5.29)
-- [ ] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read
+- [x] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read (version 5.140: the three proposals read through; the one movement out of a realm was the correction of a clerical error, and both divisions were made because the parts proved unrelated to one another)
 - [x] The groups this paper relies on reported on their own: viroids, deltaviruses, ambiviruses, narnaviruses and mitoviruses (version 5.29)
 - [x] The prediction scored, each part as held or failed (version 5.29: one failed, three held)
 - [ ] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted
@@ -452,24 +452,6 @@ Closes when: For every pair of consecutive master species lists of the Internati
 > ⚠ A revision of a catalogue measures the catalogue. A division may reflect a change of method or of committee as much as a change of knowledge, and the introduction of four new ranks in 2018 and 2019 will dominate any count that does not keep first assignments apart. And none of this reaches cells: the classification of prokaryotes is governed elsewhere, and the common descent of cells is not in question (Section…
 
 Full entry: [`questions/Q-037.md`](questions/Q-037.md)
-
-### [ ] Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
-
-**open** · threads T-13, T-04
-
-The question: The run of Q-037 in version 5.29 produced a result nobody had predicted, and it is the reason for this question. The catalogue of viruses does not file the small replicators this paper relies on into a wrong group. **It declines to file them at all.** In the list of 2018b the 32 viroid species and the one species of the genus *Deltavirus* were placed in Riboviria, the realm of RNA viruses that encode their own…
-
-Closes when: From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. **The unplaced set per release**, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. **Its fate**: of the species…
-
-- [x] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated (version 5.38, `--unplaced`)
-- [x] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated (absent: between revisions almost nothing moves, at them almost everything does)
-- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; not listed by species, no proposal read)
-- [x] Whether the unplaced set is concentrated in small replicators or spread across the catalogue (enriched thirty-four times, and not the main residue)
-- [x] The consequence written into Section 21, including the case where the set empties steadily (version 5.38)
-
-> ⚠ One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge. And an object's placement is not a claim about its origin, which D-0008…
-
-Full entry: [`questions/Q-043.md`](questions/Q-043.md)
 
 ### [ ] Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 
@@ -843,6 +825,24 @@ Closes when: A table of the objects in the register and the index, each against 
 > ⚠ This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning.…
 
 Full entry: [`questions/Q-039.md`](questions/Q-039.md)
+
+### [~] Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
+
+**answered** · threads T-13, T-04
+
+Where it stands: **Answered in version 5.140, and the sentence this question opened on was this project's misreading.** The set of species with no taxon at a rank does not empty steadily (version 5.38), so being unplaced is not simply a stage of work. But the one case the paper cared about, the viroids taken out of a realm in 2019, was the correction of a clerical error: the committee's document says their inclusion had never been…
+
+Closes when: From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. **The unplaced set per release**, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. **Its fate**: of the species…
+
+- [x] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated (version 5.38, `--unplaced`)
+- [x] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated (absent: between revisions almost nothing moves, at them almost everything does)
+- [x] Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; listed by species in version 5.140, 254 movements with 17 proposals named, six of them fetched and three read through)
+- [x] Whether the unplaced set is concentrated in small replicators or spread across the catalogue (enriched thirty-four times, and not the main residue)
+- [x] The consequence written into Section 21, including the case where the set empties steadily (version 5.38)
+
+> ⚠ One catalogue, one domain of life, and a catalogue governed by a committee whose ranks changed four times in the decade: the introduction of the realm, kingdom, phylum and class from 2018 created most of the movement in the record, and any count of placement over this interval measures that reorganisation as much as it measures knowledge. And an object's placement is not a claim about its origin, which D-0008…
+
+Full entry: [`questions/Q-043.md`](questions/Q-043.md)
 
 ### [~] Q-045 · Of the candidates closed against a separate origin, what closed each, and could the closing method err in the same direction?
 

@@ -1054,6 +1054,11 @@
         "file": "manuscript/23-the-author-s-own-analyses-and-what-they-cost-the.md",
         "phrase": "A record identifier was confused in the source.",
         "says": "A source's figure labels one sequence with the name that another deposited record carries."
+      },
+      {
+        "file": "questions/Q-043.md",
+        "phrase": "by a slip in a spreadsheet for one release",
+        "says": "A placement in one release of a catalogue, read here as the catalogue's act and its removal as a reversal, was a clerical error that the committee corrected a year later. The list that carried it is still the list of that year."
       }
     ],
     "looked_for": "never",

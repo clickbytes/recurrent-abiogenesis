@@ -11,8 +11,8 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **37 questions are open**, with 126 of their 179 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 23 need public data alone.
-- **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
+- **36 questions are open**, with 124 of their 174 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 22 need public data alone.
+- **Of 126 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 75 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
 - **81 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 53 were looked for in part and 3 throughout. For 74 of them a case is already on record in this repository.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 37 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 36 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 37 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 11 |
-| data | public data, published literature, or this repository itself | 23 | 77 |
+| data | public data, published literature, or this repository itself | 22 | 75 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -324,7 +324,6 @@ The 37 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: For every pair of consecutive master species lists of the International Committee on Taxonomy of Viruses from 2015 to 2025, the species present in both whose placement at each rank above the genus changed, and for each change whether it was a division, a union, a first assignment to a rank that did not exist before, or a move between existing taxa; per…
 - Not done:
-  - The reason the committee gave for each change at the realm, from the proposals the lists name; none was read
   - The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted
 
 **Q-038. Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?**
@@ -355,12 +354,6 @@ The 37 open questions, by the first thing each needs. A question is listed once,
   - Whether any publication reports what the method does with sequence that has no detectable homology
   - Section 2.2's sentence narrowed to what the search supports, or confirmed as written, and the result marked in clue 4.4 under `Against the source`
   - The spike-in form, if it is cheap: a constructed sequence under a code with no standard assignments, run through a published pipeline, recording what it returns
-
-**Q-043. Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?**
-
-- Closes when: From the twelve master species lists already held and checksummed for Q-037, and from the equivalent for other codes if they publish one: 1. The unplaced set per release, at each rank: how many species have no taxon at that rank, as a count and as a share. 2. Its fate: of the species unplaced at a rank in one release, how many are placed in the next, how…
-- Not done:
-  - Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; not listed by species, no proposal read)
 
 **Q-044. For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?**
 
@@ -414,7 +407,7 @@ How far the best source under each clue was read (the table of Section 19.2a):
 | cited, but with no reading level recorded | 2 | 0 |
 | not cited at all, with the reason given in the clue | 1 | 0 |
 
-Whether the full text of each of the 125 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
+Whether the full text of each of the 126 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
 
 | Europe PMC says | Sources |
 | --- | --- |
@@ -422,12 +415,12 @@ Whether the full text of each of the 125 sources cited by a clue or a register r
 | in PMC, not open | 31 |
 | not in PMC | 34 |
 | no record | 7 |
-| not asked | 2 |
+| not asked | 3 |
 | error | 0 |
 
-The 74 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
+The 75 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 266 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 272 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -636,7 +629,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 37 of the 37 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 4 questions: Q-030, Q-039, Q-045, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 36 of the 36 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 5 questions: Q-030, Q-039, Q-043, Q-045, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 
@@ -1151,6 +1144,7 @@ A digit, an accession number or a table heading is wrong in print; or the paper 
   - One source the register once rested on was retracted. `manuscript/19-strength-of-the-case-limitations-and-conclusions.md`: "the arsenic-for-phosphorus claim was retracted"
   - A source's text gives ten substitutions where its own figure and the deposited sequences give eleven, and this paper carried the ten through two checks. `manuscript/23-the-author-s-own-analyses-and-what-they-cost-the.md`: "The count of substitutions in this paper was wrong."
   - A source's figure labels one sequence with the name that another deposited record carries. `manuscript/23-the-author-s-own-analyses-and-what-they-cost-the.md`: "A record identifier was confused in the source."
+  - A placement in one release of a catalogue, read here as the catalogue's act and its removal as a reversal, was a clerical error that the committee corrected a year later. The list that carried it is still the list of that year. `questions/Q-043.md`: "by a slip in a spreadsheet for one release"
 - Looked for across the sources: never.
 - What would check it: Each cited source asked, at Crossref and at Europe PMC, for a correction or a retraction notice. It needs no access and has not been done. Needs data.
 

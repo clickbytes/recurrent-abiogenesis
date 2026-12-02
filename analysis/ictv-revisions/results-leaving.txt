@@ -1,0 +1,157 @@
+Out of a placement into none: the ICTV master species lists, 2015 to 2025 (Q-043)
+A species is listed when it had a taxon at a rank in one list and, followed into the next, has none there.
+The change and the proposal are the two columns of the LATER list for that species. They record the last
+change made to the species, which need not be the one that took the placement away; where the two differ
+the list does not say so.
+Only a species that can be followed from one list to the next is listed. From 2020 to 2021 that is 63 percent
+of them, so a taxon abolished in that pair lost more species than are listed under it; the line under each
+heading gives what the taxon held in each of the two lists.
+
+254 movements of a species out of a placement, in 4 pairs of lists
+
+2015 to 2016, order: 1 species
+  Ligamenvirales held 12 species in the list of 2015 and holds 11 in that of 2016
+    1  out of Ligamenvirales; now in Tristromaviridae (1)
+       last change recorded: Moved,
+       proposal named: 2016.064a-jB.A.v2.Tristromaviridae
+       for example: Thermoproteus tenax virus 1
+
+2018b to 2019, realm: 33 species
+  Riboviria held 2202 species in the list of 2018b and holds 2686 in that of 2019
+   33  out of Riboviria; now in Pospiviroidae (28), Avsunviroidae (4), genus Deltavirus (1)
+       last change recorded: Moved,
+       proposal named: 2019.009G.zip
+       for example: Apple dimple fruit viroid; Apple scar skin viroid; Australian grapevine viroid
+
+2018b to 2019, family: 1 species
+  Siphoviridae held 735 species in the list of 2018b and holds 783 in that of 2019
+    1  out of Siphoviridae; now in genus Lilyvirus (1)
+       last change recorded: Moved,
+       proposal named: 2019.054B.zip
+       for example: Paenibacillus virus Lily
+
+2020 to 2021, order: 106 species
+  Caudovirales held 2814 species in the list of 2020 and holds 0 in that of 2021
+   32  out of Caudovirales; now in Autographiviridae (19), genus Pbunavirus (3), genus Rerduovirus (2), genus Punavirus (1), genus Liebevirus (1), genus Firehammervirus (1) and 5 more
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip
+       for example: Aeromonas virus 43; Arthrobacter virus Liebe; Ashivirus S45C4
+   30  out of Caudovirales; now in genus Cheoctovirus (25), genus Thetabobvirus (3), genus Cornievirus (1), genus Squirtyvirus (1)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.035B.A.v1.Gracegardnervirinae.zip
+       for example: Mycobacterium virus Ardmore; Mycobacterium virus Boomer; Mycobacterium virus Che8
+   12  out of Caudovirales; now in Mesyanzhinovviridae (12)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.051B.A.v1.Mesyanzhinovviridae.zip
+       for example: Bordetella virus CN1; Bordetella virus CN2; Bordetella virus FP1
+    6  out of Caudovirales; now in Straboviridae (6)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.082B.A.v1.Tevens_new_families.zip
+       for example: Acinetobacter virus 133; Acinetobacter virus Acj61; Escherichia virus CF2
+    5  out of Caudovirales; now in genus Phapecoctavirus (5)
+       last change recorded: Moved,
+       proposal named: 2021.080B.R.Stephanstirmvirinae.zip
+       for example: Escherichia phage ESCO13; Escherichia virus ESCO5; Escherichia virus Schickermooser
+    5  out of Caudovirales; now in genus Karimacvirus (5)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.012B.A.v1.Boydwoodruffvirinae.zip
+       for example: Streptomyces virus Karimac; Streptomyces virus LukeCage; Streptomyces virus StarPlatinum
+    4  out of Caudovirales; now in Casjensviridae (4)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.015B.A.v1.Casjensviridae.zip
+       for example: Burkholderia virus AH2; Burkholderia virus BcepNazgul; Salmonella virus BP12C
+    4  out of Caudovirales; now in Zierdtviridae (4)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.094B.A.v1.Zierdtviridae.zip
+       for example: Corynebacterium virus C3PO; Corynebacterium virus Darwin; Corynebacterium virus P1201
+    3  out of Caudovirales; now in Vilmaviridae (3)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.089B.A.v1.Vilmaviridae.zip
+       for example: Mycobacterium virus Bron; Mycobacterium virus JoeDirt; Mycobacterium virus Wildcat
+    2  out of Caudovirales; now in genus Timquatrovirus (2)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.091B.A.v1.Weiservirinae.zip
+       for example: Mycobacterium virus Fionnbharth; Mycobacterium virus TM4
+    2  out of Caudovirales; now in genus Liefievirus (2)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.032B.A.v1.Gclasvirinae.zip
+       for example: Mycobacterium virus Halo; Mycobacterium virus Liefie
+    1  out of Caudovirales; now in genus Tortellinivirus (1)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.062B.A.v1.Pclasvirinae_new_genera.zip
+       for example: Mycobacterium virus Tortellini
+
+2020 to 2021, family: 57 species
+  Myoviridae held 625 species in the list of 2020 and holds 0 in that of 2021
+  Siphoviridae held 1166 species in the list of 2020 and holds 0 in that of 2021
+   30  out of Siphoviridae; now in genus Cheoctovirus (25), genus Thetabobvirus (3), genus Cornievirus (1), genus Squirtyvirus (1)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.035B.A.v1.Gracegardnervirinae.zip
+       for example: Mycobacterium virus Ardmore; Mycobacterium virus Boomer; Mycobacterium virus Che8
+    7  out of Siphoviridae; now in genus Rerduovirus (2), genus Liebevirus (1), genus Sansavirus (1), genus Lambdavirus (1), genus Vividuovirus (1), genus Yvonnevirus (1)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip
+       for example: Arthrobacter virus Liebe; Caulobacter virus Sansa; Escherichia virus DE3
+    5  out of Myoviridae; now in genus Pbunavirus (3), genus Punavirus (1), genus Firehammervirus (1)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip
+       for example: Aeromonas virus 43; Campylobacter virus IBB35; Pseudomonas virus DL68
+    5  out of Myoviridae; now in genus Phapecoctavirus (5)
+       last change recorded: Moved,
+       proposal named: 2021.080B.R.Stephanstirmvirinae.zip
+       for example: Escherichia phage ESCO13; Escherichia virus ESCO5; Escherichia virus Schickermooser
+    5  out of Siphoviridae; now in genus Karimacvirus (5)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.012B.A.v1.Boydwoodruffvirinae.zip
+       for example: Streptomyces virus Karimac; Streptomyces virus LukeCage; Streptomyces virus StarPlatinum
+    2  out of Siphoviridae; now in genus Timquatrovirus (2)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.091B.A.v1.Weiservirinae.zip
+       for example: Mycobacterium virus Fionnbharth; Mycobacterium virus TM4
+    2  out of Siphoviridae; now in genus Liefievirus (2)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.032B.A.v1.Gclasvirinae.zip
+       for example: Mycobacterium virus Halo; Mycobacterium virus Liefie
+    1  out of Siphoviridae; now in genus Tortellinivirus (1)
+       last change recorded: Moved,
+       proposal named: 2021.001B.R.abolish_Caudovirales.zip;2021.062B.A.v1.Pclasvirinae_new_genera.zip
+       for example: Mycobacterium virus Tortellini
+
+2023 to 2024, family: 56 species
+  Autographiviridae held 381 species in the list of 2023 and holds 0 in that of 2024
+  Chimalliviridae held 33 species in the list of 2023 and holds 50 in that of 2024
+   42  out of Autographiviridae; now in genus Gajwadongvirus (2), genus Gyeongsanvirus (2), genus Pelagivirus (2), genus Aegirvirus (1), genus Ashivirus (1), genus Ayaqvirus (1) and 33 more
+       last change recorded: Renamed,Promoted,
+       proposal named: 2024.045B.Autographivirales.zip
+       for example: Aegirvirus SCBP42; Ashivirus S45C4; Ayaqvirus S45C18
+   13  out of Autographiviridae; now in genus Tangaroavirus (3), genus Cuernavacavirus (2), genus Tritonvirus (2), genus Atuphduovirus (1), genus Cheungvirus (1), genus Igirivirus (1) and 3 more
+       last change recorded: Moved,
+       proposal named: 2024.045B.Autographivirales.zip
+       for example: Atuphduovirus atuph02; Cheungvirus NATL1A7; Cuernavacavirus RHEph02
+    1  out of Chimalliviridae; now in genus Takahashivirus (1)
+       last change recorded: Moved,
+       proposal named: 2024.007B.Chimalliviridae_16mg.zip
+       for example: Takahashivirus PBS1
+
+Proposals named: 17 different, for 254 of the 254 movements; none named for 0.
+    60  2021.001B.R.abolish_Caudovirales.zip;2021.035B.A.v1.Gracegardnervirinae.zip
+    55  2024.045B.Autographivirales.zip
+    44  2021.001B.R.abolish_Caudovirales.zip
+    33  2019.009G.zip
+    12  2021.001B.R.abolish_Caudovirales.zip;2021.051B.A.v1.Mesyanzhinovviridae.zip
+    10  2021.080B.R.Stephanstirmvirinae.zip
+    10  2021.001B.R.abolish_Caudovirales.zip;2021.012B.A.v1.Boydwoodruffvirinae.zip
+     6  2021.001B.R.abolish_Caudovirales.zip;2021.082B.A.v1.Tevens_new_families.zip
+     4  2021.001B.R.abolish_Caudovirales.zip;2021.015B.A.v1.Casjensviridae.zip
+     4  2021.001B.R.abolish_Caudovirales.zip;2021.094B.A.v1.Zierdtviridae.zip
+     4  2021.001B.R.abolish_Caudovirales.zip;2021.091B.A.v1.Weiservirinae.zip
+     4  2021.001B.R.abolish_Caudovirales.zip;2021.032B.A.v1.Gclasvirinae.zip
+     3  2021.001B.R.abolish_Caudovirales.zip;2021.089B.A.v1.Vilmaviridae.zip
+     2  2021.001B.R.abolish_Caudovirales.zip;2021.062B.A.v1.Pclasvirinae_new_genera.zip
+     1  2016.064a-jB.A.v2.Tristromaviridae
+     1  2019.054B.zip
+     1  2024.007B.Chimalliviridae_16mg.zip
+
+Of the 254 movements, 33 are of small replicators as Q-043 defines them (families Pospiviroidae, Avsunviroidae, Kolmioviridae, genus Deltavirus).
+
+The 254 movements, one to a line, are written to placed-to-unplaced.tsv

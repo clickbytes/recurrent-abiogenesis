@@ -8,7 +8,7 @@ strength: S2
 status: recorded
 statement: found in part
 introduced: v1.7-or-earlier
-cites: [ictv2026, ictvmsl2025]
+cites: [ictv2026, ictvmsl2025, ictvprop2025monodnaviria]
 sources:
   - "ICTV 2026"
   - "ICTV Master Species List 2025 (MSL41)"
@@ -34,6 +34,10 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 Compared in version 5.29 with the master species list of 2025, `ictvmsl2025`, read in full by `analysis/ictv_revisions.py`, which records "Email ratification February 2026 (MSL #41)". Found: ten realms, and three of them, Efunaviria, Pleomoviria and Volvereviria, made in that list by dividing Monodnaviria, whose remainder was renamed Floreoviria. Not in the list: that no ancestry is established between realms, for its definition says only that a realm is "the highest taxonomic rank into which virus species can be classified"; and that the kingdoms of the divided realm proved unrelated, which would be in the proposal the list names, 2025.002G.Monodnaviria_reorg_4nr, not read. `ictv2026` itself carries no reading level.
 
+**Version 5.140:** compared with the proposal the list names for the division, `ictvprop2025monodnaviria`, fetched from the committee's site and read through, its figures apart. Found, for *whose kingdoms proved unrelated*: "four distinct assemblages of viruses that are monophyletic within-kingdom, but unrelated to viruses from the other kingdoms". Still not found in anything read: that no ancestry is established between realms, in those words; the proposal speaks of "the criterion of virus realm monophyly". What the clue does not say and the proposal does: the kingdoms are unrelated because their replication genes "have rather been acquired from plasmids on multiple independent occasions", and of the kingdom that keeps the old realm, "the ancestor of shotokuviraens is believed to have an independent origin from a distinct group of RCRE plasmids".
+
 ## What would end it
 
 It ends if ancestry is established between the realms. As a clue for beginnings it ends on its own standard explanation: realms formed from genes of cells and of older replicators are derivations.
+
+**Version 5.140:** the documents that divided two realms were read (question Q-037). They divide a realm when its parts prove unrelated to one another, and where they name what a part's founding genes came from they name plasmids, for kingdoms of the realm divided in 2025, or cellular proteins, for both kingdoms of the one divided in 2024. For one new realm, Volvereviria, the document names no source and says only that its hallmark proteins are not close to those of other known viruses, "suggesting an independent origin of this virus group". So the consequence this clue names has come out the standard way where the documents speak, and is unstated for the rest. The grade was not changed: the two views still differ on it for the realms not read.

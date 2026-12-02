@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.139.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.140**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1366,3 +1366,9 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 - **[work] What a count of letters cannot see.** Paired positions that changed together between the HDV ribozyme and the CPEB3 ribozyme are not the same letter and were not counted. A comparison by a model of the fold would count them; it needs a tool that is not on this machine.
 - ~~**[work] The front page of the repository** says of seven historical candidates that none survived an examination to a conclusion. Version 5.60 corrected the paper to six concluded and one reopened, and version 5.139 adds that one of the six was closed on a likeness that does not tell descent from a second finding. `README.md` has followed neither.~~ **Done in version 5.139.1.**
+
+## After the proposals behind the virus catalogue were read (version 5.140)
+
+- **[work] Eleven of the seventeen proposals** the lists name for a movement out of a placement were not fetched, and three of the six fetched were searched and not read through (the abolition of Caudovirales, the promotion of Autographiviridae, the realm of the deltaviruses).
+- **[work] The documents that made the other realms,** from 2017 to 2020, were not read. Clue 4.1 names a consequence, where a realm's founding genes came from, that has been looked at only for the two realms divided since.
+- **[work] One new realm with no source named.** Of Volvereviria the document says its hallmark proteins are not close to those of other known viruses, "suggesting an independent origin of this virus group". What is known of where that group came from was not looked for.

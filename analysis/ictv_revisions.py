@@ -10,6 +10,11 @@ They are not committed (11 MB); their names, sources and SHA-256 sums are in LIS
     python analysis/ictv_revisions.py --fetch DIR      downloads them into DIR and checks them
     python analysis/ictv_revisions.py DIR              computes from them
     python analysis/ictv_revisions.py --self-test      runs constructed cases, labelled as such
+    python analysis/ictv_revisions.py --unplaced DIR   the report of question Q-043
+    python analysis/ictv_revisions.py --leaving DIR [OUT.tsv]
+                                                       every species that had a taxon at a rank and has none
+                                                       in the next list, by name, with the change and the
+                                                       proposal the later list records for it (Q-043)
 
 What is computed. A species is followed from one list to the next by its name, or through the
 committee's own table of renamed taxa where a list carries one (2022 to 2025). For each pair of
@@ -38,6 +43,7 @@ rank into which virus species can be classified". The lists measure the catalogu
 Standard library only.
 """
 import hashlib
+import io
 import os
 import re
 import sys
@@ -375,6 +381,33 @@ def fate_of_unplaced(before, after, renames, rank):
     return still, placed, lost
 
 
+def placed_to_unplaced(before, after, renames, rank):
+    """The species, by their names in `before`, that had a taxon at `rank` and, followed into `after`, have none."""
+    return sorted(s for s, lin in before.items() if lin[rank] and renames_target(s, renames) in after
+                  and not after[renames_target(s, renames)][rank])
+
+
+def change_columns(head):
+    """(column of the last change, column of the proposal named for it) in a list's header, or None for either."""
+    low = [h.strip().lower() for h in head]
+    change = low.index("last change") if "last change" in low else None
+    proposal = next((i for i, h in enumerate(low) if h in ("proposal", "proposal for last change")), None)
+    return change, proposal
+
+
+def last_changes(path):
+    """species name -> (last change, proposal), as the list's own two columns give them."""
+    rows = max(sheets(path).values(), key=len)
+    head = [h.lower() for h in rows[0]]
+    species = head.index("species")
+    change, proposal = change_columns(rows[0])
+    out = {}
+    for row in rows[1:]:
+        if species < len(row) and row[species]:
+            out[row[species]] = tuple(row[i].strip() if i is not None and i < len(row) else "" for i in (change, proposal))
+    return out
+
+
 def unplaced_self_test():
     """Constructed lists, labelled as such: a rank that does not exist yet is no gap; a placed species stays placed."""
     L = lambda realm, fam, genus="": {"realm": realm, "kingdom": "", "phylum": "", "class": "", "order": "",
@@ -388,6 +421,13 @@ def unplaced_self_test():
         ("synthetic: every species is placed at the family", unplaced_by_rank(second)["family"] == (0, 4, 0)),
         ("synthetic: of three unplaced, one placed, one still unplaced",
          fate_of_unplaced(second, third, {}, "realm") == (1, 1, 1)),
+        ("synthetic: a species that had a realm and has none is listed, by its earlier name, through a rename",
+         placed_to_unplaced({"a": L("R1", "F1"), "old": L("R1", "F2"), "gone": L("R1", "F3")},
+                            {"a": L("R1", "F1"), "new": L("", "F2")}, {"old": "new"}, "realm") == ["old"]),
+        ("synthetic: the two columns are found under the heading of 2015 and under that of 2017",
+         change_columns(["Species", "Last Change", "MSL of Last Change", "Proposal", "Taxon History URL"]) == (1, 3)
+         and change_columns(["Species", "Last Change", "MSL of Last Change", "Proposal for Last Change "]) == (1, 3)
+         and change_columns(["Species"]) == (None, None)),
     ]
     bad = [n for n, ok in checks if not ok]
     for n, ok in checks:
@@ -437,8 +477,7 @@ def unplaced_report(d):
     for (la, before, _), (lb, after, ren) in zip(lists, lists[1:]):
         cells = []
         for rank in unplaced[la]:
-            out = sum(1 for s, lin in before.items() if lin[rank] and renames_target(s, ren) in after
-                      and not after[renames_target(s, ren)][rank])
+            out = len(placed_to_unplaced(before, after, ren, rank))
             if out:
                 cells.append("%s %d" % (rank[:3], out))
         print("  %-5s>%-5s %s" % (la, lb, ", ".join(cells) or "none"))
@@ -468,7 +507,89 @@ def unplaced_report(d):
     return 0
 
 
+def leaving_report(d, out_path=None):
+    """Every movement out of a placement, by species (the step of Q-043 that version 5.38 only counted)."""
+    lists = []
+    for label, name, sha in LISTS:
+        path = os.path.join(d, name)
+        got = hashlib.sha256(open(path, "rb").read()).hexdigest()
+        if got != sha:
+            raise SystemExit("%s: SHA-256 %s, expected %s" % (name, got, sha))
+        lineage, renames = load(path)
+        lists.append((label, lineage, renames, last_changes(path)))
+    print("Out of a placement into none: the ICTV master species lists, %s to %s (Q-043)" % (lists[0][0], lists[-1][0]))
+    print("A species is listed when it had a taxon at a rank in one list and, followed into the next, has none there.")
+    print("The change and the proposal are the two columns of the LATER list for that species. They record the last")
+    print("change made to the species, which need not be the one that took the placement away; where the two differ")
+    print("the list does not say so.")
+    print("Only a species that can be followed from one list to the next is listed. From 2020 to 2021 that is 63 percent")
+    print("of them, so a taxon abolished in that pair lost more species than are listed under it; the line under each")
+    print("heading gives what the taxon held in each of the two lists.")
+    rows = []
+    for (la, before, _, _), (lb, after, ren, changes) in zip(lists, lists[1:]):
+        for rank in unplaced_by_rank(before):
+            for s in placed_to_unplaced(before, after, ren, rank):
+                t = renames_target(s, ren)
+                change, proposal = changes.get(t, ("", ""))
+                rows.append((la, lb, rank, s, t if t != s else "", before[s][rank], after[t]["family"], after[t]["genus"],
+                             change, proposal))
+    print()
+    print("%d movements of a species out of a placement, in %d pairs of lists" % (len(rows), len(set(r[:2] for r in rows))))
+    groups = defaultdict(list)
+    for r in rows:
+        groups[(r[0], r[1], r[2], r[5], r[9], r[8])].append(r)
+    held = {label: lineage for label, lineage, _, _ in lists}
+    last = None
+    for key in sorted(groups, key=lambda k: (LABELS.index(k[0]), RANKS.index(k[2]), -len(groups[k]), k[3])):
+        la, lb, rank, taxon, proposal, change = key
+        if (la, lb, rank) != last:
+            n = sum(len(v) for k, v in groups.items() if k[:3] == (la, lb, rank))
+            print("\n%s to %s, %s: %d species" % (la, lb, rank, n))
+            for name in sorted(set(k[3] for k in groups if k[:3] == (la, lb, rank))):
+                print("  %s held %d species in the list of %s and holds %d in that of %s" % (
+                    name, sum(1 for lin in held[la].values() if lin[rank] == name), la,
+                    sum(1 for lin in held[lb].values() if lin[rank] == name), lb))
+            last = (la, lb, rank)
+        members = groups[key]
+        families = Counter(m[6] or ("genus " + m[7] if m[7] else "no family or genus") for m in members)
+        print("  %3d  out of %s; now in %s" % (len(members), taxon, ", ".join("%s (%d)" % kv for kv in families.most_common(6))
+                                               + (" and %d more" % (len(families) - 6) if len(families) > 6 else "")))
+        print("       last change recorded: %s" % (change or "none recorded"))
+        print("       proposal named: %s" % (proposal or "none named"))
+        print("       for example: %s" % "; ".join(m[3] for m in members[:3]))
+    named = Counter(r[9] for r in rows if r[9])
+    print()
+    print("Proposals named: %d different, for %d of the %d movements; none named for %d." % (
+        len(named), sum(named.values()), len(rows), sum(1 for r in rows if not r[9])))
+    for proposal, n in named.most_common():
+        print("  %4d  %s" % (n, proposal))
+    small = [r for r in rows if after_is_small(r)]
+    print()
+    print("Of the %d movements, %d are of small replicators as Q-043 defines them (families %s, genus %s)." % (
+        len(rows), len(small), ", ".join(SMALL_FAMILIES), ", ".join(SMALL_GENERA)))
+    if out_path:
+        with io.open(out_path, "w", encoding="utf-8", newline="\n") as handle:
+            handle.write("from\tto\trank\tspecies\trenamed to\ttaxon it had\tfamily in the later list\tgenus in the later list\t"
+                         "last change in the later list\tproposal named in the later list\n")
+            for r in rows:
+                handle.write("\t".join(x.replace("\t", " ").replace("\n", " ") for x in r) + "\n")
+        print()
+        print("The %d movements, one to a line, are written to %s" % (len(rows), os.path.basename(out_path)))
+    return 0
+
+
+def after_is_small(row):
+    """Whether a listed movement is of a viroid or a deltavirus, by the family or genus it has in the later list."""
+    return row[6] in SMALL_FAMILIES or row[7] in SMALL_GENERA
+
+
+LABELS = [label for label, _, _ in LISTS]
+
+
 if __name__ == "__main__":
+    if "--leaving" in sys.argv:
+        rest = sys.argv[sys.argv.index("--leaving") + 1:]
+        sys.exit(leaving_report(rest[0], rest[1] if len(rest) > 1 else None))
     if "--self-test" in sys.argv:
         sys.exit(self_test() or unplaced_self_test())
     if "--unplaced" in sys.argv:

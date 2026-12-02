@@ -537,6 +537,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.140
+
+| Change | Cut |
+| --- | --- |
+| **The removal of the viroids from a realm in 2019 was the correction of a clerical error, on the committee's own document, and this paper had read it as an act of the catalogue** (Q-043, now answered; Section 21 corrected). Their inclusion had at no time been "proposed or intended by the authors, or discussed by the EC or its subcommittees". No species has left a realm that anyone meant it to be in, so the sentence of Section 21 that placement is no ratchet loses its case at the highest rank. The viroids are kept out of the realm of RNA viruses by its criterion, a polymerase of the virus's own, which says nothing of their descent | against |
+| **Both divisions of a realm were made because the parts proved unrelated to one another, and where the documents name what a part came from it is a plasmid or a cellular protein** (Q-037, the step on the committee's reasons). *Independent origin* in these documents is the standard explanation of clue 4.1 in the words of the people who divide the realms, and it is set in that clue; for one new realm no source is named | against |
+| Every movement of a species out of a placement in the lists of 2015 to 2025 is now listed, 254 of them, with the proposal the later list names for each. Of the 221 that are not the clerical error, 218 are tailed phages left without an order or a family when their group was abolished or promoted. The committee writes that its families made by the shape of the particle "have been repeatedly shown not to be monophyletic": the catalogue saying of its own groups made by form what Section 21 says of such groups | for |
+| Six proposals were fetched from the committee's site; three were read through and three searched. Eleven of the seventeen named were not fetched, and the documents that made the other realms were not read | neutral |
+
 #### Version 5.139.1
 
 | Change | Cut |
@@ -2246,7 +2255,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-23 of the 37 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+22 of the 36 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -4966,7 +4975,7 @@ The first prediction would not support the hypothesis if it held, for the reason
 
 - [x] The master species lists of 2015 to 2025 obtained, with their checksums, and the change in placement of every species present in two consecutive lists counted by rank and by kind (version 5.29; the section of that version below)
 - [x] The realm counted apart: every taxon that entered, left or divided a realm (version 5.29)
-- [ ] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read
+- [x] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read (version 5.140: the three proposals read through; the one movement out of a realm was the correction of a clerical error, and both divisions were made because the parts proved unrelated to one another)
 - [x] The groups this paper relies on reported on their own: viroids, deltaviruses, ambiviruses, narnaviruses and mitoviruses (version 5.29)
 - [x] The prediction scored, each part as held or failed (version 5.29: one failed, three held)
 - [ ] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted
@@ -5004,6 +5013,24 @@ A revision of a catalogue measures the catalogue. A division may reflect a chang
 **What it does for the hypothesis.** At every rank revisions divide more often than they join. At the highest rank all three revisions that moved species between realms went one way: twice a realm was divided, and once a placement in a realm was withdrawn, and no two realms were ever joined. So when this catalogue has revised its top-level groupings, it has found it had joined too much, and never too little. That is the second link of the author's hypothesis seen at the scale of the catalogue.
 
 It is narrow, in three ways. The divisions are of DNA viruses, whose separate lineages the standard view already traces to separate recruitments of cellular genes (`krupovic2017`): a separate realm is a separate origin of a virus lineage, not of life. For the small replicators this paper relies on, the catalogue does not over-join at all; it declines to join them. Viroids have had no realm since 2019, and deltaviruses a realm of their own. Where they are joined to something, it is in surveys outside the catalogue, which is where Q-013 and Q-038 look. And the framing above says that between realms no common ancestry is established. The list's own definition says only that a realm is "the highest taxonomic rank into which virus species can be classified" (`analysis/ictv-revisions/msl41-extract.txt`); the statement about ancestry is this paper's reading of the framework that introduced realms (clue 4.1), and it was not found in the list.
+
+#### The reasons given for each change at the realm (version 5.140)
+
+A step of this question since version 5.29: *the reason the committee gave for each change at the realm, from the proposals the lists name; none was read.* Three changes at the realm are in the lists, and the proposal named for each was fetched from the committee's site on 2 December 2026 and read through. A fourth document, for the realm made in 2020, was searched.
+
+| Change | Proposal the list names | The reason, in its words |
+| --- | --- | --- |
+| 2019: 33 species, the viroids and the one deltavirus, leave Riboviria for no realm | 2019.009G | "This clerical error occurred as data from the original submission was transfered into a simplified format Excel spreadsheet"; their inclusion was at no time "proposed or intended by the authors, or discussed by the EC or its subcommittees" (question Q-043 has the passage whole) |
+| 2024: Varidnaviria divided, nine species moving to the new realm Singelaviria | 2024.010D.Varidnaviria_reorg | "recent evidence suggests that fusion of the SJR domains to produce a DJR protein has occurred in cellular organisms and that viruses exapted cellular SJR (Helvetiaviriae) or DJR (Bamfordvirae) proteins for capsid formation on independent occasions"; and "Given the apparent independent origin of the MCPs encoded by viruses in Helvetiairiae and Bamfordvirae, it is proposed to move Helvetiaviriae from Varidnaviria into a separate realm" |
+| 2025: Monodnaviria divided into four, three new realms and the rest renamed Floreoviria | 2025.002G.Monodnaviria_reorg_4nr | "recent comparative sequence and structural analyses showed that Reps encoded by viruses from these different kingdoms are not orthologous and, in some cases, not homologous"; the kingdoms are "four distinct assemblages of viruses that are monophyletic within-kingdom, but unrelated to viruses from the other kingdoms" |
+
+**Where the documents say what a divided part came from, it is a plasmid or a cellular protein.** Of the kingdom that keeps the old realm of 2025: "the ancestor of shotokuviraens is believed to have an independent origin from a distinct group of RCRE plasmids". Of two of the kingdoms moved out, that their replication genes "have rather been acquired from plasmids on multiple independent occasions" and "have been exchanged with different plasmid families on several independent occasions". Of both kingdoms of Varidnaviria, that their capsid proteins were taken from cellular ones. Of the fourth kingdom of 2025, now the realm Volvereviria, the document names no source: neither of its two hallmark proteins is close to those of other known viruses, "suggesting an independent origin of this virus group".
+
+**Which way this cuts.** The first prediction of this question that held, that realms are divided and never joined, holds for a reason that does not favour beginnings. In these documents *independent origin* is the origin of a group of viruses from an older replicator or from a protein of a cell, on a separate occasion from its neighbours. That is the standard explanation of clue 4.1, in the words of the people who divide the realms; it is set in that clue. And the one movement out of a realm was a slip in a spreadsheet.
+
+**The realm of 2020.** The document that made Ribozyviria for the deltaviruses was searched and not read through. It gives as the reason for a realm of their own: "HDV is not related to any other classified negative-sense RNA virus (Riboviria: Negarnaviricota) or any other classified virus." One chair of a subcommittee supported the proposal "with the exception of the step to establish a novel realm".
+
+**Not done.** The documents that made the other realms, from 2017 to 2020, were not fetched; the lists of those years name them.
 
 ### Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
 
@@ -5468,7 +5495,7 @@ One copy of every sequence of 40 nucleotides weighs some tens of kilograms; of 1
 
 ### Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
 
-**Status:** open · **Needs:** data · **Threads:** T-13, T-04
+**Status:** answered · **Needs:** data · **Threads:** T-13, T-04
 
 #### The question
 
@@ -5477,6 +5504,12 @@ The run of Q-037 in version 5.29 produced a result nobody had predicted, and it 
 So the author's second link, that a new beginning is filed wrongly, does not describe what the catalogue does with these objects. Something else does: they are held in a category defined by the absence of a placement. Section 21 already says the catalogue "is negative where it should be positive" and that whole categories are defined by absence. What it does not say is whether an object stays unplaced because of what it is, or because of how much work has been done on it.
 
 The two differ in a way that can be measured over time. If being unplaced is a property of the object, the unplaced set is stable: things enter it on discovery and stay. If it is a property of effort, the set empties as work is done, and the rate at which it empties is the rate at which *unplaceable* turns out to have meant *not yet placed*.
+
+#### Where it stands
+
+**Answered in version 5.140, and the sentence this question opened on was this project's misreading.** The set of species with no taxon at a rank does not empty steadily (version 5.38), so being unplaced is not simply a stage of work. But the one case the paper cared about, the viroids taken out of a realm in 2019, was the correction of a clerical error: the committee's document says their inclusion had never been proposed, intended or discussed. They are left out of the realm of RNA viruses by its criterion, a polymerase of the virus's own, which is a property of the object, and no realm has been proposed for them, which is a matter of effort. Of the other 221 movements out of a placement in ten years, 218 are tailed phages left without an order or a family when the committee abolished its families made by form, as not monophyletic, or promoted a family to an order.
+
+What is left is work: eleven of the seventeen proposals named were not fetched, three of the six fetched were not read through, and no catalogue other than this one was looked at.
 
 #### What would close it
 
@@ -5499,7 +5532,7 @@ The script of Q-037 already follows every species between lists and already coun
 
 - [x] The unplaced count per release per rank printed by `analysis/ictv_revisions.py`, with the saved run updated (version 5.38, `--unplaced`)
 - [x] The fate of each unplaced species followed to the next release, and a half-life computed or its absence stated (absent: between revisions almost nothing moves, at them almost everything does)
-- [ ] Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; not listed by species, no proposal read)
+- [x] Movements out of a placement into no placement listed in full, with the proposal each list names (counted per pair and rank in version 5.38; listed by species in version 5.140, 254 movements with 17 proposals named, six of them fetched and three read through)
 - [x] Whether the unplaced set is concentrated in small replicators or spread across the catalogue (enriched thirty-four times, and not the main residue)
 - [x] The consequence written into Section 21, including the case where the set empties steadily (version 5.38)
 
@@ -5544,6 +5577,33 @@ What had been seen before this was written: the totals of first assignments and 
 **What this does to the paper.** It does not weaken Section 21.1's statement that whole categories are defined by absence: the species with no realm are mostly of the kinds that section lists. It removes the reading that unplaced means not yet placed, since the set did not empty between revisions, and it says that a placement above the genus is withdrawn as well as made, which Section 21.1's phrase "practically irreversible" does not allow for. It does not say why any object is unplaced: that is in the proposals, and an object with no realm is one nobody has placed, not one shown to be unrelated to anything. Section 21 now says this where it says the rest.
 
 **What it leaves.** The proposals behind the moves out of a placement were not read, and the movements are counted and not listed by species; the half-life asked for in step 2 does not exist, since between revisions almost nothing moves and at them almost everything does.
+
+#### The movements out of a placement, by species, and what the committee said of them (version 5.140)
+
+The step left open in version 5.38. The movements counted there are now listed one by one, and six of the proposals the lists name for them were fetched and read, as far as is said at the end.
+
+**The list.** `python analysis/ictv_revisions.py --leaving DIR` prints it and `analysis/ictv-revisions/placed-to-unplaced.tsv` holds it, one movement to a line: 254 movements of a species out of a taxon at some rank into none, in four of the eleven pairs of lists. The later list names a proposal for every one of them, 17 different ones.
+
+| Lists | Rank | Species | Out of | Proposal the later list names |
+| --- | --- | --- | --- | --- |
+| 2015 to 2016 | order | 1 | Ligamenvirales | 2016.064a-jB.A.v2.Tristromaviridae |
+| 2018b to 2019 | realm | 33 | Riboviria: 28 species of Pospiviroidae, 4 of Avsunviroidae, 1 of the genus *Deltavirus* | 2019.009G |
+| 2018b to 2019 | family | 1 | Siphoviridae | 2019.054B |
+| 2020 to 2021 | order | 106 | Caudovirales | 2021.001B.R.abolish_Caudovirales, alone or with one of ten others; for five species 2021.080B.R.Stephanstirmvirinae |
+| 2020 to 2021 | family | 57 | Siphoviridae 47, Myoviridae 10 | the same |
+| 2023 to 2024 | family | 56 | Autographiviridae 55, Chimalliviridae 1 | 2024.045B.Autographivirales; 2024.007B.Chimalliviridae_16mg |
+
+**At the realm, the only species that ever left a placement are the 33 small replicators, and the committee's document says they were never placed.** The proposal the list of 2019 names is titled "Correction of an administrative error resulting in an incorrect taxonomy of the realm Riboviria". Its text, in its own spelling: "This correction rectifies the erronous inclusion of two viroid families, the Asunviroidae and the Pospiviroidae, and the genus Deltavirus in the realm Riboviria. This clerical error occurred as data from the original submission was transfered into a simplified format Excel spreadsheet", and: "At no time was the inclusion in the realm Riboviria of viroid families, or the viroid-like hepatitis delta virus, proposed or intended by the authors, or discussed by the EC or its subcommittees." It gives the criterion that keeps them out: the realm is for "RNA viruses that use cognate RNA-dependent RNA polymerases (RdRps) for replication", which "precludes the inclusion of viroids and HDV, which both use host cell enzymes to replicate their genomes".
+
+**What that overturns here.** This question opens on the statement that the catalogue placed the 33 in a realm in 2018 and took them out in 2019, and Q-037 called that the most relevant line of its run. The lists do show it. The reading of it as an act of the catalogue was this project's, and it is wrong: the 33 stood in the realm by a slip in a spreadsheet for one release. What stands is narrower. The viroids have had no realm in any list in which one was meant for them, and the reason given is a criterion they do not meet, that of copying themselves with a polymerase of their own; it is not a finding about their descent. Section 21 said that placement is no ratchet and gave these 33 as its case at the highest rank: no species has left a realm that anyone meant it to be in.
+
+**Of the other 221 movements, 218 are tailed phages whose group was abolished or promoted.** The proposal named for most of them reads: "We also propose to abolish the morphology-based phage families Myoviridae, Siphoviridae and Podoviridae which have been repeatedly shown not to be monophyletic", and "it has been known since the early 2000’s that the families Myoviridae, Siphoviridae and Podoviridae are not monophyletic". The order Caudovirales held 2,814 species in the list of 2020 and none in that of 2021, and the families Siphoviridae and Myoviridae 1,166 and 625 and then none. The 106 and the 57 listed are the species of that order and of those two families that can be followed by name across a year in which 3,572 species were renamed, and that have no order, or no family, in the list of 2021. In 2024 the family Autographiviridae, of 381 species, was promoted to an order with four new families, and 55 of its species are in the order and in none of the four. All of these species stay in the class Caudoviricetes. A species leaves its group here because the group ceased to exist, and it waits for one made from genomes. That is the catalogue saying of its own groups made by form what Section 21 says of such groups. It is not a species found to belong nowhere. The three movements left over, one in 2016, one in 2019 and one in 2024, are single species moved by proposals that were not fetched.
+
+**So, of the 254:** 33 are the correction of a clerical error, and they are every small replicator in the list and every movement at the realm; 218 are tailed phages whose order or family was abolished or promoted; three are single species moved by proposals not fetched.
+
+**Where the answer to this question now stands on the viroids.** Being left without a realm is, by the committee's own criterion, a property of the object: a viroid encodes no polymerase and the realm of RNA viruses asks for one. And it is a matter of effort that no other realm has been proposed for them, as one was for the deltaviruses in 2020. Neither says anything of where they came from.
+
+**What was read, and how far.** The six proposals were fetched on 2 December 2026 from the committee's site; their addresses, sizes and checksums are in `analysis/ictv-revisions/README.md`, and they are not kept. Three were read through (2019.009G, and the two that divided realms, which Q-037 reports) and three were searched for their titles, abstracts and reasons and not read through (the abolition of Caudovirales, the promotion of Autographiviridae, the realm of the deltaviruses). Eleven of the 17 proposals named were not fetched. The two columns of a list record the last change made to a species, which need not be the change that took its placement away.
 
 ### Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
 

@@ -82,8 +82,8 @@ Q-041	2	they could have found it and did not	0.25	against	judgement
 Q-042	2	structures recovered twice stay in the tens of nucleotides	0.70	neutral	first pass on published selections
 Q-042	2	length is the wrong variable and abundance per motif is the right one	0.15	neutral	two motifs of similar size reached with very different ease
 Q-042	2	one of over a hundred nucleotides is recovered twice	0.15	against	judgement
-Q-043	1	the measured result stands for this catalogue	0.85	neutral	measured in version 5.38
-Q-043	1	another code's catalogue differs	0.15	neutral	judgement
+Q-043	1	the measured result stands for this catalogue	0.85	neutral	measured in version 5.38	yes
+Q-043	1	another code's catalogue differs	0.15	neutral	judgement	no
 Q-044	2	fewer than five lineages are found with both ages, too few to say	0.60	neutral	the first pass found one pair
 Q-044	2	a systematic excess of assumed over measured age	0.30	for	the time-dependent rate effect in clue 10.5's sources
 Q-044	2	no excess	0.10	against	judgement
