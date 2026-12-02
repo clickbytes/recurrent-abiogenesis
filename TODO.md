@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.141**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.142**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1357,7 +1357,7 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 ## After the grades were set against the enders (version 5.137)
 
-- **[work] The other clues graded 1, against the grade's own condition.** Section 1.5 gives the grade of 1 to a clue whose two readings predict different further consequences *named in the clue*. Version 5.137 applied that to eight clues and moved five. The other 36 at grade 1, and the eight at grade 2, have not been read against it.
+- ~~**[work] The other clues graded 1, against the grade's own condition.** Section 1.5 gives the grade of 1 to a clue whose two readings predict different further consequences *named in the clue*. Version 5.137 applied that to eight clues and moved five. The other 36 at grade 1, and the eight at grade 2, have not been read against it.~~ **Marked in version 5.142,** in Q-030: of the 39 at grade 1, 11 name no such consequence; of the 8 at grade 2, 2 do not meet the grade's condition. No grade was moved by that pass.
 - **[work] Nine sections that say their clue bears on something other than a beginning:** 6.5, 8.2, 8.6, 8.9, 9.2, 11.2, 11.5, 11.6 and 12.3. Their grades were not touched in version 5.137, because the step it closed named two kinds of section and these are a third. Clue 6.5 is one of the eight at the highest grade.
 - **[work] The certainty of clue 7.5.** Its figure rests on one study, which calls its analysis preliminary and says the accuracy of its method has not been assessed. The clue stands at certainty A.
 - **[work] Line 8 after two of its clues fell.** Six of its nine stand at 0 and three at 1 (8.2, 8.6, 8.9). Whether the line's own ender is met is a decision of its own (D-0040).

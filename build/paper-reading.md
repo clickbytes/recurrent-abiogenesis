@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.141. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.142. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -4741,6 +4741,73 @@ All three are entered in `TODO.md`.
 | A finding that needs a new experiment, sample or measurement | 1.1, 1.2, 1.3, 1.4, 1.5, 2.1, 2.2, 2.3, 2.4, 3.6, 4.8, 5.2, 5.3, 5.4, 6.1, 6.4, 8.9, 9.1, 9.2, 10.1, 10.2, 10.6, 10.7, 11.3, 11.4, 12.5 | 26 |
 
 A finding is named for 69 of the 81, which is more than three quarters. One that present data could give, or have given, is named for 43, which is not. **38 of the 81 have none that present data could meet**, which is more than a quarter: the second branch came. The first is scored as not having come, because the two were written as alternatives; under its looser reading it came too, and at one half each the score is the same either way.
+
+#### Version 5.142: every clue graded above 0, read against the condition of its grade
+
+Version 5.137 applied the condition to eight clues and entered the rest as work. This is the rest: the 39 clues graded 1 and the 8 graded 2, each read against the sentence the paper's own table gives for its grade. **This pass marks. No grade is moved by it.**
+
+The marks are this project's, made in one sitting by the party that wrote the clues, after all of their texts had been seen. Each quotation is the clue's own words and was compared with the clue by script. *Named* means the clue's text holds words for something that would be found differently on the two views; it does not mean the thing has been looked for.
+
+**Grade 1.** The table's sentence: "Both views predict it, but they predict different further consequences, named in the clue."
+
+| Clue | Grade | Mark | The words that name it, or why none was found |
+| --- | --- | --- | --- |
+| 3.1 | A1 | named | "so the system depends on a cell" |
+| 3.2 | A1 | **not named** | both readings are of where prions are found, and nothing is named that would be observed differently |
+| 3.4 | B1 | named | "Reduced relatives of RNA bacteriophages." |
+| 3.5 | A1 | named | "An old co-evolution of viruses and subviral elements." |
+| 3.6 | B1 | named | "No clade has been dated" |
+| 4.1 | A1 | named | "Viruses arose many times from genes of cells and of older replicators." |
+| 4.2 | A1 | named | "The genes descend from replicators older than LUCA, not from recent origins." |
+| 4.4 | A1 | named | "leaving it isolates" |
+| 4.5 | A1 | named | "Mobile elements assembled from host genes." |
+| 4.9 | A1 | named | "New genes born from the virus's own non-coding DNA" |
+| 4.10 | A1 | named | "it dates the particle, not the replicator" |
+| 5.2 | A1 | named | "hostile to any chemistry of this kind, not only to cells" |
+| 5.4 | A1 | **not named** | its reading is a figure of speech, a well-stocked pond, and nothing is named that would follow from it |
+| 6.2 | A1 | named | "Technical limits, now overcome." |
+| 6.4 | B1 | named | "no harmless equivalent outside cells is known" |
+| 6.6 | C1 | named | "objects outside the framework are deposited without its metadata or not deposited, so the archives under-represent them" |
+| 7.2 | A1 | named | "Fast early evolution from a single origin." |
+| 7.3 | B1 | named | "Viruses evolved from early cellular genes." |
+| 7.6 | B1 | named | "shared protein sequences still point to common descent" |
+| 8.2 | A1 | **not named** | the recurrence is inside one genealogy on both readings |
+| 8.6 | B1 | **not named** | both readings say that form is not kinship |
+| 8.9 | A1 | **not named** | the consequence it names, a ceiling, is not one the two views differ on |
+| 9.2 | A1 | named | "no serious alternative placement exists for any of them" |
+| 10.3 | B1 | named | "the figure is the age of the sampled diversity, not of the lineage" |
+| 10.4 | A1 | named | "Purifying selection and saturation slow the apparent rate over long times" |
+| 10.5 | A1 | named | "Viral sequences preserved in host genomes confirm great age for some families independently." |
+| 10.6 | B1 | named | "The same data fit a young lineage that spread recently." |
+| 10.7 | B1 | named | "may be persistence, or it may be return" |
+| 11.1 | A1 | named | "components and parasites of cells, not separate origins" |
+| 11.2 | A1 | named | "simple by necessity rather than by youth or by reduction" |
+| 11.3 | C1 | named | "Further types may yet be found" |
+| 11.4 | B1 | named | "real networks with covalent chemistry may do better" |
+| 11.5 | A1 | **not named** | its standard explanation grants the observation and adds only that it says nothing about origins |
+| 11.6 | A1 | **not named** | both readings accept that slow life changes little |
+| 12.1 | A1 | **not named** | both readings say the motif is found repeatedly |
+| 12.2 | A1 | named | "inheritance from a shared subviral ancestor too distant to detect" |
+| 12.3 | A1 | **not named** | its standard explanation says the property applies equally within one lineage |
+| 12.4 | A1 | **not named** | the two readings differ on an inference and not on anything to be observed |
+| 12.5 | C1 | **not named** | its standard explanation disputes the observation, which is a matter of certainty and not of power |
+
+**Grade 2.** The table's sentence: "The standard view does not predict this observation, or predicts it only with an added assumption." The words quoted are the added assumption, as the clue states it.
+
+| Clue | Grade | Mark | The assumption, or why the condition is not met |
+| --- | --- | --- | --- |
+| 3.3 | A2 | met | "ancestry lost to divergence" |
+| 4.3 | A2 | met | "a common ancestor with an RNA or mixed genome" |
+| 6.1 | A2 | **not met** | the observation is a fact about an instrument, which both views expect, and its standard explanation adds no assumption |
+| 6.5 | A2 | **not met** | the observation is the result of a design, which both views expect, and its standard explanation adds no assumption |
+| 7.1 | A2 | met | "This is an assumption the data do not test." |
+| 9.1 | C2 | met | "An unusual prokaryote or a degenerate eukaryote." |
+| 10.1 | A2 | met | "Structure is conserved by selection even when sequence is not" |
+| 10.2 | A2 | met | "Rates were assumed from eukaryotes or from geological events" |
+
+**The count.** Of the 39 clues graded 1, 28 name a further consequence and 11 do not. Of the 8 graded 2, 6 state the assumption the standard view has to add and 2 do not: both of those are facts about a method or a design, which the standard view expects as much as this paper does.
+
+**What it does not settle.** For clue 4.4 the consequence is named and whether the two views differ on it was left unsettled in version 5.137. For clue 10.2 the assumption is in the observation and not in the standard explanation. And a clue marked *not named* could be cured by a rewording that names what it has in mind, which would be a reformulation and not a regrading; so a mark here is a debt, and which way it is paid is for the next pass, clue by clue.
 
 ### Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
 

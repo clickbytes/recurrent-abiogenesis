@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.142
+
+| Change | Cut |
+| --- | --- |
+| **Every clue graded above 0 was read against the condition the paper's own table sets for its grade** (Q-030, a pass that marks and moves nothing). Of the 39 clues graded 1, 11 name no further consequence on which the two views differ, which is that grade's condition. Of the 8 graded 2, the highest, 2 do not meet theirs: clues 6.1 and 6.5 are facts about a method and a design, which the standard view expects as much as this paper does. The marks are this project's own, in one sitting; each is a debt to the next pass | against |
+
 #### Version 5.141
 
 | Change | Cut |
