@@ -17,6 +17,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: release
@@ -24,6 +26,9 @@ concurrency:
 
 jobs:
   release:
+    outputs:
+      outcome: ${{ steps.decide.outputs.outcome }}
+      version: ${{ steps.decide.outputs.version }}
     # Windows, because the page was laid out and its pages looked at with the fonts
     # and the browser of a Windows machine: on a Linux runner one table of the register
     # came out two pixels wider than the paper and the print was refused, rightly.
@@ -53,17 +58,8 @@ jobs:
       - name: Validate, and compare the committed build with the sources
         run: python build.py --check
 
-      - name: Every check seen to fail
-        run: python tools/test_check.py
-
-      - name: Every rendered table compared with the records
-        run: python tools/test_generators.py
-
-      - name: The helpers of the release
-        run: python tools/release.py --self-test
-
-      - name: The checks of the popular summary
-        run: python tools/tldr.py --self-test
+      - name: Every test suite
+        run: python build.py --test
 
       - name: Decide whether this push is a release
         id: decide
@@ -148,3 +144,44 @@ jobs:
           dist/BRIEF.md dist/EVIDENCE_GAPS.md dist/OPEN_QUESTIONS.md
           dist/inputs.tsv dist/MANIFEST.txt
           $(ls dist/tldr.pdf 2>/dev/null)
+
+  # The site is a second job so that its failure, or Pages not being enabled,
+  # leaves the release as it is. Only when a release was published and the
+  # repository variable PUBLISH_SITE is `true`.
+  site:
+    needs: release
+    if: ${{ github.event_name == 'push' && needs.release.outputs.outcome == 'release' && vars.PUBLISH_SITE == 'true' }}
+    runs-on: windows-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Build
+        run: python build.py
+
+      - name: Print
+        run: python tools/pdf.py --only=paper,paper-reading,companion
+
+      - name: The site
+        run: python tools/site.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

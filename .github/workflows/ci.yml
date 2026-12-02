@@ -42,21 +42,8 @@ jobs:
       - name: Validate, and compare the committed build with the sources
         run: python build.py --check
 
-      - name: Every check seen to fail
-        run: python tools/test_check.py
-
-      - name: Every rendered table compared with the records
-        run: python tools/test_generators.py
-
-      - name: The helpers of the release
-        run: python tools/release.py --self-test
-
-      - name: The checks of the popular summary
-        run: python tools/tldr.py --self-test
-
-      - name: The checks of the readme
-        run: |
-          if [ -f tools/readme.py ]; then python tools/readme.py --self-test; fi
+      - name: Every test suite
+        run: python build.py --test
 
       - name: Build
         run: python build.py
@@ -89,11 +76,15 @@ jobs:
       - name: Gather a draft
         run: python tools/release.py
 
+      - name: The site, as it would be published
+        run: python tools/site.py
+
       - uses: actions/upload-artifact@v4
         with:
           name: draft
           path: |
             dist/
+            site/
             pages/
 
       # Only for a pull request into the main branch: what merging it would do.

@@ -10,6 +10,12 @@ __pycache__/
 *.zip
 !/analysis/archive/vesicles/dryad-422652.zip
 
+# The two HTML pages: generated, large, rewritten whole at every version, and
+# published by the release pipeline as a site (tools/site.py), so not tracked.
+/build/paper.html
+/build/paper-reading.html
+/site/
+
 # build/ IS tracked: the assembled document is the citable artefact,
 # and tools/check.py verifies it matches the sources.
 # The PDFs printed from it by tools/pdf.py are not: a PDF carries the moment
