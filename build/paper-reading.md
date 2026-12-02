@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.175. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.176. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -960,7 +960,7 @@ The answer appears to depend entirely on length. At the scale of a functional mo
 | Row | What it rests on, and how far read | What is the authors' judgement |
 | --- | --- | --- |
 | Building blocks | clue 12.4, `glavin2025`, abstract | that one handedness is taken over from a biosphere already full of it: no source. The same abstract says the chiral amino acids of the sample were "racemic or nearly so" |
-| Functional motifs of tens of nucleotides | clue 12.1, `salehiashtiani2001`, abstract; clue 12.2, `zheludev2024`, full text; clue 12.3, `schuster1994`, abstract | *demonstrated in a test tube* is clue 12.1 alone. That a laboratory pool holds a given run of 21 to 30 fixed positions is a computation of this paper (version 5.128) and not a measurement |
+| Functional motifs of tens of nucleotides | clue 12.1, `salehiashtiani2001`, abstract; clue 12.2, `zheludev2024`, full text; clue 12.3, `schuster1994`, abstract | *demonstrated in a test tube* is clue 12.1 alone. That a laboratory pool holds a given run of 21 to 30 fixed positions is a computation of this paper (version 5.128) and not a measurement. **Added in version 5.176 (question Q-042):** one more demonstration, at a larger size, which no clue cites: a ligase whose minimal catalytic domain is 93 nucleotides, among those isolated from random sequence (`ekland1995`, abstract). Its pool size and whether two selections recovered it are not in the abstract |
 | Parts of the genetic code | clue 12.5, `yarus2009` and `koonin2009`, abstracts; certainty C | *Possibly* |
 | Cell form under identical selection | clue 8.6, `dvorak2014`, abstract | none. The genome size has no clue behind it since version 5.77 |
 | A gene of several hundred nucleotides | none | the whole row. The one count made here near that size, of two ribozymes of 70 to 90 nucleotides, found at most about 16 shared positions beyond chance (version 5.139) |
@@ -978,7 +978,7 @@ It takes away the hope of an easy diagnosis. If forms converge at small scale, t
 
 That trade is the honest shape of this line, and it is why the programme in Section 18 is built around precursors and dates rather than around looking for something strange.
 
-One consequence runs against the reading a reviewer of this line first proposed. If short motifs are found again easily, it might seem that the absence of relatives for an obelisk means less than we claimed in clue 3.3. The opposite follows. Convergence is demonstrated at the scale of tens of nucleotides and is impossible at the scale of a ribosomal RNA. An obelisk is about a thousand nucleotides, which is above the demonstrated range by a factor of thirty, so convergence does not explain its lack of relatives and the standard explanation must still rest on divergence beyond recognition. Line 12 does not weaken clue 3.3; it tells us which explanations are left.
+One consequence runs against the reading a reviewer of this line first proposed. If short motifs are found again easily, it might seem that the absence of relatives for an obelisk means less than we claimed in clue 3.3. The opposite follows. Convergence is demonstrated at the scale of tens of nucleotides and is impossible at the scale of a ribosomal RNA. An obelisk is about a thousand nucleotides, which is above the demonstrated range by **(corrected in version 5.176: a factor of about eleven if the ligase of 93 nucleotides that an abstract gives, recovered from random sequence, is counted, `ekland1995`; the thirty rested on a hammerhead core of a few tens of nucleotides, which is this paper's own round figure and not a measured length)**, so convergence does not explain its lack of relatives and the standard explanation must still rest on divergence beyond recognition. Line 12 does not weaken clue 3.3; it tells us which explanations are left.
 
 **Added in version 5.127, from question Q-039: this line is one link of four.** The route by which a recent beginning could pass unseen asks four things of one object: molecules shared with everything else, a familiar form, a filing by that form, and an age taken over from the group it is filed in. This section argues the second. In the tables of that question a form shared with a group is documented for four of the 21 records of the register, and for three of the four only because the object is the structural family itself. No object of the register or of the index has the four together.
 
@@ -6815,7 +6815,7 @@ A bound from published work would be enough to start: the longest structure that
 - [x] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion (version 5.128: `analysis/pool_arithmetic.py`; the basis is the number of positions that must be right, about 21 to 30 for a laboratory pool)
 - [x] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly (version 5.128: beyond any laboratory pool if more than eight and three in a hundred of their positions must be right together; how many must is not held here)
 - [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
-- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
+- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three (version 5.176: written into 15.2 and 15.3 for the ligase of 93 nucleotides; 16.5 says only *tens of nucleotides* and is left, since the 93 is of the same order of magnitude; the case where the threshold proves low is not reached by one abstract)
 
 #### Caveat
 

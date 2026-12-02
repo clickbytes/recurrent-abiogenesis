@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.175**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.176**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1222,7 +1222,7 @@ The variance test called two of four known cases of descent nested, so by its ow
 
 ## Q-042 after the second search (version 5.175)
 
-- **[work] Section 15.2 says only that the hammerhead core, a few tens of nucleotides, is recoverable.** An abstract now gives a ligase of 93 nucleotides recovered from random sequence (`ekland1995`). Whether the section should say so, and what the 93 does to the unmeasured interval it names, is the step of Q-042 that asks for the consequence in Sections 15.2, 15.3 and 16.5, and is a pass of its own. The full text of that paper, closed, would give the pool size and whether the families were independent.
+- **[done in version 5.176 for Sections 15.2 and 15.3; 16.5 left, and why, in Q-042]** **Section 15.2 says only that the hammerhead core, a few tens of nucleotides, is recoverable.** An abstract now gives a ligase of 93 nucleotides recovered from random sequence (`ekland1995`). Whether the section should say so, and what the 93 does to the unmeasured interval it names, is the step of Q-042 that asks for the consequence in Sections 15.2, 15.3 and 16.5, and is a pass of its own. The full text of that paper, closed, would give the pool size and whether the families were independent.
 
 ## Q-038 after the second method (version 5.165)
 

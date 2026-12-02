@@ -539,7 +539,7 @@ Closes when: Independent in vitro selections from separate random pools, run for
 - [x] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion (version 5.128: `analysis/pool_arithmetic.py`; the basis is the number of positions that must be right, about 21 to 30 for a laboratory pool)
 - [x] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly (version 5.128: beyond any laboratory pool if more than eight and three in a hundred of their positions must be right together; how many must is not held here)
 - [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
-- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
+- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three (version 5.176: written into 15.2 and 15.3 for the ligase of 93 nucleotides; 16.5 says only *tens of nucleotides* and is left, since the 93 is of the same order of magnitude; the case where the threshold proves low is not reached by one abstract)
 - [x] A first search for published selections, with its queries, kept as received
 - [ ] The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
 

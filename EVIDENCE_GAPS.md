@@ -159,7 +159,7 @@ The 29 open questions, by the first thing each needs. A question is listed once,
 - Not done:
   - The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one (version 5.175: one length from random sequence in an abstract, 93 nucleotides,…
   - [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
-  - The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
+  - The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three (version 5.176: written into 15.2 and 15.3 for the ligase of 93 nucleotides; 16.5 says only *tens of nucleotides* and is…
   - The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
 
 **Q-046. Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?**

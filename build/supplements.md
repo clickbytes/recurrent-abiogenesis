@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.176
+
+| Change | Cut |
+| --- | --- |
+| **A figure of the paper is corrected where it stood.** Section 15.3 said that an obelisk lies above the demonstrated range of convergence by a factor of thirty. With the ligase of 93 nucleotides that an abstract gives from random sequence, it is about eleven. The thirty rested on a hammerhead core of a few tens of nucleotides, which was this paper's own round figure and not a measured length. The sentence is struck and dated; the conclusion drawn from it, that convergence does not explain an obelisk's lack of relatives, still follows at a factor of eleven, as it did at thirty | against |
+| Section 15.2's table of sources notes the ligase at its row for motifs of tens of nucleotides. Section 16.5 says only *tens of nucleotides* and is left as it is | neutral |
+
 #### Version 5.175
 
 | Change | Cut |
@@ -6479,7 +6486,7 @@ A bound from published work would be enough to start: the longest structure that
 - [x] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion (version 5.128: `analysis/pool_arithmetic.py`; the basis is the number of positions that must be right, about 21 to 30 for a laboratory pool)
 - [x] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly (version 5.128: beyond any laboratory pool if more than eight and three in a hundred of their positions must be right together; how many must is not held here)
 - [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
-- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
+- [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three (version 5.176: written into 15.2 and 15.3 for the ligase of 93 nucleotides; 16.5 says only *tens of nucleotides* and is left, since the 93 is of the same order of magnitude; the case where the threshold proves low is not reached by one abstract)
 
 #### Caveat
 

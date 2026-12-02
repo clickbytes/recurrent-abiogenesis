@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.176
+
+| Change | Cut |
+| --- | --- |
+| **A figure of the paper is corrected where it stood.** Section 15.3 said that an obelisk lies above the demonstrated range of convergence by a factor of thirty. With the ligase of 93 nucleotides that an abstract gives from random sequence, it is about eleven. The thirty rested on a hammerhead core of a few tens of nucleotides, which was this paper's own round figure and not a measured length. The sentence is struck and dated; the conclusion drawn from it, that convergence does not explain an obelisk's lack of relatives, still follows at a factor of eleven, as it did at thirty | against |
+| Section 15.2's table of sources notes the ligase at its row for motifs of tens of nucleotides. Section 16.5 says only *tens of nucleotides* and is left as it is | neutral |
+
 #### Version 5.175
 
 | Change | Cut |
