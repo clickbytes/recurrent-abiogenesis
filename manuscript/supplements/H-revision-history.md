@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.151.1
+
+| Change | Cut |
+| --- | --- |
+| The paper behind the sharpest case of Section 4.3, a plasmid fragment that replicates once a gene of its host is mutated, was held as a search extract. Its abstract was fetched and read and says what the section says: such mutations "enable autonomous replication of a 310-bp pSC101 DNA fragment". Its full text is free to a browser and was refused to an automated client by six routes, which are recorded in Q-029 | neutral |
+
 #### Version 5.151
 
 | Change | Cut |

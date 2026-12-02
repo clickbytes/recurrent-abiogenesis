@@ -102,7 +102,7 @@ The question: A large class of nucleic acids replicate in one setting and are in
 
 Closes when: - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part…
 
-- [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
+- [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show (version 5.151.1: tried by six routes and not reached; its abstract, not held before, was read and bears out what Section 4.3 says of it)
 - [x] The test of Section 4.3 gains a fourth part (D-0022)
 - [x] Record, per register record, which of the four meanings of *new* it reaches (D-0022)
 - [x] Record, per register record, what its replication is conditional on (version 5.134, as a table in this question and not as a field: stated for ten of the 21 in a record or an abstract held, not stated for eleven)

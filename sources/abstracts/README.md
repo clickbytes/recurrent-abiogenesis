@@ -41,3 +41,5 @@ A match was adopted for an entry only when its year agreed with the entry's to w
 The API was reached after page fetches of the same articles had failed behind browser checks and logins. It is `https://www.ebi.ac.uk/europepmc/webservices/rest/`, with `search` for records and `<PMCID>/fullTextXML` for open full texts.
 
 `q035-2026-12-02.json` holds the five queries of the literature pass of Q-035 (version 5.151), fixed before any was run and sent on 2 December 2026, with the number of records each finds and the first twelve records of each as received: 53 different records, abstracts included where Europe PMC holds one. Several are unrelated to the question and are kept because they are what the query returned. Four abstracts were read whole and are quoted in Q-035.
+
+`miller1995-2026-12-02.json` holds the record Europe PMC returned on 2 December 2026 for Miller, Ingmer and Cohen 1995 (PMID 7665462, PMC177259), with its abstract as received (version 5.151.1). The entry had been held as a search extract since version 4.2.

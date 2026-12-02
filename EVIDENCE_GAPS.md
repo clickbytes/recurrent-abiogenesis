@@ -190,7 +190,7 @@ The 33 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: - A statement of what distinguishes an acquisition of competence that is a beginning from one that is the permitting of an existing capacity — as a criterion that can be applied to a record, not as a definition in prose. This is a reformulation and therefore a decision. - Either a fourth part added to the test of Section 4.3, or an explicit statement that…
 - Not done:
-  - Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
+  - Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show (version 5.151.1: tried by six routes and not reached; its abstract, not held before, was read and bears out what Section 4.3 says of it)
   - Establish whether any measured rate of appearance of conditionally competent replicons exists, in units with a denominator
   - State the consequence for V12 in Supplement F, as a decision if it changes the variant's standing
   - [decide] Third meaning or fourth: see the table above

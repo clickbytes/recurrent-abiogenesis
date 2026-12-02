@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.151. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.151.1. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -4573,7 +4573,7 @@ Three things, and none of them helps the hypothesis.
 
 #### Steps
 
-- [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
+- [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show (version 5.151.1: tried by six routes and not reached; its abstract, not held before, was read and bears out what Section 4.3 says of it)
 - [x] The test of Section 4.3 gains a fourth part (D-0022)
 - [x] Record, per register record, which of the four meanings of *new* it reaches (D-0022)
 - [x] Record, per register record, what its replication is conditional on (version 5.134, as a table in this question and not as a field: stated for ten of the 21 in a record or an abstract held, not stated for eleven)
@@ -4646,6 +4646,23 @@ A step of this question since version 4.1, and the article's Appendix A.12 names
 **Whether a rate of entry into such a condition has been measured.** For one record: the yeast prion, whose appearance is measured in its source at "5.8 x 10(-7) per generation", a rate with a denominator, of a heritable state arising inside a lineage that exists. For no replicon of the register is such a rate held here; this question's next step asks whether one exists anywhere.
 
 **What it does not do.** It adds no field to the register: a field changes the shape of 21 records and is a pass of its own. And eleven cells are empty because nothing held states the condition, which for the viroids in particular is a fact about what has been read here.
+
+#### The full text of the plasmid paper, tried and not reached (version 5.151.1)
+
+`miller1995` is the case Section 4.3 calls its sharpest, and it was held as a search extract. Its abstract was fetched from the Europe PMC open API on 2 December 2026 and is kept in `sources/abstracts/miller1995-2026-12-02.json`. It says what the section says: "Missense mutations in the plasmid-encoded RepA protein or mutation of the Escherichia coli topoisomerase I gene enable autonomous replication of a 310-bp pSC101 DNA fragment that contains only the actual replication origin plus binding sites for RepA and the host-encoded DnaA protein." And its conclusion: "the sequence requirements for replication of pSC101 are conditional rather than absolute, compel reassessment of the definition of a core replicon".
+
+The full text is listed as free (PubMed Central, PMC177259) and was not reached. Six routes were tried on 2 December 2026 with an automated client:
+
+| Route | What came back |
+| --- | --- |
+| Europe PMC, the file it lists as free | 403 |
+| Europe PMC, the full text as XML | an error of the service, 500 |
+| NCBI E-utilities, the article as XML | the abstract only: the article is a scan |
+| PubMed Central, the file of the scan | a page that waits for a browser |
+| The journal's own address | 403 |
+| The open-access service of PubMed Central | 404: the article is free and not in the open-access set |
+
+A person with a browser can open it. What the step still wants from it is what the abstract does not give: how replication of the fragment was shown, and what was done to exclude a copy of the whole plasmid.
 
 ### Q-030 · Should what was never done be a kind of record, and what else is the structure failing to hold?
 

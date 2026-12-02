@@ -7,8 +7,8 @@ Reading level is how far this work read the source, not a property of the public
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 55 |
-| `abstract` | 160 |
-| `search extract` | 14 |
+| `abstract` | 161 |
+| `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
 
@@ -208,7 +208,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`mercier2013`** — Mercier, R. et al. (2013). Excess membrane synthesis drives a primitive mode of cell proliferation. Cell 152, 997-1007. `[abstract]`
 - **`metzger2016`** — Metzger, M. J. et al. (2016). Widespread transmission of independent cancer lineages within multiple bivalve species. Nature 534, 705-709. `[abstract]`
 - **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)
-- **`miller1995`** — Boundaries of the {pSC101} minimal replicon are conditional `[search extract]`
+- **`miller1995`** — Boundaries of the {pSC101} minimal replicon are conditional `[abstract]`
 - **`mizuuchi2022`** — Mizuuchi, R. et al. (2022). Evolutionary transition from a single RNA replicator to a multiple replicator network. Nat. Commun. 13, 1460. `[full text]`
 - **`moody2024`** — Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nat. Ecol. Evol. 8, 1654-1666. `[abstract]`
 - **`moody1994`** — Evolution of host cell {RNA} into efficient template {RNA} by {Q}beta replicase: the origin of {RNA} in untemplated reactions `[abstract]`
