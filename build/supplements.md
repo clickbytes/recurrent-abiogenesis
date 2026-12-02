@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.186
+
+| Change | Cut |
+| --- | --- |
+| **The cohort is read by another road, about forty times faster.** The archive's own files came at 0.2 MB a second a connection, three to eight days for 458 GB. The SRA's copy on public cloud storage comes at 9 MB a second on one, and each run is taken through the SRA toolkit, built in the user's folder of the Linux environment, with the file's own checksums, the spots against the archive's count and the records against the spots all required. On a run that the archive's road had finished, the kept sequences of the two roads were identical; only the equality was printed. The script gains `--source sra`, the toolkit has an installer and a flag in `init.py`, and the self-test has eighteen cases. The first of the first forty runs without a normalized file in the public bucket was found by the run itself, and the route now asks the SRA's location service for each run's free file, size and MD5 and falls back to the lite file. No kept read was opened and nothing was counted | neutral |
+
 #### Version 5.185
 
 | Change | Cut |
@@ -3204,6 +3210,8 @@ Written on 2 December 2026, with the fetch of version 5.179 running. **What has 
 **Version 5.182, a note on the fetch of version 5.179.** The fetch was started at about 11:40 on 2 December 2026 and spent more than half an hour asking the archive for the files of each run separately, about 16 seconds a request, which for 762 runs is three and a half hours before a single file is fetched. It was stopped and restarted at 11:49 with the file report of the whole project asked for in one request, which the script now does when it is given more than twenty runs; the listing gave 1,492 files of the 762 runs, 458.27 GB, and the fetch began at once. Nothing had been fetched by the first start. The self-test now has eleven constructed cases.
 
 **Version 5.185, a second note on the fetch of version 5.179.** Restarted at eight files at a time, the fetch failed: within half an hour the archive cut many transfers short without an error and then answered 403. It was stopped, and the fetch function was rewritten to resume a dropped file with a range request tied to the file's ETag, to test the MD5 of the whole, to wait five minutes at a refusal, and to run three files at a time. It was restarted on the same work folder; the ten files finished before are kept by their markers. The design of version 5.180 stands, and no kept read has been opened, nor has any line of the fetch's log that says how much a file kept.
+
+**Version 5.186, a third note on the fetch of version 5.179: the road was changed.** After the repair of version 5.185 the archive's files still came at 0.2 MB a second a connection, which for 458 GB is three to eight days. The SRA's copy of each run on public cloud storage comes at 9 MB a second, and the cohort is now read through it: each run's file is fetched with resumption, checked by the toolkit's own checksums, the spots it declares must equal the archive's count for the run, the records dumped must be that number or twice it, and the reads that hold an exact 31-mer of either element are kept, both mates of a run in one file. The address, size and MD5 of each run's free file are asked of the SRA's location service, and the file's MD5 must be the service's; where a run has no normalized file in the public bucket the lite file at the NCBI is taken, whose sequences are the same. On one run that the archive's road had finished the sorted kept sequences of the two roads were identical, and only that equality was looked at. The design of version 5.180 is about reads and not about their transport, and stands; no kept read has been opened and nothing counted.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 

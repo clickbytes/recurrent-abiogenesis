@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.185. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.186. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -3478,6 +3478,8 @@ Written on 2 December 2026, with the fetch of version 5.179 running. **What has 
 **Version 5.182, a note on the fetch of version 5.179.** The fetch was started at about 11:40 on 2 December 2026 and spent more than half an hour asking the archive for the files of each run separately, about 16 seconds a request, which for 762 runs is three and a half hours before a single file is fetched. It was stopped and restarted at 11:49 with the file report of the whole project asked for in one request, which the script now does when it is given more than twenty runs; the listing gave 1,492 files of the 762 runs, 458.27 GB, and the fetch began at once. Nothing had been fetched by the first start. The self-test now has eleven constructed cases.
 
 **Version 5.185, a second note on the fetch of version 5.179.** Restarted at eight files at a time, the fetch failed: within half an hour the archive cut many transfers short without an error and then answered 403. It was stopped, and the fetch function was rewritten to resume a dropped file with a range request tied to the file's ETag, to test the MD5 of the whole, to wait five minutes at a refusal, and to run three files at a time. It was restarted on the same work folder; the ten files finished before are kept by their markers. The design of version 5.180 stands, and no kept read has been opened, nor has any line of the fetch's log that says how much a file kept.
+
+**Version 5.186, a third note on the fetch of version 5.179: the road was changed.** After the repair of version 5.185 the archive's files still came at 0.2 MB a second a connection, which for 458 GB is three to eight days. The SRA's copy of each run on public cloud storage comes at 9 MB a second, and the cohort is now read through it: each run's file is fetched with resumption, checked by the toolkit's own checksums, the spots it declares must equal the archive's count for the run, the records dumped must be that number or twice it, and the reads that hold an exact 31-mer of either element are kept, both mates of a run in one file. The address, size and MD5 of each run's free file are asked of the SRA's location service, and the file's MD5 must be the service's; where a run has no normalized file in the public bucket the lite file at the NCBI is taken, whose sequences are the same. On one run that the archive's road had finished the sorted kept sequences of the two roads were identical, and only that equality was looked at. The design of version 5.180 is about reads and not about their transport, and stands; no kept read has been opened and nothing counted.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 

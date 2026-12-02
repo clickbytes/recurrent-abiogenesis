@@ -31,7 +31,7 @@ Then read [`build/companion.md`](build/companion.md), which is the article and i
 
 ## First set-up of a clone
 
-`python init.py` checks the machine, installs the commit gate, fetches the inputs that are not committed (a few tens of megabytes by default, each checked against its size and checksum, into `external/`) and validates. `python init.py --check` says what is present, `--large` adds the large inputs and `--only NAME` fetches one; `python init.py --aligner` builds Infernal in the Linux environment. The inputs, their addresses, licences and the command that reads each are in [`tools/inputs.tsv`](tools/inputs.tsv).
+`python init.py` checks the machine, installs the commit gate, fetches the inputs that are not committed (a few tens of megabytes by default, each checked against its size and checksum, into `external/`) and validates. `python init.py --check` says what is present, `--large` adds the large inputs and `--only NAME` fetches one; `python init.py --aligner` builds Infernal in the Linux environment and `--sra` installs the SRA toolkit there. The inputs, their addresses, licences and the command that reads each are in [`tools/inputs.tsv`](tools/inputs.tsv).
 
 ## Research branches
 

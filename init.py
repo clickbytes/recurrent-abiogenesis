@@ -13,6 +13,7 @@ called from here.
     python init.py --large             also fetch the large inputs (hundreds of megabytes to hundreds of gigabytes)
     python init.py --only NAME[,NAME]  fetch only these, large or small
     python init.py --aligner           also build the covariance-model aligner (Infernal) in the Linux environment
+    python init.py --sra               also install the SRA toolkit there, which the fast road to the cohort's reads needs
     python init.py --dir DIR           put the inputs in DIR instead of external/
     python init.py --no-hooks --no-fetch --no-validate     leave out a step
     python init.py --self-test         constructed inputs, labelled as such
@@ -194,11 +195,12 @@ def main(argv):
     if "--no-hooks" not in argv:
         print("The commit gate")
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "hooks", "install.py")], cwd=ROOT)
-    if "--aligner" in argv:
-        print("The aligner")
-        script = io.open(os.path.join(ROOT, "tools", "install_infernal.sh"), "rb").read()
-        cmd = ["wsl.exe", "bash", "-s"] if os.name == "nt" else ["bash", "-s"]
-        subprocess.run(cmd, input=script, cwd=ROOT)
+    for flag, label, script_name in (("--aligner", "The aligner", "install_infernal.sh"), ("--sra", "The SRA toolkit", "install_sra.sh")):
+        if flag in argv:
+            print(label)
+            script = io.open(os.path.join(ROOT, "tools", script_name), "rb").read()
+            cmd = ["wsl.exe", "bash", "-s"] if os.name == "nt" else ["bash", "-s"]
+            subprocess.run(cmd, input=script, cwd=ROOT)
     failed = []
     if "--no-fetch" not in argv:
         print("The inputs, into %s" % root)

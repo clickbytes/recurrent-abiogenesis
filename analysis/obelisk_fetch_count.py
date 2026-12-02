@@ -46,12 +46,16 @@ API and ftp.sra.ebi.ac.uk over HTTPS. Needs gzip and grep on the path. The read 
     python analysis/obelisk_fetch_count.py --element both --workers 3 --work DIR --metatranscriptomes
                                                              the whole cohort of 762 runs (version 5.183); a run done is skipped on a
                                                              restart, so the same command resumes it; --workers is how many files at a time
+    python analysis/obelisk_fetch_count.py --element both --source sra --workers 6 --work DIR --metatranscriptomes
+                                                             the same by the SRA's copy on cloud storage, forty times faster (version 5.186);
+                                                             needs the SRA toolkit in the Linux environment (`python init.py --sra`)
     python analysis/obelisk_fetch_count.py --self-test       a constructed file, labelled as such
 """
 import csv
 import gzip
 import hashlib
 import io
+import json
 import os
 import shutil
 import subprocess
@@ -293,6 +297,117 @@ def run_all(work, runs, name="alpha", workers=4):
     print("See %s and %s. Add the rows to files.tsv and the runs to obelisk_read_count.py." % (tsv, os.path.join(work, "progress.log")))
 
 
+def wsl_path(path):
+    """D:/a/b -> /mnt/d/a/b, for a program run in the Linux environment of a Windows machine; a Linux path is returned as it is."""
+    p = os.path.abspath(path).replace("\\", "/")
+    if len(p) > 1 and p[1] == ":":
+        return "/mnt/" + p[0].lower() + p[2:]
+    return p
+
+
+SRA_SCRIPT = os.path.join(os.path.dirname(HERE), "tools", "sra_filter.sh")
+WSL_DISTRO = "Ubuntu-24.04"
+
+
+def sdl_choice(run, opener=None):
+    """(link, size, md5) of the cheapest free SRA file of a run, from the SRA's location service, or None. The normalized file
+    of the run comes before the lite one, and a copy on cloud storage before one at the NCBI; a copy that costs the user
+    money or needs a request to rehydrate is not taken. Not every run has a normalized file in the public bucket: on
+    2 December 2026 one of the first 40 had only a lite file, whose sequences are the same and whose qualities are not kept."""
+    url = "https://locate.ncbi.nlm.nih.gov/sdl/2/retrieve?acc=%s&accept-alternate-locations=yes" % run
+    raw = (opener or (lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()))(url)
+    best = None
+    for res in json.loads(raw.decode("utf-8") if isinstance(raw, bytes) else raw).get("result", []):
+        for f in res.get("files", []):
+            if f.get("type") != "sra":
+                continue
+            for loc in f.get("locations", []):
+                if loc.get("payRequired") or loc.get("rehydrationRequired") or not loc.get("link"):
+                    continue
+                cand = ((0 if f.get("name") == run else 1, 0 if loc.get("service") == "s3" else 1), loc["link"], int(f["size"]), f["md5"])
+                if best is None or cand[0] < best[0]:
+                    best = cand
+    return best[1:] if best else None
+
+
+def sra_command(run, seeds, out, work, expected, choice):
+    """The command that takes one run through the SRA's copy of it (tools/sra_filter.sh); `choice` is (link, size, md5)."""
+    args = ["bash", wsl_path(SRA_SCRIPT), run, wsl_path(seeds), wsl_path(out), wsl_path(work), str(expected), choice[0], str(choice[1]), choice[2]]
+    return (["wsl.exe", "-d", WSL_DISTRO, "--"] + args) if os.name == "nt" else args
+
+
+def run_all_sra(work, runs, name="alpha", workers=6):
+    """The same result as run_all by another road, for a cohort of many runs: the SRA's copy of each run on public cloud
+    storage, about forty times faster than the archive's FASTQ files on 2 December 2026 (0.2 MB a second a connection
+    there). The run's file is checked by the toolkit's own checksums, by the spots it declares against the archive's count,
+    and by the records dumped; the reads are the same, and on one finished run the kept sequences were identical to the
+    archive's route. Both mates of a run go to one file, RUN_1.txt, with /1 and /2 in the names, which the counting
+    treats as it treats two files. A run the archive's route has finished is not done again."""
+    work = os.path.abspath(work)
+    if inside(work, os.path.dirname(HERE)):
+        raise SystemExit("WORK must be outside the repository: the read files are large and are not kept")
+    os.makedirs(work, exist_ok=True)
+    seeds_path = os.path.join(work, "seeds.txt")
+    n_seeds = write_seeds(seeds_path, name)
+    match = element(name)[1]
+    os.makedirs(match, exist_ok=True)
+
+    def log(message):
+        with LOCK:
+            with io.open(os.path.join(work, "progress.log"), "a", encoding="utf-8") as fh:
+                fh.write("%s %s\n" % (time.strftime("%H:%M:%S"), message))
+
+    reports = project_reports()
+    expected = dict((r, int(reports[r]["read_count"])) for r in runs)
+    log("start (SRA): %d runs, %d seeds" % (len(runs), n_seeds))
+    tsv = os.path.join(work, "files_new.tsv")
+    if not os.path.exists(tsv):
+        io.open(tsv, "w", encoding="utf-8", newline="\n").write("\t".join(COLUMNS) + "\n")
+
+    def job(run):
+        out = os.path.join(match, "%s_1.txt" % run)
+        marker = os.path.join(work, "%s_sra.done" % run)
+        ena_done = all(os.path.exists(os.path.join(work, "%s_%s.done" % (run, m))) for m in ("1", "2"))   # both mates done by the archive's route
+        if os.path.exists(marker) or ena_done:
+            return
+        try:
+            choice = sdl_choice(run)
+        except Exception as e:
+            log("FAILED sra %s: the location service did not answer: %s" % (run, e))
+            return
+        if choice is None:
+            log("FAILED sra %s: no free SRA file for this run; the archive's road (--source ena) can fetch it" % run)
+            return
+        cmd = sra_command(run, seeds_path, out, os.path.join(work, "sra"), expected[run], choice)
+        p = subprocess.run(cmd, capture_output=True)
+        if p.returncode != 0:
+            log("FAILED sra %s: exit %d: %s" % (run, p.returncode, p.stderr.decode("utf-8", "replace").replace("\x00", "").strip()[-300:]))
+            return
+        counts = io.open(os.path.join(work, "sra", "%s.counts" % run), encoding="utf-8").read().strip()
+        with LOCK:
+            with io.open(tsv, "a", encoding="utf-8", newline="\n") as fh:
+                fh.write("\t".join([run, "1", "sra", "vdb-validate: consistent; " + counts, "sra", "sra", str(expected[run])]) + "\n")
+        open(marker, "w").close()
+        log("done sra %s" % run)
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        list(pool.map(job, runs))
+    log("finished (SRA)")
+    print("See %s and %s." % (tsv, os.path.join(work, "progress.log")))
+
+
+def _sdl_cases():
+    def answer(files):
+        return json.dumps({"result": [{"files": files}]}).encode("utf-8")
+    norm = {"type": "sra", "name": "SRR1", "size": 5, "md5": "n", "locations": [{"service": "ncbi", "link": "https://ncbi/n"}, {"service": "s3", "link": "https://s3/n"}]}
+    lite = {"type": "sra", "name": "SRR1.sralite", "size": 3, "md5": "l", "locations": [{"service": "s3", "link": "https://s3/l"}]}
+    fastq = {"type": "fastq", "name": "x.fastq.gz", "size": 9, "md5": "f", "locations": [{"service": "s3", "link": "https://s3/f"}]}
+    paid = {"type": "sra", "name": "SRR1", "size": 5, "md5": "p", "locations": [{"service": "s3", "link": "https://s3/p", "payRequired": True}]}
+    return (sdl_choice("SRR1", lambda u: answer([lite, norm, fastq])) == ("https://s3/n", 5, "n")
+            and sdl_choice("SRR1", lambda u: answer([lite, fastq])) == ("https://s3/l", 3, "l")
+            and sdl_choice("SRR1", lambda u: answer([paid, fastq])) is None)
+
+
 def fetch_self_test():
     """A local server that supports ranges and cuts the first answer short, and one that refuses once. Returns (a note, resumed, mismatch given up, refusal waited)."""
     import http.server
@@ -374,7 +489,13 @@ def self_test():
     cohort = whole_cohort()
     fetched = fetch_self_test()
     parsed = parse_reports("run_accession\tfastq_ftp\tfastq_bytes\tfastq_md5\tread_count\nSRR1\thost/SRR1_1.fastq.gz;host/SRR1_2.fastq.gz\t5;6\tm;n\t9\nSRR2\thost/SRR2.fastq.gz\t7\tq\t3\n")
-    checks = [("a file that the archive cuts short, once, without an error, is resumed by a range request and arrives with the right MD5 (%s)" % fetched[0], fetched[1]),
+    cmd = sra_command("SRR1", "D:/w/seeds.txt", "D:/o/SRR1_1.txt", "D:/w/sra", 7, ("https://x/y", 9, "abc"))
+    checks = [("a Windows path is given to the Linux environment as /mnt/d/..., and a Linux path is left as it is",
+               (wsl_path("D:/Temp/x/y.txt") == "/mnt/d/Temp/x/y.txt") if os.name == "nt" else (wsl_path("/home/a/b") == "/home/a/b")),
+              ("the command for a run through the cloud copy names the script, the run, the seeds, the output, the work folder and the archive's count",
+               cmd[-8:] == ["SRR1", wsl_path("D:/w/seeds.txt"), wsl_path("D:/o/SRR1_1.txt"), wsl_path("D:/w/sra"), "7", "https://x/y", "9", "abc"] and cmd[-9].endswith("tools/sra_filter.sh")),
+              ("the location service's answer is read: the normalized file before the lite one, a free copy only, none if nothing is free", _sdl_cases()),
+              ("a file that the archive cuts short, once, without an error, is resumed by a range request and arrives with the right MD5 (%s)" % fetched[0], fetched[1]),
               ("a file whose MD5 is not the archive's is thrown away, fetched again from nothing, and given up after the tries", fetched[2]),
               ("a refusal (403) waits and does not count against the file's tries", fetched[3]),
               ("the whole cohort named in one word is the 762 metatranscriptomic runs, each once", len(cohort) == 762 and len(set(cohort)) == 762 and all(r.startswith("SRR") for r in cohort)),
@@ -405,13 +526,17 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     if "--self-test" in args:
         sys.exit(self_test())
-    name, workers = "alpha", 4
-    while args[:1] in (["--element"], ["--workers"]):
+    name, workers, source = "alpha", 4, "ena"
+    while args[:1] in (["--element"], ["--workers"], ["--source"]):
         if args[0] == "--element":
             name = args[1]
+        elif args[0] == "--source":
+            source = args[1]
         else:
             workers = int(args[1])
         args = args[2:]
+    if source not in ("ena", "sra"):
+        raise SystemExit("--source is ena or sra")
     if len(args) < 2 or args[0] != "--work":
         raise SystemExit(__doc__)
     runs = args[2:]
@@ -419,4 +544,4 @@ if __name__ == "__main__":
         runs = whole_cohort()
     if not runs:
         raise SystemExit(__doc__)
-    run_all(args[1], runs, name, workers)
+    (run_all_sra if source == "sra" else run_all)(args[1], runs, name, workers)

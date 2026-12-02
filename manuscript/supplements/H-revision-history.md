@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.186
+
+| Change | Cut |
+| --- | --- |
+| **The cohort is read by another road, about forty times faster.** The archive's own files came at 0.2 MB a second a connection, three to eight days for 458 GB. The SRA's copy on public cloud storage comes at 9 MB a second on one, and each run is taken through the SRA toolkit, built in the user's folder of the Linux environment, with the file's own checksums, the spots against the archive's count and the records against the spots all required. On a run that the archive's road had finished, the kept sequences of the two roads were identical; only the equality was printed. The script gains `--source sra`, the toolkit has an installer and a flag in `init.py`, and the self-test has eighteen cases. The first of the first forty runs without a normalized file in the public bucket was found by the run itself, and the route now asks the SRA's location service for each run's free file, size and MD5 and falls back to the lite file. No kept read was opened and nothing was counted | neutral |
+
 #### Version 5.185
 
 | Change | Cut |
