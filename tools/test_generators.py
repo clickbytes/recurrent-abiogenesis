@@ -246,6 +246,24 @@ def test_questions_file():
            len(re.findall(r"^- \[[ x]\] ", text, re.M)) == steps)
 
 
+def test_tasks_file(text=None):
+    """TODO.md against the task records, read by a path of its own: the links to the files."""
+    tasks = records("tasks")
+    text = text if text is not None else atoms.read_text(os.path.join(ROOT, "TODO.md"))
+    listed = re.findall(r"^- \[\*\*(T-\d{4})\*\*\]\(tasks/(T-\d{4})\.md\) \[([a-z, ]+)\] (.*)$", text, re.M)
+    live = {i: fm for i, (fm, _) in tasks.items() if fm["status"] == "open"}
+    expect("TODO.md: one line for every open task and for no other", sorted(i for i, _, _, _ in listed) == sorted(live))
+    expect("TODO.md: each line links to the file of its own task", all(a == b for a, b, _, _ in listed))
+    expect("TODO.md: each line gives the needs and the title of its record",
+           all(i in live and n == ", ".join(atoms.aslist(live[i], "needs")) and ti == live[i]["title"]
+               for i, _, n, ti in listed))
+    closed = {s: sum(1 for fm, _ in tasks.values() if fm["status"] == s) for s in ("done", "dropped", "superseded")}
+    expect("TODO.md: the closing line counts the tasks it does not list",
+           ("Not listed: %d done, %d dropped, %d superseded." % (closed["done"], closed["dropped"], closed["superseded"]))
+           in text)
+    expect("TODO.md: says it is generated", text.startswith("<!-- Generated from tasks/ by tools/tasks.py"))
+
+
 def test_gaps(text=None):
     """EVIDENCE_GAPS.md against the records it is rendered from (D-0036)."""
     import gaps
@@ -670,6 +688,19 @@ def test_the_tests_can_fail():
     caught = len(problems) - before
     del problems[before:]
     expect("the comparison notices a table in the article that is not the record's", caught > 0)
+    # TODO.md: a line dropped from the list, and a count of what is not listed that is not the records'.
+    before = len(problems)
+    real_todo = atoms.read_text(os.path.join(ROOT, "TODO.md"))
+    first = re.search(r"^- \[\*\*T-\d{4}\*\*\].*\n", real_todo, re.M).group(0)
+    test_tasks_file(text=real_todo.replace(first, "", 1))
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices an open task missing from TODO.md", caught > 0)
+    before = len(problems)
+    test_tasks_file(text=re.sub(r"Not listed: \d+ done", "Not listed: 999 done", real_todo))
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a count of closed tasks that is not the records'", caught > 0)
     before = len(problems)
     test_gaps(text=real.replace("- Looked for across the sources: never.", "- Looked for across the sources: surely.", 1))
     caught = len(problems) - before
@@ -682,7 +713,7 @@ def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
                  test_provenance, test_statements, test_statements_of_the_register, test_numbers,
                  test_physical,
-                 test_questions_file, test_gaps, test_record_tables,
+                 test_questions_file, test_tasks_file, test_gaps, test_record_tables,
                  test_questions_entries, test_questions_full, test_references_file,
                  test_bibliography_fields,
                  test_brief, test_readme, test_tables_are_whole, test_editions, test_figures,

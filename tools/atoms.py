@@ -231,6 +231,9 @@ SECTIONS = {
     "decision": {REST: NOWHERE},        # 97 headings, 55 KB, rendered by nothing: see TODO.md
     "thread": {REST: NOWHERE},
     "entity": {STATEMENT_SECTION: "render_statements", REST: NOWHERE},
+    # A task is outstanding work. It is listed in TODO.md by tools/tasks.py and reaches neither the
+    # paper, the supplements nor the companion: no renderer of those reads it.
+    "task": {REST: NOWHERE},
 }
 
 
@@ -250,6 +253,7 @@ KINDS = {
     "conjectures": "conjecture",
     "register": "record",
     "entities": "entity",
+    "tasks": "task",     # tasks/T-NNNN.md; the subfolder tasks/archive/ is never read (load lists *.md of one folder)
 }
 
 
@@ -361,6 +365,18 @@ NEEDS = tuple(k for k, _ in NEEDS_GLOSS)
 # The ways a result can be inexact, and whether each was looked for (D-0036): the one list in
 # EVIDENCE_GAPS.md that no record holds. It is bound to the records in one direction only: every case
 # it says was met here quotes a phrase that must stand in the file it names.
+TASK_STATUS = ("open", "done", "dropped", "superseded")
+TASK_SORT = ("work", "decide", "blocked")     # the three markers of the TODO.md written by hand
+TASK_CHECKED = ("yes", "no")
+TASK_TITLE_MAX = 120
+
+
+def tasks():
+    """Every task record as its fields, in the order of their ids. One reader for the validator,
+    `life`, the generator of TODO.md and the brief, because two parsers of one fact is the defect."""
+    return [fm for _, fm, _ in load("tasks") if fm]
+
+
 PRECISION_PATH = os.path.join(ROOT, "manuscript", "PRECISION.json")
 PRECISION_FIELDS = ("key", "title", "stage", "what", "misleads", "seen", "looked_for", "how", "would_check", "needs")
 PRECISION_SEEN_FIELDS = ("file", "phrase", "says")
@@ -385,6 +401,10 @@ PRECISION_LOOKED = ("never", "in part", "throughout")
 PRECISION_PHRASE_MIN = 12
 # A case met here is quoted from a source of this repository, never from something a generator writes.
 PRECISION_NOT_A_SOURCE = ("build/", "EVIDENCE_GAPS.md", "OPEN_QUESTIONS.md", "figures/")
+# A file a case quotes that has since been replaced by a generated one: the case is read in what it was written
+# against. TODO.md was written by hand until version 5.200 and is now generated from tasks/; manuscript/PRECISION.json
+# still names it, and is changed in a pass of its own.
+PRECISION_MOVED = {"TODO.md": "tasks/archive/TODO-through-5.200.md"}
 
 
 def load_precision():
@@ -444,7 +464,7 @@ def precision_problems(rows):
                 out.append("%s quotes %s, which is not a source of this repository" % (key, rel))
                 continue
             if rel not in texts:
-                p = os.path.join(ROOT, *rel.split("/"))
+                p = os.path.join(ROOT, *PRECISION_MOVED.get(rel, rel).split("/"))
                 texts[rel] = " ".join(read_text(p).split()) if os.path.isfile(p) else None
             if texts[rel] is None:
                 out.append("%s names %s, which does not exist" % (key, rel))

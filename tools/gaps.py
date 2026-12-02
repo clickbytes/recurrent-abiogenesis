@@ -396,8 +396,9 @@ def render():
           "the clues and the levels of the register do that, in the paper.",
           "- **It does not hold the functional-memory track**, whose questions are listed by "
           "`python life.py work --fm`.",
-          "- **It does not hold the working list.** `TODO.md` holds what is owed pass by pass, in prose; "
-          "what was never done is still not a kind of record in this repository (question Q-030).", ""]
+          "- **It does not hold the working list.** What is owed pass by pass is the task records in "
+          "`tasks/`, listed in `TODO.md` (generated); what was never done is still not a kind of record "
+          "in this repository (question Q-030).", ""]
     return "\n".join(L).rstrip() + "\n"
 
 

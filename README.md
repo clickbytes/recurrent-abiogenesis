@@ -40,7 +40,7 @@ Start with [*Steps towards life*](build/companion.md), the lead article. It clas
 | [`build/BRIEF.md`](build/BRIEF.md) | the whole state of the project as one pasteable brief, generated: what it holds, what it has already killed, and what it needs. Start here if you are auditing it |
 | [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) | where the thinking forks, and what closing each fork unblocks |
 | [`EVIDENCE_GAPS.md`](EVIDENCE_GAPS.md) | what is lacking, generated: what the case does not show, the work never performed, the sources not read in full |
-| [`TODO.md`](TODO.md) | outstanding work, marked for whether it needs work, a decision, or an answer from outside |
+| [`TODO.md`](TODO.md) | outstanding work, generated from the task records in `tasks/`: what needs work, a decision, or an answer from outside |
 
 ## Research branches
 

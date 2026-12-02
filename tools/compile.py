@@ -353,14 +353,16 @@ def main(argv):
                      % (a["id"], fm["status"], fm.get("title", "").strip('"'), tail))
 
     # ── what needs the author ────────────────────────────────────────
-    todo = atoms.read_text(os.path.join(ROOT, "TODO.md"))
-    needs = re.findall(r"^\*\*\[(decide|blocked[^\]]*)\]\s*(.+?)\*\*", todo, re.M)
+    # Read from the task records, in the order TODO.md lists them: the same function, because two
+    # parsers of one fact is the defect.
+    import tasks as task_list
+    needs = [t for t in task_list.order(atoms.tasks()) if t["sort"] == "decide"]
     L += head("7. What needs the author, not more work")
     if needs:
-        for kind, text in needs:
-            L.append("- *(%s)* %s" % (kind, re.sub(r"\s+", " ", text)))
+        for t in needs:
+            L.append("- *(decide)* %s" % re.sub(r"\s+", " ", t["title"]))
     else:
-        L.append("Nothing is marked for decision in `TODO.md`.")
+        L.append("No open task is marked for decision (`tasks/`, listed in `TODO.md`).")
 
     # ── audits held, and whether they were integrated ───────────────
     L += head("8. Outside audits held in the repository")

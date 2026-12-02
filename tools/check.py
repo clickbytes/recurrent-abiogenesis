@@ -72,6 +72,7 @@ REQUIRED = {
     "conjecture": ["id", "kind", "clues"],
     "record": ["id", "kind", "entity", "origin", "level", "signatures", "novelty", "statement"],
     "entity": ["id", "kind", "name", "aliases", "role", "stage", "introduced", "statement"],
+    "task": ["id", "kind", "title", "status", "sort", "needs", "raised", "section", "checked"],
 }
 RETIRED = ["paper.md", "supplements.md", "references.md"]
 SCAN_SKIP = ("build", "sources", ".git", "external")  # external/ is ignored by git: fetched inputs, and worktrees
@@ -98,7 +99,8 @@ def main():
     questions = atoms.load("questions")
     conjectures = atoms.load("conjectures")
     records = atoms.load("register")
-    groups = (claims, threads, decisions, questions, conjectures, records)
+    tasks = atoms.load("tasks")
+    groups = (claims, threads, decisions, questions, conjectures, records, tasks)
     fm_questions = atoms.load(atoms.FM_QUESTIONS)
     entities = atoms.load("entities")
 
@@ -127,7 +129,7 @@ def main():
     # cannot fail here by design; a kind marked NOWHERE is a declared gap, listed in TODO.md.
     seen_sections, seen_records = 0, 0
     for group in (claims, threads, decisions, questions, conjectures, records, entities,
-                  fm_questions):
+                  fm_questions, tasks):
         for path, fm, body in group:
             if not fm:
                 continue
@@ -655,9 +657,11 @@ def main():
     token = re.compile(r"%[sd](?![\w])|%\(\w+\)[sd]|\bVSN\b")
     separator = re.compile(r"^\|(?:\s*:?-{3,}:?\s*\|)+\s*$")
     scan = [os.path.join(ROOT, n) for n in ("README.md", "TODO.md", "docs/GUIDE.md", "tools/readme-template.md")]
+    # tasks/ is scanned record by record; tasks/archive/ is not (os.listdir takes the files of one folder): it holds
+    # the hand-written TODO.md as it stood at version 5.200 and the report of the migration, old text kept whole.
     for sub in ("manuscript", os.path.join("manuscript", "supplements"),
                 os.path.join("manuscript", "companion"), "claims",
-                "threads", "decisions", "questions", "conjectures", "register"):
+                "threads", "decisions", "questions", "conjectures", "register", "tasks"):
         d = os.path.join(ROOT, sub)
         if os.path.isdir(d):
             scan += [os.path.join(d, n) for n in sorted(os.listdir(d)) if n.endswith(".md")]
@@ -685,6 +689,46 @@ def main():
         ok("text", "%d files carry no unsubstituted token and no table split from its rows"
            % len(scan))
 
+    # tasks
+    # Outstanding work is a kind of record (version 5.201). The fields are those the generator of TODO.md and
+    # `life tasks` read, so a value outside the lists here would be listed under no heading or none at all.
+    task_ids = set()
+    for path, fm, body in tasks:
+        if not fm:
+            continue
+        if not re.fullmatch(r"T-\d{4}", fm.get("id", "")) or Path(path).stem != fm.get("id"):
+            fail("tasks", "%s needs an id of the form T-NNNN matching its file name" % path)
+        task_ids.add(fm.get("id"))
+        if fm.get("status") not in atoms.TASK_STATUS:
+            fail("tasks", "%s has status %r; the statuses are %s" % (path, fm.get("status"), ", ".join(atoms.TASK_STATUS)))
+        if fm.get("sort") not in atoms.TASK_SORT:
+            fail("tasks", "%s has sort %r; the sorts are %s" % (path, fm.get("sort"), ", ".join(atoms.TASK_SORT)))
+        if fm.get("checked") not in atoms.TASK_CHECKED:
+            fail("tasks", "%s has checked %r; it is %s" % (path, fm.get("checked"), " or ".join(atoms.TASK_CHECKED)))
+        want = atoms.aslist(fm, "needs")
+        if not want:
+            fail("tasks", "%s has an empty needs field; a task that needs nothing cannot be worked on" % path)
+        for word in want:
+            if word not in atoms.NEEDS:
+                fail("tasks", "%s needs %r, which is not one of %s" % (path, word, ", ".join(atoms.NEEDS)))
+        title = fm.get("title", "")
+        if not str(title).strip() or len(title) > atoms.TASK_TITLE_MAX:
+            fail("tasks", "%s has a title of %d characters; it is one line of 1 to %d"
+                 % (path, len(title), atoms.TASK_TITLE_MAX))
+        for q in atoms.aslist(fm, "questions"):
+            if q not in ids["question"]:
+                fail("tasks", "%s names question %s, which does not exist" % (path, q))
+        if not str(fm.get("raised", "")).strip() or not str(fm.get("section", "")).strip():
+            fail("tasks", "%s has an empty raised or section; `unknown` and `none` say that nothing is known" % path)
+        if "## The item" not in body:
+            fail("tasks", "%s has no '## The item': a task says what it is" % path)
+    if not failed("tasks"):
+        live = [fm for _, fm, _ in tasks if fm and fm.get("status") == "open"]
+        ok("tasks", "%d tasks, %d open (%s), %d not looked at since the migration; each with the fields its kind requires"
+           % (len(tasks), len(live), ", ".join("%s %d" % (s, sum(1 for f in live if f.get("sort") == s))
+                                                for s in atoms.TASK_SORT),
+              sum(1 for f in live if f.get("checked") == "no")))
+
     # identifiers
     # An identifier means one thing, for good (D-0027). atoms.load_all() keys
     # records by id, so a duplicate would silently replace its twin in every
@@ -706,7 +750,7 @@ def main():
             if rid in RETIRED_IDS:
                 fail("identifiers", "%s carries %s, which is retired: it named %s"
                      % (path, rid, RETIRED_IDS[rid]))
-            if fm.get("kind") in ("decision", "question", "thread", "record", "entity") \
+            if fm.get("kind") in ("decision", "question", "thread", "record", "entity", "task") \
                     and Path(path).stem != rid:
                 fail("identifiers", "%s carries the identifier %s; the file of a %s is "
                                     "named after its identifier" % (path, rid, fm.get("kind")))
@@ -850,7 +894,8 @@ def main():
             elif (analysis_dir / "README.md").resolve() not in linked:
                 fail("paths", "%s has no link to analysis/README.md" % guide)
     for folder, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if not (folder == ROOT and d in SCAN_SKIP)]
+        dirs[:] = [d for d in dirs if not (folder == ROOT and d in SCAN_SKIP)
+                   and not (folder == os.path.join(ROOT, "tasks") and d == "archive")]
         for name in files:
             if not name.endswith((".md", ".cff")):
                 continue
@@ -879,6 +924,7 @@ def main():
                  os.path.join(ROOT, "build", "references.md"),
                  os.path.join(ROOT, "build", "BRIEF.md"),
                  os.path.join(ROOT, "OPEN_QUESTIONS.md"),
+                 os.path.join(ROOT, "TODO.md"),
                  os.path.join(ROOT, "EVIDENCE_GAPS.md"),
                  os.path.join(ROOT, "README.md")]
     generated += sorted(str(p) for p in Path(ROOT, "figures").glob("*.svg"))
@@ -888,7 +934,7 @@ def main():
         # The same generators build.py runs, in the same order; the brief last,
         # because it reads the assembled state.
         steps = (["tools", "questions.py"], ["tools", "gaps.py"], ["tools", "refs.py", "--render"],
-                 ["analysis", "make_figures.py"], ["tools", "assemble.py"],
+                 ["analysis", "make_figures.py"], ["tools", "assemble.py"], ["tools", "tasks.py"],
                  ["tools", "compile.py"], ["tools", "readme.py"])
         runs = [subprocess.run(py + [os.path.join(ROOT, *s[:2])] + s[2:],
                                capture_output=True, text=True, cwd=ROOT) for s in steps]

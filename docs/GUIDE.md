@@ -34,6 +34,20 @@ Each track preserves its assumptions, negative results, provenance and unresolve
 
 The assembled one-page edition is not tracked: `python build.py` writes it locally as `build/paper.html`, and the release pipeline publishes it as a site. `python build.py --test` runs every test suite, each as its own process, and stops at the first failure. The [blind worksheet](../review/steps/worksheet.md) for *Steps towards life* was prepared for independent review and, when the README was last written by hand, had not been sent.
 
+## Outstanding work: tasks
+
+What is left to do is a kind of record, `tasks/T-NNNN.md`, and `TODO.md` is generated from them by `tools/tasks.py` (`python build.py`); it is never edited by hand. The list as it was written by hand until version 5.200 is kept whole in `tasks/archive/TODO-through-5.200.md`, and `tasks/archive/MIGRATION.md` says how its open items became records and what was not migrated. `python tools/migrate_todo.py --verify` is the test that nothing was lost.
+
+A task has these fields: `title` (one line, at most 120 characters), `status` (`open`, `done`, `dropped` or `superseded`), `sort` (`work`: can be done now; `decide`: needs the author's judgement; `blocked`: waits on something from outside), `needs` (the same values as for a question), `raised` (the version or date it was raised, or `unknown`), `section` (the heading of the old list it came from, or `none`), `checked` (`yes` once someone has confirmed since the migration that it is still as its status says; every migrated task is `no`) and, optionally, `questions`. The item itself is under `## The item`; a migrated task holds the old text unchanged.
+
+```sh
+python life.py new task T-0317 "A one-line title" --sort work --needs data   # make one
+python life.py set T-0317 status done                                       # close one (dropped, superseded)
+python life.py tasks decide                                                 # list the open ones of a sort
+```
+
+When something is left unresolved, a task is how it is written down before the next thread opens. A question about what is true goes in `questions/` instead.
+
 ## First set-up of a clone
 
 `python init.py` checks the machine, installs the commit gate, fetches the inputs that are not committed (a few tens of megabytes by default, each checked against its size and checksum, into `external/`) and validates. `python init.py --check` says what is present, `--large` adds the large inputs and `--only NAME` fetches one; `python init.py --aligner` builds Infernal in the Linux environment and `--sra` installs the SRA toolkit there. The inputs, their addresses, licences and the command that reads each are in [`tools/inputs.tsv`](../tools/inputs.tsv).
@@ -53,6 +67,7 @@ The records come in several kinds, and `git diff` shows text where the question 
 | `life unsourced` | records citing nothing, with candidates to verify drawn from claims naming the same entity |
 | `life provenance` | how far the sources under each clue were read, with the clues of the highest grade in full |
 | `life statements` | whether each clue's own statement was found in what was read of its source, with every clue that differs from its source or is not in it |
+| `life tasks [decide]` | the task records: what is outstanding, by status or by sort (`open`, `done`, `decide`, `blocked`, `work`, `unchecked`) |
 | `life work` | the live questions partitioned by what each needs first: data, access, a bench, a season, a decision, or a second person |
 | `life work --fm`, `life diff <ref> --fm` | the corresponding work partition and field history for questions on this research branch |
 | `life cites <key>` · `life uncited` | which records cite a source; which sources nothing cites |
@@ -86,6 +101,7 @@ The split is by **how durable a thing is**, because that is what went wrong befo
 | `conjectures/` | the what-ifs, each naming the clues it rests on | standing changes; the clue references are checked |
 | `register/` | entities whose descent is undemonstrated, each naming its source where one is known | signatures and level change as searches are run |
 | `entities/` | the index of objects: one entry per object named in the register, the atlas or the functional-memory track | names, aliases and a step on the axis where a source states one; no claim about origin (D-0028, D-0030) |
+| `tasks/` | outstanding work, one file each, with a status; `TODO.md` is generated from them | status, `checked` and the item change; closed tasks stay |
 | `decisions/` | the decisions that reformulated the hypothesis | **dated, numbered, never deleted**; a new one supersedes an old one |
 | `manuscript/companion/` | the article (D-0035), same records; its tables are taken from Q-036 by a marker; the companion's own claim is its Section 5 | assembled to `build/companion.md`; shares every check |
 | `manuscript/` | the narrative, one file per section | four tables are **markers**, rendered from the records at build time; `EXPECT.json` holds what the prose asserts about them |
