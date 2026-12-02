@@ -38,6 +38,15 @@ met in a cohort, which it may not.
     python analysis/relatedness_calibration.py              the result
     python analysis/relatedness_calibration.py --self-test  constructed cases, labelled as such
     python analysis/relatedness_calibration.py --fetch      fetch the records again from NCBI
+
+The same question is asked of a second class, the obelisks (version 5.114 of Q-049), where a lineage is a
+cluster made by sequence by the survey that named them, before anything is hidden:
+
+  obelisks.tsv.gz  four columns of the survey's table of clustered obelisks: identifier, name, the member's
+                   identity to its clusters' centroids, sequence
+
+    python analysis/relatedness_calibration.py --obelisks                  the result for the obelisks
+    python analysis/relatedness_calibration.py --reduce-obelisks ARCHIVE   write obelisks.tsv.gz from the archive
 """
 import gzip
 import io
@@ -133,23 +142,26 @@ def best_window(a, b, i, j, columns):
     return best
 
 
-def build_index(records):
+def build_index(records, step=1):
+    """Every word of every record, or every `step`-th: with a step of 4 a shared stretch must be 19 nucleotides
+    long to be sure of holding an indexed word, which is the price of a smaller index."""
     index = {}
     for r, rec in enumerate(records):
-        for word, pos in words_of(rec["sequence"]):
+        for word, pos in words_of(rec["sequence"])[::step]:
             index.setdefault(word, []).append((r, pos))
     return index
 
 
-def has_relative(query, hidden, records, index, columns, identity, gapped=GAPPED):
-    """Whether any record of another species than `hidden` is a relative of the query: (found, species, how)."""
+def has_relative(query, hidden, records, index, columns, identity, gapped=GAPPED, key="species"):
+    """Whether any record of another lineage than `hidden` is a relative of the query: (found, lineage, how).
+    `key` names the field that holds a record's lineage."""
     need = int(math.ceil(columns * identity))
     hidden = {hidden} if isinstance(hidden, str) else set(hidden)
     shared = {}
     for strand, seq in (("+", query), ("-", revcomp(query))):
         for word, i in words_of(seq):
             for r, j in index.get(word, ()):
-                if records[r]["species"] not in hidden:
+                if records[r][key] not in hidden:
                     shared.setdefault((r, strand), []).append((i, j))
     order = sorted(shared, key=lambda k: -len(shared[k]))
     for r, strand in order:
@@ -162,7 +174,7 @@ def has_relative(query, hidden, records, index, columns, identity, gapped=GAPPED
                 continue
             seen.add(diagonal)
             if best_window(seq, target, i, j, columns) >= need:
-                return True, records[r]["species"], "a window without gaps"
+                return True, records[r][key], "a window without gaps"
     if gapped:
         if HERE not in sys.path:
             sys.path.insert(0, HERE)
@@ -359,6 +371,108 @@ def report():
     return 0
 
 
+OBELISKS = os.path.join(HERE, "calibration", "obelisks.tsv.gz")
+OBELISK_TABLE = "Supplementary_table_1_stringent_Obelisk_clustering_011724.tsv"
+OBELISK_QUERIES = 3
+OBELISK_STEP = 4
+
+
+def reduce_obelisks(tarball):
+    """Write obelisks.tsv.gz from the survey's archive of clustered obelisks: identifier, name, the identity
+    of the member to the centroids of its two clusters as the survey gives it, and the sequence."""
+    import tarfile
+    archive = tarfile.open(tarball)
+    member = [m for m in archive.getmembers() if m.isfile() and m.name.split("/")[-1] == OBELISK_TABLE]
+    if len(member) != 1:
+        raise SystemExit("the archive does not hold %s once" % OBELISK_TABLE)
+    lines = archive.extractfile(member[0]).read().decode("utf-8", "replace").replace("\r", "").split("\n")
+    head = lines[0].split("\t")
+    at = [head.index(c) for c in ("Obelisk_ID", "Obelisk_name", "id80_id95", "Obelisk_seq")]
+    rows = []
+    for line in lines[1:]:
+        if line.strip():
+            cells = line.split("\t")
+            rows.append((cells[at[0]], cells[at[1]], cells[at[2]], cells[at[3]].upper().replace("U", "T")))
+    os.makedirs(os.path.dirname(OBELISKS), exist_ok=True)
+    with gzip.GzipFile(OBELISKS, "wb", mtime=0) as fh:
+        fh.write(("\n".join("\t".join(r) for r in rows) + "\n").encode("utf-8"))
+    print("wrote %d obelisks to %s" % (len(rows), os.path.relpath(OBELISKS, os.path.dirname(HERE))))
+    return 0
+
+
+def load_obelisks(path=OBELISKS):
+    """The survey's obelisks, each with the two clusters its identifier names: the first number is its
+    cluster at 80 percent identity, the first two its cluster at 95 percent."""
+    out = []
+    with gzip.open(path, "rt", encoding="utf-8") as fh:
+        for line in fh:
+            if not line.strip():
+                continue
+            ident, name, to_centroids, sequence = line.rstrip("\n").split("\t")
+            parts = ident.split("_")
+            if set(sequence) <= set("ACGT"):
+                out.append({"accession": ident, "family": "Obelisks", "species": parts[1], "sub": parts[1] + "_" + parts[2],
+                            "centroid": to_centroids.startswith("cen"), "sequence": sequence})
+    return out
+
+
+def calibrate_clusters(records, index, rng, columns, identity, key):
+    """For every cluster at the level `key` names: hide it, and ask whether a relative is found in another.
+    The centroid is asked first, then up to two other members. Returns [(cluster, members, found)]."""
+    by = {}
+    for rec in records:
+        by.setdefault(rec[key], []).append(rec)
+    out = []
+    for n, cluster in enumerate(sorted(by)):
+        rows = sorted(by[cluster], key=lambda r: (not r["centroid"], r["accession"]))
+        rest = rows[1:]
+        queries = rows[:1] + (rest if len(rest) <= OBELISK_QUERIES - 1 else rng.sample(rest, OBELISK_QUERIES - 1))
+        found = False
+        for q in queries:
+            if has_relative(q["sequence"], cluster, records, index, columns, identity, 0, key)[0]:
+                found = True
+                break
+        out.append((cluster, len(rows), found))
+        if n % 200 == 0:
+            sys.stderr.write("  %s: %d of %d clusters asked\n" % (key, n, len(by)))
+    return out
+
+
+def report_obelisks():
+    if not os.path.isfile(OBELISKS):
+        raise SystemExit("%s is missing; make it with --reduce-obelisks ARCHIVE" % os.path.relpath(OBELISKS, os.path.dirname(HERE)))
+    records = load_obelisks()
+    index = build_index(records, OBELISK_STEP)
+    clusters = len({r["species"] for r in records})
+    print("Obelisks read: %d, in %d clusters at 80 percent identity and %d at 95 percent, as the survey made them."
+          % (len(records), clusters, len({r["sub"] for r in records})))
+    print("Every cluster is hidden in turn. The index holds every %dth word, and no alignment with gaps is tried," % OBELISK_STEP)
+    print("so each share is a lower bound.")
+    first = None
+    for columns, identity in THRESHOLDS:
+        rows = calibrate_clusters(records, index, random.Random(SEED), columns, identity, "species")
+        x, n = sum(1 for r in rows if r[2]), len(rows)
+        lo, hi = interval(x, n)
+        print("\nA relative is %d columns at %.0f percent%s:" % (columns, 100 * identity, " (the threshold read)" if first is None else ""))
+        print("  %d of %d clusters at 80 percent still have a relative in another cluster when hidden: %.3f, 95 percent interval %.3f to %.3f"
+              % (x, n, x / float(n), lo, hi))
+        for label, keep in (("one member", lambda m: m == 1), ("two to four", lambda m: 2 <= m <= 4), ("five or more", lambda m: m >= 5)):
+            part = [r for r in rows if keep(r[1])]
+            px = sum(1 for r in part if r[2])
+            plo, phi = interval(px, len(part))
+            print("    clusters of %-13s %d of %d: %.3f (%.3f to %.3f)" % (label, px, len(part), px / float(len(part)), plo, phi))
+        if first is None:
+            first = rows
+    columns, identity = THRESHOLDS[0]
+    rows = calibrate_clusters(records, index, random.Random(SEED), columns, identity, "sub")
+    x, n = sum(1 for r in rows if r[2]), len(rows)
+    lo, hi = interval(x, n)
+    print("\nThe same at the finer level, at the threshold read:")
+    print("  %d of %d clusters at 95 percent still have a relative in another such cluster when hidden: %.3f (%.3f to %.3f)"
+          % (x, n, x / float(n), lo, hi))
+    return 0
+
+
 def self_test():
     """Constructed sequences, not data."""
     rng = random.Random(11)
@@ -393,6 +507,9 @@ def self_test():
               ("a relative in the hidden species itself does not count", not has_relative(a, "B", [records[1]], build_index([records[1]]), 40, 0.85)[0]),
               ("a stretch of 55 in 60 is not a relative at 60 columns and 95 percent",
                not has_relative(a, "A", records[:2], build_index(records[:2]), 60, 0.95, 0)[0]),
+              ("with every fourth word indexed a relative is still found, and the lineage field can be another",
+               has_relative(a, "x", [dict(records[1], sub="y")], build_index([records[1]], 4), 40, 0.85, 0, "sub")[0]
+               and not has_relative(a, "y", [dict(records[1], sub="y")], build_index([records[1]], 4), 40, 0.85, 0, "sub")[0]),
               ("the exact interval for 0 of 10 ends at 0.31", abs(high0 - 0.3085) < 0.001 and low0 == 0.0),
               ("the exact interval for 5 of 10 is 0.19 to 0.81", abs(low5 - 0.1871) < 0.001 and abs(high5 - 0.8129) < 0.001)]
     bad = 0
@@ -411,4 +528,8 @@ if __name__ == "__main__":
             pass
     if "--fetch" in sys.argv:
         sys.exit(fetch())
+    if "--reduce-obelisks" in sys.argv:
+        sys.exit(reduce_obelisks(sys.argv[sys.argv.index("--reduce-obelisks") + 1]))
+    if "--obelisks" in sys.argv:
+        sys.exit(report_obelisks())
     sys.exit(self_test() if "--self-test" in sys.argv else report())

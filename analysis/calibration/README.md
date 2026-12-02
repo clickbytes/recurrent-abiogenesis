@@ -11,3 +11,13 @@ Fetched by `python analysis/relatedness_calibration.py --fetch`, which asks for 
 **What was looked at before the prediction of version 5.110 was written:** the number of records in each family, and that they carry 87 different names of organism. No sequence was compared with any other.
 
 **What the file is not.** A species here is the name a depositor or a curator gave a record. Records of one viroid sampled a thousand times and of another sampled five times stand side by side, which is why the calibration asks species and not records.
+
+## The obelisks, for the same calibration on the class a cohort of people would catalogue (version 5.114)
+
+| File | What it is | SHA-256 |
+| --- | --- | --- |
+| `obelisks.tsv.gz` | four columns of `Supplementary_table_1_stringent_Obelisk_clustering_011724.tsv`, every row: the identifier, the name, the member's identity to the centroids of its two clusters as the survey gives it, and the sequence. The table is in `Obelisk_MS_Oct2024/preprint/Clustered_Obelisks.tar.gz` of the deposit purl.stanford.edu/wb363nt3637 (3,719,160 bytes, SHA-256 `c0cbbe44d118374769f4500019dcfb7ffcb63502105c8dc346019bd6c9fc3a9a`, fetched 2 December 2026). Written by `python analysis/relatedness_calibration.py --reduce-obelisks ARCHIVE` | `ed330092ae0fe537d16f113c0c79a6e35b5ea77a94929739a766dd62daee695b` |
+
+The identifier names two clusters: its first number is the member's cluster at 80 percent identity, and its first two numbers its cluster at 95 percent. Both clusterings are the survey's own and were made before this project asked anything of them.
+
+**What was looked at before the prediction of version 5.114 was written:** the names of the columns; that there are 7,202 obelisks in 1,744 clusters at 80 percent and 2,158 at 95 percent; that 774 clusters at 80 percent have one member and 369 have five or more; and that the sequences are 700 to 1,740 nucleotides, 1,002 at the median. No sequence was compared with any other.

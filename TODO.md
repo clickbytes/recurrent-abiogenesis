@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.113**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.114**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1308,3 +1308,8 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 - **[work] The calibration on the class a cohort would catalogue.** The viroids show that the share differs between two families of one class from nine in ten to none in five. For the circular RNAs of a human cohort, the lineages are those of the survey that named them; the deposit is large and was not fetched.
 - **[work] Lineages by sequence from the start.** Joining names by single links makes one lineage of eight names and 1,729 records, which is more than one species. A clustering at a stated identity, made before anything is hidden, is the design a second calibration should have.
 - **[work] The eight lineages with no relative.** Whether an alignment that needs no exact word of 16 nucleotides finds one.
+
+
+## The calibration on the obelisks: designed, not yet run (version 5.114)
+
+- **[work, expected and not yet computed]** `python analysis/relatedness_calibration.py --obelisks`. The design and expectations O1 to O4 are in Q-049 under version 5.114. **The result goes beside them, whichever way each comes out.**

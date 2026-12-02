@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.114
+
+| Change | Cut |
+| --- | --- |
+| **The calibration is designed for the class a cohort of people would catalogue, before any sequence is compared** (Q-049, its residual task). The survey that named the obelisks deposits 7,202 of them in 1,744 clusters at 80 percent identity; a lineage is such a cluster, made by sequence by another party before anything is hidden, which is what the calibration on viroids lacked. Four expectations are on record, the first that fewer than half of the clusters have a recognisable relative in another | neutral |
+
 #### Version 5.113
 
 | Change | Cut |
@@ -5413,3 +5419,26 @@ The last step that was open, the hit of step 11, is restated by decision D-0038:
 **The question as it was put is answered.** For each measurement the programme names, what each picture predicts and whether the difference can be seen at a size that can be reached: the table is in Section 18.1 and the amounts are in the section of version 5.106. One task is left, and the question is marked answered and not closed for that reason.
 
 **The forecast of 2 December 2026** gave 0.70 to the branch that came: a cohort design with a ceiling set by its calibration and far beyond the present cohort, and a closed vessel that can tell with controls several times its size. It gave 0.25 to neither design being able to tell at any size that could be reached, and 0.05 to a cohort of the present size being able to. This is the first forecast of this repository to be scored, and it is one question; the program prints the score.
+
+#### Version 5.114: the calibration on the obelisks, designed before any sequence is compared
+
+Written on 2 December 2026. The residual task of this question is the calibration on the class that a cohort of people would catalogue. That class is the one this project has followed since version 5.15: the obelisks. The survey that named them deposits them already clustered by sequence, and the table is small.
+
+**The data** (`analysis/calibration/obelisks.tsv.gz`, with source and checksums): 7,202 obelisks, each with its sequence and the two clusters the survey put it in, at 80 and at 95 percent identity. What has been looked at is the number of each: 1,744 clusters at 80 percent, of which 774 have one member and 369 have five or more; 2,158 at 95 percent. No sequence has been compared with another.
+
+**What a lineage is here: a cluster at 80 percent identity, as the survey made it.** This is what the calibration on viroids lacked. The lineages are defined by sequence, by another party, before anything is hidden.
+
+**What is hidden and what is asked.** Every cluster is hidden in turn, all 1,744. Does any obelisk of another cluster hold a relative of the hidden one's centroid, or of up to two other members of it? Both strands, each read as a circle.
+
+**What a relative is,** as in version 5.110: an exact shared word of 16 nucleotides, and along its diagonal a window of 40 columns at 85 percent or more, without gaps. Two things are given up for size and both make the share a lower bound: only every fourth word of the database is indexed, so a shared stretch must be 19 nucleotides long to be sure of being met; and no alignment with gaps is tried. The same at 30 columns and 80 percent and at 60 columns and 90 percent. And once more at the finer level: every cluster at 95 percent hidden in turn.
+
+**What is expected, written before the program is run on the table.**
+
+- **O1. Fewer than half of the clusters at 80 percent have a relative in another cluster,** and the share lies between 0.1 and 0.4 at the threshold read. The clusters were made at 80 percent identity over the whole length, and the class is reported as very diverse.
+- **O2.** Clusters of one member have a relative less often than clusters of five or more.
+- **O3.** The share at 30 columns and 80 percent is at least one and a half times the share at 60 columns and 90 percent.
+- **O4.** At the level of 95 percent the share is higher than at 80 percent by at least a tenth, because the members of one wider cluster are each other's relatives.
+
+**What the result will be read against.** The table of version 5.106. With more than a thousand calibration lineages the calibration's own uncertainty is small, and what remains is the share itself: where half or more of all arrivals would be orphans for ordinary reasons, one beginning for every ten arrivals needs about ten thousand appearances to be told.
+
+**What it will not show.** The clusters are of what one survey found in public data, searched in one way; an obelisk that arrives in a person and belongs to a cluster nobody has sequenced is exactly what this cannot count. And a lineage of the kind a cohort would catalogue may be finer or coarser than a cluster at 80 percent.

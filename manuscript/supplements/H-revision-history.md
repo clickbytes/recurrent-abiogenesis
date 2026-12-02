@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.114
+
+| Change | Cut |
+| --- | --- |
+| **The calibration is designed for the class a cohort of people would catalogue, before any sequence is compared** (Q-049, its residual task). The survey that named the obelisks deposits 7,202 of them in 1,744 clusters at 80 percent identity; a lineage is such a cluster, made by sequence by another party before anything is hidden, which is what the calibration on viroids lacked. Four expectations are on record, the first that fewer than half of the clusters have a recognisable relative in another | neutral |
+
 #### Version 5.113
 
 | Change | Cut |
