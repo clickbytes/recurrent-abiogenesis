@@ -1,12 +1,43 @@
 # Outstanding work
 
-State at **v5.182**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.183**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
 - **[blocked]** waiting on an answer from outside this document set
 - **[decide]** needs the author's judgement, not more work
 - **[work]** can be done now by whoever picks it up
+
+---
+
+## Where things stand, and what remains (version 5.183)
+
+Written on 2 December 2026 on the author's instruction to close this stage, push everything and say what is left. Read the live counts with `python life.py stat`; at this version the questions are 49: 17 answered, 3 closed, 24 open, 5 proposed, and 139 of 239 steps complete.
+
+**1. Running now: the fetch of the whole cohort (Q-001, versions 5.179 to 5.183).** The 762 metatranscriptomic runs of PRJNA398089, 1,492 files, 458.27 GB, fetched eight at a time, checked against the archive's MD5 sum, filtered for exact 31-mers of the two obelisk elements, and deleted. It was authorised by the author's word on 2 December 2026, which reversed the decision of version 5.131.1. At the speed seen at the start, about 1.7 MB a second with four files at a time, it would take about three days; it was restarted with eight files at a time to shorten it, and its real speed is not yet known.
+- **Where it is.** The work folder is `D:/Temp/cohort-work` (outside the repository), with `progress.log` and a marker `RUN_MATE.done` for each finished file. The kept reads go to `analysis/obelisk-appearance/reads-cohort/matching/`, which is kept out of commits while the fetch runs by a line in `.git/info/exclude`.
+- **If it stops,** run the same command again; a finished file is skipped: `python analysis/obelisk_fetch_count.py --element both --workers 8 --work D:/Temp/cohort-work --metatranscriptomes`. The author can stop it by word. Disk: the work folder holds a few gigabytes at a time, and drive D has about 635 GB free.
+- **Do not read `progress.log`, or open a kept read file, before the count is made.** The log says for each file how many bytes it kept. The design of version 5.180 was committed before either was looked at, and says so.
+- **When it has finished,** in this order: copy `D:/Temp/cohort-work/files_new.tsv` to `analysis/obelisk-appearance/reads-cohort/files.tsv`; remove the line `analysis/obelisk-appearance/reads-cohort/` from `.git/info/exclude`; run `python analysis/obelisk_cohort_count.py`, which refuses a partial cohort and prints the count; write the result into Q-001 beside the six expectations C1 to C6 of version 5.180, whichever way they came out; commit the kept reads and `by_run.tsv` with it. Its answer does not change Section 18's statement of step 11 (the 300 appearances lie some two orders of magnitude beyond this cohort); it gives each element its denominator.
+
+**2. The pair of clue 12.2 (Q-038, versions 5.166 to 5.179).** Infernal 1.1.5 is built in the Linux environment of this machine (`wsl -d Ubuntu-24.04`, programs in `~/.local/bin`). The 198 obelisks that carry the variant hammerhead are held in `analysis/obelisk-hammerheads/Ob_HHR3.fa` with the licence. What is missing: a design written before it is run, the model of the type III family (`RF00008`, from Rfam; the seed alignment is held but a model is not), and the position of the hammerhead in each obelisk, which `cmsearch` with that model can give. Then the two kinds of hammerhead are aligned together and read by the second method of version 5.164 with its controls. Nothing has been run with the aligner.
+
+**3. Materials for a deposit and a registration, prepared and not sent (version 5.181).** `python tools/deposit.py D:/Temp/deposit` makes, outside the repository, the metadata, the archive of the latest tag with its checksum, a registration text generated from the record, and a README with a leak check (62 e-mail addresses, all in other people's papers and records). Regenerate it at the tag to be deposited. Whether to deposit, what to register where and whether to make the repository public first are the author's alone.
+
+**4. Only the author can do these.**
+- **[decide]** An independent second reader of the register: the blind sheet is `python life.py grader > sheet.md`; it has been sent to no one.
+- **[decide]** Confirm or change the working definition of one event in the closed-vessel experiment (D-0034, proposed by the assistant).
+- **[decide]** A DOI, the registration of the analysis of Q-001 and making the repository public (item 3 above).
+- **[blocked]** Three full texts that an automated client cannot reach and a browser can: `nowack2008` at cell.com and `miller1995` in PMC; `coale2024` is by subscription.
+- **[decide]** Whether thread T-12, the line on few possible forms, ends for the eight families found nested; kept open by version 5.167 for the objects its clues rest on.
+
+**5. What the questions still hold that can be worked from here.** None of these needs the author.
+- **Q-013:** the third step, a screen of the claims that a form recurs against the thresholds, after the two sweeps of versions 5.133 and 5.174, which disagree.
+- **Q-014, Q-018, Q-036, Q-047 and Q-031's non-field parts:** proposed or open with their steps unchecked; Q-014 had its literature pass in version 5.172, and the others have had none or only the obelisks. Q-047 is trivial for the obelisks at 80 percent clusters and needs a rate and sequence sets for the other classes.
+- **Q-042:** the floor needs the full texts of the selections (closed); one abstract gives 93 nucleotides for the class I ligase (version 5.175).
+- **Q-044, Q-027, Q-033, Q-019, Q-020, Q-017, Q-023:** each has its remaining steps in its own record; the ones that need a laboratory are marked so by `python life.py work`.
+
+**6. Tools and checks run at this version.** `python build.py --check` is green. The self-tests of the programs added in versions 5.164 to 5.183 pass: `nested_split_half.py` 13 of 13, `species_thresholds_survey.py` 6 of 6, `obelisk_hhr3_extract.py` 4 of 4, `obelisk_cohort_count.py` 10 of 10, `obelisk_fetch_count.py` 12 of 12, `tools/deposit.py` 8 of 8.
 
 ---
 

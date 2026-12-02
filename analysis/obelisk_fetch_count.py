@@ -43,6 +43,9 @@ API and ftp.sra.ebi.ac.uk over HTTPS. Needs gzip and grep on the path. The read 
                                                              an exact 31-mer of either goes to
                                                              obelisk-appearance/reads-cohort/matching/. It counts nothing;
                                                              which element a kept read holds is told afterwards.
+    python analysis/obelisk_fetch_count.py --element both --workers 8 --work DIR --metatranscriptomes
+                                                             the whole cohort of 762 runs (version 5.183); a run done is skipped on a
+                                                             restart, so the same command resumes it; --workers is how many files at a time
     python analysis/obelisk_fetch_count.py --self-test       a constructed file, labelled as such
 """
 import csv
@@ -101,6 +104,12 @@ def element(name):
         import obelisk_delta_count as odc
         return orc.seeds_of(orc.reference()) | odc.seeds(), os.path.join(HERE, "obelisk-appearance", "reads-cohort", "matching")
     raise SystemExit("no element named %s: alpha, delta or both" % name)
+
+
+def whole_cohort():
+    """The 762 metatranscriptomic runs of the list held, in the order of the list."""
+    with io.open(os.path.join(HERE, "obelisk-appearance", "ena_read_run.tsv"), encoding="utf-8") as fh:
+        return [r["run_accession"] for r in csv.DictReader(fh, delimiter="	") if r["library_source"] == "METATRANSCRIPTOMIC"]
 
 
 def write_seeds(path, name="alpha"):
@@ -179,7 +188,7 @@ def inside(path, folder):
         return False
 
 
-def run_all(work, runs, name="alpha"):
+def run_all(work, runs, name="alpha", workers=4):
     work = os.path.abspath(work)
     if inside(work, os.path.dirname(HERE)):
         raise SystemExit("WORK must be outside the repository: the read files are large and are not kept")
@@ -227,7 +236,7 @@ def run_all(work, runs, name="alpha"):
         open(marker, "w").close()
         log("done %s_%s, %d bytes kept" % (run, mate, os.path.getsize(out)))
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=workers) as pool:
         list(pool.map(job, jobs))
     log("finished")
     print("See %s and %s. Add the rows to files.tsv and the runs to obelisk_read_count.py." % (tsv, os.path.join(work, "progress.log")))
@@ -256,8 +265,10 @@ def self_test():
     alpha_seeds, alpha_dir = element("alpha")
     delta_seeds, delta_dir = element("delta")
     both_seeds, both_dir = element("both")
+    cohort = whole_cohort()
     parsed = parse_reports("run_accession\tfastq_ftp\tfastq_bytes\tfastq_md5\tread_count\nSRR1\thost/SRR1_1.fastq.gz;host/SRR1_2.fastq.gz\t5;6\tm;n\t9\nSRR2\thost/SRR2.fastq.gz\t7\tq\t3\n")
-    checks = [("a whole project's report is read once into one row for each run, and a run given there needs no request of its own",
+    checks = [("the whole cohort named in one word is the 762 metatranscriptomic runs, each once", len(cohort) == 762 and len(set(cohort)) == 762 and all(r.startswith("SRR") for r in cohort)),
+              ("a whole project's report is read once into one row for each run, and a run given there needs no request of its own",
                sorted(parsed) == ["SRR1", "SRR2"] and file_report("SRR2", parsed) is parsed["SRR2"] and len(jobs_of(parsed["SRR1"])) == 2),
               ("both elements at once: the seeds are the union of the two and the folder is its own",
                both_seeds == (alpha_seeds | delta_seeds) and len(both_seeds) == len(alpha_seeds) + len(delta_seeds)
@@ -284,9 +295,18 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     if "--self-test" in args:
         sys.exit(self_test())
-    name = "alpha"
-    if args[:1] == ["--element"]:
-        name, args = args[1], args[2:]
-    if len(args) < 3 or args[0] != "--work":
+    name, workers = "alpha", 4
+    while args[:1] in (["--element"], ["--workers"]):
+        if args[0] == "--element":
+            name = args[1]
+        else:
+            workers = int(args[1])
+        args = args[2:]
+    if len(args) < 2 or args[0] != "--work":
         raise SystemExit(__doc__)
-    run_all(args[1], args[2:], name)
+    runs = args[2:]
+    if runs == ["--metatranscriptomes"]:
+        runs = whole_cohort()
+    if not runs:
+        raise SystemExit(__doc__)
+    run_all(args[1], runs, name, workers)

@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.183
+
+| Change | Cut |
+| --- | --- |
+| The working list gets a block at its head that says where things stand and what remains, on the author's instruction to close the stage: the cohort fetch that is running with how to resume and finish it, the pair of clue 12.2 with the aligner built, the deposit materials prepared and not sent, what only the author can do, and what can still be worked from here. The fetch script gains a count of files at a time and a one-word name for the whole cohort, so that one command resumes it | neutral |
+
 #### Version 5.182
 
 | Change | Cut |
