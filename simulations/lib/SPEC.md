@@ -28,7 +28,7 @@ For every key in `before`, `abs(after[key] - before[key]) <= tol * max(1.0, abs(
 - `mislabel(labels: list[str], vocabulary: list[str], p: float, rng: random.Random) -> list[str]` — each label replaced with probability `p` by another, different label drawn uniformly from `vocabulary`.
 
 ### `blind_test(worlds, simulate, observe, classify, n: int, seed: int) -> dict`
-- `worlds`: list of world names. For `i` in `range(n)`, the true world is chosen by `streams(seed, f"blind-{i}")["params"]`; then `state = simulate(world, streams(seed, f"blind-{i}"))`, `obs = observe(state, streams(seed, f"blind-{i}")["observer"])` and `answer = classify(obs)`. `classify` returns a world name or the string `"unresolved"`. It never receives the true world.
+- `worlds`: list of world names. For `i` in `range(n)`, the true world is chosen by a fourth generator, seeded like the others with the name `"truth"`. ~~chosen by `streams(seed, f"blind-{i}")["params"]`~~ — corrected in version 5.190 at review, before any model ran: drawn from the params stream, the choice used the same first draw as the model's first parameter, so the parameter depended on the true world; `test_core.py` holds a case that fails on that copy. Then `state = simulate(world, streams(seed, f"blind-{i}"))`, `obs = observe(state, streams(seed, f"blind-{i}")["observer"])` and `answer = classify(obs)`. `classify` returns a world name or the string `"unresolved"`. It never receives the true world.
 - Returns `{"matrix": {true: {answer: count}}, "n": n, "correct": c, "wrong": w, "unresolved": u}`. `wrong` counts confident wrong answers, reported separately from `unresolved`, because a false certainty is the costlier error.
 
 ### `write_csv(path, rows: list[dict], meta: dict) -> None`
