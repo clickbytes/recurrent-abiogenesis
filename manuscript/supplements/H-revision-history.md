@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.113
+
+| Change | Cut |
+| --- | --- |
+| **A population in a vessel can be a candidate as a population and cannot be a candidate for a beginning** (decision D-0039, on the author's delegation). Left open in version 5.99, when both measurements of the table of candidates turned out to be of populations. The third part of the entry rule is for a unit whose boundary and division are its own. By the second part alone a vessel that is stirred and fed is a candidate too, so the one positive entry among the models is worth less than the table made it look | against |
+
 #### Version 5.112
 
 | Change | Cut |

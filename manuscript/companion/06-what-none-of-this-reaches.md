@@ -4,7 +4,7 @@
 
 **The steps are not shown to be climbed in order.** They classify what has been measured. An object at the second step is not on its way to the third, and the table of Section 2 puts a non-living droplet beside a state of a living cell only to say which measurement each has.
 
-**Both measurements are of a population in a vessel.** The droplets of a vial were imaged in fresh portions, and the vesicles were read well by well. The rule of Section 1.3 asks for a strong form measured in an object. If a population in a vessel is not an object for that rule, there is no candidate among the models either; if it is, the rule has to say what tells a population that maintains itself from a vessel that is fed. That has not been decided, and the table says *a candidate as a population* until it is.
+**Both measurements are of a population in a vessel.** The droplets of a vial were imaged in fresh portions, and the vesicles were read well by well. The rule of Section 1.3 is applied to whatever unit a measurement followed, and the table names it. A population in a vessel can be a candidate under part 2 and no more, and by that part alone a vessel that is stirred and fed is one too, which shows how little part 2 says. For part 3 the unit must be one whose boundary and division are its own; a well divided by a pipette, or a vial fed by hand, is not (decision D-0039).
 
 **The rule was made by the party that applies it.** Neither the rule nor the table has been read by a second person. The compendium has recommended a second, blind reading of its register since its version 1.7 and has never had one; the same holds here.
 

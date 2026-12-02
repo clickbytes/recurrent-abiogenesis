@@ -61,7 +61,7 @@ If the question is asked in steps it needs a rule for what counts, or anything o
 3. It is a candidate **for a beginning** only when both strong forms are measured in the same object in one experiment. This is the rule the main paper already applies to copying and precursor (its Section 4.3): a conclusion that needs two facts needs them from the same experiment.
 4. Whether it is built from the products of known life is reported beside it and decides nothing about its place.
 
-The rule is not a definition of life. It was made by the party that applies it, and it has not been read by anyone else. Three of the four examples that justify it have no source. And one of its words is not yet fixed: both measurements in this document turn out to be of a population in a vessel, and whether a population is an *object* for the purposes of part 2 has not been decided (Section 6.1).
+The rule is not a definition of life. It was made by the party that applies it, and it has not been read by anyone else. Three of the four examples that justify it have no source. And one of its words had to be fixed after the first measurements were read: both turn out to be of a population in a vessel. A population in a vessel may be a candidate under part 2, and is then called a candidate *as a population*; it cannot be a candidate for a beginning under part 3, which is for a unit whose boundary and division are its own (decision D-0039; Section 6.1).
 
 ## 2. The candidates
 
@@ -276,7 +276,7 @@ So the distribution is the argument of this section in one table. The material i
 
 **The steps are not shown to be climbed in order.** They classify what has been measured. An object at the second step is not on its way to the third, and the table of Section 2 puts a non-living droplet beside a state of a living cell only to say which measurement each has.
 
-**Both measurements are of a population in a vessel.** The droplets of a vial were imaged in fresh portions, and the vesicles were read well by well. The rule of Section 1.3 asks for a strong form measured in an object. If a population in a vessel is not an object for that rule, there is no candidate among the models either; if it is, the rule has to say what tells a population that maintains itself from a vessel that is fed. That has not been decided, and the table says *a candidate as a population* until it is.
+**Both measurements are of a population in a vessel.** The droplets of a vial were imaged in fresh portions, and the vesicles were read well by well. The rule of Section 1.3 is applied to whatever unit a measurement followed, and the table names it. A population in a vessel can be a candidate under part 2 and no more, and by that part alone a vessel that is stirred and fed is one too, which shows how little part 2 says. For part 3 the unit must be one whose boundary and division are its own; a well divided by a pipette, or a vial fed by hand, is not (decision D-0039).
 
 **The rule was made by the party that applies it.** Neither the rule nor the table has been read by a second person. The compendium has recommended a second, blind reading of its register since its version 1.7 and has never had one; the same holds here.
 

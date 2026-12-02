@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.112. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.113. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -5114,6 +5114,12 @@ As of version 5.99, after five passes and the reading of the two sources. It rep
 | A prion-like state of yeast | arises in an existing cell | by the cell, not its own | **heredity, measured:** a state made again in new protein and passed to descendants with no change in DNA | it is a state of known life | not a candidate: it has no upkeep of its own | ENT-026, found; the second manuscript, case 13 |
 
 **Read by the rule.** Of the eight natural objects six are listed and none is a candidate: for none has either strong form been measured, and none has a genealogy recorded. Of the models, one is a candidate, as a population in a vial and on two things its source did not measure; one shows the weak form of the third step, measured from three sides; the rest show retention, or a property of a composition, or one event. **No row holds both strong forms, and no row holds either in a single object that was followed.**
+
+#### Version 5.113: what the rule takes for an object, by decision D-0039
+
+Version 5.99 left open whether a population in a vessel is an object for the entry rule. It is settled: the rule is applied to whatever unit a measurement followed, and the table names it. A population in a vessel may be a candidate under the second part of the rule, *as a population*, and cannot be a candidate for a beginning under the third, which is for a unit whose boundary and division are its own. A vessel that is stirred and fed passes the second part too, and is added to the things that pass one strong form alone.
+
+The table as it stands needs no change: it has said *a candidate as a population* of the droplets since version 5.99.
 
 ### Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
 
