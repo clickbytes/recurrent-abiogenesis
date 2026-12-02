@@ -11,7 +11,9 @@ The design and predictions C1–C6 are in [Q-001, version 5.180](../../../questi
 
 ## Reproduce from the archives
 
-Run from the repository root. Set `WORK` to an external directory reserved for this cohort and keep using the same directory if resuming. Install the SRA Toolkit with `python init.py --sra` if needed. Data are streamed in batches and discarded after filtering, but the workflow transfers hundreds of GB. Do not start a second acquisition in the same workspace while one is running.
+Run from the repository root. On Windows, install the [native NCBI SRA Toolkit 3.4.1](https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit) with `python tools/install_sra_windows.py`. The package is installed under ignored `external/cohort-tools/` after validation against NCBI's [published checksum](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.4.1/md5sum.txt). Filtering uses the Windows `grep.exe` supplied by Git for Windows (or an executable on PATH), not WSL. Linux can use `python init.py --sra`.
+
+Use ignored `external/cohort-work` for `WORK` in the commands below (the live Windows directory is `D:/Git/life/external/cohort-work`). Keep using that directory on restart. The workflow transfers hundreds of GB in total, but only keeps active SRA archives and small filtered outputs on disk. Do not start a second acquisition while one is running.
 
 ```text
 python analysis/obelisk_fetch_count.py --element both --source sra --workers 6 --work WORK --metatranscriptomes

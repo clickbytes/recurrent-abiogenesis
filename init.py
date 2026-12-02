@@ -198,6 +198,9 @@ def main(argv):
     for flag, label, script_name in (("--aligner", "The aligner", "install_infernal.sh"), ("--sra", "The SRA toolkit", "install_sra.sh")):
         if flag in argv:
             print(label)
+            if flag == "--sra" and os.name == "nt":
+                subprocess.run([sys.executable, os.path.join(ROOT, "tools", "install_sra_windows.py")], cwd=ROOT, check=True)
+                continue
             script = io.open(os.path.join(ROOT, "tools", script_name), "rb").read()
             cmd = ["wsl.exe", "bash", "-s"] if os.name == "nt" else ["bash", "-s"]
             subprocess.run(cmd, input=script, cwd=ROOT)

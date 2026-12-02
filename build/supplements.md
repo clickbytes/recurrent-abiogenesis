@@ -541,6 +541,7 @@ One subsection per pass. The thematic sections below, H.1 onwards, hold the same
 
 | Change | Cut |
 | --- | --- |
+| The author moves active Q-001 work to ignored `external/cohort-work` and native Windows SRA Toolkit 3.4.1. All 250 verified runs survive the move. Download verification and count rules are unchanged | neutral |
 | The whole-cohort counter requires one complete kept set per run against the pinned archive inventory and verified receipts. A complete SRA export replaces, rather than adds to, ENA files. The original C6 uses run order, with a separate same-date sensitivity check. No full-cohort result yet | neutral |
 
 #### Version 5.188
@@ -2778,6 +2779,8 @@ A fitted appearance rate with an interval, against a measured detection floor â€
 The design is standard in virome work and the adjacent rates are published. The quantity itself has never been reported â€” including in the cohort where obelisk-alpha was first found, where persistence was measured and acquisition was not. Datasets: PRJNA398089 (762 runs, 104 donors, 98 with 3 or more dates), PRJEB90671 and PRJEB90631 (33 dates, one station, polyA-selected), PRJEB12234, ERP000118.
 
 #### Discussion
+
+**Windows migration, 2 December 2026.** The active cohort acquisition moved from `D:/Temp/cohort-work` to ignored `external/cohort-work` inside the checkout after the old workers stopped. All 250 verified complete runs survived the move. The remaining work uses six workers with native Windows NCBI SRA Toolkit 3.4.1. The input checks and the registered counting rules did not change.
 
 This is the quantity the hypothesis needs, and Section 4.2 has recorded its absence since version 1.7 without noticing that the data exist. Longitudinal microbiome series follow the same subjects over months or years, and the obelisk survey itself drew on one of about a hundred people followed for about a year. Catalogue the circular and viroid-like RNAs by visit, score each lineage as present or absent, and fit the appearance rate lambda and the loss rate mu of Section 16.2. Three results are possible and all three are informative: a measurable appearance rate, which gives the first such figure in nature; an appearance rate indistinguishable from zero with a known detection floor, which is the first real upper bound; or appearances that always trace to another subject, which shows the pool is closed and transmission explains it. *Why it was missed:* the paper looked for entities, and this is a measurement on a population. **Verdict, corrected twice.** The first pass said the design was standard but acquisition unreported. A second audit (Supplement I) found that **acquisition by the same host has been recorded, and the paper's claim as written was false.** In a hop plantation, twelve plants were tested for hop latent viroid in 2000, 2001 and 2002; in 2002 two of nine previously negative plants were positive, and the individual plants are identifiable in the published table. New infections are likewise recorded for citrus viroids in orchards, and in a human cohort 50 of 498 initially seronegative individuals later tested positive for hepatitis delta.
 

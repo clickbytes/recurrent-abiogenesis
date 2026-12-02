@@ -29,7 +29,7 @@ Two ways this failed on 1 December 2026 before it was a script, kept here becaus
 
 Inputs: analysis/obelisk-appearance/reads/alpha_sanguinis.fa (the reference). Network: the ENA portal
 API and ftp.sra.ebi.ac.uk over HTTPS. Needs gzip and grep on the path. The read files are large
-(about 0.3 to 1.8 GB a run) and are never written inside the repository: WORK must be outside it.
+(about 0.3 to 1.8 GB a run) and can be stored in this repository's ignored external/ directory.
 
     python analysis/obelisk_fetch_count.py --work DIR RUN [RUN ...]
     python analysis/obelisk_fetch_count.py --element delta --work DIR RUN [RUN ...]
@@ -48,7 +48,7 @@ API and ftp.sra.ebi.ac.uk over HTTPS. Needs gzip and grep on the path. The read 
                                                              restart, so the same command resumes it; --workers is how many files at a time
     python analysis/obelisk_fetch_count.py --element both --source sra --workers 6 --work DIR --metatranscriptomes
                                                              the same by the SRA's copy on cloud storage, forty times faster (version 5.186);
-                                                             needs the SRA toolkit in the Linux environment (`python init.py --sra`)
+                                                             runs natively on Windows or Linux (`python init.py --sra`).
     python analysis/obelisk_fetch_count.py --self-test       a constructed file, labelled as such
 """
 import csv
@@ -78,6 +78,9 @@ COLUMNS = ["run", "mate", "bytes_fetched", "md5_fetched", "bytes_archive", "md5_
 
 
 def tools():
+    if os.name == "nt":
+        from obelisk_sra_windows import GIT_BIN, executable
+        return tuple(executable(name, GIT_BIN) for name in ("gzip", "grep"))
     found = {name: shutil.which(name) for name in ("gzip", "grep")}
     missing = [n for n, p in found.items() if not p]
     if missing:
@@ -243,10 +246,17 @@ def inside(path, folder):
         return False
 
 
-def run_all(work, runs, name="alpha", workers=4):
+def checked_work(work):
     work = os.path.abspath(work)
-    if inside(work, os.path.dirname(HERE)):
-        raise SystemExit("WORK must be outside the repository: the read files are large and are not kept")
+    root = os.path.realpath(os.path.dirname(HERE))
+    resolved = os.path.realpath(work)
+    if inside(resolved, root) and not inside(resolved, os.path.join(root, "external")):
+        raise SystemExit("Inside the repository, put large local inputs in ignored external/")
+    return work
+
+
+def run_all(work, runs, name="alpha", workers=4):
+    work = checked_work(work)
     os.makedirs(work, exist_ok=True)
     seeds_path = os.path.join(work, "seeds.txt")
     n_seeds = write_seeds(seeds_path, name)
@@ -297,16 +307,7 @@ def run_all(work, runs, name="alpha", workers=4):
     print("See %s and %s. Add the rows to files.tsv and the runs to obelisk_read_count.py." % (tsv, os.path.join(work, "progress.log")))
 
 
-def wsl_path(path):
-    """D:/a/b -> /mnt/d/a/b, for a program run in the Linux environment of a Windows machine; a Linux path is returned as it is."""
-    p = os.path.abspath(path).replace("\\", "/")
-    if len(p) > 1 and p[1] == ":":
-        return "/mnt/" + p[0].lower() + p[2:]
-    return p
-
-
 SRA_SCRIPT = os.path.join(os.path.dirname(HERE), "tools", "sra_filter.sh")
-WSL_DISTRO = "Ubuntu-24.04"
 
 
 def sdl_choice(run, opener=None):
@@ -331,9 +332,8 @@ def sdl_choice(run, opener=None):
 
 
 def sra_command(run, seeds, out, work, expected, choice):
-    """The command that takes one run through the SRA's copy of it (tools/sra_filter.sh); `choice` is (link, size, md5)."""
-    args = ["bash", wsl_path(SRA_SCRIPT), run, wsl_path(seeds), wsl_path(out), wsl_path(work), str(expected), choice[0], str(choice[1]), choice[2]]
-    return (["wsl.exe", "-d", WSL_DISTRO, "--"] + args) if os.name == "nt" else args
+    """Linux-only SRA command. Windows uses obelisk_sra_windows.filter_run."""
+    return ["bash", SRA_SCRIPT, run, seeds, out, work, str(expected), choice[0], str(choice[1]), choice[2]]
 
 
 def run_all_sra(work, runs, name="alpha", workers=6):
@@ -343,9 +343,7 @@ def run_all_sra(work, runs, name="alpha", workers=6):
     and by the records dumped; the reads are the same, and on one finished run the kept sequences were identical to the
     archive's route. Both mates of a run go to one file, RUN_1.txt, with /1 and /2 in the names, which the counting
     treats as it treats two files. A run the archive's route has finished is not done again."""
-    work = os.path.abspath(work)
-    if inside(work, os.path.dirname(HERE)):
-        raise SystemExit("WORK must be outside the repository: the read files are large and are not kept")
+    work = checked_work(work)
     os.makedirs(work, exist_ok=True)
     seeds_path = os.path.join(work, "seeds.txt")
     n_seeds = write_seeds(seeds_path, name)
@@ -359,6 +357,9 @@ def run_all_sra(work, runs, name="alpha", workers=6):
 
     reports = project_reports()
     expected = dict((r, int(reports[r]["read_count"])) for r in runs)
+    if os.name == "nt":
+        import obelisk_sra_windows
+        obelisk_sra_windows.check_tools()
     log("start (SRA): %d runs, %d seeds" % (len(runs), n_seeds))
     tsv = os.path.join(work, "files_new.tsv")
     if not os.path.exists(tsv):
@@ -378,11 +379,18 @@ def run_all_sra(work, runs, name="alpha", workers=6):
         if choice is None:
             log("FAILED sra %s: no free SRA file for this run; the archive's road (--source ena) can fetch it" % run)
             return
-        cmd = sra_command(run, seeds_path, out, os.path.join(work, "sra"), expected[run], choice)
-        p = subprocess.run(cmd, capture_output=True)
-        if p.returncode != 0:
-            log("FAILED sra %s: exit %d: %s" % (run, p.returncode, p.stderr.decode("utf-8", "replace").replace("\x00", "").strip()[-300:]))
-            return
+        if os.name == "nt":
+            try:
+                obelisk_sra_windows.filter_run(run, seeds_path, out, os.path.join(work, "sra"), expected[run], choice)
+            except (OSError, ValueError, subprocess.SubprocessError, IndexError) as e:
+                log("FAILED sra %s: %s" % (run, e))
+                return
+        else:
+            cmd = sra_command(run, seeds_path, out, os.path.join(work, "sra"), expected[run], choice)
+            p = subprocess.run(cmd, capture_output=True)
+            if p.returncode != 0:
+                log("FAILED sra %s: exit %d: %s" % (run, p.returncode, p.stderr.decode("utf-8", "replace").replace("\x00", "").strip()[-300:]))
+                return
         counts = io.open(os.path.join(work, "sra", "%s.counts" % run), encoding="utf-8").read().strip()
         with LOCK:
             with io.open(tsv, "a", encoding="utf-8", newline="\n") as fh:
@@ -490,10 +498,11 @@ def self_test():
     fetched = fetch_self_test()
     parsed = parse_reports("run_accession\tfastq_ftp\tfastq_bytes\tfastq_md5\tread_count\nSRR1\thost/SRR1_1.fastq.gz;host/SRR1_2.fastq.gz\t5;6\tm;n\t9\nSRR2\thost/SRR2.fastq.gz\t7\tq\t3\n")
     cmd = sra_command("SRR1", "D:/w/seeds.txt", "D:/o/SRR1_1.txt", "D:/w/sra", 7, ("https://x/y", 9, "abc"))
-    checks = [("a Windows path is given to the Linux environment as /mnt/d/..., and a Linux path is left as it is",
-               (wsl_path("D:/Temp/x/y.txt") == "/mnt/d/Temp/x/y.txt") if os.name == "nt" else (wsl_path("/home/a/b") == "/home/a/b")),
-              ("the command for a run through the cloud copy names the script, the run, the seeds, the output, the work folder and the archive's count",
-               cmd[-8:] == ["SRR1", wsl_path("D:/w/seeds.txt"), wsl_path("D:/o/SRR1_1.txt"), wsl_path("D:/w/sra"), "7", "https://x/y", "9", "abc"] and cmd[-9].endswith("tools/sra_filter.sh")),
+    ignored = os.path.join(os.path.dirname(HERE), "external", "cohort-work")
+    checks = [("the checkout can use an ignored local work folder", checked_work(ignored) == ignored),
+              ("the Linux command names the script, the run, the seeds, the output, the work folder and the archive's count",
+               cmd[0] == "bash" and cmd[2:] == ["SRR1", "D:/w/seeds.txt", "D:/o/SRR1_1.txt", "D:/w/sra",
+                                                "7", "https://x/y", "9", "abc"] and os.path.basename(cmd[1]) == "sra_filter.sh"),
               ("the location service's answer is read: the normalized file before the lite one, a free copy only, none if nothing is free", _sdl_cases()),
               ("a file that the archive cuts short, once, without an error, is resumed by a range request and arrives with the right MD5 (%s)" % fetched[0], fetched[1]),
               ("a file whose MD5 is not the archive's is thrown away, fetched again from nothing, and given up after the tries", fetched[2]),

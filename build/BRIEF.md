@@ -8,10 +8,11 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 410, against 232, for 26, mixed 3** of 671 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 411, against 232, for 26, mixed 3** of 672 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.189
 
+- *(neutral)* The author moves active Q-001 work to ignored `external/cohort-work` and native Windows SRA Toolkit 3.4.1
 - *(neutral)* The whole-cohort counter requires one complete kept set per run against the pinned archive inventory and verified receipts
 
 ### Version 5.188

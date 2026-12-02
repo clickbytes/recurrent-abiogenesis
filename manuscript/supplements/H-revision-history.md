@@ -12,6 +12,7 @@ One subsection per pass. The thematic sections below, H.1 onwards, hold the same
 
 | Change | Cut |
 | --- | --- |
+| The author moves active Q-001 work to ignored `external/cohort-work` and native Windows SRA Toolkit 3.4.1. All 250 verified runs survive the move. Download verification and count rules are unchanged | neutral |
 | The whole-cohort counter requires one complete kept set per run against the pinned archive inventory and verified receipts. A complete SRA export replaces, rather than adds to, ENA files. The original C6 uses run order, with a separate same-date sensitivity check. No full-cohort result yet | neutral |
 
 #### Version 5.188
