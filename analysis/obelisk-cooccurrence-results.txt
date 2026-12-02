@@ -1,0 +1,68 @@
+Samples with the element's state known and a metagenome of the same sample: 72, of 37 donors.
+  without a metagenome in the table, and left out: 1 (SRR5963925)
+  donors that carry the element in at least one such sample: 7 (2025, 2068, 2071, 2077, 3034, 5001, 6038)
+  their samples: 42, the element present in 32 and counted absent in 10
+  species in the table: 572; present in at least one of these samples: 277
+
+1. Within the carriers: agreement of each species' presence with the element's, over 42 samples.
+   Streptococcus_thermophilus                       agrees in 12 of 42, +3.5 beyond what its own frequency gives
+   Coprococcus_catus                                agrees in 24 of 42, +3.0 beyond what its own frequency gives
+   Eubacterium_siraeum                              agrees in 20 of 42, +2.8 beyond what its own frequency gives
+   Clostridiaceae_bacterium_JC118                   agrees in 24 of 42, +2.7 beyond what its own frequency gives
+   Bifidobacterium_animalis                         agrees in 10 of 42, +2.3 beyond what its own frequency gives
+   Veillonella_parvula                              agrees in 22 of 42, +2.0 beyond what its own frequency gives
+   Roseburia_hominis                                agrees in 23 of 42, +2.0 beyond what its own frequency gives
+   Bacteroides_fragilis                             agrees in 30 of 42, +2.0 beyond what its own frequency gives
+   the best species does at least this well in a share 0.3473 of 2000 shuffles within donors.
+
+2. Between donors: 7 carriers (their samples with the element) against 30 donors counted without it.
+   Clostridiaceae_bacterium_JC118                   in 6 of 7 carriers and 4 of 30 others
+   Lachnospiraceae_bacterium_1_1_57FAA              in 6 of 7 carriers and 6 of 30 others
+   Parabacteroides_distasonis                       in 7 of 7 carriers and 12 of 30 others
+   Streptococcus_parasanguinis                      in 6 of 7 carriers and 8 of 30 others
+   Streptococcus_salivarius                         in 5 of 7 carriers and 4 of 30 others
+   Holdemania_unclassified                          in 5 of 7 carriers and 5 of 30 others
+   Dorea_unclassified                               in 5 of 7 carriers and 7 of 30 others
+   Haemophilus_parainfluenzae                       in 7 of 7 carriers and 16 of 30 others
+   the largest difference is reached in a share 0.0095 of 2000 shuffles of which donors are carriers.
+
+2b. Exploratory, added after 2 was seen: the design of 2 gives a carrier several samples and every other donor one.
+   species held, on the mean: 87.3 by a carrier as 2 counts it, 55.7 by another donor
+   one sample for each carrier, its deepest with the element (the rule by which the others' sample was chosen):
+     Parabacteroides_distasonis                     in 7 of 7 carriers and 12 of 30 others
+     Clostridiaceae_bacterium_JC118                 in 5 of 7 carriers and 4 of 30 others
+     Holdemania_unclassified                        in 5 of 7 carriers and 5 of 30 others
+     Holdemania_filiformis                          in 6 of 7 carriers and 14 of 30 others
+     Dorea_unclassified                             in 4 of 7 carriers and 7 of 30 others
+     the largest difference is reached in a share 0.1094 of 2000 shuffles; species held on the mean by a carrier: 59.9
+   one sample for each carrier, drawn at random among its samples with the element, 100 draws:
+     the share of shuffles is below 0.05 in 17 draws of 100; its median is 0.103
+     Clostridiaceae_bacterium_JC118, the first species of 2, is then held by 4.5 of 7 carriers on the mean, against 4 of 30 others
+   that species within the carriers: in 19 of their 32 samples with the element and 5 of their 10 counted without it
+     donor 2025, by date (element / species): E/-  E/-  E/-
+     donor 2068, by date (element / species): E/S  E/-  E/-  E/S  E/S  E/-
+     donor 2071, by date (element / species): E/S  E/S  -/-  -/S  -/-  -/S  -/-  -/-
+     donor 2077, by date (element / species): E/-  E/S  E/S  E/-  E/-  E/-  E/S  E/-
+     donor 3034, by date (element / species): -/-  -/S  E/S  -/S  E/S  -/S
+     donor 5001, by date (element / species): E/-  E/S  E/S
+     donor 6038, by date (element / species): E/S  E/-  E/S  E/S  E/S  E/S  E/S  E/S
+
+3. The one appearance (donor 3034).
+   2015-06-23  SRR5949267  element absent   47 species
+   2015-07-08  SRR5949148  element absent   62 species
+   2015-08-04  SRR5949435  element present  51 species
+   2015-09-17  SRR5950377  element absent   43 species
+   2015-12-11  SRR5950332  element present  55 species
+   2016-02-02  SRR5950460  element absent   59 species
+   species whose presence over these dates is the element's own pattern: 0
+   at least as many match in a share 1.0000 of 2000 orderings of the dates.
+   species absent in every sample before the first detection and present in it: 13 of 51 present then (Alistipes_unclassified, Bacteroides_coprocola, Bacteroides_coprophilus, Bacteroides_faecis, Bacteroides_plebeius, Bifidobacterium_longum, Collinsella_intestinalis, Collinsella_unclassified, Dorea_unclassified, Eubacterium_siraeum, Megamonas_hypermegale, Megamonas_unclassified, Streptococcus_salivarius)
+
+4. Power of statistic 1: a made-up organism that goes with the element, among the real species.
+   seen in 100% of the samples with the element and 5% of those without: found 0.92 of the time
+   seen in 80% of the samples with the element and 5% of those without: found 0.32 of the time
+   seen in 50% of the samples with the element and 5% of those without: found 0.06 of the time
+
+By the rule fixed in Q-017 before any abundance was read:
+   statistic 1, within carriers     no host candidate
+   statistic 2, between donors      a host candidate

@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-67 of 225 steps complete across 48 questions.
+69 of 225 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -155,9 +155,9 @@ Where it stands: Not asked anywhere in this paper before version 3.2, and it bea
 
 Closes when: Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them.
 
-- [ ] Candidate RNA and host abundance tracked together where paired data exist
+- [x] Candidate RNA and host abundance tracked together where paired data exist (version 5.104: for Obelisk-alpha, against every species of the cohort's metagenome tables, by presence; no host is known and none was found)
 - [ ] The three situations distinguished for at least one event
-- [ ] For host-unknown candidates, the uncertainty stated rather than omitted
+- [x] For host-unknown candidates, the uncertainty stated rather than omitted (version 5.104, for the one element followed: here and in Section 4.2)
 
 > ⚠ Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation.
 

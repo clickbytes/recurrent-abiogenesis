@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.103**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.104**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1273,4 +1273,11 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 
 ## Q-017, is it the element or its host: designed and predicted, not yet computed (version 5.103)
 
-- **[work, predicted and not yet computed]** `python analysis/obelisk_cooccurrence.py` on the cohort's table of organisms. The design, the rule and predictions R1 to R4 are in Q-017 under version 5.103. **The result goes beside them, whichever way each comes out; a result of no candidate is not written without its power.**
+- **[done in version 5.104: no organism goes with the element, at a power that says little; one test was badly made; see Q-017]** `python analysis/obelisk_cooccurrence.py` on the cohort's table of organisms. The design, the rule and predictions R1 to R4 are in Q-017 under version 5.103. **The result goes beside them, whichever way each comes out; a result of no candidate is not written without its power.**
+
+
+## Q-017 after its first step (version 5.104)
+
+- **[work] A test with the power the prediction asked for.** Presence in a table of organisms finds a host only if it is seen in nearly every sample. Two things would do better and neither is tried: the organisms counted in the metatranscriptome reads themselves, which are 36 GB and were not kept; and the element's abundance set against each organism's abundance, not presence, across the 32 samples that hold it.
+- **[work] The organism the badly made test named,** *Clostridiaceae bacterium JC118*: commoner among the carriers, 5 of 7 against 4 of 30 with one sample each, and not going with the element inside any donor. A thing seen on seven donors. The other cohorts in which the element was reported would say whether it is more.
+- **[work] The other elements of the cohort were not asked.**

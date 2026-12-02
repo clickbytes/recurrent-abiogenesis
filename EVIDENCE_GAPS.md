@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **40 questions are open**, with 148 of their 195 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
+- **40 questions are open**, with 146 of their 195 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 25 | 90 |
+| data | public data, published literature, or this repository itself | 25 | 88 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -268,9 +268,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them.
 - Not done:
-  - Candidate RNA and host abundance tracked together where paired data exist
   - The three situations distinguished for at least one event
-  - For host-unknown candidates, the uncertainty stated rather than omitted
 
 **Q-018. Which appearance events survive a change in the definition of a lineage?**
 
@@ -955,6 +953,7 @@ Every method has a level under which a thing that is present reads as absent. A 
   - Of six zeros in a survey's table that were checked in the reads, three held reads of the element. `questions/Q-001.md`: "three of six zeros examined held reads"
   - The run on which the one appearance rests could miss a low level one time in three. `questions/Q-001.md`: "there remains about one chance in three that a level like the lowest seen elsewhere was there and missed"
   - In one donor a sample counted and found empty in 15 million reads was followed by a detection three months later. `questions/Q-001.md`: "a sample counted and found empty was followed by a detection in a donor already known to carry the element"
+  - The test for a host of the one element followed would have missed an organism seen in eight tenths of the samples two times in three. `questions/Q-017.md`: "A table of organisms lists what its method detects, and a host at the abundance this element has may be under it."
 - Looked for across the sources: in part. Computed for every run of the measurement made here (analysis/obelisk_power.py). Not stated by, and not computed for, the surveys the clues cite.
 - What would check it: For each cited absence: the depth of the run and the level it could have shown. Needs data.
 
@@ -1362,6 +1361,7 @@ A program written here reads the wrong column, joins the wrong rows or simulates
   - A reader of spreadsheets written here took the wrong columns, and two correlations came out near zero. `questions/Q-036.md`: "The extra columns had shifted every plate."
   - A cross-check written here doubted the wrong donor. `manuscript/supplements/H-revision-history.md`: "The cross-check of version 5.16 pointed at the wrong donor."
   - The power of a test written here was overstated until an unbelievable result showed it. `questions/Q-038.md`: "A family could therefore be called flat on a power that the data never had."
+  - A test written here compared donors given several samples with donors given one, and named an organism for that reason alone. `questions/Q-017.md`: "The second test was badly made, and that is this repository's fault."
 - Looked for across the sources: in part. Each analysis program has a self-test on constructed cases, and all pass. None was read by a second person, and the three mistakes above were found by a comparison or by an unbelievable result and not by a test.
 - What would check it: A second person's reading of the programs, or a second implementation of the two measurements the paper quotes. Needs person.
 

@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.104
+
+| Change | Cut |
+| --- | --- |
+| **Whether the one appearance is the element or an organism that carries it cannot be told** (Q-017, its first step). The cohort's tables of organisms per sample were asked whether any goes with the element. Within the seven donors that carry it none does. The test would have found a host seen in every sample 92 times in 100, one seen in eight tenths of them 32 times, one seen in half 6 times: the prediction asked for 0.8 and it is not there, so *no candidate* is not *no host*. Thirteen organisms arrive in the sample of the first detection. Section 4.2 says so where the appearance stands | neutral |
+| **One of the two tests fixed beforehand was badly made, and named an organism.** It gave each carrier the species of several samples and each other donor those of one, so a carrier held more species whatever it carried. By the letter of the rule the prediction of no candidate failed. With one sample for every donor the difference is not told from chance; that correction was made after the result was seen and is marked exploratory. The organism named does not go with the element inside any donor | against |
+| Of four predictions two held and two failed. Two steps of Q-017 are done and the third, telling the three situations apart for one event, is not | neutral |
+
 #### Version 5.103
 
 | Change | Cut |

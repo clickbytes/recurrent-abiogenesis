@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.103. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.104. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -423,7 +423,7 @@ The last row is the number the hypothesis actually needs. Nobody has an upper bo
 
  **Of the fifteen zeros in the survey's table all have now been examined and four held reads (version 5.97);** the one appearance and the two losses that remain rest on zeros that were counted and found empty. It is written as a bound and not as a rate for that reason.
 
-**What the figure is.** It does not fill the row. The row asks about any lineage, and this follows one whose sequence was known in advance, so what it counts is an arrival, a bloom from below what the method sees, or a stray read, and it bounds nothing about lineages nobody has named. Nobody has an upper bound on the row's quantity still. What the figure gives is a baseline: how often a known element newly shows in a person without anything having begun. The 97 donors counted as never positive are so only above a level the survey's table does not state, and no detection floor was measured. **Version 5.97:** thirty of those 97, drawn by a seeded rule before any count was seen, were asked once each in their deepest sample, on 2 December 2026, and none holds a fragment of the element. Donors carrying it at a level those samples would show are below 10 percent at 95 percent, on the date asked and no other.
+**What the figure is.** It does not fill the row. The row asks about any lineage, and this follows one whose sequence was known in advance, so what it counts is an arrival, a bloom from below what the method sees, or a stray read, and it bounds nothing about lineages nobody has named. Nobody has an upper bound on the row's quantity still. **Version 5.104:** nor can it be said whether the one appearance is the element or an organism that carries it. The cohort's own tables of the organisms in each sample were asked whether any goes with the element: none does, in a test that would have missed a host seen in eight tenths of the samples two times in three; and thirteen organisms arrive in the sample of the first detection (question Q-017). What the figure gives is a baseline: how often a known element newly shows in a person without anything having begun. The 97 donors counted as never positive are so only above a level the survey's table does not state, and no detection floor was measured. **Version 5.97:** thirty of those 97, drawn by a seeded rule before any count was seen, were asked once each in their deepest sample, on 2 December 2026, and none holds a fragment of the element. Donors carrying it at a level those samples would show are below 10 percent at 95 percent, on the date asked and no other.
 
 ### 4.3 What the rule in Section 2.1 was measuring, and what it should measure
 
@@ -1543,7 +1543,7 @@ So the question survives in a form two steps narrower than it was first written:
 
 **Q17. Is an RNA appearing, or is its host?** *Status: open.*
 
-*Where it stands:* Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be reported as such. *What would close it:* Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them. *Caveat:* Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation. *Full record: Supplement L.*
+*Where it stands:* Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be reported as such. **After the first step (version 5.104).** For the one element this project has followed, the cohort's own tables of organisms were asked whether any organism comes and goes with it. None does, in a test that would have missed a host seen in eight tenths of the samples two times in three. Thirteen organisms arrive in the sample of the one appearance. The three situations are not told apart for that event, and the uncertainty is stated where the appearance is reported. *What would close it:* Paired dynamics of a candidate RNA and its potential host across the same samples, separating three situations: more hosts, more RNA per host, or a new association between them. *Caveat:* Each of the three situations leads to a different next study, so collapsing them loses the direction of the work as well as the interpretation. *Full record: Supplement L.*
 
 **Q18. Which appearance events survive a change in the definition of a lineage?** *Status: proposed.*
 
@@ -3680,11 +3680,13 @@ Paired dynamics of a candidate RNA and its potential host across the same sample
 
 Not asked anywhere in this paper before version 3.2, and it bears directly on every appearance event Q-001 would record. If an RNA depends on a particular microorganism, a rise in its signal may be a rise in that organism. For the entities this paper points at, a host is demonstrated for one obelisk lineage only, so for the rest the absence of host information is itself part of the uncertainty and should be reported as such.
 
+**After the first step (version 5.104).** For the one element this project has followed, the cohort's own tables of organisms were asked whether any organism comes and goes with it. None does, in a test that would have missed a host seen in eight tenths of the samples two times in three. Thirteen organisms arrive in the sample of the one appearance. The three situations are not told apart for that event, and the uncertainty is stated where the appearance is reported.
+
 #### Steps
 
-- [ ] Candidate RNA and host abundance tracked together where paired data exist
+- [x] Candidate RNA and host abundance tracked together where paired data exist (version 5.104: for Obelisk-alpha, against every species of the cohort's metagenome tables, by presence; no host is known and none was found)
 - [ ] The three situations distinguished for at least one event
-- [ ] For host-unknown candidates, the uncertainty stated rather than omitted
+- [x] For host-unknown candidates, the uncertainty stated rather than omitted (version 5.104, for the one element followed: here and in Section 4.2)
 
 #### Caveat
 
@@ -3719,6 +3721,29 @@ Written on 2 December 2026. The one appearance that Q-001 has left, a first dete
 - **R4.** The power for an organism seen in eight tenths of the samples where the element is, is at least 0.8. **If it is below that, a result of no candidate says little, and that is the result.**
 
 **What this cannot show, whichever way it comes out.** That the element has no host: a host below what the table lists is invisible to it. That a candidate is the host: an organism that goes with the element may share a diet, a drug or a season with it. And the samples of one donor are not exchangeable if the donor's community drifts, which makes the shuffle too kind to a species that drifts the same way as the element.
+
+#### Version 5.104: the result. No organism goes with the element, at a power that says little, and one of the two tests was badly made
+
+Run on 2 December 2026 after the design and the predictions of version 5.103 were committed; the saved run is `analysis/obelisk-cooccurrence-results.txt`. Seventy-two samples of 37 donors have the element's state known and a metagenome of the same sample; one counted run has none and is left out. Seven donors carry the element: in their 42 samples it is present in 32 and counted absent in 10. Of 572 species in the table, 277 are in at least one of the 72.
+
+| Prediction | Result | |
+| --- | --- | --- |
+| R1. No host candidate, by either statistic | within the carriers, none: the best species does as well in 35 percent of shuffles. **Between donors the rule names one**, *Clostridiaceae bacterium JC118*, held by 6 of 7 carriers and 4 of 30 others, a difference reached in under 1 percent of shuffles | **failed, on the letter of the rule** |
+| R2. Fewer than five species with the element's own pattern in donor 3034, a count that shuffling the dates reaches | none has it | held |
+| R3. At least five species absent before the first detection and present in it | 13 of the 51 present then | held |
+| R4. Power of at least 0.8 for an organism seen in eight tenths of the samples with the element | **0.32**; 0.92 if seen in all of them, 0.06 if in half | **failed** |
+
+**The second test was badly made, and that is this repository's fault.** It gave each carrier the species of all its samples with the element, four or five samples on the mean, and each of the thirty other donors the species of one sample. A carrier therefore holds more species whatever it carries: 87 on the mean against 56. The shuffle of donors does not remove that, because the seven large sets are the seven carriers. It was seen only when the result came out. **With one sample for every donor the difference is not told from chance:** taking each carrier's deepest sample with the element, which is how the other donors' sample was chosen, the largest difference is reached in 11 percent of shuffles; taking one at random, it is below 5 percent in 17 draws of 100, with a median of 10 percent. That correction was made after the result was seen and is exploratory. The rule as written named a candidate; the rule was wrong.
+
+**The organism the rule named does not go with the element inside a donor.** It is in 19 of the carriers' 32 samples with the element and in 5 of their 10 without it. In donor 2025 the element is present in all three samples and the organism in none. In donor 3034 it is absent on the first date and present on the other five, whether the element is there or not. It stays a thing seen: an organism commoner among the carriers, 5 of 7 against 4 of 30 with one sample each, on seven donors.
+
+**Within the carriers nothing is found, and little would have been.** A made-up organism that went with the element and was seen in every sample where the element is would have been found 92 times in 100. Seen in eight tenths of them, 32 times. In half, 6. A table of organisms lists what its method detects, and a host at the abundance this element has may be under it. **So *no candidate* here is not *no host*.** The prediction asked for a power of 0.8 before the result could mean much, and it is not there.
+
+**The one appearance.** In donor 3034 no species has the element's own pattern over the six dates. Thirteen of the 51 species present on 4 August 2015 were absent on both earlier dates. *Something arrived with it* is true of thirteen organisms at once and singles none out, as R3 expected.
+
+**What this does to the question.** Of the three situations it separates, more hosts, more RNA per host, or a new association, none is told from the others for this event. The first is not excluded: thirteen organisms arrived in the sample of the first detection, and the element's host, if it has one, is not known to be absent from them. The third step of this question is therefore the result: for this element the host is unknown, the cohort's own tables do not find one, and the one appearance of Q-001 may be an organism arriving. That is said where the appearance stands, in Section 4.2.
+
+**What it does not show.** That the element has no host. That the organisms of the metagenome are those of the metatranscriptome's portion of the sample. And nothing about the other elements of the cohort, which were not asked.
 
 ### Q-018 · Which appearance events survive a change in the definition of a lineage?
 

@@ -275,6 +275,47 @@ def report():
         p2 = 1.0
         print("   not computed: one of the two groups is empty.")
 
+    # Added after the result of statistic 2 was seen, and so exploratory. As designed, a carrier is given
+    # the species of all its samples with the element and every other donor the species of one sample, so
+    # a carrier holds more species whatever it carries. The same test with one sample for every donor.
+    if carriers and others:
+        print("\n2b. Exploratory, added after 2 was seen: the design of 2 gives a carrier several samples and every other donor one.")
+        print("   species held, on the mean: %.1f by a carrier as 2 counts it, %.1f by another donor"
+              % (sum(len(v) for v in carriers.values()) / float(len(carriers)), sum(len(v) for v in others.values()) / float(len(others))))
+        if HERE not in sys.path:
+            sys.path.insert(0, HERE)
+        import obelisk_appearance as oa
+        depth = {run: r["reads"] for run, r in oa.load()[0].items()}
+        positives = {d: [r for r in rows if r["donor"] == d and r["state"] == "present"] for d in carrier_donors}
+        deepest = {d: max(v, key=lambda r: depth[r["run"]])["species"] for d, v in positives.items()}
+        observed_b, p2b = between_donors(deepest, others, names, rng)
+        print("   one sample for each carrier, its deepest with the element (the rule by which the others' sample was chosen):")
+        for diff, s in observed_b[:5]:
+            print("     %-46s in %d of %d carriers and %d of %d others" % (
+                s, sum(s in v for v in deepest.values()), len(deepest), sum(s in v for v in others.values()), len(others)))
+        print("     the largest difference is reached in a share %.4f of %d shuffles; species held on the mean by a carrier: %.1f"
+              % (p2b, SHUFFLES, sum(len(v) for v in deepest.values()) / float(len(deepest))))
+        draws = []
+        top_first = observed[0][1]
+        held = []
+        for _ in range(100):
+            one_each = {d: rng.choice(v)["species"] for d, v in positives.items()}
+            draws.append(between_donors(one_each, others, names, rng, 300)[1])
+            held.append(sum(top_first in v for v in one_each.values()))
+        draws.sort()
+        print("   one sample for each carrier, drawn at random among its samples with the element, 100 draws:")
+        print("     the share of shuffles is below 0.05 in %d draws of 100; its median is %.3f" % (sum(p < 0.05 for p in draws), draws[50]))
+        print("     %s, the first species of 2, is then held by %.1f of %d carriers on the mean, against %d of %d others"
+              % (top_first, sum(held) / float(len(held)), len(positives), sum(top_first in v for v in others.values()), len(others)))
+        with_it = [r for r in inside if r["state"] == "present"]
+        without = [r for r in inside if r["state"] == "absent"]
+        print("   that species within the carriers: in %d of their %d samples with the element and %d of their %d counted without it"
+              % (sum(top_first in r["species"] for r in with_it), len(with_it), sum(top_first in r["species"] for r in without), len(without)))
+        for d in carrier_donors:
+            mine = sorted((r for r in inside if r["donor"] == d), key=lambda r: r["date"])
+            print("     donor %s, by date (element / species): %s" % (d, "  ".join(
+                "%s/%s" % ("E" if r["state"] == "present" else "-", "S" if top_first in r["species"] else "-") for r in mine)))
+
     print("\n3. The one appearance (donor 3034).")
     one = sorted((r for r in rows if r["donor"] == "3034"), key=lambda r: r["date"])
     for r in one:
