@@ -12,9 +12,10 @@ pipeline creates the tag. Pull requests and pushes to `next` only build a draft.
 The version is the line `Version N.N.` of manuscript/00-front.md. The decision:
 
     version has no tag, has history rows, is not below the highest tag   -> release
-    version is tagged and build/paper.md is as at that tag               -> nothing
+    version is tagged and the paper, supplements and article are as     -> nothing
+      at that tag
                                                                            (tooling only)
-    version is tagged and build/paper.md differs from the tag            -> refused
+    version is tagged and one of them differs from the tag              -> refused
     version has no tag and no history rows                               -> refused
     version has no tag and is below the highest tag                      -> refused
 
@@ -179,14 +180,23 @@ def existing_tags():
     return [t.strip() for t in r.stdout.decode("utf-8").split("\n") if t.strip()]
 
 
+# What a reader is given, as tracked text: the paper, its supplements (which hold every
+# record: a question answered or a clue regraded shows there and not in the main text)
+# and the lead article. The page and the PDFs are made from these.
+CONTENT = ["build/paper.md", "build/supplements.md", "build/companion.md"]
+
+
 def paper_changed_since(tag):
-    """Whether the committed build/paper.md at HEAD differs from the one at the tag."""
-    now = git("show", "HEAD:build/paper.md")
-    then = git("show", "%s:build/paper.md" % tag)
-    if now.returncode != 0 or then.returncode != 0:
-        raise SystemExit("could not read build/paper.md at HEAD and at %s: %s"
-                         % (tag, (now.stderr + then.stderr).decode("utf-8", "replace").strip()))
-    return now.stdout != then.stdout
+    """Whether any committed text of CONTENT at HEAD differs from the one at the tag."""
+    for path in CONTENT:
+        now = git("show", "HEAD:%s" % path)
+        then = git("show", "%s:%s" % (tag, path))
+        if now.returncode != 0 or then.returncode != 0:
+            raise SystemExit("could not read %s at HEAD and at %s: %s"
+                             % (path, tag, (now.stderr + then.stderr).decode("utf-8", "replace").strip()))
+        if now.stdout != then.stdout:
+            return True
+    return False
 
 
 def has_history_rows(version):
@@ -203,7 +213,7 @@ def decide(version, tags, paper_changed, history_rows):
     if tag in tags:
         if paper_changed:
             raise SystemExit("the paper changed and the version did not (%s is already tagged and "
-                             "build/paper.md differs from it); close a version: the version line "
+                             "the paper, its supplements or the article differ from it); close a version: the version line "
                              "and a row in the revision history" % tag)
         return "nothing"
     if not history_rows:
