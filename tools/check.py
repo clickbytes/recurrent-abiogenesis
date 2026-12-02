@@ -562,6 +562,12 @@ def main():
             fail("questions", "%s has unknown status %r" % (path, status))
         if status in ("open", "proposed") and open_steps == 0:
             fail("questions", "%s is %s but every step is checked" % (path, status))
+        # The status is written a second time in the text, on a line of its own. Until version 5.133.1 nothing
+        # compared the two, and three questions said one thing in the field and another on the line.
+        line = re.search(r"^\*\*Status:\*\* (\S+)", body, re.M)
+        if line and line.group(1).strip("·.,*~").lower() != status:
+            fail("questions", "%s says %s in its status line and %s in its field; the line is the field "
+                              "written a second time, and `life set` changes both" % (path, line.group(1), status))
         if status == "closed" and open_steps > 0:
             fail("questions", "%s is closed with %d unchecked steps; a question with "
                               "residual work is answered, not closed" % (path, open_steps))

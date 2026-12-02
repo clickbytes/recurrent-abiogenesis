@@ -139,6 +139,11 @@ CASES = [
          rel="questions/Q-004.md",
          find="needs: [laboratory]", repl="needs: [bench]",
          says="not one of"),
+    # Version 5.133.1: the status stands twice in a question, in the field and on a line of the text.
+    dict(check="questions",
+         rel="questions/Q-004.md",
+         find="**Status:** open", repl="**Status:** proposed",
+         says="in its status line"),
     dict(check="questions",
          rel="questions/Q-004.md",
          find="needs: [laboratory]", repl="needs: []",

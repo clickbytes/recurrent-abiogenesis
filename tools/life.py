@@ -784,6 +784,11 @@ def cmd_set(args):
     if new == old:
         print("%s %s is already %s." % (rid, field, old))
         return 0
+    if field == "status":
+        # A question's status stands a second time in its text, on the line that begins **Status:**. The two are
+        # one fact; until version 5.133.1 this command changed the field and left the line, and three questions
+        # said one thing in each.
+        rest = re.sub(r"^(\*\*Status:\*\* )%s\b" % re.escape(old), lambda found: found.group(1) + new, rest, count=1, flags=re.M)
     changed = head[:m.start(1)] + new + head[m.end(1):] + rest
     with open(path, "wb") as fh:
         fh.write(changed.encode("utf-8"))

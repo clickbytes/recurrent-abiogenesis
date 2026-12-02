@@ -56,6 +56,7 @@ def accepted(before):
     code, out = run("Q-047", "status", "open")
     after = read("questions/Q-047.md")
     expect("a valid change is made and reported", code == 0 and b"status: open" in after and b"status: proposed" not in after, out)
+    expect("and the status line in the question's text follows the field", b"**Status:** open" in after and b"**Status:** proposed" not in after, out)
     code, out = run("Q-047", "status", "open")
     expect("the same change again says it is already so", code == 0 and "already" in out, out)
 

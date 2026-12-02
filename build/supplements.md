@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.133.1
+
+| Change | Cut |
+| --- | --- |
+| **A question's status stood in two places, the field and a line of its text, and the command that changes a status changed only the field.** Three questions said one thing in each (Q-045, Q-046, Q-049), two more had been corrected by hand in this pass, and one line carried a note that the same disagreement had been corrected by hand in version 5.4.6. The validator now compares the line with the field, the command changes both, and each has a case that was seen to fail: 92 cases in the suite of checks, seventeen in the suite of the command | neutral |
+
 #### Version 5.133
 
 | Change | Cut |
