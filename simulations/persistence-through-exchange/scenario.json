@@ -10,11 +10,21 @@
   "sd_measure": 0.5,
   "sd_label": 0.03,
   "gap": 6.0,
+  "p_miss_break": 0.0,
+  "p_false_break": 0.0,
   "grid": {
     "n_samples": [3, 7, 13, 31],
     "observe_label": [false, true],
     "observe_continuity": [false, true],
     "turnover": [0.005, 0.03, 0.15]
+  },
+  "noisy_continuity": {
+    "turnover": 0.03,
+    "observe_label": false,
+    "observe_continuity": true,
+    "n_samples": [3, 7, 13, 31],
+    "p_miss_break": [0.0, 0.1, 0.3],
+    "p_false_break": [0.0, 0.02, 0.1]
   },
   "n_blind": 300,
   "accept": {
