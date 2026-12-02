@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.178
+
+| Change | Cut |
+| --- | --- |
+| The entry for the ICTV's species list and proposals, which the working list called the one still without a reading level, is an umbrella with no document of its own; the parts are entries with their own levels. It is left without one on purpose and the entry says so. Nothing is counted differently | neutral |
+
 #### Version 5.177
 
 | Change | Cut |
