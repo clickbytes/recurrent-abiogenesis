@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.116
+
+| Change | Cut |
+| --- | --- |
+| **Two rows of the table of candidates said what their sources do not** (Q-036), found on the first reading of either source. The nanobes stood under *forms with no parent of its kind*, as reported in 1998; the paper reports colonies that grow from spores and pass on by inoculation, and what it claims is organisms. The particles of lake water were said to form again with calcium and iron; with iron they did no more than the control, and what returns is the mean size of the particles of a vial. Four cells are struck where they stand | against |
+| **Two sources were written down as out of reach after one route had been tried.** One stood in the free archive of the society that publishes it and the other at its publisher under an open licence. No row of the table now rests on a manuscript alone; four still rest on passages of a source not read through. One statement of the author's second manuscript differs from its source and is recorded here; nothing was written there | neutral |
+| The article still counted four examples that justify its rule after decision D-0039 had added a fifth in version 5.113. It now lists the fifth and says that four of the five have no source | neutral |
+
 #### Version 5.115
 
 | Change | Cut |

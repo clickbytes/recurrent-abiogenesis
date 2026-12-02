@@ -2,11 +2,11 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 235 of the 264 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 237 of the 266 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 37 |
+| `full text` | 39 |
 | `abstract` | 161 |
 | `search extract` | 13 |
 | `secondary` | 24 |
@@ -220,6 +220,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`raup1983`** — Raup, D. M. and Valentine, J. W. (1983). Multiple origins of life. Proc. Natl. Acad. Sci. USA 80, 2981-2984. `[abstract]`
 - **`raupvalentine1983`** — Multiple origins of life `[secondary]`
 - **`reaves2012`** — Reaves, M. L. et al. (2012). Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells. Science 337, 470-473. `[abstract]`
+- **`reche2025`** — Calcium and iron promote reversible self-assembly of dissolved organic matter into particles `[full text]`
 - **`roth2014`** — A widespread self-cleaving ribozyme class is revealed by bioinformatics `[abstract]`
 - **`sabin2020`** — Sabin, S. et al. (2020). A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex. Genome Biol. 21, 201. `[abstract]`
 - **`sadiq2022`** — Sadiq, S., Chen, Y.-M., Zhang, Y.-Z. and Holmes, E. C. (2022). Resolving deep evolutionary relationships within the RNA virus phylum Lenarviricota. Virus Evol. DOI 10.1093/ve/veac055. (Full text. 36 of 40 mitovirus representatives with a single reading frame; the source behind clue 3.4.) `[full text]`
@@ -250,6 +251,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`theobald2010`** — Theobald, D. L. (2010). A formal test of the theory of universal common ancestry. Nature 465, 219-222. Cited here only as the subject of criticism.
 - **`theobald2011`** — Theobald, D. L. (2011). On universal common ancestry, sequence similarity, and phylogenetic structure: the sins of P-values and the virtues of Bayesian evidence. Biol Direct 6, 60. `[abstract]`
 - **`tutolo2024`** — Groundwater-Driven Evolution of Prebiotic Alkaline Lake Environments `[search extract]`
+- **`uwins1998`** — Novel nano-organisms from Australian sandstones `[full text]`
 - **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
 - **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger) `[abstract]`
 - **`vasas2015`** — Vasas, V. et al. (2015). Evolution before genes. Biol. Direct 7, 1. (dagger) `[abstract]`

@@ -1274,6 +1274,11 @@
         "file": "questions/Q-036.md",
         "phrase": "the second manuscript has the longer RNA crossing after two days, and the legend has",
         "says": "A time taken from another manuscript's account was two days where the source's own legend has two and a half."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "one cell said more than its source",
+        "says": "A cell taken from the author's second manuscript had particles forming again with calcium and iron; the source found it for calcium and, against the control, not for iron."
       }
     ],
     "looked_for": "in part",
@@ -1295,6 +1300,11 @@
         "file": "questions/Q-021.md",
         "phrase": "Eight routes have now been tried for the two full texts.",
         "says": "Eight routes were tried for two papers the programme needs, and are listed."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "One route had been tried, and the rows were written down as blocked.",
+        "says": "Two sources were recorded as out of reach after one route; one stood in the free archive of its society and the other at its publisher under an open licence."
       }
     ],
     "looked_for": "throughout",

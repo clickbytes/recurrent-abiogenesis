@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.115**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.116**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1258,7 +1258,7 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 
 - **[done in version 5.107]** ~~Its length. The assembled article is about 11,300 words with its tables, on 2 December 2026, where six to eight thousand were aimed at. Sections 5 to 7 are the old companion kept whole, about 3,600 words, and are where it could be shortened; nothing was cut in the pass that wrote it.~~ The old companion's statement is Appendix A of the article; the body is within the length aimed at, and nothing was cut.
 - **[done in part on 2 December 2026]** ~~A print that has been looked at. `python build.py --pdf`, then the pages as images; its main table has seven columns and has not been seen on paper. The printed files in `build/` are from 1 December 2026 and are of the old companion.~~ Printed at version 5.106: 21 pages, 8 tables, none wider than the page. Pages 1, 4, 5 and 6 were looked at as images: the title and contents, and the seven-column table, which runs over three pages with its head repeated and reads. ~~**The other seventeen pages were not looked at.**~~ **Looked at in full on 2 December 2026, after the article was shortened (version 5.108.1):** all 23 pages, as images six to a sheet, for layout and not for wording. One fault was found: the last line of the list of contents stood alone on a second page. The title page was tightened by two sentences and the appendix's title shortened, and the print is now 22 pages with the contents whole on the first, which was looked at again. No table is cut or squeezed.
-- **[done for four of six in version 5.109]** ~~The six rows that rest on the author's second manuscript, each compared with its own source: the figures of two were found in the full text of their source, one was not, and three were not looked for.~~ Four were compared with passages of their sources. **[work]** Those four read through. **[blocked]** The other two: Uwins and others 1998 and Reche and others 2025 have no record at Europe PMC and no text is held.
+- **[done for four of six in version 5.109]** ~~The six rows that rest on the author's second manuscript, each compared with its own source: the figures of two were found in the full text of their source, one was not, and three were not looked for.~~ Four were compared with passages of their sources. **[work]** Those four read through. ~~**[blocked]** The other two: Uwins and others 1998 and Reche and others 2025 have no record at Europe PMC and no text is held.~~ **[done in version 5.116]** Both were reached by a second route and read through, and four cells of their two rows changed.
 - **[work] The supplements of the two papers** (the item of version 5.99).
 - **[work] Sources for the three examples that justify the rule:** the bottle, the dye and the flame are this document's own.
 - **[decide, the author's] Who reads it.** The first specialist who is sent it is to be asked to fill the blind sheet (`python life.py grader`), as decided in version 5.93. Sending it to anyone is the author's.
@@ -1321,3 +1321,10 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 - **[work] The control on the viroids.** The calibration of version 5.111 never asked how often a decoy meets its thresholds; at the loosest one, in the obelisks, 5 to 12 in 100 do.
 - **[work] What the shared stretches are.** A stretch of 40 columns shared by two clusters may be a ribozyme, a gene or an element that moves; nothing was looked at but the count.
 - **[work] Whether the share differs between groups of obelisks,** as it did between two families of viroids.
+
+
+## After the last two rows were read in their sources (version 5.116)
+
+- **[work] The supplement of Reche and others 2025,** where its data are said to be: not fetched, so the sizes quoted are the paper's and were not recomputed.
+- **[for the author] One statement of the second manuscript differs from its source.** Its line 19, at commit `ebf1484`, has reassembly in lake water depending on calcium and iron; the source found it with calcium and, against the control, not with iron (Q-036, version 5.116). Nothing was written to that repository.
+- **[work] Sources marked blocked after one route.** Two were found open by a second. The other items marked blocked in this file were not gone through again in this pass.
