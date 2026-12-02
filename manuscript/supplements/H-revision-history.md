@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.185
+
+| Change | Cut |
+| --- | --- |
+| **The cohort fetch failed at eight files at a time and is repaired.** The archive closed connections early without an error and then refused with 403; most files failed after four tries, and the process was stopped at once. The fetch now resumes with a range request tied to the file's ETag, tests the MD5 of the whole and discards a file that fails it, waits five minutes at a refusal, and runs three files at a time. Its self-test gained three cases on a local server that cuts a file short, serves ranges and refuses once, and the script's has fifteen. No kept read was opened and nothing was counted | neutral |
+
 #### Version 5.184
 
 | Change | Cut |

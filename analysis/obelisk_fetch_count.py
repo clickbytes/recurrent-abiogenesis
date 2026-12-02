@@ -43,7 +43,7 @@ API and ftp.sra.ebi.ac.uk over HTTPS. Needs gzip and grep on the path. The read 
                                                              an exact 31-mer of either goes to
                                                              obelisk-appearance/reads-cohort/matching/. It counts nothing;
                                                              which element a kept read holds is told afterwards.
-    python analysis/obelisk_fetch_count.py --element both --workers 8 --work DIR --metatranscriptomes
+    python analysis/obelisk_fetch_count.py --element both --workers 3 --work DIR --metatranscriptomes
                                                              the whole cohort of 762 runs (version 5.183); a run done is skipped on a
                                                              restart, so the same command resumes it; --workers is how many files at a time
     python analysis/obelisk_fetch_count.py --self-test       a constructed file, labelled as such
@@ -59,6 +59,7 @@ import sys
 import tempfile
 import threading
 import time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
@@ -158,24 +159,74 @@ def jobs_of(report):
     return out
 
 
-def fetch(url, path, md5_archive, log):
-    for attempt in range(4):
-        digest, n = hashlib.md5(), 0
+def md5_of(path):
+    h = hashlib.md5()
+    with open(path, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def fetch(url, path, md5_archive, log, size=None, tries=40, pause=lambda s: time.sleep(s)):
+    """The whole file into `path`, resumed after a drop, and given back only if its MD5 is the archive's.
+
+    The first version fetched each file in one piece and never resumed, after a resumed download in version 5.18
+    gave a right size and a wrong MD5. On 2 December 2026, with eight files at a time, the archive closed
+    connections early and without an error in 4 attempts of 10, so that most files failed whole, and answered
+    403 when asked too often. So: a drop is resumed with a range request that carries the ETag of the file, so that
+    the archive refuses a range of a changed file; the answer must be 206 and begin where the file ends; the MD5 of
+    the whole is the test, and a file that fails it is thrown away and fetched again from nothing. A refusal (403,
+    429, 503) waits five minutes and does not count against the file's tries.
+    Returns (bytes, md5) or (None, None)."""
+    name = os.path.basename(path)
+    etag = None
+    if os.path.exists(path):
+        os.remove(path)          # a partial file of an earlier run is not trusted
+    attempt = 0
+    while attempt < tries:
+        have = os.path.getsize(path) if os.path.exists(path) else 0
+        headers = dict(UA)
+        if have and etag:
+            headers["Range"] = "bytes=%d-" % have
+            headers["If-Range"] = etag
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r, open(path, "wb") as out:
-                while True:
-                    chunk = r.read(1 << 20)
-                    if not chunk:
-                        break
-                    out.write(chunk)
-                    digest.update(chunk)
-                    n += len(chunk)
-            if digest.hexdigest() == md5_archive:
-                return n, digest.hexdigest()
-            log("MD5 differs for %s, attempt %d: %s against the archive's %s, %d bytes" % (os.path.basename(path), attempt + 1, digest.hexdigest(), md5_archive, n))
-        except Exception as e:  # a dropped connection is retried whole, never resumed
-            log("fetch of %s failed, attempt %d: %s" % (os.path.basename(path), attempt + 1, e))
-        time.sleep(10)
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=120) as r:
+                etag = r.headers.get("ETag") or etag
+                if "Range" in headers and r.status == 206 and (r.headers.get("Content-Range") or "").startswith("bytes %d-" % have):
+                    mode = "ab"
+                else:
+                    mode, have = "wb", 0          # the archive sent the whole file, or something other than the range asked for
+                with open(path, mode) as out:
+                    for chunk in iter(lambda: r.read(1 << 20), b""):
+                        out.write(chunk)
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429, 503):
+                log("%s: the archive answered %d; waiting five minutes" % (name, e.code))
+                pause(300)
+                continue
+            attempt += 1
+            log("fetch of %s failed, attempt %d: HTTP %d" % (name, attempt, e.code))
+            pause(min(60, 5 * attempt))
+            continue
+        except Exception as e:
+            attempt += 1
+            log("fetch of %s failed, attempt %d, %d bytes held: %s" % (name, attempt, os.path.getsize(path) if os.path.exists(path) else 0, e))
+            pause(min(60, 5 * attempt))
+            continue
+        got = os.path.getsize(path)
+        if size is not None and got < size:
+            attempt += 1
+            log("%s ended early at %d of %d bytes, attempt %d; resuming" % (name, got, size, attempt))
+            pause(5)
+            continue
+        digest = md5_of(path)
+        if digest == md5_archive:
+            return got, digest
+        attempt += 1
+        log("MD5 differs for %s, attempt %d: %s against the archive's %s, %d bytes; thrown away and fetched again from nothing" % (name, attempt, digest, md5_archive, got))
+        os.remove(path)
+        etag = None
+        pause(5)
     return None, None
 
 
@@ -220,7 +271,7 @@ def run_all(work, runs, name="alpha", workers=4):
         if os.path.exists(out) and os.path.exists(marker):
             return
         gz = os.path.join(work, "%s_%s.fastq.gz" % (run, mate))
-        got, digest = fetch(url, gz, md5, log)
+        got, digest = fetch(url, gz, md5, log, size)
         if got is None:
             log("FAILED to fetch %s_%s" % (run, mate))
             return
@@ -240,6 +291,61 @@ def run_all(work, runs, name="alpha", workers=4):
         list(pool.map(job, jobs))
     log("finished")
     print("See %s and %s. Add the rows to files.tsv and the runs to obelisk_read_count.py." % (tsv, os.path.join(work, "progress.log")))
+
+
+def fetch_self_test():
+    """A local server that supports ranges and cuts the first answer short, and one that refuses once. Returns (a note, resumed, mismatch given up, refusal waited)."""
+    import http.server
+    payload = bytes((i * 7) % 251 for i in range(300000))
+    state = {"cut": True, "refuse": True, "mode": "ok", "ranges": []}
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+        def do_GET(self):
+            if self.path == "/refuse" and state["refuse"]:
+                state["refuse"] = False
+                self.send_response(403)
+                self.end_headers()
+                return
+            body = payload if self.path in ("/ok", "/refuse") else payload[::-1]
+            start = 0
+            rng = self.headers.get("Range")
+            if rng and self.headers.get("If-Range") == "\"v1\"":
+                start = int(rng.split("=")[1].rstrip("-"))
+                state["ranges"].append(start)
+                self.send_response(206)
+                self.send_header("Content-Range", "bytes %d-%d/%d" % (start, len(body) - 1, len(body)))
+            else:
+                self.send_response(200)
+            self.send_header("ETag", "\"v1\"")
+            self.send_header("Content-Length", str(len(body) - start))
+            self.end_headers()
+            chunk = body[start:]
+            if self.path == "/ok" and state["cut"] and start == 0:
+                state["cut"] = False
+                self.wfile.write(chunk[:100000])
+                self.wfile.flush()
+                self.close_connection = True
+                return
+            self.wfile.write(chunk)
+
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    base = "http://127.0.0.1:%d" % server.server_address[1]
+    md5 = hashlib.md5(payload).hexdigest()
+    waits = []
+    with tempfile.TemporaryDirectory() as d:
+        notes = []
+        got, digest = fetch(base + "/ok", os.path.join(d, "a.gz"), md5, notes.append, len(payload), pause=lambda s: None)
+        resumed = got == len(payload) and digest == md5 and state["ranges"] == [100000]
+        got2, _ = fetch(base + "/wrong", os.path.join(d, "b.gz"), md5, notes.append, len(payload), tries=3, pause=lambda s: None)
+        mismatch = got2 is None and not os.path.exists(os.path.join(d, "b.gz")) and sum(1 for n in notes if "MD5 differs" in n) == 3
+        got3, _ = fetch(base + "/refuse", os.path.join(d, "c.gz"), md5, notes.append, len(payload), tries=1, pause=waits.append)
+        refusal = got3 == len(payload) and waits == [300]
+    server.shutdown()
+    return ("bytes %s" % state["ranges"], resumed, mismatch, refusal)
 
 
 def self_test():
@@ -266,8 +372,12 @@ def self_test():
     delta_seeds, delta_dir = element("delta")
     both_seeds, both_dir = element("both")
     cohort = whole_cohort()
+    fetched = fetch_self_test()
     parsed = parse_reports("run_accession\tfastq_ftp\tfastq_bytes\tfastq_md5\tread_count\nSRR1\thost/SRR1_1.fastq.gz;host/SRR1_2.fastq.gz\t5;6\tm;n\t9\nSRR2\thost/SRR2.fastq.gz\t7\tq\t3\n")
-    checks = [("the whole cohort named in one word is the 762 metatranscriptomic runs, each once", len(cohort) == 762 and len(set(cohort)) == 762 and all(r.startswith("SRR") for r in cohort)),
+    checks = [("a file that the archive cuts short, once, without an error, is resumed by a range request and arrives with the right MD5 (%s)" % fetched[0], fetched[1]),
+              ("a file whose MD5 is not the archive's is thrown away, fetched again from nothing, and given up after the tries", fetched[2]),
+              ("a refusal (403) waits and does not count against the file's tries", fetched[3]),
+              ("the whole cohort named in one word is the 762 metatranscriptomic runs, each once", len(cohort) == 762 and len(set(cohort)) == 762 and all(r.startswith("SRR") for r in cohort)),
               ("a whole project's report is read once into one row for each run, and a run given there needs no request of its own",
                sorted(parsed) == ["SRR1", "SRR2"] and file_report("SRR2", parsed) is parsed["SRR2"] and len(jobs_of(parsed["SRR1"])) == 2),
               ("both elements at once: the seeds are the union of the two and the folder is its own",
