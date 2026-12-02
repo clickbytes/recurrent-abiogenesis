@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.195
+
+| Change | Cut |
+| --- | --- |
+| **The main line had been without corrections made on a branch on 1 December 2026.** `research/sampling-phase-and-object-records`, based on version 5.61, is merged. Clue 11.6 gives its source's own figure, a mean generation time rising from months to tens of years over 0 to 7 m, where it said tens to hundreds of years; Section 25 no longer reads three half-lives as a measured coupling, because dilution changes the chemical matrix as well as microbial abundance. Of 81 clues the statement is now found for 48 and found in part for 30 | against |
+| **Q-026 was answered in version 5.156 without the branch's correction, and its third reason is too strong.** The ceiling on detection it tabulates is for a product made at one moment; averaged over release times it is 0.049 at weekly sampling where the table gives 1.44e-09. Said beside the table and left as a correction owed | against |
+| The branches are one line: `integration/unify-research` (versions 5.188 and 5.189) and the cryoconite simulations (5.190 to 5.194) were merged first, three branches with nothing of their own were deleted, and the well analysis of Q-005, the marine-gel analyses and the `sampling-cadence` model came in with this merge | neutral |
+
 #### Version 5.194
 
 | Change | Cut |
@@ -3381,7 +3389,59 @@ The method is mature: activity labelling with sorting and sequencing raised the 
 
 #### Discussion
 
-Step 8 has named no method since version 1.5. Activity labelling followed by sorting, in any of its established forms, counts particles that take up label and compares that count with the number that yield sequence. The difference is the blind spot of Line 6, measured rather than argued. **Verdict: the method exists and the paper's complaint was wrong.** Version 1.5 said step 8 named no method, and versions through 2.2 repeated it. Activity labelling followed by sorting and sequencing is established: in soil it raised the estimate of the translationally active fraction to 25 to 70 percent of cells against earlier figures of 0.1 to 2 percent, the active fraction proved to be a taxonomic subset of the whole, and the approach has now been extended to the virosphere. The paper's point survives in one form only: these studies compare activity with read *abundance* within known taxa, and none reports the quantity Line 6 needs, which is the count of labelled particles yielding no assignable reads at all. That is a re-analysis of data already collected, not a new experiment.
+Step 8 has named no method since version 1.5. Activity labelling followed by sorting, in any of its established forms, counts particles that take up label and compares that count with the number that yield sequence. The difference is the blind spot of Line 6, measured rather than argued. **Verdict: the method exists and the paper's complaint was wrong.** Version 1.5 said step 8 named no method, and versions through 2.2 repeated it. Activity labelling followed by sorting and sequencing is established: in soil it raised the estimate of the translationally active fraction to 25 to 70 percent of cells against earlier figures of 0.1 to 2 percent, the active fraction proved to be a taxonomic subset of the whole, and the approach has now been extended to the virosphere. The paper's point survives in one form only: these studies compare activity with read *abundance* within known taxa, and none reports the quantity Line 6 needs, which is the count of labelled particles yielding no assignable reads at all. ~~That is a re-analysis of data already collected, not a new experiment.~~
+
+#### Archive check, 1 December 2026
+
+In the soil BONCAT study the authors sorted groups of 35,000–75,000 cells. A library corresponds to a sorted fraction. That library cannot identify which labelled cell contributed no reads. The 25–70% figure describes the maximum active fraction of extractable cells in the two soils. [Couradeau et al., methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6591230/)
+
+Munson-McGee et al. provide a closer match. Supplementary Table 3 gives one well identifier, an estimated respiration rate, a raw read count and multiple taxonomic results per listed single amplified genome. Using the three Gulf of Maine dates in Fig. 2c–e, the Bigelow dock, same-day sorting, the one-cell RSG gate and a strict point-estimate threshold of 0.004 fmol oxygen per cell per hour gives the following counts. Values below the threshold and unlisted wells are outside the last three columns. [Primary study](https://doi.org/10.1038/s41586-022-05505-3) · [Input and reproduction](../analysis/README.md)
+
+| Collection date | Listed RSG one-cell wells | Above threshold | Zero raw reads above threshold | GTDB unclassified above threshold | Of those, CheckM assigns a kingdom | Further kingdom assignments by SSU |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2018-10-30 | 282 | 254 | 0 | 38 | 15 | 0 |
+| 2019-04-02 | 274 | 274 | 0 | 55 | 25 | 2 |
+| 2019-07-09 | 277 | 239 | 0 | 51 | 19 | 2 |
+
+Of the 833 listed same-day wells, 767 exceed the respiration threshold. All 767 have raw reads. GTDB labels 144 assemblies unclassified. CheckM assigns a bacterial or archaeal kingdom in 59 of those 144, and the small-subunit rRNA fields assign a kingdom in 4 further wells. The remaining 81 have reads, with no kingdom recovered by this rule. This is classification of assemblies and marker genes. The study also lists 271 wells from the October sample sorted two days later (plate AH-580). Counting the collection date alone would nearly double the October denominator; the script reports that plate separately. [Workbook and exact counts](../analysis/README.md)
+
+The [OSF deposit](https://osf.io/r2un6/) links archives of metagenomes, metatranscriptomes and single-cell assembled contigs. Its public file inventory inspected on 1 December 2026 lists those three archives and no separate all-well sorting ledger. To count zero-read outcomes among *all* eligible cells requires the original sort manifest with the status of each well, including sequencing attempts, discarded wells and failures. Missing identifiers alone cannot distinguish those outcomes. Q-005 remains open for that denominator.
+
+#### Sequence recovery in the 81 unresolved wells
+
+**Prediction recorded before inspecting the length distributions, 1 December 2026.** Among the published above-threshold same-day wells, the group left without a kingdom by the existing rule will have a smaller median assembly length than the classified group on each of the three dates. One date with an equal or larger median counts against this prediction. Compare read counts alongside assembly lengths and count unresolved wells on either side of 100,000 bp, the scale of the authors' archive split. These are exploratory checks on recorded sequence recovery.
+
+The prediction held on all three dates. The table uses the same archived workbook, activity threshold and classification rule as above. Each median is calculated across individual wells within its date and group. The delayed October plate is excluded.
+
+| Date | Group | Wells | Median assembly (bp) | Median raw reads | Assemblies ≥100,000 bp |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 2018-10-30 | Classified | 231 | 791,831 | 2,963,617 | 227 |
+| 2018-10-30 | Unresolved | 23 | 183,041 | 419,779 | 17 |
+| 2019-04-02 | Classified | 246 | 946,327 | 3,225,094.5 | 242 |
+| 2019-04-02 | Unresolved | 28 | 136,143 | 389,929 | 17 |
+| 2019-07-09 | Classified | 209 | 841,266 | 2,994,735 | 207 |
+| 2019-07-09 | Unresolved | 30 | 172,776.5 | 456,284 | 22 |
+
+The unresolved group had shorter assemblies and fewer raw reads on every date. Sequence recovery is therefore a competing explanation for some failures to classify. A simple size cutoff still leaves 56/81 unresolved wells (69.1%) at or above 100,000 bp, compared with 676/686 classified wells (98.5%). This threshold describes the distribution. It does not certify genome completeness or taxonomic novelty. [Primary study and archive policy](https://doi.org/10.1038/s41586-022-05505-3) · [Reproduction command and workbook](../analysis/README.md)
+
+#### Same-day comparison at similar sequence recovery
+
+Before running this comparison we predicted that at least half the 81 unresolved wells would have a classified counterpart from the same day within a factor of 1.25 on both assembly length and raw read count. Fewer than 41 eligible wells would overturn that prediction. The primary comparison uses the nearest eligible control, minimizing the larger absolute log ratio across the two measurements. Ties are settled by well name. Controls may be reused, so report distinct controls by day. Factors of 1.10 and 1.50 are sensitivity checks. In matched wells distinguish a reported absence of a small-subunit (SSU) region from a region without classification. As a separate indicator of assembly fragmentation, compare the longest contig as a fraction of total assembly length. This archive comparison is descriptive.
+
+**55 of the 81 unresolved wells (67.9%) had a comparable classified well**, exceeding the predicted minimum of 41. For each measure the larger value could be at most 1.25 times the smaller one. Tightening that limit to 1.10 left 25 eligible wells (30.9%). Widening it to 1.50 admitted 66 (81.5%). The marker and contig results below apply to the 55 pairs at the original limit. [Rule recorded before the calculation](https://github.com/clickbytes/recurrent-abiogenesis/commit/a7309b38a833009dce3f4ad95193345abdd9e0d8) · [Workbook and pair identifiers](../analysis/README.md)
+
+| Collection and sort date | Unresolved wells | With a control at 1.10 | At 1.25 (primary) | At 1.50 | Distinct primary controls |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2018-10-30 | 23 | 9 | 17 | 20 | 13 |
+| 2019-04-02 | 28 | 9 | 17 | 22 | 13 |
+| 2019-07-09 | 30 | 7 | 21 | 24 | 16 |
+| Total | 81 | 25 | 55 | 66 | 42 |
+
+The archive records “no SSU regions found” in 54 of the 55 unresolved wells. In the remaining well it records “no SSUs were classified.” Among the 42 distinct controls, 27 had the first label, seven had the second and eight had an SSU assignment. All 42 had a taxonomic assignment from GTDB or CheckM. Counting a reused control once per pair gives 37, nine and nine, respectively. SSU assignment is itself part of the rule for selecting unresolved wells, so this comparison cannot independently estimate its effect on classification. It does show how often a classified well lacks a recovered SSU region.
+
+The longest contig accounted for a median 21.15% of the assembly in the unresolved wells and 15.85% in their paired controls, counting controls once per pair. Its share was larger in the unresolved well in 36 pairs and smaller in 19. The median within-pair difference was +4.68 percentage points. This measure leaves genome completeness and recovery of particular genes undetermined.
+
+For Q-005 the remaining gap is specific. We can now identify wells that yielded reads and remained unclassified alongside wells with similar sequence recovery that did receive an assignment. The fraction of active cells yielding zero reads still requires a record of every attempted well, including failures. These data provide no estimate of the frequency of independent origins.
 
 #### Steps
 
@@ -3391,7 +3451,7 @@ Step 8 has named no method since version 1.5. Activity labelling followed by sor
 
 #### Caveat
 
-Published studies compare activity with read abundance within known taxa. The quantity this line needs is the count that yields no assignable reads at all.
+A genome classifier labels an assembly. Counting reads with no assignment requires read-level results. A raw count of zero additionally requires a recorded sequencing attempt.
 
 **Added in version 5.23.** The figure this question quotes is for the *translationally* active fraction. A label that reads the making of protein marks only what translates, and what translates has a ribosome. So the count as posed measures established cells that sequencing misses, which is Line 6's claim about our instruments, and it cannot show a system without the common machinery, which is what the author's claims about slow or unfinished reproduction need. That takes the second step above, and it is why the slowness test proposed in Q-036 does not rest on this count.
 
@@ -3489,11 +3549,13 @@ A curve of origination and establishment against biological density, measured wi
 
 #### Where it stands
 
-Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in natural, diluted and artificial water.
+Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in 50% natural, 1% natural and artificial seawater (22 °C, light).
 
 #### Discussion
 
-Section 8.3 argues both ways and does not resolve it: the biosphere supplies nucleotides, polymerases and compartments, and it also eats. The experiment of Section 20 confounds them. A graded series of settings, from sterile brine through hot sediment to biofilm, with the same detector throughout, would separate supply from predation, and the shape of the curve is the answer. **Verdict: open, with both factors now partly measured and the product still unmeasured (Supplement I).** Supply and loss have primary values in the literature, listed in Section 25.2, including one measured gradient of RNA loss against microbial density — half-lives of 5.72, 18.71 and 30.70 hours across natural, diluted and artificial water. What no study reports is a rate of origination *and establishment* against biological density, even through a calibrated proxy for the same event. Darwin's remark is the only statement about consumption of material formed now and it is qualitative; one planetary-scale model carries a building-block availability term and estimates nothing contemporary. The audit also shows the question is harder than posed: the two factors are not separable from their product, and the multiplicative form cannot represent a route that exists only because the biosphere does (Section 25.2).
+Section 8.3 argues both ways and does not resolve it: the biosphere supplies nucleotides, polymerases and compartments, and it also eats. The experiment of Section 20 confounds them. A graded series of settings, from sterile brine through hot sediment to biofilm, with the same detector throughout, would separate supply from predation, and the shape of the curve is the answer. **Verdict: open, with both factors now partly measured and the product still unmeasured (Supplement I).** Supply and loss have primary values in the literature, listed in Section 25.2, including one measured gradient of RNA loss against microbial density — half-lives of 5.72, 18.71 and 30.70 hours across 50% natural, 1% natural and artificial seawater (22 °C, light). What no study reports is a rate of origination *and establishment* against biological density, even through a calibrated proxy for the same event. Darwin's remark is the only statement about consumption of material formed now and it is qualitative; one planetary-scale model carries a building-block availability term and estimates nothing contemporary. The audit also shows the question is harder than posed: the two factors are not separable from their product, and the multiplicative form cannot represent a route that exists only because the biosphere does (Section 25.2).
+
+**1 December 2026.** Dilution alters microbial density and dissolved chemistry together. Section 25.2 now reports the marker half-lives as a joint response to these changes.
 
 #### Steps
 
@@ -4275,13 +4337,15 @@ With probability *p* of a transition per episode and *q* the chance of recognisi
 
 Two things to carry from it. A field pilot of a single season is **two orders of magnitude short** of bounding anything at the 0.1 level, which is worth knowing before the season rather than after. And for a class whose detectability is unknown the calculation gives no bound at all, which is the same limitation as everywhere else in this question — the difference is that here *q* can be measured in advance, by the blinded calibration set Q-031 specifies.
 
-#### Version 5.0: the limit is q, not V·T, and the numbers were already here
+#### Sampling phase and the meaning of the version 5.0 calculation
 
-Every exposure in this question has been read as a volume-and-time problem. For an unmaintained product it is not. The three half-lives the audit of version 2.6 recorded for a free ribosomal RNA fraction — 5.72 hours in natural water, 18.71 diluted, 30.70 artificial — put a ceiling on q that no instrument can raise: **0.055 at daily sampling and 1.4 × 10⁻⁹ at weekly, in natural water.**
+~~Every exposure in this question has been read as a volume-and-time problem. For an unmaintained product it is not. The three half-lives the audit of version 2.6 recorded for a free ribosomal RNA fraction — 5.72 hours in natural water, 18.71 diluted, 30.70 artificial — put a ceiling on q that no instrument can raise: 0.055 at daily sampling and 1.4 × 10⁻⁹ at weekly, in natural water.~~
 
-Against a required q of 5.5 to 219, the shortfall at weekly sampling is about **4 × 10⁹**. Q-026b's answer therefore understated the case: the published searches are not merely too small. For a product that is not yet propagating they could not have worked, and this question has already recorded that where q is zero for a class, no finite bound exists for it.
+~~Against a required q of 5.5 to 219, the shortfall at weekly sampling is about 4 × 10⁹. Q-026b's answer therefore understated the case: the published searches are not merely too small. For a product that is not yet propagating they could not have worked, and this question has already recorded that where q is zero for a class, no finite bound exists for it.~~
 
-Three things follow. The design problem is **sampling interval before volume**, which reverses the order a field or survey proposal would naturally take. The one setting where the project has no figure at all is sediment, where a beginning is most often proposed. And a replicating lineage is maintained against decay, so this bounds detection of the transition and not of its product once established — the window the hypothesis most needs.
+~~Three things follow. The design problem is sampling interval before volume, which reverses the order a field or survey proposal would naturally take. The one setting where the project has no figure at all is sediment, where a beginning is most often proposed. And a replicating lineage is maintained against decay, so this bounds detection of the transition and not of its product once established — the window the hypothesis most needs.~~
+
+**Correction, 1 December 2026.** The old table gave the remaining marker signal at a fixed age. The same 5.72-hour marker half-life gives 0.04912 at weekly sampling averaged over uniform release times. Threshold, recovery, the distribution of release times and correct attribution are still unmeasured for an origin. Volume and time constrain the rate through effective exposure. The five scenarios above are too small to exclude one event per litre-year even with perfect detection. See Section 9.1 and `analysis/exposure.py`.
 
 #### The exposure of every search held, published and proposed, and the bound it gives (version 5.156)
 
@@ -4313,6 +4377,8 @@ None could bound one event per litre-year at any efficiency. The surveys of unas
 | artificial, 30.70 h | 0.978 | 0.582 | 0.0225 | 8.71e-08 |
 
 So a chamber left for years and opened once has, for anything unmaintained, a *q* that is zero for every purpose: step 10 as written can find a lineage that keeps itself going, and can bound nothing about products that do not.
+
+**Said at the merge of 2 December 2026 (version 5.195), and not repaired here.** This section was written in version 5.156 on a line that did not hold the correction of 1 December above. The table is the share left of a product made at one moment and sampled that long afterwards. For products released at times spread evenly over the wait, the share left on average is (1 − e^(−λT))/(λT): 0.049 for the 5.72-hour half-life at weekly sampling, the correction's figure, where the table's row gives 1.44e-09; for a wait of a year it is about 0.0009. *Zero for every purpose* is therefore too strong as it stands: it holds for a product made at the start of the wait and not for one made near its end. **A correction owed, in a pass of its own.**
 
 **The bound, or its absence.** No finite upper bound on the rate at which replication begins can be stated from any search published or proposed here. The published ones need a detection probability of 5.5 to 219; none of them looked for the event in question, their end point being a sequence and not an acquisition of the capacity to be copied; and for unmaintained products the loss rate takes *q* to nothing at any sampling interval longer than a few half-lives. The absence is the result.
 
@@ -4948,6 +5014,12 @@ So the honest statement of what this question is for: it looks for the **rung be
 
 Either answer bears on Q-029, which asks what distinguishes a beginning from the permitting of a capacity that already existed. A non-biological object that keeps an organisation through material turnover is the cleanest test case that question could have, because nothing in it can be a lineage.
 
+#### Adhesion and the age of the same material, 1 December 2026
+
+The Yamada et al. survey measured size and mechanical properties of 368 field particles. Part 1 of the archive identifies each instrument file as a scan and each directory by its acquisition date. Neither field gives the age of adhesive polymer in the scanned particle. The [archive README](https://zenodo.org/records/18847016/files/README.txt) specifies AFM image data, with no linked pulse label. This was an inventory check, with no reanalysis of the instrument files. [Primary study](https://doi.org/10.1029/2026GL122474)
+
+A closer comparison comes from live *Craspedostauros australis*. The authors measured 3.58 nN for the outer mucilage and observed active secretion after removal of surface material. This provides a known producer and a local renewal event. The abstract does not link that force to the age of material in the newly secreted patch. The decisive archival unit would be a mapped patch before removal and after secretion with its paired force curves and a bound on residual active material. If the residue can account for the force, that observation does not require renewal of adhesion. Search terms included `diatom adhesive newly secreted mucilage force AFM live secretion old new polymer`. Reading level: primary abstract for this study. [Higgins et al.](https://pubmed.ncbi.nlm.nih.gov/12022272/)
+
 #### Steps
 
 - [x] A literature pass for single-particle and single-microgel activity tracked across material exchange, with the queries recorded (version 5.171: two passes, the archived one of 30 November and six queries of this version; none follows a single object)
@@ -5034,21 +5106,23 @@ That term suppresses the rate at which a beginning would ever be **observed**. T
 
 #### What the project already held and had not used
 
-The audit of version 2.6 recorded three measured half-lives for a free RNA fraction — ribosomal RNA against microbial density, **5.72 hours in natural water, 18.71 diluted, 30.70 artificial** — and used them for the loss side of a curve in Section 25.2 and for nothing else. The same audit recorded that no half-life has ever been found for a free RNA fraction in natural sediment, and that absence still stands.
+~~The audit of version 2.6 recorded three measured half-lives for a free RNA fraction — ribosomal RNA against microbial density, 5.72 hours in natural water, 18.71 diluted, 30.70 artificial — and used them for the loss side of a curve in Section 25.2 and for nothing else. The same audit recorded that no half-life has ever been found for a free RNA fraction in natural sediment, and that absence still stands.~~
 
-Those numbers answer a second question immediately, and `analysis/exposure.py` computes it: **they put a ceiling on the detection probability *q*** for any product that is not maintained, which is exactly what a newly competent molecule is before it propagates.
+~~Those numbers answer a second question immediately, and `analysis/exposure.py` computes it: they put a ceiling on the detection probability *q* for any product that is not maintained, which is exactly what a newly competent molecule is before it propagates.~~
 
-| Half-life | 1 hour | 24 hours | 7 days | 30 days |
+| Marker half-life, fixed age | 1 hour | 24 hours | 7 days | 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| 5.72 h, natural water | 0.886 | 0.0546 | 1.44 × 10⁻⁹ | 1.28 × 10⁻³⁸ |
-| 18.71 h, diluted | 0.964 | 0.411 | 0.00198 | 2.6 × 10⁻¹² |
+| 5.72 h, 50% seawater | 0.886 | 0.0546 | 1.44 × 10⁻⁹ | 1.28 × 10⁻³⁸ |
+| 18.71 h, 1% seawater | 0.964 | 0.411 | 0.00198 | 2.6 × 10⁻¹² |
 | 30.70 h, artificial | 0.978 | 0.582 | 0.0225 | 8.71 × 10⁻⁸ |
 
-The required *q* for published searches ran from **5.5 to 219**, where 1 is the largest a probability can be. The **achievable** *q* in natural water is 0.055 at daily sampling and 1.4 × 10⁻⁹ at weekly. So the shortfall for an unmaintained product is about **4 × 10⁹**, not a factor of a few hundred — and this paper has already recorded that where *q* is zero for a class of systems, a search yields **no finite bound for that class at all.**
+~~The required *q* for published searches ran from 5.5 to 219, where 1 is the largest a probability can be. The achievable *q* in natural water is 0.055 at daily sampling and 1.4 × 10⁻⁹ at weekly. So the shortfall for an unmaintained product is about 4 × 10⁹, not a factor of a few hundred — and this paper has already recorded that where *q* is zero for a class of systems, a search yields no finite bound for that class at all.~~
 
-That is a sharper form of Q-026's result. The published searches do not fail because their volumes are small. For a transient product they could not have worked.
+~~That is a sharper form of Q-026's result. The published searches do not fail because their volumes are small. For a transient product they could not have worked.~~
 
-**The scope, stated before anyone over-reads it.** A replicating lineage is maintained against decay and is not bounded this way; the ceiling applies to a product that is not yet propagating. Which is the window the hypothesis most needs to see into, so the limitation is in the worst possible place rather than a technicality.
+~~The scope, stated before anyone over-reads it. A replicating lineage is maintained against decay and is not bounded this way; the ceiling applies to a product that is not yet propagating. Which is the window the hypothesis most needs to see into, so the limitation is in the worst possible place rather than a technicality.~~
+
+**Correction, 1 December 2026.** Endo et al. measured the day-one change in extracellular ribosome marker signal. The table extrapolates first-order loss to fixed ages. At a uniformly distributed age from zero to one week the first row implies a mean remaining fraction of 0.04912. The data establish neither the fraction of origin events detected nor the time a sediment particle retains a function. The full-water and filtrate comparison of Zhong et al. concerns persistence of another extracellular rRNA preparation. The matched loss of a specific functional carrier in sediment remains open. [Endo et al., Table 1](https://doi.org/10.1111/1462-2920.70164) · [Zhong et al.](https://doi.org/10.1038/s41396-022-01327-3)
 
 #### A second thing it explains, which the sequence horizon does not
 
@@ -5070,12 +5144,14 @@ Removal is a different mechanism for the same absence, and **no amount of sequen
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
 - [x] The *q* ceiling written into Q-026's statement of what a search can bound (version 5.156)
 - [x] The slowest copying a setting allows, computed from its loss rate by `analysis/exposure.py` for the three half-lives held and for any the literature pass finds (added in version 5.23; the section of that version below) (version 5.156, for the three held: 5.7 hours for a doubling in natural water, about 13 days at most for a thousand copies; the literature pass has not been made)
+- [x] Marker identity, media and first-day interval checked against Endo et al., Table 1 (1 December 2026).
+- [x] Q-026 distinguishes fixed-age signal, sampling phase and detection probability (1 December 2026).
 
 #### Caveat
 
 Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument.
 
-And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the setting a beginning would occur in. They are the only measured figures this project has, which is the point, and also the reason not to build much on them.
+~~And the *q* ceiling is computed from three half-lives for ribosomal RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the setting a beginning would occur in. They are the only measured figures this project has, which is the point, and also the reason not to build much on them.~~
 
 #### Added in version 5.23: the same loss rate limits how rarely a thing can copy itself
 
@@ -5083,7 +5159,7 @@ From the assessment of seven claims kept as `sources/audit/assessment-2026-12-01
 
 The author's claim that some systems reproduce very rarely is therefore not free. A unit that is not maintained is lost at the rate of its setting, and a line of such units grows only if each leaves more than one copy before it is lost. If a unit waits a time *T* and then leaves *b* copies, and the half-life of an unmaintained unit there is *h*, the line persists only when *b* · 2^(−*T*/*h*) is greater than 1: the wait cannot be longer than *h* · log₂ *b*, which for a doubling is the half-life itself. Nothing has been computed from this yet; it is the step above.
 
-**What it does to the claim.** Rare reproduction is open only in a setting whose loss is slower still, or for a unit that is maintained, which is to say already on the step of the axis after formation (D-0030). The three half-lives this project holds are 5.72 to 30.70 hours, for ribosomal RNA in water, and it holds none for sediment, for a mineral surface or for any other setting where slow copying could be proposed. So the gap is the one this question already names, a loss rate where a beginning is proposed, and it now carries a second consequence beside the ceiling on *q*.
+**What it does to the claim.** For a binary division after a fixed wait, long-term growth in the model requires a half-life exceeding the wait. A larger brood changes that condition. The three half-lives this project holds are 5.72 to 30.70 hours, for ribosomal RNA in water, and it holds none for sediment, for a mineral surface or for any other setting where slow copying could be proposed. The loss rate of the proposed functional unit remains unmeasured. Its contribution to population persistence also depends on offspring number, as in the model above. Q-026 distinguishes marker survival from detection probability.
 
 **What it does not do.** It is no evidence that anything copies itself slowly anywhere. It says where such a thing could last long enough to be looked for.
 

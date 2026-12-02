@@ -154,7 +154,7 @@
   "id": "N-11",
   "file": "manuscript/25-a-model-of-the-rate.md",
   "section": "25.2",
-  "text": "5.72, 18.71 and 30.70 hours",
+  "text": "5.72 h in 50% natural seawater, 18.71 h in 1% natural seawater and 30.70 h in artificial seawater",
   "origin": "source",
   "source": "Endo et al. 2025, doi 10.1111/1462-2920.70164",
   "read_by": "here",
@@ -164,23 +164,23 @@
    "sources/abstracts/numbers-2026-12-01.json",
    "sources/audit/results_1.md"
   ],
-  "note": "Compared in version 5.35 with Table 1 of the full text of `endo2025`, retrieved for this pass. All three are there, as half-lives of 5.72, 18.71 and 30.70 h for 50% natural seawater, 1% natural seawater and artificial seawater in the 22 °C incubation in the light. The same table gives 8.66, 47.46 and 62.07 h for the 10 °C incubation in the dark, which the section does not use."
+  "note": "Compared in version 5.35 with Table 1 of the full text of `endo2025`, retrieved for this pass. All three are there, as half-lives of 5.72, 18.71 and 30.70 h for 50% natural seawater, 1% natural seawater and artificial seawater in the 22 °C incubation in the light. The same table gives 8.66, 47.46 and 62.07 h for the 10 °C incubation in the dark, which the section does not use. Integration follow-up. The corrected wording in Section 25.2 identifies all three treatments."
  },
  {
   "id": "N-12",
   "file": "manuscript/25-a-model-of-the-rate.md",
   "section": "25.2",
-  "text": "followed in natural water, in a tenth of that water and in artificial water",
+  "text": "added purified ribosomes to 50% natural seawater, 1% natural seawater and artificial seawater",
   "origin": "source",
   "source": "Endo et al. 2025, doi 10.1111/1462-2920.70164",
   "read_by": "here",
   "level": "full text",
-  "state": "differs",
+  "state": "found",
   "compared_with": [
    "sources/abstracts/numbers-2026-12-01.json",
    "sources/audit/results_1.md"
   ],
-  "note": "Compared in version 5.35 with the full text of `endo2025`. **The treatments were not natural water and a tenth of it.** The seawater was \"subsequently diluted with artificial seawater\" \"to concentrations of 50% and 1%\", so the first value is for half-strength natural water and the second for one hundredth of it, not a tenth. And what was followed was not a native free marker: \"The purified ribosomes from E. coli strain B\" were added to every bottle, and the bottles were \"incubated for 24 h\". The audit gives the 50% and the 1%, and the section does not."
+  "note": "Compared in version 5.35 with the full text of `endo2025`. **The treatments were not natural water and a tenth of it.** The seawater was \"subsequently diluted with artificial seawater\" \"to concentrations of 50% and 1%\", so the first value is for half-strength natural water and the second for one hundredth of it, not a tenth. And what was followed was not a native free marker: \"The purified ribosomes from E. coli strain B\" were added to every bottle, and the bottles were \"incubated for 24 h\". The audit gives the 50% and the 1%, and the section does not. Integration follow-up. The revised Section 25.2 specifies the actual dilutions and treats microbial density and dissolved chemistry as joint changes."
  },
  {
   "id": "N-13",
@@ -217,32 +217,33 @@
   "id": "N-15",
   "file": "manuscript/09-line-6-we-would-not-see-it.md",
   "section": "9.1",
-  "text": "5.72 hours in natural water, 18.71 diluted and 30.70 artificial",
+  "text": "50% natural seawater, 1% natural seawater and artificial seawater",
   "origin": "source",
   "source": "Endo et al. 2025, doi 10.1111/1462-2920.70164",
   "read_by": "here",
   "level": "full text",
-  "state": "found in part",
+  "state": "found",
   "compared_with": [
    "sources/abstracts/numbers-2026-12-01.json",
    "sources/audit/results_1.md"
   ],
-  "note": "Compared in version 5.35 with Table 1 and the methods of `endo2025`. The three half-lives are there, and they are for 50% natural seawater, 1% natural seawater and artificial seawater, as N-12 says. **Two things the section does not say.** What decayed was spiked-in material, \"half-life ( T 1/2 , hour) of spike-in rRNA for each treatment\", which was purified E. coli ribosomes. And each half-life was derived from a ratio of concentrations after one day, d1/d0 of 0.055, 0.412 and 0.590 in bottles \"incubated for 24 h\", so the seven-day column of the table that follows extrapolates a single exponential to seven times the time that was measured, and the shortfall of about 4 × 10^9 that the section draws from it rests on that extrapolation."
+  "note": "Compared in version 5.35 with Table 1 and the methods of `endo2025`. The three half-lives are there, and they are for 50% natural seawater, 1% natural seawater and artificial seawater, as N-12 says. **Two things the section does not say.** What decayed was spiked-in material, \"half-life ( T 1/2 , hour) of spike-in rRNA for each treatment\", which was purified E. coli ribosomes. And each half-life was derived from a ratio of concentrations after one day, d1/d0 of 0.055, 0.412 and 0.590 in bottles \"incubated for 24 h\", so the seven-day column of the table that follows extrapolates a single exponential to seven times the time that was measured, and the shortfall of about 4 × 10^9 that the section draws from it rests on that extrapolation. Integration follow-up. Section 9.1 now identifies the 22 °C light treatments and labels extrapolations beyond day one as model calculations."
  },
  {
   "id": "N-16",
   "file": "manuscript/03-the-privilege-of-evolution.md",
   "section": "3.5",
-  "text": "generation times of tens to hundreds of years",
+  "text": "estimated mean generation time increased from months to tens of years over 0–7 m",
   "origin": "source",
   "source": "Starnawski et al. 2017",
   "read_by": "here",
-  "level": "abstract",
-  "state": "not found",
+  "level": "full text",
+  "state": "found",
   "compared_with": [
-   "sources/abstracts/europepmc-2026-12-01.json"
+   "sources/abstracts/europepmc-2026-12-01.json",
+   "research/functional-memory/reports/seven-claims-2026-12-01.md"
   ],
-  "note": "Compared in version 5.35 with the abstract of `starnawski2017`. Not found: no generation time, and no interval between divisions. The abstract says that the communities have \"growth rates that are orders of magnitude slower than laboratory-grown cultures\". The section already says this in the note it carries since version 5.23, and clue 11.6 is marked for it; the sentence above the note still states the interval."
+  "note": "Compared in version 5.35 with the abstract of `starnawski2017`. Not found: no generation time, and no interval between divisions. The abstract says that the communities have \"growth rates that are orders of magnitude slower than laboratory-grown cultures\". The section already says this in the note it carries since version 5.23, and clue 11.6 is marked for it; the sentence above the note still states the interval. Integration follow-up. Full-text follow-up: Fig. 1C and Methods of Starnawski et al. support the corrected wording and distinguish a carbon-turnover proxy from directly observed divisions."
  },
  {
   "id": "N-17",

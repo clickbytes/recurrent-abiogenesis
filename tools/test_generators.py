@@ -588,7 +588,14 @@ def test_the_tests_can_fail():
     expect("the comparison notices a listing that loses a number", caught > 0)
 
     before = len(problems)
-    assemble.render_numbers = lambda: keep().replace("| differs |", "| found |", 1)
+    def wrong_number_state():
+        tally, listing = keep().split("\n\n")
+        changed = re.sub(r"\| (found|found in part|differs|not found|not compared) \|",
+                         lambda m: "| differs |" if m[1] == "found" else "| found |",
+                         listing, count=1)
+        return tally + "\n\n" + changed
+
+    assemble.render_numbers = wrong_number_state
     try:
         test_numbers()
     finally:

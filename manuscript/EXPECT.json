@@ -46,8 +46,8 @@
   "statement": {
     "by_state": {
       "clue": {
-        "found": 47,
-        "found in part": 31,
+        "found": 48,
+        "found in part": 30,
         "differs": 0,
         "not found": 0,
         "not compared": 3
@@ -68,7 +68,7 @@
       }
     },
     "phrases": [
-      "found for 47, found in part for 31 and not compared for 3",
+      "found for 48, found in part for 30 and not compared for 3",
       "Of the six clues that discriminate, four are found and two found in part",
       "the statement is found for 5, found in part for 11, differs for 1, not found for 1 and not compared for 3",
       "the statement is found for 26, found in part for 8 and not compared for 18"
@@ -76,15 +76,15 @@
   },
   "numbers": {
     "by_state": {
-      "found": 11,
-      "found in part": 5,
-      "differs": 1,
-      "not found": 1,
+      "found": 14,
+      "found in part": 4,
+      "differs": 0,
+      "not found": 0,
       "not compared": 0
     },
     "sections": ["25.2", "3.5", "9.1"],
     "phrases": [
-      "Of the 18 numbers, the statement is found for 11, found in part for 5, differs for 1 and not found for 1"
+      "Of the 18 numbers, the statement is found for 14 and found in part for 4"
     ]
   }
 }

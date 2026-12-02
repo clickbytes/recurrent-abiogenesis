@@ -41,17 +41,21 @@ Every one is impossible, and bounding one event per litre-year at a perfect q = 
 
 **What limits this, stated before anyone else states it.** None of these searches had zero events by this paper's definition, because their endpoint was sequence detection and not an acquisition of replication competence. The figures therefore bound the *form* of the argument rather than the rate: they show that the published search effort is nowhere near the scale at which a null result would mean anything, which is a different and more useful statement than a bound. The choice of surveys was purposive, by scale and by whether metadata existed.
 
-**And version 5.0 can put a ceiling on q, from three numbers this paper has held since version 2.6 and used for one curve.** Measured half-lives of a free ribosomal RNA fraction against microbial density are 5.72 hours in natural water, 18.71 diluted and 30.70 artificial. For a product that is **not maintained** — which is what a newly competent molecule is before it propagates — the chance of still being present when the sample is taken is an upper bound on q whatever the instrument:
+~~And version 5.0 can put a ceiling on q, from three numbers this paper has held since version 2.6 and used for one curve. Measured half-lives of a free ribosomal RNA fraction against microbial density are 5.72 hours in natural water, 18.71 diluted and 30.70 artificial. For a product that is not maintained — which is what a newly competent molecule is before it propagates — the chance of still being present when the sample is taken is an upper bound on q whatever the instrument:~~
+
+**Correction, 1 December 2026.** Endo et al. measured the first-day loss of a 16S rRNA marker from extracellular ribosomes. The 22 °C light treatments contained 50% natural seawater, 1% natural seawater and artificial seawater. The table extrapolates first-order decay to the indicated marker ages.
 
 | Half-life | 1 hour | 24 hours | 7 days |
 | --- | ---: | ---: | ---: |
-| 5.72 h, natural water | 0.886 | 0.055 | 1.4 × 10⁻⁹ |
-| 18.71 h, diluted | 0.964 | 0.411 | 0.0020 |
+| 5.72 h, 50% seawater | 0.886 | 0.055 | 1.4 × 10⁻⁹ |
+| 18.71 h, 1% seawater | 0.964 | 0.411 | 0.0020 |
 | 30.70 h, artificial | 0.978 | 0.582 | 0.023 |
 
-Set that against the **required** q of 5.5 to 219 from the table above. The shortfall for an unmaintained product at weekly sampling is about **4 × 10⁹**, and this section has already said that where q is zero for a class of systems the search yields no finite bound for that class at all. **So the published searches do not fail because their volumes are small. For a transient product they could not have worked.** `analysis/exposure.py` computes it.
+~~Set that against the required q of 5.5 to 219 from the table above. The shortfall for an unmaintained product at weekly sampling is about 4 × 10⁹, and this section has already said that where q is zero for a class of systems the search yields no finite bound for that class at all. So the published searches do not fail because their volumes are small. For a transient product they could not have worked. `analysis/exposure.py` computes it.~~
 
-A replicating lineage is maintained against decay and is not bounded this way, so the ceiling applies precisely to the window before propagation — which is the window the hypothesis most needs to see into. The three figures are for ribosomal RNA in a biologically active matrix, they are the only measured ones this project has, and Q-033 records both facts.
+At a fixed age of 168 hours the 5.72-hour model leaves 1.44 × 10⁻⁹ of the initial signal. If release occurs uniformly between samples, the mean remaining fraction at the next sample is (1 − exp(−kΔ))/(kΔ), with k = ln(2)/5.72 per hour. This gives 0.3251 for a day and 0.04912 for a week. Evidence about event timing, recovery, detection threshold and attribution would be needed to convert either calculation to a field detection probability. The exposure requirement above still applies. [Endo et al., Table 1](https://doi.org/10.1111/1462-2920.70164) · `analysis/exposure.py`.
+
+~~A replicating lineage is maintained against decay and is not bounded this way, so the ceiling applies precisely to the window before propagation — which is the window the hypothesis most needs to see into. The three figures are for ribosomal RNA in a biologically active matrix, they are the only measured ones this project has, and Q-033 records both facts.~~
 
 One priority claim is also withdrawn. Version 3.4 presented the rate framing as this paper's own. **Chen and Kipping analysed in 2018 what a hypothetical laboratory bound would imply for inference about abiogenesis**, so the idea is not new; what is still missing from the literature, and this is the part that holds up, is any such bound actually measured.
 

@@ -129,34 +129,25 @@ SURVEYS = [
 ]
 
 
-# Measured half-lives of a free RNA fraction, hours. Ribosomal RNA against
-# microbial density in natural, diluted and artificial water, from the audit
-# of version 2.6, where they were recorded for the loss side of the curve in
-# Section 25.2 and used for nothing else. No half-life has ever been found for
-# a free RNA fraction in natural sediment; that absence is recorded in the
-# revision history for version 2.6 and still stands.
-HALF_LIVES = (("natural water", 5.72),
-              ("diluted", 18.71),
+# Marker half-lives in hours, Endo et al. (2025), Table 1, 22 C/light.
+HALF_LIVES = (("50% seawater", 5.72),
+              ("1% seawater", 18.71),
               ("artificial", 30.70))
 
 
 def survives(half_life_h, hours):
-    """The fraction of an unmaintained product still present after `hours`."""
+    """Fraction remaining at a specified age under first-order decay."""
     if half_life_h <= 0 or hours < 0:
         raise ValueError("a half-life must be positive and a duration non-negative")
     return 0.5 ** (hours / float(half_life_h))
 
 
-def q_ceiling(half_life_h, interval_h):
-    """The largest detection probability a sampling interval can achieve.
-
-    For a product that is NOT maintained -- which is what a newly competent
-    molecule is before it propagates -- the chance of still being there when
-    the sample is taken is an upper bound on q, whatever the instrument. A
-    replicating lineage is maintained against decay and is not bounded this
-    way, which is the whole of the scope of this function.
-    """
-    return survives(half_life_h, interval_h)
+def mean_remaining(half_life_h, interval_h):
+    """Mean fraction remaining if release is uniform between consecutive samples."""
+    if half_life_h <= 0 or interval_h < 0:
+        raise ValueError("a half-life must be positive and a duration non-negative")
+    scaled = math.log(2) * interval_h / half_life_h
+    return -math.expm1(-scaled) / scaled if scaled else 1.0
 
 
 def longest_wait(half_life_h, brood):
@@ -221,29 +212,13 @@ def wait_table():
 
 
 def q_table():
-    out = ["What sampling interval does to the ceiling on q",
-           "-" * 74,
-           "  For a product that is not maintained. A replicating lineage is",
-           "  maintained against decay and is not bounded this way.",
-           "",
-           "  %-18s %9s %9s %9s %9s" % ("half-life", "1 h", "24 h", "7 d", "30 d")]
+    out = ["Marker signal at the next sample (exponential decay model)",
+           "medium             half-life(h)  interval(h)   fixed age  uniform age"]
     for label, h in HALF_LIVES:
-        row = [survives(h, t) for t in (1, 24, 168, 720)]
-        out.append("  %-18s %9.3g %9.3g %9.3g %9.3g"
-                   % tuple(["%s %.2f h" % (label, h)] + row))
-    worst = HALF_LIVES[0][1]
-    out += ["",
-            "  Required q for the published searches ran from 5.5 to 219, where 1 is",
-            "  the largest a probability can be. In natural water the ceiling at daily",
-            "  sampling is %.3g and at weekly sampling %.3g." % (
-                q_ceiling(worst, 24), q_ceiling(worst, 168)),
-            "",
-            "  So for an unmaintained product the shortfall is not a factor of a",
-            "  few hundred. At weekly sampling it is about %.0e, and this project"
-            % (5.5 / q_ceiling(worst, 168)),
-            "  has already recorded that where q is zero for a class of systems",
-            "  the search yields no finite bound for that class at all.",
-            ]
+        for hours in (1, 24, 168, 720):
+            out.append(f"{label:18} {h:12.2f} {hours:12} {survives(h, hours):11.4g}"
+                       f" {mean_remaining(h, hours):12.4g}")
+    out.append("Field detection probability also depends on recovery, threshold and attribution.")
     return "\n".join(out)
 
 

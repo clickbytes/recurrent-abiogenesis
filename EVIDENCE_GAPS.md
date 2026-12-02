@@ -11,9 +11,9 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **30 questions are open**, with 89 of their 156 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
+- **30 questions are open**, with 89 of their 158 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
-- **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
+- **The statement was found whole in what was read of its source** for 48 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
 - **81 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 53 were looked for in part and 3 throughout. For 74 of them a case is already on record in this repository.
 
@@ -335,8 +335,8 @@ How far the best source under each clue was read (the table of Section 19.2a):
 
 | Of 81 clues, the best source is | Count | Of the 6 that discriminate |
 | --- | --- | --- |
-| read in full | 21 | 3 |
-| an abstract | 56 | 3 |
+| read in full | 22 | 3 |
+| an abstract | 55 | 3 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
 | cited, but with no reading level recorded | 2 | 0 |
@@ -363,11 +363,11 @@ Every clue, register record and entry of the index says whether its statement wa
 
 | | found | found in part | differs | not found | not compared |
 | --- | --- | --- | --- | --- | --- |
-| Clues | 47 | 31 | 0 | 0 | 3 |
+| Clues | 48 | 30 | 0 | 0 | 3 |
 | Register records | 5 | 11 | 1 | 1 | 3 |
 | Entries of the index of objects | 26 | 8 | 0 | 0 | 18 |
 
-### The 34 clues not found whole
+### The 33 clues not found whole
 
 - **1.1** (found in part). Tryptophan and other aromatic amino acids formed without life about 175 m below the sea floor in the Atlantis Massif.
   - Against the source: Compared in version 5.24 with the abstract of `menez2018`. Found: aromatic amino acids formed abiotically and preserved at depth beneath the Atlantis Massif. Not in the abstract: tryptophan by name, and the depth of about 175 m.
@@ -429,8 +429,6 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Compared in version 5.24 with the abstracts of `szathmary2006`, `szathmary1997` and `li2010`. Found: a classification of replicators by whether their heredity is unlimited, and prions that mutate and are selected in cell culture. Not in the abstracts: that prions are named among the replicators with a closed set of states.
 - **11.2** (found in part). Across 50 published rate estimates for 28 entities, no replicator carries much more than one copying error per genome per copy; RNA replicators cluster within a factor…
   - Against the source: Compared in version 5.24 with the abstracts of `gago2009`, retrieved for this comparison, `sanjuan2010` and `drake1991`. Found: a viroid mutation rate of "1/400 per site"; rates for 23 viruses; a rate per genome nearly constant across DNA-based microbes. Not comparable: the count of 50 estimates for 28 entities and their clustering are this paper's own compilation, and its table is not in this document set…
-- **11.6** (found in part). Buried sea-floor microbes divide once in tens to hundreds of years and show minimal genetic diversification over millennia. [Checked against the abstract in version…
-  - Against the source: Compared in version 5.23 with the abstract of `starnawski2017`, as the note in the clue records. Found: growth far slower than in culture, and no change in diversity down to sediment more than 5,000 years old. Not in the abstract: any interval between divisions.
 - **11.7** (found in part). Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, about 89 percent show no detectable sequence similarity to any known viroid-like agent.…
   - Against the source: Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built. Version 5.170: searched in the open copy of the article…
 - **12.2** (found in part). A subset of obelisks encodes specific variants of the type-III hammerhead ribozyme, in both polarities, while sharing no detectable similarity with viroids or any other…
@@ -530,7 +528,7 @@ Every clue, register record and entry of the index says whether its statement wa
 
 ## 6. Numbers in the paper's own sentences
 
-A sentence in a section is not a record, so no field reaches the numbers it states. `manuscript/NUMBERS.json` lists them for 3 sections (3.5, 9.1, 25.2): 18 numbers, 11 found, 5 found in part, 1 differs, 1 not found, 0 not compared. **The numbers of every other section were never listed**, and a number added to the prose and left out of that file is not caught.
+A sentence in a section is not a record, so no field reaches the numbers it states. `manuscript/NUMBERS.json` lists them for 3 sections (3.5, 9.1, 25.2): 18 numbers, 14 found, 4 found in part, 0 differs, 0 not found, 0 not compared. **The numbers of every other section were never listed**, and a number added to the prose and left out of that file is not caught.
 
 - **N-01**, Section 25.2 (found in part): 138 pM in summer and 57 pM in winter
   - Compared in version 5.35 with section 5 of the audit of version 2.6. The audit reports the pools of dissolved ATP in the upper 100 m as 13.8 ± 1.1 and 5.7 ± 1.1 µmol per square metre and says that it divided them by the thickness of the layer: "Dzieląc przez grubość warstwy, otrzymuję średnio". The concentrations of 138 and 57 pM are the audit's arithmetic and not a figure of the source, which this section gives as…
@@ -540,12 +538,6 @@ A sentence in a section is not a record, so no field reaches the numbers it stat
   - Compared in version 5.35 with section 5 of the audit. Found: extracellular ATP of 0.48 ± 0.06 µM. The setting is not what the section says: the audit gives it as a reactor for biological removal of phosphorus, with sludge inoculated with microbes, and says that it does "Nie ustalają wartości dla naturalnego biofilmu morskiego." The section does not say it is a reactor. `Three orders of magnitude above seawater` is…
 - **N-10**, Section 25.2 (found in part): added double-stranded RNA in soil with a half-life of 15 to 28 hours by chemical and biological readout alike
   - Compared in version 5.35 with section 5 of the audit. Found: for added DvSnf7 dsRNA the molecular readout gave DT50 of 19, 28 and 15 h in soils of Illinois, Missouri and North Dakota, which is 15 to 28 h; the parallel biological readout gave 18, 29 and 14 h, which is 14 to 29. `Alike` is loose by an hour at each end. The audit adds that the function measured in that work was not the capacity to replicate.
-- **N-12**, Section 25.2 (differs): followed in natural water, in a tenth of that water and in artificial water
-  - Compared in version 5.35 with the full text of `endo2025`. The treatments were not natural water and a tenth of it. The seawater was "subsequently diluted with artificial seawater" "to concentrations of 50% and 1%", so the first value is for half-strength natural water and the second for one hundredth of it, not a tenth. And what was followed was not a native free marker: "The purified ribosomes from E. coli strain…
-- **N-15**, Section 9.1 (found in part): 5.72 hours in natural water, 18.71 diluted and 30.70 artificial
-  - Compared in version 5.35 with Table 1 and the methods of `endo2025`. The three half-lives are there, and they are for 50% natural seawater, 1% natural seawater and artificial seawater, as N-12 says. Two things the section does not say. What decayed was spiked-in material, "half-life ( T 1/2 , hour) of spike-in rRNA for each treatment", which was purified E. coli ribosomes. And each half-life was derived from a…
-- **N-16**, Section 3.5 (not found): generation times of tens to hundreds of years
-  - Compared in version 5.35 with the abstract of `starnawski2017`. Not found: no generation time, and no interval between divisions. The abstract says that the communities have "growth rates that are orders of magnitude slower than laboratory-grown cultures". The section already says this in the note it carries since version 5.23, and clue 11.6 is marked for it; the sentence above the note still states the interval.
 
 ## 7. What would end a claim
 

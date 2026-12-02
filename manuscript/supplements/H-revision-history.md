@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.195
+
+| Change | Cut |
+| --- | --- |
+| **The main line had been without corrections made on a branch on 1 December 2026.** `research/sampling-phase-and-object-records`, based on version 5.61, is merged. Clue 11.6 gives its source's own figure, a mean generation time rising from months to tens of years over 0 to 7 m, where it said tens to hundreds of years; Section 25 no longer reads three half-lives as a measured coupling, because dilution changes the chemical matrix as well as microbial abundance. Of 81 clues the statement is now found for 48 and found in part for 30 | against |
+| **Q-026 was answered in version 5.156 without the branch's correction, and its third reason is too strong.** The ceiling on detection it tabulates is for a product made at one moment; averaged over release times it is 0.049 at weekly sampling where the table gives 1.44e-09. Said beside the table and left as a correction owed | against |
+| The branches are one line: `integration/unify-research` (versions 5.188 and 5.189) and the cryoconite simulations (5.190 to 5.194) were merged first, three branches with nothing of their own were deleted, and the well analysis of Q-005, the marine-gel analyses and the `sampling-cadence` model came in with this merge | neutral |
+
 #### Version 5.194
 
 | Change | Cut |

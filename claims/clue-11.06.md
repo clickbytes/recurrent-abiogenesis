@@ -6,7 +6,7 @@ certainty: A
 discriminates: 0
 strength: S2
 status: recorded
-statement: found in part
+statement: found
 no_conjecture_because: "A measured slow rate of division in buried sea-floor microbes. Line 11 uses it to show how slow cells can be, and no conjecture takes it as a premise."
 introduced: v1.7-or-earlier
 cites: [starnawski2017]
@@ -16,7 +16,9 @@ sources:
 
 ## What was observed
 
-Buried sea-floor microbes divide once in tens to hundreds of years and show minimal genetic diversification over millennia. **[Checked against the abstract in version 5.23.** It says these communities "have growth rates that are orders of magnitude slower than laboratory-grown cultures", and that down to sediment more than 5,000 years old "nucleotide sequence diversity was uniformly low and did not change with age and depth of the sediment". "Divide once in tens to hundreds of years" is this record's wording and is not in the abstract, which gives no interval. Whether the figure is an observed division or a turnover inferred through a model is not established here; the full text was not reachable.**]**
+~~Buried sea-floor microbes divide once in tens to hundreds of years and show minimal genetic diversification over millennia.~~
+
+**Full-text correction, 1 December 2026.** In the 0–7 m Aarhus Bay profile, estimated mean generation time increased with depth from months to tens of years. Figure 1C infers this from cellular carbon turnover under the assumption that biomass production supports division. Genetic diversity in the examined populations varied little over millennia of burial. The longer range cited in the introduction summarizes earlier studies. [Starnawski et al., Fig. 1C and Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC5358386/)
 
 ## How it reads under the hypothesis
 
@@ -33,6 +35,8 @@ Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: bot
 ## Against the source
 
 Compared in version 5.23 with the abstract of `starnawski2017`, as the note in the clue records. Found: growth far slower than in culture, and no change in diversity down to sediment more than 5,000 years old. Not in the abstract: any interval between divisions.
+
+The later full-text comparison supports the corrected observation in full. Fig. 1C gives a turnover-based estimate of mean generation time. The abstract-level finding above documents the original wording.
 
 ## What would end it
 

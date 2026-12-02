@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-149 of 251 steps complete across 50 questions.
+151 of 253 steps complete across 50 questions.
 
 ## The dependency graph
 
@@ -128,8 +128,10 @@ Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
 - [x] The *q* ceiling written into Q-026's statement of what a search can bound (version 5.156)
 - [x] The slowest copying a setting allows, computed from its loss rate by `analysis/exposure.py` for the three half-lives held and for any the literature pass finds (added in version 5.23; the section of that version below) (version 5.156, for the three held: 5.7 hours for a doubling in natural water, about 13 days at most for a thousand copies; the literature pass has not been made)
+- [x] Marker identity, media and first-day interval checked against Endo et al., Table 1 (1 December 2026).
+- [x] Q-026 distinguishes fixed-age signal, sampling phase and detection probability (1 December 2026).
 
-> ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
+> ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. ~~And the *q* ceiling is computed from three half-lives for ribosomal RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
 
 Full entry: [`questions/Q-033.md`](questions/Q-033.md)
 
@@ -307,7 +309,7 @@ Closes when: A count of labelled particles against particles yielding assignable
 - [ ] The same count on a label that does not presuppose translation, the uptake of an isotope into mass, wherever such data were collected with sorting and sequencing (added in version 5.23; the caveat below says why)
 - [ ] A literature audit of which routine steps of marine sampling and analysis are documented to fragment or lose delicate aggregates, with the studies, the queries and the reading level of each, as the input to step 8's blind-spot calibration
 
-> ⚠ Published studies compare activity with read abundance within known taxa. The quantity this line needs is the count that yields no assignable reads at all. **Added in version 5.23.** The figure this question quotes is for the *translationally* active fraction. A label that reads the making of protein marks only what translates, and what translates has a ribosome. So the count as posed measures established cells…
+> ⚠ A genome classifier labels an assembly. Counting reads with no assignment requires read-level results. A raw count of zero additionally requires a recorded sequencing attempt. **Added in version 5.23.** The figure this question quotes is for the *translationally* active fraction. A label that reads the making of protein marks only what translates, and what translates has a ribosome. So the count as posed measures…
 
 Full entry: [`questions/Q-005.md`](questions/Q-005.md)
 
@@ -363,7 +365,7 @@ Full entry: [`questions/Q-008.md`](questions/Q-008.md)
 
 **open** · threads T-05, T-11
 
-Where it stands: Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in natural, diluted and artificial water.
+Where it stands: Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in 50% natural, 1% natural and artificial seawater (22 °C, light).
 
 Closes when: A curve of origination and establishment against biological density, measured with one detector across a graded series of settings.
 
