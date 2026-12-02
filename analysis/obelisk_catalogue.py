@@ -203,6 +203,43 @@ def report():
                   % (len(app), ratio, tp.cohort_power(rho, ratio, len(rest), len(app), rng, 2000)))
     else:
         print("No appearance, so there is nothing to test.")
+
+    print("\nEverything below was added after the lines above had been seen, and none of it was predicted.")
+    print("\nThe survey's own table of the content of Obelisk-alpha by run (obelisk-appearance/alpha_by_run.tsv),")
+    print("set beside the assemblies of its cluster. A content above zero is the survey's count of reads of the element.")
+    import obelisk_appearance as oa
+    table = oa.read_tsv(os.path.join(oa.DATA, "alpha_by_run.tsv"))
+    column = [k for k in table[0] if k.startswith("Obelisk-alpha relative")][0]
+    content = dict((r["SRA (Lloyd-Price et al. 2019)"], float(r[column])) for r in table)
+    donor_of_run = dict((run, donor) for donor, visits_ in series.items() for _, run in visits_)
+    by_content = sorted({donor_of_run[run] for run, c in content.items() if c > 0})
+    by_assembly = sorted({r[0] for r in alpha})
+    positive = [run for run, c in content.items() if c > 0]
+    print("  donors with the element by content: %d (%s); donors with an obelisk of its cluster assembled: %d (%s)"
+          % (len(by_content), ", ".join(by_content), len(by_assembly), ", ".join(by_assembly)))
+    print("  runs with content above zero: %d, of which with an obelisk of its cluster assembled: %d"
+          % (len(positive), sum(1 for run in positive if "000001" in here.get(run, ()))))
+    standing = 0
+    for donor, cluster, first, before, with_it, days in app:
+        if cluster != "000001":
+            continue
+        earlier = [(day, run, content[run]) for day, run in series[donor] if day < first and content.get(run, 0) > 0]
+        if earlier:
+            print("  donor %s, first assembled %s: the element was there before, by content, on %s. Not an appearance."
+                  % (donor, first.isoformat(), ", ".join("%s (%.2e)" % (day.isoformat(), c) for day, _, c in earlier)))
+        else:
+            standing += 1
+            print("  donor %s, first assembled %s: no earlier sample has content above zero." % (donor, first.isoformat()))
+    checked = sum(1 for r in app if r[1] == "000001")
+    print("  appearances by assembly of this cluster that the content leaves standing: %d of %d" % (standing, checked))
+    print("  The other cluster's first assemblies cannot be checked so: no table of its content by run is held.")
+    same = {}
+    for donor, cluster, first, before, with_it, days in app:
+        same.setdefault((cluster, first), []).append(donor)
+    for (cluster, first), donors in sorted(same.items()):
+        if len(donors) > 1:
+            print("  Cluster %s is first assembled on one date, %s, in %d donors (%s)."
+                  % (cluster, first.isoformat(), len(donors), ", ".join(donors)))
     return 0
 
 

@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.118
+
+| Change | Cut |
+| --- | --- |
+| **A catalogue of the class made from assemblies cannot serve step 11, and the yield computed from it is withdrawn in the pass that computed it** (Q-001). Of four first assemblies in the cohort, the two that can be checked follow samples in which the survey's own count of reads already has the element; the one appearance held by counted reads is of a donor in which nothing was assembled. What assembly records as a first is a crossing of its own threshold. The 0.056 appearances for a donor-year that the program prints is from a count half of which is wrong | against |
+| All four expectations of version 5.117 held: 18 obelisks of two clusters in 104 donors, four first assemblies, and a test of the restated hit that does not reject (p 0.14) at a power of 0.05. They were not bold. The cohort holds two clusters of the class, and 300 appearances are some two orders of magnitude more than it can give by any rule | neutral |
+| The two first assemblies of the second cluster fall on one date in two donors of one site, and no count of its reads is held to check them. Counting them is entered as the next step | neutral |
+
 #### Version 5.117
 
 | Change | Cut |

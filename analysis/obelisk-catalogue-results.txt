@@ -1,0 +1,37 @@
+The cohort: 762 metatranscriptomes of 104 donors, 745 visits by date; 0 runs with no donor in their alias left out.
+Donors with two dates or more: 102, watched for 71.8 donor-years between first and last sample.
+The survey's table: 7202 obelisks in 1744 clusters; 48 name no run.
+Assembled from this cohort's metatranscriptomes: 18 obelisks, in 18 runs, of 2 clusters.
+A metatranscriptome with none is taken as one where none was found; the table does not say which runs were searched.
+The calibration, run again here: 1441 of 1744 clusters have a relative in another cluster when hidden.
+
+Every cluster detected in a donor: the first detection, the visits before it, the visits with it, the donor's visits
+  donor 2068  cluster 000001 (63 obelisks in the table, an orphan when hidden)  first 2015-05-27  1 before  1 of 6 visits  APPEARANCE
+  donor 2077  cluster 000001 (63 obelisks in the table, an orphan when hidden)  first 2015-08-31  0 before  7 of 8 visits  present at the first sample
+  donor 4016  cluster 000005 (7 obelisks in the table, a relative when hidden)  first 2014-12-23  1 before  2 of 5 visits  APPEARANCE
+  donor 4022  cluster 000005 (7 obelisks in the table, a relative when hidden)  first 2014-12-23  2 before  1 of 5 visits  APPEARANCE
+  donor 5001  cluster 000001 (63 obelisks in the table, an orphan when hidden)  first 2014-12-16  2 before  1 of 3 visits  APPEARANCE
+  donor 6038  cluster 000001 (63 obelisks in the table, an orphan when hidden)  first 2015-11-12  0 before  4 of 8 visits  present at the first sample
+
+Pairs of donor and cluster: 6, of which of the cluster of Obelisk-alpha: 4.
+Appearances by assembly: 4, in 4 donors, of 2 clusters.
+That is 0.056 for every donor-year watched; at that yield, 300 appearances need 5384 donor-years.
+
+The test of the restated hit of step 11. Orphans among the appearances: 2 of 4.
+Orphans among the 1742 other clusters of the table: 302 (0.173).
+Fisher's exact test, one-sided, that orphans are a larger share of the appearances: p = 0.142
+  the power of this test with 4 appearances, if there were 0.1 beginnings for every arrival: 0.05
+  the power of this test with 4 appearances, if there were 0.3 beginnings for every arrival: 0.14
+  the power of this test with 4 appearances, if there were 1.0 beginnings for every arrival: 0.40
+
+Everything below was added after the lines above had been seen, and none of it was predicted.
+
+The survey's own table of the content of Obelisk-alpha by run (obelisk-appearance/alpha_by_run.tsv),
+set beside the assemblies of its cluster. A content above zero is the survey's count of reads of the element.
+  donors with the element by content: 7 (2025, 2068, 2071, 2077, 3034, 5001, 6038); donors with an obelisk of its cluster assembled: 4 (2068, 2077, 5001, 6038)
+  runs with content above zero: 28, of which with an obelisk of its cluster assembled: 13
+  donor 2068, first assembled 2015-05-27: the element was there before, by content, on 2015-04-28 (3.61e-06). Not an appearance.
+  donor 5001, first assembled 2014-12-16: the element was there before, by content, on 2014-09-16 (5.09e-06), 2014-10-29 (1.37e-06). Not an appearance.
+  appearances by assembly of this cluster that the content leaves standing: 0 of 2
+  The other cluster's first assemblies cannot be checked so: no table of its content by run is held.
+  Cluster 000005 is first assembled on one date, 2014-12-23, in 2 donors (4016, 4022).

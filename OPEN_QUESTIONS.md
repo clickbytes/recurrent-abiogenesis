@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 6 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-75 of 232 steps complete across 49 questions.
+76 of 233 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -83,7 +83,8 @@ Closes when: A fitted appearance rate with an interval, against a measured detec
 - [x] Reads counted in the three runs the remaining return and losses rest on, against the prediction written in the section of version 5.18 below (version 5.20: the prediction held; the return and one loss fell)
 - [x] Reads counted in a sample of the runs of donors the survey reports as without the element, and in the nine zeros of its table not yet examined (version 5.97: the zeros were ten; one held two fragments and one loss moved; none of thirty donors holds a fragment)
 - [ ] Detection floor measured by matched-matrix spike-in dilution
-- [ ] A first catalogue of the whole class from the survey's own assemblies, with the test of the restated hit of step 11 applied to it (designed in version 5.117, in the section of that version below)
+- [x] A first catalogue of the whole class from the survey's own assemblies, with the test of the restated hit of step 11 applied to it (designed in version 5.117; run in version 5.118: two clusters, four first assemblies, and neither of the two that can be checked is an appearance)
+- [ ] The reads of the second cluster counted in the ten metatranscriptomes of the two donors it was assembled in, by the rule of version 5.79
 - [ ] Per-visit catalogue built with the circularity and strand-co-occurrence detector
 - [ ] Appearance and loss rates fitted with detection probability as a separate parameter
 - [ ] Each appearance tested for a precursor that itself replicated

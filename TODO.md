@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.117**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.118**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1317,7 +1317,7 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 ## After the calibration on the obelisks (version 5.115)
 
-- **[a first form designed in version 5.117, from the survey's own assemblies; expected and not yet computed: `python analysis/obelisk_catalogue.py`]** The catalogue, which is the other half of the restated hit of step 11. Every cluster of obelisks looked for in every sample of a cohort, with the samples counted and found empty, so that an appearance is a first detection after an empty sample (the rule of Q-001). The survey's table has a column `experiment_ID` that was not read here. A design and a prediction come first, in a pass of their own.
+- **[a first form run in version 5.118, from the survey's own assemblies: it cannot serve, since neither first assembly that can be checked is an appearance; the catalogue has to be made by counting reads]** The catalogue, which is the other half of the restated hit of step 11. Every cluster of obelisks looked for in every sample of a cohort, with the samples counted and found empty, so that an appearance is a first detection after an empty sample (the rule of Q-001). The survey's table has a column `experiment_ID` that was not read here. A design and a prediction come first, in a pass of their own.
 - **[work] The control on the viroids.** The calibration of version 5.111 never asked how often a decoy meets its thresholds; at the loosest one, in the obelisks, 5 to 12 in 100 do.
 - **[work] What the shared stretches are.** A stretch of 40 columns shared by two clusters may be a ribozyme, a gene or an element that moves; nothing was looked at but the count.
 - **[work] Whether the share differs between groups of obelisks,** as it did between two families of viroids.
@@ -1328,3 +1328,9 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 - **[work] The supplement of Reche and others 2025,** where its data are said to be: not fetched, so the sizes quoted are the paper's and were not recomputed.
 - **[for the author] One statement of the second manuscript differs from its source.** Its line 19, at commit `ebf1484`, has reassembly in lake water depending on calcium and iron; the source found it with calcium and, against the control, not with iron (Q-036, version 5.116). Nothing was written to that repository.
 - **[work] Sources marked blocked after one route.** Two were found open by a second. The other items marked blocked in this file were not gone through again in this pass.
+
+
+## After the catalogue by assembly (version 5.118)
+
+- **[work] The reads of the second cluster, delta, counted in the ten metatranscriptomes of donors 4016 and 4022,** by the rule of version 5.79, with a prediction first. Its two first assemblies fall on one date in two donors of one site, and nothing held says whether the samples before them were empty.
+- **[work] The catalogue by counted reads for the class,** which is what step 11 needs: every cluster in every sample. In this cohort the class is two clusters by assembly; what counting reads of all 1,744 would find is not known, and it means reading all 762 metatranscriptomes.

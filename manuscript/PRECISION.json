@@ -548,6 +548,11 @@
         "file": "questions/Q-017.md",
         "phrase": "A table of organisms lists what its method detects, and a host at the abundance this element has may be under it.",
         "says": "The test for a host of the one element followed would have missed an organism seen in eight tenths of the samples two times in three."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "what assembly records as a first is a crossing of its own threshold",
+        "says": "A first assembly of an element in a donor followed samples in which the survey's own count of reads already had it, in both cases that could be checked."
       }
     ],
     "looked_for": "in part",
@@ -1572,6 +1577,11 @@
         "file": "questions/Q-038.md",
         "phrase": "N1 failed: two of four.",
         "says": "The one test here with natural controls called two of four of them right."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "is of a donor in which nothing was ever assembled",
+        "says": "The one appearance held by counted reads is absent from the catalogue made from assemblies; the element is in seven donors by content and assembled in four."
       }
     ],
     "looked_for": "in part",
