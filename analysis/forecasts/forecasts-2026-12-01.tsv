@@ -45,8 +45,8 @@ Q-022	3	run, and indistinguishable from the background at a stated floor	0.10	ne
 Q-022	3	run, and a rate above the background	0.05	for	judgement
 Q-023	1	no shared property beyond being short and structured	0.60	neutral	judgement
 Q-023	1	a shared structural class or motif	0.40	for	judgement
-Q-026	2	exposure is computable and too small to bound any class not built on DNA	0.80	for	analysis/exposure.py: required detection probabilities of 5.5 to 219 against a maximum of 1
-Q-026	2	large enough to bound one	0.20	against	judgement
+Q-026	2	exposure is computable and too small to bound any class not built on DNA	0.80	for	analysis/exposure.py: required detection probabilities of 5.5 to 219 against a maximum of 1	yes
+Q-026	2	large enough to bound one	0.20	against	judgement	no
 Q-027	1	a few more candidates, none with controls	0.60	neutral	two passes found candidates and no controlled case
 Q-027	1	none further	0.30	neutral	judgement
 Q-027	1	one with controls showing a template from a non-replicating precursor	0.10	for	judgement

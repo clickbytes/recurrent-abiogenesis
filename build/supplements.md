@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.156
+
+| Change | Cut |
+| --- | --- |
+| **No bound on the rate at which replication begins can be stated from any search, published or proposed** (Q-026, answered). The exposure of each published search held is too small by a factor of 5.5 to 219 even at perfect detection; none looked for the event; and for a product that is not maintained the loss rate takes detection to nothing within days. The paper's own proposed searches are no better placed: the one that is specified can bound only rates above a million events per litre-year, and step 10 of the programme has no volume or duration to compute from and, opened once after years, could detect nothing unmaintained | against |
+| **How rarely a thing can copy itself and still persist** (Q-033, a step open since version 5.23): at the three loss rates held, all of RNA in water, a line of unmaintained units cannot wait longer than 5.7 hours between copyings if each leaves two, nor longer than about 13 days if each leaves a thousand. A thing said to copy itself once in years is either maintained or somewhere whose loss rate nobody has measured | against |
+| Both rest on three half-lives held from an audit and on figures for five searches as the script records them | neutral |
+
 #### Version 5.155
 
 | Change | Cut |
@@ -2377,7 +2385,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-18 of the 32 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+17 of the 31 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -3822,7 +3830,7 @@ What remains of the original question is the one form that would still bear on t
 
 ### Q-026 · What is the effective exposure of every search ever run?
 
-**Status:** open · **Needs:** data · **Threads:** T-06
+**Status:** answered · **Needs:** data · **Threads:** T-06
 
 #### What would close it
 
@@ -3830,13 +3838,15 @@ E in litre-years, or an equivalent unit, for each published search for unplaceab
 
 #### Where it stands
 
-**Without this the paper has no upper bound on the rate of origination in any setting at all** — not a weak bound, none. Section 9.1 gives the Poisson value 2.996/E for zero detections, and E has never been reported by anyone, this paper included. Raised in version 3.4, and it is the item that makes Stage 3 of the track different from Section 20: a search with an unknown expected yield cannot bound anything, whichever way it comes out.
+**Answered in version 5.156: there is no bound, and the reasons are three.** The exposure of each published search held here is computed, and each is too small by a factor of 5.5 to 219 to bound one event per litre-year even at perfect detection. None of them looked for the event in question. And for a product that is not maintained, the loss rate of its setting puts a ceiling on detection that falls to nothing within days. The searches this paper proposes are no better placed: the one that is specified can bound only rates above a million events per litre-year, and the other has no volume or duration to compute from.
+
+*The standing before version 5.156, kept as it was written:* **Without this the paper has no upper bound on the rate of origination in any setting at all** — not a weak bound, none. Section 9.1 gives the Poisson value 2.996/E for zero detections, and E has never been reported by anyone, this paper included. Raised in version 3.4, and it is the item that makes Stage 3 of the track different from Section 20: a search with an unknown expected yield cannot bound anything, whichever way it comes out.
 
 #### Steps
 
-- [ ] Exposure computed for the published surveys of unassigned material
-- [ ] Exposure computed for the searches this paper proposes, before they are run
-- [ ] The resulting bound stated, or its absence stated as such
+- [x] Exposure computed for the published surveys of unassigned material (version 5.156, from `analysis/exposure.py`: five cases, 0.014 to 0.55 litre-years; for the surveys of circular RNA no volume or time is held)
+- [x] Exposure computed for the searches this paper proposes, before they are run (version 5.156: 0.024 litre-hours for the vessel of Q-022 as sketched; step 10 of the programme gives no volume or duration)
+- [x] The resulting bound stated, or its absence stated as such (version 5.156: no finite bound from any search published or proposed)
 
 #### Caveat
 
@@ -3888,6 +3898,41 @@ Every exposure in this question has been read as a volume-and-time problem. For 
 Against a required q of 5.5 to 219, the shortfall at weekly sampling is about **4 × 10⁹**. Q-026b's answer therefore understated the case: the published searches are not merely too small. For a product that is not yet propagating they could not have worked, and this question has already recorded that where q is zero for a class, no finite bound exists for it.
 
 Three things follow. The design problem is **sampling interval before volume**, which reverses the order a field or survey proposal would naturally take. The one setting where the project has no figure at all is sediment, where a beginning is most often proposed. And a replicating lineage is maintained against decay, so this bounds detection of the transition and not of its product once established — the window the hypothesis most needs.
+
+#### The exposure of every search held, published and proposed, and the bound it gives (version 5.156)
+
+The three steps of this question, from `python analysis/exposure.py`, which has computed most of it since version 3.6 without the steps being closed. Exposure here is volume times the time each litre was watched, at a detection probability *q*; with no event seen, the rate is bounded above by 2.996 divided by the exposure.
+
+**The published searches.** For each, the exposure if *q* were 1, and the *q* it would need for no event to bound one event per litre-year. A probability cannot exceed 1.
+
+| Search | Exposure, litre-years | *q* needed |
+| --- | --- | --- |
+| Lopez-Simon 2025, 159 samples of 10 L, 15 minutes of filtration each | 0.04538 | 66.0 |
+| Tara station 152, 10 L over 48 hours | 0.05479 | 54.7 |
+| Tara station 152, the whole mesocosm of 100 L | 0.54795 | 5.5 |
+| Wolf 2020, 10 L of concentrate over 12 hours | 0.01370 | 218.7 |
+| Wolf 2020, 100 L over 12 hours | 0.13699 | 21.9 |
+
+None could bound one event per litre-year at any efficiency. The surveys of unassigned circular RNA that the clues cite give no volume and no time per sample in anything held here, so for them no exposure can be computed at all.
+
+**The searches this paper proposes.**
+
+- *The vessel of Q-022, as sketched:* 100 reactions of 10 microlitres for 24 hours. Exposure 0.024 litre-hours at *q* of 1; with no event, a bound of 1.09 million events per litre-year. It can bound only rates above that.
+- *Step 10 of the programme,* "closed microcosms of lysate and biofilm; mineral chambers behind 0.02 micrometre filters left at vents and springs for years". The paper gives no volume, number or duration for them. To bound one event per litre-year they need 2.996 litre-years of watched volume at *q* of 1, and more by the factor 1/*q*.
+
+**The ceiling on *q* that a loss rate sets,** carried here from Q-033. A product that is not maintained is lost with the half-life of its setting, so the chance that it is still there when the sample is taken is a ceiling on *q*, whatever the instrument:
+
+| Half-life held | sampled after 1 hour | 24 hours | 7 days | 30 days |
+| --- | --- | --- | --- | --- |
+| natural water, 5.72 h | 0.886 | 0.0546 | 1.44e-09 | 1.28e-38 |
+| diluted, 18.71 h | 0.964 | 0.411 | 0.00198 | 2.6e-12 |
+| artificial, 30.70 h | 0.978 | 0.582 | 0.0225 | 8.71e-08 |
+
+So a chamber left for years and opened once has, for anything unmaintained, a *q* that is zero for every purpose: step 10 as written can find a lineage that keeps itself going, and can bound nothing about products that do not.
+
+**The bound, or its absence.** No finite upper bound on the rate at which replication begins can be stated from any search published or proposed here. The published ones need a detection probability of 5.5 to 219; none of them looked for the event in question, their end point being a sequence and not an acquisition of the capacity to be copied; and for unmaintained products the loss rate takes *q* to nothing at any sampling interval longer than a few half-lives. The absence is the result.
+
+**What this rests on.** The three half-lives are of ribosomal RNA in water and are held from an audit, not from their sources (Q-033). The volumes and times of the five published cases are the figures in the script, taken from their sources as recorded there. No half-life is held for sediment or a mineral surface, which is where step 10 would put its chambers.
 
 ### Q-027 · How many unrecognised events of this kind lie in the enzymology literature?
 
@@ -4604,8 +4649,8 @@ Removal is a different mechanism for the same absence, and **no amount of sequen
 - [ ] The three half-lives obtained at full-text level; they are currently held from an audit
 - [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
-- [ ] The *q* ceiling written into Q-026's statement of what a search can bound
-- [ ] The slowest copying a setting allows, computed from its loss rate by `analysis/exposure.py` for the three half-lives held and for any the literature pass finds (added in version 5.23; the section of that version below)
+- [x] The *q* ceiling written into Q-026's statement of what a search can bound (version 5.156)
+- [x] The slowest copying a setting allows, computed from its loss rate by `analysis/exposure.py` for the three half-lives held and for any the literature pass finds (added in version 5.23; the section of that version below) (version 5.156, for the three held: 5.7 hours for a doubling in natural water, about 13 days at most for a thousand copies; the literature pass has not been made)
 
 #### Caveat
 
@@ -4630,6 +4675,22 @@ Raised in version 5.0 from the author's observation that something recorded as e
 #### Left open to the measurement, version 5.64
 
 The author decided on 1 December 2026 to leave open whether Line 11 asserts incapacity or removal until it is measured. The paper says so already (Section 3, version 5.61): it does not choose between the two readings and says which depends on this question. The first measurement is a loss rate for sediment, for which no figure exists.
+
+#### The two computations (version 5.156)
+
+**How rarely a thing can copy itself and still persist.** The step added in version 5.23, computed by `analysis/exposure.py` for the three half-lives held. A unit that is not maintained and waits a time *T* before leaving *b* copies keeps its line only if *T* is no longer than the half-life times log₂ *b*:
+
+| Half-life held | *b* = 2 | *b* = 10 | *b* = 100 | *b* = 1000 |
+| --- | --- | --- | --- | --- |
+| natural water, 5.72 h | 5.7 h | 19.0 h | 38.0 h | 57.0 h |
+| diluted, 18.71 h | 18.7 h | 62.2 h | 124.3 h | 186.5 h |
+| artificial, 30.70 h | 30.7 h | 102.0 h | 204.0 h | 305.9 h |
+
+So in water, at the loss rates held, a line of unmaintained units cannot wait longer than 5.7 hours between copyings if each leaves two, nor longer than about 13 days if each leaves a thousand. A thing said to copy itself once in years is either maintained, which puts it past formation on the axis of D-0030, or is in a setting whose loss is slower by orders of magnitude than any measured here. No half-life is held for such a setting.
+
+**The ceiling on *q*.** Written into Q-026 in the same version, with the table: for an unmaintained product in natural water the chance of still being there is 0.0546 after a day and 1.44e-09 after a week, and that is the most any search sampling at that interval can detect.
+
+**What neither does.** Tell removal from incapacity, which is this question. Both are consequences of the loss rate whichever reading is right, and both rest on three half-lives held from an audit.
 
 ### Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
 

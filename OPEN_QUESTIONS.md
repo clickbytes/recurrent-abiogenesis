@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 23 | work can start now |
+| `open` | 22 | work can start now |
 | `proposed` | 9 | raised, not yet argued in the manuscript |
-| `answered` | 14 | settled as posed, residual task remains |
+| `answered` | 15 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-118 of 238 steps complete across 49 questions.
+123 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -37,8 +37,6 @@ Q-022  In a closed vessel, what is the rate at which a product becomes a…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 Q-023  Do the laboratory products share a recognisable property?
   └─ unblocks Q-024  Does the density of a competence signature predict where…
-Q-026  What is the effective exposure of every search ever run?
-  └─ unblocks Q-020  Which presences and absences in the public data can be…
 Q-044  For every lineage with both an assumed and a measured age, what is…
   └─ unblocks Q-008  Has the rate ever been zero?
 Q-018  Which appearance events survive a change in the definition of a…
@@ -57,6 +55,8 @@ Q-028  Are the three reports of RNA appearing without an added template one…
 Q-030  Should what was never done be a kind of record, and what else is the…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+Q-026  What is the effective exposure of every search ever run?
+  └─ unblocks Q-020  Which presences and absences in the public data can be…
 Q-040  Which features shared by all known life follow from chemistry, and…
   └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
@@ -125,8 +125,8 @@ Closes when: - A loss rate for an unmaintained nucleic acid in a setting where a
 - [ ] The three half-lives obtained at full-text level; they are currently held from an audit
 - [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
-- [ ] The *q* ceiling written into Q-026's statement of what a search can bound
-- [ ] The slowest copying a setting allows, computed from its loss rate by `analysis/exposure.py` for the three half-lives held and for any the literature pass finds (added in version 5.23; the section of that version below)
+- [x] The *q* ceiling written into Q-026's statement of what a search can bound (version 5.156)
+- [x] The slowest copying a setting allows, computed from its loss rate by `analysis/exposure.py` for the three half-lives held and for any the literature pass finds (added in version 5.23; the section of that version below) (version 5.156, for the three held: 5.7 hours for a doubling in natural water, about 13 days at most for a thousand copies; the literature pass has not been made)
 
 > ⚠ Both readings are probably true in part, and a result that only says so is worth little. What would be worth something is their relative size in one named setting, which is why the first step is a loss rate rather than an argument. And the *q* ceiling is computed from three half-lives for **ribosomal** RNA, which is not the molecule of interest and sits inside a biologically active matrix that may not resemble the…
 
@@ -236,22 +236,6 @@ Closes when: A shared property across RQ135, the transfer-RNA-derived template, 
 > ⚠ Two of the five rest on papers not yet obtained (Q-021), and those full texts are unreachable from this machine, so this is blocked on the author's access. A shared property among five laboratory products may reflect the conditions of the laboratory rather than anything general — the null that must be excluded is the one Supplement E.3 already names, that sequence is set by the environment of origin.
 
 Full entry: [`questions/Q-023.md`](questions/Q-023.md)
-
-### [ ] Q-026 · What is the effective exposure of every search ever run?
-
-**open** · threads T-06 · unblocks Q-020
-
-Where it stands: **Without this the paper has no upper bound on the rate of origination in any setting at all** — not a weak bound, none. Section 9.1 gives the Poisson value 2.996/E for zero detections, and E has never been reported by anyone, this paper included. Raised in version 3.4, and it is the item that makes Stage 3 of the track different from Section 20: a search with an unknown expected yield cannot bound anything,…
-
-Closes when: E in litre-years, or an equivalent unit, for each published search for unplaceable replicating material, including every search this paper proposes.
-
-- [ ] Exposure computed for the published surveys of unassigned material
-- [ ] Exposure computed for the searches this paper proposes, before they are run
-- [ ] The resulting bound stated, or its absence stated as such
-
-> ⚠ Exposure is not volume: it needs the suitable fraction and the detection floor, and both are the subject of other questions (Q-020, Section 25.1). An exposure computed from volume alone would reproduce the error of the scale argument, which Section 8.1 already concedes.
-
-Full entry: [`questions/Q-026.md`](questions/Q-026.md)
 
 ### [ ] Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
 
@@ -673,6 +657,22 @@ Closes when: A decision, because a new kind is a reformulation of the structure 
 > ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions (counts as of version 4.6), nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
 
 Full entry: [`questions/Q-030.md`](questions/Q-030.md)
+
+### [~] Q-026 · What is the effective exposure of every search ever run?
+
+**answered** · threads T-06 · unblocks Q-020
+
+Where it stands: **Answered in version 5.156: there is no bound, and the reasons are three.** The exposure of each published search held here is computed, and each is too small by a factor of 5.5 to 219 to bound one event per litre-year even at perfect detection. None of them looked for the event in question. And for a product that is not maintained, the loss rate of its setting puts a ceiling on detection that falls to nothing…
+
+Closes when: E in litre-years, or an equivalent unit, for each published search for unplaceable replicating material, including every search this paper proposes.
+
+- [x] Exposure computed for the published surveys of unassigned material (version 5.156, from `analysis/exposure.py`: five cases, 0.014 to 0.55 litre-years; for the surveys of circular RNA no volume or time is held)
+- [x] Exposure computed for the searches this paper proposes, before they are run (version 5.156: 0.024 litre-hours for the vessel of Q-022 as sketched; step 10 of the programme gives no volume or duration)
+- [x] The resulting bound stated, or its absence stated as such (version 5.156: no finite bound from any search published or proposed)
+
+> ⚠ Exposure is not volume: it needs the suitable fraction and the detection floor, and both are the subject of other questions (Q-020, Section 25.1). An exposure computed from volume alone would reproduce the error of the scale argument, which Section 8.1 already concedes.
+
+Full entry: [`questions/Q-026.md`](questions/Q-026.md)
 
 ### [~] Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 

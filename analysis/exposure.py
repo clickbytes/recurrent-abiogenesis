@@ -159,6 +159,41 @@ def q_ceiling(half_life_h, interval_h):
     return survives(half_life_h, interval_h)
 
 
+def longest_wait(half_life_h, brood):
+    """The longest time a unit can wait before leaving `brood` copies, for its line not to shrink.
+
+    A unit that is not maintained is lost with the half-life of its setting. If it waits T and then leaves b
+    copies, the line persists only when b * 2**(-T/h) is at least 1, so T cannot exceed h * log2(b). For a
+    doubling that is the half-life itself. It says nothing of a unit that is maintained.
+    """
+    if half_life_h <= 0 or brood <= 1:
+        raise ValueError("a half-life must be positive and a brood larger than one")
+    return half_life_h * math.log(brood, 2)
+
+
+BROODS = (2, 10, 100, 1000)
+
+
+def wait_table():
+    out = ["How rarely a thing can copy itself and still persist",
+           "-" * 74,
+           "  For a unit that is not maintained: the longest wait before it leaves b",
+           "  copies, in hours, at the half-life of its setting (question Q-033).",
+           "",
+           "  %-18s %9s %9s %9s %9s" % (("half-life",) + tuple("b = %d" % b for b in BROODS))]
+    for label, h in HALF_LIVES:
+        out.append("  %-18s %9.1f %9.1f %9.1f %9.1f"
+                   % tuple(["%s %.2f h" % (label, h)] + [longest_wait(h, b) for b in BROODS]))
+    low, high = longest_wait(HALF_LIVES[0][1], BROODS[0]), longest_wait(HALF_LIVES[-1][1], BROODS[-1])
+    out += ["",
+            "  So at the three half-lives held, all of ribosomal RNA in water, a line of",
+            "  unmaintained units cannot wait longer than %.1f hours between copyings if" % low,
+            "  each leaves two, nor longer than %.0f hours, about %.0f days, if each leaves" % (high, high / 24.0),
+            "  a thousand. No half-life is held for sediment or for a mineral surface.",
+            ]
+    return "\n".join(out)
+
+
 def q_table():
     out = ["What sampling interval does to the ceiling on q",
            "-" * 74,
@@ -212,6 +247,8 @@ def main(argv):
     out.append(survey_table())
     out.append("")
     out.append(q_table())
+    out.append("")
+    out.append(wait_table())
     out.append("")
     for c in CASES:
         out.append(report(**c))
