@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.163. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.164. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -6129,8 +6129,8 @@ It is not a test of whether anything is young, and not a test of origin. A group
 
 #### Steps
 
-- [ ] One group chosen and the comparison set specified, before any computation
-- [ ] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking
+- [x] One group chosen and the comparison set specified, before any computation (version 5.95 for the first method; version 5.164 for the second, where four families the first took for groups are moved to the controls)
+- [x] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking (version 5.95; again in version 5.164 for the second method)
 - [ ] The test run on the chosen group, and the result recorded whichever way it comes out
 - [ ] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
 - [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
@@ -6213,7 +6213,7 @@ Run on 2 December 2026 on the seed alignments of Rfam 15.1, after the design of 
 
 **The other predictions, for the record and not as findings.**
 
-- **N2 failed as a prediction:** 4 of the 14 ribozyme families readable at the level cross the threshold, not more than half. Twenty families were taken by the rule; six had fewer than twelve sequences left.
+- **N2 failed as a prediction:** 4 of the 14 ribozyme families readable at the level cross the threshold, not more than half. Twenty families were taken by the rule; six had fewer than twelve sequences left. **Noted in version 5.164:** four of the twenty are RNase P and RNase MRP, which Rfam types as ribozymes and which every cell inherits. They are known descents and not groups of the kind this question asks about. One of the four was called nested and three were not. So of the ten other families readable three crossed, and the method saw three of eight known descents.
 - **N3 could not be tested** as it was put: no hammerhead family has twelve sequences left at 70 percent. What can be seen is that the inflation falls as close relatives are removed in one of them (1.97, 1.41, 1.16) and not steadily in another (1.86, 2.09, 1.52).
 - **N4 held:** ten families cannot be told.
 - **No family was flat within power,** as the fourth amendment expected. The exploratory figure on the second kind of tree is zero for every family it was computed for: at the differences the distant members actually show, a simulated descent is not seen either.
@@ -6222,9 +6222,51 @@ Run on 2 December 2026 on the seed alignments of Rfam 15.1, after the design of 
 
 **What it does not say.** That the ribozyme families are nested, or flat. That no test could tell: this one uses one number, the variance of a count, and a null that may be too strict. And it says nothing of how any family came to be scattered among hosts.
 
-**Seen and not read.** Four ribozyme families cross the threshold at the level, among them the hammerhead family of clue 12.7 (inflation 1.52 on 14 sequences). The gate forbids reading that, and the gate was written for exactly this case: a method that misses half of what it should find has not earned a positive either.
+**Seen and not read.** Four ribozyme families cross the threshold at the level, among them the hammerhead family of clue 12.7 (inflation 1.52 on 14 sequences). **Noted in version 5.164:** one of the four is archaeal RNase P, a known descent; three are groups of the kind asked about. The gate forbids reading that, and the gate was written for exactly this case: a method that misses half of what it should find has not earned a positive either.
 
 **The forecast of version 5.92** gave *cannot be told* 0.20 for this question. The question is not closed, so it is not scored; what has happened is that one method has returned that branch.
+
+#### A second method, designed before it has read any family (version 5.164)
+
+Written on 2 December 2026. The alignments are the file of version 5.96, the seed alignments of Rfam 15.1. The program, `analysis/nested_split_half.py`, has been run on constructed alignments and on nothing else: it has read no family, neither a control nor a ribozyme.
+
+**What is already known and cannot be un-known.** Under the first method, at the level read, two of four controls were called nested and four of fourteen families crossed the threshold, among them a hammerhead family. This design was written knowing that.
+
+**A fault of the first design, found while writing this one.** The first design took as its groups every Rfam family typed as a ribozyme. Four of the twenty so taken are RNase P and RNase MRP: nuclear, bacterial of class B and archaeal RNase P, and RNase MRP. Rfam types them as ribozymes, and every cell inherits them. They are known descents, like the controls, and not groups of the kind this question asks about. In the saved run of version 5.96 one of the four, archaeal RNase P, is called nested and three are not. So the first method saw three of eight known descents, not two of four; and of the ten other families it could read, three crossed, not four of fourteen. Here the four are controls.
+
+**The statistic.** The columns of a family's alignment are cut at random into two halves, a base pair staying whole. For each sequence its nearest neighbour is found by the first half alone, and that neighbour's rank by the second half is taken, among all the other sequences: nought if it is the nearest by the second half too, one if the farthest. The same is done from the second half to the first. The statistic is the mean rank, over sequences, both directions and four cuts. If each sequence reached the form on its own, the two halves know nothing of each other and the mean rank is one half. If sequences share a history, a neighbour by one half is a neighbour by the other, and the rank is small.
+
+**Why this one.** The first statistic summed over all pairs, and among distant members most pairs carry nothing. This one asks only about each sequence's nearest relative. It was chosen on constructed alignments, in a comparison of three statistics that is not kept in the repository; its figures are these. On constructed descents with close relatives removed at 80 percent, 30 sequences, at four depths: the first method's variance saw 29 of 40 at 60 columns and 36 of 40 at 150; the plain distance to the nearest neighbour 39 and 40; the rank across halves 38 and 37. On independent sequences of two different compositions, which must not be called nested, at p below 0.01 alone: the variance called 7 of 10 and 10 of 10, the nearest distance 2 and 8, the rank across halves 1 and 0. The rank across halves keeps nearly all the sight and is much the hardest to fool by composition.
+
+**The null** is the first method's, unchanged: residues of a column permuted among the sequences that have one there, a base pair moving as one unit, and a residue moving only within a block of six sequences that are neighbours in G+C content. Three hundred shuffles. The p-value is the share of shuffles whose mean rank is as small as the observed one.
+
+**A leak, measured and stated.** On independent sequences of two extreme compositions the method calls nested 4 times in 70 where 1 in 100 is promised (3 of 30 in the program's self-test, 1 of 40 in a second run). Blocks smaller than six cure it and cost sight: a deep constructed descent is seen 9 times in 12 with blocks of six and 4 in 12 with blocks of two. The block stays at six. A nested verdict for a family whose members differ strongly in composition is weaker for it.
+
+**The controls, twelve.** The four of the first method: 5S ribosomal RNA, bacterial RNase P of class A, transfer-messenger RNA, the small bacterial SRP RNA. The four the first design took for groups: RF00009, RF00011, RF00030, RF00373. And four named now from memory of their accession numbers and read by neither method: 5.8S ribosomal RNA (RF00002), the spliceosomal RNAs U1 (RF00003) and U2 (RF00004), and the SRP RNA of animals (RF00017). One of these is used only if the file's own name for it is the one expected.
+
+**The groups.** Every family typed as a ribozyme with at least 20 seed sequences, less the four above: sixteen families, the self-cleaving ribozymes.
+
+**The rule.**
+
+- The level read is 80 percent, as before; 90 and 70 are printed. At most 100 sequences are used, where the first method used 150, for time; at least 12.
+- **Nested:** p below 0.01.
+- **Flat within power:** p at least 0.05; at least eight in ten of the readable controls called nested; and known descents cut to the family's size seen at least eight times in ten. That last is measured and not simulated: from each of the four controls of the first method, ten draws of as many sequences and as many columns as the family has, kept only if the sequences drawn differ from each other at least as much as the family's do, less 0.03, each read on 200 shuffles. Fewer than 20 usable draws, and the power counts as not measured.
+- **Cannot be told:** anything else.
+
+**The gate is changed, and this is the departure that matters.** Version 5.95 said that unless all four controls are called nested, nothing is read. Here the controls measure how far the method sees, and that gates the *flat* verdicts only. A *nested* verdict rests on the null and not on the method's sight: if every sequence had arrived on its own, the shuffles are what the data would look like, and a p below 0.01 is one chance in a hundred however much the method misses elsewhere, the leak above apart. A method that misses known descents has earned no *flat*; it has not thereby made a *nested* false.
+
+**Which way that cuts.** It lets nested verdicts be read, and nested is the result that withdraws this paper's reading of clues 12.1, 12.2 and 12.7. It can make nothing flat. It is written by the party that would like *flat*, knowing that three groups crossed under the first method.
+
+**What nested would mean, and what it would not,** written before the run. Nested at the level read says that among members no more than 80 percent identical, a neighbour by one half of the molecule is a neighbour by the other. Descent leaves that. Two other things leave it too and this test cannot tell them from descent: variants of the form, each with its own preferred residues, reached separately; and several arrivals, each followed by descent, whose descendants still resemble each other. So nested is evidence that some members of the family share a history. It is not evidence that the family has one origin. Flat within power would say that no shared history is visible at a size where known descents are seen, and it is the only outcome that supports the reading of Line 12.
+
+**How the question's forecast will be scored.** The forecast of version 5.92 stands: nested 0.65, cannot be told 0.20, flat 0.15. *Nested* if more than half of the groups readable at the level are called nested. *Flat* if at least one group is flat within power and no more than half are nested. Otherwise *cannot be told*.
+
+**Predictions for this run.**
+
+- **S1.** At least ten of the twelve controls are called nested at the level read: 0.45. The first method saw three of the eight it read.
+- **S2.** More than half of the groups readable at the level are called nested: 0.55.
+- **S3.** The hammerhead family that crossed under the first method, RF00008, is called nested: 0.75.
+- **S4.** No group is flat within power: 0.85.
 
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 

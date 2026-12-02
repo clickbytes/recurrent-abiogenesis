@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.164
+
+| Change | Cut |
+| --- | --- |
+| **A second method for whether likeness inside a group joined by form is nested or flat is designed, and its program committed, before it has read any family** (Q-038). The statistic is the rank, by one half of a molecule, of each sequence's nearest neighbour by the other half; it was chosen on constructed alignments, where it keeps nearly the sight of the best of three and is the hardest to fool by composition. Twelve controls, sixteen groups, a rule, four predictions | neutral |
+| The gate is changed and the change is said: how far the method sees now gates flat verdicts only, and a nested verdict rests on the null. That lets be read the outcome that withdraws this paper's reading of three clues; it can make nothing flat. A leak is measured and stated: independent sequences of two extreme compositions are called nested 4 times in 70 | against |
+| **A fault of the first design is found.** Four of the twenty families it took as groups joined by form are RNase P and RNase MRP, which Rfam types as ribozymes and which every cell inherits. They are known descents. Counted so, the first method saw three of eight known descents, not two of four, and three of ten groups crossed its threshold, not four of fourteen. The record of version 5.96 is annotated where it stands | neutral |
+
 #### Version 5.163
 
 | Change | Cut |

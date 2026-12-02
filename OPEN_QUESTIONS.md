@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 16 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-131 of 238 steps complete across 49 questions.
+133 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -519,8 +519,8 @@ The question: The first link of the hypothesis the author put on 1 December 2026
 
 Closes when: For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that…
 
-- [ ] One group chosen and the comparison set specified, before any computation
-- [ ] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking
+- [x] One group chosen and the comparison set specified, before any computation (version 5.95 for the first method; version 5.164 for the second, where four families the first took for groups are moved to the controls)
+- [x] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking (version 5.95; again in version 5.164 for the second method)
 - [ ] The test run on the chosen group, and the result recorded whichever way it comes out
 - [ ] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
 - [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read

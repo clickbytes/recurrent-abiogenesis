@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **30 questions are open**, with 95 of their 149 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 14 need public data alone.
+- **30 questions are open**, with 93 of their 149 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 14 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 30 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 7 |
-| data | public data, published literature, or this repository itself | 14 | 48 |
+| data | public data, published literature, or this repository itself | 14 | 46 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -309,8 +309,6 @@ The 30 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: For one group joined by form, a statement of whether the likeness of its members carries nested structure beyond what the shared form and the shared composition alone would produce, with the comparison stated in advance: - the members against each other, and - the members against sequences that share the form and are known not to descend from them —…
 - Not done:
-  - One group chosen and the comparison set specified, before any computation
-  - The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking
   - The test run on the chosen group, and the result recorded whichever way it comes out
   - The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
   - Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
