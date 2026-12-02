@@ -311,3 +311,7 @@ Written on 2 December 2026 after the run above; the expectations Z1 to Z3 (in `S
 - **Z3 holds.** With `p_false_break` 0.1 no design reaches the target; wrong answers are 9.0 percent at 3 samples and 48.3 at 31.
 
 **What it prescribes.** The unbroken-watch rule is robust to missed breaks if the watch is dense (0.3 missed per interval costs nothing from 13 samples) and fragile to false alarms the denser it is, because every interval of an unbroken object is another chance of a false break. A record offered for the second step on the strength of an unbroken watch needs the false-break rate of its method stated: at 0.02 per interval three samples do, at 0.1 no number does.
+
+## An audit note (coordinator, version 5.194)
+
+Made on 2 December 2026. In this model the continuity observation is the truth itself, reported per interval with two error rates, so the noisy-continuity table can be had without simulating: a persisting object is called replaced with probability `1 - (1 - p_false_break)^(n_samples - 1)`. Run on 6000 cases with another seed, the shares of persisting objects called replaced were 0.035, 0.108, 0.217 and 0.445 at 3, 7, 13 and 31 samples, against 0.040, 0.114, 0.215 and 0.455 from the formula (that run is not kept in a script). The table above rests on 300 cases per design and carries about two percentage points of sampling error: its 8.3 percent at 7 samples is 5.5 on 6000. **The prescription stands; it is arithmetic, and the model adds nothing to it.**

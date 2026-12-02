@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-147 of 250 steps complete across 50 questions.
+148 of 250 steps complete across 50 questions.
 
 ## The dependency graph
 
@@ -602,7 +602,7 @@ Closes when: A simulation (`simulations/granule-growth-or-sorting/` on the branc
 - [x] Why the means discriminate: the mean carbon share of each fraction per world (version 5.192, Table P4 of `--published`; the reading was half wrong)
 - [x] The published ranges set against it, the result written beside the expectations (version 5.192; the per-site values are still not held)
 - [x] A variant of the growth rule in which only granules above a size grow (version 5.193, `--variant-growth`; the smallest fraction at 0.985 in C, the separation without the starting level weaker still)
-- [ ] The starting level against the source's own totals over all sizes for all five sites (its Table S3, Supporting Information, not held): two sites can be read from its text
+- [x] ~~The starting level against the source's own totals over all sizes for all five sites (its Table S3, Supporting Information, not held): two sites can be read from its text~~ **Withdrawn in version 5.194:** the totals of a sample are of the final material and do not give the starting level; see the section of version 5.194.
 
 > ⚠ The simulation is synthetic: its rates are parameters and its time has no calibration. It can say what fraction means could or could not tell apart, and how strong a sorting would have to be to reproduce them; it cannot say which process happened on the glacier. The species names attached to cryoconite cyanobacteria are uncertain between publications, and this question is posed so that it does not depend on them.
 

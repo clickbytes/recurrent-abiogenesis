@@ -471,6 +471,47 @@ def published_run(sc, path, out, variant=False):
         print(f"wrote {out}")
 
 
+# ------------------------------------------- audit of version 5.194: which "whole"
+
+def whole_run(sc):
+    """The smallest fraction against the starting population (what Table P4 prints) and
+    against the whole of the final material (what a field sample gives). No noise, no
+    missing values. Read-only on the model: nothing else calls it."""
+    pub = sc["published"]
+    seed = sc["seed"]
+    print("granule-growth-or-sorting --whole: ALL NUMBERS BELOW ARE SYNTHETIC")
+    print("means over replicates in which the smallest and the largest fraction both exist; "
+          "observer noise and missing values off")
+    for gmin in (2, pub["variant_growth_min_n"]):
+        s = copy.deepcopy(sc)
+        s["observer"].update(noise_cv=0.0, p_missing=0.0)
+        s["aggregation"]["growth_min_n"] = gmin
+        print()
+        print(f"Table W, growth in aggregates of {gmin} or more starting particles (SYNTHETIC)")
+        print(f"  {'world':<11}{'small/start':>12}{'small/whole':>12}{'large/whole':>12}"
+              f"{'small %C':>10}{'large %C':>10}{'whole %C':>10}{'n small':>9}{'objects':>9}{'valid':>7}")
+        for label, w, kw in (("A", "A", {}), ("B", "B", {}), ("C", "C", {}), ("D", "D", {}),
+                             ("C g=0.004", "C", {"beta": 0.0, "g": 0.004})):
+            acc = []
+            for r in range(pub["fraction_means_replicates"]):
+                st = core.streams(seed, f"pubp4-{w}-{r}")
+                state = simulate(w, st, s, **kw)
+                sh = observe(state, st["observer"], s)["shares"]
+                if sh[0] is None or sh[-1] is None:
+                    continue
+                whole = 100.0 * sum(state["C"]) / sum(state["M"])
+                lo_, hi_ = s["observer"]["sieve_edges_um"][0], s["observer"]["sieve_edges_um"][1]
+                nsmall = sum(1 for m in state["M"] if lo_ <= diameter(m, s) < hi_)
+                acc.append((sh[0] / state["pop_share"], sh[0] / whole, sh[-1] / whole,
+                            sh[0], sh[-1], whole, nsmall, len(state["M"])))
+            if not acc:
+                print(f"  {label:<11}{'no valid':>12}")
+                continue
+            m = [sum(a[i] for a in acc) / len(acc) for i in range(8)]
+            print(f"  {label:<11}{m[0]:>12.3f}{m[1]:>12.3f}{m[2]:>12.3f}{m[3]:>10.2f}{m[4]:>10.2f}"
+                  f"{m[5]:>10.2f}{m[6]:>9.0f}{m[7]:>9.0f}{len(acc):>7d}")
+
+
 # ---------------------------------------------------------------- self-test
 
 def selftest(sc):
@@ -586,11 +627,15 @@ def main(argv):
     do_test = "--self-test" in args
     do_pub = "--published" in args
     do_var = "--variant-growth" in args
-    args = [a for a in args if a not in ("--self-test", "--published", "--variant-growth")]
+    do_whole = "--whole" in args
+    args = [a for a in args if a not in ("--self-test", "--published", "--variant-growth", "--whole")]
     path = Path(args[0]) if args else HERE / "scenario.json"
     sc = json.loads(path.read_text(encoding="utf-8"))
     if do_test:
         return 0 if selftest(sc) else 1
+    if do_whole:
+        whole_run(sc)
+        return 0
     if do_pub or do_var:
         published_run(sc, path, out, variant=do_var)
     else:

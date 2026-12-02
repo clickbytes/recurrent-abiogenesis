@@ -234,7 +234,7 @@ Written on 2 December 2026 after the run above; the expectations were not change
 - **H7 holds.** In relative form, 34 of 80, 42.5 percent.
 - **H8 fails as stated and holds in one form.** The spread takes the absolute form from 22.5 to 17.5 percent, not half; it takes the relative form from 42.5 to 12.5 percent, under a third of it.
 
-**A reading made after these results, not predicted.** What separates B from C in this model is where the smallest fraction stands against the starting population: poorer in B (0.60), richer in C (1.23). The starting level of a real population is not given by the published ranges, but the paper's totals over all sizes are in its text: 47 g m-2 of granules holding 0.73 g m-2 of carbon at QA4, 1.55 percent, and 6.2 g m-2 holding 0.08 g m-2 at QA1, about 1.3 percent (1.2 to 1.4 given the rounding of 0.08). Every small-fraction value over the five sites is at most 1.19 percent, so at those two sites the smallest fraction is poorer than the whole, by a factor of at most 0.77 at QA4. In this model that is the side of sorting. **It is weak:** two of five sites, a bulk of the material of 30 µm and over only, a post hoc look, and a model in which the growth rule is one of several that could be written; a rule that let only larger granules grow would leave the smallest fraction near 1 in world C. It is a reason to run that variant, not a finding about glaciers.
+~~**A reading made after these results, not predicted.** What separates B from C in this model is where the smallest fraction stands against the starting population: poorer in B (0.60), richer in C (1.23). The starting level of a real population is not given by the published ranges, but the paper's totals over all sizes are in its text: 47 g m-2 of granules holding 0.73 g m-2 of carbon at QA4, 1.55 percent, and 6.2 g m-2 holding 0.08 g m-2 at QA1, about 1.3 percent (1.2 to 1.4 given the rounding of 0.08). Every small-fraction value over the five sites is at most 1.19 percent, so at those two sites the smallest fraction is poorer than the whole, by a factor of at most 0.77 at QA4. In this model that is the side of sorting. **It is weak:** two of five sites, a bulk of the material of 30 µm and over only, a post hoc look, and a model in which the growth rule is one of several that could be written; a rule that let only larger granules grow would leave the smallest fraction near 1 in world C. It is a reason to run that variant, not a finding about glaciers.~~ **Withdrawn in version 5.194.** The comparison set the paper's small fraction against the whole of its sample, and the model's small fraction against the *starting* population. They are different things: the whole of a field sample is the final material, and wherever large granules are richer than small ones the whole lies between them, so the small fraction is below the whole in every world of this model that is not world A (Table W of `--whole`: 0.59 in sorting, 0.70 and 0.87 under the two growth rules). The published observation follows from the published ratio alone and says nothing about sorting against growth.
 
 **What it does not show.** The model's priors and its truth are the same model, so every figure here is the best a classifier could do with that observation, not an estimate for a glacier.
 
@@ -339,4 +339,43 @@ Written on 2 December 2026 after the run above; the expectations were not change
 - **V4 failed as stated.** The spread of carbon between single small particles takes the relative form from 66.2 to 28.8 percent, which is less than half, and the absolute form from 60.0 to 46.2. It helps more than expected and does not restore what the known level gave.
 - With the starting level known (Table P3a) the share is 1 of 80, 1.2 percent: the smallest fraction in absolute form separates B (0.60) from C (0.985), as before.
 
-**What it adds.** The separation of sorting from growth in this model rests on the smallest fraction standing below the starting level in B and at it in C, and on the starting level being known. In relative form the three fractions of B (0.60, 1.04, 1.15) and of this C (0.985, 1.10, 1.24) have nearly the same shape, which is why means alone cannot tell them apart without the level. In the paper's text the two sites whose totals it gives put the smallest fraction below the whole, at most 0.77 of it at QA4; under both growth rules of this model a growth world puts it at or above the whole (0.985 and 1.23). **That is still a weak observation and not a finding about glaciers**: two sites of five, a model with a growth rule of its own, and the starting level here being the bulk of the material of 30 µm and over only.
+~~**What it adds.** The separation of sorting from growth in this model rests on the smallest fraction standing below the starting level in B and at it in C, and on the starting level being known. In relative form the three fractions of B (0.60, 1.04, 1.15) and of this C (0.985, 1.10, 1.24) have nearly the same shape, which is why means alone cannot tell them apart without the level. In the paper's text the two sites whose totals it gives put the smallest fraction below the whole, at most 0.77 of it at QA4; under both growth rules of this model a growth world puts it at or above the whole (0.985 and 1.23). **That is still a weak observation and not a finding about glaciers**: two sites of five, a model with a growth rule of its own, and the starting level here being the bulk of the material of 30 µm and over only.~~ **Withdrawn in version 5.194.** The comparison set the paper's small fraction against the whole of its sample, and the model's small fraction against the *starting* population. They are different things: the whole of a field sample is the final material, and wherever large granules are richer than small ones the whole lies between them, so the small fraction is below the whole in every world of this model that is not world A (Table W of `--whole`: 0.59 in sorting, 0.70 and 0.87 under the two growth rules). The published observation follows from the published ratio alone and says nothing about sorting against growth. What stands of this paragraph: in relative form the three fractions of B and of this C have nearly the same shape, which is why means alone cannot tell them apart without the starting level; and the starting level of a population that has grown is not what a sample of it gives.
+
+## An audit of the model's own readings (`--whole`, version 5.194)
+
+```sh
+python simulations/granule-growth-or-sorting/run.py --whole
+```
+
+Made on 2 December 2026 at the author's request to look for what is wrong with the simulation. Not a prediction: the table was written after the error it shows had been noticed. A few seconds on one core. All numbers are synthetic.
+
+### Expected output of --whole
+
+```
+granule-growth-or-sorting --whole: ALL NUMBERS BELOW ARE SYNTHETIC
+means over replicates in which the smallest and the largest fraction both exist; observer noise and missing values off
+
+Table W, growth in aggregates of 2 or more starting particles (SYNTHETIC)
+  world       small/start small/whole large/whole  small %C  large %C  whole %C  n small  objects  valid
+  A                 1.002       1.002       1.001      1.46      1.46      1.46       38      293     30
+  B                 0.592       0.592       1.152      0.86      1.68      1.46      330      715     18
+  C                 1.231       0.703       1.023      1.79      2.70      2.64       37      291     30
+  D                 0.654       0.438       1.171      0.96      2.64      2.27      328      666     21
+  C g=0.004         2.356       0.387       1.034      3.43      9.16      8.85       35      291     30
+
+Table W, growth in aggregates of 10 or more starting particles (SYNTHETIC)
+  world       small/start small/whole large/whole  small %C  large %C  whole %C  n small  objects  valid
+  A                 1.002       1.002       1.001      1.46      1.46      1.46       38      293     30
+  B                 0.592       0.592       1.152      0.86      1.68      1.46      330      715     18
+  C                 0.993       0.870       1.077      1.45      1.80      1.67       37      291     30
+  D                 0.592       0.543       1.255      0.87      2.02      1.61      264      621     20
+  C g=0.004         0.993       0.514       1.271      1.45      3.57      2.81       37      291     30
+```
+
+**What it overturns.** Versions 5.192 and 5.193 read the paper's small fraction, poorer than the whole of its sample, as the side of sorting. Table P4 divides by the *starting* population, which no sample gives; a sample gives the whole of the final material. Against that whole (column `small/whole`) the smallest fraction is below 1 in every world but A: 0.59 in sorting, 0.70 and 0.87 under the two growth rules, 0.39 and 0.51 at the top of the growth grid. The published 0.77 at most lies among all of them. A whole is a mass-weighted mean of its fractions, so the small fraction is below it whenever the large one is richer: the observation follows from the published ratio and carries nothing more. Both readings are struck above.
+
+**Three properties of the model found in the same audit, none of them corrected here.**
+
+- **The worlds do not aggregate equally.** After the same 30 rounds world B leaves about 715 objects and 330 in the smallest fraction, where A and C leave about 290 and 37. The merge probability is capped at 1, so rich pairs cannot make up for poor pairs that seldom merge. The classifier never sees counts, so its figures do not use this; but sorting in this model is also slower aggregation, and a size distribution, which samples do give, would separate B from C here for a reason that is the cap's and not sorting's.
+- **The smallest fraction is small.** It holds about 37 objects in A and C, so its mean and above all its spread are estimates from a few dozen objects before any measurement noise.
+- **The absolute levels of the growth world are far from the published ones** where its ratio is in the published window: at `g` 0.004 the largest fraction holds 9.2 percent carbon under the first rule (published 2.10 to 4.54) and the smallest 3.4 (published 0.81 to 1.19). The README says the comparison is on the ratio only; this is what that costs. Added matter is counted as pure carbon, which organic matter is not.

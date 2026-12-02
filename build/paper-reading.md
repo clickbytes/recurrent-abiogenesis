@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.193. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.194. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -8001,7 +8001,7 @@ A simulation (`simulations/granule-growth-or-sorting/` on the branch `research/c
 - [x] Why the means discriminate: the mean carbon share of each fraction per world (version 5.192, Table P4 of `--published`; the reading was half wrong)
 - [x] The published ranges set against it, the result written beside the expectations (version 5.192; the per-site values are still not held)
 - [x] A variant of the growth rule in which only granules above a size grow (version 5.193, `--variant-growth`; the smallest fraction at 0.985 in C, the separation without the starting level weaker still)
-- [ ] The starting level against the source's own totals over all sizes for all five sites (its Table S3, Supporting Information, not held): two sites can be read from its text
+- [x] **Withdrawn in version 5.194:** the totals of a sample are of the final material and do not give the starting level; see the section of version 5.194.
 
 #### Caveat
 
@@ -8062,7 +8062,7 @@ Run on 2 December 2026, `python simulations/granule-growth-or-sorting/run.py --p
 
 **What this does to the verdict of version 5.190.** E3 was recorded as failed (5 of 46 wrong or unresolved, a third expected). That figure came from a model in which every world starts from one known carbon level, which a real population does not give. With the level unknown, means alone leave 22.5 percent in absolute form and **42.5 percent in relative form, which is more than a third: E3 would hold there.** So whether the kind of measurement published can tell sorting from growth depends on whether the starting level is known, and the verdict of 5.190 is not stable; the spread of carbon between single small particles is what restores it (12.5 percent in relative form). **Direction: for the expectation that the means alone are not enough, and for the spread being the measurement that is missing.**
 
-**What the data say, if anything, and how weak it is.** What separates sorting from growth in the model is where the smallest fraction stands against the population: 0.60 of it in B, 1.23 in C. In the paper's text, at the two sites whose totals it gives, the whole is 1.55 percent carbon at QA4 (0.73 g m-2 in 47 g m-2) and about 1.3 percent at QA1 (0.08 in 6.2, 1.2 to 1.4 given the rounding), and the smallest fraction is at most 1.19 percent at any site: poorer than the whole, the side of sorting in this model. Two sites of five, material of 30 µm and over only, a post hoc look, and a model whose growth rule is one of several. **A reason to run the variant in the steps above, and not a finding about glaciers.**
+ **Withdrawn in version 5.194.** The comparison set the paper's small fraction against the whole of its sample, and the model's small fraction against the *starting* population. They are different things: the whole of a field sample is the final material, and wherever large granules are richer than small ones the whole lies between them, so the small fraction is below the whole in every world of this model that is not world A (Table W of `--whole`: 0.59 in sorting, 0.70 and 0.87 under the two growth rules). The published observation follows from the published ratio alone and says nothing about sorting against growth.
 
 #### Version 5.193: a growth rule in which only large granules grow, expectations written on 2 December 2026 before it is run
 
@@ -8084,4 +8084,14 @@ Run on 2 December 2026, `python simulations/granule-growth-or-sorting/run.py --v
 
 **What it does to the verdicts above.** Whether fraction means can tell sorting from growth depends on three things now seen: whether the starting carbon level is known (1.2 percent wrong if known, 60 to 66 if not, with growth only in large granules), on the growth rule (22.5 and 42.5 percent with growth in every aggregate), and on the spread between single small particles, which cuts the figure in each case (to 46.2 and 28.8 here, to 17.5 and 12.5 before). **For this question, the published kind of measurement is not enough on its own, and what is missing is a measurement of the spread of carbon between single small particles, or of the starting level.** Direction: for the expectation E3 and E4 of 5.190, which the first run had appeared to refute.
 
-The one observation that survives both growth rules is the smallest fraction against the whole: 0.60 in sorting, 0.985 and 1.23 in the two growth rules, and in the paper's text at most 0.77 at QA4 (the total over all sizes, 0.73 g m-2 of carbon in 47 g m-2, is 1.55 percent) and about 0.92 at QA1 at most (0.85 to 0.99 given the rounding of 0.08). It points to sorting in this model. It rests on two sites of five and on this model's rules, and is **not** a finding about glaciers; Tables S1 and S3 of the Supporting Information would give all five sites.
+ **Withdrawn in version 5.194.** The comparison set the paper's small fraction against the whole of its sample, and the model's small fraction against the *starting* population. They are different things: the whole of a field sample is the final material, and wherever large granules are richer than small ones the whole lies between them, so the small fraction is below the whole in every world of this model that is not world A (Table W of `--whole`: 0.59 in sorting, 0.70 and 0.87 under the two growth rules). The published observation follows from the published ratio alone and says nothing about sorting against growth.
+
+#### Version 5.194: an audit of the readings above, made after the author asked what might be wrong
+
+Made on 2 December 2026. Not a prediction; `python simulations/granule-growth-or-sorting/run.py --whole` prints the table, in the model's README.
+
+**The observation that pointed to sorting is withdrawn.** It set the paper's smallest fraction against the whole of the paper's sample, and the model's smallest fraction against the model's starting population. A sample gives the final material, and against the final whole the smallest fraction is below 1 in sorting (0.59) and under both growth rules (0.70 and 0.87; 0.39 and 0.51 at the largest growth rate). Wherever large granules are richer, the whole lies above the small ones. The published figure adds nothing to the published ratio. **Direction: against a reading of this project's own, made in version 5.192 and repeated in 5.193.**
+
+**What stands.** The counts of the blind tests, which never used that comparison: with the starting level unknown, fraction means alone do not separate sorting from growth, and the spread between objects of the smallest fraction helps. **What that needs said beside it:** the starting level cannot be had from a sample of a population that has grown, so "the starting level known" is not a measurement anyone can make on a glacier, and the tests that assumed it (Tables 2, 3, P3) describe a case that does not occur.
+
+**Found in the same audit and left as found:** the worlds do not aggregate equally (world B leaves about 715 objects where A and C leave about 290), the smallest fraction holds a few dozen objects, and the growth world's absolute carbon levels are two to three times the published ones where its ratio fits. Each is in the README. None is corrected in this pass.

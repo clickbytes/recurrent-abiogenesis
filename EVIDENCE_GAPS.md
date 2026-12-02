@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **30 questions are open**, with 90 of their 155 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 14 need public data alone.
+- **30 questions are open**, with 89 of their 155 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 14 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 30 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 7 |
-| data | public data, published literature, or this repository itself | 14 | 43 |
+| data | public data, published literature, or this repository itself | 14 | 42 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -328,7 +328,6 @@ The 30 open questions, by the first thing each needs. A question is listed once,
 - Not done:
   - Table S1 of uetake2016, the Supporting Information, for the per-site values
   - ~~The blind test again with only the two size classes the source's abstract gives, 30–249 and over 250 µm, which is the resolution actually published~~ (version 5.191: the full text reports six cut-offs and gives its ranges for 30–100 and 250–1000 µm, the…
-  - The starting level against the source's own totals over all sizes for all five sites (its Table S3, Supporting Information, not held): two sites can be read from its text
 
 ## 4. Sources not read in full
 

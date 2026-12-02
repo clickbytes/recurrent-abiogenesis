@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.194
+
+| Change | Cut |
+| --- | --- |
+| **The observation that pointed to sorting, made in version 5.192 and repeated in 5.193, is withdrawn.** It compared the paper's smallest fraction with the whole of its sample, and the model's smallest fraction with the model's starting population. Against the whole of the final material the smallest fraction is below 1 in sorting (0.59) and under both growth rules (0.70 and 0.87): a whole lies between its fractions, and the published figure follows from the published ratio. Found when the author asked what might be wrong with the simulation | against |
+| The blind tests that assumed the starting carbon level known describe a case that does not occur: a sample of a population that has grown does not give its starting level. Their counts stand as counts | against |
+| Three properties of the model recorded and not corrected: the sorting world aggregates far less in the same time (about 715 objects against 290), the smallest fraction holds a few dozen objects, and the growth world's absolute carbon levels are two to three times the published ones where its ratio fits | neutral |
+| The noisy-continuity table of the persistence model agrees with the closed formula 1 - (1 - p)^(n - 1) on 6000 cases; its figures from 300 cases carry about two points of sampling error (8.3 percent printed at 7 samples, 5.5 on 6000), and the model adds nothing to the formula | neutral |
+
 #### Version 5.193
 
 | Change | Cut |
