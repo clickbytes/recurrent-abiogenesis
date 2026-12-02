@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.120.1
+
+| Change | Cut |
+| --- | --- |
+| In the print of the article after version 5.120, whose table had grown, the row that names the laboratory models stood alone at the foot of a page with its rows on the next. Found by looking at all 24 pages. A print rule now keeps a row that only names a group with the first row of the group; the page was printed again and looked at | neutral |
+
 #### Version 5.120
 
 | Change | Cut |

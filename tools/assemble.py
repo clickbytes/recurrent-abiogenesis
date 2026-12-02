@@ -766,6 +766,9 @@ def to_html(title, *docs):
       code, a { overflow-wrap: break-word }
       pre { white-space: pre-wrap }
       tr, img, svg, pre, article.clue { break-inside: avoid }
+      /* a row that only names a group of rows stays with the first of them: the
+         print of version 5.120 left one alone at the foot of a page */
+      tr:has(> td:first-child > strong:only-child):has(> td:nth-child(2):empty) { break-after: avoid }
       article.clue { font-size: 9pt; margin: .5rem 0 }
       h1,h2,h3,h4 { break-after: avoid }
       a { color: inherit; text-decoration: none }
