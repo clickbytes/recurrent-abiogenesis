@@ -8,10 +8,17 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.189
+
+| Change | Cut |
+| --- | --- |
+| The whole-cohort counter requires one complete kept set per run against the pinned archive inventory and verified receipts. A complete SRA export replaces, rather than adds to, ENA files. The original C6 uses run order, with a separate same-date sensitivity check. No full-cohort result yet | neutral |
+
 #### Version 5.188
 
 | Change | Cut |
 | --- | --- |
+| D-0043 records the author's selection of *Steps towards life* as the lead article. The research programme stays separate. A blind sixteen-case worksheet and separate author key are prepared but not sent. The source audit identifies the missing same-object and offspring measurements for the natural microgel case | neutral |
 | The speed of the cohort read through the cloud copy is corrected in the working list: the first five minutes at ten runs at a time had looked like one run a minute, and over the next 38 minutes it was about three a minute, 155 of 762 runs done by 13:55 with no failure line. It should take about three hours more. Nothing counted, no kept read opened | neutral |
 
 #### Version 5.187
