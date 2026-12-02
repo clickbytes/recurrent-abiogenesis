@@ -14,6 +14,11 @@ on:
   push:
     branches: [master, main]
   workflow_dispatch:
+    inputs:
+      site:
+        description: "Publish the site again from the release of the version on the front page (releases nothing)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -150,7 +155,7 @@ jobs:
   # repository variable PUBLISH_SITE is `true`.
   site:
     needs: release
-    if: ${{ github.event_name == 'push' && needs.release.outputs.outcome == 'release' && vars.PUBLISH_SITE == 'true' }}
+    if: ${{ vars.PUBLISH_SITE == 'true' && ((github.event_name == 'push' && needs.release.outputs.outcome == 'release') || (github.event_name == 'workflow_dispatch' && inputs.site)) }}
     runs-on: windows-latest
     timeout-minutes: 90
     defaults:
@@ -172,16 +177,23 @@ jobs:
       - name: Build
         run: python build.py
 
-      - name: Print
-        run: python tools/pdf.py --only=paper,paper-reading,companion
+      # The PDFs and the popular summary are those of the release, not made again:
+      # a second print would carry another moment and a second summary another text.
+      - name: The files of the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.release.outputs.version }}
+        run: gh release download "v$VERSION" --pattern "*.pdf" --dir build --clobber
 
       - name: The site
         run: python tools/site.py
 
-      - uses: actions/upload-pages-artifact@v3
+      # Versions 3 and 4 of these two failed on the first release made this way:
+      # the deploy found no artifact, then two.
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
       - name: Deploy
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
