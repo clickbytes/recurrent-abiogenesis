@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.134
+
+| Change | Cut |
+| --- | --- |
+| **For each of the 21 records of the register, what its copying is conditional on is set in one column** (Q-029, a step open since version 4.1). It is stated, in a record or an abstract held, for ten: the five laboratory records each on a polymerase put into a tube, and five natural ones each on a living cell. For eleven nothing held states it. No record of the register replicates on conditions that do not already contain life or its enzymes. A rate of entry into such a condition is held for one record, the yeast prion, and for no replicon | against |
+
 #### Version 5.133.1
 
 | Change | Cut |

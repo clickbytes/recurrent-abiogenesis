@@ -103,7 +103,7 @@ Whether that bound is worth having depends entirely on the rate one hoped to exc
 
 **Read the class in full.** Every figure in A.5 is at reading level *search extract*. The pSC101 paper, the indel-rate paper and the defective-genome literature have not been read by anyone here.
 
-**Record what each register record's replication is conditional on.** The register states one term of the relation for all 21 records and the other for none. For most the honest entry will be that nobody looked.
+**Record what each register record's replication is conditional on.** The register states one term of the relation for all 21 records and the other for none. For most the honest entry will be that nobody looked. **Done in version 5.134, in question Q-029:** the condition is stated, in a record or an abstract held, for ten of the 21, and each of the ten is conditional on a living cell or on a polymerase put into a tube; for eleven nothing held states it.
 
 ~~**Trace one laboratory product end to end.** Public data exist in which one product might be followed from a particular DNA molecule to a first distinct complementary strand, and that strand shown templating.~~
 

@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 7 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-94 of 236 steps complete across 49 questions.
+95 of 236 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -105,7 +105,7 @@ Closes when: - A statement of what distinguishes an acquisition of competence th
 - [ ] Obtain Miller, Ingmer and Cohen 1995 in full and record what the 310-bp result does and does not show
 - [x] The test of Section 4.3 gains a fourth part (D-0022)
 - [x] Record, per register record, which of the four meanings of *new* it reaches (D-0022)
-- [ ] Record, per register record, what its replication is conditional on
+- [x] Record, per register record, what its replication is conditional on (version 5.134, as a table in this question and not as a field: stated for ten of the 21 in a record or an abstract held, not stated for eleven)
 - [ ] Establish whether any measured rate of appearance of conditionally competent replicons exists, in units with a denominator
 - [ ] State the consequence for V12 in Supplement F, as a decision if it changes the variant's standing
 - [ ] [decide] Third meaning or fourth: see the table above
