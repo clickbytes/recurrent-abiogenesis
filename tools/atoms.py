@@ -231,6 +231,9 @@ SECTIONS = {
     "decision": {REST: NOWHERE},        # 97 headings, 55 KB, rendered by nothing: see TODO.md
     "thread": {REST: NOWHERE},
     "entity": {STATEMENT_SECTION: "render_statements", REST: NOWHERE},
+    # A task is outstanding work. It is listed in TODO.md by tools/tasks.py and reaches neither the
+    # paper, the supplements nor the companion: no renderer of those reads it.
+    "task": {REST: NOWHERE},
 }
 
 
@@ -250,6 +253,7 @@ KINDS = {
     "conjectures": "conjecture",
     "register": "record",
     "entities": "entity",
+    "tasks": "task",     # tasks/T-NNNN.md; the subfolder tasks/archive/ is never read (load lists *.md of one folder)
 }
 
 
@@ -361,6 +365,18 @@ NEEDS = tuple(k for k, _ in NEEDS_GLOSS)
 # The ways a result can be inexact, and whether each was looked for (D-0036): the one list in
 # EVIDENCE_GAPS.md that no record holds. It is bound to the records in one direction only: every case
 # it says was met here quotes a phrase that must stand in the file it names.
+TASK_STATUS = ("open", "done", "dropped", "superseded")
+TASK_SORT = ("work", "decide", "blocked")     # the three markers of the TODO.md written by hand
+TASK_CHECKED = ("yes", "no")
+TASK_TITLE_MAX = 120
+
+
+def tasks():
+    """Every task record as its fields, in the order of their ids. One reader for the validator,
+    `life`, the generator of TODO.md and the brief, because two parsers of one fact is the defect."""
+    return [fm for _, fm, _ in load("tasks") if fm]
+
+
 PRECISION_PATH = os.path.join(ROOT, "manuscript", "PRECISION.json")
 PRECISION_FIELDS = ("key", "title", "stage", "what", "misleads", "seen", "looked_for", "how", "would_check", "needs")
 PRECISION_SEEN_FIELDS = ("file", "phrase", "says")

@@ -25,8 +25,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 GIT = ["git", "-c", "safe.directory=" + ROOT.replace(os.sep, "/")]
 
-GENERATED = ["build/paper.md", "build/supplements.md", "build/paper.html",
-             "build/references.md", "OPEN_QUESTIONS.md", "EVIDENCE_GAPS.md",
+GENERATED = ["build/paper.md", "build/supplements.md", "build/paper-reading.md",
+             "build/companion.md", "build/references.md", "build/BRIEF.md",
+             "OPEN_QUESTIONS.md", "EVIDENCE_GAPS.md", "README.md", "TODO.md",
              "figures/figure-01-axes.svg", "figures/figure-08-register.svg"]
 
 

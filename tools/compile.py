@@ -110,6 +110,45 @@ def version_order(rows):
     return seen
 
 
+def front_version(front=None):
+    """The version named on the front page, or stop with a message."""
+    if front is None:
+        front = atoms.read_text(os.path.join(ROOT, "manuscript", "00-front.md"))
+    vm = re.search(r"Version ([\d.]+)\. Hypothesis paper", front)
+    if not vm:
+        raise SystemExit("compile.py: manuscript/00-front.md has no line of the form "
+                         "'Version X. Hypothesis paper'; the brief cannot name its version.")
+    return vm.group(1)
+
+
+def state_counts(index, rows):
+    """The counts at the head of the brief, from the records. One implementation:
+    the brief and the generated README both take their numbers from here."""
+    records = [a for a in index.values() if a["kind"] == "record"]
+    claims = [a for a in index.values() if a["kind"] == "clue"]
+    questions = [a for a in index.values() if a["kind"] == "question"]
+    decisions = [a for a in index.values() if a["kind"] == "decision"]
+    lvl = Counter(str(a["fields"].get("level")) for a in records)
+    nov = Counter(str(a["fields"].get("novelty")) for a in records)
+    return {
+        "records": len(records),
+        "lvl": lvl,
+        "nov": nov,
+        "level4": lvl.get("4", 0),
+        "clues": len(claims),
+        "power": Counter(a["fields"]["discriminates"] for a in claims),
+        "questions_open": sum(1 for a in questions
+                              if a["fields"]["status"] in ("open", "proposed")),
+        "questions": len(questions),
+        "decisions_in_force": sum(1 for a in decisions
+                                  if a["fields"].get("status") != "superseded"),
+        "decisions_superseded": sum(1 for a in decisions
+                                    if a["fields"].get("status") == "superseded"),
+        "history_total": len(rows),
+        "history": Counter(d for _, _, d, _ in rows),
+    }
+
+
 def main(argv):
     back = 8
     if "--versions" in argv:
@@ -122,15 +161,7 @@ def main(argv):
     claims = [a for a in index.values() if a["kind"] == "clue"]
     questions = [a for a in index.values() if a["kind"] == "question"]
     decisions = [a for a in index.values() if a["kind"] == "decision"]
-    front = atoms.read_text(os.path.join(ROOT, "manuscript", "00-front.md"))
-    vm = re.search(r"Version ([\d.]+)\. Hypothesis paper", front)
-    # Three things are read by their wording. If the wording changes, stop
-    # with a message; a brief that says "version unknown" over an empty
-    # history looks finished and is not.
-    if not vm:
-        raise SystemExit("compile.py: manuscript/00-front.md has no line of the form "
-                         "'Version X. Hypothesis paper'; the brief cannot name its version.")
-    version = vm.group(1)
+    version = front_version()
 
     L = ["# Brief: the state of this project, generated",
          "",
@@ -168,9 +199,8 @@ def main(argv):
                 L.append("- *(%s)* %s" % (cut, summary))
 
     # ── where it stands ──────────────────────────────────────────────
-    power = Counter(a["fields"]["discriminates"] for a in claims)
-    nov = Counter(str(a["fields"].get("novelty")) for a in records)
-    lvl = Counter(str(a["fields"].get("level")) for a in records)
+    sc = state_counts(index, rows)
+    power, nov, lvl = sc["power"], sc["nov"], sc["lvl"]
     RANK = {"full text": 3, "abstract": 2, "search extract": 1, "secondary": 0}
     best_of = {}
     for a in claims:
@@ -218,12 +248,10 @@ def main(argv):
         % (disc_weak, len(disc)),
         "| Bibliography entries | %d, %d with a reading level |"
         % (len(bib), sum(1 for r in bib.values() if r.get("readinglevel"))),
-        "| Decisions in force | %d, and %d superseded |" % (
-            sum(1 for a in decisions if a["fields"].get("status") != "superseded"),
-            sum(1 for a in decisions if a["fields"].get("status") == "superseded")),
+        "| Decisions in force | %d, and %d superseded |"
+        % (sc["decisions_in_force"], sc["decisions_superseded"]),
         "| Open or proposed questions | %d of %d |"
-        % (sum(1 for a in questions
-               if a["fields"]["status"] in ("open", "proposed")), len(questions)),
+        % (sc["questions_open"], sc["questions"]),
         "",
         "Five things follow from the table and are stated plainly, because a "
         "reader who misses them will waste effort:",
@@ -325,14 +353,16 @@ def main(argv):
                      % (a["id"], fm["status"], fm.get("title", "").strip('"'), tail))
 
     # ── what needs the author ────────────────────────────────────────
-    todo = atoms.read_text(os.path.join(ROOT, "TODO.md"))
-    needs = re.findall(r"^\*\*\[(decide|blocked[^\]]*)\]\s*(.+?)\*\*", todo, re.M)
+    # Read from the task records, in the order TODO.md lists them: the same function, because two
+    # parsers of one fact is the defect.
+    import tasks as task_list
+    needs = [t for t in task_list.order(atoms.tasks()) if t["sort"] == "decide"]
     L += head("7. What needs the author, not more work")
     if needs:
-        for kind, text in needs:
-            L.append("- *(%s)* %s" % (kind, re.sub(r"\s+", " ", text)))
+        for t in needs:
+            L.append("- *(decide)* %s" % re.sub(r"\s+", " ", t["title"]))
     else:
-        L.append("Nothing is marked for decision in `TODO.md`.")
+        L.append("No open task is marked for decision (`tasks/`, listed in `TODO.md`).")
 
     # ── audits held, and whether they were integrated ───────────────
     L += head("8. Outside audits held in the repository")

@@ -401,6 +401,41 @@ CASES = [
     dict(check="sections", rel="claims/clue-01.01.md",
          find="kind: clue", repl="kind: claim",
          says="clue-01.01.md is of kind 'claim', which atoms.SECTIONS does not describe"),
+    # Outstanding work is a kind of record (version 5.201). Each break is made on the name of a field or on a value
+    # every migrated task holds, and on T-0001, the last item of the old list; none depends on what that item says.
+    dict(check="frontmatter", rel="tasks/T-0001.md",
+         find="\nraised: ", repl="\nraisd: ",
+         says="T-0001.md (task) lacks raised"),
+    dict(check="tasks", rel="tasks/T-0001.md",
+         find="\nstatus: open", repl="\nstatus: finished",
+         says="T-0001.md has status 'finished'"),
+    dict(check="tasks", rel="tasks/T-0001.md",
+         find="\nsort: ", repl="\nsort: x",
+         says="T-0001.md has sort 'x"),
+    dict(check="tasks", rel="tasks/T-0001.md",
+         find="\nneeds: [", repl="\nneeds: [datum, ",
+         says="T-0001.md needs 'datum'"),
+    dict(check="tasks", rel="tasks/T-0001.md",
+         find="\nneeds: [", repl="\nneeds: []\nwas: [",
+         says="T-0001.md has an empty needs field"),
+    dict(check="tasks", rel="tasks/T-0001.md",
+         find="\nchecked: no", repl="\nchecked: maybe",
+         says="T-0001.md has checked 'maybe'"),
+    dict(check="tasks", rel="tasks/T-0001.md",
+         find="\ntitle: \"", repl="\ntitle: \"" + "a title that runs on " * 7,
+         says="T-0001.md has a title of"),
+    dict(check="tasks", rel="tasks/T-0001.md",
+         find="\nchecked: no", repl="\nchecked: no\nquestions: [Q-999]",
+         says="T-0001.md names question Q-999, which does not exist"),
+    dict(check="tasks", rel="tasks/T-0001.md",
+         find="## The item", repl="## The thing",
+         says="T-0001.md has no '## The item'"),
+    dict(check="identifiers", rel="tasks/T-0001.md",
+         find="\nid: T-0001", repl="\nid: T-0999",
+         says="carries the identifier T-0999; the file of a task is named after its identifier"),
+    dict(check="text", rel="tasks/T-0001.md",
+         find="# T-0001 ", repl="# T-0001 %s ",
+         says="T-0001.md"),
 ]
 
 # Three generated files the build check did not really compare until version
@@ -419,6 +454,16 @@ STALE_OUTPUT_CASES = [
          says="build/paper-reading.md"),
     dict(check="build", sources_only=False, rel="EVIDENCE_GAPS.md",
          find="# Evidence gaps:", repl="# Evidence gaps (stale copy):", says="EVIDENCE_GAPS.md"),
+    # A hand-edited README is regenerated and reported by name; a template naming a marker
+    # that does not exist stops the build with the marker's name.
+    dict(check="build", sources_only=False, rel="README.md",
+         find="## Citing", repl="## Citing (edited by hand)", says="README.md"),
+    # TODO.md is generated from tasks/ (version 5.201): a hand edit is regenerated and reported by name.
+    dict(check="build", sources_only=False, rel="TODO.md",
+         find="# Outstanding work", repl="# Outstanding work (edited by hand)", says="TODO.md"),
+    dict(check="build", sources_only=False, rel="tools/readme-template.md",
+         find="<!-- readme:read -->", repl="<!-- readme:nowhere -->",
+         says="the template names the marker 'nowhere'"),
 ]
 
 BUILD_CASE = dict(

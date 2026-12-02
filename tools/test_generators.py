@@ -246,6 +246,24 @@ def test_questions_file():
            len(re.findall(r"^- \[[ x]\] ", text, re.M)) == steps)
 
 
+def test_tasks_file(text=None):
+    """TODO.md against the task records, read by a path of its own: the links to the files."""
+    tasks = records("tasks")
+    text = text if text is not None else atoms.read_text(os.path.join(ROOT, "TODO.md"))
+    listed = re.findall(r"^- \[\*\*(T-\d{4})\*\*\]\(tasks/(T-\d{4})\.md\) \[([a-z, ]+)\] (.*)$", text, re.M)
+    live = {i: fm for i, (fm, _) in tasks.items() if fm["status"] == "open"}
+    expect("TODO.md: one line for every open task and for no other", sorted(i for i, _, _, _ in listed) == sorted(live))
+    expect("TODO.md: each line links to the file of its own task", all(a == b for a, b, _, _ in listed))
+    expect("TODO.md: each line gives the needs and the title of its record",
+           all(i in live and n == ", ".join(atoms.aslist(live[i], "needs")) and ti == live[i]["title"]
+               for i, _, n, ti in listed))
+    closed = {s: sum(1 for fm, _ in tasks.values() if fm["status"] == s) for s in ("done", "dropped", "superseded")}
+    expect("TODO.md: the closing line counts the tasks it does not list",
+           ("Not listed: %d done, %d dropped, %d superseded." % (closed["done"], closed["dropped"], closed["superseded"]))
+           in text)
+    expect("TODO.md: says it is generated", text.startswith("<!-- Generated from tasks/ by tools/tasks.py"))
+
+
 def test_gaps(text=None):
     """EVIDENCE_GAPS.md against the records it is rendered from (D-0036)."""
     import gaps
@@ -385,6 +403,48 @@ def test_brief():
     expect("brief: every decision listed", sorted(listed) == sorted(decisions))
 
 
+def readme_state_numbers(text):
+    """The numbers of the README's state table, read back from the text."""
+    def cell(label):
+        m = re.search(r"^\| %s \| (.+) \|$" % re.escape(label), text, re.M)
+        return m.group(1) if m else ""
+    got = {}
+    m = re.match(r"(\d+), of which (\d+) at the top", cell("Records in the register"))
+    got["records"], got["level4"] = (int(m.group(1)), int(m.group(2))) if m else (None, None)
+    m = re.match(r"(\d+): (\d+) discriminate fully, (\d+) partly, (\d+) not", cell("Graded clues"))
+    got["clues"], got["power"] = (int(m.group(1)), tuple(int(m.group(i)) for i in (2, 3, 4))) if m else (None, None)
+    m = re.match(r"(\d+) of (\d+)", cell("Open or proposed questions"))
+    got["questions"] = (int(m.group(1)), int(m.group(2))) if m else None
+    m = re.match(r"(\d+) in force, (\d+) superseded", cell("Decisions"))
+    got["decisions"] = (int(m.group(1)), int(m.group(2))) if m else None
+    m = re.search(r"of (\d+) \|$", cell("Changes in the revision history, by the direction each cut") + " |")
+    got["history"] = int(m.group(1)) if m else None
+    return got
+
+
+def test_readme(text=None):
+    if text is None:
+        text = atoms.read_text(os.path.join(ROOT, "README.md"))
+    got = readme_state_numbers(text)
+    recs, clues = records("register"), records("claims")
+    expect("readme: register count", got["records"] == len(recs))
+    expect("readme: records at level 4",
+           got["level4"] == sum(1 for fm, _ in recs.values() if str(fm.get("level")) == "4"))
+    expect("readme: clue count", got["clues"] == len(clues))
+    power = tuple(sum(1 for fm, _ in clues.values() if str(fm.get("discriminates")) == k) for k in "210")
+    expect("readme: discriminating fully / partly / not", got["power"] == power)
+    qs = records("questions")
+    expect("readme: open questions",
+           got["questions"] == (sum(1 for fm, _ in qs.values() if fm.get("status") in ("open", "proposed")), len(qs)))
+    ds = records("decisions")
+    sup = sum(1 for fm, _ in ds.values() if fm.get("status") == "superseded")
+    expect("readme: decisions", got["decisions"] == (len(ds) - sup, sup))
+    expect("readme: history total", got["history"] == len(brief.read_history_rows()))
+    front = atoms.read_text(os.path.join(ROOT, "manuscript", "00-front.md"))
+    version = re.search(r"Version ([\d.]+)\. Hypothesis paper", front).group(1)
+    expect("readme: names the version of the front matter", ("Version **%s**" % version) in text)
+
+
 def test_tables_are_whole():
     """Every table in the assembled documents has rows that match its header.
 
@@ -504,6 +564,14 @@ def test_the_tests_can_fail():
     del problems[before:]
     expect("the comparison notices a renderer that swaps grade and strength", caught > 0)
 
+    # The README's numbers must be the records': a stale count in it must be noticed.
+    before = len(problems)
+    real_readme = atoms.read_text(os.path.join(ROOT, "README.md"))
+    test_readme(text=re.sub(r"^\| Graded clues \| \d+:", "| Graded clues | 999:", real_readme, count=1, flags=re.M))
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a README whose clue count is not the records'", caught > 0)
+
     # D-0032: a renderer that leaves the mark off the source must be noticed too.
     before = len(problems)
 
@@ -620,6 +688,19 @@ def test_the_tests_can_fail():
     caught = len(problems) - before
     del problems[before:]
     expect("the comparison notices a table in the article that is not the record's", caught > 0)
+    # TODO.md: a line dropped from the list, and a count of what is not listed that is not the records'.
+    before = len(problems)
+    real_todo = atoms.read_text(os.path.join(ROOT, "TODO.md"))
+    first = re.search(r"^- \[\*\*T-\d{4}\*\*\].*\n", real_todo, re.M).group(0)
+    test_tasks_file(text=real_todo.replace(first, "", 1))
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices an open task missing from TODO.md", caught > 0)
+    before = len(problems)
+    test_tasks_file(text=re.sub(r"Not listed: \d+ done", "Not listed: 999 done", real_todo))
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a count of closed tasks that is not the records'", caught > 0)
     before = len(problems)
     test_gaps(text=real.replace("- Looked for across the sources: never.", "- Looked for across the sources: surely.", 1))
     caught = len(problems) - before
@@ -632,10 +713,10 @@ def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
                  test_provenance, test_statements, test_statements_of_the_register, test_numbers,
                  test_physical,
-                 test_questions_file, test_gaps, test_record_tables,
+                 test_questions_file, test_tasks_file, test_gaps, test_record_tables,
                  test_questions_entries, test_questions_full, test_references_file,
                  test_bibliography_fields,
-                 test_brief, test_tables_are_whole, test_editions, test_figures,
+                 test_brief, test_readme, test_tables_are_whole, test_editions, test_figures,
                  test_the_tests_can_fail):
         test()
     for p in problems:

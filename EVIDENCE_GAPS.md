@@ -1249,7 +1249,7 @@ Part of the material was written in Polish and part in English. A term can shift
 
 - Would push the reading: either way.
 - On record here:
-  - An entry was compared with a file and with its translation, which are one source and not two. `TODO.md`: "The English version links the Polish file as its original, so the two are not independent."
+  - An entry was compared with a file and with its translation, which are one source and not two. `tasks/archive/TODO-through-5.200.md`: "The English version links the Polish file as its original, so the two are not independent."
 - Looked for across the sources: never.
 - What would check it: The two versions of each such file read side by side by someone who reads both. Needs person.
 
@@ -1484,4 +1484,4 @@ Whether the rate was ever zero, and what the first events were, cannot be observ
 - **The ninth section is tied to the records in one direction.** Every case it quotes must stand in the file it names. A case in the records that the list does not quote is not caught.
 - **It does not weigh.** It does not say which gap matters most to the argument; the grades of the clues and the levels of the register do that, in the paper.
 - **It does not hold the functional-memory track**, whose questions are listed by `python life.py work --fm`.
-- **It does not hold the working list.** `TODO.md` holds what is owed pass by pass, in prose; what was never done is still not a kind of record in this repository (question Q-030).
+- **It does not hold the working list.** What is owed pass by pass is the task records in `tasks/`, listed in `TODO.md` (generated); what was never done is still not a kind of record in this repository (question Q-030).

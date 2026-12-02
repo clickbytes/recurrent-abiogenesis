@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.200
+
+| Change | Cut |
+| --- | --- |
+| **D-0044: a version is closed on the branch `next` and released by its merge into the main branch, which the author approves; the pipeline sets the tag and nobody pushes one.** A version number now means a change to what a reader is given, so tooling takes none. Withdrawn with it: the rule of version 5.196 that a pushed tag makes a release, under which, in one day, three versions of tooling went out as versions of the paper, a merge changed the paper with no version, and nothing could be looked at before it was public | neutral |
+| `README.md` is generated from a template and the records and checked like every other output. It was the one text an outside reader meets first that was written by hand, against this project's own rule, and on 2 December 2026 the counts of a result were typed into it. What it held for someone working here is in `docs/GUIDE.md` | neutral |
+| D-0045: a thing owed is a record, the task, with a status, and the list of outstanding work is generated from the tasks. The list written by hand until now is kept whole; its 316 marked and unstruck items were made tasks word for word by a script that counts that none is lost, **all of them open and none of them checked**, so the count of open tasks is not yet the count of work owed. One part of what Q-030 named as the weakest part of this repository has a kind; the rest is still prose | neutral |
+| The line under the title named a handle, `@KeaneV`, from version 3.0, and from version 5.197 stood above a line naming the author otherwise; on the author's word it now carries the author's name, Paweł Potępa. Four releases went out with the handle | neutral |
+
 #### Version 5.199
 
 | Change | Cut |

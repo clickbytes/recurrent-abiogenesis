@@ -3,8 +3,10 @@
 
     python build.py            check, then build everything
     python build.py --check    validate only
-    python build.py --quick    build without the HTML page; `--check` will then
-                               report the page as stale until a full build
+    python build.py --quick    build without the HTML pages (not tracked, so
+                               `--check` is unaffected); no PDF is printed
+    python build.py --test     run every test suite, each as its own process;
+                               stops at the first failure and exits with its code
     python build.py --pdf      build, then print build/paper.pdf and
                                build/companion.pdf with a browser already
                                installed (tools/pdf.py); the PDFs are not
@@ -27,11 +29,15 @@ STEPS = [
     ("bibliography",     ["tools/refs.py", "--render"]),
     ("figures",          ["analysis/make_figures.py"]),
     ("manuscript",       ["tools/assemble.py"]),
+    # TODO.md is generated from the task records (tasks/), like OPEN_QUESTIONS.md from the questions.
+    ("task list",        ["tools/tasks.py"]),
     # Last, because it reads the assembled state and the revision history:
     # the brief is how this project is described to anyone outside it, and
     # every briefing written by hand instead asserted something the records
     # had already withdrawn.
     ("brief",            ["tools/compile.py"]),
+    # The README is generated from a template and the same records.
+    ("readme",           ["tools/readme.py"]),
 ]
 
 
@@ -41,7 +47,41 @@ def run(label, args):
     return r.returncode
 
 
+# Every suite, in the order they are run. Each is its own process, its output
+# passed through; only the exit code is read.
+SUITES = [
+    ("check",     ["tools/test_check.py"]),
+    ("generators", ["tools/test_generators.py"]),
+    ("gate",      ["tools/hooks/test_gate_end_to_end.py"]),
+    ("assemble",  ["tools/test_assemble.py"]),
+    ("life set",  ["tools/test_life_set.py"]),
+    ("grader",    ["tools/test_grader.py"]),
+    ("release",   ["tools/release.py", "--self-test"]),
+    ("readme",    ["tools/readme.py", "--self-test"]),
+    ("tasks",     ["tools/tasks.py", "--self-test"]),
+    ("tldr",      ["tools/tldr.py", "--self-test"]),
+    ("site",      ["tools/site.py", "--self-test"]),
+    ("init",      ["init.py", "--self-test"]),
+]
+
+
+def run_tests():
+    passed = []
+    for name, args in SUITES:
+        code = run("test: " + name, args)
+        if code != 0:
+            print("\nSuite failed: %s (exit %d)" % (name, code))
+            return code
+        passed.append(name)
+    print()
+    for name in passed:
+        print("%s passed" % name)
+    return 0
+
+
 def main():
+    if "--test" in sys.argv:
+        return run_tests()
     only_check = "--check" in sys.argv
     # --check verifies everything, including that the committed build is
     # current. A normal run validates the sources, builds, and so has
