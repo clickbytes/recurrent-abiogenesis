@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.143
+
+| Change | Cut |
+| --- | --- |
+| **Seven grades moved on the marks of version 5.142.** Clue 6.5, an engineered case, goes from the highest grade to the middle one, so the paper has 7 clues at its highest grade where it had 8, six of certainty A and one of C. Clues 8.2, 8.6, 8.9, 11.5, 11.6 and 12.3 go from partly discriminating to not at all. A grade moved only where the clue had been marked as not meeting the condition of its grade and its own section on what would end it says it bears on something other than a beginning. By discriminating power the 81 clues stand at 7, 34 and 40, where they stood at 8, 39 and 34 | against |
+| **Line 8, *Life repeats itself*, is kept as an analogy and is no longer counted as evidence** (decision D-0042, on the author's delegation, which the author's word undoes). All nine of its clues stand at 0, and in each what recurs does so inside lineages that already existed, which is the line's own ender met. What it illustrates, that a form can return and that a shared form is not kinship, stands | against |
+| Six clues marked as not meeting their grade's condition were left where they are (3.2, 5.4, 12.1, 12.4, 12.5 at grade 1 and 6.1 at grade 2), because their own sections do not say they bear on something other than a beginning and a rewording could cure them | neutral |
+
 #### Version 5.142
 
 | Change | Cut |
@@ -4246,6 +4254,26 @@ The marks are this project's, made in one sitting by the party that wrote the cl
 **The count.** Of the 39 clues graded 1, 28 name a further consequence and 11 do not. Of the 8 graded 2, 6 state the assumption the standard view has to add and 2 do not: both of those are facts about a method or a design, which the standard view expects as much as this paper does.
 
 **What it does not settle.** For clue 4.4 the consequence is named and whether the two views differ on it was left unsettled in version 5.137. For clue 10.2 the assumption is in the observation and not in the standard explanation. And a clue marked *not named* could be cured by a rewording that names what it has in mind, which would be a reformulation and not a regrading; so a mark here is a debt, and which way it is paid is for the next pass, clue by clue.
+
+#### Version 5.143: seven grades moved on the marks of version 5.142
+
+**The rule of this pass.** A grade is moved only where two things already stood in the record before the pass: the clue was marked in version 5.142 as not meeting the condition of its grade, and its own section on what would end it, written in version 5.136, says that it bears on something other than a beginning. Where only the first holds the clue is left, because a rewording that names what it has in mind could cure it, and that is a reformulation.
+
+| Clue | Grade | What its own section says |
+| --- | --- | --- |
+| 6.5 | A2 to A1 | "It is an engineered case and bears on invisibility only." |
+| 8.2 | A1 to A0 | "It ends as a clue for beginnings unless a recurrence of a hereditary system, and not of a trait inside one genealogy, is shown." |
+| 8.6 | B1 to B0 | "Either way it shows that form is not kinship inside one tree, and nothing about beginnings." |
+| 8.9 | A1 to A0 | "It bears on the last rung only." |
+| 11.5 | A1 to A0 | "It says nothing about origins, as its standard explanation notes." |
+| 11.6 | A1 to A0 | "It says only that stillness does not date." |
+| 12.3 | A1 to A0 | "It is a property of folding that holds inside one lineage as well." |
+
+**Left, with the mark standing:** clues 3.2, 5.4, 12.1, 12.4 and 12.5 at grade 1, and clue 6.1 at grade 2. None of their sections says the clue bears on something other than a beginning. They hold grades whose condition their text does not meet, and that is owed either to a rewording or to the second reader.
+
+**The count.** By discriminating power the 81 clues stand at 7, 34 and 40, where they stood at 8, 39 and 34. Of the seven at the highest grade six are of certainty A and one of C.
+
+**Line 8.** With clues 8.2, 8.6 and 8.9 at 0, all nine clues of Line 8 stand at 0. Decision D-0042 takes what follows from the line's own ender: it is kept as an analogy and is no longer counted as evidence.
 
 ### Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
 

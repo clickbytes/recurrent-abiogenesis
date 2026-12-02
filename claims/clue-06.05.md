@@ -3,7 +3,7 @@ id: "6.5"
 kind: clue
 thread: T-06
 certainty: A
-discriminates: 2
+discriminates: 1
 strength: S2
 status: recorded
 statement: found in part
@@ -27,7 +27,7 @@ An engineered case with no natural counterpart.
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**2**: the standard view does not predict this, or predicts it only with an added assumption~~ **1**: both views predict it but predict different further consequences. **Regraded from A2 to A1 in version 5.143** (question Q-030): the observation is the result of a design, which the standard view expects as much as this paper does, and the clue's standard explanation adds no assumption, so it does not meet the condition of the grade it held (marked in version 5.142). What the two views do differ on is named in the clue: whether such a system has a natural counterpart. Its own section on what would end it says: "It is an engineered case and bears on invisibility only."
 
 ## Against the source
 
@@ -36,3 +36,5 @@ Compared in version 5.10 with the abstract of `nyerges2023`, as the note in the 
 ## What would end it
 
 It is an engineered case and bears on invisibility only. It ends if surveys able to see another code find none (question Q-041).
+
+**Version 5.143:** the clue was regraded from A2 to A1. It does not meet the condition of the grade it held, and this section says what it bears on.

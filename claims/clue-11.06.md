@@ -3,7 +3,7 @@ id: "11.6"
 kind: clue
 thread: T-11
 certainty: A
-discriminates: 1
+discriminates: 0
 strength: S2
 status: recorded
 statement: found in part
@@ -28,7 +28,7 @@ Low energy slows everything; these are ordinary lineages.
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.143** (question Q-030): the clue names no further consequence on which the two views differ, which is the condition of the grade it held (marked in version 5.142), and its own section on what would end it says: "It says only that stillness does not date."
 
 ## Against the source
 
@@ -37,3 +37,5 @@ Compared in version 5.23 with the abstract of `starnawski2017`, as the note in t
 ## What would end it
 
 It ends as a clue if the buried microbes are dated by a tree and are old lineages, which is the standard reading. It says only that stillness does not date.
+
+**Version 5.143:** the clue was regraded from A1 to A0. It does not meet the condition of the grade it held, and this section says what it bears on.

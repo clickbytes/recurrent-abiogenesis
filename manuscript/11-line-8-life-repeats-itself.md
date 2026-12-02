@@ -3,6 +3,8 @@
 
 If life arises again and again, does it take the same shapes each time? Within known life, repetition is the rule and single events are the exception.
 
+**Since version 5.143 this line is kept as an analogy and is not counted as evidence (decision D-0042).** All nine of its clues stand at 0 by the paper's own grading: in each, what recurs does so inside lineages that already existed. What the line still shows is that a form can return and that a shared form is not kinship.
+
 &#91;Figure not drawn: the counts for seven innovations are not recorded in this document set; clues 8.2, 8.5 and 8.7 hold three of them\]
 
 **Figure 5.** Independent origins recorded for seven innovations of known life. The count for DNA replication is a proposal, not a consensus. The counts are of different kinds and are compared only for order of magnitude.

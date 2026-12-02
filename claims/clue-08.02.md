@@ -3,7 +3,7 @@ id: "8.2"
 kind: clue
 thread: T-08
 certainty: A
-discriminates: 1
+discriminates: 0
 strength: none
 status: recorded
 statement: found in part
@@ -28,7 +28,7 @@ Convergence inside one genealogy, using shared genes and shared constraints.
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.143** (question Q-030): the clue names no further consequence on which the two views differ, which is the condition of the grade it held (marked in version 5.142), and its own section on what would end it says: "It ends as a clue for beginnings unless a recurrence of a hereditary system, and not of a trait inside one genealogy, is shown."
 
 ## Against the source
 
@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `blount2018`. Found: repeated evol
 ## What would end it
 
 It ends as a clue for beginnings unless a recurrence of a hereditary system, and not of a trait inside one genealogy, is shown.
+
+**Version 5.143:** the clue was regraded from A1 to A0. It does not meet the condition of the grade it held, and this section says what it bears on.

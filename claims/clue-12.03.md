@@ -3,7 +3,7 @@ id: "12.3"
 kind: clue
 thread: T-12
 certainty: A
-discriminates: 1
+discriminates: 0
 strength: S3
 status: recorded
 statement: found
@@ -28,7 +28,7 @@ A property of RNA folding, known since the 1990s, which applies equally within o
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.143** (question Q-030): the clue names no further consequence on which the two views differ, which is the condition of the grade it held (marked in version 5.142), and its own section on what would end it says: "It is a property of folding that holds inside one lineage as well."
 
 ## Against the source
 
@@ -37,3 +37,5 @@ Compared in version 5.31 with the abstract of `schuster1994`, retrieved for this
 ## What would end it
 
 It is a property of folding that holds inside one lineage as well. It ends as a clue for separate origins unless shapes of the size of the objects are shown to be reachable.
+
+**Version 5.143:** the clue was regraded from A1 to A0. It does not meet the condition of the grade it held, and this section says what it bears on.

@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.143
+
+| Change | Cut |
+| --- | --- |
+| **Seven grades moved on the marks of version 5.142.** Clue 6.5, an engineered case, goes from the highest grade to the middle one, so the paper has 7 clues at its highest grade where it had 8, six of certainty A and one of C. Clues 8.2, 8.6, 8.9, 11.5, 11.6 and 12.3 go from partly discriminating to not at all. A grade moved only where the clue had been marked as not meeting the condition of its grade and its own section on what would end it says it bears on something other than a beginning. By discriminating power the 81 clues stand at 7, 34 and 40, where they stood at 8, 39 and 34 | against |
+| **Line 8, *Life repeats itself*, is kept as an analogy and is no longer counted as evidence** (decision D-0042, on the author's delegation, which the author's word undoes). All nine of its clues stand at 0, and in each what recurs does so inside lineages that already existed, which is the line's own ender met. What it illustrates, that a form can return and that a shared form is not kinship, stands | against |
+| Six clues marked as not meeting their grade's condition were left where they are (3.2, 5.4, 12.1, 12.4, 12.5 at grade 1 and 6.1 at grade 2), because their own sections do not say they bear on something other than a beginning and a rewording could cure them | neutral |
+
 #### Version 5.142
 
 | Change | Cut |

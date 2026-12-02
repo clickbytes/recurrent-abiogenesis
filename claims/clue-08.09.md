@@ -3,7 +3,7 @@ id: "8.9"
 kind: clue
 thread: T-08
 certainty: A
-discriminates: 1
+discriminates: 0
 strength: none
 status: recorded
 statement: found in part
@@ -29,7 +29,7 @@ An experiment in one constant environment; the power law is an extrapolation.
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.143** (question Q-030): the clue names no further consequence on which the two views differ, which is the condition of the grade it held (marked in version 5.142), and its own section on what would end it says: "It bears on the last rung only."
 
 ## Against the source
 
@@ -38,3 +38,5 @@ Compared in version 5.24 with the abstract of `lenski2023`. Found: the experimen
 ## What would end it
 
 It ends if fitness reaches a ceiling in a longer run or in a changing environment. It bears on the last rung only.
+
+**Version 5.143:** the clue was regraded from A1 to A0. It does not meet the condition of the grade it held, and this section says what it bears on.
