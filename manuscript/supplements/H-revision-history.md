@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.174
+
+| Change | Cut |
+| --- | --- |
+| **Over the survey's 11,377 circular RNAs the count of groups changes by a tenth or less at each step from 0.80 to 0.97, and 394 of 475 of the authors' clusters stand apart** (Q-013, second step). By the rule fixed beforehand the boundaries are in the data, and the first sweep, over the named viroids of one database, said they were in the threshold. Three of the four expectations failed; the check that the estimate agrees with the authors' 90 percent clusters held | neutral |
+| Across the whole range the count still moves by a third, 4,374 to 5,799, where the first sweep's moved about tenfold, so the survey's cluster count is not mainly a product of the threshold and not independent of it; the clusters are made at 90 percent by the authors, so a gap says the data break near it and not that the clusters are species. Whether the two sets differ in their biology or only in how they were collected is not shown | neutral |
+
 #### Version 5.173
 
 | Change | Cut |

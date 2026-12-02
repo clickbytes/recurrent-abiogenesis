@@ -1,0 +1,29 @@
+Rows of source img read: 11377; distinct clusters of the authors at 90 percent: 4380
+Pairs alike at 0.70 or more: 118217; words held by more than 400 records, left out of the index: 66
+
+Threshold  groups by single links  clusters of the authors split over groups  groups holding records of two clusters or more
+  0.70         2206                      2                                        316
+  0.75         3787                     40                                        311
+  0.80         4374                    137                                        135
+  0.85         4748                    291                                         54
+  0.88         4952                    393                                         30
+  0.90         5070                    441                                         19
+  0.92         5231                    527                                         16
+  0.95         5504                    652                                          9
+  0.97         5799                    772                                          3
+  0.99         6858                   1071                                          1
+
+Clusters of the authors with 5 records or more: 475
+  with a gap (least within above greatest across): 394
+  with a record as like a record of another cluster as 0.90 or more: 11
+  with two of their own records under 0.90 (in the sample of at most 30): 214
+
+Steps of the sweep between 0.75 and 0.97, with the change in the number of groups:
+  0.75 to 0.80: 3787 to 4374, 15.5 percent
+  0.80 to 0.85: 4374 to 4748, 8.6 percent   within a tenth
+  0.85 to 0.88: 4748 to 4952, 4.3 percent   within a tenth
+  0.88 to 0.90: 4952 to 5070, 2.4 percent   within a tenth
+  0.90 to 0.92: 5070 to 5231, 3.2 percent   within a tenth
+  0.92 to 0.95: 5231 to 5504, 5.2 percent   within a tenth
+  0.95 to 0.97: 5504 to 5799, 5.4 percent   within a tenth
+Groups at 0.90 by single links: 5070; clusters of the authors among the same records: 4380

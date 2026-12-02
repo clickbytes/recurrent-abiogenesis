@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-138 of 239 steps complete across 49 questions.
+139 of 239 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -141,7 +141,7 @@ Where it stands: **A first pass is designed in version 5.132, in the section of 
 Closes when: A threshold sweep: recompute the cluster counts this paper relies on at several identity cutoffs, and report which conclusions survive. Separately, whether a discontinuity exists in the pairwise identity distribution at all.
 
 - [x] Threshold sweep over the viroid-like cluster set (version 5.133: over the named viroids of one database; 25 groups at 0.85, 39 at 0.90, 79 at 0.95, and no stretch on which the count holds still)
-- [ ] The same sweep over the viroid-like RNAs of `lee2023`, which the paper's own counts of clusters come from and whose sequences are not held here
+- [x] The same sweep over the viroid-like RNAs of `lee2023`, which the paper's own counts of clusters come from and whose sequences are not held here (version 5.174: the sequences are public in the survey's Zenodo record; by the rule fixed beforehand the answer is by the data, the opposite of the first sweep; the count still moves by a third from 0.80 to 0.97)
 - [x] Gap-or-continuum test for selected groups (version 5.133: 22 of 50 names have a gap; the pairs of two names thin out steadily across 0.90)
 - [ ] Cryptic-pair screen against the claims that a form recurs (touched in version 5.133: four of 50 names hold two records less alike than 0.80; the screen against the clues that a form recurs is not made)
 

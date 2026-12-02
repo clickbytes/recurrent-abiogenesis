@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.174
+
+| Change | Cut |
+| --- | --- |
+| **Over the survey's 11,377 circular RNAs the count of groups changes by a tenth or less at each step from 0.80 to 0.97, and 394 of 475 of the authors' clusters stand apart** (Q-013, second step). By the rule fixed beforehand the boundaries are in the data, and the first sweep, over the named viroids of one database, said they were in the threshold. Three of the four expectations failed; the check that the estimate agrees with the authors' 90 percent clusters held | neutral |
+| Across the whole range the count still moves by a third, 4,374 to 5,799, where the first sweep's moved about tenfold, so the survey's cluster count is not mainly a product of the threshold and not independent of it; the clusters are made at 90 percent by the authors, so a gap says the data break near it and not that the clusters are species. Whether the two sets differ in their biology or only in how they were collected is not shown | neutral |
+
 #### Version 5.173
 
 | Change | Cut |
@@ -3400,7 +3407,7 @@ A threshold sweep: recompute the cluster counts this paper relies on at several 
 #### Steps
 
 - [x] Threshold sweep over the viroid-like cluster set (version 5.133: over the named viroids of one database; 25 groups at 0.85, 39 at 0.90, 79 at 0.95, and no stretch on which the count holds still)
-- [ ] The same sweep over the viroid-like RNAs of `lee2023`, which the paper's own counts of clusters come from and whose sequences are not held here
+- [x] The same sweep over the viroid-like RNAs of `lee2023`, which the paper's own counts of clusters come from and whose sequences are not held here (version 5.174: the sequences are public in the survey's Zenodo record; by the rule fixed beforehand the answer is by the data, the opposite of the first sweep; the count still moves by a third from 0.80 to 0.97)
 - [x] Gap-or-continuum test for selected groups (version 5.133: 22 of 50 names have a gap; the pairs of two names thin out steadily across 0.90)
 - [ ] Cryptic-pair screen against the claims that a form recurs (touched in version 5.133: four of 50 names hold two records less alike than 0.80; the screen against the clues that a form recurs is not made)
 
@@ -3474,6 +3481,33 @@ Written on 2 December 2026. This is the second step of this question. The first 
 - **L4, a check on the estimate and not a finding.** At 0.90, fewer than a tenth of those clusters have a record as like a record of another cluster as 0.90 or more. The clusters were made by the authors at 90 percent identity by alignment, and this estimate is not an alignment; if L4 fails, the estimate is not a stand-in for their identity, and L1 to L3 are read as being about the estimate.
 
 **What it cannot show.** The clusters are made by the threshold that is in question, so that whether they stand apart says whether the data have a break near it, not whether the clusters are species. The estimate is of words and under about 0.65 it cannot tell values apart. The cap on the index loses pairs that are linked only through words held by more than 400 records. Single links chain. The circular RNAs of the metatranscriptomes are assembled from short reads and are of unknown completeness. And the sample of thirty of a cluster is a sample.
+
+#### Version 5.174: the result over the survey's circular RNAs. By the rule fixed beforehand the answer is: by the data, and three of four expectations failed
+
+Run on 2 December 2026 after the design, the program and the expectations of version 5.173 were committed and pushed; the saved run is `analysis/species-thresholds-survey-results.txt`. The program read the 11,377 rows of source `img` that it could use, which hold 4,380 different clusters of the authors; one row of the 11,378 was not used, because its sequence was empty or held a letter other than A, C, G, T or U, and was not looked at. The authors' abstract counts 4,409 clusters; the figure here is of the rows read, and the two were not reconciled. 118,217 pairs are alike at 0.70 or more; 66 words held by more than 400 records were left out of the index.
+
+| Expectation | Result | |
+| --- | --- | --- |
+| L1. No step of the sweep between 0.75 and 0.97 leaves the number of groups within a tenth | six of the seven steps do | **failed** |
+| L2. At 0.90, single links give fewer groups than the authors' clusters | 5,070 groups against 4,380 clusters, more | **failed** |
+| L3. Fewer than half of the authors' clusters with five records or more have a gap | 394 of 475 have one, 83 percent | **failed** |
+| L4, the check. At 0.90, fewer than a tenth of those clusters have a record as like a record of another cluster as 0.90 or more | 11 of 475, 2.3 percent | held |
+
+| Threshold | 0.70 | 0.75 | 0.80 | 0.85 | 0.88 | 0.90 | 0.92 | 0.95 | 0.97 | 0.99 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Groups by single links | 2,206 | 3,787 | 4,374 | 4,748 | 4,952 | 5,070 | 5,231 | 5,504 | 5,799 | 6,858 |
+| Clusters of the authors split over groups | 2 | 40 | 137 | 291 | 393 | 441 | 527 | 652 | 772 | 1,071 |
+| Groups holding records of two clusters or more | 316 | 311 | 135 | 54 | 30 | 19 | 16 | 9 | 3 | 1 |
+
+**By what was fixed beforehand the answer is: by the data.** The rule said: a step between 0.75 and 0.97 over which the number of groups changes by a tenth or less, and most clusters with a gap. Both hold: from 0.80 to 0.97 every step changes the count by 2.4 to 8.6 percent, and 394 of 475 clusters stand apart. This is the opposite of the first sweep, over the named viroids of one database, where no step held still and fewer than half of the names stood apart.
+
+**Two readings of that, added after the result was seen.** The rule asks about each step, and a step is as small as the thresholds are close. Over the whole range from 0.80 to 0.97 the count still moves, from 4,374 to 5,799, by a third, where over the same range the first sweep's count went from 14 to 148, about tenfold. So the survey's count of groups is not mainly a product of the threshold, and it is not independent of it either. And the L4 check held: the estimate agrees with the authors' clusters, so the result is about the clusters and not only about the estimate.
+
+**Why it may differ from the first sweep, which is not shown.** The first set was a database of named viroids, sampled at most thirty to a name, dense in near-identical records; this one is 11,377 sequences from many samples, most of them far from any other, so the count of groups is spread over a wide range of likeness. The result above does not distinguish that from the possibility that the authors' own method, an alignment-based clustering at 90 percent, produces clusters that already stand apart by construction.
+
+**What it cannot show.** The limits written in version 5.173 stand. In particular the clusters were made at 90 percent by the authors, so that a gap says that the data break near it, which L4 supports, and not that the clusters are species. Nor does a stable count of groups say how many beginnings they are: question Q-011 found that no count of clusters estimates the number of origins.
+
+**The step is done and the question stays open.** The second of its steps, the sweep over the survey, is made, with its answer opposite to the first. The third, the screen against the clues that a form recurs, is not.
 
 ### Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 

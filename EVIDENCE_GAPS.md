@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **29 questions are open**, with 88 of their 144 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 13 need public data alone.
+- **29 questions are open**, with 87 of their 144 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 13 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 29 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 7 |
-| data | public data, published literature, or this repository itself | 13 | 41 |
+| data | public data, published literature, or this repository itself | 13 | 40 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -246,7 +246,6 @@ The 29 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: A threshold sweep: recompute the cluster counts this paper relies on at several identity cutoffs, and report which conclusions survive. Separately, whether a discontinuity exists in the pairwise identity distribution at all.
 - Not done:
-  - The same sweep over the viroid-like RNAs of `lee2023`, which the paper's own counts of clusters come from and whose sequences are not held here
   - Cryptic-pair screen against the claims that a form recurs (touched in version 5.133: four of 50 names hold two records less alike than 0.80; the screen against the clues that a form recurs is not made)
 
 **Q-014. Could origination happen deep in the crust, with slow transport explaining the geography?**
