@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.145
+
+| Change | Cut |
+| --- | --- |
+| **The document that proposed the realm of RNA viruses never mentions a viroid, and names the delta virus once, as an exception to the group.** That bears out the committee's correction of 2019, read in version 5.140, that their inclusion in the realm was at no time proposed | neutral |
+| The document that first made the realm of single-stranded DNA viruses calls the repeated assembly of one of its groups, from a plasmid and the capsid gene of an RNA virus, "one of the most striking examples of large-scale convergent evolution in the virus world and beyond". The same route taken more than once is what Line 12 argues from; here it is the joining of two things that already replicated | for |
+| Of the capsid protein of the group that is now the realm Volvereviria the same document says its provenance "remains uncertain". Three more documents were read as far as a paragraph view allows, which is not the whole of each, and their reading level is unchanged | neutral |
+
 #### Version 5.144
 
 | Change | Cut |

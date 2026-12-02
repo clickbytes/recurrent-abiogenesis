@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.144**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.145**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1370,7 +1370,7 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 ## After the proposals behind the virus catalogue were read (version 5.140)
 
 - **[work] Eleven of the seventeen proposals** the lists name for a movement out of a placement were not fetched, and ~~three of the six fetched were searched and not read through (the abolition of Caudovirales, the promotion of Autographiviridae, the realm of the deltaviruses).~~ one of the six fetched is still searched and not read through, the promotion of Autographiviridae; the other two were read in version 5.144.
-- ~~**[work] The documents that made the other realms,** from 2017 to 2020, were not read. Clue 4.1 names a consequence, where a realm's founding genes came from, that has been looked at only for the two realms divided since.~~ **Searched in version 5.141, and not read through:** a source outside viruses is named for two realms, and for Duplodnaviria and Adnaviria nothing was found. ~~Reading the five through is still owed.~~ Two were read in version 5.144, and for Adnaviria the search had missed what matters; the documents for Riboviria, Varidnaviria and Monodnaviria are still searched and not read through.
+- ~~**[work] The documents that made the other realms,** from 2017 to 2020, were not read. Clue 4.1 names a consequence, where a realm's founding genes came from, that has been looked at only for the two realms divided since.~~ **Searched in version 5.141, and not read through:** a source outside viruses is named for two realms, and for Duplodnaviria and Adnaviria nothing was found. ~~Reading the five through is still owed.~~ Two were read in version 5.144, and for Adnaviria the search had missed what matters; ~~the documents for Riboviria, Varidnaviria and Monodnaviria are still searched and not read through.~~ those three were read in version 5.145 as far as a paragraph view allows, which is not the whole; a reading of them from the files themselves is still owed.
 - **[work] One new realm with no source named.** Of Volvereviria the document says its hallmark proteins are not close to those of other known viruses, "suggesting an independent origin of this virus group". What is known of where that group came from was not looked for.
 
 ## After seven grades were moved on the marks (version 5.143)

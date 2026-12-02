@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.145
+
+| Change | Cut |
+| --- | --- |
+| **The document that proposed the realm of RNA viruses never mentions a viroid, and names the delta virus once, as an exception to the group.** That bears out the committee's correction of 2019, read in version 5.140, that their inclusion in the realm was at no time proposed | neutral |
+| The document that first made the realm of single-stranded DNA viruses calls the repeated assembly of one of its groups, from a plasmid and the capsid gene of an RNA virus, "one of the most striking examples of large-scale convergent evolution in the virus world and beyond". The same route taken more than once is what Line 12 argues from; here it is the joining of two things that already replicated | for |
+| Of the capsid protein of the group that is now the realm Volvereviria the same document says its provenance "remains uncertain". Three more documents were read as far as a paragraph view allows, which is not the whole of each, and their reading level is unchanged | neutral |
+
 #### Version 5.144
 
 | Change | Cut |
@@ -5191,6 +5199,20 @@ Versions 5.140 and 5.141 searched eight of the committee's documents and did not
 **Which way this cuts.** Version 5.141 wrote that the consequence had come out the standard way where the documents speak. That stands for three of the ten realms that now exist, and for Monodnaviria as it was first made. For five the documents trace no source for the genes that define the realm, of one they say it is a single ancient group, and for one they report an absence. A protein fold seen nowhere else is what the hypothesis would expect of a beginning; it is also what the standard view expects of a protein that has changed past recognition, or whose relatives have not been sampled, and the document claims neither. It is the first sentence in these documents that the standard explanation of clue 4.1 does not already hold.
 
 **Still searched and not read through:** the documents that made Riboviria, Varidnaviria and Monodnaviria, and the one that promoted the family Autographiviridae.
+
+#### Three more of the documents, read as far as a paragraph view allows (version 5.145)
+
+The documents that made Riboviria, Varidnaviria and Monodnaviria were still only searched. Their paragraphs of 120 characters or more have now been read. **That is not the whole of each.** The text was taken out of the word-processor files by a short script, and it breaks a paragraph at each citation field, so that pieces shorter than 120 characters were not seen; for Riboviria the paragraphs that carry the argument for one origin were broken in that way and were read as sentences found by a second search. Their reading level stays where it was.
+
+**The document that made Riboviria never mentions a viroid, and names the delta virus once, as an exception.** The word viroid does not occur in its text. The delta virus occurs once, set apart: "ssRNA- viruses using RdRp, (with the exception of hepatitis delta virus, Baltimore class V) are monophyletic in respect to the RdRp palm domain of L protein". Version 5.140 read the committee's correction of 2019, which says that the inclusion of the viroids and of the delta virus in that realm was at no time proposed. The document that proposed the realm bears that out: it proposes "a taxon including RNA viruses that use cognate RNA-dependent RNA polymerases (RdRps) for replication", and the one agent without such a polymerase that it names, it names as outside the group. (A first draft of this section said the delta virus was not mentioned either; the script that checks such statements against the text refused it.) On where the realm came from it says only that "The available data support, or are compatible with, the conclusion that all these viruses form a monophyletic lineage based on the RdRp palm domains".
+
+**Monodnaviria, as first made.** Beside what version 5.141 quoted, that the replication genes of one of its groups came from plasmids three times and their capsid proteins from RNA viruses, the document says of that repeated assembly that it "appears to be one of the most striking examples of large-scale convergent evolution in the virus world and beyond". And of the capsid protein of the group that is now the realm Volvereviria: "The provenance of the divergent microvirid SJR-CPs remains uncertain". That is the committee's document saying, six years before the realm was made, what the document of 2025 says by naming no source.
+
+**Varidnaviria, as first made.** Nothing on where its capsid protein came from. Like the document for Duplodnaviria it calls itself "an operational move to formalize an obvious relationship between the mentioned DNA viruses based on common VHGs."
+
+**What this does to the table of version 5.144.** Nothing moves. For Volvereviria *no source named* is now also *provenance uncertain*, in a document's own words.
+
+**Still only searched:** the document that promoted the family Autographiviridae, which bears on no realm.
 
 ### Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
 
