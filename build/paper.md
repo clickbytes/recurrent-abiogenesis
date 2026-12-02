@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.145. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.145.1. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -790,7 +790,7 @@ A few records have never been placed in the tree, because nobody has a sequence.
 | No. | Clue | Reading under the hypothesis | Standard explanation | Grade | Tag | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | 9.1 | Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy. **[Unverified in part, marked in version 5.9.** The abstract, which is all of the source that could be read, gives the deep sea off Japan, the size and the single nucleoid membrane; it does not give the depth, the worm or the count of one cell.**]** Its nucleoid is enclosed by a single membrane, and it contains what look like symbionts. It fits neither the prokaryotic nor the eukaryotic plan. | A cell built on a third plan. | An unusual prokaryote or a degenerate eukaryote. One specimen, no sequence, no replication of the observation. | C2 | S3 | Yamaguchi et al. 2012 · *found in part* |
-| 9.2 | Shared ancestry has been tested by sequence only for living organisms and a few recent remains. Every other species is placed in the tree by form, development or biomarkers. | Most species that ever lived are in the tree by resemblance, and resemblance is what Line 11 shows to be unreliable. | Form, development and biomarkers are reliable for the groups in question, and no serious alternative placement exists for any of them. | A1 | none | Sections 11.2 and 13 · *not compared with the source* |
+| 9.2 | Shared ancestry has been tested by sequence only for living organisms and a few recent remains. Every other species is placed in the tree by form, development or biomarkers. | Most species that ever lived are in the tree by resemblance, and resemblance is what ~~Line 11~~ Line 8 shows to be unreliable. **Corrected in version 5.145.1:** the line that argues from resemblance is Line 8, *Life repeats itself*, which is Section 11 of the paper; Line 11 is about why the simplest replicators stay simple. Since version 5.143 Line 8 is kept as an analogy (decision D-0042), and that a shared form is not kinship is what it still shows. | Form, development and biomarkers are reliable for the groups in question, and no serious alternative placement exists for any of them. | A1 | none | Sections 11.2 and 13 · *not compared with the source* |
 
 **Upgrade test.** Return to the sampling site of Parakaryon and sequence single cells from the same hosts. A sequence would settle the matter in one experiment, in either direction.
 

@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.145.1
+
+| Change | Cut |
+| --- | --- |
+| Clue 9.2 said that resemblance "is what Line 11 shows to be unreliable". The line that argues from resemblance is Line 8, which is Section 11 of the paper; the number of the section had been written for the number of the line. Found in version 5.143, corrected here | neutral |
+
 #### Version 5.145
 
 | Change | Cut |
