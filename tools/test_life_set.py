@@ -108,5 +108,36 @@ finally:
         if os.path.exists(f):
             os.remove(f)
 
+# tasks: made, closed, refused when the status is not one of the four, and put back
+task_file = os.path.join(ROOT, "tasks", "T-9000.md")
+try:
+    code, out = run_new("task", "T-9000", "A task made by the test", "--sort", "decide", "--needs", "author")
+    made_text = read("tasks/T-9000.md") if os.path.exists(task_file) else b""
+    expect("a new task is made, open and checked, when the validator passes",
+           code == 0 and b"status: open" in made_text and b"checked: yes" in made_text and b"sort: decide" in made_text, out)
+    code, out = run_new("task", "T-9000", "again")
+    expect("a task identifier in use is refused", code == 2 and "never reused" in out, out)
+    code, out = run_new("task", "T-90", "a short identifier")
+    expect("a task identifier of the wrong shape is refused", code == 2 and "T-0300" in out, out)
+    code, out = run_new("task", "T-9001", "an unknown sort", "--sort", "urgent")
+    expect("a task of an unknown sort is refused and not made",
+           code == 2 and not os.path.exists(os.path.join(ROOT, "tasks", "T-9001.md")), out)
+    code, out = run("T-9000", "status", "done")
+    expect("a task is closed by setting its status", code == 0 and b"status: done" in read("tasks/T-9000.md"), out)
+    before_bad = read("tasks/T-9000.md")
+    code, out = run("T-9000", "status", "finished")
+    expect("an unknown status is refused by the validator and the file is as it was",
+           code == 1 and "Not changed" in out and "tasks" in out and read("tasks/T-9000.md") == before_bad, out)
+    code, out = run("T-9000", "checked", "perhaps")
+    expect("an unknown value of checked is refused", code == 1 and read("tasks/T-9000.md") == before_bad, out)
+    code, out = run("T-9000", "title", "A new title of the task")
+    expect("a title is changed", code == 0 and b'title: "A new title of the task"' in read("tasks/T-9000.md"), out)
+    p = subprocess.run([PY, "-I", LIFE, "tasks", "done"], cwd=ROOT, capture_output=True)
+    expect("`life tasks done` lists it", b"T-9000" in p.stdout and p.returncode == 0, p.stdout.decode("utf-8", "replace"))
+finally:
+    for f in (task_file, os.path.join(ROOT, "tasks", "T-9001.md")):
+        if os.path.exists(f):
+            os.remove(f)
+
 print("\n%d failed." % len(failures))
 sys.exit(1 if failures else 0)

@@ -21,6 +21,10 @@ Reads through tools/atoms.py. No second parser, no dependencies.
     life work [--fm]          group live questions by their first requirement
     life new question|decision <id> "<title>" [--threads T-03] [--needs data]
                               a new question or decision, or nothing if the validator fails
+    life new task T-NNNN "<title>" [--sort work|decide|blocked] [--needs data]
+                              a new task (outstanding work; TODO.md is generated from them)
+    life tasks [open|done|dropped|superseded|decide|blocked|work|unchecked]
+                              the tasks, by status, by sort, or those not looked at since the migration
     life set <id> <field> <value>    change one existing field of one record; the
                               validator runs, and the file is put back if it fails
     life statements [kind] [state]   whether the statement of each clue, register
@@ -125,6 +129,19 @@ def cmd_stat(args):
              for a in index.values() if a["kind"] == "question"]
     done, left = sum(s[0] for s in steps), sum(s[1] for s in steps)
     print("  steps      %d of %d complete" % (done, done + left))
+
+    tasks = [a for a in index.values() if a["kind"] == "task"]
+    if tasks:
+        head("Tasks")
+        for status in atoms.TASK_STATUS:
+            n = sum(1 for a in tasks if a["fields"]["status"] == status)
+            if n:
+                print("  %-10s %3d" % (status, n))
+        live = [a for a in tasks if a["fields"]["status"] == "open"]
+        print("  open by sort: %s; %d not looked at since the migration"
+              % (", ".join("%s %d" % (s, sum(1 for a in live if a["fields"]["sort"] == s))
+                           for s in atoms.TASK_SORT),
+                 sum(1 for a in live if a["fields"]["checked"] == "no")))
 
     records = [a for a in index.values() if a["kind"] == "record"]
     natural = [a for a in records if a["fields"].get("origin") != "laboratory"]
@@ -811,7 +828,7 @@ def cmd_set(args):
 
 
 def cmd_new(args):
-    """life new question|decision ID "TITLE" [--threads T-03,T-06] [--needs data]: a new record, or nothing.
+    """life new question|decision|task ID "TITLE" [--threads T-03,T-06] [--needs data] [--sort work]: a new record, or nothing.
 
     Writes the record with the fields its kind requires and the headings its renderer reads, the version of the
     paper as `introduced`, and a body that says in each section that it is to be written; runs the validator on the
@@ -822,23 +839,27 @@ def cmd_new(args):
     """
     flags, rest, i = {}, [], 0
     while i < len(args):
-        if args[i] in ("--threads", "--needs") and i + 1 < len(args):
+        if args[i] in ("--threads", "--needs", "--sort") and i + 1 < len(args):
             flags[args[i][2:]] = args[i + 1]
             i += 2
         else:
             rest.append(args[i])
             i += 1
     if len(rest) < 3:
-        print('life new question|decision <id> "<title>" [--threads T-03,T-06] [--needs data]')
+        print('life new question|decision|task <id> "<title>" [--threads T-03,T-06] [--needs data] [--sort work]')
         return 2
     kind, rid, title = rest[0], rest[1], " ".join(rest[2:]).replace('"', "'")
-    if kind not in ("question", "decision"):
+    if kind not in ("question", "decision", "task"):
         print("A %s is not made here: it changes a count that the manuscript quotes, so a new one is edits to the record, "
               "EXPECT.json and the sentence that quotes the count, made by hand with the record skill." % kind)
         return 2
-    folder, pattern = {"question": ("questions", r"Q-\d{3}"), "decision": ("decisions", r"D-\d{4}")}[kind]
+    folder, pattern = {"question": ("questions", r"Q-\d{3}"), "decision": ("decisions", r"D-\d{4}"),
+                       "task": ("tasks", r"T-\d{4}")}[kind]
     if not re.fullmatch(pattern, rid):
-        print("A %s identifier looks like %s." % (kind, {"question": "Q-049", "decision": "D-0033"}[kind]))
+        print("A %s identifier looks like %s." % (kind, {"question": "Q-049", "decision": "D-0033", "task": "T-0300"}[kind]))
+        return 2
+    if kind == "task" and flags.get("sort", "work") not in atoms.TASK_SORT:
+        print("A task's sort is one of %s." % ", ".join(atoms.TASK_SORT))
         return 2
     path = os.path.join(ROOT, folder, rid + ".md")
     if os.path.exists(path) or rid in atoms.load_all():
@@ -858,6 +879,11 @@ def cmd_new(args):
                 "Proposed, with no pass of its own.\n\n## Steps\n\n- [ ] To be written\n\n## Caveat\n\nTo be written.\n"
                 % (rid, title, version, flags.get("needs", "data"), threads.replace(",", ", "), rid, title,
                    flags.get("needs", "data"), threads))
+    elif kind == "task":
+        text = ("---\nid: %s\nkind: task\ntitle: \"%s\"\nstatus: open\nsort: %s\nneeds: [%s]\nraised: %s\nsection: none\n"
+                "checked: yes\n---\n\n# %s · %s\n\n## The item\n\nTo be written.\n\n## Where it stands\n\n"
+                "Made with `life new task`; nothing done yet.\n"
+                % (rid, title, flags.get("sort", "work"), flags.get("needs", "data"), version, rid, title))
     else:
         text = ("---\nid: %s\nkind: decision\ntitle: \"%s\"\nstatus: proposed\nintroduced: %s\n---\n\n# %s · %s\n\n"
                 "## Context\n\nTo be written.\n\n## Decision\n\nTo be written.\n\n## Consequence\n\nTo be written.\n"
@@ -878,6 +904,35 @@ def cmd_new(args):
           "now behind them: python build.py." % (rid, folder, rid))
     return 0
 
+def cmd_tasks(args):
+    """life tasks [open|done|dropped|superseded|decide|blocked|work|unchecked]: the task records.
+
+    A status word selects by status; a sort word selects the OPEN tasks of that sort; `unchecked` selects the open
+    tasks nobody has looked at since the migration of the hand-written TODO.md. Default: open. Newest first.
+    """
+    words = atoms.TASK_STATUS + atoms.TASK_SORT + ("unchecked",)
+    word = args[0] if args else "open"
+    if len(args) > 1 or word not in words:
+        print("life tasks [%s]" % "|".join(words))
+        return 2
+    rows = []
+    for fm in atoms.tasks():
+        if word in atoms.TASK_STATUS:
+            hit = fm["status"] == word
+        elif word == "unchecked":
+            hit = fm["status"] == "open" and fm["checked"] == "no"
+        else:
+            hit = fm["status"] == "open" and fm["sort"] == word
+        if hit:
+            rows.append(fm)
+    rows.sort(key=lambda f: f["id"], reverse=True)
+    for fm in rows:
+        print("  %-7s %-8s %-10s %s" % (fm["id"], fm["sort"], ",".join(atoms.aslist(fm, "needs")),
+                                        atoms.one_line(fm["title"], 100)))
+    print("\n%d task(s): %s." % (len(rows), word))
+    return 0
+
+
 def cmd_grader(args):
     """The register worksheet by default, or the Q-036 worksheet with --steps."""
     import grader
@@ -892,7 +947,7 @@ def cmd_grader(args):
 
 
 COMMANDS = {
-    "stat": cmd_stat, "show": cmd_show, "thread": cmd_thread,
+    "stat": cmd_stat, "tasks": cmd_tasks, "show": cmd_show, "thread": cmd_thread,
     "cites": cmd_cites, "uncited": cmd_uncited, "orphans": cmd_orphans,
     "set": cmd_set, "new": cmd_new, "blocked": cmd_blocked, "levels": cmd_levels, "unsourced": cmd_unsourced, "grader": cmd_grader, "provenance": cmd_provenance, "statements": cmd_statements, "work": cmd_work, "grep": cmd_grep, "diff": cmd_diff,
 }

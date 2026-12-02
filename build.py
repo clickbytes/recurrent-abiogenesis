@@ -29,6 +29,8 @@ STEPS = [
     ("bibliography",     ["tools/refs.py", "--render"]),
     ("figures",          ["analysis/make_figures.py"]),
     ("manuscript",       ["tools/assemble.py"]),
+    # TODO.md is generated from the task records (tasks/), like OPEN_QUESTIONS.md from the questions.
+    ("task list",        ["tools/tasks.py"]),
     # Last, because it reads the assembled state and the revision history:
     # the brief is how this project is described to anyone outside it, and
     # every briefing written by hand instead asserted something the records
@@ -56,6 +58,7 @@ SUITES = [
     ("grader",    ["tools/test_grader.py"]),
     ("release",   ["tools/release.py", "--self-test"]),
     ("readme",    ["tools/readme.py", "--self-test"]),
+    ("tasks",     ["tools/tasks.py", "--self-test"]),
     ("tldr",      ["tools/tldr.py", "--self-test"]),
     ("site",      ["tools/site.py", "--self-test"]),
     ("init",      ["init.py", "--self-test"]),

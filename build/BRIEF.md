@@ -229,24 +229,58 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 
 ## 7. What needs the author, not more work
 
+- *(decide)* A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI)
+- *(decide)* Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the
+- *(decide)* An independent second reader of the register: python life.py grader > sheet.md; sent to no one
+- *(decide)* Confirm or change the working definition of one event in the closed-vessel experiment (D-0034, proposed by
+- *(decide)* A DOI, the registration of the analysis of Q-001, and making the repository public
+- *(decide)* Whether thread T-12 ends for the eight families found nested; kept open by version 5.167 for the objects its
+- *(decide)* An independent second reader of the register: the blind sheet is python life.py grader > sheet.md; it has
+- *(decide)* Confirm or change the working definition of one event in the closed-vessel experiment (D-0034, proposed by
+- *(decide)* A DOI, the registration of the analysis of Q-001 and making the repository public (item 3 above)
+- *(decide)* Whether thread T-12, the line on few possible forms, ends for the eight families found nested; kept open by
 - *(decide)* What is this paper about — V10 or V12?
-- *(decide)* The two inputs Q-022 cannot be designed without.
-- *(decide)* Repairing the rate model.
-- *(decide)* An evidence layer.
-- *(blocked by the author)* Four full texts.
-- *(blocked by the author)* The GEO metadata contradiction.
-- *(decide)* The title.
+- *(decide)* The two inputs Q-022 cannot be designed without
+- *(decide)* Repairing the rate model
+- *(decide)* An evidence layer
+- *(decide)* The title
 - *(decide)* Does the Y-Sat line stay in scope?
 - *(decide)* Do the ladder and H0b stay at all?
 - *(decide)* Should the main text keep its memory of earlier versions?
-- *(decide)* An independent second grading of the register.
-- *(decide)* Whether `life orphans` findings are defects.
-- *(decide)* A DOI for the repository, and preregistration of the Q-001 analysis.
+- *(decide)* An independent second grading of the register
+- *(decide)* Whether life orphans findings are defects
+- *(decide)* A DOI for the repository, and preregistration of the Q-001 analysis
 - *(decide)* Is this paper about new units of propagation, or about abiogenesis in the strong sense?
 - *(decide)* Does Line 11 assert incapacity or removal?
-- *(blocked)* Individual ancestry of the third product in Fig. S20C.
 - *(decide)* Is a field observation in this project's scope at all?
 - *(decide)* Should what was never done be a kind of record?
+- *(decide)* Whether a mark should move a grade
+- *(decide)* Whether the construct belongs in the paper
+- *(decide)* Whether a figure this paper computed itself should be marked as such in the clue
+- *(decide)* Whether the decisions become a supplement of their own, as the questions now are
+- *(decide)* Whether the hits of steps 1 and 2 are the ones the paper wants
+- *(decide)* Is Q-042's quantity a length or an abundance?
+- *(decide)* Whether the keystone question stays blocked
+- *(decide)* Item 21 of the author's decisions
+- *(decide)* Whether the candidates are what D.5 means
+- *(decide)* Whether the candidates are what D.5 means
+- *(decide)* Confirm or change it
+- *(decide)* Who reads it
+- *(decide)* Who reads the register a second time
+- *(decide)* Whether D-0034 stands
+- *(decide)* A DOI for the repository on Zenodo, and preregistration of the Q-001 analysis
+- *(decide)* vallejomarin2015
+- *(decide)* barrick2023
+- *(decide)* Is the hypothesis made broader?
+- *(decide)* The public repository links to this private one
+- *(decide)* Who writes to the second repository
+- *(decide)* The rule proposed for the third column of the table of candidates
+- *(decide)* The entry rule in four parts
+- *(decide)* The entry rule in four parts
+- *(decide)* A DOI and preregistration; whether this repository is made public; who reads the register
+- *(decide)* Whether the list is rendered into the paper
+- *(decide)* Who reads it
+- *(decide)* Its title
 
 ## 8. Outside audits held in the repository
 

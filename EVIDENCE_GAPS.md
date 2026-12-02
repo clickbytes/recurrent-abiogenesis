@@ -1484,4 +1484,4 @@ Whether the rate was ever zero, and what the first events were, cannot be observ
 - **The ninth section is tied to the records in one direction.** Every case it quotes must stand in the file it names. A case in the records that the list does not quote is not caught.
 - **It does not weigh.** It does not say which gap matters most to the argument; the grades of the clues and the levels of the register do that, in the paper.
 - **It does not hold the functional-memory track**, whose questions are listed by `python life.py work --fm`.
-- **It does not hold the working list.** `TODO.md` holds what is owed pass by pass, in prose; what was never done is still not a kind of record in this repository (question Q-030).
+- **It does not hold the working list.** What is owed pass by pass is the task records in `tasks/`, listed in `TODO.md` (generated); what was never done is still not a kind of record in this repository (question Q-030).
