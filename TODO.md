@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.98**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.99**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1242,3 +1242,11 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 - **[work] A falsifier for each clue and each thread** (Q-030): the file now prints at every build that none has one.
 - **[work] The list itself.** A case met in a later pass is added with the phrase that records it. The list is one reader's; a second reader would add to it.
 - **[decide, the author's] Whether the list is rendered into the paper**, as a supplement beside Supplement J, or stays a file of the repository.
+
+
+## After the two sources of the measured rows were read through (version 5.99)
+
+- **[work, a reformulation for its own pass] Is a population in a vessel an object for the entry rule?** D-0035 asks for a strong form measured in an object. Both measured rows of the table are populations: wells of vesicles, and a vial of droplets imaged in fresh portions. Either the rule says that a population counts and what then tells a population that maintains itself from a vessel that is fed, or the droplets stop being a candidate. Until it is decided the table says *a candidate as a population*.
+- **[work] The supplements of both papers were not read.** The vesicle paper's Figures S1 to S11 and Table S1 hold the series this repository analysed from the deposit; the droplet paper's supplement holds the fits behind the constants, of which one table was read.
+- **[work] The fitted solubility.** The figure of 2 to 3.5 replacements moves in proportion to it. The supplement may give the spread of the fit; nothing here does.
+- **[work] One operator.** The vesicle paper says that handling moves the reading and that one person made every transfer. Whether sister wells were pipetted one after the other, which would make part of their resemblance the hand, is not in the main text.

@@ -2,11 +2,11 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 229 of the 258 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 231 of the 260 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 35 |
+| `full text` | 37 |
 | `abstract` | 157 |
 | `search extract` | 13 |
 | `secondary` | 24 |
@@ -235,12 +235,14 @@ Reading level is how far this work read the source, not a property of the public
 - **`sherwoodlollar2021`** — Sherwood Lollar, B. et al. (2021). A window into the abiotic carbon cycle. Geochim. Cosmochim. Acta 294, 295-314. (dagger) `[abstract]`
 - **`shulgina2021`** — Shulgina, Y. and Eddy, S. R. (2021). A computational screen for alternative genetic codes in over 250,000 genomes. eLife 10, e71402. `[full text]`
 - **`sober2002`** — Sober, E. and Steel, M. (2002). Testing the hypothesis of common ancestry. J. Theor. Biol. DOI 10.1006/jtbi.2002.3086. (Abstract. Likelihood of common against separate ancestry and the loss of information with time.) `[abstract]`
+- **`sokolskyi2026`** — Prebiotically Plausible Vesicle Populations Can Respond to Selection for Greater Turbidity via Emergent Cooperative Dynamics `[full text]`
 - **`starnawski2017`** — Starnawski, P. et al. (2017). Microbial community assembly and evolution in subseafloor sediment. Proc. Natl. Acad. Sci. USA 114, 2940-2945. `[abstract]`
 - **`sumper1975`** — Sumper, M. and Luce, R. (1975). Evidence for de novo production of self-replicating and environmentally adapted RNA structures by bacteriophage Qbeta replicase. Proc. Natl. Acad. Sci. USA. (Abstract only; volume and pages to be supplied.) `[abstract]`
 - **`szathmary2000`** — Szathmary, E. (2000). The evolution of replicators. Philos. Trans. R. Soc. B 355, 1669-1676.
 - **`szathmary2006`** — Szathmary, E. (2006). The origin of replicators and reproducers. Philos. Trans. R. Soc. B 361, 1761-1776. `[abstract]`
 - **`szathmary1997`** — Szathmary, E. and Maynard Smith, J. (1997). From replicators to reproducers: the first major transitions leading to life. J. Theor. Biol. 187, 555-571. `[abstract]`
 - **`szollosi2013`** — Szollosi, G. J. et al. (2013). Lateral gene transfer from the dead. Syst. Biol. 62, 386-397. `[abstract]`
+- **`tenasolsona2018`** — Self-selection of dissipative assemblies driven by primitive chemical reaction networks `[full text]`
 - **`theobald2010`** — Theobald, D. L. (2010). A formal test of the theory of universal common ancestry. Nature 465, 219-222. Cited here only as the subject of criticism.
 - **`theobald2011`** — Theobald, D. L. (2011). On universal common ancestry, sequence similarity, and phylogenetic structure: the sins of P-values and the virtues of Bayesian evidence. Biol Direct 6, 60. `[abstract]`
 - **`tutolo2024`** — Groundwater-Driven Evolution of Prebiotic Alkaline Lake Environments `[search extract]`

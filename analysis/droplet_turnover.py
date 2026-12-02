@@ -18,6 +18,9 @@ Inputs, none measured here:
       both from Supplementary Table 3 of the paper (file 41467_2018_4488_MOESM1_ESM.pdf, fetched from
       the Europe PMC supplementary-files service on 1 December 2026; the lines of the table as the
       PDF gives them are kept in sources/fulltext/tenasolsona2018-supplementary-table-3.txt)
+      s is NOT a measurement: the paper's Methods say the solubilities could not be determined
+      empirically, because the anhydrides are short-lived, and were found by fitting its kinetic
+      model, which is the model that assumes hydrolysis acts only on what is in solution
   pool = 7 mM at the first peak and about 10 mM at the next, from the paper's main text
   the experiment: fuel added every hour, followed for 3 hours, droplets present before each refuelling
 
@@ -25,7 +28,10 @@ Assumptions, each a way this could be wrong:
   * a molecule in a droplet is as likely to leave as any other, so that the residence time is the
     pool over the loss rate (a droplet with an inert core would hold part of its material longer);
   * the droplets seen before a refuelling are the ones that grow after it, which the paper supports
-    by saying that refuelling does not increase their number;
+    by saying that refuelling does not increase their number. That is a statement about droplets in
+    successive portions of the reaction, each imaged fresh and replaced every five minutes: no
+    single droplet was followed, so what is shown to outlast its material is the droplet phase of
+    a vial (found on reading the main text through, version 5.99);
   * the pool between refuellings is taken as it falls from its peak at the constant rate.
 
 What comes out is a LOWER bound on the number, because the experiment ends at 3 hours with the
@@ -65,6 +71,10 @@ def report():
     print("  Material lost in the three hours: %.1f mM, against a pool of %.0f to %.0f mM at its peaks." % (rate * HOURS, PEAKS[0], PEAKS[1]))
     print("  The same molecule outside a droplet lasts %.0f minutes; in the droplet phase it stays %.0f to %.0f minutes."
           % (1.0 / K5 / 60.0, (PEAKS[0] - rate / 2) / rate * 60, (PEAKS[1] - rate / 2) / rate * 60))
+    print()
+    print("  What this rests on that is not measured: the solubility is a value the paper fitted with its")
+    print("  kinetic model; and the droplets were imaged in fresh portions of the reaction every five minutes,")
+    print("  so the number is for the droplet phase of a vial and not for a droplet that was followed.")
     return 0
 
 

@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-63 of 224 steps complete across 48 questions.
+64 of 224 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -667,11 +667,11 @@ Full entry: [`questions/Q-035.md`](questions/Q-035.md)
 
 **proposed** · threads T-03, T-05
 
-Where it stands: Proposed. On the present records the chain breaks between maintenance and heredity: nothing that is not already alive is documented to pass a state on. FM-007 looked for the step before that, a natural gel keeping a measured function after its active material had been replaced, and found no case.
+Where it stands: Proposed. On the present records the chain breaks between maintenance and heredity: nothing that is not already alive is documented to pass a state on. FM-007 looked for the step before that, a natural gel keeping a measured function after its active material had been replaced, and found no case. **After five passes and a reading of the two sources (versions 5.81 to 5.99).** The table as it stands is the last…
 
 Closes when: - The table above completed from the records, each cell citing the entry of the index it rests on, and marked where a cell is empty. - For each pair of neighbouring steps, a statement of whether any single study follows one object across, under the criterion of D-0031 (turnover measured, histories…
 
-- [ ] Complete the table from the index of objects, cell by cell, with the empty cells marked
+- [x] Complete the table from the index of objects, cell by cell, with the empty cells marked (version 5.99: the table as it stands, in the last section; five rows rest on the author's second manuscript and say so)
 - [ ] For each neighbouring pair, search for one study that follows a single object across the step
 - [ ] Say what measurement on a natural gel would fill the first empty cell, in the terms of D-0031
 - [ ] For each object placed at formation or maintenance, the transition named before the object is called a precursor: the capacity it lacks, what would supply it, the observation that would show a state passed on under D-0031, and the result that ends the reading. Q-016 has this for one RNA and nothing has it for the rest (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)

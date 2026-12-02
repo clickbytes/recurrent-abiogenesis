@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.99
+
+| Change | Cut |
+| --- | --- |
+| **The one model said to outlast its own material was not followed as an object, and its figure rests on a constant that was fitted** (Q-036). The main text of the droplet paper was read through: the reaction was imaged in fresh portions replaced every five minutes, so what outlasts its material is the droplet phase of a vial; and the solubility in the calculation of version 5.88 could not be measured and was fitted with the model whose assumption the figure would need to test. On the letter of the rule of D-0035 the droplets are a candidate as a population and not as an object. Section 1 says so | against |
+| **The series kept since version 5.86 as the place to look for a difference that outlasts its material is withdrawn.** The vesicle paper, read through, says that series omitted the day of incubation: its material was not replaced | against |
+| The vesicle paper's own conclusion is the ceiling of version 5.86: an immediate and short-lived response and no new heritable variation in twenty generations. Its *heritability* is the slope of offspring on parent, which is this repository's weak form of the third step. A recipient well takes 40 percent of its volume from its donor, and the fraction of a difference that survives one transfer, 0.35, 0.32 and 0.53, is of that size; noticed after every result was in, and recorded as exploratory. Dilution gives the size of the effect in the fed protocol and not its absence in the unfed one, which is the paper's argument and is not contradicted | neutral |
+| Both papers enter the bibliography with their main texts read in full; neither had an entry. The table of candidates is written as it stands, in one place. The list of ways a result can be inexact gains ten cases, nine of them quoted from the two texts, and one way, a population read as an object | neutral |
+
 #### Version 5.98
 
 | Change | Cut |

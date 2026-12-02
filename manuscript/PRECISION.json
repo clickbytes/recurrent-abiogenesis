@@ -187,7 +187,13 @@
     "stage": "bench",
     "what": "The conditions meant to be constant drifted: temperature, evaporation, the age of a reagent, the time a plate waited. A long experiment has more room for it and reports it less.",
     "misleads": "either",
-    "seen": [],
+    "seen": [
+      {
+        "file": "sources/fulltext/tenasolsona2018-PMC5966463.xml",
+        "phrase": "We found that the networks were relatively temperature sensitive",
+        "says": "The droplet paper says its reactions are sensitive to temperature, and reports holding them within half a degree."
+      }
+    ],
     "looked_for": "never",
     "how": "",
     "would_check": "The methods of each laboratory source, read for what was monitored during the run and not only set at its start.",
@@ -287,6 +293,11 @@
         "file": "CLAUDE.md",
         "phrase": "The last record at the highest evidentiary level fell because its copying and its precursor were in different reactions of one publication.",
         "says": "The register's last record at its highest level fell for this reason."
+      },
+      {
+        "file": "sources/fulltext/sokolskyi2026-PMC13325874.xml",
+        "phrase": "so these results may not be comparable to the FR experiments",
+        "says": "The vesicle paper measured vesicle size in cuvettes of a millilitre and says the result may not carry to its plates."
       }
     ],
     "looked_for": "in part",
@@ -307,6 +318,11 @@
         "file": "questions/Q-045.md",
         "phrase": "An experiment repeated; experimental error",
         "says": "One candidate closed against a separate origin is recorded as closed by an experiment repeated, with experimental error named."
+      },
+      {
+        "file": "sources/fulltext/sokolskyi2026-PMC13325874.xml",
+        "phrase": "all transfers were done by the same person, the lead author",
+        "says": "The source of the vesicle data says that the way a pipette is handled changes the reading, and that one person made every transfer."
       }
     ],
     "looked_for": "never",
@@ -342,7 +358,13 @@
     "stage": "bench",
     "what": "The people who ran or scored an experiment knew what they hoped to see. Scoring by eye, choosing which run to show and deciding when to stop all follow hope.",
     "misleads": "towards",
-    "seen": [],
+    "seen": [
+      {
+        "file": "sources/fulltext/sokolskyi2026-PMC13325874.xml",
+        "phrase": "Since different pipetting styles can affect the turbidity of vesicle populations",
+        "says": "The person who handled the selected and the unselected plates was an author of the study, and its main text, read in full, does not use the word blind."
+      }
+    ],
     "looked_for": "never",
     "how": "",
     "would_check": "Whether each source that scores by eye says the scoring was blind.",
@@ -481,6 +503,11 @@
         "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
         "phrase": "which needs travel, equipment and a season",
         "says": "A test this paper specifies is not done for want of travel, equipment and a season."
+      },
+      {
+        "file": "sources/fulltext/sokolskyi2026-PMC13325874.xml",
+        "phrase": "we were unable to directly track vesicle size over the course of each experiment",
+        "says": "The vesicle paper could not follow vesicle size during its experiments, because the instrument needs more volume than a well holds."
       }
     ],
     "looked_for": "never",
@@ -629,7 +656,13 @@
     "stage": "method",
     "what": "A reader, a counter or a spectrometer drifts, or was never checked against a standard, and the numbers it gives are exact-looking and shifted.",
     "misleads": "either",
-    "seen": [],
+    "seen": [
+      {
+        "file": "sources/fulltext/tenasolsona2018-PMC5966463.xml",
+        "phrase": "absorbance values were assumed to be the average of their corresponding symmetric anhydrides",
+        "says": "Some concentrations of the droplet paper rest on a calibration that was assumed and not made."
+      }
+    ],
     "looked_for": "never",
     "how": "",
     "would_check": "The methods of each source that reports a measured quantity, read for its standards.",
@@ -680,6 +713,32 @@
     "would_check": "The cluster counts the paper relies on, recomputed at several thresholds (Q-013).",
     "needs": [
       "data"
+    ]
+  },
+  {
+    "key": "a-population-read-as-an-object",
+    "title": "A population read as an object",
+    "stage": "method",
+    "what": "What was measured is a well, a vial or a portion taken from it. What is concluded is about the vesicle, the droplet or the particle in it. Whether any one object kept anything, or passed anything on, was not observed.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "sources/fulltext/tenasolsona2018-PMC5966463.xml",
+        "phrase": "We replaced the solutions every 5 min.",
+        "says": "The droplets of the one model that outlasts its material were imaged in fresh portions of the reaction, so no droplet was followed."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "for populations in wells and not for vesicles",
+        "says": "What is passed on in the vesicle experiments is measured for wells and not for vesicles."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Asked of the two models in which the table of candidates holds a measurement (Q-036, version 5.99): both are populations in a vessel. Not asked of the sources behind the natural objects.",
+    "would_check": "For each row of the table of candidates: the unit that was actually observed, and whether one object was followed.",
+    "needs": [
+      "data",
+      "access"
     ]
   },
   {
@@ -777,7 +836,13 @@
     "stage": "computation",
     "what": "A tree, an alignment or a fitted curve depends on choices: which sequences were put in, which model was fitted, which positions were kept. Another defensible choice gives another answer, and one was reported.",
     "misleads": "either",
-    "seen": [],
+    "seen": [
+      {
+        "file": "sources/fulltext/tenasolsona2018-PMC5966463.xml",
+        "phrase": "The solubilities of the anhydrides could not be determined empirically due to their short half-life.",
+        "says": "A constant that the droplet calculation of this repository uses was fitted by its source's model and not measured."
+      }
+    ],
     "looked_for": "never",
     "how": "",
     "would_check": "For each cited tree or fit: whether the source reports it under more than one choice.",
@@ -949,7 +1014,13 @@
     "stage": "report",
     "what": "The measurements behind a figure were never deposited, or are available on request from an address that no longer answers. The result can be quoted and cannot be recomputed.",
     "misleads": "either",
-    "seen": [],
+    "seen": [
+      {
+        "file": "sources/fulltext/tenasolsona2018-PMC5966463.xml",
+        "phrase": "available from the corresponding author upon reasonable request",
+        "says": "The data behind the droplet paper are available on request and are not deposited."
+      }
+    ],
     "looked_for": "never",
     "how": "",
     "would_check": "For the source of each clue that discriminates: whether its data are deposited, and where.",

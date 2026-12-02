@@ -10,3 +10,7 @@ Fuel-driven droplets (Tena-Solsona et al. 2018), anhydride C5C5 in competition w
   The droplets are there at the end, so the number of the second step is AT LEAST these: about two to three and a half.
   Material lost in the three hours: 15.6 mM, against a pool of 7 to 10 mM at its peaks.
   The same molecule outside a droplet lasts 9 minutes; in the droplet phase it stays 51 to 86 minutes.
+
+  What this rests on that is not measured: the solubility is a value the paper fitted with its
+  kinetic model; and the droplets were imaged in fresh portions of the reaction every five minutes,
+  so the number is for the droplet phase of a vial and not for a droplet that was followed.

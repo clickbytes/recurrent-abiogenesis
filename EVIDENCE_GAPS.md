@@ -11,11 +11,11 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **40 questions are open**, with 151 of their 194 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
+- **40 questions are open**, with 150 of their 194 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 25 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
-- **80 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 52 were looked for in part and 3 throughout. For 68 of them a case is already on record in this repository.
+- **81 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 53 were looked for in part and 3 throughout. For 74 of them a case is already on record in this repository.
 
 ## 2. What the paper itself says its case does not show
 
@@ -74,7 +74,7 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
-| laboratory | bench work: enzymes, read-outs, controls | 10 | 34 |
+| laboratory | bench work: enzymes, read-outs, controls | 10 | 33 |
 | field | travel and a season | 1 | 6 |
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
@@ -150,7 +150,6 @@ The 40 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: - The table above completed from the records, each cell citing the entry of the index it rests on, and marked where a cell is empty. - For each pair of neighbouring steps, a statement of whether any single study follows one object across, under the criterion of D-0031 (turnover measured, histories compared under common conditions, interval varied). The…
 - Not done:
-  - Complete the table from the index of objects, cell by cell, with the empty cells marked
   - For each neighbouring pair, search for one study that follows a single object across the step
   - Say what measurement on a natural gel would fill the first empty cell, in the terms of D-0031
   - For each object placed at formation or maintenance, the transition named before the object is called a precursor: the capacity it lacks, what would supply it, the observation that would show a state passed on under D-0031, and the result that ends the…
@@ -467,7 +466,7 @@ Whether the full text of each of the 125 sources cited by a clue or a register r
 
 The 74 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 258 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 260 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -682,25 +681,25 @@ The questions of the functional-memory track are not among them and have no fore
 
 ## 9. Ways a result can be inexact, and whether each was looked for
 
-**This list is kept by hand** (`manuscript/PRECISION.json`, 80 entries), because no record holds it. It runs from the taking of a sample to this project's own reasoning. For each way: what can go wrong; which way it would push this paper's reading if it were there and nobody noticed; the cases of it already on record in this repository, each quoted from the file named, with the quotation checked by the build; whether the sources of this paper were ever looked through for it; and what would check it.
+**This list is kept by hand** (`manuscript/PRECISION.json`, 81 entries), because no record holds it. It runs from the taking of a sample to this project's own reasoning. For each way: what can go wrong; which way it would push this paper's reading if it were there and nobody noticed; the cases of it already on record in this repository, each quoted from the file named, with the quotation checked by the build; whether the sources of this paper were ever looked through for it; and what would check it.
 
 *Never* means that no pass of this project went through its sources asking that question. It does not mean the fault is present, and a case on record does not mean it is common.
 
 | Where the inexactness enters | Ways | With a case on record here | Never looked for |
 | --- | --- | --- | --- |
 | In the sample: what was collected, where, when and by whom | 8 | 5 | 5 |
-| At the bench: conditions, materials and hands | 15 | 13 | 7 |
-| In the method: what an instrument or a procedure can and cannot see | 8 | 7 | 1 |
-| In the computation of the original study | 7 | 4 | 4 |
-| In the report: what was written, shown and deposited | 7 | 5 | 4 |
+| At the bench: conditions, materials and hands | 15 | 15 | 7 |
+| In the method: what an instrument or a procedure can and cannot see | 9 | 9 | 1 |
+| In the computation of the original study | 7 | 5 | 4 |
+| In the report: what was written, shown and deposited | 7 | 6 | 4 |
 | In archives and catalogues | 7 | 6 | 2 |
 | In this project's reading of its sources | 8 | 8 | 1 |
 | In this project's own analyses and programs | 8 | 8 | 0 |
 | In this project's reasoning and its record | 6 | 6 | 1 |
 | In what can be tested at all | 6 | 6 | 0 |
-| **All** | **80** | **68** | **25** |
+| **All** | **81** | **74** | **25** |
 
-If present and unnoticed, 23 of them would push the reading towards the hypothesis, 8 away from it and 49 either way.
+If present and unnoticed, 24 of them would push the reading towards the hypothesis, 8 away from it and 49 either way.
 
 ### In the sample: what was collected, where, when and by whom
 
@@ -801,7 +800,8 @@ A laboratory system uses purified enzymes, chosen templates and concentrations, 
 The conditions meant to be constant drifted: temperature, evaporation, the age of a reagent, the time a plate waited. A long experiment has more room for it and reports it less.
 
 - Would push the reading: either way.
-- On record here: no case.
+- On record here:
+  - The droplet paper says its reactions are sensitive to temperature, and reports holding them within half a degree. `sources/fulltext/tenasolsona2018-PMC5966463.xml`: "We found that the networks were relatively temperature sensitive"
 - Looked for across the sources: never.
 - What would check it: The methods of each laboratory source, read for what was monitored during the run and not only set at its start. Needs access.
 
@@ -846,6 +846,7 @@ A conclusion needs two facts together, and they come from different reactions, s
 - Would push the reading: towards the hypothesis.
 - On record here:
   - The register's last record at its highest level fell for this reason. `CLAUDE.md`: "The last record at the highest evidentiary level fell because its copying and its precursor were in different reactions of one publication."
+  - The vesicle paper measured vesicle size in cuvettes of a millilitre and says the result may not carry to its plates. `sources/fulltext/sokolskyi2026-PMC13325874.xml`: "so these results may not be comparable to the FR experiments"
 - Looked for across the sources: in part. Asked of the register records at the higher levels. Not asked of the clues.
 - What would check it: The same question put to every clue whose statement joins two findings. Needs data.
 
@@ -856,6 +857,7 @@ Human error at the bench: a wrong volume, a dilution off by ten, a tube out of o
 - Would push the reading: either way.
 - On record here:
   - One candidate closed against a separate origin is recorded as closed by an experiment repeated, with experimental error named. `questions/Q-045.md`: "An experiment repeated; experimental error"
+  - The source of the vesicle data says that the way a pipette is handled changes the reading, and that one person made every transfer. `sources/fulltext/sokolskyi2026-PMC13325874.xml`: "all transfers were done by the same person, the lead author"
 - Looked for across the sources: never.
 - What would check it: Only repetition by other hands finds it, and whether each result was repeated is itself not recorded here. Needs laboratory.
 
@@ -874,7 +876,8 @@ A result was reported once, by one laboratory, and nobody else has repeated it; 
 The people who ran or scored an experiment knew what they hoped to see. Scoring by eye, choosing which run to show and deciding when to stop all follow hope.
 
 - Would push the reading: towards the hypothesis.
-- On record here: no case.
+- On record here:
+  - The person who handled the selected and the unselected plates was an author of the study, and its main text, read in full, does not use the word blind. `sources/fulltext/sokolskyi2026-PMC13325874.xml`: "Since different pipetting styles can affect the turbidity of vesicle populations"
 - Looked for across the sources: never.
 - What would check it: Whether each source that scores by eye says the scoring was blind. Needs access.
 
@@ -939,6 +942,7 @@ A study stopped where the money, the season, the permit or the instrument time r
 - Would push the reading: either way.
 - On record here:
   - A test this paper specifies is not done for want of travel, equipment and a season. `manuscript/19-strength-of-the-case-limitations-and-conclusions.md`: "which needs travel, equipment and a season"
+  - The vesicle paper could not follow vesicle size during its experiments, because the instrument needs more volume than a well holds. `sources/fulltext/sokolskyi2026-PMC13325874.xml`: "we were unable to directly track vesicle size over the course of each experiment"
 - Looked for across the sources: never.
 - What would check it: For each survey cited for an absence: what its authors say they did not reach. Needs access.
 
@@ -1005,7 +1009,8 @@ Sequencing gives shares of a total. A share rises when the thing increases and a
 A reader, a counter or a spectrometer drifts, or was never checked against a standard, and the numbers it gives are exact-looking and shifted.
 
 - Would push the reading: either way.
-- On record here: no case.
+- On record here:
+  - Some concentrations of the droplet paper rest on a calibration that was assumed and not made. `sources/fulltext/tenasolsona2018-PMC5966463.xml`: "absorbance values were assumed to be the average of their corresponding symmetric anhydrides"
 - Looked for across the sources: never.
 - What would check it: The methods of each source that reports a measured quantity, read for its standards. Needs access.
 
@@ -1030,9 +1035,20 @@ Whether two sequences are one lineage or two is set by a threshold of likeness s
 - Looked for across the sources: in part. Two questions are open on it (Q-013, Q-018). The counts the paper quotes were not recomputed at other thresholds.
 - What would check it: The cluster counts the paper relies on, recomputed at several thresholds (Q-013). Needs data.
 
+**32. A population read as an object** · `a-population-read-as-an-object`
+
+What was measured is a well, a vial or a portion taken from it. What is concluded is about the vesicle, the droplet or the particle in it. Whether any one object kept anything, or passed anything on, was not observed.
+
+- Would push the reading: towards the hypothesis.
+- On record here:
+  - The droplets of the one model that outlasts its material were imaged in fresh portions of the reaction, so no droplet was followed. `sources/fulltext/tenasolsona2018-PMC5966463.xml`: "We replaced the solutions every 5 min."
+  - What is passed on in the vesicle experiments is measured for wells and not for vesicles. `questions/Q-036.md`: "for populations in wells and not for vesicles"
+- Looked for across the sources: in part. Asked of the two models in which the table of candidates holds a measurement (Q-036, version 5.99): both are populations in a vessel. Not asked of the sources behind the natural objects.
+- What would check it: For each row of the table of candidates: the unit that was actually observed, and whether one object was followed. Needs data, access.
+
 ### In the computation of the original study
 
-**32. Filters that discard** · `filters-that-discard`
+**33. Filters that discard** · `filters-that-discard`
 
 Assembly and quality filters drop what is short, thinly covered, unlike anything known or lacking expected genes. The discarded part is seldom kept and seldom described.
 
@@ -1042,7 +1058,7 @@ Assembly and quality filters drop what is short, thinly covered, unlike anything
 - Looked for across the sources: in part. Corrected for the one source behind clue 6.6 (version 5.31). The filters of the surveys behind other clues were not read.
 - What would check it: The stage-by-stage loss record of Q-019. Needs data.
 
-**33. Function inferred, not measured** · `function-inferred-not-measured`
+**34. Function inferred, not measured** · `function-inferred-not-measured`
 
 A sequence is called a ribozyme, a replicon or a gene because it resembles one or folds like one. Whether it does anything was not measured.
 
@@ -1051,7 +1067,7 @@ A sequence is called a ribozyme, a replicon or a gene because it resembles one o
 - Looked for across the sources: never.
 - What would check it: For each natural record of the register: whether an activity was measured or inferred from likeness. Needs data.
 
-**34. Ages from assumed rates** · `ages-from-assumed-rates`
+**35. Ages from assumed rates** · `ages-from-assumed-rates`
 
 An age is computed from a rate of change that was assumed, borrowed from another group or calibrated on recent samples. Fast-changing sites fill up, so the same data can make an old thing look young.
 
@@ -1063,7 +1079,7 @@ An age is computed from a rate of change that was assumed, borrowed from another
 - Looked for across the sources: in part. Q-044 asks for every lineage with both an assumed and a measured age, and has no result.
 - What would check it: The table of Q-044. Needs data.
 
-**35. The statistics of the source** · `statistics-of-the-source`
+**36. The statistics of the source** · `statistics-of-the-source`
 
 Counts that are not independent are treated as if they were; many comparisons are made and the best is reported; an estimate is given with no interval; a threshold was chosen after looking.
 
@@ -1074,16 +1090,17 @@ Counts that are not independent are treated as if they were; many comparisons ar
 - Looked for across the sources: never.
 - What would check it: For the source of each clue that discriminates: its unit of analysis, its number of comparisons and whether an interval is given. Needs access.
 
-**36. A result that depends on the model** · `the-result-depends-on-the-model`
+**37. A result that depends on the model** · `the-result-depends-on-the-model`
 
 A tree, an alignment or a fitted curve depends on choices: which sequences were put in, which model was fitted, which positions were kept. Another defensible choice gives another answer, and one was reported.
 
 - Would push the reading: either way.
-- On record here: no case.
+- On record here:
+  - A constant that the droplet calculation of this repository uses was fitted by its source's model and not measured. `sources/fulltext/tenasolsona2018-PMC5966463.xml`: "The solubilities of the anhydrides could not be determined empirically due to their short half-life."
 - Looked for across the sources: never.
 - What would check it: For each cited tree or fit: whether the source reports it under more than one choice. Needs access.
 
-**37. No relative found is not no relative** · `no-relative-found-is-not-no-relative`
+**38. No relative found is not no relative** · `no-relative-found-is-not-no-relative`
 
 Beyond some distance, descent leaves nothing a comparison of sequences can find. An object with no detectable relative may be unrelated to everything, or related and old, and the comparison cannot say which.
 
@@ -1093,7 +1110,7 @@ Beyond some distance, descent leaves nothing a comparison of sequences can find.
 - Looked for across the sources: in part. Tested once, on families whose descent is known: the test missed two of four (Q-038, version 5.96). No method that passes its own controls has been found.
 - What would check it: A method that calls all four controls of Q-038 nested, then the same families again. Needs data.
 
-**38. Mistakes in a source's programs** · `errors-in-a-sources-programs`
+**39. Mistakes in a source's programs** · `errors-in-a-sources-programs`
 
 The program behind a published number has a mistake. The code is rarely deposited and almost never rerun by a reader.
 
@@ -1104,7 +1121,7 @@ The program behind a published number has a mistake. The code is rarely deposite
 
 ### In the report: what was written, shown and deposited
 
-**39. Only what worked is published** · `only-what-worked-is-published`
+**40. Only what worked is published** · `only-what-worked-is-published`
 
 Runs that gave nothing, searches that found nothing and repetitions that failed are not written up. The literature then holds more appearances and fewer absences than the bench did.
 
@@ -1113,7 +1130,7 @@ Runs that gave nothing, searches that found nothing and repetitions that failed 
 - Looked for across the sources: never.
 - What would check it: Not checkable from publications alone. Registered studies and deposited negative results are the only trace. Needs person.
 
-**40. Words stronger than the data** · `words-stronger-than-the-data`
+**41. Words stronger than the data** · `words-stronger-than-the-data`
 
 A title or an abstract says first, new, from nothing, abiotic or likely where the experiment shows something narrower, and the strong word is what gets quoted.
 
@@ -1124,7 +1141,7 @@ A title or an abstract says first, new, from nothing, abiotic or likely where th
 - Looked for across the sources: in part. Every clue is marked for whether its statement is in what was read of its source. Whether the source's own wording exceeds its data can be asked only where the full text was read.
 - What would check it: The full text behind every clue read at the level of an abstract. Needs access.
 
-**41. A number without its conditions** · `a-number-without-its-conditions`
+**42. A number without its conditions** · `a-number-without-its-conditions`
 
 A figure is given without what it was measured in, at what dilution, over what time or per what. Quoted elsewhere, it becomes a number about nature.
 
@@ -1134,7 +1151,7 @@ A figure is given without what it was measured in, at what dilution, over what t
 - Looked for across the sources: in part. For the numbers of three sections (manuscript/NUMBERS.json).
 - What would check it: The same list for every other section that states a number from a source. Needs data.
 
-**42. Units and denominators** · `units-and-denominators`
+**43. Units and denominators** · `units-and-denominators`
 
 Per copy, per cell, per generation, per infection, per litre, per year: two figures with different units are compared, or a percentage is quoted without what it is a percentage of.
 
@@ -1145,7 +1162,7 @@ Per copy, per cell, per generation, per infection, per litre, per year: two figu
 - Looked for across the sources: in part. Corrected where met. No pass has gone through every figure for its unit.
 - What would check it: The list of manuscript/NUMBERS.json extended to every section, with a column for the unit and the denominator. Needs data.
 
-**43. Values read off a figure** · `values-read-off-a-figure`
+**44. Values read off a figure** · `values-read-off-a-figure`
 
 A number is taken from a plot by eye, or from a legend that does not agree with the text.
 
@@ -1155,7 +1172,7 @@ A number is taken from a plot by eye, or from a legend that does not agree with 
 - Looked for across the sources: never.
 - What would check it: A mark on every number saying whether it came from a sentence, a table or a figure. Needs data.
 
-**44. Misprints, corrections and retractions** · `misprints-corrections-retractions`
+**45. Misprints, corrections and retractions** · `misprints-corrections-retractions`
 
 A digit, an accession number or a table heading is wrong in print; or the paper was later corrected or withdrawn, and the citation still points at the first version.
 
@@ -1165,18 +1182,19 @@ A digit, an accession number or a table heading is wrong in print; or the paper 
 - Looked for across the sources: never.
 - What would check it: Each cited source asked, at Crossref and at Europe PMC, for a correction or a retraction notice. It needs no access and has not been done. Needs data.
 
-**45. Data behind the paper not available** · `data-behind-the-paper-not-available`
+**46. Data behind the paper not available** · `data-behind-the-paper-not-available`
 
 The measurements behind a figure were never deposited, or are available on request from an address that no longer answers. The result can be quoted and cannot be recomputed.
 
 - Would push the reading: either way.
-- On record here: no case.
+- On record here:
+  - The data behind the droplet paper are available on request and are not deposited. `sources/fulltext/tenasolsona2018-PMC5966463.xml`: "available from the corresponding author upon reasonable request"
 - Looked for across the sources: never.
 - What would check it: For the source of each clue that discriminates: whether its data are deposited, and where. Needs data.
 
 ### In archives and catalogues
 
-**46. Wrong descriptions in a deposit** · `descriptions-in-a-deposit-are-wrong`
+**47. Wrong descriptions in a deposit** · `descriptions-in-a-deposit-are-wrong`
 
 The dates, donors, sample types and methods typed into a deposit disagree with the paper or with each other. They were entered by hand, once, by someone with other things to do.
 
@@ -1186,7 +1204,7 @@ The dates, donors, sample types and methods typed into a deposit disagree with t
 - Looked for across the sources: in part. The deposit used in Q-001 was compared with its own summary sheet (analysis/obelisk_appearance.py). No other deposit was compared with the paper that describes it.
 - What would check it: Each deposit against its paper, and a question to the depositors where they disagree. Needs data, person.
 
-**47. Files missing or damaged** · `files-missing-or-damaged`
+**48. Files missing or damaged** · `files-missing-or-damaged`
 
 A file in an archive is missing, cut short or replaced, or arrives damaged, and an analysis runs on what came.
 
@@ -1199,7 +1217,7 @@ A file in an archive is missing, cut short or replaced, or arrives damaged, and 
 - Looked for across the sources: in part. Every read file counted here was fetched whole and compared with the archive's checksum. Spreadsheets and alignments from other archives are identified by a version, or by a checksum taken here, which shows that they did not change here and not that they are what the depositor meant.
 - What would check it: A checksum published by the depositor, for the deposits that have none. Needs data.
 
-**48. A catalogue is a decision** · `a-catalogue-is-a-decision`
+**49. A catalogue is a decision** · `a-catalogue-is-a-decision`
 
 A name, a rank or the word unassigned in a catalogue records what a committee decided and how much effort was spent, and changes when either does.
 
@@ -1209,7 +1227,7 @@ A name, a rank or the word unassigned in a catalogue records what a committee de
 - Looked for across the sources: in part. Q-037 followed the catalogue of viruses through its revisions and is answered. Q-043 is open.
 - What would check it: The report of Q-043: each unplaced object and what became of it. Needs data.
 
-**49. A fraction of a growing archive** · `a-fraction-of-a-growing-archive`
+**50. A fraction of a growing archive** · `a-fraction-of-a-growing-archive`
 
 A share of an archive was true on the day it was computed. The archive grows, by what people choose to deposit, and the share moves.
 
@@ -1219,7 +1237,7 @@ A share of an archive was true on the day it was computed. The archive grows, by
 - Looked for across the sources: in part. The conventions now ask for a denominator and a date on every figure. Figures recorded before that were not all revisited.
 - What would check it: Every share of an archive in the manuscript, with the date it was taken. Needs data.
 
-**50. Reference sets are chosen** · `reference-sets-are-chosen`
+**51. Reference sets are chosen** · `reference-sets-are-chosen`
 
 A curated collection holds representatives someone picked. Its spread is the curator's and not nature's.
 
@@ -1229,7 +1247,7 @@ A curated collection holds representatives someone picked. Its spread is the cur
 - Looked for across the sources: in part. Said where the one analysis that used such a set reports its result (Q-038).
 - What would check it: The same test on the full alignments. Needs data.
 
-**51. Labels copied from the nearest match** · `labels-copied-from-the-nearest-match`
+**52. Labels copied from the nearest match** · `labels-copied-from-the-nearest-match`
 
 An archive entry is named after whatever it most resembled when it was deposited. A wrong name is copied onto everything that later resembles it, and a piece of host or of contaminant sits under the name of something else.
 
@@ -1238,7 +1256,7 @@ An archive entry is named after whatever it most resembled when it was deposited
 - Looked for across the sources: never.
 - What would check it: For each archive entry a record rests on: how it was named, and whether the name was ever tested. Needs data.
 
-**52. What is never deposited** · `what-is-not-deposited`
+**53. What is never deposited** · `what-is-not-deposited`
 
 What does not fit an archive's form is deposited without the usual description or not at all, so an archive shows fewer odd things than were seen.
 
@@ -1250,7 +1268,7 @@ What does not fit an archive's form is deposited without the usual description o
 
 ### In this project's reading of its sources
 
-**53. An abstract read in place of the paper** · `an-abstract-read-in-place-of-the-paper`
+**54. An abstract read in place of the paper** · `an-abstract-read-in-place-of-the-paper`
 
 Only the abstract was read. It gives the result and leaves out the conditions, the controls and the cases that went the other way.
 
@@ -1261,7 +1279,7 @@ Only the abstract was read. It gives the result and leaves out the conditions, t
 - Looked for across the sources: throughout. Every clue, every register record and every entry of the index carries a mark for whether its statement was found in what was read, with a note of what was missing. python life.py statements prints them.
 - What would check it: The full texts. analysis/open_fulltext_survey.py counts how many are not open from here. Needs access.
 
-**54. The paper read was not the paper cited** · `the-paper-read-was-not-the-paper-cited`
+**55. The paper read was not the paper cited** · `the-paper-read-was-not-the-paper-cited`
 
 The text that was read and the entry that is cited are two different publications: a title joined to another paper's identifier, a later paper read for an earlier one.
 
@@ -1272,7 +1290,7 @@ The text that was read and the entry that is cited are two different publication
 - Looked for across the sources: in part. The identifier, title and year of every entry held at Europe PMC were compared once, on 1 December 2026, by a script run once and not by a standing check.
 - What would check it: That comparison as a check the build runs. Needs data.
 
-**55. A figure taken from another reader's report** · `taken-from-another-readers-report`
+**56. A figure taken from another reader's report** · `taken-from-another-readers-report`
 
 A figure entered this paper from an outside review that had read the source, and the source itself is not held here.
 
@@ -1282,7 +1300,7 @@ A figure entered this paper from an outside review that had read the source, and
 - Looked for across the sources: in part. Marked for the numbers of three sections. The bibliography says of each entry how far it was read, and secondary is one of the levels.
 - What would check it: Each such source fetched and read here. Needs access, data.
 
-**56. Texts that could not be reached** · `texts-that-could-not-be-reached`
+**57. Texts that could not be reached** · `texts-that-could-not-be-reached`
 
 A paper the argument needs is behind a wall or out of print, and the argument proceeds on what others say it contains.
 
@@ -1292,7 +1310,7 @@ A paper the argument needs is behind a wall or out of print, and the argument pr
 - Looked for across the sources: throughout. Every cited source was asked at Europe PMC whether its full text is open (analysis/open_fulltext_survey.py).
 - What would check it: A library. Needs access.
 
-**57. One reader, and not a person** · `one-reader-and-not-a-person`
+**58. One reader, and not a person** · `one-reader-and-not-a-person`
 
 The sources were read, the records written and the checks made by one reader, an AI system, which can misread, shorten wrongly, or supply from general knowledge what the text does not say. No second reader has gone over any of it.
 
@@ -1303,7 +1321,7 @@ The sources were read, the records written and the checks made by one reader, an
 - Looked for across the sources: in part. The marks on the statements are that same reader checking itself against the text, with quotations compared by script. A blind sheet for a second reader exists (python life.py grader) and has not been used.
 - What would check it: A second person reading the register blind, and a sample of the clues against their sources. Needs person.
 
-**58. How the literature was searched** · `the-search-for-literature`
+**59. How the literature was searched** · `the-search-for-literature`
 
 No protocol fixed in advance decided what was searched for. A statement that nothing was found is as good as the queries behind it, and work in other languages, in books and in older journals lies outside what was searched.
 
@@ -1313,7 +1331,7 @@ No protocol fixed in advance decided what was searched for. A statement that not
 - Looked for across the sources: in part. The conventions ask for the queries beside every absence, and the later ones carry them. Not every earlier absence does.
 - What would check it: Each absence the paper states, with its queries, searched again by a second person. Needs data, person.
 
-**59. Sources chosen by the party arguing** · `sources-chosen-by-the-party-arguing`
+**60. Sources chosen by the party arguing** · `sources-chosen-by-the-party-arguing`
 
 The sources were gathered by a project that argues a case. What supports it was looked for harder than what does not.
 
@@ -1323,7 +1341,7 @@ The sources were gathered by a project that argues a case. What supports it was 
 - Looked for across the sources: in part. Outside reviews are kept in sources/audit/ and acted on, corrections first. The history marks every change by the way it cut.
 - What would check it: A review by someone who would like the hypothesis to be false. Needs person.
 
-**60. Terms across two languages** · `terms-across-two-languages`
+**61. Terms across two languages** · `terms-across-two-languages`
 
 Part of the material was written in Polish and part in English. A term can shift between them, and a translation is not a second source.
 
@@ -1335,7 +1353,7 @@ Part of the material was written in Polish and part in English. A term can shift
 
 ### In this project's own analyses and programs
 
-**61. Mistakes in our own programs** · `mistakes-in-our-own-programs`
+**62. Mistakes in our own programs** · `mistakes-in-our-own-programs`
 
 A program written here reads the wrong column, joins the wrong rows or simulates the wrong thing, and prints a number with four digits.
 
@@ -1347,7 +1365,7 @@ A program written here reads the wrong column, joins the wrong rows or simulates
 - Looked for across the sources: in part. Each analysis program has a self-test on constructed cases, and all pass. None was read by a second person, and the three mistakes above were found by a comparison or by an unbelievable result and not by a test.
 - What would check it: A second person's reading of the programs, or a second implementation of the two measurements the paper quotes. Needs person.
 
-**62. Exact matches only** · `exact-matches-only`
+**63. Exact matches only** · `exact-matches-only`
 
 Sequencing misreads bases at a known rate. Counting only exact matches loses true reads; allowing mismatches would gain false ones. The count made here is of exact matches.
 
@@ -1358,7 +1376,7 @@ Sequencing misreads bases at a known rate. Counting only exact matches loses tru
 - Looked for across the sources: in part. Stated as a floor wherever the count is quoted.
 - What would check it: The same count allowing one mismatch, beside it. Needs data.
 
-**63. Data made for another question** · `data-made-for-another-question`
+**64. Data made for another question** · `data-made-for-another-question`
 
 The measurement made here reuses a survey designed to ask something else. Its sampling, its depth and its word for absent were set for that purpose.
 
@@ -1369,7 +1387,7 @@ The measurement made here reuses a survey designed to ask something else. Its sa
 - Looked for across the sources: in part. The power of each run and of the draw of donors was computed and recorded before the counts were read (version 5.94).
 - What would check it: A series designed for the question: the same people or places, sampled often, sequenced deeply (Q-001, Q-010). Needs field, laboratory.
 
-**64. Rules changed after the data** · `rules-changed-after-the-data`
+**65. Rules changed after the data** · `rules-changed-after-the-data`
 
 A threshold, a definition or a method was changed after the result was in sight. However honest the reason, the test is no longer the one that was announced.
 
@@ -1380,7 +1398,7 @@ A threshold, a definition or a method was changed after the result was in sight.
 - Looked for across the sources: in part. Since version 5.79 a prediction is written and committed before its data are read, and a change made afterwards is recorded as one. Earlier analyses have no such record.
 - What would check it: A registration outside this repository, which is the author's to make. Needs author.
 
-**65. One event** · `one-event`
+**66. One event** · `one-event`
 
 A rate from one event, a fraction from six cases: the interval is wide and the next case can move the answer by half.
 
@@ -1390,7 +1408,7 @@ A rate from one event, a fraction from six cases: the interval is wide and the n
 - Looked for across the sources: in part. The one rate measured here is quoted with its exact interval and never alone.
 - What would check it: More events, which means more donors and more dates than any deposit read here holds. Needs data.
 
-**66. A simulation in place of the world** · `a-simulation-stands-in-for-the-world`
+**67. A simulation in place of the world** · `a-simulation-stands-in-for-the-world`
 
 How well a test can see something is computed on simulated data, under a model of how the real data arose. If the model is unlike the world, the stated power is the model's.
 
@@ -1400,7 +1418,7 @@ How well a test can see something is computed on simulated data, under a model o
 - Looked for across the sources: in part. Said where it applies: Q-038, and the header of analysis/obelisk_power.py.
 - What would check it: The same power under a second model, which Q-038 prints as exploratory. Needs data.
 
-**67. A method that missed what is known** · `the-method-missed-what-is-known`
+**68. A method that missed what is known** · `the-method-missed-what-is-known`
 
 A method run on cases where the answer is known does not find it. Whatever it then says about the unknown cases is not a result.
 
@@ -1410,7 +1428,7 @@ A method run on cases where the answer is known does not find it. Whatever it th
 - Looked for across the sources: in part. Known cases were run beside the unknown ones in Q-038. The other analyses have constructed cases and no known natural ones.
 - What would check it: A known positive and a known negative from nature in every analysis that reads natural data. Needs data.
 
-**68. Data kept outside the repository** · `data-kept-outside-the-repository`
+**69. Data kept outside the repository** · `data-kept-outside-the-repository`
 
 The files the analyses read are too large to keep here. A result can be rerun only while the archive still serves the same version.
 
@@ -1422,7 +1440,7 @@ The files the analyses read are too large to keep here. A result can be rerun on
 
 ### In this project's reasoning and its record
 
-**69. A grader who wants the answer** · `the-grader-wants-the-answer`
+**70. A grader who wants the answer** · `the-grader-wants-the-answer`
 
 The grades, the forecasts and the rules were set by the side that argues the hypothesis.
 
@@ -1433,7 +1451,7 @@ The grades, the forecasts and the rules were set by the side that argues the hyp
 - Looked for across the sources: in part. Every change in the history is marked by the way it cut, and python life.py stat prints the count.
 - What would check it: The blind second grading. Needs person.
 
-**70. One fact kept in two places** · `one-fact-kept-in-two-places`
+**71. One fact kept in two places** · `one-fact-kept-in-two-places`
 
 A count or a status is typed in two places and one of them is changed.
 
@@ -1444,7 +1462,7 @@ A count or a status is typed in two places and one of them is changed.
 - Looked for across the sources: throughout. Tables and figures are generated from the records and compared with them cell by cell (tools/test_generators.py). The counts the prose quotes are bound by manuscript/EXPECT.json.
 - What would check it: The numbers in the manuscript's own sentences that no file binds; Section 19.2c says which sections those are. Needs data.
 
-**71. The paper contradicts itself** · `the-paper-contradicts-itself`
+**72. The paper contradicts itself** · `the-paper-contradicts-itself`
 
 Two sections say opposite things, each reasonable where it stands.
 
@@ -1454,7 +1472,7 @@ Two sections say opposite things, each reasonable where it stands.
 - Looked for across the sources: never.
 - What would check it: A reading of the whole text by one person. Needs person.
 
-**72. One thing counted as another** · `one-thing-counted-as-another`
+**73. One thing counted as another** · `one-thing-counted-as-another`
 
 A gain of an ability is counted as a beginning; an event in which nothing began passes a test for beginnings; the word new is used in one sense and read in another.
 
@@ -1465,7 +1483,7 @@ A gain of an ability is counted as a beginning; an event in which nothing began 
 - Looked for across the sources: in part. Every register record states which meaning of new it reaches. The clues do not.
 - What would check it: The same field on the clues. Needs data.
 
-**73. Not reviewed** · `not-reviewed`
+**74. Not reviewed** · `not-reviewed`
 
 Nobody outside the project has examined the whole of it. It is not published and not peer reviewed.
 
@@ -1475,7 +1493,7 @@ Nobody outside the project has examined the whole of it. It is not published and
 - Looked for across the sources: in part. Outside reviews of single versions are kept in sources/audit/, each with what was done about it.
 - What would check it: Review by people who work in the fields it touches. Needs author, person.
 
-**74. Work lost from the record** · `the-record-lost-work`
+**75. Work lost from the record** · `the-record-lost-work`
 
 A plan or an analysis was dropped without a note when the next idea came, and the paper went on as if it had been done.
 
@@ -1487,7 +1505,7 @@ A plan or an analysis was dropped without a note when the next idea came, and th
 
 ### In what can be tested at all
 
-**75. One planet, already alive** · `one-planet-already-alive`
+**76. One planet, already alive** · `one-planet-already-alive`
 
 There is one Earth and it is full of life. A beginning would be eaten, outgrown or mistaken for what is already there, and there is no lifeless Earth to compare with.
 
@@ -1498,7 +1516,7 @@ There is one Earth and it is full of life. A beginning would be eaten, outgrown 
 - Looked for across the sources: in part. Q-009 and Q-033 are open on it.
 - What would check it: A closed vessel in which the starting material is known (Q-022). Needs laboratory.
 
-**76. An arrival and a beginning look alike** · `arrival-and-beginning-look-alike`
+**77. An arrival and a beginning look alike** · `arrival-and-beginning-look-alike`
 
 Something new in a series of samples either began there or arrived from elsewhere. No depth of sequencing tells the two apart.
 
@@ -1509,7 +1527,7 @@ Something new in a series of samples either began there or arrived from elsewher
 - Looked for across the sources: in part. Stated where a rate is given; the one rate measured here is called a bound on first detections.
 - What would check it: A closed system, or a precursor and its product caught in one series (Q-010). Needs laboratory, field.
 
-**77. No agreed line** · `no-agreed-line`
+**78. No agreed line** · `no-agreed-line`
 
 Where matter becomes alive, and what counts as a new lineage, are fixed by definition. A result can be moved across the line by moving the line.
 
@@ -1519,7 +1537,7 @@ Where matter becomes alive, and what counts as a new lineage, are fixed by defin
 - Looked for across the sources: in part. The hypothesis is stated in steps with a rule for what enters (decision D-0035). The controls of that rule cite no source yet.
 - What would check it: The controls of the entry rule, each with a source. Needs data.
 
-**78. More searching than any search has done** · `more-searching-than-any-search-did`
+**79. More searching than any search has done** · `more-searching-than-any-search-did`
 
 To bound the rate the hypothesis needs, a search must have had a real chance of seeing an event. For the published searches examined here, the chance that would be needed is greater than one.
 
@@ -1530,7 +1548,7 @@ To bound the rate the hypothesis needs, a search must have had a real chance of 
 - Looked for across the sources: in part. Computed for the published searches Q-026 could find.
 - What would check it: An observation that states its own chance of seeing an event before it starts (Q-031). Needs field.
 
-**79. Kinds that no method could see** · `kinds-no-method-could-see`
+**80. Kinds that no method could see** · `kinds-no-method-could-see`
 
 A carrier that is not a nucleic acid, or a polymer of the other handedness, would pass through every method in use.
 
@@ -1540,7 +1558,7 @@ A carrier that is not a nucleic acid, or a polymer of the other handedness, woul
 - Looked for across the sources: in part. Designs exist (Q-004, Q-005, Q-006). None was run.
 - What would check it: The spike-in of Q-006. Needs laboratory.
 
-**80. The past cannot be rerun** · `the-past-cannot-be-rerun`
+**81. The past cannot be rerun** · `the-past-cannot-be-rerun`
 
 Whether the rate was ever zero, and what the first events were, cannot be observed. What is argued about them rests on what survived.
 
