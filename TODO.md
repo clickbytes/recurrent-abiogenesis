@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-288 open: 39 decide, 13 blocked, 236 work. 284 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+288 open: 39 decide, 13 blocked, 236 work. 283 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (39)
 
@@ -72,12 +72,12 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (236)
 
+- [**T-0327**](tasks/T-0327.md) [data] Q-001: are the four single-fragment first detections of alpha at positions 131 to 146 a coverage effect?
 - [**T-0326**](tasks/T-0326.md) [data] The rebuild of the repository's form: what is done and what is left (D-0044, D-0045)
 - [**T-0325**](tasks/T-0325.md) [data] The popular summary takes rows about tooling for the project's errors, and reads as a report
 - [**T-0322**](tasks/T-0322.md) [data] Look at the 48 unmarked items of the old list's recent sections for work that was never marked
 - [**T-0321**](tasks/T-0321.md) [data] Go through the tasks migrated from the hand-written list and mark each done, superseded or still open
 - [**T-0314**](tasks/T-0314.md) [data] The sentence that a donor with a first detection of alpha 'is no more likely to be positive again' says more
-- [**T-0313**](tasks/T-0313.md) [data] I did not read how an 'own' fragment is told from 'any'
 - [**T-0312**](tasks/T-0312.md) [data] Time at risk ends at the first positive run, but the event lies somewhere between the last empty run and it
 - [**T-0311**](tasks/T-0311.md) [data] The thresholds of two and four fragments were chosen after the counts were seen
 - [**T-0310**](tasks/T-0310.md) [data] 'Delta is missing from two thirds of its carriers' later runs' pools six donors
@@ -309,4 +309,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 - [**T-0001**](tasks/T-0001.md) [data] The second, blind grading
 
-Not listed: 16 done, 0 dropped, 22 superseded.
+Not listed: 17 done, 0 dropped, 22 superseded.
