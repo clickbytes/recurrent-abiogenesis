@@ -21,7 +21,11 @@ QUESTION = "Is life still arising on Earth, and did it ever stop?"
 STATUS = "Unpublished, not peer reviewed."
 CLAIM = ("No independent origin has been observed, no rate of origin measured "
          "and no bound set.")
-REPO = "https://github.com/ppotepa/life"
+import readme  # noqa: E402
+
+# one statement of the address: the first site published, for version 5.200,
+# linked to an address typed here that was not the repository's
+REPO = readme.REPO
 RELEASES = REPO + "/releases"
 
 # file name, link text, note; in the order shown

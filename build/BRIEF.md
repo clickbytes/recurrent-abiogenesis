@@ -232,8 +232,6 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 
 ## 7. What needs the author, not more work
 
-- *(decide)* Turn on the site: Pages with source GitHub Actions, and the repository variable PUBLISH_SITE set to true
-- *(decide)* Protect the main branch against a direct push, so that only a pull request the author approves reaches it
 - *(decide)* A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI)
 - *(decide)* Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the
 - *(decide)* An independent second reader of the register: python life.py grader > sheet.md; sent to no one
