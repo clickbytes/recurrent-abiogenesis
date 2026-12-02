@@ -1,12 +1,42 @@
 # Outstanding work
 
-State at **v5.186**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.187**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
 - **[blocked]** waiting on an answer from outside this document set
 - **[decide]** needs the author's judgement, not more work
 - **[work]** can be done now by whoever picks it up
+
+---
+
+## Stopped here, and what was left half done (version 5.187)
+
+Written on 2 December 2026 on the author's instruction to finish what could be finished, bring every document up to date, push, and put into this file whatever was left or interrupted. It takes precedence over the older block below it where the two differ.
+
+**A. Running when this was written: the read of the whole cohort (Q-001).** At 13:18 on 2 December 2026: 46 runs finished by the cloud road, 61 markers of finished files in all (the earlier files of the archive's own road included), 0 failures since the last corrected restart, 10 runs in flight. The work folder is `D:/Temp/cohort-work` (outside the repository), the kept reads go to `analysis/obelisk-appearance/reads-cohort/matching/`, which a line in `.git/info/exclude` keeps out of commits until the fetch is finished.
+- **The speed is not known well enough to promise a time.** At six runs at a time it did 2.6 runs a minute; at ten, over the five minutes after the restart, it did about one a minute, which would be twelve hours for what is left. Measure it before trusting either: `ls D:/Temp/cohort-work/*_sra.done | wc -l` twice, five minutes apart.
+- **To see how it goes without breaking the design,** count the markers and read only the failure lines: `grep "FAILED" D:/Temp/cohort-work/progress.log`. **Do not read the other lines of the log or open a kept read** before the count is made; the lines of the archive's own road say how many bytes a file kept, and the design of version 5.180 was committed before either was looked at.
+- **If it stopped** (the machine was shut down, or the session closed), run the same command again; a finished run is skipped: `python analysis/obelisk_fetch_count.py --element both --source sra --workers 6 --work D:/Temp/cohort-work --metatranscriptomes`. Six is the safe number; ten may be limited by the processor and the network together and was not shown to be faster. The archive's own road (`--source ena`) stays the default and is forty times slower.
+- **Runs that fail** are named in the failure lines with the reason. A run with no free SRA file is retried by the archive's road, with `--source ena` and its accession on the command line.
+- **To stop it:** stop the Python process that runs `obelisk_fetch_count.py`, and in the Linux environment `pkill -f sra_filter.sh; pkill -f fastq-dump`. The markers keep what is done.
+- **When every run has a marker,** in this order: copy `D:/Temp/cohort-work/files_new.tsv` to `analysis/obelisk-appearance/reads-cohort/files.tsv`; remove the line `analysis/obelisk-appearance/reads-cohort/` from `.git/info/exclude`; run `python analysis/obelisk_cohort_count.py`, which refuses a partial cohort; write the result into Q-001 beside the six expectations C1 to C6 of version 5.180, whichever way each came out, and the forecasts if a branch settles; commit the kept reads and `by_run.tsv` with it. **That is the end of this stage, as the author said.**
+
+**B. Left half done, none of it running.**
+- **The pair of clue 12.2 (Q-038).** Infernal 1.1.5 is built in the Linux environment (`wsl -d Ubuntu-24.04`, programs in `~/.local/bin`, source checksum in `tools/install_infernal.sh`); the 198 obelisks with the variant hammerhead are in `analysis/obelisk-hammerheads/Ob_HHR3.fa`. To do, in order: write the design, with its expectations, before running anything; fetch the model of the type III family from Rfam (`RF00008`); `cmsearch` it against the 198 sequences to find the hammerhead in each; `cmalign` those and the viroid-type members of the seed together; read them by the second method of version 5.164 with its controls.
+- **`init.py` and its manifest (version 5.184).** Add the inputs not yet listed: the four other tobacco assemblies of `host_screen.py`, the reads of `cis_extension_count.py`, the `RF00008` model; let each script default to the place `init.py` puts its input; try `init.py` once on a clean clone on another machine; `--aligner` and `--sra` were run by hand, not through the script, and not on Linux or macOS. The SRA toolkit and Infernal installers pin the checksum of the file fetched here, which was not compared with a published one.
+- **The deposit and the registration (version 5.181).** `python tools/deposit.py D:/Temp/deposit` makes the files from the latest tag, and sends nothing. Regenerate it at the tag to be deposited, after the cohort count is in.
+- **Q-013, the third step:** the screen of the claims that a form recurs, after two sweeps that disagree (versions 5.133 and 5.174). **Q-014, Q-018, Q-036, Q-047:** proposed or open, with the steps in their own records; Q-047 is trivial for the obelisks at 80 percent clusters and needs a rate and sequence sets for the other classes. **Q-042:** the floor needs the closed full texts; one abstract gives 93 nucleotides (version 5.175). **Q-044, Q-027, Q-033, Q-019, Q-020, Q-017, Q-023:** each has its remaining steps in its record; `python life.py work` says which need a laboratory.
+- **Hygiene:** old `[decide]` lines further down this file that the records have settled are struck as they are found (four in version 5.177); more remain.
+
+**C. Only the author can do these.**
+- **[decide]** An independent second reader of the register: `python life.py grader > sheet.md`; sent to no one.
+- **[decide]** Confirm or change the working definition of one event in the closed-vessel experiment (D-0034, proposed by the assistant).
+- **[decide]** A DOI, the registration of the analysis of Q-001, and making the repository public.
+- **[decide]** Whether thread T-12 ends for the eight families found nested; kept open by version 5.167 for the objects its clues rest on.
+- **[blocked]** Three full texts that an automated client cannot reach and a browser can: `nowack2008` at cell.com and `miller1995` in PMC; `coale2024` is by subscription.
+
+**D. What was learnt on the way and is worth keeping.** The archive's FASTQ road came at 0.2 MB a second a connection and cut connections early without an error; eight at a time earned a 403. The SRA's copy on cloud storage came at 9 MB a second, with checksums inside the file that `vdb-validate` reads. A version is not closed on a time estimate that was not measured. The section below this one, headed "Where things stand" (version 5.183), is kept as it stood, and its item 1 is superseded by A above.
 
 ---
 

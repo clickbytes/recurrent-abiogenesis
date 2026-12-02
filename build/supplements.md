@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.187
+
+| Change | Cut |
+| --- | --- |
+| The stage is closed for now, on the author's instruction. The working list gets a section at its head with what is running (the read of the whole cohort, with its state, how to measure its speed without breaking the design, how to resume and stop it and what to do when it ends), what was left half done, what only the author can do, and what was learnt. The guide's row for the fetch script lists its new options. The speed of the cloud road at ten runs at a time was seen to be about one run a minute against 2.6 at six, and the working list says that no time can yet be promised | neutral |
+
 #### Version 5.186
 
 | Change | Cut |
