@@ -15,6 +15,17 @@ python tools/compile.py    # the whole state as one brief, for a reader or an ag
 
 Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make here and none is needed. `python build.py --pdf` prints the whole paper, its three parts (main text, supplements, revision history), a reading edition without the struck passages (`build/paper-reading.*`, never to be cited) and the companion, with a Chromium-based browser already installed (Edge, Chrome, Brave); the PDFs are not tracked.
 
+## Research completed on 2 December 2026
+
+Start here for a summary of the work integrated from `integration/unify-research` through commit `9953311`. The table identifies the result to report and the evidence to cite for each part.
+
+| Work | What the evidence supports | Sources for a summary |
+| --- | --- | --- |
+| Q-001 cohort analysis | All 762 runs from 104 donors were verified. Independent replay matched 768 file hashes and all 3,048 per-run fragment counts. The assay recovered 27 of 28 alpha-positive controls. After an earlier negative run, alpha was first detected in 15 donors and delta in 21. Combining runs from the same donor and day changed no classifications. Import and earlier presence below detection remain possible, so Q-001 stays open. | [Registered predictions and outcomes](analysis/obelisk-appearance/reads-cohort/results.txt) · [Manifest, per-run counts and reproduction instructions](analysis/obelisk-appearance/reads-cohort/README.md) |
+| *Steps towards life* | The audit covers 16 selected cases. Five of eight natural cases meet the formation criterion. None of the eight shows a property persisting through measured replacement of the same object's material. The article and blind worksheet are ready. The author selected Kepa Ruiz-Mirazo and Peter Godfrey-Smith. Contact and independent assessments are pending. | [Article](build/companion.md) · [Case-by-case evidence](questions/Q-036.md) · [Review packet and status](review/README.md) |
+| Natural marine microgels | The source audit identified the missing observation on one field gel. The proposed study pairs repeated adhesion measurements with independent measurements of adhesive-polymer replacement. It defines outcomes for persistence, decay and inconclusive evidence, plus a separate test after division. The experiment remains to be performed. | [Source audit](research/functional-memory/reports/k02-single-gel-renewal.md) · [Study design](research/functional-memory/reports/k02-adhesion-study.md) |
+| Contemporary abiogenesis | The reassessment withdraws frequent and uninterrupted origination as empirical conclusions. Contemporary independent origination and its rate remain unresolved. Reproduced simulations show how different mechanisms can yield similar observations under the models' assumptions. | [Claim-level verdicts, alternatives and simulation results](analysis/contemporary-origins.md) |
+
 ## Read
 
 | | |

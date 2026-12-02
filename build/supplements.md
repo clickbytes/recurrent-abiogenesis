@@ -2851,11 +2851,22 @@ Section 22 gives each open question one entry: its opening, where it stands, wha
 
 #### What would close it
 
-A fitted appearance rate with an interval, against a measured detection floor — including a rate indistinguishable from zero, which would be the first real upper bound on origination in the present.
+A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint.
 
 #### Where it stands
 
-**Whole-cohort stage (version 5.189).** The acquisition is running. The counter checks the complete kept set for each run against the [pinned ENA file inventory and the acquisition receipts](../analysis/obelisk-appearance/reads-cohort/README.md) before opening any retained read. A verified SRA export replaces any ENA remnants for that run. The C1–C6 rules in version 5.180 are unchanged. The frozen metadata have 17 donor-date groups with multiple runs across 13 donors. Three of the ties occur on the donor's first date (six runs), the only ties that can affect the C6 classification. The registered C6 uses the original date-then-accession order. A separate sensitivity check collapses each tied group to one date. There is no full-cohort result yet. Even a completed count does not close Q-001 without a measurement separating first detection from import or earlier non-detection.
+**Whole-cohort stage completed, 2 December 2026.** The [verified manifest, per-run counts and registered results](../analysis/obelisk-appearance/reads-cohort/README.md) cover all 762 metatranscriptomes of 104 donors. An independent implementation reproduced the four fragment counts for every run and verified all 768 retained-file digests. The 756 SRA exports and six complete ENA pairs each contributed one input set per run.
+
+| Registered check | Observation | Verdict |
+| --- | --- | --- |
+| C1. Recover at least 26 of 28 alpha-positive controls | 27/28 recovered | Held |
+| C2. Alpha in 28–80 runs | 54 runs | Held |
+| C3. Alpha in 7–12 donors | 23 donors | Failed |
+| C4. Delta in more than two donors | 27 donors | Held |
+| C5. Delta in at most ten runs | 57 runs | Failed |
+| C6. First detection after an empty run in at most three donors for alpha and two for delta | 15 donors for alpha and 21 for delta | Failed for both |
+
+C2–C6 use the registered own-fragment rule. Combining all runs from each donor on the same day changed zero donor classifications for either element across the 17 tied donor-date groups. C1 surpassed its registered threshold, though one positive control was missed. The panel covers two previously named elements and has no calibrated abundance floor. Their first detections admit arrival from outside and earlier occupancy below detection. Q-001 remains open.
 
 The design is standard in virome work and the adjacent rates are published. The quantity itself has never been reported — including in the cohort where obelisk-alpha was first found, where persistence was measured and acquisition was not. Datasets: PRJNA398089 (762 runs, 104 donors, 98 with 3 or more dates), PRJEB90671 and PRJEB90631 (33 dates, one station, polyA-selected), PRJEB12234, ERP000118.
 

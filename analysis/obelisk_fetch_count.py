@@ -276,6 +276,17 @@ def acquisition_lock(work):
         yield
 
 
+def mark_completed(marker, kept):
+    # On the Windows exFAT volume a closed output may round forward to the
+    # next even second. Let that instant pass before recording completion.
+    # Leave existing evidence and the verifier's timestamp rules intact.
+    if os.name == "nt":
+        ahead = os.stat(kept).st_mtime_ns - time.time_ns()
+        if 0 <= ahead <= 2_000_000_000:
+            time.sleep(ahead / 1e9 + 0.02)
+    open(marker, "w").close()
+
+
 def run_all(work, runs, name="alpha", workers=4):
     work = checked_work(work)
     os.makedirs(work, exist_ok=True)
@@ -319,7 +330,7 @@ def run_all(work, runs, name="alpha", workers=4):
         with LOCK:
             with io.open(tsv, "a", encoding="utf-8", newline="\n") as fh:
                 fh.write("\t".join([run, mate, str(got), digest, str(size), md5, read_count]) + "\n")
-        open(marker, "w").close()
+        mark_completed(marker, out)
         log("done %s_%s, %d bytes kept" % (run, mate, os.path.getsize(out)))
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
@@ -416,7 +427,7 @@ def run_all_sra(work, runs, name="alpha", workers=6):
         with LOCK:
             with io.open(tsv, "a", encoding="utf-8", newline="\n") as fh:
                 fh.write("\t".join([run, "1", "sra", "vdb-validate: consistent; " + counts, "sra", "sra", str(expected[run])]) + "\n")
-        open(marker, "w").close()
+        mark_completed(marker, out)
         log("done sra %s" % run)
 
     with ThreadPoolExecutor(max_workers=workers) as pool:

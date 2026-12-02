@@ -1,0 +1,19 @@
+The count of the whole cohort.
+Runs counted: 762, of 104 donors.
+  alpha  fragments any:  59 runs in 25 donors; 21639 fragments in all
+  alpha  fragments own:  54 runs in 23 donors; 19776 fragments in all
+  delta  fragments any:  58 runs in 27 donors; 10656 fragments in all
+  delta  fragments own:  57 runs in 27 donors; 10203 fragments in all
+  alpha  by donor, own: appearance 15, never detected 81, present at the first sample 8
+  delta  by donor, own: appearance 21, never detected 77, present at the first sample 6
+The survey's table lists 28 runs with the first element above nought; 28 of them are among the runs counted, and 27 of those hold at least one own fragment in the reads.
+C1: 27/28 positive controls recovered with own alpha fragments (held).
+C2: 54 runs with own alpha fragments (expected 28–80) (held).
+C3: 23 donors with own alpha fragments (expected 7–12) (failed).
+C4: 27 donors with own delta fragments (expected >2) (held).
+C5: 57 runs with own delta fragments (expected at most 10) (failed).
+C6 alpha: 15 donors with a first detection after an empty run (expected at most 3) (failed).
+C6 delta: 21 donors with a first detection after an empty run (expected at most 2) (failed).
+Separate sensitivity, not C6: 17 donor-date groups with multiple runs. A donor-date is positive if any run that day has an own fragment.
+  alpha: 15 run-order first detections -> 15 after merging; unchanged.
+  delta: 21 run-order first detections -> 21 after merging; unchanged.
