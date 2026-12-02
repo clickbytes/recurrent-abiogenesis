@@ -107,7 +107,7 @@ Each check has been seen to fail on a deliberately broken input, and `python too
 
 ## What this paper is careful about
 
-**No clue is evidence.** Every observation has a standard explanation that has not been excluded. By the paper's own grading, 40 of 81 (29 until version 5.137, 34 until version 5.143) discriminate nothing between the hypothesis and the standard view, and only 7 discriminate fully — of which six are undisputed and one rests on a single specimen found once.
+**No clue is evidence.** Every observation has a standard explanation that has not been excluded. By the paper's own grading, 45 of 81 (29 until version 5.137, 34 until version 5.143, 40 until version 5.146) discriminate nothing between the hypothesis and the standard view, and only 6 discriminate fully — of which five are undisputed and one rests on a single specimen found once.
 
 **It records what goes against it.** Of seven historical candidates for an independent origin, none resolved in favour of one. Six were examined to a conclusion; the seventh was reopened in version 5.60, when the only source found for its closure turned out to resolve nothing; and one of the six was closed on a likeness that does not tell descent from a second finding (version 5.139). Both analyses the authors performed moved their own best material towards ordinary descent. An external audit of six of its questions overturned four of its claims, corrected one of its calculations, and supplied a measurement it had said did not exist. Supplement H lists every change with the direction it cut: as of v4.1, 54 against the hypothesis, 11 for it and 45 neutral, which `python life.py stat` recounts.
 

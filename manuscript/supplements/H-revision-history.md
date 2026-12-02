@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.146
+
+| Change | Cut |
+| --- | --- |
+| **The six clues that version 5.143 had marked and left are regraded.** Clue 6.1, that sequencing reads only two polymers of one handedness, goes from the highest grade to the middle one: it is a fact about a method, which the standard view expects as much as this paper does. Clues 3.2, 5.4, 12.1, 12.4 and 12.5 go from partly discriminating to not at all. The 81 clues stand at 6, 30 and 45, where they stood at 7, 34 and 40, and at the highest grade there are five of certainty A and one of C | against |
+| Overturned with it: the reason version 5.143 gave for leaving them, that a rewording could cure them. A clue's statement is not rewritten in this repository, so a clue is not reworded to earn a grade | against |
+| Three of *the seven clues that carry most weight* in Section 19.1 no longer hold the grade they held when that list was written (6.5, 6.1, 12.1). The list is kept as written with a note under it: what the three carry is weight against an objection and not for a beginning | against |
+
 #### Version 5.145.1
 
 | Change | Cut |

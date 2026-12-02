@@ -66,10 +66,10 @@
 <text class="muted" x="44" y="162.0" font-size="11.5">Heredity on other carriers</text>
 <circle class="mark" cx="269.0" cy="158.0" r="7.7"/>
 <text class="countd" x="279.7" y="161.6" font-size="10" text-anchor="start">1</text>
-<circle class="mark" cx="343.0" cy="158.0" r="11.6"/>
-<text class="count" x="343.0" y="161.6" font-size="10" text-anchor="middle">5</text>
-<circle class="mark" cx="417.0" cy="158.0" r="7.7"/>
-<text class="countd" x="427.7" y="161.6" font-size="10" text-anchor="start">1</text>
+<circle class="mark" cx="343.0" cy="158.0" r="10.8"/>
+<text class="count" x="343.0" y="161.6" font-size="10" text-anchor="middle">4</text>
+<circle class="mark" cx="417.0" cy="158.0" r="9.0"/>
+<text class="count" x="417.0" y="161.6" font-size="10" text-anchor="middle">2</text>
 <text class="muted" x="506" y="162.0" font-size="10.5" text-anchor="end">7</text>
 <line class="rule" x1="24" y1="195.5" x2="510" y2="195.5"/>
 <text class="faint" x="24" y="187.0" font-size="10.5">4</text>
@@ -85,18 +85,17 @@
 <text class="faint" x="24" y="212.0" font-size="10.5">5</text>
 <text class="muted" x="44" y="212.0" font-size="11.5">There is room and time</text>
 <line class="zero" x1="265.0" y1="208.0" x2="273.0" y2="208.0"/>
-<circle class="mark" cx="343.0" cy="208.0" r="9.0"/>
-<text class="count" x="343.0" y="211.6" font-size="10" text-anchor="middle">2</text>
-<circle class="mark" cx="417.0" cy="208.0" r="11.6"/>
-<text class="count" x="417.0" y="211.6" font-size="10" text-anchor="middle">5</text>
+<circle class="mark" cx="343.0" cy="208.0" r="7.7"/>
+<text class="countd" x="353.7" y="211.6" font-size="10" text-anchor="start">1</text>
+<circle class="mark" cx="417.0" cy="208.0" r="12.3"/>
+<text class="count" x="417.0" y="211.6" font-size="10" text-anchor="middle">6</text>
 <text class="muted" x="506" y="212.0" font-size="10.5" text-anchor="end">7</text>
 <line class="rule" x1="24" y1="245.5" x2="510" y2="245.5"/>
 <text class="faint" x="24" y="237.0" font-size="10.5">6</text>
 <text class="muted" x="44" y="237.0" font-size="11.5">We would not see it</text>
-<circle class="mark" cx="269.0" cy="233.0" r="7.7"/>
-<text class="countd" x="279.7" y="236.6" font-size="10" text-anchor="start">1</text>
-<circle class="mark" cx="343.0" cy="233.0" r="10.8"/>
-<text class="count" x="343.0" y="236.6" font-size="10" text-anchor="middle">4</text>
+<line class="zero" x1="265.0" y1="233.0" x2="273.0" y2="233.0"/>
+<circle class="mark" cx="343.0" cy="233.0" r="11.6"/>
+<text class="count" x="343.0" y="236.6" font-size="10" text-anchor="middle">5</text>
 <circle class="mark" cx="417.0" cy="233.0" r="7.7"/>
 <text class="countd" x="427.7" y="236.6" font-size="10" text-anchor="start">1</text>
 <text class="muted" x="506" y="237.0" font-size="10.5" text-anchor="end">6</text>
@@ -149,10 +148,10 @@
 <text class="faint" x="24" y="387.0" font-size="10.5">12</text>
 <text class="muted" x="44" y="387.0" font-size="11.5">Few forms are possible</text>
 <line class="zero" x1="265.0" y1="383.0" x2="273.0" y2="383.0"/>
-<circle class="mark" cx="343.0" cy="383.0" r="10.8"/>
-<text class="count" x="343.0" y="386.6" font-size="10" text-anchor="middle">4</text>
-<circle class="mark" cx="417.0" cy="383.0" r="10.0"/>
-<text class="count" x="417.0" y="386.6" font-size="10" text-anchor="middle">3</text>
+<circle class="mark" cx="343.0" cy="383.0" r="7.7"/>
+<text class="countd" x="353.7" y="386.6" font-size="10" text-anchor="start">1</text>
+<circle class="mark" cx="417.0" cy="383.0" r="12.3"/>
+<text class="count" x="417.0" y="386.6" font-size="10" text-anchor="middle">6</text>
 <text class="muted" x="506" y="387.0" font-size="10.5" text-anchor="end">7</text>
 <line class="rule" x1="24" y1="420.5" x2="510" y2="420.5"/>
 <text class="faint" x="24" y="412.0" font-size="10.5">13</text>
@@ -175,12 +174,12 @@
 <text class="faint" x="830.1" y="94" font-size="10" text-anchor="middle">power 0</text>
 <text class="muted" x="644" y="118.0" font-size="11.5">A</text>
 <text class="faint" x="657" y="118.0" font-size="9.5">undisputed</text>
-<circle class="mark" cx="732.0" cy="114.0" r="8.8"/>
-<text class="count" x="732.0" y="117.6" font-size="10" text-anchor="middle">6</text>
-<circle class="mark" cx="781.0" cy="114.0" r="12.8"/>
-<text class="count" x="781.0" y="117.6" font-size="10" text-anchor="middle">22</text>
-<circle class="mark" cx="830.1" cy="114.0" r="12.8"/>
-<text class="count" x="830.1" y="117.6" font-size="10" text-anchor="middle">22</text>
+<circle class="mark" cx="732.0" cy="114.0" r="8.4"/>
+<text class="countd" x="743.4" y="117.6" font-size="10" text-anchor="start">5</text>
+<circle class="mark" cx="781.0" cy="114.0" r="12.2"/>
+<text class="count" x="781.0" y="117.6" font-size="10" text-anchor="middle">19</text>
+<circle class="mark" cx="830.1" cy="114.0" r="13.5"/>
+<text class="count" x="830.1" y="117.6" font-size="10" text-anchor="middle">26</text>
 <text class="muted" x="644" y="148.0" font-size="11.5">B</text>
 <text class="faint" x="657" y="148.0" font-size="9.5">one study</text>
 <line class="zero" x1="728.0" y1="144.0" x2="736.0" y2="144.0"/>
@@ -192,10 +191,10 @@
 <text class="faint" x="657" y="178.0" font-size="9.5">disputed</text>
 <circle class="mark" cx="732.0" cy="174.0" r="6.3"/>
 <text class="countd" x="741.3" y="177.6" font-size="10" text-anchor="start">1</text>
-<circle class="mark" cx="781.0" cy="174.0" r="7.6"/>
-<text class="countd" x="791.6" y="177.6" font-size="10" text-anchor="start">3</text>
-<circle class="mark" cx="830.1" cy="174.0" r="9.2"/>
-<text class="count" x="830.1" y="177.6" font-size="10" text-anchor="middle">7</text>
-<text class="faint" x="644" y="214.0" font-size="10">Of the 7 fully discriminating clues,</text>
-<text class="faint" x="644" y="227.0" font-size="10">6 are A, 1 are C.</text>
+<circle class="mark" cx="781.0" cy="174.0" r="7.0"/>
+<text class="countd" x="791.0" y="177.6" font-size="10" text-anchor="start">2</text>
+<circle class="mark" cx="830.1" cy="174.0" r="9.5"/>
+<text class="count" x="830.1" y="177.6" font-size="10" text-anchor="middle">8</text>
+<text class="faint" x="644" y="214.0" font-size="10">Of the 6 fully discriminating clues,</text>
+<text class="faint" x="644" y="227.0" font-size="10">5 are A, 1 are C.</text>
 </svg>

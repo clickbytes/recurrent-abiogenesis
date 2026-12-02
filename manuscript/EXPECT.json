@@ -3,19 +3,19 @@
   "claims": {
     "total": 81,
     "by_power": {
-      "2": 7,
-      "1": 34,
-      "0": 40
+      "2": 6,
+      "1": 30,
+      "0": 45
     },
     "certainty_at_power_2": {
-      "A": 6,
+      "A": 5,
       "C": 1
     },
     "phrases": [
       "The register holds 81 clues",
-      "2 for 7 of them, 1 for 34, and 0 for 40",
-      "six A2 and one C2",
-      "40 of 81 clues have no discriminating power"
+      "2 for 6 of them, 1 for 30, and 0 for 45",
+      "five A2 and one C2",
+      "45 of 81 clues have no discriminating power"
     ]
   },
   "conjectures": {
@@ -69,7 +69,7 @@
     },
     "phrases": [
       "found for 47, found in part for 31 and not compared for 3",
-      "Of the seven clues that discriminate, four are found and three found in part",
+      "Of the six clues that discriminate, four are found and two found in part",
       "the statement is found for 5, found in part for 11, differs for 1, not found for 1 and not compared for 3",
       "the statement is found for 26, found in part for 8 and not compared for 18"
     ]

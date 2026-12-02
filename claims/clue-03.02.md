@@ -3,7 +3,7 @@ id: "3.2"
 kind: clue
 thread: T-03
 certainty: A
-discriminates: 1
+discriminates: 0
 strength: S1
 status: recorded
 statement: found in part
@@ -29,7 +29,7 @@ A mechanism of regulation inside known organisms.
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.146** (question Q-030; marked in version 5.142): both of its readings are of where prions are found, inside organisms on either, and it names nothing that would be observed differently on the two views.
 
 ## Against the source
 
@@ -38,3 +38,5 @@ Compared in version 5.24 with the abstracts of `halfmann2012`, `kelly2013` and `
 ## What would end it
 
 It ends as a clue for anything outside life if the wild prions are states of proteins that the organism encodes and regulates, which is its standard explanation. It then shows the carrier is common inside life.
+
+**Version 5.146:** the clue was regraded from A1 to A0, because its text does not meet the condition of the grade it held. Its statement is unchanged.

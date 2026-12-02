@@ -398,9 +398,9 @@ The 36 open questions, by the first thing each needs. A question is listed once,
 
 How far the best source under each clue was read (the table of Section 19.2a):
 
-| Of 81 clues, the best source is | Count | Of the 7 that discriminate |
+| Of 81 clues, the best source is | Count | Of the 6 that discriminate |
 | --- | --- | --- |
-| read in full | 20 | 4 |
+| read in full | 20 | 3 |
 | an abstract | 57 | 3 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |

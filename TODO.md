@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.145.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.146**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1375,6 +1375,6 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 ## After seven grades were moved on the marks (version 5.143)
 
-- **[work] Six clues that do not meet the condition of their grade and were left:** 3.2, 5.4, 12.1, 12.4 and 12.5 at grade 1, and 6.1 at grade 2 (marked in version 5.142). Each is owed a rewording that names the consequence it has in mind, or a lower grade.
+- ~~**[work] Six clues that do not meet the condition of their grade and were left:** 3.2, 5.4, 12.1, 12.4 and 12.5 at grade 1, and 6.1 at grade 2 (marked in version 5.142). Each is owed a rewording that names the consequence it has in mind, or a lower grade.~~ **Regraded in version 5.146.** A clue is not reworded here, so the grade paid.
 - ~~**[work] Clue 9.2 names the wrong line.** Its reading says that resemblance "is what Line 11 shows to be unreliable". Line 11 is about why the simplest replicators stay simple; the line that argues from resemblance is Line 8, which is Section 11 of the paper. Found in version 5.143 and not corrected.~~ **Corrected in version 5.145.1.**
-- **[work] The second, blind grading** that Section 1.5 recommends has not been done. Twelve grades have now been moved by the party that wrote them, in versions 5.137 and 5.143.
+- **[work] The second, blind grading** that Section 1.5 recommends has not been done. ~~Twelve~~ Eighteen grades have now been moved by the party that wrote them, in versions 5.137, 5.143 and 5.146.

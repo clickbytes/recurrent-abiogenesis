@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.146
+
+| Change | Cut |
+| --- | --- |
+| **The six clues that version 5.143 had marked and left are regraded.** Clue 6.1, that sequencing reads only two polymers of one handedness, goes from the highest grade to the middle one: it is a fact about a method, which the standard view expects as much as this paper does. Clues 3.2, 5.4, 12.1, 12.4 and 12.5 go from partly discriminating to not at all. The 81 clues stand at 6, 30 and 45, where they stood at 7, 34 and 40, and at the highest grade there are five of certainty A and one of C | against |
+| Overturned with it: the reason version 5.143 gave for leaving them, that a rewording could cure them. A clue's statement is not rewritten in this repository, so a clue is not reworded to earn a grade | against |
+| Three of *the seven clues that carry most weight* in Section 19.1 no longer hold the grade they held when that list was written (6.5, 6.1, 12.1). The list is kept as written with a note under it: what the three carry is weight against an objection and not for a beginning | against |
+
 #### Version 5.145.1
 
 | Change | Cut |
@@ -4296,6 +4304,25 @@ The marks are this project's, made in one sitting by the party that wrote the cl
 **The count.** By discriminating power the 81 clues stand at 7, 34 and 40, where they stood at 8, 39 and 34. Of the seven at the highest grade six are of certainty A and one of C.
 
 **Line 8.** With clues 8.2, 8.6 and 8.9 at 0, all nine clues of Line 8 stand at 0. Decision D-0042 takes what follows from the line's own ender: it is kept as an analogy and is no longer counted as evidence.
+
+#### Version 5.146: the six that version 5.143 had left
+
+Version 5.143 moved seven grades and left six clues marked, giving as its reason that *a rewording that names what it has in mind could cure it, and that is a reformulation*. **That reason was wrong for this repository.** Its conventions say that a claim changes status and grade, not statement: a clue is not reworded to earn a grade its text does not carry. So the mark of version 5.142 is paid by the grade, and the six are moved.
+
+| Clue | Grade | Why, from the mark of version 5.142 |
+| --- | --- | --- |
+| 3.2 | A1 to A0 | Both of its readings are of where prions are found, inside organisms on either, and it names nothing that would be observed differently on the two views |
+| 5.4 | A1 to A0 | Its reading is a figure of speech, a well-stocked pond, and it names nothing that would follow from it and be observed |
+| 6.1 | A2 to A1 | The observation is a fact about a method, which the standard view expects as much as this paper does, and the clue's standard explanation adds no assumption. What the two views do differ on is named in the clue, whether kinds that the method cannot see exist |
+| 12.1 | A1 to A0 | Both of its readings say that the motif is found repeatedly; it establishes that a short motif can be found again from random sequence, and by the paper's own table a clue that "establishes that something is possible, nothing more" is of this grade |
+| 12.4 | A1 to A0 | Its two readings differ on an inference, whether a shared start gives a shared outcome, and not on anything to be observed; the making of these compounds without life is expected on either view, as it is for clue 1.1 |
+| 12.5 | C1 to C0 | Its standard explanation disputes the observation, which is a matter of certainty and is in its certainty of C; no further consequence on which the two views differ is named |
+
+**The count.** By discriminating power the 81 clues stand at 6, 30 and 45, where they stood at 7, 34 and 40. Of the six at the highest grade five are of certainty A and one of C. No clue marked in version 5.142 now holds the grade it was marked at.
+
+**What it does to the list of Section 19.1.** Three of *the seven clues that carry most weight* no longer hold the grade they held when that list was written: 6.5 and 6.1 are now partly discriminating and 12.1 not at all. The list is kept as written, with a note under it.
+
+**What this is not.** A second grading. Eighteen grades have been moved, in versions 5.137, 5.143 and 5.146, by the party that wrote them, each against a sentence of the paper's own table or of its own records. A reader from outside, grading blind, has still not been asked.
 
 ### Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
 

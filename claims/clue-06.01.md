@@ -3,7 +3,7 @@ id: "6.1"
 kind: clue
 thread: T-06
 certainty: A
-discriminates: 2
+discriminates: 1
 strength: S2
 status: recorded
 statement: found in part
@@ -28,7 +28,7 @@ Nothing suggests such kinds exist, and a method cannot be faulted for not findin
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**2**: the standard view does not predict this, or predicts it only with an added assumption~~ **1**: both views predict it but predict different further consequences. **Regraded from A2 to A1 in version 5.146** (question Q-030; marked in version 5.142): the observation is a fact about a method, which the standard view expects as much as this paper does, and the clue's standard explanation adds no assumption. What the two views do differ on is named in the clue, whether kinds that the method cannot see exist.
 
 ## Against the source
 
@@ -37,3 +37,5 @@ Compared in version 5.24 with what the entry of `mirrorimagepcr` records as read
 ## What would end it
 
 It ends if a method that is not specific to natural nucleic acid of one handedness, with a measured floor, is run on the settings in question and finds nothing (thread T-06).
+
+**Version 5.146:** the clue was regraded from A2 to A1, because its text does not meet the condition of the grade it held. Its statement is unchanged.

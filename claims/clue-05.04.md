@@ -3,7 +3,7 @@ id: "5.4"
 kind: clue
 thread: T-05
 certainty: A
-discriminates: 1
+discriminates: 0
 strength: S2
 status: recorded
 statement: found
@@ -28,7 +28,7 @@ Ordinary by-products of cell biology.
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.146** (question Q-030; marked in version 5.142): its reading is a figure of speech, a well-stocked pond, and it names nothing that would follow from it and be observed.
 
 ## Against the source
 
@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstracts of `biller2014` and `mercier2013`: v
 ## What would end it
 
 It ends if the vesicles and what they carry are consumed or broken down as fast as they are shed, so that nothing made from them lasts apart from cells.
+
+**Version 5.146:** the clue was regraded from A1 to A0, because its text does not meet the condition of the grade it held. Its statement is unchanged.

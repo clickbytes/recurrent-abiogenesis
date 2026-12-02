@@ -3,7 +3,7 @@ id: "12.5"
 kind: clue
 thread: T-12
 certainty: C
-discriminates: 1
+discriminates: 0
 strength: S3
 status: recorded
 statement: found
@@ -28,7 +28,7 @@ The evidence is judged inconclusive by others.
 
 ## Grade
 
-Certainty **C**: disputed, or an inference of ours. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **C**: disputed, or an inference of ours. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from C1 to C0 in version 5.146** (question Q-030; marked in version 5.142): its standard explanation disputes the observation, which is a matter of certainty and is in its certainty of C; no further consequence on which the two views differ is named.
 
 ## Against the source
 
@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `yarus2009`: "a highly robust conn
 ## What would end it
 
 It ends if the binding of amino acids to their own codons is not found again by others; the evidence is judged inconclusive.
+
+**Version 5.146:** the clue was regraded from C1 to C0, because its text does not meet the condition of the grade it held. Its statement is unchanged.
