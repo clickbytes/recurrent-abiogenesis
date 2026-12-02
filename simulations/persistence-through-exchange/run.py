@@ -4,7 +4,7 @@ Implements simulations/persistence-through-exchange/SPEC.md on the shared core
 simulations/lib/core.py. Standard library only. Every input is synthetic and
 lives in scenario.json.
 
-    python simulations/persistence-through-exchange/run.py [scenario.json] [--self-test] [--out results.csv]
+    python simulations/persistence-through-exchange/run.py [scenario.json] [--self-test] [--noisy-continuity] [--out results.csv]
 """
 import json
 import math
@@ -79,6 +79,18 @@ def make_observe(sc, design):
         if design["observe_continuity"]:
             lo, hi = s["t_end"], s["t_end"] + s["gap"]
             obs["C"] = [times[k - 1] < hi and lo < times[k] for k in range(1, n)]
+            # Extension of version 5.192: per-interval report errors. Draws come
+            # from the observer stream after every other draw, and only when the
+            # rate that applies is above 0, so rate 0 consumes nothing.
+            pm = design.get("p_miss_break", sc.get("p_miss_break", 0.0))
+            pf = design.get("p_false_break", sc.get("p_false_break", 0.0))
+            if pm > 0 or pf > 0:
+                noisy = []
+                for broke in obs["C"]:
+                    p = pm if broke else pf
+                    flip = p > 0 and rng.random() < p
+                    noisy.append((not broke) if flip else broke)
+                obs["C"] = noisy
         return obs
     return observe
 
@@ -279,7 +291,79 @@ def self_test(sc):
     c = run_grid(small, nb, sc["seed"] + 1)
     check("S3 same seed gives identical output (and another seed differs)", a == b and a != c,
           f"{nb} blind cases")
+
+    # S4: with both error rates 0 the noisy-continuity path equals the corrected run
+    nc = sc["noisy_continuity"]
+    ok4 = True
+    for n_s in nc["n_samples"]:
+        base = dict(sc, grid={"n_samples": [n_s], "observe_label": [nc["observe_label"]],
+                              "observe_continuity": [nc["observe_continuity"]],
+                              "turnover": [nc["turnover"]]})
+        plain = run_grid(base, nb, sc["seed"])[0]
+        zero = run_noisy_cell(sc, n_s, 0.0, 0.0, nb, sc["seed"])
+        ok4 = ok4 and all(plain[k] == zero[k] for k in
+                          ("n", "correct", "wrong", "unresolved", "P_as_P", "P_as_R",
+                           "P_unres", "R_as_P", "R_as_R", "R_unres"))
+    check("S4 both error rates 0: noisy-continuity output equals the corrected run for the same design",
+          ok4, f"{nb} blind cases per design, n_samples {nc['n_samples']}")
     return all(results)
+
+
+# --------------------------------------------- noisy continuity (v5.192)
+
+def run_noisy_cell(sc, n_samples, pm, pf, n_blind, seed):
+    nc = sc["noisy_continuity"]
+    d = {"turnover": nc["turnover"], "n_samples": n_samples,
+         "observe_label": nc["observe_label"], "observe_continuity": nc["observe_continuity"],
+         "p_miss_break": pm, "p_false_break": pf}
+    r = run_design(sc, d, n_blind, seed)
+    n = r["n"]
+    m = r["matrix"]
+    return {"n_samples": n_samples, "p_miss": pm, "p_false": pf, "n": n,
+            "correct": r["correct"], "wrong": r["wrong"], "unresolved": r["unresolved"],
+            "correct_pct": round(100.0 * r["correct"] / n, 1),
+            "wrong_pct": round(100.0 * r["wrong"] / n, 1),
+            "unresolved_pct": round(100.0 * r["unresolved"] / n, 1),
+            "P_as_P": m.get("P", {}).get("P", 0), "P_as_R": m.get("P", {}).get("R", 0),
+            "P_unres": m.get("P", {}).get("unresolved", 0),
+            "R_as_P": m.get("R", {}).get("P", 0), "R_as_R": m.get("R", {}).get("R", 0),
+            "R_unres": m.get("R", {}).get("unresolved", 0)}
+
+
+def run_noisy(sc):
+    nc = sc["noisy_continuity"]
+    return [run_noisy_cell(sc, n, pm, pf, sc["n_blind"], sc["seed"])
+            for pm in nc["p_miss_break"] for pf in nc["p_false_break"] for n in nc["n_samples"]]
+
+
+def print_noisy(sc, rows):
+    nc = sc["noisy_continuity"]
+    print("synthetic inputs: " + sc["status"])
+    print(f"seed {sc['seed']}, horizon {sc['horizon']}, n_units {sc['n_units']}, gap {sc['gap']}, "
+          f"n_blind {sc['n_blind']} per design (P and R drawn at random)")
+    print(f"noisy continuity: turnover {nc['turnover']}, label {int(nc['observe_label'])}, "
+          f"continuity {int(nc['observe_continuity'])}; error rates are per interval between two samples")
+    print()
+    print("Table N1. Blind test per cell (counts out of n; percent in brackets)")
+    print(f"{'p_miss':>6} {'p_false':>7} {'n_samp':>6} {'interval':>8} "
+          f"{'correct':>14} {'wrong':>14} {'unresolved':>14}")
+    for r in rows:
+        print(f"{r['p_miss']:>6} {r['p_false']:>7} {r['n_samples']:>6} "
+              f"{sc['horizon'] / (r['n_samples'] - 1):>8.1f} "
+              f"{r['correct']:>6} ({r['correct_pct']:>5.1f}) "
+              f"{r['wrong']:>6} ({r['wrong_pct']:>5.1f}) "
+              f"{r['unresolved']:>6} ({r['unresolved_pct']:>5.1f})")
+    a = sc["accept"]
+    print()
+    print(f"Table N2. Smallest design (fewest samples) with correct >= {100 * a['correct_min']:.0f} "
+          f"percent and wrong <= {100 * a['wrong_max']:.0f} percent, per (p_miss, p_false)")
+    for pm in nc["p_miss_break"]:
+        for pf in nc["p_false_break"]:
+            best = smallest(sc, [dict(r, label=0, continuity=1) for r in rows
+                                 if r["p_miss"] == pm and r["p_false"] == pf])
+            print(f"  p_miss {pm}, p_false {pf}: " + ("none does" if best is None else
+                  f"n_samples {best['n_samples']} (correct {best['correct_pct']}, "
+                  f"wrong {best['wrong_pct']}, unresolved {best['unresolved_pct']})"))
 
 
 # ------------------------------------------------------------------ main
@@ -292,13 +376,17 @@ def main(argv):
         out = args[i + 1]
         del args[i:i + 2]
     test = "--self-test" in args
-    args = [a for a in args if a != "--self-test"]
+    noisy = "--noisy-continuity" in args
+    args = [a for a in args if a not in ("--self-test", "--noisy-continuity")]
     path = Path(args[0]) if args else HERE / "scenario.json"
     sc = json.loads(path.read_text(encoding="utf-8"))
     if sc.get("synthetic") is not True:
         raise ValueError(f"{path}: scenario must carry \"synthetic\": true")
     if test:
         return 0 if self_test(sc) else 1
+    if noisy:
+        print_noisy(sc, run_noisy(sc))
+        return 0
     rows = run_grid(sc, sc["n_blind"], sc["seed"])
     print_tables(sc, rows)
     if out:

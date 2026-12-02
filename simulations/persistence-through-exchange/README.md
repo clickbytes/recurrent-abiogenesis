@@ -212,3 +212,92 @@ Written by the coordinating assistant on 2 December 2026, after the run above; t
 - **E4 holds.** None of the 12 designs with function only reaches the target; the best gives 49 percent correct.
 
 **What it prescribes.** For the second step of the classification, a record that one object kept a function through the replacement of its material needs either an unbroken watch of the object over the whole interval, or labelled material sampled faster than it is replaced. Repeated measurements of the function alone, however many, do not suffice.
+
+## Extension of version 5.192
+
+Specified at the end of `SPEC.md` (with the expectations Z1 to Z3, written before this was run). All numbers are **synthetic**, as above. This section states the model of the noise and the output; it does not state whether Z1 to Z3 held.
+
+### How to run
+
+```sh
+python simulations/persistence-through-exchange/run.py --noisy-continuity   # the noisy-continuity grid
+python simulations/persistence-through-exchange/run.py --self-test         # S1 to S4
+```
+
+Default run and `--self-test` S1 to S3 are unchanged; with both rates 0 the default run's output is byte-for-byte the block above. Grid: 4 `n_samples` x 3 `p_miss_break` x 3 `p_false_break` = 36 cells, 300 blind cases each, seed 20261202. It runs in about 1.3 seconds on one core (measured, wall time).
+
+### The model of the noise
+
+- Two parameters, `p_miss_break` and `p_false_break`, in `scenario.json` (top level, default 0; the grid is under `noisy_continuity`). Each is a probability **per interval between two consecutive samples**.
+- The true continuity flag of an interval is unchanged: it is true when the gap overlaps the interval. The observer then reports it: a true break is reported as unbroken with probability `p_miss_break`; an unbroken interval is reported as broken with probability `p_false_break`. Intervals are independent of one another and of the world.
+- The error draws come from the `observer` stream, after every other observer draw, and one uniform draw is made for an interval only if the rate that applies to it (`p_miss_break` for a true break, `p_false_break` otherwise) is above 0. Rate 0 therefore consumes no draws.
+- The classifier is unchanged: a reported break means R (rule 2), and a record with no reported break anywhere means P (rule 4). The same observer draws are used in every design, so a cell with rates above 0 differs from the rate-0 cell of the same `n_samples` only through the flipped flags.
+- Label observation is off, continuity on, turnover 0.03.
+- Self-test S4: with both rates 0, the counts of the noisy-continuity path equal those of the corrected run for the same design, at each `n_samples` of the grid (40 blind cases each).
+
+### Expected output of --self-test
+
+```text
+PASS S1 turnover 0, no end: P and R observations identical, classifier unresolved (continuity not observed) -- 50 runs, answers ['unresolved']
+PASS S2 sd_label 0: label share follows (1 - turnover)**t within 3 SE and observer adds nothing -- t=10: mean 0.7381 vs 0.7374, z=+1.04; t=30: mean 0.4013 vs 0.4010, z=+0.32; t=50: mean 0.2172 vs 0.2181, z=-1.30
+PASS S3 same seed gives identical output (and another seed differs) -- 40 blind cases
+PASS S4 both error rates 0: noisy-continuity output equals the corrected run for the same design -- 40 blind cases per design, n_samples [3, 7, 13, 31]
+```
+
+### Expected output of --noisy-continuity
+
+```text
+synthetic inputs: synthetic: every value below is an assumption chosen for the model, none is read from a source
+seed 20261202, horizon 60, n_units 100, gap 6.0, n_blind 300 per design (P and R drawn at random)
+noisy continuity: turnover 0.03, label 0, continuity 1; error rates are per interval between two samples
+
+Table N1. Blind test per cell (counts out of n; percent in brackets)
+p_miss p_false n_samp interval        correct          wrong     unresolved
+   0.0     0.0      3     30.0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.0     0.0      7     10.0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.0     0.0     13      5.0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.0     0.0     31      2.0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.0    0.02      3     30.0    294 ( 98.0)      6 (  2.0)      0 (  0.0)
+   0.0    0.02      7     10.0    275 ( 91.7)     25 (  8.3)      0 (  0.0)
+   0.0    0.02     13      5.0    265 ( 88.3)     35 ( 11.7)      0 (  0.0)
+   0.0    0.02     31      2.0    233 ( 77.7)     67 ( 22.3)      0 (  0.0)
+   0.0     0.1      3     30.0    273 ( 91.0)     27 (  9.0)      0 (  0.0)
+   0.0     0.1      7     10.0    212 ( 70.7)     88 ( 29.3)      0 (  0.0)
+   0.0     0.1     13      5.0    192 ( 64.0)    108 ( 36.0)      0 (  0.0)
+   0.0     0.1     31      2.0    155 ( 51.7)    145 ( 48.3)      0 (  0.0)
+   0.1     0.0      3     30.0    284 ( 94.7)     16 (  5.3)      0 (  0.0)
+   0.1     0.0      7     10.0    293 ( 97.7)      7 (  2.3)      0 (  0.0)
+   0.1     0.0     13      5.0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.1     0.0     31      2.0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.1    0.02      3     30.0    273 ( 91.0)     27 (  9.0)      0 (  0.0)
+   0.1    0.02      7     10.0    269 ( 89.7)     31 ( 10.3)      0 (  0.0)
+   0.1    0.02     13      5.0    265 ( 88.3)     35 ( 11.7)      0 (  0.0)
+   0.1    0.02     31      2.0    233 ( 77.7)     67 ( 22.3)      0 (  0.0)
+   0.1     0.1      3     30.0    255 ( 85.0)     45 ( 15.0)      0 (  0.0)
+   0.1     0.1      7     10.0    208 ( 69.3)     92 ( 30.7)      0 (  0.0)
+   0.1     0.1     13      5.0    192 ( 64.0)    108 ( 36.0)      0 (  0.0)
+   0.1     0.1     31      2.0    155 ( 51.7)    145 ( 48.3)      0 (  0.0)
+   0.3     0.0      3     30.0    259 ( 86.3)     41 ( 13.7)      0 (  0.0)
+   0.3     0.0      7     10.0    284 ( 94.7)     16 (  5.3)      0 (  0.0)
+   0.3     0.0     13      5.0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.3     0.0     31      2.0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.3    0.02      3     30.0    254 ( 84.7)     46 ( 15.3)      0 (  0.0)
+   0.3    0.02      7     10.0    261 ( 87.0)     39 ( 13.0)      0 (  0.0)
+   0.3    0.02     13      5.0    265 ( 88.3)     35 ( 11.7)      0 (  0.0)
+   0.3    0.02     31      2.0    233 ( 77.7)     67 ( 22.3)      0 (  0.0)
+   0.3     0.1      3     30.0    237 ( 79.0)     63 ( 21.0)      0 (  0.0)
+   0.3     0.1      7     10.0    203 ( 67.7)     97 ( 32.3)      0 (  0.0)
+   0.3     0.1     13      5.0    192 ( 64.0)    108 ( 36.0)      0 (  0.0)
+   0.3     0.1     31      2.0    155 ( 51.7)    145 ( 48.3)      0 (  0.0)
+
+Table N2. Smallest design (fewest samples) with correct >= 80 percent and wrong <= 5 percent, per (p_miss, p_false)
+  p_miss 0.0, p_false 0.0: n_samples 3 (correct 100.0, wrong 0.0, unresolved 0.0)
+  p_miss 0.0, p_false 0.02: n_samples 3 (correct 98.0, wrong 2.0, unresolved 0.0)
+  p_miss 0.0, p_false 0.1: none does
+  p_miss 0.1, p_false 0.0: n_samples 7 (correct 97.7, wrong 2.3, unresolved 0.0)
+  p_miss 0.1, p_false 0.02: none does
+  p_miss 0.1, p_false 0.1: none does
+  p_miss 0.3, p_false 0.0: n_samples 13 (correct 100.0, wrong 0.0, unresolved 0.0)
+  p_miss 0.3, p_false 0.02: none does
+  p_miss 0.3, p_false 0.1: none does
+```
