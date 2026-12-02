@@ -221,6 +221,117 @@ def compute(p):
     return out, r1 + r2
 
 
+
+# ------------------------------------------------------- extension of 5.192
+def bootstrap_icc(obs, rng, n_boot):
+    """ICC at each time, with bootstrap standard errors. The parents are resampled
+    with replacement (the same resample for every time, so that the difference between
+    the first and last time has its own SE). Returns (iccs, se per time, se of
+    ICC(first) - ICC(last)), or None if any point ICC is undefined or a bootstrap
+    series has fewer than 2 usable resamples."""
+    iccs = iccs_of(obs)
+    if any(v is None for v in iccs):
+        return None
+    nt, n = len(iccs), len(obs["groups"][0])
+    per_t = [[] for _ in range(nt)]
+    diffs = []
+    for _ in range(n_boot):
+        idx = [rng.randrange(n) for _ in range(n)]
+        vals = [icc_oneway([obs["groups"][ti][i] for i in idx]) for ti in range(nt)]
+        for ti, v in enumerate(vals):
+            if v is not None:
+                per_t[ti].append(v)
+        if nt > 1 and vals[0] is not None and vals[-1] is not None:
+            diffs.append(vals[0] - vals[-1])
+    if any(len(v) < 2 for v in per_t) or (nt > 1 and len(diffs) < 2):
+        return None
+    return iccs, [sd(v) for v in per_t], (sd(diffs) if nt > 1 else None)
+
+
+def classify_aware(obs, p, n_boot):
+    """Noise-aware classifier (SPEC, extension X2). R if icc_threshold - ICC(t0) > 1 SE;
+    else F if ICC(t) - icc_threshold > 1 SE at every time; else S if
+    (ICC(t0) - ICC(t_last)) - fall_threshold > 1 SE of that difference; else
+    "unresolved". With one time point only the R rule is applied. The bootstrap uses
+    the case's own observer stream, carried in obs["rng"]."""
+    b = bootstrap_icc(obs, obs["rng"], n_boot)
+    if b is None:
+        return "unresolved"
+    iccs, se, se_diff = b
+    thr, fall = p["icc_threshold"], p["fall_threshold"]
+    if thr - iccs[0] > se[0]:
+        return "R"
+    if len(iccs) == 1:
+        return "unresolved"
+    if all(v - thr > s for v, s in zip(iccs, se)):
+        return "F"
+    if (iccs[0] - iccs[-1]) - fall > se_diff:
+        return "S"
+    return "unresolved"
+
+
+def observe_keep_rng(state, rng, q):
+    obs = observe(state, rng, q)
+    obs["rng"] = rng
+    return obs
+
+
+def extension(p):
+    x = p["extension"]
+    seed, n_boot, nb_design = p["seed"], x["n_boot"], x["n_blind"]
+    out = ["fragment-inheritance, extension of version 5.192 (all numbers synthetic)", ""]
+    out.append(f"n_blind={nb_design} cases per design, n_boot={n_boot} bootstrap resamples of the parents, "
+               f"thresholds as in the default scenario (icc_threshold={p['icc_threshold']}, "
+               f"fall_threshold={p['fall_threshold']}), time points={x['design_times']}")
+    out.append("")
+    results = []
+    for sdm in x["sd_measure"]:
+        for n in x["n_granules"]:
+            q = dict(p, sd_measure=sdm, n_granules=n)
+            times = x["design_times"]
+            sim = lambda w, st, q=q, times=times: simulate(w, st, q, times)
+            r1 = core.blind_test(WORLDS, sim, lambda st, rng, q=q: observe(st, rng, q),
+                                 lambda obs, q=q: classify(obs, q), nb_design, seed)
+            r2 = core.blind_test(WORLDS, sim, lambda st, rng, q=q: observe_keep_rng(st, rng, q),
+                                 lambda obs, q=q: classify_aware(obs, q, n_boot), nb_design, seed)
+            results.append((sdm, n, r1, r2))
+
+    def matrix_lines(res):
+        cols = WORLDS + ["unresolved"]
+        ls = [f"{'true':<6}" + "".join(f"{'ans ' + c[:5]:>11}" for c in cols)]
+        for w in WORLDS:
+            row = res["matrix"].get(w, {})
+            ls.append(f"{w:<6}" + "".join(f"{row.get(c, 0):>11d}" for c in cols))
+        return ls
+
+    out.append("X1. Confusion matrices (counts of cases; rows true world, columns answer)")
+    for sdm, n, r1, r2 in results:
+        out.append(f"sd_measure={sdm} n_granules={n} time points={len(x['design_times'])}  [synthetic]")
+        out.append("first classifier:")
+        out += matrix_lines(r1)
+        out.append("noise-aware classifier:")
+        out += matrix_lines(r2)
+        out.append("")
+    out.append("X2. First and noise-aware classifier on the same cases (percent)")
+    out.append(f"{'sd_meas':>7}{'n_gran':>7}{'1st corr':>10}{'1st wrong':>10}{'1st unres':>10}"
+               f"{'aw corr':>10}{'aw wrong':>10}{'aw unres':>10}")
+    for sdm, n, r1, r2 in results:
+        a, b = r1, r2
+        nn = a["n"]
+        out.append(f"{sdm:>7.2f}{n:>7d}" + "".join(f"{100*r[k]/nn:>10.1f}" for r in (a, b)
+                                                    for k in ("correct", "wrong", "unresolved")))
+    out.append("")
+    tc, tw = p["target_correct"], p["target_wrong"]
+    out.append(f"Target: correct >= {100*tc:.0f}% and wrong <= {100*tw:.0f}%  [synthetic]")
+    for sdm, n, r1, r2 in results:
+        flags = []
+        for name, r in (("first", r1), ("aware", r2)):
+            ok = r["correct"] / r["n"] >= tc and r["wrong"] / r["n"] <= tw
+            flags.append(f"{name}: {'reaches' if ok else 'does not reach'}")
+        out.append(f"sd_measure={sdm} n_granules={n}: " + ", ".join(flags))
+    return out
+
+
 # ------------------------------------------------------------------ self-test
 def self_test(p):
     results = []
@@ -285,6 +396,22 @@ def self_test(p):
     check("S5 one time point, high ICC: classifier answers unresolved",
           classify(obs, p) == "unresolved", f"answer={classify(obs, p)!r}")
 
+    # S6 (extension): with no noise and no regrowth the bootstrap SE of an F-world ICC
+    # is 0 and the noise-aware classifier answers F
+    q = dict(p, sd_regrow=0.0, sd_measure=0.0, p_missing=0.0)
+    n_boot = p["extension"]["n_boot"]
+    worst_se, answers = 0.0, set()
+    for r in range(20):
+        s = core.streams(seed, f"s6-{r}")
+        obs = observe_keep_rng(simulate("F", s, q, [0.0, 4.0]), s["observer"], q)
+        b = bootstrap_icc(obs, obs["rng"], n_boot)
+        worst_se = max(worst_se, max(b[1]), b[2])
+        s = core.streams(seed, f"s6-{r}")
+        obs = observe_keep_rng(simulate("F", s, q, [0.0, 4.0]), s["observer"], q)
+        answers.add(classify_aware(obs, q, n_boot))
+    check("S6 world F, no noise, no regrowth: bootstrap SE == 0, aware classifier answers F",
+          worst_se < 1e-9 and answers == {"F"}, f"max SE={worst_se:.2e} answers={sorted(answers)}")
+
     ok = all(results)
     print("ALL PASS" if ok else "SOME FAILED")
     return 0 if ok else 1
@@ -295,10 +422,15 @@ def main():
     ap.add_argument("scenario", nargs="?", default=str(HERE / "scenario.json"))
     ap.add_argument("--self-test", action="store_true")
     ap.add_argument("--out")
+    ap.add_argument("--extension", action="store_true",
+                    help="error-aware classifier and per-world confusion (version 5.192)")
     a = ap.parse_args()
     p = load_scenario(a.scenario)
     if a.self_test:
         sys.exit(self_test(p))
+    if a.extension:
+        print("\n".join(extension(p)))
+        return
     lines, rows = compute(p)
     print("\n".join(lines))
     if a.out:
