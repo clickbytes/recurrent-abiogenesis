@@ -18,16 +18,16 @@ The author's wish: versioning by branches that are bumped, and a pipeline that a
 
 | Stage | What | Done when | State |
 | --- | --- | --- | --- |
-| 0 | This record; a passing rule in `AGENTS.md`; the decision record (on `next`, since a record is a version) | written, checks pass | **begun** |
-| 1 | `README.md` generated from a template and the records; the instructions moved to `docs/GUIDE.md` | a README broken on purpose fails the check by name | |
-| 2 | A draft built for every pull request; a release made by a merge of a new version into the main branch, the pipeline setting the tag; `tools/release.py` refusing a changed paper with an old number | a merge of a version releases, a merge of tooling does not, a changed paper without a number is refused | |
-| 3 | A version number means a change to the paper or to a record; the `version-bump` skill rewritten without a tag by hand | the skill and the check agree | |
+| 0 | This record; a passing rule in `AGENTS.md`; the decision record (on `next`, since a record is a version) | written, checks pass | **done**: D-0044, version 5.200 |
+| 1 | `README.md` generated from a template and the records; the instructions moved to `docs/GUIDE.md` | a README broken on purpose fails the check by name | **done** on `next` |
+| 2 | A draft built for every pull request; a release made by a merge of a new version into the main branch, the pipeline setting the tag; `tools/release.py` refusing a changed paper with an old number | a merge of a version releases, a merge of tooling does not, a changed paper without a number is refused | **built and on `next`; the draft seen to build; the release waits for the first merge into `master`, which is the author's** |
+| 3 | A version number means a change to the paper or to a record; the `version-bump` skill rewritten without a tag by hand | the skill and the check agree | **done** on `next` |
 | 4 | The generated lists moved into `build/`; the two HTML pages no longer tracked and published as a site; one command for every test suite | a fresh clone builds; the site shows the version | |
 | 5 | The items of this file as records `tasks/T-NNNN.md` with a status; this file generated | every line of this file is in exactly one record, counted by a script | |
 | 6 | `CLAUDE.md` and `AGENTS.md` brought to the new form; the passing rule removed | an agent given only `AGENTS.md` answers where to work and what not to do | |
 | 7 | `master` renamed `main` | the workflows run on `main` | |
 
-**Until stage 2 is through, the old way holds: a pushed version tag is a public release, and none is pushed to try something.** Corrections of substance owed elsewhere in this file are no part of this and go in their own passes. What the plan was to settle, kept as first written:
+**From the first merge of `next` into `master` no tag is pushed by anyone. The protection of the main branch against a direct push is a setting the author makes; it is not made yet.** Corrections of substance owed elsewhere in this file are no part of this and go in their own passes. What the plan was to settle, kept as first written:
 
 - ~~**[decide]**~~ **Settled: `next`.** The shape. Proposed: one working branch on which versions are closed (the version line and the history row, as now); the main branch only ever receives a closed version, by a pull request the author merges; the merge, not a pushed tag, makes the release, and the pipeline sets the tag itself. A pull request builds the same files as a draft that is public to nobody. Alternative: one short branch for each version number.
 - ~~**[decide]**~~ **Settled: yes, last.** Whether `master` is renamed `main`. Three other checkouts are open under `external/` and every link in `README.md`, `AGENTS.md` and the workflow names the branch.

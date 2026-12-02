@@ -2,7 +2,7 @@
 
 **While the repository is being rebuilt (from 2 December 2026; the stages and their state are at the top of [TODO.md](TODO.md)), three things hold for every agent and every checkout:**
 
-- **Push no version tag.** A pushed tag `v*` is a public release at once. Versions are closed on the branch `next`, and by one agent at a time.
+- **Push no version tag.** Versions are closed on the branch `next`, by one agent at a time, and released by the merge of `next` into `master`, which the author approves; the pipeline sets the tag (D-0044, and the skill `version-bump`).
 - **Merge nothing into `master` that changes the paper without a version line and a row in the revision history.** Bring a research branch into `next` instead, rebuild after the merge (`python build.py`), and never join the files under `build/` by hand.
 - **Say before moving a branch another checkout has open.** The checkouts under `external/` each hold a branch; `git worktree list` shows which.
 

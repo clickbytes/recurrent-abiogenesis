@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.200
+
+| Change | Cut |
+| --- | --- |
+| **D-0044: a version is closed on the branch `next` and released by its merge into the main branch, which the author approves; the pipeline sets the tag and nobody pushes one.** A version number now means a change to what a reader is given, so tooling takes none. Withdrawn with it: the rule of version 5.196 that a pushed tag makes a release, under which, in one day, three versions of tooling went out as versions of the paper, a merge changed the paper with no version, and nothing could be looked at before it was public | neutral |
+| `README.md` is generated from a template and the records and checked like every other output. It was the one text an outside reader meets first that was written by hand, against this project's own rule, and on 2 December 2026 the counts of a result were typed into it. What it held for someone working here is in `docs/GUIDE.md` | neutral |
+
 #### Version 5.199
 
 | Change | Cut |
