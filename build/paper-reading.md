@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.128.1. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.129. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -5332,6 +5332,20 @@ Version 5.120 said that no supplement had been read, and the report of that pass
 **What this changes in the table.** Four cells are added to, each with its version: the particles of lake water, the droplets through five cycles, and the dividing droplet twice. No row changes under the entry rule.
 
 **What it does not do.** The three spreadsheets are where the data of the lake paper are, and they were not opened: the format is the old binary one, and what would open them is a reader for it, which this repository's tools do not have. The films of two papers show the events their texts describe and were not viewed. And the cells of fifteen tables of fitted values were passed over.
+
+#### Version 5.129: the data of the lake paper, and what is expected of them before they are opened
+
+Version 5.126 recorded three spreadsheets, the data of the paper on particles of lake water, as fetched and not opened, for want of a reader of their format. **The reader is written** (`analysis/xls_cells.py`): it finds the workbook inside the file and reads the cells that hold a number or a text. It has been run on constructed bytes, seven cases, and on no file. The three spreadsheets are open under the article's licence and are kept in `analysis/lake-particles/` with their checksums.
+
+**What they are for.** Version 5.126 read the paper's supplementary table and found that the sizes the paper quotes are means of readings whose medians are far lower. That was read from a table of eight lines. The readings themselves would say how the eight groups are spread, and whether the second experiment, on which the row's cell *forms again with added calcium, and with added iron no more than the control* rests, holds what the paper says of it.
+
+**What is expected,** written on 2 December 2026 before any of the three is opened.
+
+- **L1. The reader reads them, and the supplementary table can be recomputed.** One of the three holds the readings of the first experiment, by lake, by time and by binder, and the means and medians computed from it agree with the paper's table for all eight groups to within two in a hundred. If they do not, the first thing to doubt is the reader.
+- **L2. The readings before a binder was added are of two kinds.** In the three groups whose median stood at about half a micrometre, fewer than a fifth of the readings lie between one and two micrometres: there are small ones and large ones and little between.
+- **L3. In the second experiment the last readings with added calcium are above those of the control, and those with added iron are within the control's spread,** as the paper says.
+
+**What it cannot show.** The readings are of a light-scattering instrument, each a mean size of what was in the beam, and no particle is followed in them any more than in the paper. And how the files are laid out is not known; the program that computes these things is written after the first look, and that is said now.
 
 ### Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
 

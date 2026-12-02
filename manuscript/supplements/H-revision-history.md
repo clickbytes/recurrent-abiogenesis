@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.129
+
+| Change | Cut |
+| --- | --- |
+| **A reader for the old Excel format is written, so that the data of one source can be opened** (Q-036). Version 5.126 recorded three spreadsheets of the paper on particles of lake water as fetched and not opened. The reader is short, runs on the standard library and has been tried on constructed bytes only. Three expectations are on record before any file is opened: that the paper's supplementary table can be recomputed from the readings, that the readings before a binder was added are of two kinds, and that the second experiment holds what the paper says of calcium and iron | neutral |
+
 #### Version 5.128.1
 
 | Change | Cut |

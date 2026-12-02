@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.128.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.129**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1325,7 +1325,7 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 ## After the last two rows were read in their sources (version 5.116)
 
-- **[work] The spreadsheets of Reche and others 2025,** where its data are: fetched in version 5.126 and not opened, being in the old binary format of Excel, for which this repository has no reader. Its supplementary table was read: the sizes the paper quotes are means of readings whose medians are far lower. ~~not fetched, so the sizes quoted are the paper's and were not recomputed.~~
+- **[a reader written in version 5.129, with three expectations; expected and not yet opened: `python analysis/xls_cells.py` on the files of `analysis/lake-particles/`]** The spreadsheets of Reche and others 2025, where its data are: fetched in version 5.126 and not opened, being in the old binary format of Excel, ~~for which this repository has no reader.~~ Its supplementary table was read: the sizes the paper quotes are means of readings whose medians are far lower. ~~not fetched, so the sizes quoted are the paper's and were not recomputed.~~
 - **[for the author] One statement of the second manuscript differs from its source.** Its line 19, at commit `ebf1484`, has reassembly in lake water depending on calcium and iron; the source found it with calcium and, against the control, not with iron (Q-036, version 5.116). Nothing was written to that repository.
 - **[work] Sources marked blocked after one route.** Two were found open by a second. The other items marked blocked in this file were not gone through again in this pass.
 
