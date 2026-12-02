@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.180
+
+| Change | Cut |
+| --- | --- |
+| The count of both obelisk elements over the whole cohort is designed, with its program and six expectations, before any kept read has been opened and while the fetch runs. The survey's own table gives a check that the predictions rest on: 28 of the 43 runs of its seven donors are above nought | neutral |
+
 #### Version 5.179
 
 | Change | Cut |
