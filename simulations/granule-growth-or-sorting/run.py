@@ -283,7 +283,7 @@ def main_run(sc, path, out):
                 run_blind(sc, seed, True), rows, "blind_spread")
     if out:
         meta = {"seed": seed, "scenario_sha256": core.scenario_sha256(path),
-                "commit": core.git_commit(), "scenario": str(path),
+                "commit": core.git_commit(), "scenario": Path(path).name,
                 "synthetic": "true"}
         core.write_csv(out, rows, meta)
         print(f"wrote {out}")
@@ -462,11 +462,13 @@ def published_run(sc, path, out, variant=False):
             print(f"    B and C cases unresolved or wrong: {bad} of {n_bc} ({pct:.1f} percent)")
             rows.append(dict(table="P5", label=f"{form} {'spread' if rich else 'means'}",
                              metric="BC_bad", value=bad))
+            rows.append(dict(table="P5", label=f"{form} {'spread' if rich else 'means'}",
+                             metric="BC_n", value=n_bc))
     print()
     if out:
         meta = {"seed": seed, "scenario_sha256": core.scenario_sha256(path),
-                "commit": core.git_commit(), "scenario": str(path), "synthetic": "true",
-                "mode": "published"}
+                "commit": core.git_commit(), "scenario": Path(path).name, "synthetic": "true",
+                "mode": "variant-growth" if variant else "published"}
         core.write_csv(out, rows, meta)
         print(f"wrote {out}")
 

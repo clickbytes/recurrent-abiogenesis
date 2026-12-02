@@ -610,6 +610,114 @@ def figure_seven():
     return svg(width, height, "\n".join(parts), "The search programme", desc)
 
 
+# ---------------------------------------------------------------- Figure 9
+# Two series, so two hues carry identity here and nowhere else in this file: the first
+# two slots of a categorical palette checked for separation under colour-vision
+# deficiency. The orange is below 3:1 against white, so every bar carries its value
+# in text ink and the legend names both series.
+SIM = os.path.join(HERE, os.pardir, "simulations", "granule-growth-or-sorting", "results")
+SERIES = (("published.csv", "#257de0", "growth in every aggregate"),
+          ("variant-growth.csv", "#f47230", "growth only in granules of ten or more particles"))
+CONDITIONS = (("P3a", "summary", "Starting carbon level known", "fraction means"),
+              ("P5", "absolute means", "Level unknown, absolute values", "fraction means"),
+              ("P5", "absolute spread", "Level unknown, absolute values", "means and spread of small particles"),
+              ("P5", "relative means", "Level unknown, relative values", "fraction means"),
+              ("P5", "relative spread", "Level unknown, relative values", "means and spread of small particles"))
+
+
+def saved_run(name):
+    """{(table, label, metric): value} of one saved run of the simulation, and its header."""
+    path = os.path.join(SIM, name)
+    if not os.path.isfile(path):
+        raise SystemExit("make_figures: %s is missing; Figure 9 is drawn from the saved runs, made by "
+                         "`python simulations/granule-growth-or-sorting/run.py --published --out ...`"
+                         % os.path.relpath(path, os.path.join(HERE, os.pardir)))
+    meta, cells = {}, {}
+    for line in io.open(path, encoding="utf-8").read().splitlines():
+        if line.startswith("# "):
+            key, _, value = line[2:].partition(": ")
+            meta[key] = value
+        elif line and not line.startswith("table,"):
+            table, label, metric, value = line.split(",")
+            cells[(table, label, metric)] = float(value)
+    if meta.get("synthetic") != "true":
+        raise SystemExit("make_figures: %s does not say its numbers are synthetic" % name)
+    return meta, cells
+
+
+def sorting_or_growth():
+    """Percent of sorting and growth cases wrong or unresolved, per condition and series."""
+    out = []
+    for name, colour, label in SERIES:
+        meta, cells = saved_run(name)
+        shares = []
+        for table, row, _, _ in CONDITIONS:
+            try:
+                bad, n = cells[(table, row, "BC_bad")], cells[(table, row, "BC_n")]
+            except KeyError:
+                raise SystemExit("make_figures: %s holds no count for %s, %s" % (name, table, row))
+            shares.append((100.0 * bad / n, int(bad), int(n)))
+        out.append((colour, label, shares))
+    return out
+
+
+def figure_nine():
+    data = sorting_or_growth()
+    width, x0, x1, top, group, bar = 912, 300, 790, 104, 62, 16
+    bottom = top + group * len(CONDITIONS) - 14
+    height = bottom + 92
+
+    def X(pct):
+        return x0 + pct / 100.0 * (x1 - x0)
+
+    parts = ['<rect class="surface" width="%d" height="%d"/>' % (width, height)]
+    parts.append('<text class="ink" x="24" y="30" font-size="15" font-weight="600">'
+                 'Sorting or growth: how often the model cannot tell</text>')
+    parts.append('<text class="muted" x="24" y="49" font-size="11.5">Percent of simulated sorting and '
+                 'growth cases answered wrongly or left unresolved. Every number is synthetic.</text>')
+    for i, (colour, label, _) in enumerate(data):
+        lx = 24 + i * 250
+        parts.append('<rect x="%d" y="64" width="12" height="12" rx="2" fill="%s"/>' % (lx, colour))
+        parts.append('<text class="ink" x="%d" y="74" font-size="11.5">%s</text>' % (lx + 18, esc(label)))
+    for pct in (0, 25, 50, 75, 100):
+        # ticks under the plot and no rules through it: every bar carries its value,
+        # and a rule would run through those labels
+        parts.append('<line class="rule" x1="%.1f" y1="%d" x2="%.1f" y2="%d"/>'
+                     % (X(pct), bottom, X(pct), bottom + 5))
+        parts.append('<text class="faint" x="%.1f" y="%d" font-size="10" text-anchor="middle">%d%%</text>'
+                     % (X(pct), bottom + 18, pct))
+    for c, (_, _, head, sub) in enumerate(CONDITIONS):
+        y = top + c * group
+        parts.append('<text class="ink" x="%d" y="%d" font-size="11.5" text-anchor="end">%s</text>'
+                     % (x0 - 14, y + 13, esc(head)))
+        parts.append('<text class="muted" x="%d" y="%d" font-size="10.5" text-anchor="end">%s</text>'
+                     % (x0 - 14, y + 28, esc(sub)))
+        for k, (colour, _, shares) in enumerate(data):
+            pct, bad, n = shares[c]
+            by = y + k * (bar + 2)
+            w = max(X(pct) - x0, 5.0) if bad else 0.0
+            if bad:
+                parts.append('<path d="M%d %d h%.1f a4 4 0 0 1 4 4 v%d a4 4 0 0 1 -4 4 h-%.1f z" fill="%s"/>'
+                             % (x0, by, w - 4, bar - 8, w - 4, colour))
+            parts.append('<text class="ink" x="%.1f" y="%d" font-size="10.5">%.1f%% (%d of %d)</text>'
+                         % (x0 + w + 6, by + 12, pct, bad, n))
+    parts.append('<line class="axis" x1="%d" y1="%d" x2="%d" y2="%d"/>' % (x0, top - 8, x0, bottom))
+    parts.append('<line class="rule" x1="%d" y1="%d" x2="%d" y2="%d"/>' % (x0, bottom, x1, bottom))
+    note = ("A classifier trained on the model's own runs, tested on further runs whose ratio of the "
+            "largest to the smallest size fraction falls in the published window; the model's priors and "
+            "its truth are one model, so this is the best case and no estimate for a glacier. The top "
+            "row assumes a starting carbon level that no sample of a grown population gives.")
+    for i, line in enumerate(wrap(note, 150)):
+        parts.append('<text class="faint" x="24" y="%d" font-size="10.5">%s</text>'
+                     % (bottom + 44 + i * 13, esc(line)))
+    desc = "Horizontal bars, percent of sorting and growth cases wrong or unresolved. " + " ".join(
+        "%s, %s: %s." % (head, sub, "; ".join("%s %.1f percent" % (label, shares[c][0])
+                                               for _, label, shares in data))
+        for c, (_, _, head, sub) in enumerate(CONDITIONS))
+    return svg(width, height, "\n".join(parts),
+               "Sorting or growth: how often the model cannot tell", desc)
+
+
 def main():
     if not os.path.isdir(OUT):
         os.makedirs(OUT)
@@ -617,7 +725,8 @@ def main():
                           ("figure-03-effort.svg", figure_three),
                           ("figure-06-fates.svg", figure_six),
                           ("figure-07-programme.svg", figure_seven),
-                          ("figure-08-register.svg", figure_eight)):
+                          ("figure-08-register.svg", figure_eight),
+                          ("figure-09-sorting-or-growth.svg", figure_nine)):
         path = os.path.join(OUT, name)
         io.open(path, "w", encoding="utf-8", newline="\n").write(builder())
         print("wrote %s (%d bytes)" % (name, os.path.getsize(path)))

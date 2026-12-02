@@ -1,0 +1,42 @@
+# seed: 20261202
+# scenario_sha256: 595d21be88c5e838cc13007f8042e45692058ad954ec1be4f830f513497bd2e5
+# commit: 119f845e88da57e2006550f843d46b8fb8095989
+# scenario: scenario.json
+# synthetic: true
+# mode: variant-growth
+table,label,metric,value
+P1,B beta=0.5,ratio_mean,1.867451
+P1,B beta=1.0,ratio_mean,2.06592
+P1,B beta=1.5,ratio_mean,2.038523
+P1,C g=0.001,ratio_mean,1.289243
+P1,C g=0.002,ratio_mean,1.678254
+P1,C g=0.003,ratio_mean,2.051882
+P1,C g=0.004,ratio_mean,2.44312
+P2,A,share_library_pct,0.0
+P2,B,share_library_pct,51.02
+P2,C,share_library_pct,47.619
+P2,D,share_library_pct,92.593
+P3a,summary,BC_bad,1
+P3a,summary,BC_n,80
+P3b,summary,BC_bad,1
+P3b,summary,BC_n,80
+P4,A fraction 0,relative_share,1.015179
+P4,A fraction 1,relative_share,0.994399
+P4,A fraction 2,relative_share,1.004649
+P4,B fraction 0,relative_share,0.597639
+P4,B fraction 1,relative_share,1.041025
+P4,B fraction 2,relative_share,1.148201
+P4,C fraction 0,relative_share,0.985167
+P4,C fraction 1,relative_share,1.100378
+P4,C fraction 2,relative_share,1.24199
+P4,D fraction 0,relative_share,0.605747
+P4,D fraction 1,relative_share,1.112164
+P4,D fraction 2,relative_share,1.43867
+P5,absolute means,BC_bad,48
+P5,absolute means,BC_n,80
+P5,absolute spread,BC_bad,37
+P5,absolute spread,BC_n,80
+P5,relative means,BC_bad,53
+P5,relative means,BC_n,80
+P5,relative spread,BC_bad,23
+P5,relative spread,BC_n,80

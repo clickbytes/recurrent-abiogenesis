@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.197
+
+| Change | Cut |
+| --- | --- |
+| The author is named: Paweł Potępa, independent researcher, on the front page and in the declarations, where until now both said the names were to be supplied. Version 5.196 was released with that line | neutral |
+| Figure 9: how often the growth-or-sorting model cannot tell sorting from growth, under five conditions and two growth rules, drawn by the figure script from two saved runs and set in question Q-050. It adds no result; its top row is the case withdrawn in version 5.194 | neutral |
+| Decided by the author: a release is public at once and its pages are looked at afterwards | neutral |
+
 #### Version 5.196
 
 | Change | Cut |
@@ -8019,3 +8027,9 @@ Made on 2 December 2026. Not a prediction; `python simulations/granule-growth-or
 **What stands.** The counts of the blind tests, which never used that comparison: with the starting level unknown, fraction means alone do not separate sorting from growth, and the spread between objects of the smallest fraction helps. **What that needs said beside it:** the starting level cannot be had from a sample of a population that has grown, so "the starting level known" is not a measurement anyone can make on a glacier, and the tests that assumed it (Tables 2, 3, P3) describe a case that does not occur.
 
 **Found in the same audit and left as found:** the worlds do not aggregate equally (world B leaves about 715 objects where A and C leave about 290), the smallest fraction holds a few dozen objects, and the growth world's absolute carbon levels are two to three times the published ones where its ratio fits. Each is in the README. None is corrected in this pass.
+
+#### Version 5.197: the counts above as a figure
+
+Figure 9. Drawn by `analysis/make_figures.py` from two saved runs of the model, `simulations/granule-growth-or-sorting/results/published.csv` and `variant-growth.csv`, which are the runs of versions 5.192 and 5.193 made again with `--out`; it adds no result. Every number in it is synthetic. The top row is the case withdrawn in version 5.194 as one that no sample gives.
+
+![Sorting or growth: how often the model cannot tell](figures/figure-09-sorting-or-growth.svg)

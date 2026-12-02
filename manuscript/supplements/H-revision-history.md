@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.197
+
+| Change | Cut |
+| --- | --- |
+| The author is named: Paweł Potępa, independent researcher, on the front page and in the declarations, where until now both said the names were to be supplied. Version 5.196 was released with that line | neutral |
+| Figure 9: how often the growth-or-sorting model cannot tell sorting from growth, under five conditions and two growth rules, drawn by the figure script from two saved runs and set in question Q-050. It adds no result; its top row is the case withdrawn in version 5.194 | neutral |
+| Decided by the author: a release is public at once and its pages are looked at afterwards | neutral |
+
 #### Version 5.196
 
 | Change | Cut |

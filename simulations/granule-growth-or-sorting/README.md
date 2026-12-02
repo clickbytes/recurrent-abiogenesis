@@ -379,3 +379,15 @@ Table W, growth in aggregates of 10 or more starting particles (SYNTHETIC)
 - **The worlds do not aggregate equally.** After the same 30 rounds world B leaves about 715 objects and 330 in the smallest fraction, where A and C leave about 290 and 37. The merge probability is capped at 1, so rich pairs cannot make up for poor pairs that seldom merge. The classifier never sees counts, so its figures do not use this; but sorting in this model is also slower aggregation, and a size distribution, which samples do give, would separate B from C here for a reason that is the cap's and not sorting's.
 - **The smallest fraction is small.** It holds about 37 objects in A and C, so its mean and above all its spread are estimates from a few dozen objects before any measurement noise.
 - **The absolute levels of the growth world are far from the published ones** where its ratio is in the published window: at `g` 0.004 the largest fraction holds 9.2 percent carbon under the first rule (published 2.10 to 4.54) and the smallest 3.4 (published 0.81 to 1.19). The README says the comparison is on the ratio only; this is what that costs. Added matter is counted as pure carbon, which organic matter is not.
+
+## The counts as a figure (version 5.197)
+
+```sh
+python simulations/granule-growth-or-sorting/run.py --published --out simulations/granule-growth-or-sorting/results/published.csv
+python simulations/granule-growth-or-sorting/run.py --variant-growth --out simulations/granule-growth-or-sorting/results/variant-growth.csv
+python analysis/make_figures.py
+```
+
+The two saved runs in `results/` are those of `--published` and `--variant-growth` above, written with `--out`; `analysis/make_figures.py` draws `figures/figure-09-sorting-or-growth.svg` from them and the build checks that the drawing is the one those files give. The figure adds no result and every number in it is synthetic.
+
+![Sorting or growth: how often the model cannot tell](../../figures/figure-09-sorting-or-growth.svg)
