@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-143 of 247 steps complete across 50 questions.
+144 of 248 steps complete across 50 questions.
 
 ## The dependency graph
 
@@ -593,11 +593,12 @@ Where it stands: **Open; the simulation is run, the data are not in hand (versio
 Closes when: A simulation (`simulations/granule-growth-or-sorting/` on the branch `research/cryoconite-simulations`) of four worlds from one starting population, A random aggregation, B aggregation favouring carbon-rich particles, C carbon added within growing granules, D both, each passed through an observer…
 
 - [x] Identify the Qaanaaq source (version 5.190: uetake2016, abstract only; the full text answered 403; the per-fraction values not found)
-- [ ] Read the per-fraction carbon and nitrogen values from the full text of uetake2016, which a person in a browser may reach; mark each number found or not found
+- [x] Read the per-fraction carbon and nitrogen values from the full text of uetake2016 (version 5.191: the PDF supplied by the author; the ranges found, the per-site values in Table S1 not held)
+- [ ] Table S1 of uetake2016, the Supporting Information, for the per-site values
 - [x] The shared core `simulations/lib/` with tests seen to fail on broken copies (version 5.190, nine cases)
 - [x] The model, with a self-test: in world A the carbon share of every fraction equals that of the starting population (version 5.190)
 - [x] The blind test of the four worlds on fraction means alone (version 5.190; result below)
-- [ ] The blind test again with only the two size classes the source's abstract gives, 30–249 and over 250 µm, which is the resolution actually published
+- [ ] ~~The blind test again with only the two size classes the source's abstract gives, 30–249 and over 250 µm, which is the resolution actually published~~ (version 5.191: the full text reports six cut-offs and gives its ranges for 30–100 and 250–1000 µm, the classes the model already uses; the step is not needed in that form)
 - [ ] Why the means discriminate: print the mean carbon share of each fraction per world and check the reading given below, which was made after the result
 - [ ] The Qaanaaq means set against it, the result written beside the expectations below whichever way it came out
 

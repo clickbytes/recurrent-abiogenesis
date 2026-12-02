@@ -6,8 +6,8 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 60 |
-| `abstract` | 222 |
+| `full text` | 61 |
+| `abstract` | 221 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -328,7 +328,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`tutolo2024`** — Groundwater-Driven Evolution of Prebiotic Alkaline Lake Environments `[search extract]`
 - **`uetake2019`** — Bacterial community changes with granule size in cryoconite and their susceptibility to exogenous nutrients on NW Greenland glaciers `[abstract]`
 - **`uetake2019biorxiv`** — Bacterial community changes with cryoconite granule size and their susceptibility to exogenous nutrients on 10 glaciers in northwestern Greenland `[full text]`
-- **`uetake2016`** — Microbial community variation in cryoconite granules on Qaanaaq Glacier, NW Greenland `[abstract]`
+- **`uetake2016`** — Microbial community variation in cryoconite granules on Qaanaaq Glacier, NW Greenland `[full text]`
 - **`uwins1998`** — Novel nano-organisms from Australian sandstones `[full text]`
 - **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
 - **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger) `[abstract]`

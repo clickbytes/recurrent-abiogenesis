@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.191
+
+| Change | Cut |
+| --- | --- |
+| **Version 5.190's "not found in their source" was a matter of access, and is corrected.** The author supplied the full text of Uetake and colleagues (2016). The carbon ranges brought from the outside conversation are in it, word for word: 0.81–1.19 percent in granules of 30–100 µm and 2.10–4.54 percent in those of 250–1000 µm, ranges over five sites of the average total carbon, with the per-site values in a supplementary table not held. Its entry is raised to full text, with what was read of it; Q-050 and the working list are corrected, the old wording struck. The 5.190 row is kept as it was written | against |
+
 #### Version 5.190
 
 Made on the branch `research/cryoconite-simulations`, from `master` at version 5.187; versions 5.188 and 5.189 are on `integration/unify-research` and are not in it.
