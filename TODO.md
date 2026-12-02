@@ -12,8 +12,10 @@ Three kinds of item, marked throughout:
 
 ## What the completed cohort count can say about a first detection (begun 2 December 2026, on the author's word)
 
-- **[work]** Predictions F1 to F6 are in `questions/Q-001.md`, written before the count; `analysis/obelisk_cohort_followup.py` computes them from `by_run.tsv`. The result goes beside the predictions whichever way it falls.
-- **Left by this thread:** the paper's text was changed by the merge `3b87378` (two paragraphs on the cohort count) with no version and no row in the revision history; the release of version 5.198 does not hold it. The row is owed with the next version.
+- **Done in version 5.199:** predictions F1 to F6 and their outcome are in `questions/Q-001.md`; `analysis/obelisk_cohort_followup.py` computes them from `by_run.tsv`. The row for the merge `3b87378`, which changed the paper with no version, is in the history under 5.199.
+- **[work]** The next step, not begun: the kept reads of each first detection (in the integration checkout's `analysis/obelisk-appearance/reads-cohort/matching/`, not committed) compared with the carriers' sequences at the sites where the element differs between donors (`analysis/obelisk-appearance/lp_SNPs.vcf` lists 59 for alpha). It separates carry-over or transmission from one carrier from a sequence of the donor's own. A prediction is written before it is run. One fragment covers few sites, so most single fragments may decide nothing; say so in the prediction.
+- **[blocked]** Whether alpha's single fragments are carried over between samples needs the sequencing batch of each run, which neither the archive's run table nor `by_run.tsv` holds. Where it might be: the cohort's own publication and its data portal; not looked for yet.
+- **[work]** `analysis/contemporary-origins.md` says the full-cohort counts *require a denominator derived under the same rules*; that denominator now exists (60.0 and 59.3 donor-years). The sentence is left as written by its pass and is owed an update.
 
 ## A release for every version (begun 2 December 2026, on the author's word)
 

@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.199
+
+| Change | Cut |
+| --- | --- |
+| **The whole-cohort count of two named elements, entered into the paper by the merge `3b87378` of 2 December 2026 without a version or a row, so that the release of version 5.198 does not hold it:** 762 runs of 104 donors, every count replayed by a second implementation. Of the six registered predictions three failed: alpha in 23 donors where 7 to 12 were expected, delta in 57 runs where at most 10 were, and a first detection after an empty run in 15 and 21 donors where at most 3 and 2 were. The project's expectation of how often these elements are first seen was wrong by a factor of five to ten | against |
+| **A first detection in that count cannot be a formation, by the design: the assay matches two named elements, and a positive run holds a relative of something known.** Said in Q-001 before the follow-up was run and now in Section 4.2. The three readings of a first detection carried through the reassessment were two | against |
+| With the time at risk counted, first detections are 0.250 per donor-year for alpha and 0.354 for delta; **for alpha twelve of fifteen rest on a single fragment and a donor so detected is no more often positive afterwards than anyone else**, so the failed prediction for alpha rests on single fragments, and requiring two leaves 4. Delta's first detections mark the donor, and delta is missing from two thirds of the later runs of its own carriers, so an empty run before a first detection is weak evidence of absence. Neither is a rate of appearance of a lineage | against |
+| Of eleven verdicts on six predictions written before that follow-up, four failed: I expected the two elements to behave alike, carriers to stay positive, depth to explain delta, and the two elements' first detections to share donors | neutral |
+
 #### Version 5.198
 
 | Change | Cut |

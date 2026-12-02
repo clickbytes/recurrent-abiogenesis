@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.198. Hypothesis paper. Not peer reviewed. Author: Paweł Potępa, independent researcher.
+Version 5.199. Hypothesis paper. Not peer reviewed. Author: Paweł Potępa, independent researcher.
 
 ## Abstract
 
@@ -427,7 +427,7 @@ The last row is the number the hypothesis actually needs. Nobody has an upper bo
 
 **What the figure is.** It does not fill the row. The row asks about any lineage, and this follows one whose sequence was known in advance, so what it counts is an arrival, a bloom from below what the method sees, or a stray read, and it bounds nothing about lineages nobody has named. Nobody has an upper bound on the row's quantity still. **Version 5.104:** nor can it be said whether the one appearance is the element or an organism that carries it. The cohort's own tables of the organisms in each sample were asked whether any goes with the element: none does, in a test that would have missed a host seen in eight tenths of the samples two times in three; and thirteen organisms arrive in the sample of the first detection (question Q-017). What the figure gives is a baseline: how often a known element newly shows in a person without anything having begun. The 97 donors counted as never positive are so only above a level the survey's table does not state, and no detection floor was measured. **Version 5.97:** thirty of those 97, drawn by a seeded rule before any count was seen, were asked once each in their deepest sample, on 2 December 2026, and none holds a fragment of the element. Donors carrying it at a level those samples would show are below 10 percent at 95 percent, on the date asked and no other.
 
-**Completed count for both named elements.** The registered fragment analysis covered all 762 metatranscriptomes of 104 donors and recovered 27 of 28 alpha-positive controls. Alpha met the own-fragment criterion in 54 runs of 23 donors, delta in 57 runs of 27 donors. With the original visit ordering, alpha first appeared after an empty run in 15 donors and delta in 21. Combining runs collected from the same donor on the same date left every classification unchanged. The earlier survey-based estimate above used a different detection rule. The new tally shows that first detections of these known elements were more common than predicted. Their route into a detectable state and the rate of independent origination remain unresolved. The predictions and outcomes are recorded in `questions/Q-001.md` and `analysis/obelisk-appearance/reads-cohort/results.txt`.
+**Completed count for both named elements.** The registered fragment analysis covered all 762 metatranscriptomes of 104 donors and recovered 27 of 28 alpha-positive controls. Alpha met the own-fragment criterion in 54 runs of 23 donors, delta in 57 runs of 27 donors. With the original visit ordering, alpha first appeared after an empty run in 15 donors and delta in 21. Combining runs collected from the same donor on the same date left every classification unchanged. The earlier survey-based estimate above used a different detection rule. The new tally shows that first detections of these known elements were more common than predicted. Their route into a detectable state and the rate of independent origination remain unresolved. By the same rule and with the time at risk counted, first detections are 0.250 per donor-year for alpha (15 in 60.0 donor-years, 95% 0.140 to 0.412) and 0.354 for delta (21 in 59.3, 95% 0.219 to 0.541). **These are not rates of origination and cannot become one: the count matches two named elements, so every positive run holds a relative of something known.** Twelve of the fifteen first detections of alpha rest on one fragment, and a donor so detected is no more likely to be positive again (2 of 48 later runs) than a donor not yet detected (15 of 561 runs); requiring two fragments leaves 4. Delta's first detections do mark the donor (15 of 81 later runs positive), but delta is absent from two thirds of the later runs of donors who carried it from the start, so an empty run is weak evidence of its absence (`analysis/obelisk_cohort_followup.py`, six predictions written before the count, four of eleven verdicts failed). The predictions and outcomes are recorded in `questions/Q-001.md` and `analysis/obelisk-appearance/reads-cohort/results.txt`.
 
 ### 4.3 What the rule in Section 2.1 was measuring, and what it should measure
 
@@ -3530,6 +3530,30 @@ To be computed by a script, `analysis/obelisk_cohort_followup.py`, from `by_run.
 | F6 | The donors with a first detection of alpha and those with a first detection of delta overlap more than chance (hypergeometric, p below 0.05) | something about the donor or its samples drives both, not two independent events | the two elements' first detections look independent |
 
 **What none of this can show, said before the count.** `by_run.tsv` has no sequencing batch, so reads carried over from a strongly positive sample sequenced beside a negative one are not testable here, and F2 and F3 holding would be what that predicts too. Depth is confounded with anything else that differs between runs. And none of F1 to F6 bears on origination, by the paragraph above.
+
+### Outcome of F1 to F6, version 5.199, computed 2 December 2026 after the predictions above were committed
+
+`python analysis/obelisk_cohort_followup.py`; the saved report is `analysis/obelisk-appearance/reads-cohort/followup.txt`.
+
+| | Alpha | Delta |
+| --- | --- | --- |
+| F1. First detections per donor-year at risk | 15 in 60.0 donor-years, 0.250 (95% 0.140 to 0.412). **Held** | 21 in 59.3 donor-years, 0.354 (95% 0.219 to 0.541). **Held** |
+| F2. More than half rest on three own fragments or fewer | 14 of 15, and 12 on a single fragment. **Held** | 10 of 21; median 5, largest 1817. **Failed** |
+| F3. Fewer than half of the later runs are positive | 2 of 48; 10 of the 12 donors followed further are never positive again. **Held** | 15 of 81; 7 of 18 never again. **Held** |
+| F4. Donors positive in their first run stay positive in more than 70 percent of later runs, at ten times the level | 29 of 49 runs (59 percent), median 49 fragments against 1. **Failed** on the first half | 15 of 47 runs (32 percent), median 34 against 5. **Failed** on both |
+| F5. Positive runs are at least 1.2 times deeper | ratio 1.26, though the positive runs are the deeper in only 8 of 15 donors. **Held**, weakly | ratio 1.16. **Failed** |
+
+F6 **failed**: of 90 donors at risk for both elements, 14 have a first detection of alpha, 21 of delta and 2 of both, where chance gives 3.3. Nothing about a donor drives both.
+
+Seven of the eleven verdicts went as predicted and four did not; the four are mine and cut against my reading that the two elements would behave alike.
+
+**What the two elements show, read together.**
+
+- **Alpha: a first detection is one fragment that does not come back.** Twelve of fifteen rest on a single own fragment. Looked at after the result and predicted by nobody: a run given after a first detection is positive in 2 of 48, and a run of a donor not yet detected in 15 of 561, and the two do not differ (chance of two or more at the second rate, 0.37). **So a first detection of alpha says nothing about that donor's later runs.** A lasting presence below the floor predicts the opposite, a donor more likely to be positive again; this is the pattern of stray single fragments at about 3 in 100 runs whoever the donor is, against a separate group of eight donors positive from their first run at some fifty fragments a run. Had a positive run needed two own fragments, the first detections would be 4, and with four fragments 3: **the failure of C6 for alpha rests on single fragments.** Where a stray fragment comes from, a passing arrival or reads carried over from a strongly positive sample sequenced beside it, cannot be told from these counts, which hold no sequencing batch.
+- **Delta: a first detection marks the donor, and the element comes and goes.** A run after a first detection is positive in 15 of 81 against 21 of 530 before one, which chance does not give. Its first detections are not marginal and remain 12 when four fragments are required. But even the six donors positive in their first run are positive in only a third of their later runs, and between consecutive runs a positive is followed by an empty run 27 times in 46. For delta, *absent* in one run is weak evidence of absence, so an empty run before a first detection is weak evidence that the element was not there.
+- **The rate that can now be written is of first detection of a known element by this rule, per donor-year, and of nothing else.** For alpha it is mostly a rate of single fragments.
+
+**What this leaves of the three readings.** Formation in place: excluded by the assay for every positive run. Earlier presence below detection: the expected reading for delta, which is intermittent in its carriers; for alpha it is disfavoured as *lasting* presence, since detected donors do not return. Arrival from outside: open for both, and for alpha not separable from carry-over between samples. **The measurement that would separate them is in what is already held:** the kept reads of each first detection, compared at the sites where the element differs between carriers. A stray fragment identical at those sites to one carrier's sequence, in a sample handled with that carrier's, is carry-over or transmission; this was not done here and is the next step, with its own prediction.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 
