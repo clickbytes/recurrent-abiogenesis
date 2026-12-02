@@ -29,13 +29,14 @@ BELOW_LIMIT = _BelowLimit()
 _STREAM_NAMES = ("params", "dynamics", "observer")
 
 
+def _rng(seed, run_id, name):
+    digest = hashlib.sha256(f"{seed}|{run_id}|{name}".encode()).digest()
+    return random.Random(int.from_bytes(digest[:8], "big"))
+
+
 def streams(seed, run_id):
     """Three independent generators keyed only by (seed, run_id, name)."""
-    out = {}
-    for name in _STREAM_NAMES:
-        digest = hashlib.sha256(f"{seed}|{run_id}|{name}".encode()).digest()
-        out[name] = random.Random(int.from_bytes(digest[:8], "big"))
-    return out
+    return {name: _rng(seed, run_id, name) for name in _STREAM_NAMES}
 
 
 def check_balance(before, after, tol=1e-9):
@@ -120,7 +121,9 @@ def blind_test(worlds, simulate, observe, classify, n, seed):
     correct = wrong = unresolved = 0
     for i in range(n):
         run_id = f"blind-{i}"
-        true = streams(seed, run_id)["params"].choice(list(worlds))
+        # The truth has a stream of its own: drawn from "params", its first draw
+        # would be shared with the model's first parameter and correlate with it.
+        true = _rng(seed, run_id, "truth").choice(list(worlds))
         state = simulate(true, streams(seed, run_id))
         obs = observe(state, streams(seed, run_id)["observer"])
         answer = classify(obs)

@@ -163,6 +163,36 @@ def case_blind_test(m):
     assert r["correct"] + r["wrong"] == n and r["wrong"] > 0 and r["unresolved"] == 0
 
 
+def blind_test_truth_from_params(worlds, simulate, observe, classify, n, seed):
+    """The bug of SPEC as first written: the truth drawn from the params stream."""
+    matrix, c, w, u = {}, 0, 0, 0
+    for i in range(n):
+        st = core.streams(seed, f"blind-{i}")
+        true = st["params"].choice(list(worlds))
+        ans = classify(observe(simulate(true, core.streams(seed, f"blind-{i}")),
+                               core.streams(seed, f"blind-{i}")["observer"]))
+        row = matrix.setdefault(true, {})
+        row[ans] = row.get(ans, 0) + 1
+        if ans == "unresolved":
+            u += 1
+        elif ans == true:
+            c += 1
+        else:
+            w += 1
+    return {"matrix": matrix, "n": n, "correct": c, "wrong": w, "unresolved": u}
+
+
+def case_blind_truth_independent(m):
+    worlds = ["A", "B", "C"]
+    draws = {w: [] for w in worlds}
+    def sim(w, st):
+        draws[w].append(st["params"].random())
+        return w
+    m.blind_test(worlds, sim, lambda s, rng: s, lambda o: "unresolved", 600, 5)
+    means = [sum(v) / len(v) for v in draws.values() if v]
+    assert max(means) - min(means) < 0.15, f"first parameter depends on the true world: {means}"
+
+
 class _Boom:
     def __str__(self):
         raise RuntimeError("write interrupted")
@@ -193,6 +223,8 @@ CASES = [
     ("drop", case_drop, "drop", drop_removes),
     ("blind_test", case_blind_test, "blind_test", blind_test_unresolved_wrong),
     ("write_csv", case_write_csv, "write_csv", write_csv_direct),
+    ("blind_test truth independent of params", case_blind_truth_independent,
+     "blind_test", blind_test_truth_from_params),
 ]
 
 
