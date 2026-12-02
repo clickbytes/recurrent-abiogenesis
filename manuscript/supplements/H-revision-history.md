@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.120
+
+| Change | Cut |
+| --- | --- |
+| **An error of this record against the author's second manuscript is withdrawn** (Q-036). Version 5.109 said one of its figures differed from the source, two days against the two and a half of a legend. The paper's own text has two days; the comparison had read the legend and not the text | against |
+| **Two rows of the table of candidates are weaker than they read, found by reading their sources through.** In the droplets taken through five cycles of drying the RNA was added afresh after every step, so nothing carried went through a cycle. In the soil crust wetted again the sample had been fixed and stained first, so what swells is dead material. Neither row changes under the entry rule | against |
+| The four sources that had been read in passages are read through, supplements excepted, and the six rows taken from the second manuscript now each rest on a source read from beginning to end. One row gains a number: twelve divisions of a droplet in 53 experiments of about two hours, two of them by stretching. The rainwater of one row was used for the test of merging alone | neutral |
+
 #### Version 5.119
 
 | Change | Cut |

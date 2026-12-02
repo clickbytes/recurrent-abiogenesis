@@ -1229,6 +1229,16 @@
         "file": "CLAUDE.md",
         "phrase": "one record held its own refutation for two versions",
         "says": "A record quoted a sentence that refuted it."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "the comparison had read the legend and not the text",
+        "says": "A figure of another manuscript was recorded as differing from its source on the reading of one legend; the source's own text has that figure. Moved here in version 5.120 from the entry on figures taken from another reader's report, where it had been entered as the other manuscript's fault."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "The RNA never went through a cycle.",
+        "says": "A row said droplets kept their RNA through five cycles of drying; read through, the source added the RNA afresh after every step."
       }
     ],
     "looked_for": "throughout",
@@ -1274,11 +1284,6 @@
         "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
         "phrase": "10 of the 18 rest on the audit of version 2.6 and on its reading of a source this repository does not hold",
         "says": "Ten of eighteen listed numbers rest on a review's reading of a source not held here."
-      },
-      {
-        "file": "questions/Q-036.md",
-        "phrase": "the second manuscript has the longer RNA crossing after two days, and the legend has",
-        "says": "A time taken from another manuscript's account was two days where the source's own legend has two and a half."
       },
       {
         "file": "questions/Q-036.md",

@@ -6,8 +6,8 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 39 |
-| `abstract` | 161 |
+| `full text` | 43 |
+| `abstract` | 157 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -50,7 +50,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`zetabetaviroid2026`** — Experimental characterization of zeta viruses and discovery of betaviroid-like RNAs expand the diversity of coding circular RNA replicons `[abstract]`
 - **`abrahao2018`** — Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749. `[abstract]`
 - **`abreu2007`** — Abreu, F. et al. (2007). Candidatus Magnetoglobus multicellularis, a multicellular magnetotactic prokaryote from a hypersaline environment. Int. J. Syst. Evol. Microbiol. 57, 1318-1322. DOI 10.1099/ijs.0.64857-0. (Abstract only.) `[abstract]`
-- **`agrawal2024`** — Did the exposure of coacervate droplets to rain make them the first stable protocells? `[abstract]`
+- **`agrawal2024`** — Did the exposure of coacervate droplets to rain make them the first stable protocells? `[full text]`
 - **`aguerayarcas2024`** — Aguera y Arcas, B. et al. (2024). Computational life: how well-formed, self-replicating programs emerge from simple interaction. Preprint. `[abstract]`
 - **`aguilarrangel2023`** — High-resolution mapping reveals the mechanism and contribution of genome insertions and deletions to {RNA} virus evolution `[search extract]`
 - **`aiewsakun2016`** — Aiewsakun, P. and Katzourakis, A. (2016). Time-dependent rate phenomenon in viruses. J. Virol. 90, 7184-7195. `[full text]`
@@ -98,7 +98,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`elena2001`** — Phylogenetic analysis of viroid and viroid-like satellite RNAs from plants: a reassessment `[full text]`
 - **`endo2025`** — Endo, N. et al. (2025). Extracellular rRNA Profiling Reveals the Sinking and Cell Lysis Dynamics of Marine Microeukaryotes. Environ. Microbiol. DOI 10.1111/1462-2920.70164. (Full text. Source of the 83.1 ± 6.5 percent recovery in Section 20.2, of the cell-free 18S rRNA abundances, and of the ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours used in Section 25.2.) `[full text]`
 - **`erb2012`** — GFAJ-1 is an arsenate-resistant, phosphate-dependent organism `[abstract]`
-- **`fares2020`** — Impact of wet-dry cycling on the phase behavior and compartmentalization properties of complex coacervates `[abstract]`
+- **`fares2020`** — Impact of wet-dry cycling on the phase behavior and compartmentalization properties of complex coacervates `[full text]`
 - **`fontana1998`** — Fontana, W. and Schuster, P. (1998). Continuity in evolution: on the nature of transitions. Science 280, 1451-1455. `[abstract]`
 - **`forgia2023`** — Forgia, M. et al. (2023). Hybrids of RNA viruses and viroid-like elements replicate in fungi. Nat. Commun. 14, 2591. `[full text]`
 - **`gago2009`** — Gago, S. et al. (2009). Extremely high mutation rate of a hammerhead viroid. Science 323, 1308. `[abstract]`
@@ -128,7 +128,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`hume2019`** — Hume, J. P. and Martill, D. (2019). Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll. Zool. J. Linn. Soc. 186, 666-672. `[abstract]`
 - **`ictv2026`** — ICTV (2026). Master Species List and ratified taxonomy proposals. International Committee on Taxonomy of Viruses.
 - **`ictvmsl2025`** — ICTV (2026). ICTV 2025 Master Species List (MSL41), version 1. International Committee on Taxonomy of Viruses, ratified by email in February 2026. DOI 10.5281/zenodo.19154110. `[full text]`
-- **`ianeselli2022`** — Non-equilibrium conditions inside rock pores drive fission, maintenance and selection of coacervate protocells `[abstract]`
+- **`ianeselli2022`** — Non-equilibrium conditions inside rock pores drive fission, maintenance and selection of coacervate protocells `[full text]`
 - **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`
 - **`ivan2026`** — Bistability of compartmentalized autocatalytic systems at the dawn of hereditary variation `[abstract]`
 - **`izban1998`** — Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016. `[abstract]`
@@ -171,7 +171,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lenski2023`** — Lenski, R. E. (2023). Revisiting the design of the long-term evolution experiment with Escherichia coli. J. Mol. Evol. 91, 241-253. `[abstract]`
 - **`lezzhov2022`** — Lezzhov, A. A. et al. (2022). In-plant persistence and systemic transport of Nicotiana benthamiana retrozyme RNA. Int. J. Mol. Sci. 23, 13890. (Abstract only.) `[abstract]`
 - **`lezzhov2025`** — Lezzhov, A. A. et al. (2025). Expression of the Nicotiana benthamiana retrozyme 1 (NbRZ1) genomic locus. Plants 14, 1205. (Abstract only.) `[abstract]`
-- **`li2025`** — Migration and structural implication of cyanobacteria in biological soil crusts in response to water and particle burial `[abstract]`
+- **`li2025`** — Migration and structural implication of cyanobacteria in biological soil crusts in response to water and particle burial `[full text]`
 - **`li2010`** — Li, J. et al. (2010). Darwinian evolution of prions in cell culture. Science 327, 869-872. `[abstract]`
 - **`lin2011`** — Lin, J.-Y., Liao, T.-Y., Lee, H.-C. and King, C.-Y. (2011). Inter-allelic prion propagation reveals conformational relationships among a multitude of [PSI] strains. PLoS Genet. DOI 10.1371/journal.pgen.1002297. (Full text. The study behind clue 11.3; conformational relationships from cross-propagation, not three atomic structures.) `[full text]`
 - **`ling2025`** — Ling, X. et al. (2025). Large self-assembling RNA cages of bacteria and phages. (dagger) `[abstract]`

@@ -1280,6 +1280,8 @@ Only the abstract was read. It gives the result and leaves out the conditions, t
 - On record here:
   - A clue carried a figure that the abstract it was read from does not contain. `CLAUDE.md`: "clue 11.6 carried an interval its source's abstract does not hold"
   - A record quoted a sentence that refuted it. `CLAUDE.md`: "one record held its own refutation for two versions"
+  - A figure of another manuscript was recorded as differing from its source on the reading of one legend; the source's own text has that figure. Moved here in version 5.120 from the entry on figures taken from another reader's report, where it had been entered as the other manuscript's fault. `questions/Q-036.md`: "the comparison had read the legend and not the text"
+  - A row said droplets kept their RNA through five cycles of drying; read through, the source added the RNA afresh after every step. `questions/Q-036.md`: "The RNA never went through a cycle."
 - Looked for across the sources: throughout. Every clue, every register record and every entry of the index carries a mark for whether its statement was found in what was read, with a note of what was missing. python life.py statements prints them.
 - What would check it: The full texts. analysis/open_fulltext_survey.py counts how many are not open from here. Needs access.
 
@@ -1301,7 +1303,6 @@ A figure entered this paper from an outside review that had read the source, and
 - Would push the reading: either way.
 - On record here:
   - Ten of eighteen listed numbers rest on a review's reading of a source not held here. `manuscript/19-strength-of-the-case-limitations-and-conclusions.md`: "10 of the 18 rest on the audit of version 2.6 and on its reading of a source this repository does not hold"
-  - A time taken from another manuscript's account was two days where the source's own legend has two and a half. `questions/Q-036.md`: "the second manuscript has the longer RNA crossing after two days, and the legend has"
   - A cell taken from the author's second manuscript had particles forming again with calcium and iron; the source found it for calcium and, against the control, not for iron. `questions/Q-036.md`: "one cell said more than its source"
 - Looked for across the sources: in part. Marked for the numbers of three sections. The bibliography says of each entry how far it was read, and secondary is one of the levels.
 - What would check it: Each such source fetched and read here. Needs access, data.
