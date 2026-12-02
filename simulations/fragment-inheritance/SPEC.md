@@ -47,3 +47,14 @@ Expectations, written before the run:
 - **Y1.** At `sd_measure` 2.0, the share of confidently wrong answers falls to 25 percent or less with the aware classifier (from 52 to 57 percent in the first run at two time points), and unresolved rises.
 - **Y2.** At `sd_measure` 1.0 and 80 granules, the aware classifier loses less than 10 points of correct answers against the first.
 - **Y3.** No design in the grid reaches 80 percent correct with 5 percent or fewer wrong at `sd_measure` 1.0 or 2.0.
+
+## Extension of version 5.193, written on 2 December 2026 before it is run
+
+The noise-aware classifier of version 5.192 was no better because measurement noise lowers the ICC toward zero, a bias, which a bootstrap standard error does not show. This classifier is **told** the measurement noise and corrects for it. Each fragment is measured once, so the observed ICC is the true one times the share of the total variance that is not measurement noise: `ICC_true = ICC_obs * V / (V - sd_measure**2)`, with `V` the variance of all measurements at that time (population variance, missing ones left out). If `V <= sd_measure**2` the answer is `"unresolved"`. The first classifier's rules and thresholds are then applied to the corrected ICCs, nothing retuned. It is told `sd_measure` of the design, which a real study would know from repeated measurements of the same fragment; it is not told `sd_regrow` or `sd_parent`.
+
+Run by `--corrected` on the designs of the extension, side by side with the first classifier, on the same cases: correct, wrong, unresolved. Self-test S7: with `sd_measure = 0` the corrected classifier equals the first on the same cases.
+
+Expectations, written before the run:
+- **W1.** At `sd_measure` 2.0 the corrected classifier's wrong answers stay above 25 percent at 40 and at 80 granules, because the correction multiplies the sampling error of the ICC by 4.2 and the thresholds then lie within it.
+- **W2.** At `sd_measure` 1.0 and 80 granules it gets 65 percent or more correct and 10 percent or fewer wrong, between the first classifier (78.0 and 17.0) and the error-aware one (59.5 and 3.8).
+- **W3.** At `sd_measure` 1.0 and 80 granules it does not reach 80 percent correct with 5 percent or fewer wrong.
