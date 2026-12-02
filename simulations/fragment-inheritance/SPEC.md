@@ -34,3 +34,16 @@ As in `simulations/granule-growth-or-sorting/SPEC.md`: `run.py`, `scenario.json`
 - E2. R separates from F and S with a few tens of parent granules when `sd_measure` is not larger than `sd_parent`.
 - E3. Separating S from F needs at least two time points spanning about `tau`, and at that, more granules than separating R.
 - E4. When `sd_measure` is twice `sd_parent`, no design in the default grid reaches the threshold.
+
+## Extension of version 5.192, written on 2 December 2026 before it is run
+
+Two additions, because the first run showed a noisy measurement gives confidently wrong answers and the table did not show worlds one by one.
+
+- **X1.** For the designs `n_granules` in {40, 80} x `sd_measure` in {1.0, 2.0} x two time points, print the confusion matrix: rows true F, S, R; columns answer F, S, R, unresolved. This makes E2 readable per world.
+- **X2.** A noise-aware classifier, run on the same designs and the same 600 cases per design as the first one. It computes the ICC at each time with a bootstrap standard error (`n_boot` resamples of the parents, with replacement, from the stream `observer`; default 100) and answers: R if `icc_threshold - ICC(t0) > 1 SE`; else F if `ICC(t) - icc_threshold > 1 SE` at every time; else S if `(ICC(t0) - ICC(t_last)) - fall_threshold > 1 SE` of that difference; otherwise `"unresolved"`. With one time point the F/S rule is not applied, as before. Print, for each design, correct, wrong and unresolved for the first and for this classifier side by side. Same thresholds, nothing retuned.
+- **Self-test S6.** With `sd_measure = 0` and `sd_regrow = 0` the bootstrap standard error of an F-world ICC is 0 and the aware classifier answers F.
+
+Expectations, written before the run:
+- **Y1.** At `sd_measure` 2.0, the share of confidently wrong answers falls to 25 percent or less with the aware classifier (from 52 to 57 percent in the first run at two time points), and unresolved rises.
+- **Y2.** At `sd_measure` 1.0 and 80 granules, the aware classifier loses less than 10 points of correct answers against the first.
+- **Y3.** No design in the grid reaches 80 percent correct with 5 percent or fewer wrong at `sd_measure` 1.0 or 2.0.

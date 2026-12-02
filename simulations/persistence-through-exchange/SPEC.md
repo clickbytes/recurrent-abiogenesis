@@ -38,3 +38,14 @@ As in `simulations/granule-growth-or-sorting/SPEC.md`.
 - E2. Labels alone separate P from R when turnover is slow relative to the sampling interval, and fail when turnover is so fast that the original share is near 0 before the first sample after `T_end`.
 - E3. Continuity observation alone separates them whenever the gap is longer than the sampling interval, whatever the turnover.
 - E4. No design that lacks both labels and continuity reaches the threshold.
+
+## Extension of version 5.192, written on 2 December 2026 before it is run
+
+The unbroken-watch rule decided every case because continuity was observed without error. Two error rates are added, **per interval between two samples**: `p_miss_break` (an interval in which a break fell is reported as unbroken) and `p_false_break` (an unbroken interval is reported as broken). Both default to 0, which must reproduce the corrected run exactly. The classifier is unchanged.
+
+Grid, label observation off, continuity on, `turnover` 0.03: `n_samples` in {3, 7, 13, 31} x `p_miss_break` in {0, 0.1, 0.3} x `p_false_break` in {0, 0.02, 0.1}. Print correct, wrong and unresolved for each, and the smallest design reaching 80 percent correct with 5 percent or fewer wrong, if any. Self-test S4: with both rates 0 the output equals the corrected run's for the same design.
+
+Expectations, written before the run, from arithmetic on the model's own definitions and not from a run, so approximate:
+- **Z1.** With `p_false_break` 0 and `p_miss_break` 0.3, the share of wrong answers is about 15 percent at 3 samples, where the gap falls in one interval, and falls to a few percent at 31 samples, where the gap spans several intervals and must be missed in each.
+- **Z2.** With `p_miss_break` 0 and `p_false_break` 0.02, the share of wrong answers **rises** with the number of samples: about 1 percent at 3 and above 15 percent at 31, because each of the intervals of an unbroken object is another chance of a false break. Watching more often makes the rule worse.
+- **Z3.** With `p_false_break` 0.1, no design in the grid reaches the target, at any number of samples.
