@@ -4,6 +4,8 @@
 
 This research compendium assembles the manuscript from its source files. The build checks the counts quoted from the records against the expectations in [manuscript/EXPECT.json](manuscript/EXPECT.json). For scientific calculations, the [analysis guide](analysis/README.md) lists the commands, inputs and results that can be reproduced from this checkout.
 
+The [simulation catalogue](simulations/README.md) explains how to find and reproduce models across research branches. Each branch can publish its own models and variants.
+
 ```sh
 python build.py            # validate, then build everything into build/
 python build.py --check    # validate the records and check the assembled Markdown
