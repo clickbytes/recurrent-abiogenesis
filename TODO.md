@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.169**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.170**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1226,7 +1226,7 @@ Eight of ten readable self-cleaving ribozyme families are nested at the level re
 
 - **[work] The pair of clue 12.2 read together:** the hammerheads of obelisks and of viroids aligned and read by the second method, with the obelisk sequences from `zheludev2024`. Needs a design written first, and the sequences. **Version 5.168:** checked, and not doable here as things stand: no covariance-model aligner is installed and no obelisk hammerhead sequence is held. **Version 5.169:** the sequences are now held (198, CC BY 4.0, `analysis/obelisk-hammerheads/`); what is lacking is a covariance-model aligner, and the position of the hammerhead in each obelisk.
 - **[done in version 5.166: by their accessions it holds none that can be told to be an obelisk; 82 of 85 members are old deposits and 3 are of unread origin]** **Whether the type III hammerhead family of Rfam holds the sequences of obelisks and of viroids,** which decides whether the test says anything of clue 12.2's pair. The seed alignment names its members; the question is which of them are which. Not done: it was found while writing the consequence for the clues.
-- **[work] Whether `lee2023` reports a test of nestedness inside a cluster,** the last step of Q-038.
+- **[done in version 5.170: it does not; no tree of the circular RNAs, one tree of the delta antigen protein only]** **Whether `lee2023` reports a test of nestedness inside a cluster,** the last step of Q-038.
 - **[done in version 5.167: it does not; the ender is met for eight families and not shown for the objects the clues rest on: of four hammerhead families one is nested, one not told, two unreadable, and the HDV ribozyme is unreadable at the level read]** **Whether thread T-12 ends for the families that are nested,** by the second half of its ender, or whether the limits stated in Q-038 keep it open. A decision of its own, in its own pass, as D-0042 was for thread T-08. Q-039's record still names Q-038 as a blocker.
 - **[work] The 70 percent level,** where the groups lose their nesting faster than the controls. It was counted and not read. A design for reading it would be written before it is run.
 

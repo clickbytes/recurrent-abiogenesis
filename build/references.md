@@ -6,8 +6,8 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 56 |
-| `abstract` | 207 |
+| `full text` | 57 |
+| `abstract` | 206 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -203,7 +203,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lebrasseur2024`** — Equine herpesvirus 4 infected domestic horses associated with Sintashta spoke-wheeled chariots around 4,000 years ago `[abstract]`
 - **`lecompte2002`** — Comparative analysis of ribosomal proteins in complete genomes: an example of reductive evolution at the domain scale `[abstract]`
 - **`lee2022`** — Lee, B. D. and Koonin, E. V. (2022). Viroids and viroid-like circular RNAs: do they descend from primordial replicators? Life 12, 103. `[abstract]`
-- **`lee2023`** — Lee, B. D. et al. (2023). Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs. Cell 186, 646-661. (Read through a summarising tool. The abstract gives 4,409 clusters and the results 4,823; both are above the figure quoted in clue 11.7.) `[abstract]`
+- **`lee2023`** — Lee, B. D. et al. (2023). Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs. Cell 186, 646-661. (Read through a summarising tool. The abstract gives 4,409 clusters and the results 4,823; both are above the figure quoted in clue 11.7.) `[full text]`
 - **`viroiddb2022`** — {ViroidDB}: a database of viroids and viroid-like circular {RNAs} `[secondary]`
 - **`legendre2018`** — Legendre, M. et al. (2018). Pandoravirus celtis illustrates the microevolution processes at work in the giant Pandoraviridae genomes. Front. Microbiol. 10, 430. (dagger) `[abstract]`
 - **`legiewicz2005`** — Size, constant sequences, and optimal selection `[abstract]`

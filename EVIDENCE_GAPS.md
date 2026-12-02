@@ -331,8 +331,8 @@ How far the best source under each clue was read (the table of Section 19.2a):
 
 | Of 81 clues, the best source is | Count | Of the 6 that discriminate |
 | --- | --- | --- |
-| read in full | 20 | 3 |
-| an abstract | 57 | 3 |
+| read in full | 21 | 3 |
+| an abstract | 56 | 3 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
 | cited, but with no reading level recorded | 2 | 0 |
@@ -428,7 +428,7 @@ Every clue, register record and entry of the index says whether its statement wa
 - **11.6** (found in part). Buried sea-floor microbes divide once in tens to hundreds of years and show minimal genetic diversification over millennia. [Checked against the abstract in version…
   - Against the source: Compared in version 5.23 with the abstract of `starnawski2017`, as the note in the clue records. Found: growth far slower than in culture, and no change in diversity down to sediment more than 5,000 years old. Not in the abstract: any interval between divisions.
 - **11.7** (found in part). Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, about 89 percent show no detectable sequence similarity to any known viroid-like agent.…
-  - Against the source: Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built.
+  - Against the source: Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built. Version 5.170: searched in the open copy of the article…
 - **12.2** (found in part). A subset of obelisks encodes specific variants of the type-III hammerhead ribozyme, in both polarities, while sharing no detectable similarity with viroids or any other…
   - Against the source: Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: "A subset of obelisks includes a variant hammerhead self-cleaving ribozyme", and no detectable similarity to known agents. Not in the abstract: that the variants are of type III, and that they occur in both polarities. Version 5.169: read in the author's manuscript of the Cell article (PMC11949080). Of type III:…
 - **12.7** (found in part). The hammerhead ribozyme occurs sporadically in highly divergent organisms: plant viroids, a newt, schistosomes, cave crickets.

@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.169. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.170. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1271,8 +1271,8 @@ Version 3.8 asked the same question of the clues, where it matters more, and the
 
 | Of 81 clues, the best source is | Count | Of the 6 that discriminate |
 | --- | --- | --- |
-| read in full | 20 | 3 |
-| an abstract | 57 | 3 |
+| read in full | 21 | 3 |
+| an abstract | 56 | 3 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
 | cited, but with no reading level recorded | 2 | 0 |
@@ -1333,7 +1333,7 @@ A reading level is a fact about a source. It says how far the source was read an
 | clue 11.1 | found in part | Compared in version 5.24 with the abstracts of `szathmary2006`, `szathmary1997` and `li2010`. Found: a classification of replicators by whether their heredity is unlimited, and prions that mutate and are selected in cell culture. Not in the abstracts: that prions are named among the replicators with a closed set of states. |
 | clue 11.2 | found in part | Compared in version 5.24 with the abstracts of `gago2009`, retrieved for this comparison, `sanjuan2010` and `drake1991`. Found: a viroid mutation rate of "1/400 per site"; rates for 23 viruses; a rate per genome nearly constant across DNA-based microbes. Not comparable: the count of 50 estimates for 28 entities and their clustering are this paper's own compilation, and its table is not in this document set (Supplement B). Not in the abstract: the 399 nucleotides. |
 | clue 11.6 | found in part | Compared in version 5.23 with the abstract of `starnawski2017`, as the note in the clue records. Found: growth far slower than in culture, and no change in diversity down to sediment more than 5,000 years old. Not in the abstract: any interval between divisions. |
-| clue 11.7 | found in part | Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built. |
+| clue 11.7 | found in part | Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built. **Version 5.170:** searched in the open copy of the article (PMC9911046), not read through. The 90 percent identity of the clusters: found, as 4,823 clusters at 90 percent in the results. The 89 percent: found as two numbers, 10,181 "unrelated to known viroids" of 11,378, which is 89.5 percent. That no tree was built: found as an absence, the only tree being of the protein of the delta antigen. The statement stays *found in part*. |
 | clue 12.2 | found in part | Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: "A subset of obelisks includes a variant hammerhead self-cleaving ribozyme", and no detectable similarity to known agents. Not in the abstract: that the variants are of type III, and that they occur in both polarities. **Version 5.169:** read in the author's manuscript of the Cell article (PMC11949080). Of type III: found, as hits to the Rfam model RF00008 that "slightly differed" from it, so that the authors built a model of their own. Of both polarities: found for some obelisks only, "a bidirectional pair". The statement is therefore still *found in part*. |
 | clue 12.7 | found in part | Compared in version 5.24 with the abstract of `salehiashtiani2001`. Found: sporadic occurrence in highly divergent organisms, among them a newt, schistosomes and cave crickets. The abstract says the ribozyme was found "in a group of RNAs associated with plant viruses", where the clue says plant viroids. |
 
@@ -6135,7 +6135,7 @@ It is not a test of whether anything is young, and not a test of origin. A group
 - [x] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking (version 5.95; again in version 5.164 for the second method)
 - [x] The test run on the chosen group, and the result recorded whichever way it comes out (version 5.96 for the first method, which gave no verdict; version 5.165 for the second: eight of ten readable families nested)
 - [x] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested (version 5.165: stated, and applied to none; 12.2 needs one more step, of what the type III family holds)
-- [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
+- [x] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read (version 5.170: read in its open copy, searched for the words that would say so; it does not: no tree of the circular RNAs and no test of nestedness within a cluster, one tree only, of the HDV antigen homologs as proteins)
 
 #### Caveat
 
@@ -6362,6 +6362,20 @@ Written on 2 December 2026. This is the first of the two routes that version 5.1
 **What this does to the step.** Half of it is done. The obelisk sequences are in hand, free to use, and marked by the authors' own model. What is missing is the same as in version 5.168, the program that aligns them to the hammerhead family, and now also the position of the hammerhead in each. Without a covariance-model aligner the 198 sequences cannot be put into the seed alignment, and the second method needs an alignment. The step stays open and is marked in the working list as waiting on an aligner.
 
 **One thing seen on the way, not read for any result.** That the authors needed a model of their own, because their hits "slightly differed from the reference covariance model", bears on the question this pair would ask. If the obelisk variant were nested inside the type III family, the family's own model would find it as it finds other members; that it found only 23 of them at first, and that the authors then made a new one, says the two groups differ at the level a model sees. It does not say they are unrelated.
+
+#### Whether `lee2023` reports a test of nestedness inside a cluster (version 5.170)
+
+Written on 2 December 2026, for the last step of this question. The article is `lee2023`, read in the copy that PMC holds (PMC9911046, served by the NCBI E-utilities as 200,537 bytes). The text was searched for the words that would show a test of this kind, and the sentences found were read; it was not read through. The file's own licence text says it is available for text mining and fair use, and the open-literature index lists it as Creative Commons Attribution Non-Commercial No-Derivatives, so it is not kept here: its address, size and checksum are in `sources/fulltext/README.md`.
+
+**What it does.** It builds clusters and not a tree of the circular RNAs. "The search yielded 11,378 viroid-like cccRNAs spanning 4,409 species-level clusters" is the abstract's figure. The results give another: "we identified 4,823 ANI90 clusters of which 4,121 did not include any sequences from the reference datasets", counted with the reference sequences, which is why the two differ; the clue that quotes the first was not re-checked against this. The clusters are made by a graph on pairwise identity: "To cluster the viroids based on their pairwise ANI, we build a graph by connecting pairs of sequences where the alignment covers at least 25% of the shorter sequence with 40% identity within the alignment."
+
+**What it does not.** The words *phylogen* and *tree* occur in four and two places, and every one is about a single tree, of the protein of the hepatitis delta antigen and its homologs: "Finally, in the phylogenetic tree of the HDVAg homologs, all previously known sequences formed one compact clade", made by "Maximum likelihood phylogenetic analysis was performed using IQ-TREE". The words *dendrogram* and *nested* do not occur. So the article holds no tree of the circular RNAs, no test of whether likeness inside a cluster is nested, and none of the kind this question asks. The clue's statement that no tree joining the clusters was built is therefore found, as an absence by that search.
+
+**What it says that bears on the question.** Of the delta-like sequences, whose ribozymes it compares to known ones: "Ten putative ribozymes showed the strongest similarity to the HDV ribozyme (HDVR) found in the genome of Faecalibacterium prausnitzii". Then: "The causes of these similarities remain to be investigated; given the small size of the ribozyme, convergence cannot be ruled out." One of the three families named, the *Faecalibacterium* one, is among the eight found nested in version 5.165, and the article raises convergence there without testing it. The two statements do not conflict: the article asks whether these ribozymes resemble that family, and the test asks whether the members of the family resemble each other nested.
+
+**The ratio the clue needs.** The clue says about 89 percent of the 11,378 have no detectable similarity to a known agent. The text gives 10,181 "unrelated to known viroids", which is 89.5 percent of 11,378, found as two numbers and not as a percentage in the text.
+
+**So the last step is done,** with the answer no. Nothing in the published work answers this question for these groups, and a test of it is the one made here.
 
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 

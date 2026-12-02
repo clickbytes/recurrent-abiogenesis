@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.170
+
+| Change | Cut |
+| --- | --- |
+| The last step of the nested-or-flat question is done: the survey of viroid-like circular RNAs that the question started from builds clusters by identity and no tree of the circular RNAs, and does not test whether likeness inside a cluster is nested. Its one tree is of the protein of the delta antigen. It raises convergence for the resemblance of delta-like ribozymes to three known ones, among them a family found nested in version 5.165, and does not test it. The last of the question's original steps is done; the step for the pair of clue 12.2, entered in version 5.166, stays open, waiting on an aligner | neutral |
+| The survey's reading level is raised from an abstract to a full text searched and not read through, which the entry says. The clue that quotes it has its source note extended: the 90 percent identity and the absence of a tree are found, the 89 percent as two numbers; its statement stays *found in part* | neutral |
+
 #### Version 5.169
 
 | Change | Cut |

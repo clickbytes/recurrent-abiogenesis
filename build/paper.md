@@ -4,7 +4,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.169. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.170. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1296,8 +1296,8 @@ Version 3.8 asked the same question of the clues, where it matters more, and the
 
 | Of 81 clues, the best source is | Count | Of the 6 that discriminate |
 | --- | --- | --- |
-| read in full | 20 | 3 |
-| an abstract | 57 | 3 |
+| read in full | 21 | 3 |
+| an abstract | 56 | 3 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
 | cited, but with no reading level recorded | 2 | 0 |
@@ -1358,7 +1358,7 @@ A reading level is a fact about a source. It says how far the source was read an
 | clue 11.1 | found in part | Compared in version 5.24 with the abstracts of `szathmary2006`, `szathmary1997` and `li2010`. Found: a classification of replicators by whether their heredity is unlimited, and prions that mutate and are selected in cell culture. Not in the abstracts: that prions are named among the replicators with a closed set of states. |
 | clue 11.2 | found in part | Compared in version 5.24 with the abstracts of `gago2009`, retrieved for this comparison, `sanjuan2010` and `drake1991`. Found: a viroid mutation rate of "1/400 per site"; rates for 23 viruses; a rate per genome nearly constant across DNA-based microbes. Not comparable: the count of 50 estimates for 28 entities and their clustering are this paper's own compilation, and its table is not in this document set (Supplement B). Not in the abstract: the 399 nucleotides. |
 | clue 11.6 | found in part | Compared in version 5.23 with the abstract of `starnawski2017`, as the note in the clue records. Found: growth far slower than in culture, and no change in diversity down to sediment more than 5,000 years old. Not in the abstract: any interval between divisions. |
-| clue 11.7 | found in part | Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built. |
+| clue 11.7 | found in part | Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built. **Version 5.170:** searched in the open copy of the article (PMC9911046), not read through. The 90 percent identity of the clusters: found, as 4,823 clusters at 90 percent in the results. The 89 percent: found as two numbers, 10,181 "unrelated to known viroids" of 11,378, which is 89.5 percent. That no tree was built: found as an absence, the only tree being of the protein of the delta antigen. The statement stays *found in part*. |
 | clue 12.2 | found in part | Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: "A subset of obelisks includes a variant hammerhead self-cleaving ribozyme", and no detectable similarity to known agents. Not in the abstract: that the variants are of type III, and that they occur in both polarities. **Version 5.169:** read in the author's manuscript of the Cell article (PMC11949080). Of type III: found, as hits to the Rfam model RF00008 that "slightly differed" from it, so that the authors built a model of their own. Of both polarities: found for some obelisks only, "a bidirectional pair". The statement is therefore still *found in part*. |
 | clue 12.7 | found in part | Compared in version 5.24 with the abstract of `salehiashtiani2001`. Found: sporadic occurrence in highly divergent organisms, among them a newt, schistosomes and cave crickets. The abstract says the ribozyme was found "in a group of RNAs associated with plant viruses", where the clue says plant viroids. |
 

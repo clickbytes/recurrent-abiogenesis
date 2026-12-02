@@ -32,7 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 
 ## Against the source
 
-Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built.
+Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built. **Version 5.170:** searched in the open copy of the article (PMC9911046), not read through. The 90 percent identity of the clusters: found, as 4,823 clusters at 90 percent in the results. The 89 percent: found as two numbers, 10,181 "unrelated to known viroids" of 11,378, which is 89.5 percent. That no tree was built: found as an absence, the only tree being of the protein of the delta antigen. The statement stays *found in part*.
 
 ## What would end it
 

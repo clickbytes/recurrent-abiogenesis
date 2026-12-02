@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-135 of 239 steps complete across 49 questions.
+136 of 239 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -650,7 +650,7 @@ Closes when: For one group joined by form, a statement of whether the likeness o
 - [x] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking (version 5.95; again in version 5.164 for the second method)
 - [x] The test run on the chosen group, and the result recorded whichever way it comes out (version 5.96 for the first method, which gave no verdict; version 5.165 for the second: eight of ten readable families nested)
 - [x] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested (version 5.165: stated, and applied to none; 12.2 needs one more step, of what the type III family holds)
-- [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
+- [x] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read (version 5.170: read in its open copy, searched for the words that would say so; it does not: no tree of the circular RNAs and no test of nestedness within a cluster, one tree only, of the HDV antigen homologs as proteins)
 - [ ] The pair of clue 12.2: the hammerheads of obelisks and of viroids aligned together and read by the second method, with the obelisk sequences taken from the source of clue 12.2 and a design written before it is run (entered in version 5.166) (version 5.168: **not doable on this machine as it stands.** None of the programs that align a structured RNA to a covariance model, `cmsearch`, `cmalign`, `cmbuild`, is installed, nor `hmmsearch`, `mafft`, `muscle` or `clustalo`; no obelisk hammerhead sequence or alignment is held in the repository; and the program of the second method needs an alignment as its input. What would complete it: the alignment or the sequences from the supplementary material of the source of clue 12.2, or a covariance-model aligner installed here, which is the author's to choose, since no short script replaces it). **Version 5.169:** the first route was read and half completes the step; see the end of this record)
 
 > ⚠ Short sequences saturate. The mutation rate of a viroid rewrites unconstrained positions within about a thousand rounds of copying (clue 10.1, our estimate), so flat likeness is also what descent leaves after enough time, and a flat result is therefore not evidence of separate origins by itself. That is the same horizon Section 14.1 and Q-011 record, and it is why this question asks about nestedness against a…

@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.170
+
+| Change | Cut |
+| --- | --- |
+| The last step of the nested-or-flat question is done: the survey of viroid-like circular RNAs that the question started from builds clusters by identity and no tree of the circular RNAs, and does not test whether likeness inside a cluster is nested. Its one tree is of the protein of the delta antigen. It raises convergence for the resemblance of delta-like ribozymes to three known ones, among them a family found nested in version 5.165, and does not test it. The last of the question's original steps is done; the step for the pair of clue 12.2, entered in version 5.166, stays open, waiting on an aligner | neutral |
+| The survey's reading level is raised from an abstract to a full text searched and not read through, which the entry says. The clue that quotes it has its source note extended: the 90 percent identity and the absence of a tree are found, the 89 percent as two numbers; its statement stays *found in part* | neutral |
+
 #### Version 5.169
 
 | Change | Cut |
@@ -5758,7 +5765,7 @@ It is not a test of whether anything is young, and not a test of origin. A group
 - [x] The criterion for nested beyond form stated as a number, with what would count as flat, written down before looking (version 5.95; again in version 5.164 for the second method)
 - [x] The test run on the chosen group, and the result recorded whichever way it comes out (version 5.96 for the first method, which gave no verdict; version 5.165 for the second: eight of ten readable families nested)
 - [x] The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested (version 5.165: stated, and applied to none; 12.2 needs one more step, of what the type III family holds)
-- [ ] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
+- [x] Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read (version 5.170: read in its open copy, searched for the words that would say so; it does not: no tree of the circular RNAs and no test of nestedness within a cluster, one tree only, of the HDV antigen homologs as proteins)
 
 #### Caveat
 
@@ -5985,6 +5992,20 @@ Written on 2 December 2026. This is the first of the two routes that version 5.1
 **What this does to the step.** Half of it is done. The obelisk sequences are in hand, free to use, and marked by the authors' own model. What is missing is the same as in version 5.168, the program that aligns them to the hammerhead family, and now also the position of the hammerhead in each. Without a covariance-model aligner the 198 sequences cannot be put into the seed alignment, and the second method needs an alignment. The step stays open and is marked in the working list as waiting on an aligner.
 
 **One thing seen on the way, not read for any result.** That the authors needed a model of their own, because their hits "slightly differed from the reference covariance model", bears on the question this pair would ask. If the obelisk variant were nested inside the type III family, the family's own model would find it as it finds other members; that it found only 23 of them at first, and that the authors then made a new one, says the two groups differ at the level a model sees. It does not say they are unrelated.
+
+#### Whether `lee2023` reports a test of nestedness inside a cluster (version 5.170)
+
+Written on 2 December 2026, for the last step of this question. The article is `lee2023`, read in the copy that PMC holds (PMC9911046, served by the NCBI E-utilities as 200,537 bytes). The text was searched for the words that would show a test of this kind, and the sentences found were read; it was not read through. The file's own licence text says it is available for text mining and fair use, and the open-literature index lists it as Creative Commons Attribution Non-Commercial No-Derivatives, so it is not kept here: its address, size and checksum are in `sources/fulltext/README.md`.
+
+**What it does.** It builds clusters and not a tree of the circular RNAs. "The search yielded 11,378 viroid-like cccRNAs spanning 4,409 species-level clusters" is the abstract's figure. The results give another: "we identified 4,823 ANI90 clusters of which 4,121 did not include any sequences from the reference datasets", counted with the reference sequences, which is why the two differ; the clue that quotes the first was not re-checked against this. The clusters are made by a graph on pairwise identity: "To cluster the viroids based on their pairwise ANI, we build a graph by connecting pairs of sequences where the alignment covers at least 25% of the shorter sequence with 40% identity within the alignment."
+
+**What it does not.** The words *phylogen* and *tree* occur in four and two places, and every one is about a single tree, of the protein of the hepatitis delta antigen and its homologs: "Finally, in the phylogenetic tree of the HDVAg homologs, all previously known sequences formed one compact clade", made by "Maximum likelihood phylogenetic analysis was performed using IQ-TREE". The words *dendrogram* and *nested* do not occur. So the article holds no tree of the circular RNAs, no test of whether likeness inside a cluster is nested, and none of the kind this question asks. The clue's statement that no tree joining the clusters was built is therefore found, as an absence by that search.
+
+**What it says that bears on the question.** Of the delta-like sequences, whose ribozymes it compares to known ones: "Ten putative ribozymes showed the strongest similarity to the HDV ribozyme (HDVR) found in the genome of Faecalibacterium prausnitzii". Then: "The causes of these similarities remain to be investigated; given the small size of the ribozyme, convergence cannot be ruled out." One of the three families named, the *Faecalibacterium* one, is among the eight found nested in version 5.165, and the article raises convergence there without testing it. The two statements do not conflict: the article asks whether these ribozymes resemble that family, and the test asks whether the members of the family resemble each other nested.
+
+**The ratio the clue needs.** The clue says about 89 percent of the 11,378 have no detectable similarity to a known agent. The text gives 10,181 "unrelated to known viroids", which is 89.5 percent of 11,378, found as two numbers and not as a percentage in the text.
+
+**So the last step is done,** with the answer no. Nothing in the published work answers this question for these groups, and a test of it is the one made here.
 
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 
