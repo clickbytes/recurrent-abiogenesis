@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.171. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.172. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1578,7 +1578,7 @@ So the question survives in a form two steps narrower than it was first written:
 
 *Where it stands:* **A first pass is designed in version 5.132, in the section of that version below, on records held since version 5.110.** As this section was first written: Proposed in conversation, not yet written into the manuscript. The 90 percent threshold the paper leans on comes from the taxonomy of viroids and was never calibrated for detecting ancestry. *What would close it:* A threshold sweep: recompute the cluster counts this paper relies on at several identity cutoffs, and report which conclusions survive. Separately, whether a discontinuity exists in the pairwise identity distribution at all. *Caveat:* This cuts both ways and must be reported as such. Morphology under-splits, which strengthens the detectability line but **undermines this paper's own clues that the same forms recur**. Thresholds over-split, which undermines the cluster scatter. Neither direction favours the hypothesis. *Full record: Supplement L.*
 
-**Q14. Could origination happen deep in the crust, with slow transport explaining the geography?** *Status: proposed.*
+**Q14. Could origination happen deep in the crust, with slow transport explaining the geography?** *Status: open.*
 
 *Where it stands:* Proposed in conversation. Its distinguishing feature is that it supplies a clock: transit time bounds the age of a lineage independently of molecular clocks. It also competes with the designed experiment of Section 20, which looks in biosphere debris rather than in the deep crust, and that fork should be stated rather than hidden. *What would close it:* A depth gradient in unplaceable sequence, and a biogeography that follows flow paths rather than chance. *Caveat:* **Continental deep fracture water cannot be the venue**: water isolated for hundreds of millions of years transports nothing, so that part of the deep biosphere is compartmentalised rather than a conveyor. Oceanic crust with ridge-flank circulation is the candidate. The paper's clue about a bacterium identical across three continents is continental and therefore does **not** support this mechanism. *Full record: Supplement L.*
 
@@ -3808,7 +3808,7 @@ Run on 2 December 2026 after the design and the expectations of version 5.132 we
 
 ### Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-05, T-07
+**Status:** open · **Needs:** data · **Threads:** T-05, T-07
 
 #### What would close it
 
@@ -3820,13 +3820,29 @@ Proposed in conversation. Its distinguishing feature is that it supplies a clock
 
 #### Steps
 
-- [ ] Depth gradient tested on existing drilling data
-- [ ] Flow-path biogeography tested: the same lineage in sites sharing a path, absent from sites that do not share one
-- [ ] Isolation age against divergence from surface relatives
+- [ ] Depth gradient tested on existing drilling data (version 5.172: not reported in the abstracts of a pass of 31 records; would have to be made on drilling reads)
+- [ ] Flow-path biogeography tested: the same lineage in sites sharing a path, absent from sites that do not share one (version 5.172: two abstracts bear in part, one for connectivity and one for isolation; neither tests it)
+- [ ] Isolation age against divergence from surface relatives (version 5.172: one bacterium, whose authors allow isolation for hundreds of millions of years with little change, or dispersal by spores; no divergence from a surface relative in the abstracts)
 
 #### Caveat
 
 **Continental deep fracture water cannot be the venue**: water isolated for hundreds of millions of years transports nothing, so that part of the deep biosphere is compartmentalised rather than a conveyor. Oceanic crust with ridge-flank circulation is the candidate. The paper's clue about a bacterium identical across three continents is continental and therefore does **not** support this mechanism.
+
+#### The literature pass, from abstracts (version 5.172)
+
+Written on 2 December 2026. This question had no literature pass of its own; its three steps are tests on data, and this pass asks only whether any of them has already been made and reported.
+
+**The queries.** Six, fixed before any was run, each confined to abstracts, sent to the Europe PMC open API, journals only, each in the service's own order and ordered by citations, the first ten records of each kept; 31 different records, in `sources/abstracts/q014-2026-12-02.json`. They find 2, 2, 9, 4, 13 and 1 records: on a depth gradient of unclassified sequence in the deep sea or the deep biosphere; on ridge-flank crust, microbes and flow paths; on fractures in the deep subsurface and the age of their waters; on the bacterium *Desulforudis* and its isolation; on basaltic crust, community and depth; and on candidate phyla in the deep subsurface by depth. The terms are in the file. A query written in the abstracts' own words returns few records, and that is a limit of what was searched.
+
+**Step 1, a depth gradient of unplaceable sequence, tested on existing drilling data.** Not found. Two of the 31 abstracts mention unclassified sequence at all: `wu2016`, "The populations were dominated by Proteobacteria, Candidate divisions, unclassified archaea and unclassified bacteria.", of three aquifers of contrasting age and not of a gradient, and `lopezfernandez2018`, where "The main identified microbial phyla in the groundwaters were Gammaproteobacteria, unclassified sequences" beside a finding that cell numbers fall with depth: "Decreasing microbial cell numbers positively correlated with depth." Neither reports the share of unplaceable sequence against depth. The others report cells by depth, and these are against a simple gradient of cells: `jorgensen2016`, "the number of cells is relatively stable at ~10(4) per gram of rock irrespectively of sampling site and depth", and `dutta2018`, "Quantitative PCR indicates a depth independent distribution of microorganisms predominated by bacteria." The step is therefore untouched by the abstracts, and would have to be made on the reads of drilling projects.
+
+**Step 2, flow-path biogeography.** One abstract bears, partly. `jungbluth2013`: "microbial communities retrieved from different CORKs (1026B and 1301A) nearly a decade apart shared major community members, consistent with hydrogeological connectivity", where the same paper finds the community changing from year to year: "the deep subsurface microbial community was temporally dynamic". And the opposite, in the continental basalt and granite of India: "Lack of shared operational taxonomic units and distinct clustering of major taxa indicate possible community isolation." (`dutta2018`). Neither tests the same lineage in sites that share a path and its absence from sites that do not. `edwards2012` offers a framework that this test could use: "three governing conditions that help to determine the nature of subseafloor biomes: crustal age, extent of fluid flow, and thermal state".
+
+**Step 3, isolation age against divergence from surface relatives.** One bacterium bears on it, and its authors state the two readings themselves. *Desulforudis audaxviator* was found as 99.9 percent of the community of a fracture at 2.8 km (`chivian2008`: "composes >99.9% of the microorganisms inhabiting the fluid phase of this particular fracture"). An isolate from Siberia was compared with the genome from South Africa: "Two genomes harbored <800 single-nucleotide polymorphisms and had nearly identical CRISPR loci." The authors give two accounts: "We suggest that spores with the gas vesicles may facilitate global distribution of CDA followed by colonization of suitable subsurface environments. Alternatively, a slow evolution rate in the deep subsurface could result in high genetic similarity of CDA populations at two sites spatially separated for hundreds of millions of years." (`karnachuk2019`). In 2026 four strains from boreholes in Western Siberia "separated by hundreds of kilometres" have "average nucleotide sequence identity (ANI) values above 99.9%" (`karnachuk2026`). No divergence from a surface relative is given in these abstracts, and the isolation age is a possibility their authors name and do not date.
+
+**What this does to the question.** The caveat of this record says that this bacterium, found across three continents, does not support the mechanism the question proposes, and the abstracts bear that out in one respect only: their authors allow the reading of isolation for hundreds of millions of years with little change, which would make the divergence of a deep lineage a poor clock of its isolation, and also the reading of dispersal by spores. The question supplies a clock, transit time, independent of molecular clocks. Neither reading gives it a figure.
+
+**What the pass cannot show.** Every statement is an abstract's, from a search whose queries were narrow. It finds no test of the three steps and does not show that none exists. The fork with the designed experiment of Section 20 is as it was.
 
 ### Q-015 · Does the number of distinct architectures saturate while sequence families keep growing?
 

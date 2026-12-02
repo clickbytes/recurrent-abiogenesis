@@ -1,0 +1,762 @@
+{
+  "date": "2026-12-02",
+  "service": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "page_size": 10,
+  "restricted_to": "SRC:MED",
+  "runs": [
+    {
+      "sort": "the service's own order",
+      "queries": [
+        {
+          "query": "(ABSTRACT:subseafloor OR ABSTRACT:\"deep biosphere\") AND (ABSTRACT:unclassified OR ABSTRACT:unassigned OR ABSTRACT:\"novel lineages\" OR ABSTRACT:\"uncultured\") AND ABSTRACT:depth AND (ABSTRACT:\"16S\" OR ABSTRACT:metagenom*)",
+          "hit_count": 2,
+          "records": [
+            {
+              "title": "Depth and Dissolved Organic Carbon Shape Microbial Communities in Surface Influenced but Not Ancient Saline Terrestrial Aquifers.",
+              "authors": "Lopez-Fernandez M, Åström M, Bertilsson S, Dopson M.",
+              "journal": "Frontiers in microbiology",
+              "year": "2018",
+              "doi": "10.3389/fmicb.2018.02880",
+              "pmid": "30538690",
+              "pmcid": "PMC6277548",
+              "cited_by": 22,
+              "open_access": "Y",
+              "abstract": "The continental deep biosphere is suggested to contain a substantial fraction of the earth's total biomass and microorganisms inhabiting this environment likely have a substantial impact on biogeochemical cycles. However, the deep microbial community is still largely unknown and can be influenced by parameters such as temperature, pressure, water residence times, and chemistry of the waters. In this study, 21 boreholes representing a range of deep continental groundwaters from the Äspö Hard Rock Laboratory were subjected to high-throughput 16S rRNA gene sequencing to characterize how the different water types influence the microbial communities. Geochemical parameters showed the stability of the waters and allowed their classification into three groups. These were (i) waters influenced by infiltration from the Baltic Sea with a \"modern marine (MM)\" signature, (ii) a \"thoroughly mixed (TM)\" water containing groundwaters of several origins, and (iii) deep \"old saline (OS)\" waters. Decreasing microbial cell numbers positively correlated with depth. In addition, there was a stronger positive correlation between increased cell numbers and dissolved organic carbon for the MM compared to the OS waters. This supported that the MM waters depend on organic carbon infiltration from the Baltic Sea while the ancient saline waters were fed by \"geogases\" such as carbon dioxide and hydrogen. The 16S rRNA gene relative abundance of the studied groundwaters revealed different microbial community compositions. Interestingly, the TM water showed the highest dissimilarity compared to the other two water types, potentially due to the several contrasting water types contributing to this groundwater. The main identified microbial phyla in the groundwaters were Gammaproteobacteria, unclassified sequences, Campylobacterota (formerly Epsilonproteobacteria), Patescibacteria, Deltaproteobacteria, and Alphaproteobacteria. Many of these taxa are suggested to mediate ferric iron and nitrate reduction, especially in the MM waters. This indicated that nitrate reduction may be a neglected but important process in the deep continental biosphere. In addition to the high number of unclassified sequences, almost 50% of the identified phyla were archaeal or bacterial candidate phyla. The percentage of unknown and candidate phyla increased with depth, pointing to the importance and necessity of further studies to characterize deep biosphere microbial populations."
+            },
+            {
+              "title": "Microbial metagenomes from three aquifers in the Fennoscandian shield terrestrial deep biosphere reveal metabolic partitioning among populations.",
+              "authors": "Wu X, Holmfeldt K, Hubalek V, Lundin D, Åström M, Bertilsson S, Dopson M.",
+              "journal": "The ISME journal",
+              "year": "2016",
+              "doi": "10.1038/ismej.2015.185",
+              "pmid": "26484735",
+              "pmcid": "PMC5029217",
+              "cited_by": 76,
+              "open_access": "Y",
+              "abstract": "Microorganisms in the terrestrial deep biosphere host up to 20% of the earth's biomass and are suggested to be sustained by the gases hydrogen and carbon dioxide. A metagenome analysis of three deep subsurface water types of contrasting age (from <20 to several thousand years) and depth (171 to 448 m) revealed phylogenetically distinct microbial community subsets that either passed or were retained by a 0.22 μm filter. Such cells of <0.22 μm would have been overlooked in previous studies relying on membrane capture. Metagenomes from the three water types were used for reconstruction of 69 distinct microbial genomes, each with >86% coverage. The populations were dominated by Proteobacteria, Candidate divisions, unclassified archaea and unclassified bacteria. The estimated genome sizes of the <0.22 μm populations were generally smaller than their phylogenetically closest relatives, suggesting that small dimensions along with a reduced genome size may be adaptations to oligotrophy. Shallow 'modern marine' water showed community members with a predominantly heterotrophic lifestyle. In contrast, the deeper, 'old saline' water adhered more closely to the current paradigm of a hydrogen-driven deep biosphere. The data were finally used to create a combined metabolic model of the deep terrestrial biosphere microbial community."
+            }
+          ]
+        },
+        {
+          "query": "ABSTRACT:\"ridge flank\" AND ABSTRACT:crust AND (ABSTRACT:microbial OR ABSTRACT:microbes) AND (ABSTRACT:biogeography OR ABSTRACT:\"fluid flow\" OR ABSTRACT:\"flow path\" OR ABSTRACT:\"fluid flow path\")",
+          "hit_count": 2,
+          "records": [
+            {
+              "title": "Palagonitization of Basalt Glass in the Flanks of Mid-Ocean Ridges: Implications for the Bioenergetics of Oceanic Intracrustal Ecosystems.",
+              "authors": "Türke A, Nakamura K, Bach W.",
+              "journal": "Astrobiology",
+              "year": "2015",
+              "doi": "10.1089/ast.2014.1255",
+              "pmid": "26426282",
+              "pmcid": null,
+              "cited_by": 9,
+              "open_access": "N",
+              "abstract": "When basalt is exposed to oxygenated aqueous solutions, rims of palagonite form along fractures at the expense of glass. We employed electron microprobe and laser ablation inductively coupled plasma mass spectrometry (LA-ICP-MS) analyses of fresh glass and adjacent palagonite crusts to determine the geochemical changes involved in palagonite formation. Samples were retrieved from drill cores taken in the North Pond Area, located on the western flank of the Mid-Atlantic Ridge at 22°45'N and 46°05'W. We also analyzed whole rock powders to determine the overall crust-seawater exchange in a young ridge flank. Radioactive elements are enriched in palagonite relative to fresh glass, reaching concentrations where radiolytic production of molecular hydrogen (H2) may be a significant energy source. Based on these results, we hypothesize that microbial ecosystems in ridge flank habitats undergo a transition in the principal energy carrier, fueling carbon fixation from Fe oxidation in very young crust to H2 consumption in older crust. Unless the H2 is swept away by rapid fluid flow (i.e., in young flanks), it may easily accumulate to levels high enough to support chemolithoautotrophic life. In older flanks, crustal sealing and sediment accumulation have slowed down seawater circulation, and the significance of radiolytically produced H2 for catalytic energy supply is expected to increase greatly. Similar habitats on other planetary surfaces are theoretically possible, as accumulation of radiolytically produced hydrogen merely requires the presence of H2O molecules and a porous medium, from which the hydrogen is not lost."
+            },
+            {
+              "title": "The deep subsurface biosphere in igneous ocean crust: frontier habitats for microbiological exploration.",
+              "authors": "Edwards KJ, Fisher AT, Wheat CG.",
+              "journal": "Frontiers in microbiology",
+              "year": "2012",
+              "doi": "10.3389/fmicb.2012.00008",
+              "pmid": "22347212",
+              "pmcid": "PMC3271274",
+              "cited_by": 37,
+              "open_access": "Y",
+              "abstract": "We discuss ridge flank environments in the ocean crust as habitats for subseafloor microbial life. Oceanic ridge flanks, areas far from the magmatic and tectonic influence of seafloor spreading, comprise one of the largest and least explored microbial habitats on the planet. We describe the nature of selected ridge flank crustal environments, and present a framework for delineating a continuum of conditions and processes that are likely to be important for defining subseafloor microbial \"provinces.\" The basis for this framework is three governing conditions that help to determine the nature of subseafloor biomes: crustal age, extent of fluid flow, and thermal state. We present a brief overview of subseafloor conditions, within the context of these three characteristics, for five field sites where microbial studies have been done, are underway, or have been proposed. Technical challenges remain and likely will limit progress in studies of microbial ridge flank ecosystems, which is why it is vital to select and design future studies so as to leverage as much general understanding as possible from work focused at a small number of sites. A characterization framework such that as presented in this paper, perhaps including alternative or additional physical or chemical characteristics, is essential for achieving the greatest benefit from multidisciplinary microbial investigations of oceanic ridge flanks."
+            }
+          ]
+        },
+        {
+          "query": "ABSTRACT:\"deep subsurface\" AND ABSTRACT:fracture AND (ABSTRACT:\"groundwater age\" OR ABSTRACT:\"residence time\" OR ABSTRACT:\"isolated for\" OR ABSTRACT:\"million years\") AND (ABSTRACT:microbial OR ABSTRACT:microbes OR ABSTRACT:bacteria)",
+          "hit_count": 9,
+          "records": [
+            {
+              "title": "Deep terrestrial indigenous microbial community dominated by &lt;i&gt;Candidatus&lt;/i&gt; Frackibacter.",
+              "authors": "Ford SE, Slater GF, Engel K, Warr O, Lollar GS, Brady A, Neufeld JD, Lollar BS.",
+              "journal": "Communications earth & environment",
+              "year": "2024",
+              "doi": "10.1038/s43247-024-01966-8",
+              "pmid": "39742000",
+              "pmcid": "PMC11683007",
+              "cited_by": 7,
+              "open_access": "Y",
+              "abstract": "Characterizing deep subsurface microbial communities informs our understanding of Earth's biogeochemistry as well as the search for life beyond the Earth. Here we characterized microbial communities within the Kidd Creek Observatory subsurface fracture water system with mean residence times of hundreds of millions to over one billion years. 16S rRNA analysis revealed that biosamplers well isolated from the mine environment were dominated by a putatively anaerobic and halophilic bacterial species from the <i>Halobacteroidaceae</i> family, <i>Candidatus</i> Frackibacter. Contrastingly, biosamplers and biofilms exposed to the mine environment contained aerobic <i>Sphingomonas</i> taxa. δ<sup>13</sup>C values of phospholipid fatty acids and putative functional predictions derived from 16S rRNA gene profiles, imply <i>Candidatus</i> Frackibacter may use carbon derived from ancient carbon-rich layers common in these systems. These results indicate that <i>Candidatus</i> Frackibacter is not unique to hydraulically fracked sedimentary basins but rather may be indigenous to a wide range of deep, saline groundwaters hosted in carbon-rich rocks."
+            },
+            {
+              "title": "A metagenomic view of novel microbial and metabolic diversity found within the deep terrestrial biosphere at DeMMO: A microbial observatory in South Dakota, USA.",
+              "authors": "Momper L, Casar CP, Osburn MR.",
+              "journal": "Environmental microbiology",
+              "year": "2023",
+              "doi": "10.1111/1462-2920.16543",
+              "pmid": "37964716",
+              "pmcid": null,
+              "cited_by": 16,
+              "open_access": "N",
+              "abstract": "The deep terrestrial subsurface is a large and diverse microbial habitat and vast repository of biomass. However, in relation to its size and physical heterogeneity we have limited understanding of taxonomic and metabolic diversity in this realm. Here we present a detailed metagenomic analysis of samples from the Deep Mine Microbial Observatory (DeMMO) spanning depths from the surface to 1.5 km into the crust. From eight geochemically and spatially distinct fluid samples we reconstructed ~600 partial to near-complete metagenome-assembled genomes (MAGs), representing 50 distinct phyla and including 18 candidate phyla. These novel clades include members of the candidate phyla radiation, two new MAGs from OLB16, a phylum originally identified in DeMMO fluids and for which only one other MAG is currently available, and new MAGs from the Eisenbacteria, Omnitrophota, and Edwardsbacteria. We find that microbes spanning this expansive phylogenetic diversity and physical subsurface space gain a competitive edge by maintaining a wide variety of functional pathways, are often capable of numerous dissimilatory energy metabolisms and poised to take advantage of nutrients as they become available in isolated fracture fluids. Our results support and expand on emerging themes of tight nutrient cycling and genomic plasticity in deep subsurface biosphere taxa."
+            },
+            {
+              "title": "Novel Microbial Groups Drive Productivity in an Archean Iron Formation.",
+              "authors": "Sheik CS, Badalamenti JP, Telling J, Hsu D, Alexander SC, Bond DR, Gralnick JA, Lollar BS, Toner BM.",
+              "journal": "Frontiers in microbiology",
+              "year": "2021",
+              "doi": "10.3389/fmicb.2021.627595",
+              "pmid": "33859627",
+              "pmcid": "PMC8042283",
+              "cited_by": 15,
+              "open_access": "Y",
+              "abstract": "Deep subsurface environments are decoupled from Earth's surface processes yet diverse, active, and abundant microbial communities thrive in these isolated environments. Microbes inhabiting the deep biosphere face unique challenges such as electron donor/acceptor limitations, pore space/fracture network limitations, and isolation from other microbes within the formation. Of the few systems that have been characterized, it is apparent that nutrient limitations likely facilitate diverse microbe-microbe interactions (i.e., syntrophic, symbiotic, or parasitic) and that these interactions drive biogeochemical cycling of major elements. Here we describe microbial communities living in low temperature, chemically reduced brines at the Soudan Underground Mine State Park, United States. The Soudan Iron mine intersects a massive hematite formation at the southern extent of the Canadian Shield. Fractured rock aquifer brines continuously flow from exploratory boreholes drilled circa 1960 and are enriched in deuterium compared to the global meteoric values, indicating brines have had little contact with surface derived waters, and continually degas low molecular weight hydrocarbons C<sub>1</sub>-C<sub>4</sub>. Microbial enrichments suggest that once brines exit the boreholes, oxidation of the hydrocarbons occur. Amplicon sequencing show these borehole communities are low in diversity and dominated by Firmicute and Proteobacteria phyla. From the metagenome assemblies, we recovered approximately thirty genomes with estimated completion over 50%. Analysis of genome taxonomy generally followed the amplicon data, and highlights that several of the genomes represent novel families and genera. Metabolic reconstruction shows two carbon-fixation pathways were dominant, the Wood-Ljungdahl (acetogenesis) and Calvin-Benson-Bassham (via RuBisCo), indicating that inorganic carbon likely enters into the microbial foodweb with differing carbon fractionation potentials. Interestingly, methanogenesis is likely driven by <i>Methanolobus</i> and suggests cycling of methylated compounds and not H<sub>2</sub>/CO<sub>2</sub> or acetate. Furthermore, the abundance of sulfate in brines suggests cryptic sulfur cycling may occur, as we detect possible sulfate reducing and thiosulfate oxidizing microorganisms. Finally, a majority of the microorganisms identified contain genes that would allow them to participate in several element cycles, highlighting that in these deep isolated systems metabolic flexibility may be an important life history trait."
+            },
+            {
+              "title": "Deep Microbial Colonization in Saponite-Bearing Fractures in Aged Basaltic Crust: Implications for Subsurface Life on Mars.",
+              "authors": "Sueoka Y, Yamashita S, Kouduka M, Suzuki Y.",
+              "journal": "Frontiers in microbiology",
+              "year": "2019",
+              "doi": "10.3389/fmicb.2019.02793",
+              "pmid": "31866969",
+              "pmcid": "PMC6906187",
+              "cited_by": 5,
+              "open_access": "Y",
+              "abstract": "One of the most promising planetary bodies that might harbor extraterrestrial life is Mars, given the presence of liquid water in the deep subsurface. The upper crust of Mars is mainly composed of >3.7-billion-year-old basaltic lava where heat-driven fluid circulation is negligible. The analogous crustal environment to the Martian subsurface is found in the Earth's oceanic crust composed of basaltic lava. The basaltic crust tends to cool down for 10-20-million-years after formation. However, microbial life in old cold basaltic lava is largely unknown even in the Earth's oceanic crust, because the lack of vigorous circulation prevents sampling of pristine crustal fluid from boreholes. Alternatively, it is important to investigate deep microbial life using pristine drill cores obtained from basaltic lava. We investigated a basaltic rock core sample with mineral-filled fractures drilled during Integral Ocean Drilling Project Expedition 329 that targeted 104-million-year-old oceanic crust. Mineralogical characterizations of fracture-infilling minerals revealed that fractures/veins were filled with Mg-rich smectite called saponite and calcium carbonate. The organic carbon content from the saponite-rich clay fraction in the core sample was 23 times higher than that from the bulk counterpart, which appears to be sufficient to supply energy and carbon sources to saponite-hosted life. Furthermore, a newly developed method to detect microbial cells in a thin-section of the saponite-bearing fracture revealed the dense colonization of SYBR-Green-I stained microbial cells spatially associated with saponite. These results suggest that the presence of saponite in old cold basaltic crust is favorable for microbial life. In addition to carbonaceous chondrite, saponite is a common product of low-temperature reactions between water and mafic minerals on Earth and Mars. It is therefore expected that deep saponite-bearing fractures could host extant life and/or the past life on Mars."
+            },
+            {
+              "title": "CO<sub>2</sub> and carbonate as substrate for the activation of the microbial community in 180 m deep bedrock fracture fluid of Outokumpu Deep Drill Hole, Finland.",
+              "authors": "Bomberg M, Raulio M, Jylhä S, Mueller CW, Höschen C, Rajala P, Purkamo L, Kietäväinen R, Ahonen L, Itävaara M.",
+              "journal": "AIMS microbiology",
+              "year": "2017",
+              "doi": "10.3934/microbiol.2017.4.846",
+              "pmid": "31294193",
+              "pmcid": "PMC6604968",
+              "cited_by": 7,
+              "open_access": "Y",
+              "abstract": "Microbial communities in deep subsurface environments comprise a large portion of Earth's biomass, but the metabolic activities in these habitats are largely unknown. Here the effect of CO<sub>2</sub> and carbonate on the microbial community of an isolated groundwater fracture zone at 180 m depth of the Outokumpu Deep Scientific Drill Hole (Finland) was tested. Outokumpu groundwater at 180 m depth contains approximately 0.45 L L<sup>-1</sup> dissolved gas of which methane contributes 76%. CO<sub>2</sub>, on the other hand, is scarce. The number of microbial cells with intracellular activity in the groundwater was low when examined with redox staining. Fluorescence Assisted Cell Sorting (FACS) analyses indicated that only 1% of the microbial community stained active with the redox sensing dye in the untreated groundwater after 4 weeks of starvation. However, carbon substrate and sulfate addition increased the abundance of fluorescent cells up to 7%. CO<sub>2</sub> and CO<sub>2</sub> + sulfate activated the greatest number of microbes, especially increasing the abundance of <i>Pseudomonas</i> sp., which otherwise was present at only low abundance in Outokumpu. Over longer exposure time (2 months) up to 50% of the bacterial cells in the groundwater were shown to incorporate inorganic carbon from carbonate into biomass. Carbon recapture is an important feature in this ecosystem since it may decrease the rate of carbon loss in form of CO<sub>2</sub> released from cellular processes."
+            },
+            {
+              "title": "Reactivation of Deep Subsurface Microbial Community in Response to Methane or Methanol Amendment.",
+              "authors": "Rajala P, Bomberg M.",
+              "journal": "Frontiers in microbiology",
+              "year": "2017",
+              "doi": "10.3389/fmicb.2017.00431",
+              "pmid": "28367144",
+              "pmcid": "PMC5355647",
+              "cited_by": 13,
+              "open_access": "Y",
+              "abstract": "Microbial communities in deep subsurface environments comprise a large portion of Earth's biomass, but the microbial activity in these habitats is largely unknown. Here, we studied how microorganisms from two isolated groundwater fractures at 180 and 500 m depths of the Outokumpu Deep Drillhole (Finland) responded to methane or methanol amendment, in the presence or absence of sulfate as an additional electron acceptor. Methane is a plausible intermediate in the deep subsurface carbon cycle, and electron acceptors such as sulfate are critical components for oxidation processes. In fact, the majority of the available carbon in the Outokumpu deep biosphere is present as methane. Methanol is an intermediate of methane oxidation, but may also be produced through degradation of organic matter. The fracture fluid samples were incubated <i>in vitro</i> with methane or methanol in the presence or absence of sulfate as electron acceptor. The metabolic response of microbial communities was measured by staining the microbial cells with fluorescent redox sensitive dye combined with flow cytometry, and DNA or cDNA-derived amplicon sequencing. The microbial community of the fracture zone at the 180 m depth was originally considerably more respiratory active and 10-fold more numerous (10<sup>5</sup> cells ml<sup>-1</sup> at 180 m depth and 10<sup>4</sup> cells ml<sup>-1</sup> at 500 m depth) than the community of the fracture zone at the 500 m. However, the dormant microbial community at the 500 m depth rapidly reactivated their transcription and respiration systems in the presence of methane or methanol, whereas in the shallower fracture zone only a small sub-population was able to utilize the newly available carbon source. In addition, the composition of substrate activated microbial communities differed at both depths from original microbial communities. The results demonstrate that OTUs representing minor groups of the total microbial communities play an important role when microbial communities face changes in environmental conditions."
+            },
+            {
+              "title": "Rapid Reactivation of Deep Subsurface Microbes in the Presence of C-1 Compounds.",
+              "authors": "Rajala P, Bomberg M, Kietäväinen R, Kukkonen I, Ahonen L, Nyyssönen M, Itävaara M.",
+              "journal": "Microorganisms",
+              "year": "2015",
+              "doi": "10.3390/microorganisms3010017",
+              "pmid": "27682076",
+              "pmcid": "PMC5023232",
+              "cited_by": 24,
+              "open_access": "Y",
+              "abstract": "Microorganisms in the deep biosphere are believed to conduct little metabolic activity due to low nutrient availability in these environments. However, destructive penetration to long-isolated bedrock environments during construction of underground waste repositories can lead to increased nutrient availability and potentially affect the long-term stability of the repository systems, Here, we studied how microorganisms present in fracture fluid from a depth of 500 m in Outokumpu, Finland, respond to simple carbon compounds (C-1 compounds) in the presence or absence of sulphate as an electron acceptor. C-1 compounds such as methane and methanol are important intermediates in the deep subsurface carbon cycle, and electron acceptors such as sulphate are critical components of oxidation processes. Fracture fluid samples were incubated in vitro with either methane or methanol in the presence or absence of sulphate as an electron acceptor. Metabolic response was measured by staining the microbial cells with fluorescent dyes that indicate metabolic activity and transcriptional response with RT-qPCR. Our results show that deep subsurface microbes exist in dormant states but rapidly reactivate their transcription and respiration systems in the presence of C-1 substrates, particularly methane. Microbial activity was further enhanced by the addition of sulphate as an electron acceptor. Sulphate- and nitrate-reducing microbes were particularly responsive to the addition of C-1 compounds and sulphate. These taxa are common in deep biosphere environments and may be affected by conditions disturbed by bedrock intrusion, as from drilling and excavation for long-term storage of hazardous waste."
+            },
+            {
+              "title": "Revealing the unexplored fungal communities in deep groundwater of crystalline bedrock fracture zones in Olkiluoto, Finland.",
+              "authors": "Sohlberg E, Bomberg M, Miettinen H, Nyyssönen M, Salavirta H, Vikman M, Itävaara M.",
+              "journal": "Frontiers in microbiology",
+              "year": "2015",
+              "doi": "10.3389/fmicb.2015.00573",
+              "pmid": "26106376",
+              "pmcid": "PMC4460562",
+              "cited_by": 36,
+              "open_access": "Y",
+              "abstract": "The diversity and functional role of fungi, one of the ecologically most important groups of eukaryotic microorganisms, remains largely unknown in deep biosphere environments. In this study we investigated fungal communities in packer-isolated bedrock fractures in Olkiluoto, Finland at depths ranging from 296 to 798 m below surface level. DNA- and cDNA-based high-throughput amplicon sequencing analysis of the fungal internal transcribed spacer (ITS) gene markers was used to examine the total fungal diversity and to identify the active members in deep fracture zones at different depths. Results showed that fungi were present in fracture zones at all depths and fungal diversity was higher than expected. Most of the observed fungal sequences belonged to the phylum Ascomycota. Phyla Basidiomycota and Chytridiomycota were only represented as a minor part of the fungal community. Dominating fungal classes in the deep bedrock aquifers were Sordariomycetes, Eurotiomycetes, and Dothideomycetes from the Ascomycota phylum and classes Microbotryomycetes and Tremellomycetes from the Basidiomycota phylum, which are the most frequently detected fungal taxa reported also from deep sea environments. In addition some fungal sequences represented potentially novel fungal species. Active fungi were detected in most of the fracture zones, which proves that fungi are able to maintain cellular activity in these oligotrophic conditions. Possible roles of fungi and their origin in deep bedrock groundwater can only be speculated in the light of current knowledge but some species may be specifically adapted to deep subsurface environment and may play important roles in the utilization and recycling of nutrients and thus sustaining the deep subsurface microbial community."
+            },
+            {
+              "title": "Dissecting the deep biosphere: retrieving authentic microbial communities from packer-isolated deep crystalline bedrock fracture zones.",
+              "authors": "Purkamo L, Bomberg M, Nyyssönen M, Kukkonen I, Ahonen L, Kietäväinen R, Itävaara M.",
+              "journal": "FEMS microbiology ecology",
+              "year": "2013",
+              "doi": "10.1111/1574-6941.12126",
+              "pmid": "23560597",
+              "pmcid": null,
+              "cited_by": 34,
+              "open_access": "N",
+              "abstract": "Deep fracture zones in Finnish crystalline bedrock have been isolated for long, the oldest fluids being tens of millions of years old. To accurately measure the native microbial diversity in fracture-zone fluids, water samples were obtained by isolating the borehole fraction spanning a deep subsurface aquifer fracture zone with inflatable packers (500 and 967 m) or by pumping fluids directly from the fracture zone. Sampling frequency was examined to establish the time required for the space between packers to be flushed and replaced by indigenous fracture fluids. Chemical parameters of the fluid were monitored continuously, and samples were taken at three points during the flushing process. Microbial communities were characterized by comparison of 16S ribosomal genes and transcripts and quantification of dsrB (dissimilatory sulfate reduction) gene. Results suggest that fracture-zones host microbial communities with fewer cells and lower diversity than those in the drill hole prior to flushing. In addition, each fracture zone showed a community composition distinct from that inhabiting the drill hole at corresponding depth. The highest diversity was detected from the 967-m fracture zone. We conclude that the applied packer method can successfully isolate and sample authentic microbial fracture-zone communities of deep bedrock environments."
+            }
+          ]
+        },
+        {
+          "query": "ABSTRACT:Desulforudis AND (ABSTRACT:isolated OR ABSTRACT:isolation) AND (ABSTRACT:divergence OR ABSTRACT:genome OR ABSTRACT:population)",
+          "hit_count": 4,
+          "records": [
+            {
+              "title": "A Novel Slowly Evolving Lineage of the Desulforudis Clade From the Deep Subsurface.",
+              "authors": "Karnachuk OV, Lukina AP, Avakyan MR, Panova IA, Kadnikov VV, Beletsky AV, Mardanov AV, Novikov AA, Scherbakova VA, Ravin NV.",
+              "journal": "Environmental microbiology",
+              "year": "2026",
+              "doi": "10.1111/1462-2920.70293",
+              "pmid": "41917792",
+              "pmcid": null,
+              "cited_by": 1,
+              "open_access": "N",
+              "abstract": "Endemic to the deep subsurface biosphere sulphate-reducing 'Desulforudis audaxviator' has been called a living microbial fossil due to the high nucleotide sequence identity of its genomes across continents. Evolutionary stasis of this bacterium was established based on the analysis of metagenome assembled genomes, single cell genomes and a single axenic culture. The lack of high-quality reference genomes necessitates efforts to cultivate and isolate pure cultures that could shed light on the hypothetical slow evolution of Desulforudis-clade bacteria deep underground. Molecular signatures demonstrated the presence of Desulforudis-like phylotypes in subsurface environments worldwide. Here we report the isolation of four novel strains of the Desulforudis-clade, all belonging to Desulfosceptrum tomskiensis gen. nov. sp. nov. Four strains of the new species were isolated from deep boreholes in Western Siberia, separated by hundreds of kilometres. Genome comparisons revealed minimal differences between these strains, with average nucleotide sequence identity (ANI) values above 99.9%, low number of SNPs, and near-identical CRISPRs. The bacterium, together with Desulforudis audaxviator BYF<sup>T</sup> gen. nov. sp. nov., deposited in international culture collections, provides a bases for understanding the slow evolution of Bacillota endemic to the deep biosphere."
+            },
+            {
+              "title": "Candidatus Desulforudis audaxviator dominates a 975 m deep groundwater community in central Sweden.",
+              "authors": "Westmeijer G, van Dam F, Kietäväinen R, González-Rosales C, Bertilsson S, Drake H, Dopson M.",
+              "journal": "Communications biology",
+              "year": "2024",
+              "doi": "10.1038/s42003-024-07027-2",
+              "pmid": "39406897",
+              "pmcid": "PMC11480212",
+              "cited_by": 6,
+              "open_access": "Y",
+              "abstract": "The continental bedrock contains groundwater-bearing fractures that are home to microbial populations that are vital in mediating the Earth's biogeochemical cycles. However, their diversity is poorly understood due to the difficulty of obtaining samples from this environment. Here, a groundwater-bearing fracture at 975 m depth was isolated by employing packers in order to characterize the microbial community via metagenomes combined with prokaryotic and eukaryotic marker genes (16S and 18S ribosomal RNA gene). Genome-resolved analyses revealed a community dominated by sulfate-reducing Bacillota, predominantly represented by Candidatus Desulforudis audaxviator and with Wood-Ljungdahl as the most prevalent pathway for inorganic carbon fixation. Moreover, the eukaryotic community had a considerable diversity and was comprised of mainly flatworms, chlorophytes, crustaceans, ochrophytes, and fungi. These findings support the important role of the Bacillota, with the sulfate reducer Candidatus Desulforudis audaxviator as its main representative, as primary producers in the often energy-limited groundwaters of the continental subsurface."
+            },
+            {
+              "title": "Domestication of previously uncultivated Candidatus Desulforudis audaxviator from a deep aquifer in Siberia sheds light on its physiology and evolution.",
+              "authors": "Karnachuk OV, Frank YA, Lukina AP, Kadnikov VV, Beletsky AV, Mardanov AV, Ravin NV.",
+              "journal": "The ISME journal",
+              "year": "2019",
+              "doi": "10.1038/s41396-019-0402-3",
+              "pmid": "30899075",
+              "pmcid": "PMC6776058",
+              "cited_by": 46,
+              "open_access": "N",
+              "abstract": "An enigmatic uncultured member of Firmicutes, Candidatus Desulforudis audaxviator (CDA), is known by its genome retrieved from the deep gold mine in South Africa, where it formed a single-species ecosystem fuelled by hydrogen from water radiolysis. It was believed that in situ conditions CDA relied on scarce energy supply and did not divide for hundreds to thousand years. We have isolated CDA strain BYF from a 2-km-deep aquifer in Western Siberia and obtained a laboratory culture growing with a doubling time of 28.5 h. BYF uses not only H<sub>2</sub> but also various organic electron donors for sulfate respiration. Growth required elemental iron, and ferrous iron did not substitute for it. A complex intracellular organization included gas vesicles, internal membranes, and electron-dense structures enriched in phosphorus, iron, and calcium. Genome comparison of BYF with the South African CDA revealed minimal differences mostly related to mobile elements and prophage insertions. Two genomes harbored <800 single-nucleotide polymorphisms and had nearly identical CRISPR loci. We suggest that spores with the gas vesicles may facilitate global distribution of CDA followed by colonization of suitable subsurface environments. Alternatively, a slow evolution rate in the deep subsurface could result in high genetic similarity of CDA populations at two sites spatially separated for hundreds of millions of years."
+            },
+            {
+              "title": "Environmental genomics reveals a single-species ecosystem deep within Earth.",
+              "authors": "Chivian D, Brodie EL, Alm EJ, Culley DE, Dehal PS, DeSantis TZ, Gihring TM, Lapidus A, Lin LH, Lowry SR, Moser DP, Richardson PM, Southam G, Wanger G, Pratt LM, Andersen GL, Hazen TC, Brockman FJ, Arkin AP, Onstott TC.",
+              "journal": "Science (New York, N.Y.)",
+              "year": "2008",
+              "doi": "10.1126/science.1155495",
+              "pmid": "18845759",
+              "pmcid": null,
+              "cited_by": 246,
+              "open_access": "N",
+              "abstract": "DNA from low-biodiversity fracture water collected at 2.8-kilometer depth in a South African gold mine was sequenced and assembled into a single, complete genome. This bacterium, Candidatus Desulforudis audaxviator, composes >99.9% of the microorganisms inhabiting the fluid phase of this particular fracture. Its genome indicates a motile, sporulating, sulfate-reducing, chemoautotrophic thermophile that can fix its own nitrogen and carbon by using machinery shared with archaea. Candidatus Desulforudis audaxviator is capable of an independent life-style well suited to long-term isolation from the photosphere deep within Earth's crust and offers an example of a natural ecosystem that appears to have its biological component entirely encoded within a single genome."
+            }
+          ]
+        },
+        {
+          "query": "(ABSTRACT:basalt OR ABSTRACT:basaltic OR ABSTRACT:\"oceanic crust\") AND ABSTRACT:microbial AND ABSTRACT:community AND (ABSTRACT:depth OR ABSTRACT:vertical)",
+          "hit_count": 13,
+          "records": [
+            {
+              "title": "Distribution of methane-cycling archaea in buried ridge flank sediment: community zonation, activity, and potential environmental drivers.",
+              "authors": "Lever MA, Morono Y, Inagaki F, Teske AP.",
+              "journal": "Frontiers in microbiology",
+              "year": "2025",
+              "doi": "10.3389/fmicb.2025.1710699",
+              "pmid": "41367423",
+              "pmcid": "PMC12683337",
+              "cited_by": 0,
+              "open_access": "Y",
+              "abstract": "Subseafloor sediments harbor Earth's biggest reservoir of methane, with most of this methane being produced biologically by methanogenic archaea (methanogens). Yet, little is known about the controls on <i>in situ</i> abundances, community structure, and biochemical pathways of methanogens, and closely related anaerobic methane oxidizing archaea (ANMEs), in these environments. Here we examine the vertical distribution of methane-cycling archaea at Integrated Ocean Drilling Program Site U1301, an offshore drilling site on the eastern flank of the Juan de Fuca Ridge, that was previously characterized with respect to its <i>in situ</i> temperature profile, sediment provenance, geochemical gradients, and general microbial community structure. We integrate (1) functional gene analyses (<i>mcr</i>A) to analyze methane-cycling archaeal abundances and community structure with (2) sediment porewater concentration profiles of sulfate, methane, Mn<sup>2+</sup>, and Fe<sup>2+</sup> to shed light on the distributions of dominant microorganisms and processes involved in subseafloor methane cycling. These analyses indicate that sediments from the cold seafloor (2 °C) to the hot basement (64 °C), across zones of sulfate reduction (SR), anaerobic oxidation of methane (AOM), and methanogenesis (MG), were dominated by two phylogenetic clusters. These belonged to the family <i>Methanoperedenaceae</i>, which couples the oxidation of methane to the reduction of nitrate or metals, and the candidate order Methanophagales (group ANME-1a-b). The latter has mainly been linked to sulfate-dependent AOM, although a facultative methanogenic metabolism has also been proposed. Other groups of methane-cycling archaea (ANME-2c, -3, <i>Methanothrix</i>, <i>Methanocellales</i>, <i>Candidatus</i> Nezhaarchaeales) were only detected in single samples from the upper and lower AOM zones and the MG zone. No stimulation of methanogenic activity was evident at the deep sediment-basement interface; however, the dominant <i>Methanoperedenaceae</i> and Methanophagales phylotypes throughout the sediment column cluster phylogenetically with those previously detected in underlying basalt, suggesting dispersal and similar selective forces on methane-cycling archaea across this major lithological boundary. Based on the observed dominance of <i>Methanoperedenaceae</i> and porewater geochemical profiles which indicate decoupling between measured sulfate and methane concentrations in sediments with methane oxidation, we propose that a significant portion of AOM in the iron- and manganese-rich sediments of the Juan de Fuca Ridge Flank proceeds through the reduction of iron (III) and manganese (IV)."
+            },
+            {
+              "title": "Microbial Abundance and Diversity in Subsurface Lower Oceanic Crust at Atlantis Bank, Southwest Indian Ridge.",
+              "authors": "Wee SY, Edgcomb VP, Beaudoin D, Yvon-Lewis S, Sylvan JB.",
+              "journal": "Applied and environmental microbiology",
+              "year": "2021",
+              "doi": "10.1128/aem.01519-21",
+              "pmid": "34469194",
+              "pmcid": "PMC8552894",
+              "cited_by": 3,
+              "open_access": "N",
+              "abstract": "International Ocean Discovery Program Expedition 360 drilled Hole U1473A at Atlantis Bank, an oceanic core complex on the Southwest Indian Ridge, with the aim of recovering representative samples of the lower oceanic crust. Recovered cores were primarily gabbro and olivine gabbro. These mineralogies may host serpentinization reactions that have the potential to support microbial life within the recovered rocks or at greater depths beneath Atlantis Bank. We quantified prokaryotic cells and analyzed microbial community composition for rock samples obtained from Hole U1473A and conducted nutrient addition experiments to assess if nutrient supply influences the composition of microbial communities. Microbial abundance was low (≤10<sup>4</sup> cells cm<sup>-3</sup>) but positively correlated with the presence of veins in rocks within some depth ranges. Due to the heterogeneous nature of the rocks downhole (alternating stretches of relatively unaltered gabbros and more significantly altered and fractured rocks), the strength of the positive correlations between rock characteristics and microbial abundances was weaker when all depths were considered. Microbial community diversity varied at each depth analyzed. Surprisingly, addition of simple organic acids, ammonium, phosphate, or ammonium plus phosphate in nutrient addition experiments did not affect microbial diversity or methane production in nutrient addition incubation cultures over 60 weeks. The work presented here from Site U1473A, which is representative of basement rock samples at ultraslow spreading ridges and the usually inaccessible lower oceanic crust, increases our understanding of microbial life present in this rarely studied environment and provides an analog for basement below ocean world systems such as Enceladus. <b>IMPORTANCE</b> The lower oceanic crust below the seafloor is one of the most poorly explored habitats on Earth. The rocks from the Southwest Indian Ridge (SWIR) are similar to rock environments on other ocean-bearing planets and moons. Studying this environment helps us increase our understanding of life in other subsurface rocky environments in our solar system that we do not yet have the capability to access. During an expedition to the SWIR, we drilled 780 m into lower oceanic crust and collected over 50 rock samples to count the number of resident microbes and determine who they are. We also selected some of these rocks for an experiment where we provided them with different nutrients to explore energy and carbon sources preferred for growth. We found that the number of resident microbes and community structure varied with depth. Additionally, added nutrients did not shape the microbial diversity in a predictable manner."
+            },
+            {
+              "title": "Diversity and Metabolic Potentials of Subsurface Crustal Microorganisms from the Western Flank of the Mid-Atlantic Ridge.",
+              "authors": "Zhang X, Feng X, Wang F.",
+              "journal": "Frontiers in microbiology",
+              "year": "2016",
+              "doi": "10.3389/fmicb.2016.00363",
+              "pmid": "27047476",
+              "pmcid": "PMC4797314",
+              "cited_by": 23,
+              "open_access": "Y",
+              "abstract": "Deep-sea oceanic crust constitutes the largest region of the earth's surface. Accumulating evidence suggests that unique microbial communities are supported by iron cycling processes, particularly in the young (<10 million-year old), cool (<25°C) subsurface oceanic crust. To test this hypothesis, we investigated the microbial abundance, diversity, and metabolic potentials in the sediment-buried crust from \"North Pond\" on western flank of the Mid-Atlantic Ridge. Three lithologic units along basement Hole U1383C were found, which typically hosted ∼10(4) cells cm(-3) of basaltic rock, with higher cell densities occurring between 115 and 145 m below seafloor. Similar bacterial community structures, which are dominated by Gammaproteobacterial and Sphingobacterial species closely related to iron oxidizers, were detected regardless of variations in sampling depth. The metabolic potentials of the crust microbiota were assayed by metagenomic analysis of two basalt enrichments which showed similar bacterial structure with the original sample. Genes coding for energy metabolism involved in hydrocarbon degradation, dissimilatory nitrate reduction to ammonium, denitrification and hydrogen oxidation were identified. Compared with other marine environments, the metagenomes from the basalt-hosted environments were enriched in pathways for Fe(3+) uptake, siderophore synthesis and uptake, and Fe transport, suggesting that iron metabolism is an important energy production and conservation mechanism in this system. Overall, we provide evidence that the North Pond crustal biosphere is dominated by unique bacterial groups with the potential for iron-related biogeochemical cycles."
+            },
+            {
+              "title": "Microbial Inventory of Deeply Buried Oceanic Crust from a Young Ridge Flank.",
+              "authors": "Jørgensen SL, Zhao R.",
+              "journal": "Frontiers in microbiology",
+              "year": "2016",
+              "doi": "10.3389/fmicb.2016.00820",
+              "pmid": "27303398",
+              "pmcid": "PMC4882963",
+              "cited_by": 29,
+              "open_access": "Y",
+              "abstract": "The deep marine biosphere has over the past decades been exposed as an immense habitat for microorganisms with wide-reaching implications for our understanding of life on Earth. Recent advances in knowledge concerning this biosphere have been achieved mainly through extensive microbial and geochemical studies of deep marine sediments. However, the oceanic crust buried beneath the sediments, is still largely unexplored with respect to even the most fundamental questions related to microbial life. Here, we present quantitative and qualitative data related to the microbial inventory from 33 deeply buried basaltic rocks collected at two different locations, penetrating 300 vertical meters into the upper oceanic crust on the west flank of the Mid-Atlantic spreading ridge. We use quantitative PCR and sequencing of 16S rRNA gene amplicons to estimate cell abundances and to profile the community structure. Our data suggest that the number of cells is relatively stable at ~10(4) per gram of rock irrespectively of sampling site and depth. Further, we show that Proteobacteria, especially Gammaproteobacteria dominate the microbial assemblage across all investigated samples, with Archaea, in general, represented by < 1% of the community. In addition, we show that the communities within the crust are distinct from the overlying sediment. However, many of their respective microbial inhabitants are shared between the two biomes, but with markedly different relative distributions. Our study provides fundamental information with respect to abundance, distribution, and identity of microorganisms in the upper oceanic crust."
+            },
+            {
+              "title": "Influence of Igneous Basement on Deep Sediment Microbial Diversity on the Eastern Juan de Fuca Ridge Flank.",
+              "authors": "Labonté JM, Lever MA, Edwards KJ, Orcutt BN.",
+              "journal": "Frontiers in microbiology",
+              "year": "2017",
+              "doi": "10.3389/fmicb.2017.01434",
+              "pmid": "28824568",
+              "pmcid": "PMC5539551",
+              "cited_by": 20,
+              "open_access": "Y",
+              "abstract": "Microbial communities living in deeply buried sediment may be adapted to long-term energy limitation as they are removed from new detrital energy inputs for thousands to millions of years. However, sediment layers near the underlying oceanic crust may receive inputs from below that influence microbial community structure and/or activity. As part of the Census of Deep Life, we used 16S rRNA gene tag pyrosequencing on DNA extracted from a spectrum of deep sediment-basement interface samples from the subsurface of the Juan de Fuca Ridge flank (collected on IODP Expedition 327) to examine this possible basement influence on deep sediment communities. This area experiences rapid sedimentation, with an underlying basaltic crust that hosts a dynamic flux of hydrothermal fluids that diffuse into the sediment. Chloroflexi sequences dominated tag libraries in all sediment samples, with variation in the abundance of other bacterial groups (e.g., Actinobacteria, Aerophobetes, Atribacteria, Planctomycetes, and Nitrospirae). These variations occur in relation to the type of sediment (clays versus carbonate-rich) and the depth of sample origin, and show no clear connection to the distance from the discharge outcrop or to basement fluid microbial communities. Actinobacteria-related sequences dominated the basalt libraries, but these should be viewed cautiously due to possibilities for imprinting from contamination. Our results indicate that proximity to basement or areas of seawater recharge is not a primary driver of microbial community composition in basal sediment, even though fluids diffusing from basement into sediment may stimulate microbial activity."
+            },
+            {
+              "title": "Contrasting Community Assembly Forces Drive Microbial Structural and Potential Functional Responses to Precipitation in an Incipient Soil System.",
+              "authors": "Sengupta A, Volkmann THM, Danczak RE, Stegen JC, Dontsova K, Abramson N, Bugaj AS, Volk MJ, Matos KA, Meira-Neto AA, Barberán A, Neilson JW, Maier RM, Chorover J, Troch PA, Meredith LK.",
+              "journal": "Frontiers in microbiology",
+              "year": "2021",
+              "doi": "10.3389/fmicb.2021.754698",
+              "pmid": "34887842",
+              "pmcid": "PMC8650109",
+              "cited_by": 5,
+              "open_access": "Y",
+              "abstract": "Microbial communities in incipient soil systems serve as the only biotic force shaping landscape evolution. However, the underlying ecological forces shaping microbial community structure and function are inadequately understood. We used amplicon sequencing to determine microbial taxonomic assembly and metagenome sequencing to evaluate microbial functional assembly in incipient basaltic soil subjected to precipitation. Community composition was stratified with soil depth in the pre-precipitation samples, with surficial communities maintaining their distinct structure and diversity after precipitation, while the deeper soil samples appeared to become more uniform. The structural community assembly remained deterministic in pre- and post-precipitation periods, with homogenous selection being dominant. Metagenome analysis revealed that carbon and nitrogen functional potential was assembled stochastically. Sub-populations putatively involved in the nitrogen cycle and carbon fixation experienced counteracting assembly pressures at the deepest depths, suggesting the communities may functionally assemble to respond to short-term environmental fluctuations and impact the landscape-scale response to perturbations. We propose that contrasting assembly forces impact microbial structure and potential function in an incipient landscape; <i>in situ</i> landscape characteristics (here homogenous parent material) drive community structure assembly, while short-term environmental fluctuations (here precipitation) shape environmental variations that are random in the soil depth profile and drive stochastic sub-population functional dynamics."
+            },
+            {
+              "title": "Exploration of deep terrestrial subsurface microbiome in Late Cretaceous Deccan traps and underlying Archean basement, India.",
+              "authors": "Dutta A, Dutta Gupta S, Gupta A, Sarkar J, Roy S, Mukherjee A, Sar P.",
+              "journal": "Scientific reports",
+              "year": "2018",
+              "doi": "10.1038/s41598-018-35940-0",
+              "pmid": "30498254",
+              "pmcid": "PMC6265293",
+              "cited_by": 32,
+              "open_access": "Y",
+              "abstract": "Scientific deep drilling at Koyna, western India provides a unique opportunity to explore microbial life within deep biosphere hosted by ~65 Myr old Deccan basalt and Archaean granitic basement. Characteristic low organic carbon content, mafic/felsic nature but distinct trend in sulfate and nitrate concentrations demarcates the basaltic and granitic zones as distinct ecological habitats. Quantitative PCR indicates a depth independent distribution of microorganisms predominated by bacteria. Abundance of dsrB and mcrA genes are relatively higher (at least one order of magnitude) in basalt compared to granite. Bacterial communities are dominated by Alpha-, Beta-, Gammaproteobacteria, Actinobacteria and Firmicutes, whereas Euryarchaeota is the major archaeal group. Strong correlation among the abundance of autotrophic and heterotrophic taxa is noted. Bacteria known for nitrite, sulfur and hydrogen oxidation represent the autotrophs. Fermentative, nitrate/sulfate reducing and methane metabolising microorganisms represent the heterotrophs. Lack of shared operational taxonomic units and distinct clustering of major taxa indicate possible community isolation. Shotgun metagenomics corroborate that chemolithoautotrophic assimilation of carbon coupled with fermentation and anaerobic respiration drive this deep biosphere. This first report on the geomicrobiology of the subsurface of Deccan traps provides an unprecedented opportunity to understand microbial composition and function in the terrestrial, igneous rock-hosted, deep biosphere."
+            },
+            {
+              "title": "Microbial ecology of a shallow alkaline hydrothermal vent: Strýtan Hydrothermal Field, Eyjafördur, northern Iceland.",
+              "authors": "Twing KI, Ward LM, Kane ZK, Sanders A, Price RE, Pendleton HL, Giovannelli D, Brazelton WJ, McGlynn SE.",
+              "journal": "Frontiers in microbiology",
+              "year": "2022",
+              "doi": "10.3389/fmicb.2022.960335",
+              "pmid": "36466646",
+              "pmcid": "PMC9713835",
+              "cited_by": 8,
+              "open_access": "Y",
+              "abstract": "Strýtan Hydrothermal Field (SHF) is a submarine system located in Eyjafördur in northern Iceland composed of two main vents: Big Strýtan and Arnarnesstrýtan. The vents are shallow, ranging from 16 to 70 m water depth, and vent high pH (up to 10.2), moderate temperature (T <sub><i>max</i></sub> ∼70°C), anoxic, fresh fluids elevated in dissolved silica, with slightly elevated concentrations of hydrogen and methane. In contrast to other alkaline hydrothermal vents, SHF is unique because it is hosted in basalt and therefore the high pH is not created by serpentinization. While previous studies have assessed the geology and geochemistry of this site, the microbial diversity of SHF has not been explored in detail. Here we present a microbial diversity survey of the actively venting fluids and chimneys from Big Strýtan and Arnarnesstrýtan, using 16S rRNA gene amplicon sequencing. Community members from the vent fluids are mostly aerobic heterotrophic bacteria; however, within the chimneys oxic, low oxygen, and anoxic habitats could be distinguished, where taxa putatively capable of acetogenesis, sulfur-cycling, and hydrogen metabolism were observed. Very few archaea were observed in the samples. The inhabitants of SHF are more similar to terrestrial hot spring samples than other marine sites. It has been hypothesized that life on Earth (and elsewhere in the solar system) could have originated in an alkaline hydrothermal system, however all other studied alkaline submarine hydrothermal systems to date are fueled by serpentinization. SHF adds to our understandings of hydrothermal vents in relationship to microbial diversity, evolution, and possibly the origin of life."
+            },
+            {
+              "title": "Seawater recirculation through subducting sediments sustains a deeply buried population of sulfate-reducing bacteria.",
+              "authors": "Cox TL, Gan HM, Moreau JW.",
+              "journal": "Geobiology",
+              "year": "2019",
+              "doi": "10.1111/gbi.12324",
+              "pmid": "30474350",
+              "pmcid": null,
+              "cited_by": 1,
+              "open_access": "N",
+              "abstract": "Subseafloor sulfate concentrations typically decrease with depth as this electron acceptor is consumed by respiring microorganisms. However, studies show that seawater can flow through hydraulically conductive basalt to deliver sulfate upwards into deeply buried overlying sediments. Our previous work on IODP Site C0012A (Nankai Trough, Japan) revealed that recirculation of sulfate through the subducting Philippine Sea Plate stimulated microbial activity near the sediment-basement interface (SBI). Here, we describe the microbial ecology, phylogeny, and energetic requirements of population of aero-tolerant sulfate-reducing bacteria in the deep subseafloor. We identified dissimilatory sulfite reductase gene (dsr) sequences 93% related to oxygen-tolerant Desulfovibrionales species across all reaction zones while no SRB were detected in drilling fluid control samples. Pore fluid chemistry revealed low concentrations of methane (<0.25 mM), while hydrogen levels were consistent with active bacterial sulfate reduction (0.51-1.52 nM). Solid phase total organic carbon (TOC) was also considerably low in these subseafloor sediments. Our results reveal the phylogenetic diversity, potential function, and physiological tolerance of a community of sulfate-reducing bacteria living at ~480 m below subducting seafloor."
+            },
+            {
+              "title": "Microbial diversity within basement fluids of the sediment-buried Juan de Fuca Ridge flank.",
+              "authors": "Jungbluth SP, Grote J, Lin HT, Cowen JP, Rappé MS.",
+              "journal": "The ISME journal",
+              "year": "2013",
+              "doi": "10.1038/ismej.2012.73",
+              "pmid": "22791235",
+              "pmcid": "PMC3526168",
+              "cited_by": 53,
+              "open_access": "N",
+              "abstract": "Despite its immense size, logistical and methodological constraints have largely limited microbiological investigations of the subseafloor basement biosphere. In this study, a unique sampling system was used to collect fluids from the subseafloor basaltic crust via a Circulation Obviation Retrofit Kit (CORK) observatory at Integrated Ocean Drilling Program borehole 1301A, located at a depth of 2667 m in the Pacific Ocean on the eastern flank of the Juan de Fuca Ridge. Here, a fluid delivery line directly accesses a 3.5 million years old basalt-hosted basement aquifer, overlaid by 262 m of sediment, which serves as a barrier to direct exchange with bottom seawater. At an average of 1.2 × 10(4) cells ml(-1), microorganisms in borehole fluids were nearly an order of magnitude less abundant than in surrounding bottom seawater. Ribosomal RNA genes were characterized from basement fluids, providing the first snapshots of microbial community structure using a high-integrity fluid delivery line. Interestingly, microbial communities retrieved from different CORKs (1026B and 1301A) nearly a decade apart shared major community members, consistent with hydrogeological connectivity. However, over three sampling years, the dominant gene clone lineage changed from relatives of Candidatus Desulforudis audaxviator within the bacterial phylum Firmicutes in 2008 to the Miscellaneous Crenarchaeotic Group in 2009 and a lineage within the JTB35 group of Gammaproteobacteria in 2010, and statistically significant variation in microbial community structure was observed. The enumeration of different phylogenetic groups of cells within borehole 1301A fluids supported our observation that the deep subsurface microbial community was temporally dynamic."
+            }
+          ]
+        },
+        {
+          "query": "ABSTRACT:\"candidate phyla\" AND ABSTRACT:\"deep subsurface\" AND (ABSTRACT:depth OR ABSTRACT:vertical OR ABSTRACT:\"dark matter\")",
+          "hit_count": 1,
+          "records": [
+            {
+              "title": "Major phylum-level differences between porefluid and host rock bacterial communities in the terrestrial deep subsurface.",
+              "authors": "Momper L, Kiel Reese B, Zinke L, Wanger G, Osburn MR, Moser D, Amend JP.",
+              "journal": "Environmental microbiology reports",
+              "year": "2017",
+              "doi": "10.1111/1758-2229.12563",
+              "pmid": "28677247",
+              "pmcid": null,
+              "cited_by": 25,
+              "open_access": "N",
+              "abstract": "Earth's deep subsurface biosphere (DSB) is home to a vast number and wide variety of microorganisms. Although difficult to access and sample, deep subsurface environments have been probed through drilling programs, exploration of mines and sampling of deeply sourced vents and springs. In an effort to understand the ecology of deep terrestrial habitats, we examined bacterial diversity in the Sanford Underground Research Facility (SURF), the former Homestake gold mine, in South Dakota, USA. Whole genomic DNA was extracted from deeply circulating groundwater and corresponding host rock (at a depth of 1.45 km below ground surface). Pyrotag DNA sequencing of the 16S rRNA gene revealed diverse communities of putative chemolithoautotrophs, aerobic and anaerobic heterotrophs, numerous candidate phyla and unique rock-associated microbial assemblage. There was a clear and near-total separation of communities between SURF deeply circulating fracture fluids and SURF host-rocks. Sequencing data from SURF compared against five similarly sequenced terrestrial subsurface sites in Europe and North America revealed classes Clostridia and Betaproteobacteria were dominant in terrestrial fluids. This study presents a unique analysis showing differences in terrestrial subsurface microbial communities between fracture fluids and host rock through which those fluids permeate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sort": "CITED desc",
+      "queries": [
+        {
+          "query": "(ABSTRACT:subseafloor OR ABSTRACT:\"deep biosphere\") AND (ABSTRACT:unclassified OR ABSTRACT:unassigned OR ABSTRACT:\"novel lineages\" OR ABSTRACT:\"uncultured\") AND ABSTRACT:depth AND (ABSTRACT:\"16S\" OR ABSTRACT:metagenom*)",
+          "hit_count": 2,
+          "records": [
+            {
+              "title": "Microbial metagenomes from three aquifers in the Fennoscandian shield terrestrial deep biosphere reveal metabolic partitioning among populations.",
+              "authors": "Wu X, Holmfeldt K, Hubalek V, Lundin D, Åström M, Bertilsson S, Dopson M.",
+              "journal": "The ISME journal",
+              "year": "2016",
+              "doi": "10.1038/ismej.2015.185",
+              "pmid": "26484735",
+              "pmcid": "PMC5029217",
+              "cited_by": 76,
+              "open_access": "Y",
+              "abstract": "Microorganisms in the terrestrial deep biosphere host up to 20% of the earth's biomass and are suggested to be sustained by the gases hydrogen and carbon dioxide. A metagenome analysis of three deep subsurface water types of contrasting age (from <20 to several thousand years) and depth (171 to 448 m) revealed phylogenetically distinct microbial community subsets that either passed or were retained by a 0.22 μm filter. Such cells of <0.22 μm would have been overlooked in previous studies relying on membrane capture. Metagenomes from the three water types were used for reconstruction of 69 distinct microbial genomes, each with >86% coverage. The populations were dominated by Proteobacteria, Candidate divisions, unclassified archaea and unclassified bacteria. The estimated genome sizes of the <0.22 μm populations were generally smaller than their phylogenetically closest relatives, suggesting that small dimensions along with a reduced genome size may be adaptations to oligotrophy. Shallow 'modern marine' water showed community members with a predominantly heterotrophic lifestyle. In contrast, the deeper, 'old saline' water adhered more closely to the current paradigm of a hydrogen-driven deep biosphere. The data were finally used to create a combined metabolic model of the deep terrestrial biosphere microbial community."
+            },
+            {
+              "title": "Depth and Dissolved Organic Carbon Shape Microbial Communities in Surface Influenced but Not Ancient Saline Terrestrial Aquifers.",
+              "authors": "Lopez-Fernandez M, Åström M, Bertilsson S, Dopson M.",
+              "journal": "Frontiers in microbiology",
+              "year": "2018",
+              "doi": "10.3389/fmicb.2018.02880",
+              "pmid": "30538690",
+              "pmcid": "PMC6277548",
+              "cited_by": 22,
+              "open_access": "Y",
+              "abstract": "The continental deep biosphere is suggested to contain a substantial fraction of the earth's total biomass and microorganisms inhabiting this environment likely have a substantial impact on biogeochemical cycles. However, the deep microbial community is still largely unknown and can be influenced by parameters such as temperature, pressure, water residence times, and chemistry of the waters. In this study, 21 boreholes representing a range of deep continental groundwaters from the Äspö Hard Rock Laboratory were subjected to high-throughput 16S rRNA gene sequencing to characterize how the different water types influence the microbial communities. Geochemical parameters showed the stability of the waters and allowed their classification into three groups. These were (i) waters influenced by infiltration from the Baltic Sea with a \"modern marine (MM)\" signature, (ii) a \"thoroughly mixed (TM)\" water containing groundwaters of several origins, and (iii) deep \"old saline (OS)\" waters. Decreasing microbial cell numbers positively correlated with depth. In addition, there was a stronger positive correlation between increased cell numbers and dissolved organic carbon for the MM compared to the OS waters. This supported that the MM waters depend on organic carbon infiltration from the Baltic Sea while the ancient saline waters were fed by \"geogases\" such as carbon dioxide and hydrogen. The 16S rRNA gene relative abundance of the studied groundwaters revealed different microbial community compositions. Interestingly, the TM water showed the highest dissimilarity compared to the other two water types, potentially due to the several contrasting water types contributing to this groundwater. The main identified microbial phyla in the groundwaters were Gammaproteobacteria, unclassified sequences, Campylobacterota (formerly Epsilonproteobacteria), Patescibacteria, Deltaproteobacteria, and Alphaproteobacteria. Many of these taxa are suggested to mediate ferric iron and nitrate reduction, especially in the MM waters. This indicated that nitrate reduction may be a neglected but important process in the deep continental biosphere. In addition to the high number of unclassified sequences, almost 50% of the identified phyla were archaeal or bacterial candidate phyla. The percentage of unknown and candidate phyla increased with depth, pointing to the importance and necessity of further studies to characterize deep biosphere microbial populations."
+            }
+          ]
+        },
+        {
+          "query": "ABSTRACT:\"ridge flank\" AND ABSTRACT:crust AND (ABSTRACT:microbial OR ABSTRACT:microbes) AND (ABSTRACT:biogeography OR ABSTRACT:\"fluid flow\" OR ABSTRACT:\"flow path\" OR ABSTRACT:\"fluid flow path\")",
+          "hit_count": 2,
+          "records": [
+            {
+              "title": "The deep subsurface biosphere in igneous ocean crust: frontier habitats for microbiological exploration.",
+              "authors": "Edwards KJ, Fisher AT, Wheat CG.",
+              "journal": "Frontiers in microbiology",
+              "year": "2012",
+              "doi": "10.3389/fmicb.2012.00008",
+              "pmid": "22347212",
+              "pmcid": "PMC3271274",
+              "cited_by": 37,
+              "open_access": "Y",
+              "abstract": "We discuss ridge flank environments in the ocean crust as habitats for subseafloor microbial life. Oceanic ridge flanks, areas far from the magmatic and tectonic influence of seafloor spreading, comprise one of the largest and least explored microbial habitats on the planet. We describe the nature of selected ridge flank crustal environments, and present a framework for delineating a continuum of conditions and processes that are likely to be important for defining subseafloor microbial \"provinces.\" The basis for this framework is three governing conditions that help to determine the nature of subseafloor biomes: crustal age, extent of fluid flow, and thermal state. We present a brief overview of subseafloor conditions, within the context of these three characteristics, for five field sites where microbial studies have been done, are underway, or have been proposed. Technical challenges remain and likely will limit progress in studies of microbial ridge flank ecosystems, which is why it is vital to select and design future studies so as to leverage as much general understanding as possible from work focused at a small number of sites. A characterization framework such that as presented in this paper, perhaps including alternative or additional physical or chemical characteristics, is essential for achieving the greatest benefit from multidisciplinary microbial investigations of oceanic ridge flanks."
+            },
+            {
+              "title": "Palagonitization of Basalt Glass in the Flanks of Mid-Ocean Ridges: Implications for the Bioenergetics of Oceanic Intracrustal Ecosystems.",
+              "authors": "Türke A, Nakamura K, Bach W.",
+              "journal": "Astrobiology",
+              "year": "2015",
+              "doi": "10.1089/ast.2014.1255",
+              "pmid": "26426282",
+              "pmcid": null,
+              "cited_by": 9,
+              "open_access": "N",
+              "abstract": "When basalt is exposed to oxygenated aqueous solutions, rims of palagonite form along fractures at the expense of glass. We employed electron microprobe and laser ablation inductively coupled plasma mass spectrometry (LA-ICP-MS) analyses of fresh glass and adjacent palagonite crusts to determine the geochemical changes involved in palagonite formation. Samples were retrieved from drill cores taken in the North Pond Area, located on the western flank of the Mid-Atlantic Ridge at 22°45'N and 46°05'W. We also analyzed whole rock powders to determine the overall crust-seawater exchange in a young ridge flank. Radioactive elements are enriched in palagonite relative to fresh glass, reaching concentrations where radiolytic production of molecular hydrogen (H2) may be a significant energy source. Based on these results, we hypothesize that microbial ecosystems in ridge flank habitats undergo a transition in the principal energy carrier, fueling carbon fixation from Fe oxidation in very young crust to H2 consumption in older crust. Unless the H2 is swept away by rapid fluid flow (i.e., in young flanks), it may easily accumulate to levels high enough to support chemolithoautotrophic life. In older flanks, crustal sealing and sediment accumulation have slowed down seawater circulation, and the significance of radiolytically produced H2 for catalytic energy supply is expected to increase greatly. Similar habitats on other planetary surfaces are theoretically possible, as accumulation of radiolytically produced hydrogen merely requires the presence of H2O molecules and a porous medium, from which the hydrogen is not lost."
+            }
+          ]
+        },
+        {
+          "query": "ABSTRACT:\"deep subsurface\" AND ABSTRACT:fracture AND (ABSTRACT:\"groundwater age\" OR ABSTRACT:\"residence time\" OR ABSTRACT:\"isolated for\" OR ABSTRACT:\"million years\") AND (ABSTRACT:microbial OR ABSTRACT:microbes OR ABSTRACT:bacteria)",
+          "hit_count": 9,
+          "records": [
+            {
+              "title": "Revealing the unexplored fungal communities in deep groundwater of crystalline bedrock fracture zones in Olkiluoto, Finland.",
+              "authors": "Sohlberg E, Bomberg M, Miettinen H, Nyyssönen M, Salavirta H, Vikman M, Itävaara M.",
+              "journal": "Frontiers in microbiology",
+              "year": "2015",
+              "doi": "10.3389/fmicb.2015.00573",
+              "pmid": "26106376",
+              "pmcid": "PMC4460562",
+              "cited_by": 36,
+              "open_access": "Y",
+              "abstract": "The diversity and functional role of fungi, one of the ecologically most important groups of eukaryotic microorganisms, remains largely unknown in deep biosphere environments. In this study we investigated fungal communities in packer-isolated bedrock fractures in Olkiluoto, Finland at depths ranging from 296 to 798 m below surface level. DNA- and cDNA-based high-throughput amplicon sequencing analysis of the fungal internal transcribed spacer (ITS) gene markers was used to examine the total fungal diversity and to identify the active members in deep fracture zones at different depths. Results showed that fungi were present in fracture zones at all depths and fungal diversity was higher than expected. Most of the observed fungal sequences belonged to the phylum Ascomycota. Phyla Basidiomycota and Chytridiomycota were only represented as a minor part of the fungal community. Dominating fungal classes in the deep bedrock aquifers were Sordariomycetes, Eurotiomycetes, and Dothideomycetes from the Ascomycota phylum and classes Microbotryomycetes and Tremellomycetes from the Basidiomycota phylum, which are the most frequently detected fungal taxa reported also from deep sea environments. In addition some fungal sequences represented potentially novel fungal species. Active fungi were detected in most of the fracture zones, which proves that fungi are able to maintain cellular activity in these oligotrophic conditions. Possible roles of fungi and their origin in deep bedrock groundwater can only be speculated in the light of current knowledge but some species may be specifically adapted to deep subsurface environment and may play important roles in the utilization and recycling of nutrients and thus sustaining the deep subsurface microbial community."
+            },
+            {
+              "title": "Dissecting the deep biosphere: retrieving authentic microbial communities from packer-isolated deep crystalline bedrock fracture zones.",
+              "authors": "Purkamo L, Bomberg M, Nyyssönen M, Kukkonen I, Ahonen L, Kietäväinen R, Itävaara M.",
+              "journal": "FEMS microbiology ecology",
+              "year": "2013",
+              "doi": "10.1111/1574-6941.12126",
+              "pmid": "23560597",
+              "pmcid": null,
+              "cited_by": 34,
+              "open_access": "N",
+              "abstract": "Deep fracture zones in Finnish crystalline bedrock have been isolated for long, the oldest fluids being tens of millions of years old. To accurately measure the native microbial diversity in fracture-zone fluids, water samples were obtained by isolating the borehole fraction spanning a deep subsurface aquifer fracture zone with inflatable packers (500 and 967 m) or by pumping fluids directly from the fracture zone. Sampling frequency was examined to establish the time required for the space between packers to be flushed and replaced by indigenous fracture fluids. Chemical parameters of the fluid were monitored continuously, and samples were taken at three points during the flushing process. Microbial communities were characterized by comparison of 16S ribosomal genes and transcripts and quantification of dsrB (dissimilatory sulfate reduction) gene. Results suggest that fracture-zones host microbial communities with fewer cells and lower diversity than those in the drill hole prior to flushing. In addition, each fracture zone showed a community composition distinct from that inhabiting the drill hole at corresponding depth. The highest diversity was detected from the 967-m fracture zone. We conclude that the applied packer method can successfully isolate and sample authentic microbial fracture-zone communities of deep bedrock environments."
+            },
+            {
+              "title": "Rapid Reactivation of Deep Subsurface Microbes in the Presence of C-1 Compounds.",
+              "authors": "Rajala P, Bomberg M, Kietäväinen R, Kukkonen I, Ahonen L, Nyyssönen M, Itävaara M.",
+              "journal": "Microorganisms",
+              "year": "2015",
+              "doi": "10.3390/microorganisms3010017",
+              "pmid": "27682076",
+              "pmcid": "PMC5023232",
+              "cited_by": 24,
+              "open_access": "Y",
+              "abstract": "Microorganisms in the deep biosphere are believed to conduct little metabolic activity due to low nutrient availability in these environments. However, destructive penetration to long-isolated bedrock environments during construction of underground waste repositories can lead to increased nutrient availability and potentially affect the long-term stability of the repository systems, Here, we studied how microorganisms present in fracture fluid from a depth of 500 m in Outokumpu, Finland, respond to simple carbon compounds (C-1 compounds) in the presence or absence of sulphate as an electron acceptor. C-1 compounds such as methane and methanol are important intermediates in the deep subsurface carbon cycle, and electron acceptors such as sulphate are critical components of oxidation processes. Fracture fluid samples were incubated in vitro with either methane or methanol in the presence or absence of sulphate as an electron acceptor. Metabolic response was measured by staining the microbial cells with fluorescent dyes that indicate metabolic activity and transcriptional response with RT-qPCR. Our results show that deep subsurface microbes exist in dormant states but rapidly reactivate their transcription and respiration systems in the presence of C-1 substrates, particularly methane. Microbial activity was further enhanced by the addition of sulphate as an electron acceptor. Sulphate- and nitrate-reducing microbes were particularly responsive to the addition of C-1 compounds and sulphate. These taxa are common in deep biosphere environments and may be affected by conditions disturbed by bedrock intrusion, as from drilling and excavation for long-term storage of hazardous waste."
+            },
+            {
+              "title": "A metagenomic view of novel microbial and metabolic diversity found within the deep terrestrial biosphere at DeMMO: A microbial observatory in South Dakota, USA.",
+              "authors": "Momper L, Casar CP, Osburn MR.",
+              "journal": "Environmental microbiology",
+              "year": "2023",
+              "doi": "10.1111/1462-2920.16543",
+              "pmid": "37964716",
+              "pmcid": null,
+              "cited_by": 16,
+              "open_access": "N",
+              "abstract": "The deep terrestrial subsurface is a large and diverse microbial habitat and vast repository of biomass. However, in relation to its size and physical heterogeneity we have limited understanding of taxonomic and metabolic diversity in this realm. Here we present a detailed metagenomic analysis of samples from the Deep Mine Microbial Observatory (DeMMO) spanning depths from the surface to 1.5 km into the crust. From eight geochemically and spatially distinct fluid samples we reconstructed ~600 partial to near-complete metagenome-assembled genomes (MAGs), representing 50 distinct phyla and including 18 candidate phyla. These novel clades include members of the candidate phyla radiation, two new MAGs from OLB16, a phylum originally identified in DeMMO fluids and for which only one other MAG is currently available, and new MAGs from the Eisenbacteria, Omnitrophota, and Edwardsbacteria. We find that microbes spanning this expansive phylogenetic diversity and physical subsurface space gain a competitive edge by maintaining a wide variety of functional pathways, are often capable of numerous dissimilatory energy metabolisms and poised to take advantage of nutrients as they become available in isolated fracture fluids. Our results support and expand on emerging themes of tight nutrient cycling and genomic plasticity in deep subsurface biosphere taxa."
+            },
+            {
+              "title": "Novel Microbial Groups Drive Productivity in an Archean Iron Formation.",
+              "authors": "Sheik CS, Badalamenti JP, Telling J, Hsu D, Alexander SC, Bond DR, Gralnick JA, Lollar BS, Toner BM.",
+              "journal": "Frontiers in microbiology",
+              "year": "2021",
+              "doi": "10.3389/fmicb.2021.627595",
+              "pmid": "33859627",
+              "pmcid": "PMC8042283",
+              "cited_by": 15,
+              "open_access": "Y",
+              "abstract": "Deep subsurface environments are decoupled from Earth's surface processes yet diverse, active, and abundant microbial communities thrive in these isolated environments. Microbes inhabiting the deep biosphere face unique challenges such as electron donor/acceptor limitations, pore space/fracture network limitations, and isolation from other microbes within the formation. Of the few systems that have been characterized, it is apparent that nutrient limitations likely facilitate diverse microbe-microbe interactions (i.e., syntrophic, symbiotic, or parasitic) and that these interactions drive biogeochemical cycling of major elements. Here we describe microbial communities living in low temperature, chemically reduced brines at the Soudan Underground Mine State Park, United States. The Soudan Iron mine intersects a massive hematite formation at the southern extent of the Canadian Shield. Fractured rock aquifer brines continuously flow from exploratory boreholes drilled circa 1960 and are enriched in deuterium compared to the global meteoric values, indicating brines have had little contact with surface derived waters, and continually degas low molecular weight hydrocarbons C<sub>1</sub>-C<sub>4</sub>. Microbial enrichments suggest that once brines exit the boreholes, oxidation of the hydrocarbons occur. Amplicon sequencing show these borehole communities are low in diversity and dominated by Firmicute and Proteobacteria phyla. From the metagenome assemblies, we recovered approximately thirty genomes with estimated completion over 50%. Analysis of genome taxonomy generally followed the amplicon data, and highlights that several of the genomes represent novel families and genera. Metabolic reconstruction shows two carbon-fixation pathways were dominant, the Wood-Ljungdahl (acetogenesis) and Calvin-Benson-Bassham (via RuBisCo), indicating that inorganic carbon likely enters into the microbial foodweb with differing carbon fractionation potentials. Interestingly, methanogenesis is likely driven by <i>Methanolobus</i> and suggests cycling of methylated compounds and not H<sub>2</sub>/CO<sub>2</sub> or acetate. Furthermore, the abundance of sulfate in brines suggests cryptic sulfur cycling may occur, as we detect possible sulfate reducing and thiosulfate oxidizing microorganisms. Finally, a majority of the microorganisms identified contain genes that would allow them to participate in several element cycles, highlighting that in these deep isolated systems metabolic flexibility may be an important life history trait."
+            },
+            {
+              "title": "Reactivation of Deep Subsurface Microbial Community in Response to Methane or Methanol Amendment.",
+              "authors": "Rajala P, Bomberg M.",
+              "journal": "Frontiers in microbiology",
+              "year": "2017",
+              "doi": "10.3389/fmicb.2017.00431",
+              "pmid": "28367144",
+              "pmcid": "PMC5355647",
+              "cited_by": 13,
+              "open_access": "Y",
+              "abstract": "Microbial communities in deep subsurface environments comprise a large portion of Earth's biomass, but the microbial activity in these habitats is largely unknown. Here, we studied how microorganisms from two isolated groundwater fractures at 180 and 500 m depths of the Outokumpu Deep Drillhole (Finland) responded to methane or methanol amendment, in the presence or absence of sulfate as an additional electron acceptor. Methane is a plausible intermediate in the deep subsurface carbon cycle, and electron acceptors such as sulfate are critical components for oxidation processes. In fact, the majority of the available carbon in the Outokumpu deep biosphere is present as methane. Methanol is an intermediate of methane oxidation, but may also be produced through degradation of organic matter. The fracture fluid samples were incubated <i>in vitro</i> with methane or methanol in the presence or absence of sulfate as electron acceptor. The metabolic response of microbial communities was measured by staining the microbial cells with fluorescent redox sensitive dye combined with flow cytometry, and DNA or cDNA-derived amplicon sequencing. The microbial community of the fracture zone at the 180 m depth was originally considerably more respiratory active and 10-fold more numerous (10<sup>5</sup> cells ml<sup>-1</sup> at 180 m depth and 10<sup>4</sup> cells ml<sup>-1</sup> at 500 m depth) than the community of the fracture zone at the 500 m. However, the dormant microbial community at the 500 m depth rapidly reactivated their transcription and respiration systems in the presence of methane or methanol, whereas in the shallower fracture zone only a small sub-population was able to utilize the newly available carbon source. In addition, the composition of substrate activated microbial communities differed at both depths from original microbial communities. The results demonstrate that OTUs representing minor groups of the total microbial communities play an important role when microbial communities face changes in environmental conditions."
+            },
+            {
+              "title": "Deep terrestrial indigenous microbial community dominated by &lt;i&gt;Candidatus&lt;/i&gt; Frackibacter.",
+              "authors": "Ford SE, Slater GF, Engel K, Warr O, Lollar GS, Brady A, Neufeld JD, Lollar BS.",
+              "journal": "Communications earth & environment",
+              "year": "2024",
+              "doi": "10.1038/s43247-024-01966-8",
+              "pmid": "39742000",
+              "pmcid": "PMC11683007",
+              "cited_by": 7,
+              "open_access": "Y",
+              "abstract": "Characterizing deep subsurface microbial communities informs our understanding of Earth's biogeochemistry as well as the search for life beyond the Earth. Here we characterized microbial communities within the Kidd Creek Observatory subsurface fracture water system with mean residence times of hundreds of millions to over one billion years. 16S rRNA analysis revealed that biosamplers well isolated from the mine environment were dominated by a putatively anaerobic and halophilic bacterial species from the <i>Halobacteroidaceae</i> family, <i>Candidatus</i> Frackibacter. Contrastingly, biosamplers and biofilms exposed to the mine environment contained aerobic <i>Sphingomonas</i> taxa. δ<sup>13</sup>C values of phospholipid fatty acids and putative functional predictions derived from 16S rRNA gene profiles, imply <i>Candidatus</i> Frackibacter may use carbon derived from ancient carbon-rich layers common in these systems. These results indicate that <i>Candidatus</i> Frackibacter is not unique to hydraulically fracked sedimentary basins but rather may be indigenous to a wide range of deep, saline groundwaters hosted in carbon-rich rocks."
+            },
+            {
+              "title": "CO<sub>2</sub> and carbonate as substrate for the activation of the microbial community in 180 m deep bedrock fracture fluid of Outokumpu Deep Drill Hole, Finland.",
+              "authors": "Bomberg M, Raulio M, Jylhä S, Mueller CW, Höschen C, Rajala P, Purkamo L, Kietäväinen R, Ahonen L, Itävaara M.",
+              "journal": "AIMS microbiology",
+              "year": "2017",
+              "doi": "10.3934/microbiol.2017.4.846",
+              "pmid": "31294193",
+              "pmcid": "PMC6604968",
+              "cited_by": 7,
+              "open_access": "Y",
+              "abstract": "Microbial communities in deep subsurface environments comprise a large portion of Earth's biomass, but the metabolic activities in these habitats are largely unknown. Here the effect of CO<sub>2</sub> and carbonate on the microbial community of an isolated groundwater fracture zone at 180 m depth of the Outokumpu Deep Scientific Drill Hole (Finland) was tested. Outokumpu groundwater at 180 m depth contains approximately 0.45 L L<sup>-1</sup> dissolved gas of which methane contributes 76%. CO<sub>2</sub>, on the other hand, is scarce. The number of microbial cells with intracellular activity in the groundwater was low when examined with redox staining. Fluorescence Assisted Cell Sorting (FACS) analyses indicated that only 1% of the microbial community stained active with the redox sensing dye in the untreated groundwater after 4 weeks of starvation. However, carbon substrate and sulfate addition increased the abundance of fluorescent cells up to 7%. CO<sub>2</sub> and CO<sub>2</sub> + sulfate activated the greatest number of microbes, especially increasing the abundance of <i>Pseudomonas</i> sp., which otherwise was present at only low abundance in Outokumpu. Over longer exposure time (2 months) up to 50% of the bacterial cells in the groundwater were shown to incorporate inorganic carbon from carbonate into biomass. Carbon recapture is an important feature in this ecosystem since it may decrease the rate of carbon loss in form of CO<sub>2</sub> released from cellular processes."
+            },
+            {
+              "title": "Deep Microbial Colonization in Saponite-Bearing Fractures in Aged Basaltic Crust: Implications for Subsurface Life on Mars.",
+              "authors": "Sueoka Y, Yamashita S, Kouduka M, Suzuki Y.",
+              "journal": "Frontiers in microbiology",
+              "year": "2019",
+              "doi": "10.3389/fmicb.2019.02793",
+              "pmid": "31866969",
+              "pmcid": "PMC6906187",
+              "cited_by": 5,
+              "open_access": "Y",
+              "abstract": "One of the most promising planetary bodies that might harbor extraterrestrial life is Mars, given the presence of liquid water in the deep subsurface. The upper crust of Mars is mainly composed of >3.7-billion-year-old basaltic lava where heat-driven fluid circulation is negligible. The analogous crustal environment to the Martian subsurface is found in the Earth's oceanic crust composed of basaltic lava. The basaltic crust tends to cool down for 10-20-million-years after formation. However, microbial life in old cold basaltic lava is largely unknown even in the Earth's oceanic crust, because the lack of vigorous circulation prevents sampling of pristine crustal fluid from boreholes. Alternatively, it is important to investigate deep microbial life using pristine drill cores obtained from basaltic lava. We investigated a basaltic rock core sample with mineral-filled fractures drilled during Integral Ocean Drilling Project Expedition 329 that targeted 104-million-year-old oceanic crust. Mineralogical characterizations of fracture-infilling minerals revealed that fractures/veins were filled with Mg-rich smectite called saponite and calcium carbonate. The organic carbon content from the saponite-rich clay fraction in the core sample was 23 times higher than that from the bulk counterpart, which appears to be sufficient to supply energy and carbon sources to saponite-hosted life. Furthermore, a newly developed method to detect microbial cells in a thin-section of the saponite-bearing fracture revealed the dense colonization of SYBR-Green-I stained microbial cells spatially associated with saponite. These results suggest that the presence of saponite in old cold basaltic crust is favorable for microbial life. In addition to carbonaceous chondrite, saponite is a common product of low-temperature reactions between water and mafic minerals on Earth and Mars. It is therefore expected that deep saponite-bearing fractures could host extant life and/or the past life on Mars."
+            }
+          ]
+        },
+        {
+          "query": "ABSTRACT:Desulforudis AND (ABSTRACT:isolated OR ABSTRACT:isolation) AND (ABSTRACT:divergence OR ABSTRACT:genome OR ABSTRACT:population)",
+          "hit_count": 4,
+          "records": [
+            {
+              "title": "Environmental genomics reveals a single-species ecosystem deep within Earth.",
+              "authors": "Chivian D, Brodie EL, Alm EJ, Culley DE, Dehal PS, DeSantis TZ, Gihring TM, Lapidus A, Lin LH, Lowry SR, Moser DP, Richardson PM, Southam G, Wanger G, Pratt LM, Andersen GL, Hazen TC, Brockman FJ, Arkin AP, Onstott TC.",
+              "journal": "Science (New York, N.Y.)",
+              "year": "2008",
+              "doi": "10.1126/science.1155495",
+              "pmid": "18845759",
+              "pmcid": null,
+              "cited_by": 246,
+              "open_access": "N",
+              "abstract": "DNA from low-biodiversity fracture water collected at 2.8-kilometer depth in a South African gold mine was sequenced and assembled into a single, complete genome. This bacterium, Candidatus Desulforudis audaxviator, composes >99.9% of the microorganisms inhabiting the fluid phase of this particular fracture. Its genome indicates a motile, sporulating, sulfate-reducing, chemoautotrophic thermophile that can fix its own nitrogen and carbon by using machinery shared with archaea. Candidatus Desulforudis audaxviator is capable of an independent life-style well suited to long-term isolation from the photosphere deep within Earth's crust and offers an example of a natural ecosystem that appears to have its biological component entirely encoded within a single genome."
+            },
+            {
+              "title": "Domestication of previously uncultivated Candidatus Desulforudis audaxviator from a deep aquifer in Siberia sheds light on its physiology and evolution.",
+              "authors": "Karnachuk OV, Frank YA, Lukina AP, Kadnikov VV, Beletsky AV, Mardanov AV, Ravin NV.",
+              "journal": "The ISME journal",
+              "year": "2019",
+              "doi": "10.1038/s41396-019-0402-3",
+              "pmid": "30899075",
+              "pmcid": "PMC6776058",
+              "cited_by": 46,
+              "open_access": "N",
+              "abstract": "An enigmatic uncultured member of Firmicutes, Candidatus Desulforudis audaxviator (CDA), is known by its genome retrieved from the deep gold mine in South Africa, where it formed a single-species ecosystem fuelled by hydrogen from water radiolysis. It was believed that in situ conditions CDA relied on scarce energy supply and did not divide for hundreds to thousand years. We have isolated CDA strain BYF from a 2-km-deep aquifer in Western Siberia and obtained a laboratory culture growing with a doubling time of 28.5 h. BYF uses not only H<sub>2</sub> but also various organic electron donors for sulfate respiration. Growth required elemental iron, and ferrous iron did not substitute for it. A complex intracellular organization included gas vesicles, internal membranes, and electron-dense structures enriched in phosphorus, iron, and calcium. Genome comparison of BYF with the South African CDA revealed minimal differences mostly related to mobile elements and prophage insertions. Two genomes harbored <800 single-nucleotide polymorphisms and had nearly identical CRISPR loci. We suggest that spores with the gas vesicles may facilitate global distribution of CDA followed by colonization of suitable subsurface environments. Alternatively, a slow evolution rate in the deep subsurface could result in high genetic similarity of CDA populations at two sites spatially separated for hundreds of millions of years."
+            },
+            {
+              "title": "Candidatus Desulforudis audaxviator dominates a 975 m deep groundwater community in central Sweden.",
+              "authors": "Westmeijer G, van Dam F, Kietäväinen R, González-Rosales C, Bertilsson S, Drake H, Dopson M.",
+              "journal": "Communications biology",
+              "year": "2024",
+              "doi": "10.1038/s42003-024-07027-2",
+              "pmid": "39406897",
+              "pmcid": "PMC11480212",
+              "cited_by": 6,
+              "open_access": "Y",
+              "abstract": "The continental bedrock contains groundwater-bearing fractures that are home to microbial populations that are vital in mediating the Earth's biogeochemical cycles. However, their diversity is poorly understood due to the difficulty of obtaining samples from this environment. Here, a groundwater-bearing fracture at 975 m depth was isolated by employing packers in order to characterize the microbial community via metagenomes combined with prokaryotic and eukaryotic marker genes (16S and 18S ribosomal RNA gene). Genome-resolved analyses revealed a community dominated by sulfate-reducing Bacillota, predominantly represented by Candidatus Desulforudis audaxviator and with Wood-Ljungdahl as the most prevalent pathway for inorganic carbon fixation. Moreover, the eukaryotic community had a considerable diversity and was comprised of mainly flatworms, chlorophytes, crustaceans, ochrophytes, and fungi. These findings support the important role of the Bacillota, with the sulfate reducer Candidatus Desulforudis audaxviator as its main representative, as primary producers in the often energy-limited groundwaters of the continental subsurface."
+            },
+            {
+              "title": "A Novel Slowly Evolving Lineage of the Desulforudis Clade From the Deep Subsurface.",
+              "authors": "Karnachuk OV, Lukina AP, Avakyan MR, Panova IA, Kadnikov VV, Beletsky AV, Mardanov AV, Novikov AA, Scherbakova VA, Ravin NV.",
+              "journal": "Environmental microbiology",
+              "year": "2026",
+              "doi": "10.1111/1462-2920.70293",
+              "pmid": "41917792",
+              "pmcid": null,
+              "cited_by": 1,
+              "open_access": "N",
+              "abstract": "Endemic to the deep subsurface biosphere sulphate-reducing 'Desulforudis audaxviator' has been called a living microbial fossil due to the high nucleotide sequence identity of its genomes across continents. Evolutionary stasis of this bacterium was established based on the analysis of metagenome assembled genomes, single cell genomes and a single axenic culture. The lack of high-quality reference genomes necessitates efforts to cultivate and isolate pure cultures that could shed light on the hypothetical slow evolution of Desulforudis-clade bacteria deep underground. Molecular signatures demonstrated the presence of Desulforudis-like phylotypes in subsurface environments worldwide. Here we report the isolation of four novel strains of the Desulforudis-clade, all belonging to Desulfosceptrum tomskiensis gen. nov. sp. nov. Four strains of the new species were isolated from deep boreholes in Western Siberia, separated by hundreds of kilometres. Genome comparisons revealed minimal differences between these strains, with average nucleotide sequence identity (ANI) values above 99.9%, low number of SNPs, and near-identical CRISPRs. The bacterium, together with Desulforudis audaxviator BYF<sup>T</sup> gen. nov. sp. nov., deposited in international culture collections, provides a bases for understanding the slow evolution of Bacillota endemic to the deep biosphere."
+            }
+          ]
+        },
+        {
+          "query": "(ABSTRACT:basalt OR ABSTRACT:basaltic OR ABSTRACT:\"oceanic crust\") AND ABSTRACT:microbial AND ABSTRACT:community AND (ABSTRACT:depth OR ABSTRACT:vertical)",
+          "hit_count": 13,
+          "records": [
+            {
+              "title": "Microbial diversity within basement fluids of the sediment-buried Juan de Fuca Ridge flank.",
+              "authors": "Jungbluth SP, Grote J, Lin HT, Cowen JP, Rappé MS.",
+              "journal": "The ISME journal",
+              "year": "2013",
+              "doi": "10.1038/ismej.2012.73",
+              "pmid": "22791235",
+              "pmcid": "PMC3526168",
+              "cited_by": 53,
+              "open_access": "N",
+              "abstract": "Despite its immense size, logistical and methodological constraints have largely limited microbiological investigations of the subseafloor basement biosphere. In this study, a unique sampling system was used to collect fluids from the subseafloor basaltic crust via a Circulation Obviation Retrofit Kit (CORK) observatory at Integrated Ocean Drilling Program borehole 1301A, located at a depth of 2667 m in the Pacific Ocean on the eastern flank of the Juan de Fuca Ridge. Here, a fluid delivery line directly accesses a 3.5 million years old basalt-hosted basement aquifer, overlaid by 262 m of sediment, which serves as a barrier to direct exchange with bottom seawater. At an average of 1.2 × 10(4) cells ml(-1), microorganisms in borehole fluids were nearly an order of magnitude less abundant than in surrounding bottom seawater. Ribosomal RNA genes were characterized from basement fluids, providing the first snapshots of microbial community structure using a high-integrity fluid delivery line. Interestingly, microbial communities retrieved from different CORKs (1026B and 1301A) nearly a decade apart shared major community members, consistent with hydrogeological connectivity. However, over three sampling years, the dominant gene clone lineage changed from relatives of Candidatus Desulforudis audaxviator within the bacterial phylum Firmicutes in 2008 to the Miscellaneous Crenarchaeotic Group in 2009 and a lineage within the JTB35 group of Gammaproteobacteria in 2010, and statistically significant variation in microbial community structure was observed. The enumeration of different phylogenetic groups of cells within borehole 1301A fluids supported our observation that the deep subsurface microbial community was temporally dynamic."
+            },
+            {
+              "title": "Exploration of deep terrestrial subsurface microbiome in Late Cretaceous Deccan traps and underlying Archean basement, India.",
+              "authors": "Dutta A, Dutta Gupta S, Gupta A, Sarkar J, Roy S, Mukherjee A, Sar P.",
+              "journal": "Scientific reports",
+              "year": "2018",
+              "doi": "10.1038/s41598-018-35940-0",
+              "pmid": "30498254",
+              "pmcid": "PMC6265293",
+              "cited_by": 32,
+              "open_access": "Y",
+              "abstract": "Scientific deep drilling at Koyna, western India provides a unique opportunity to explore microbial life within deep biosphere hosted by ~65 Myr old Deccan basalt and Archaean granitic basement. Characteristic low organic carbon content, mafic/felsic nature but distinct trend in sulfate and nitrate concentrations demarcates the basaltic and granitic zones as distinct ecological habitats. Quantitative PCR indicates a depth independent distribution of microorganisms predominated by bacteria. Abundance of dsrB and mcrA genes are relatively higher (at least one order of magnitude) in basalt compared to granite. Bacterial communities are dominated by Alpha-, Beta-, Gammaproteobacteria, Actinobacteria and Firmicutes, whereas Euryarchaeota is the major archaeal group. Strong correlation among the abundance of autotrophic and heterotrophic taxa is noted. Bacteria known for nitrite, sulfur and hydrogen oxidation represent the autotrophs. Fermentative, nitrate/sulfate reducing and methane metabolising microorganisms represent the heterotrophs. Lack of shared operational taxonomic units and distinct clustering of major taxa indicate possible community isolation. Shotgun metagenomics corroborate that chemolithoautotrophic assimilation of carbon coupled with fermentation and anaerobic respiration drive this deep biosphere. This first report on the geomicrobiology of the subsurface of Deccan traps provides an unprecedented opportunity to understand microbial composition and function in the terrestrial, igneous rock-hosted, deep biosphere."
+            },
+            {
+              "title": "Microbial Inventory of Deeply Buried Oceanic Crust from a Young Ridge Flank.",
+              "authors": "Jørgensen SL, Zhao R.",
+              "journal": "Frontiers in microbiology",
+              "year": "2016",
+              "doi": "10.3389/fmicb.2016.00820",
+              "pmid": "27303398",
+              "pmcid": "PMC4882963",
+              "cited_by": 29,
+              "open_access": "Y",
+              "abstract": "The deep marine biosphere has over the past decades been exposed as an immense habitat for microorganisms with wide-reaching implications for our understanding of life on Earth. Recent advances in knowledge concerning this biosphere have been achieved mainly through extensive microbial and geochemical studies of deep marine sediments. However, the oceanic crust buried beneath the sediments, is still largely unexplored with respect to even the most fundamental questions related to microbial life. Here, we present quantitative and qualitative data related to the microbial inventory from 33 deeply buried basaltic rocks collected at two different locations, penetrating 300 vertical meters into the upper oceanic crust on the west flank of the Mid-Atlantic spreading ridge. We use quantitative PCR and sequencing of 16S rRNA gene amplicons to estimate cell abundances and to profile the community structure. Our data suggest that the number of cells is relatively stable at ~10(4) per gram of rock irrespectively of sampling site and depth. Further, we show that Proteobacteria, especially Gammaproteobacteria dominate the microbial assemblage across all investigated samples, with Archaea, in general, represented by < 1% of the community. In addition, we show that the communities within the crust are distinct from the overlying sediment. However, many of their respective microbial inhabitants are shared between the two biomes, but with markedly different relative distributions. Our study provides fundamental information with respect to abundance, distribution, and identity of microorganisms in the upper oceanic crust."
+            },
+            {
+              "title": "Diversity and Metabolic Potentials of Subsurface Crustal Microorganisms from the Western Flank of the Mid-Atlantic Ridge.",
+              "authors": "Zhang X, Feng X, Wang F.",
+              "journal": "Frontiers in microbiology",
+              "year": "2016",
+              "doi": "10.3389/fmicb.2016.00363",
+              "pmid": "27047476",
+              "pmcid": "PMC4797314",
+              "cited_by": 23,
+              "open_access": "Y",
+              "abstract": "Deep-sea oceanic crust constitutes the largest region of the earth's surface. Accumulating evidence suggests that unique microbial communities are supported by iron cycling processes, particularly in the young (<10 million-year old), cool (<25°C) subsurface oceanic crust. To test this hypothesis, we investigated the microbial abundance, diversity, and metabolic potentials in the sediment-buried crust from \"North Pond\" on western flank of the Mid-Atlantic Ridge. Three lithologic units along basement Hole U1383C were found, which typically hosted ∼10(4) cells cm(-3) of basaltic rock, with higher cell densities occurring between 115 and 145 m below seafloor. Similar bacterial community structures, which are dominated by Gammaproteobacterial and Sphingobacterial species closely related to iron oxidizers, were detected regardless of variations in sampling depth. The metabolic potentials of the crust microbiota were assayed by metagenomic analysis of two basalt enrichments which showed similar bacterial structure with the original sample. Genes coding for energy metabolism involved in hydrocarbon degradation, dissimilatory nitrate reduction to ammonium, denitrification and hydrogen oxidation were identified. Compared with other marine environments, the metagenomes from the basalt-hosted environments were enriched in pathways for Fe(3+) uptake, siderophore synthesis and uptake, and Fe transport, suggesting that iron metabolism is an important energy production and conservation mechanism in this system. Overall, we provide evidence that the North Pond crustal biosphere is dominated by unique bacterial groups with the potential for iron-related biogeochemical cycles."
+            },
+            {
+              "title": "Microbial characterization of basalt formation waters targeted for geological carbon sequestration.",
+              "authors": "Lavalleur HJ, Colwell FS.",
+              "journal": "FEMS microbiology ecology",
+              "year": "2013",
+              "doi": "10.1111/1574-6941.12098",
+              "pmid": "23418786",
+              "pmcid": null,
+              "cited_by": 23,
+              "open_access": "N",
+              "abstract": "Geological carbon sequestration in basalts is a promising solution to mitigate carbon emissions into the Earth's atmosphere. The Wallula pilot well in Eastern Washington State, USA provides an opportunity to investigate how native microbial communities in basalts are affected by the injection of supercritical carbon dioxide into deep, alkaline formation waters of the Columbia River Basalt Group. Our objective was to characterize the microbial communities at five depth intervals in the Wallula pilot well prior to CO2 injection to establish a baseline community for comparison after the CO2 is injected. Microbial communities were examined using quantitative polymerase chain reaction to enumerate bacterial cells and 454 pyrosequencing to compare and contrast the diversity of the native microbial communities. The deepest depth sampled contained the greatest amount of bacterial biomass, as well as the highest bacterial diversity. The shallowest depth sampled harbored the greatest archaeal diversity. Pyrosequencing revealed the well to be dominated by the Proteobacteria, Firmicutes, and Actinobacteria, with microorganisms related to hydrogen oxidizers (Hydrogenophaga), methylotrophs (Methylotenera), methanotrophs (Methylomonas), iron reducers (Geoalkalibacter), sulfur oxidizers (Thiovirga), and methanogens (Methermicocccus). Thus, the Wallula pilot well is composed of a unique microbial community in which hydrogen and single-carbon compounds may play a significant role in sustaining the deep biosphere."
+            },
+            {
+              "title": "Influence of Igneous Basement on Deep Sediment Microbial Diversity on the Eastern Juan de Fuca Ridge Flank.",
+              "authors": "Labonté JM, Lever MA, Edwards KJ, Orcutt BN.",
+              "journal": "Frontiers in microbiology",
+              "year": "2017",
+              "doi": "10.3389/fmicb.2017.01434",
+              "pmid": "28824568",
+              "pmcid": "PMC5539551",
+              "cited_by": 20,
+              "open_access": "Y",
+              "abstract": "Microbial communities living in deeply buried sediment may be adapted to long-term energy limitation as they are removed from new detrital energy inputs for thousands to millions of years. However, sediment layers near the underlying oceanic crust may receive inputs from below that influence microbial community structure and/or activity. As part of the Census of Deep Life, we used 16S rRNA gene tag pyrosequencing on DNA extracted from a spectrum of deep sediment-basement interface samples from the subsurface of the Juan de Fuca Ridge flank (collected on IODP Expedition 327) to examine this possible basement influence on deep sediment communities. This area experiences rapid sedimentation, with an underlying basaltic crust that hosts a dynamic flux of hydrothermal fluids that diffuse into the sediment. Chloroflexi sequences dominated tag libraries in all sediment samples, with variation in the abundance of other bacterial groups (e.g., Actinobacteria, Aerophobetes, Atribacteria, Planctomycetes, and Nitrospirae). These variations occur in relation to the type of sediment (clays versus carbonate-rich) and the depth of sample origin, and show no clear connection to the distance from the discharge outcrop or to basement fluid microbial communities. Actinobacteria-related sequences dominated the basalt libraries, but these should be viewed cautiously due to possibilities for imprinting from contamination. Our results indicate that proximity to basement or areas of seawater recharge is not a primary driver of microbial community composition in basal sediment, even though fluids diffusing from basement into sediment may stimulate microbial activity."
+            },
+            {
+              "title": "Phylogenetic diversity of microorganisms in subseafloor crustal fluids from Holes 1025C and 1026B along the Juan de Fuca Ridge flank.",
+              "authors": "Jungbluth SP, Lin HT, Cowen JP, Glazer BT, Rappé MS.",
+              "journal": "Frontiers in microbiology",
+              "year": "2014",
+              "doi": "10.3389/fmicb.2014.00119",
+              "pmid": "24723917",
+              "pmcid": "PMC3971187",
+              "cited_by": 19,
+              "open_access": "Y",
+              "abstract": "To expand investigations into the phylogenetic diversity of microorganisms inhabiting the subseafloor biosphere, basalt-hosted crustal fluids were sampled from Circulation Obviation Retrofit Kits (CORKs) affixed to Holes 1025C and 1026B along the Juan de Fuca Ridge (JdFR) flank using a clean fluid pumping system. These boreholes penetrate the crustal aquifer of young ocean crust (1.24 and 3.51 million years old, respectively), but differ with respect to borehole depth and temperature at the sediment-basement interface (147 m and 39°C vs. 295 m and 64°C, respectively). Cloning and sequencing of PCR-amplified small subunit ribosomal RNA genes revealed that fluids retrieved from Hole 1025C were dominated by relatives of the genus Desulfobulbus of the Deltaproteobacteria (56% of clones) and Candidatus Desulforudis of the Firmicutes (17%). Fluids sampled from Hole 1026B also contained plausible deep subseafloor inhabitants amongst the most abundant clone lineages; however, both geochemical analysis and microbial community structure reveal the borehole to be compromised by bottom seawater intrusion. Regardless, this study provides independent support for previous observations seeking to identify phylogenetic groups of microorganisms common to the deep ocean crustal biosphere, and extends previous observations by identifying additional lineages that may be prevalent in this unique environment."
+            },
+            {
+              "title": "Microbial ecology of a shallow alkaline hydrothermal vent: Strýtan Hydrothermal Field, Eyjafördur, northern Iceland.",
+              "authors": "Twing KI, Ward LM, Kane ZK, Sanders A, Price RE, Pendleton HL, Giovannelli D, Brazelton WJ, McGlynn SE.",
+              "journal": "Frontiers in microbiology",
+              "year": "2022",
+              "doi": "10.3389/fmicb.2022.960335",
+              "pmid": "36466646",
+              "pmcid": "PMC9713835",
+              "cited_by": 8,
+              "open_access": "Y",
+              "abstract": "Strýtan Hydrothermal Field (SHF) is a submarine system located in Eyjafördur in northern Iceland composed of two main vents: Big Strýtan and Arnarnesstrýtan. The vents are shallow, ranging from 16 to 70 m water depth, and vent high pH (up to 10.2), moderate temperature (T <sub><i>max</i></sub> ∼70°C), anoxic, fresh fluids elevated in dissolved silica, with slightly elevated concentrations of hydrogen and methane. In contrast to other alkaline hydrothermal vents, SHF is unique because it is hosted in basalt and therefore the high pH is not created by serpentinization. While previous studies have assessed the geology and geochemistry of this site, the microbial diversity of SHF has not been explored in detail. Here we present a microbial diversity survey of the actively venting fluids and chimneys from Big Strýtan and Arnarnesstrýtan, using 16S rRNA gene amplicon sequencing. Community members from the vent fluids are mostly aerobic heterotrophic bacteria; however, within the chimneys oxic, low oxygen, and anoxic habitats could be distinguished, where taxa putatively capable of acetogenesis, sulfur-cycling, and hydrogen metabolism were observed. Very few archaea were observed in the samples. The inhabitants of SHF are more similar to terrestrial hot spring samples than other marine sites. It has been hypothesized that life on Earth (and elsewhere in the solar system) could have originated in an alkaline hydrothermal system, however all other studied alkaline submarine hydrothermal systems to date are fueled by serpentinization. SHF adds to our understandings of hydrothermal vents in relationship to microbial diversity, evolution, and possibly the origin of life."
+            },
+            {
+              "title": "Contrasting Community Assembly Forces Drive Microbial Structural and Potential Functional Responses to Precipitation in an Incipient Soil System.",
+              "authors": "Sengupta A, Volkmann THM, Danczak RE, Stegen JC, Dontsova K, Abramson N, Bugaj AS, Volk MJ, Matos KA, Meira-Neto AA, Barberán A, Neilson JW, Maier RM, Chorover J, Troch PA, Meredith LK.",
+              "journal": "Frontiers in microbiology",
+              "year": "2021",
+              "doi": "10.3389/fmicb.2021.754698",
+              "pmid": "34887842",
+              "pmcid": "PMC8650109",
+              "cited_by": 5,
+              "open_access": "Y",
+              "abstract": "Microbial communities in incipient soil systems serve as the only biotic force shaping landscape evolution. However, the underlying ecological forces shaping microbial community structure and function are inadequately understood. We used amplicon sequencing to determine microbial taxonomic assembly and metagenome sequencing to evaluate microbial functional assembly in incipient basaltic soil subjected to precipitation. Community composition was stratified with soil depth in the pre-precipitation samples, with surficial communities maintaining their distinct structure and diversity after precipitation, while the deeper soil samples appeared to become more uniform. The structural community assembly remained deterministic in pre- and post-precipitation periods, with homogenous selection being dominant. Metagenome analysis revealed that carbon and nitrogen functional potential was assembled stochastically. Sub-populations putatively involved in the nitrogen cycle and carbon fixation experienced counteracting assembly pressures at the deepest depths, suggesting the communities may functionally assemble to respond to short-term environmental fluctuations and impact the landscape-scale response to perturbations. We propose that contrasting assembly forces impact microbial structure and potential function in an incipient landscape; <i>in situ</i> landscape characteristics (here homogenous parent material) drive community structure assembly, while short-term environmental fluctuations (here precipitation) shape environmental variations that are random in the soil depth profile and drive stochastic sub-population functional dynamics."
+            },
+            {
+              "title": "The microbial habitability of weathered volcanic glass inferred from continuous sensing techniques.",
+              "authors": "Bagshaw EA, Cockell CS, Magan N, Wadham JL, Venugopalan T, Sun T, Mowlem M, Croxford AJ.",
+              "journal": "Astrobiology",
+              "year": "2011",
+              "doi": "10.1089/ast.2010.0563",
+              "pmid": "21923408",
+              "pmcid": null,
+              "cited_by": 5,
+              "open_access": "N",
+              "abstract": "Basaltic glasses (hyaloclastite) are a widespread habitat for life in volcanic environments, yet their interior physical conditions are poorly characterized. We investigated the characteristics of exposed weathered basaltic glass from a surface outcrop in Iceland, using microprobes capable of continuous sensing, to determine whether the physical conditions in the rock interior are hospitable to microbial life. The material provided thermal protection from freeze-thaw and rapid temperature fluctuations, similar to data reported for other rock types. Water activity experiments showed that at moisture contents less than 13% wet weight, the glass and its weathering product, palagonite, had a water activity below levels suitable for bacterial growth. In pore spaces, however, these higher moisture conditions might be maintained for many days after a precipitation event. Gas exchange between the rock interior and exterior was rapid (< 10 min) when the rocks were dry, but when saturated with water, equilibration took many hours. During this period, we demonstrated the potential for low oxygen conditions within the rock caused by respiratory stimulation of the heterotrophic community within. These conditions might exist within subglacial environments during the formation of the rocks or in micro-environments in the interior of exposed rocks. The experiments showed that microbial communities at the site studied here could potentially be active for 39% of the year, if the depth of the community within the outcrop maintains a balance between access to liquid water and adequate protection from freezing. In the absence of precipitation, the interior of weathered basaltic glass is an extreme and life-limiting environment for microorganisms on Earth and other planets."
+            }
+          ]
+        },
+        {
+          "query": "ABSTRACT:\"candidate phyla\" AND ABSTRACT:\"deep subsurface\" AND (ABSTRACT:depth OR ABSTRACT:vertical OR ABSTRACT:\"dark matter\")",
+          "hit_count": 1,
+          "records": [
+            {
+              "title": "Major phylum-level differences between porefluid and host rock bacterial communities in the terrestrial deep subsurface.",
+              "authors": "Momper L, Kiel Reese B, Zinke L, Wanger G, Osburn MR, Moser D, Amend JP.",
+              "journal": "Environmental microbiology reports",
+              "year": "2017",
+              "doi": "10.1111/1758-2229.12563",
+              "pmid": "28677247",
+              "pmcid": null,
+              "cited_by": 25,
+              "open_access": "N",
+              "abstract": "Earth's deep subsurface biosphere (DSB) is home to a vast number and wide variety of microorganisms. Although difficult to access and sample, deep subsurface environments have been probed through drilling programs, exploration of mines and sampling of deeply sourced vents and springs. In an effort to understand the ecology of deep terrestrial habitats, we examined bacterial diversity in the Sanford Underground Research Facility (SURF), the former Homestake gold mine, in South Dakota, USA. Whole genomic DNA was extracted from deeply circulating groundwater and corresponding host rock (at a depth of 1.45 km below ground surface). Pyrotag DNA sequencing of the 16S rRNA gene revealed diverse communities of putative chemolithoautotrophs, aerobic and anaerobic heterotrophs, numerous candidate phyla and unique rock-associated microbial assemblage. There was a clear and near-total separation of communities between SURF deeply circulating fracture fluids and SURF host-rocks. Sequencing data from SURF compared against five similarly sequenced terrestrial subsurface sites in Europe and North America revealed classes Clostridia and Betaproteobacteria were dominant in terrestrial fluids. This study presents a unique analysis showing differences in terrestrial subsurface microbial communities between fracture fluids and host rock through which those fluids permeate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

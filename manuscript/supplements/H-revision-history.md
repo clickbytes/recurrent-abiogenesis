@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.172
+
+| Change | Cut |
+| --- | --- |
+| **No test of the three steps for origination in the deep crust has been reported in the abstracts of a pass of 31 records** (Q-014, proposed to open). No abstract gives a depth gradient of unplaceable sequence; the two that bear on flow paths point opposite ways; the one bacterium that bears on isolation age is explained by its authors either by dispersal of spores or by slow evolution over hundreds of millions of years, and neither reading gives the question the clock it wanted | neutral |
+| The abstracts that report cells by depth find them stable or depth independent in basaltic and granitic crust, which is against a simple gradient of cells; the question's gradient is of unplaceable sequence, which they do not report | neutral |
+
 #### Version 5.171
 
 | Change | Cut |

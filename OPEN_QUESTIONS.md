@@ -6,8 +6,8 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 23 | work can start now |
-| `proposed` | 6 | raised, not yet argued in the manuscript |
+| `open` | 24 | work can start now |
+| `proposed` | 5 | raised, not yet argued in the manuscript |
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-046, Q-014, Q-036, Q-047, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -391,6 +391,22 @@ Closes when: An appearance in a dated series whose precursor is identified in th
 
 Full entry: [`questions/Q-010.md`](questions/Q-010.md)
 
+### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
+
+**open** · threads T-05, T-07
+
+Where it stands: Proposed in conversation. Its distinguishing feature is that it supplies a clock: transit time bounds the age of a lineage independently of molecular clocks. It also competes with the designed experiment of Section 20, which looks in biosphere debris rather than in the deep crust, and that fork should be stated rather than hidden.
+
+Closes when: A depth gradient in unplaceable sequence, and a biogeography that follows flow paths rather than chance.
+
+- [ ] Depth gradient tested on existing drilling data (version 5.172: not reported in the abstracts of a pass of 31 records; would have to be made on drilling reads)
+- [ ] Flow-path biogeography tested: the same lineage in sites sharing a path, absent from sites that do not share one (version 5.172: two abstracts bear in part, one for connectivity and one for isolation; neither tests it)
+- [ ] Isolation age against divergence from surface relatives (version 5.172: one bacterium, whose authors allow isolation for hundreds of millions of years with little change, or dispersal by spores; no divergence from a surface relative in the abstracts)
+
+> ⚠ **Continental deep fracture water cannot be the venue**: water isolated for hundreds of millions of years transports nothing, so that part of the deep biosphere is compartmentalised rather than a conveyor. Oceanic crust with ridge-flank circulation is the candidate. The paper's clue about a bacterium identical across three continents is continental and therefore does **not** support this mechanism.
+
+Full entry: [`questions/Q-014.md`](questions/Q-014.md)
+
 ### [ ] Q-016 · What distinguishes an RNA that yields a single product from one that sustains successive generations?
 
 **open** · threads T-03, T-11
@@ -530,22 +546,6 @@ Closes when: Independent in vitro selections from separate random pools, run for
 > ⚠ A structure recovered twice from random pools under selection is recovered under conditions chosen to recover it. Nature has no experimenter, and a threshold measured this way is an upper bound on what convergence can reach, not a statement that it reaches it anywhere. And a length is not a diagnosis. Even above the threshold, a shared structure at 400 nucleotides is consistent with descent as well as with…
 
 Full entry: [`questions/Q-042.md`](questions/Q-042.md)
-
-### [ ] Q-014 · Could origination happen deep in the crust, with slow transport explaining the geography?
-
-**proposed** · threads T-05, T-07
-
-Where it stands: Proposed in conversation. Its distinguishing feature is that it supplies a clock: transit time bounds the age of a lineage independently of molecular clocks. It also competes with the designed experiment of Section 20, which looks in biosphere debris rather than in the deep crust, and that fork should be stated rather than hidden.
-
-Closes when: A depth gradient in unplaceable sequence, and a biogeography that follows flow paths rather than chance.
-
-- [ ] Depth gradient tested on existing drilling data
-- [ ] Flow-path biogeography tested: the same lineage in sites sharing a path, absent from sites that do not share one
-- [ ] Isolation age against divergence from surface relatives
-
-> ⚠ **Continental deep fracture water cannot be the venue**: water isolated for hundreds of millions of years transports nothing, so that part of the deep biosphere is compartmentalised rather than a conveyor. Oceanic crust with ridge-flank circulation is the candidate. The paper's clue about a bacterium identical across three continents is continental and therefore does **not** support this mechanism.
-
-Full entry: [`questions/Q-014.md`](questions/Q-014.md)
 
 ### [ ] Q-036 · What stands next to each not-yet-living structure on the living side, and has any crossing between them been measured?
 

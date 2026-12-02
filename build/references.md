@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 303 of the 332 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 312 of the 341 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 57 |
-| `abstract` | 209 |
+| `abstract` | 218 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -89,6 +89,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`chenkipping2018`** — On the rate of abiogenesis from a Bayesian informatics perspective `[secondary]`
 - **`chetverin1991`** — Chetverin, A. B., Chetverina, H. V. and Munishkin, A. V. (1991). On the nature of spontaneous RNA synthesis by Qbeta replicase. J. Mol. Biol. 222, 3-9. (Abstract only.) `[abstract]`
 - **`chetverin1997`** — Nonhomologous RNA recombination in a cell-free system: evidence for a transesterification mechanism guided by secondary structure `[full text]`
+- **`chivian2008`** — Environmental genomics reveals a single-species ecosystem deep within Earth `[abstract]`
 - **`cleland2007`** — Cleland, C. E. (2007). Epistemological issues in the study of microbial life: alternative terran biospheres? Stud. Hist. Philos. Biol. Biomed. Sci. 38, 847-861.
 - **`cleland2005`** — Cleland, C. E. and Copley, S. D. (2005). The possibility of alternative microbial life on Earth. International Journal of Astrobiology 4, 165-173. `[abstract]`
 - **`coale2024`** — Coale, T. H. et al. (2024). Nitrogen-fixing organelle in a marine alga. Science 384, 217-222. `[abstract]`
@@ -105,7 +106,9 @@ Reading level is how far this work read the source, not a property of the public
 - **`drake1991`** — Drake, J. W. (1991). A constant rate of spontaneous mutation in DNA-based microbes. Proc. Natl. Acad. Sci. USA 88, 7160-7164. `[abstract]`
 - **`duchene2016`** — Duchene, S. et al. (2016). Genome-scale rates of evolutionary change in bacteria. Microb. Genom. 2, e000094. (dagger) `[abstract]`
 - **`dutilh2011`** — FACIL: Fast and Accurate Genetic Code Inference and Logo `[search extract]`
+- **`dutta2018`** — Exploration of deep terrestrial subsurface microbiome in Late Cretaceous Deccan traps and underlying Archean basement, India `[abstract]`
 - **`dvorak2014`** — Dvorak, P. et al. (2014). Synechococcus: 3 billion years of global dominance. Mol. Ecol. 23, 5538-5551. `[abstract]`
+- **`edwards2012`** — The deep subsurface biosphere in igneous ocean crust: frontier habitats for microbiological exploration `[abstract]`
 - **`eigen1971`** — Eigen, M. (1971). Selforganization of matter and the evolution of biological macromolecules. Naturwissenschaften 58, 465-523.
 - **`elena2001`** — Phylogenetic analysis of viroid and viroid-like satellite RNAs from plants: a reassessment `[full text]`
 - **`endo2025`** — Endo, N. et al. (2025). Extracellular rRNA Profiling Reveals the Sinking and Cell Lysis Dynamics of Marine Microeukaryotes. Environ. Microbiol. DOI 10.1111/1462-2920.70164. (Full text. Source of the 83.1 ± 6.5 percent recovery in Section 20.2, of the cell-free 18S rRNA abundances, and of the ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours used in Section 25.2.) `[full text]`
@@ -173,9 +176,13 @@ Reading level is how far this work read the source, not a property of the public
 - **`johnson2003`** — Johnson, H. P. and Pruis, M. J. (2003). Fluxes of fluid and heat from the oceanic crustal reservoir. Earth Planet. Sci. Lett. 216, 565-574.
 - **`johnson1994`** — Johnson, T. L. and Chamberlin, M. J. (1994). Complexes of yeast RNA polymerase II and RNA are substrates for TFIIS-induced RNA cleavage. Cell 77, 217-224. `[abstract]`
 - **`jordan2019`** — Promotion of protocell self-assembly from mixed amphiphiles at the origin of life `[abstract]`
+- **`jungbluth2013`** — Microbial diversity within basement fluids of the sediment-buried Juan de Fuca Ridge flank `[abstract]`
+- **`jorgensen2016`** — Microbial Inventory of Deeply Buried Oceanic Crust from a Young Ridge Flank `[abstract]`
 - **`kachale2023`** — Kachale, A. et al. (2023). Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment. Nature 613, 751-758. `[abstract]`
 - **`kaeberlein2002`** — Kaeberlein, T. and Lewis, K. and Epstein, S. S. (2002). Isolating "uncultivable" microorganisms in pure culture in a simulated natural environment. Science 296, 1127-1129. `[abstract]`
 - **`karl1989`** —  `[search extract]`
+- **`karnachuk2019`** — Domestication of previously uncultivated Candidatus Desulforudis audaxviator from a deep aquifer in Siberia sheds light on its physiology and evolution `[abstract]`
+- **`karnachuk2026`** — A Novel Slowly Evolving Lineage of the Desulforudis Clade From the Deep Subsurface `[abstract]`
 - **`kashyap2026`** — Kashyap, S. and Caro, T. A. and Templeton, A. S. (2026). Microbial growth rates captured using Raman-SIP reveal a highly active subsurface biosphere fueled by serpentinization. Nat Commun 17, 4128. `[abstract]`
 - **`katla2025`** — Katla, S. K. et al. (2025). Self-reproducing polymer vesicles with heritable variation. (dagger) `[full text]`
 - **`kawakubo2025`** — Kawakubo, S. et al. (2025). Bayesian phylogenetic analysis suggests that cucumber mosaic virus and its satellite RNA did not coevolve. J. Gen. Plant Pathol. 91, 298-303. DOI 10.1007/s10327-025-01241-4. (Abstract and data-availability statement only; the full model was not audited.) `[abstract]`
@@ -223,6 +230,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`liu2020`** — Liu, B. et al. (2020). Spontaneous emergence of self-replicating molecules containing nucleobases and amino acids. J. Am. Chem. Soc. 142, 4184-4192. `[abstract]`
 - **`lloyd2018`** — Lloyd, K. G. et al. (2018). Phylogenetically Novel Uncultured Microbial Cells Dominate Earth Microbiomes. mSystems 3, e00055-18. `[abstract]`
 - **`lomstein2012`** — Lomstein, B. A. et al. (2012). Endospore abundance, microbial growth and necromass turnover in deep sub-seafloor sediment. Nature 484, 101-104. `[abstract]`
+- **`lopezfernandez2018`** — Depth and Dissolved Organic Carbon Shape Microbial Communities in Surface Influenced but Not Ancient Saline Terrestrial Aquifers `[abstract]`
 - **`lu2024`** — Small-molecule autocatalysis drives compartment growth, competition and reproduction `[abstract]`
 - **`luisi2003`** — Autopoiesis: a review and a reappraisal `[abstract]`
 - **`lukasik2018`** — Lukasik, P. et al. (2018). Multiple origins of interdependent endosymbiotic complexes in a genus of cicadas. Proc. Natl. Acad. Sci. USA 115, E226-E235. `[abstract]`
@@ -329,6 +337,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`wilson1998`** — Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot `[abstract]`
 - **`woese2002`** — Woese, C. R. (2002). On the evolution of cells. Proc. Natl. Acad. Sci. USA 99, 8742-8747.
 - **`wu2011`** — Stalking the fourth domain in metagenomic data: searching for, discovering, and interpreting novel, deep branches in marker gene phylogenetic trees `[abstract]`
+- **`wu2016`** — Microbial metagenomes from three aquifers in the Fennoscandian shield terrestrial deep biosphere reveal metabolic partitioning among populations `[abstract]`
 - **`wubisaro2025`** — Five things to consider before proposing that a circular RNA is a viroid `[full text]`
 - **`xiang2023`** — Progress on the non-canonical mismatch repair in Mycobacterium and its role in antibiotic resistance `[abstract]`
 - **`yamaguchi2012`** — Yamaguchi, M. et al. (2012). Prokaryote or eukaryote? A unique microorganism from the deep sea. J. Electron Microsc. 61, 423-431. `[abstract]`
