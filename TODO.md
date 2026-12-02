@@ -10,13 +10,12 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-324 open: 55 decide, 17 blocked, 252 work. 314 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+323 open: 54 decide, 17 blocked, 252 work. 314 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
-## Waiting for the author's decision (55)
+## Waiting for the author's decision (54)
 
 - [**T-0319**](tasks/T-0319.md) [author] Turn on the site: Pages with source GitHub Actions, and the repository variable PUBLISH_SITE set to true
 - [**T-0318**](tasks/T-0318.md) [author] Protect the main branch against a direct push, so that only a pull request the author approves reaches it
-- [**T-0317**](tasks/T-0317.md) [author] The line 'Nov 29, 2026 · @KeaneV' under the paper's title: keep it or remove it
 - [**T-0300**](tasks/T-0300.md) [author] A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI)
 - [**T-0288**](tasks/T-0288.md) [author] Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the
 - [**T-0287**](tasks/T-0287.md) [author] An independent second reader of the register: python life.py grader > sheet.md; sent to no one
@@ -345,4 +344,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 - [**T-0001**](tasks/T-0001.md) [data] The second, blind grading
 
-Not listed: 2 done, 0 dropped, 0 superseded.
+Not listed: 3 done, 0 dropped, 0 superseded.
