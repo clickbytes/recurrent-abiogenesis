@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.154
+
+| Change | Cut |
+| --- | --- |
+| **Design and prediction for a count not yet made** (Q-037, its last step): when the taxonomy of bacteria was rebuilt from genomes, how many groups were divided and how many joined. The paper that made the comparison reports that there were both and counts neither; its database publishes a file from which they can be counted. The definitions are those used for viruses, with a floor so that one misfiled genome does not count, and a reading rule, all written before the file was fetched. The prediction: 0.75 that it divides more than it joins, 0.20 neither, 0.05 that it joins more | neutral |
+
 #### Version 5.153
 
 | Change | Cut |
@@ -5403,6 +5409,30 @@ Version 5.145 read three documents by a view that broke a paragraph at each cita
 **The promotion of Autographiviridae.** Nothing on origins: families are made where "The proposed families form monophyletic clusters in proteome-based analyses and each share a number of core orthologous genes." It does not say why 55 species are left in the new order without a family.
 
 **All eleven proposals fetched have now been read in their bodies.** Of the 17 that the lists name for a movement out of a placement, three are among the eleven and 14 were not fetched. Version 5.140 wrote that eleven were not fetched: it subtracted the six it had fetched, and three of those are proposals about realms and are not among the 17.
+
+#### The bacteria: what the published comparison reports, and a count designed before its file was fetched (version 5.154)
+
+The last step of this question asks whether the published comparison of the taxonomy of prokaryotes by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted.
+
+**What it reports.** The comparison is the paper that introduced the Genome Taxonomy Database, `parks2018`, read here as an abstract; the journal's text is by subscription. Its taxonomy "conservatively removes polyphyletic groups and normalizes taxonomic ranks on the basis of relative evolutionary divergence", and by it "58% of the 94,759 genomes comprising the Genome Taxonomy Database had changes to their existing taxonomy". It names one change of each kind, at the highest rank: "six major monophyletic units from the subdivision of the Proteobacteria, and amalgamation of the Candidate Phyla Radiation into a single phylum". So it reports that there were both, and gives no count of either.
+
+**Whether its files allow a count.** They do. The database publishes, for its first release, one file with a row for each genome that carries the taxonomy the genome had at NCBI and the taxonomy the database gives it. That file is 115 MB and has not been fetched; what was looked at is the list of files of the release and the size of this one.
+
+**The count, designed here.** The script is `analysis/gtdb_revisions.py`, and its header holds the definitions, the floor and the reading rule in full. In short: at each of four ranks, phylum, class, order and family, a division is an NCBI taxon whose genomes lie in two or more taxa of the database, and a union is a taxon of the database whose genomes come from two or more NCBI taxa. These are the definitions this question used for viruses, with a genome in the place of a species. Because one genome filed under a wrong name makes a division and a union by itself, a part is counted only when it holds at least 5 percent of the taxon's genomes and at least two of them.
+
+**The reading rule.** Divisions exceed unions at three of the four ranks or more and in the sum: the taxonomy by genome divides more than it joins. Unions exceed divisions in the same way: it joins more. Otherwise neither.
+
+**The prediction.**
+
+| Outcome | Probability | Ground |
+| --- | --- | --- |
+| It divides more than it joins | 0.75 | the database says of itself that it removes polyphyletic groups, and the count for viruses came out so, 49 divisions against 17 unions |
+| Neither | 0.20 | ranks were made even as well, which joins small groups; judgement |
+| It joins more than it divides | 0.05 | judgement |
+
+The forecast of 1 December for this question gave 0.90 to the result for viruses standing and 0.10 to another code's catalogue reversing it. *Reversing* is the third outcome here.
+
+**What it cannot show.** A division in this count is what the method makes: the database is built to remove groups that a tree of proteins does not keep together. So the count says how often the older taxonomy had joined what such a tree keeps apart, and not that nature divides. The taxonomy at NCBI is what genomes were filed under, which is not a taxonomy by phenotype alone. And none of it bears on beginnings: the common descent of bacteria is not in question.
 
 ### Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
 

@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.154
+
+| Change | Cut |
+| --- | --- |
+| **Design and prediction for a count not yet made** (Q-037, its last step): when the taxonomy of bacteria was rebuilt from genomes, how many groups were divided and how many joined. The paper that made the comparison reports that there were both and counts neither; its database publishes a file from which they can be counted. The definitions are those used for viruses, with a floor so that one misfiled genome does not count, and a reading rule, all written before the file was fetched. The prediction: 0.75 that it divides more than it joins, 0.20 neither, 0.05 that it joins more | neutral |
+
 #### Version 5.153
 
 | Change | Cut |

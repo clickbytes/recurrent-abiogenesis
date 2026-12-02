@@ -45,3 +45,5 @@ The API was reached after page fetches of the same articles had failed behind br
 `miller1995-2026-12-02.json` holds the record Europe PMC returned on 2 December 2026 for Miller, Ingmer and Cohen 1995 (PMID 7665462, PMC177259), with its abstract as received (version 5.151.1). The entry had been held as a search extract since version 4.2.
 
 `q044-2026-12-02.json` holds the five queries of the literature pass of Q-044, fixed and committed in version 5.152 before any was sent, with the number of records each finds and the first 25 of each as received on 2 December 2026: 83 different records, restricted to journals. Twenty-eight abstracts were read whole for version 5.153; sixteen are quoted in Q-044.
+
+`parks2018-2026-12-02.json` holds the two records Europe PMC returned on 2 December 2026 for the paper that introduced the Genome Taxonomy Database, the journal article and its preprint, with their abstracts as received (version 5.154, question Q-037).

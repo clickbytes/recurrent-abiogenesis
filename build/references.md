@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 259 of the 288 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 260 of the 289 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 55 |
-| `abstract` | 167 |
+| `abstract` | 168 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -229,6 +229,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`nyerges2023`** — Nyerges, A. et al. (2023). A swapped genetic code prevents viral infections and gene transfer. Nature 615, 720-727. `[abstract]`
 - **`ohara2016`** — O'Hara, T. D. et al. (2016). Dendrogramma is a siphonophore. Curr. Biol. 26, R457-R458. (dagger)
 - **`ochman1999`** — Ochman, H., Elwyn, S. and Moran, N. A. (1999). Calibrating bacterial evolution. Proc. Natl. Acad. Sci. USA 96, 12638-12643. `[full text]`
+- **`parks2018`** — A standardized bacterial taxonomy based on genome phylogeny substantially revises the tree of life `[abstract]`
 - **`perezalvarez2003`** — Perez Alvarez, S., Xue, C. Y. and Zhou, X. P. (2003). A new satellite RNA variant in cucumber mosaic virus isolate P1. J. Zhejiang Univ. Sci. 4, 336-339. (Abstract only. The authors derive the new variant from an earlier population of satellites.) `[abstract]`
 - **`pinheiro2012`** — Pinheiro, V. B. et al. (2012). Synthetic genetic polymers capable of heredity and evolution. Science 336, 341-344. (Abstract only. Cited in Section 6.1 as a third carrier demonstrated in the laboratory.) `[abstract]`
 - **`plum2025`** — Spatial structure supports diversity in prebiotic autocatalytic chemical ecosystems `[abstract]`
