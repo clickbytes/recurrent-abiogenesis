@@ -35,3 +35,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstracts of `gago2009`, retrieved for this comparison, `sanjuan2010` and `drake1991`. Found: a viroid mutation rate of "1/400 per site"; rates for 23 viruses; a rate per genome nearly constant across DNA-based microbes. Not comparable: the count of 50 estimates for 28 entities and their clustering are this paper's own compilation, and its table is not in this document set (Supplement B). Not in the abstract: the 399 nucleotides.
+
+## What would end it
+
+It ends if a replicator is found that persists well beyond one error per genome per copy. As it stands it says such entities are simple by necessity, which is no beginning on either view.

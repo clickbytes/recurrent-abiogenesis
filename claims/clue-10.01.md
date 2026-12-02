@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **2**: the s
 ## Against the source
 
 Compared in version 5.10 with the full text of `diener2016`, which the clue quotes, and in version 5.24 with the abstract of `gago2009`, retrieved for this comparison, which gives the mutation rate as "1/400 per site". The thousand rounds are this paper's own estimate from that rate, as the clue says.
+
+## What would end it
+
+It ends if a clade of viroids is dated by a method with a calibration of its own and is old (question Q-047).

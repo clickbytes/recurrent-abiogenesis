@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **2**: the s
 ## Against the source
 
 Compared in version 5.24 with what the entry of `mirrorimagepcr` records as read from its full text, and with its abstract. Found: the natural and the mirror-image polymerase "operate with strict chiral specificity", and "a practical l-DNA sequencing technology is currently unavailable". The second sentence, that every survey of the biosphere is a survey of those two polymers, is this paper's inference and is not in the source.
+
+## What would end it
+
+It ends if a method that is not specific to natural nucleic acid of one handedness, with a measured floor, is run on the settings in question and finds nothing (thread T-06).

@@ -205,6 +205,9 @@ SECTIONS = {
         "The standard explanation": "render_claims",
         "Grade": FIELD,         # 81 sections, 9 distinct texts, restating certainty and power
         STATEMENT_SECTION: "render_statements",
+        # Added in version 5.136 (D-0041): what would end the clue as a clue. Counted by the view of
+        # what is lacking (tools/gaps.py) and rendered by nothing yet: a declared gap, listed in TODO.md.
+        "What would end it": NOWHERE,
     },
     "question": {
         "Discussion": "render_questions", "The question": "render_questions",

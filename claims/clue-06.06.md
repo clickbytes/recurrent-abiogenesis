@@ -33,3 +33,7 @@ Certainty ~~**B**: published and not contradicted, resting on one study or speci
 ## Against the source
 
 Compared in version 5.31 with the full text of `bowers2017`, read as open XML from Europe PMC (PMC6436528). The corrected observation is in the source's own words, quoted in it. Not in the source, and struck: that assemblies are rejected for lacking marker genes, and that sequences with no database match are set aside. The source's subject is genomes of uncultivated bacteria and archaea, so it reaches non-cellular entities only at the boundary of its scope, which is what the clue now says. Version 5.24 marked this clue `not found` against the abstract; the full text confirms that reading and supplies what the clue should say instead.
+
+## What would end it
+
+As corrected it says that standards for cell genomes do not reach things that are not cells. It ends if searches that keep what has no match, as the searches for viroid-like RNA do, turn up nothing that cannot be placed.

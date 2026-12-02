@@ -32,3 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **2**: the s
 ## Against the source
 
 Compared in version 5.24 with the abstract of `leipe1999`, retrieved for this comparison. It classes as "non-homologous" the "replicative polymerases and primases" of bacteria against those of archaea and eukaryotes.
+
+## What would end it
+
+It ends if a deep relation is found between the two sets of polymerases and primases. It bears on beginnings only if the common ancestor is shown to have copied DNA already; two inventions after an ancestor with an RNA genome is the usual account.

@@ -32,3 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **2**: the s
 ## Against the source
 
 Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison: "part of an established ecological system", whose metabolism "would have provided a niche for other microbial community members".
+
+## What would end it
+
+It ends if the neighbours are shown to have been relatives: if the genes their lineages left in the tree carry the same code and the same core machinery (thread T-07).

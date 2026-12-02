@@ -32,3 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `krupovic2019` and narrowed in version 5.31 to what that abstract states. Found: the scenario quoted in the clue, and that the classical scenarios "do not explain the provenance of the two key functional modules that are responsible, respectively, for viral genome replication and virion morphogenesis". Not in the abstract, and no longer claimed: that the replication genes which define viral realms have no counterparts in cells, as an observation. The source is closed to this machine, so whether its text reports such a search is unknown and recorded in `TODO.md`.
+
+## What would end it
+
+It ends if the replication genes that define the realms are found to have counterparts in cells by descent. As narrowed, it reports a scenario of its source and not an observation.

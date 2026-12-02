@@ -32,3 +32,7 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power **2**: 
 ## Against the source
 
 Compared in version 5.9 with the abstract of `yamaguchi2012`, as the note in the clue records, and again in version 5.24 with the abstract retrieved. Found: the deep sea off the coast of Japan, electron microscopy, a "single nucleoid membrane", "endosymbionts that resemble bacteria", and a form "distinct from both prokaryotes and eukaryotes". Not in the abstract: the depth, the worm and the count of one cell.
+
+## What would end it
+
+It ends when a second specimen is found, sequenced, and falls inside the tree, or when the first is shown to be an artefact of preparation.

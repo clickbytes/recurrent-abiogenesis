@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.136
+
+| Change | Cut |
+| --- | --- |
+| **Each of the 81 clues now says what would end it as a clue** (decision D-0041, on the author's delegation; counted until now as 0 of 81). The observation is not touched. 15 clues say they have no weight to lose, because both views predict them; many of the rest end on their own standard explanation taken at its word, which is a statement about the clue and not a finding that the standard explanation is right. The grades have not been changed to match and that is owed to the next regrading. The sections are counted and are not yet set in the paper's tables | against |
+| Question Q-030, on the negative record, has one step left. Done: no new kind of record (version 5.61), one generated view of what is lacking (D-0036), and what would end a claim written down for every kind that carries an argument (D-0040, D-0041). Left: the grades of the clues set against their enders, which is a regrading and a pass of its own | neutral |
+
 #### Version 5.135
 
 | Change | Cut |
@@ -4048,10 +4055,11 @@ A decision, because a new kind is a reformulation of the structure and not a pie
 #### Steps
 
 - [x] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it (version 5.61: the first, do nothing; the three obligations of `CLAUDE.md` stand in place of a kind)
-- [ ] A falsifier for each of the 81 clues, or a stated reason why a clue needs none
+- [x] A falsifier for each of the 81 clues, or a stated reason why a clue needs none (version 5.136, decision D-0041: a section *What would end it* in each clue; 15 of the 81 say they have no weight to lose)
 - [x] A falsifier and a status rationale for each of the 14 threads; they already record what they argue (version 5.135, decision D-0040: a section *What would end it* in each thread, with where the records stand against it)
-- [ ] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose
-- [ ] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt
+- [x] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose (no kind is added, by the decision of version 5.61 recorded two steps above, so this step has nothing to do; marked in version 5.136)
+- [x] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt (no kind is added; marked in version 5.136)
+- [ ] The grades of the clues set against what would end them: each clue whose section says it ends on its own standard explanation, or has no weight to lose, regraded or left as it is with the reason given (named in version 5.136)
 
 #### Caveat
 

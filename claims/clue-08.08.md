@@ -35,3 +35,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.24 with the abstracts of `gutekunst2018` and `lamichhaney2018`. Found: a clonal crayfish of very recent origin, and a finch lineage followed from its origin to reproductive isolation. The abstract says isolation "can be established in only three" generations, the lineage breeding within itself from "the second generation onward", where the clue said two generations; corrected to three in version 5.26. Not in the abstracts: 1995. Compared in version 5.73 with the abstract of `vallejomarin2015`. Found: the polyploid plants, "A new polyploid hybrid (allopolyploid) species Mimulus peregrinus, formed within the last 140 years". The clue stays found in part for the crayfish year, 1995, which is not in the abstract of its source.
+
+## What would end it
+
+It carries no weight to lose: ordinary speciation.

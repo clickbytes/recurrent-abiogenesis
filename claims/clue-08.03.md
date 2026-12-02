@@ -34,3 +34,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstracts of `nowack2008` and `coale2024`. Found: a second, independent origin of a photosynthetic organelle in Paulinella; UCYN-A integrated into the division of its host alga and importing proteins encoded by the alga's genome. Not in the abstracts: the name of the alga.
+
+## What would end it
+
+It carries no weight to lose: these are mergers of lineages that exist (question Q-034).

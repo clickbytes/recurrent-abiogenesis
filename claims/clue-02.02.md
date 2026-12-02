@@ -34,3 +34,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `liu2020`. Found: new self-replicating molecules arising in a dynamic combinatorial mixture. Compared in version 5.73 with the abstract of `schaeffer2022`, which is open (PMC9011346). Found: that "from a mixture of two synthetic molecules, two different self-replicators emerge in a stochastic fashion", and that "Under the same experimental conditions, the two self-replicators are formed in various ratios over several repeats of the experiment". Both halves of the clue are now compared and found.
+
+## What would end it
+
+It ends as a clue about nature if replicators of this kind arise only from building blocks designed to give them.

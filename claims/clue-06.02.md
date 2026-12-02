@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: detection in about 7 percent of the stool and about 50 percent of the oral metatranscriptomes queried, 29 of 440 and 17 of 32. Compared in version 5.70 with the abstract of `kiguchi2025`. Found: that "these ECEs reside in 74% of the population"; that the family "was not hitherto identified"; and that it was found "using 56 saliva samples by developing an efficient microbial DNA extraction method coupled with long-read metagenomics assembly". Not in the abstract: that Inocles were unseen *because* of the sequencing method used before; it credits the extraction method together with long-read assembly. The first half of the clue, the obelisks, is as compared in version 5.24.
+
+## What would end it
+
+It ends as a clue for hidden beginnings if every entity found late turns out, once found, to live inside known organisms, as the two it cites do so far as is known. It then shows that surveys miss things, and nothing about what the things are.

@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 7 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-96 of 236 steps complete across 49 questions.
+99 of 237 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -122,10 +122,11 @@ The question: This repository records what it asserts (`claims/`), what it does 
 Closes when: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a…
 
 - [x] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it (version 5.61: the first, do nothing; the three obligations of `CLAUDE.md` stand in place of a kind)
-- [ ] A falsifier for each of the 81 clues, or a stated reason why a clue needs none
+- [x] A falsifier for each of the 81 clues, or a stated reason why a clue needs none (version 5.136, decision D-0041: a section *What would end it* in each clue; 15 of the 81 say they have no weight to lose)
 - [x] A falsifier and a status rationale for each of the 14 threads; they already record what they argue (version 5.135, decision D-0040: a section *What would end it* in each thread, with where the records stand against it)
-- [ ] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose
-- [ ] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt
+- [x] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose (no kind is added, by the decision of version 5.61 recorded two steps above, so this step has nothing to do; marked in version 5.136)
+- [x] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt (no kind is added; marked in version 5.136)
+- [ ] The grades of the clues set against what would end them: each clue whose section says it ends on its own standard explanation, or has no weight to lose, regraded or left as it is with the reason given (named in version 5.136)
 
 > ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions (counts as of version 4.6), nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
 

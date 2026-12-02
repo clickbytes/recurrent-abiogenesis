@@ -32,3 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `heuer2020`: above 45 degrees C "populated zones alternate with zones up to 192 meters thick where microbes were undetectable", with activity shown in sediments of 100 to 120 degrees C.
+
+## What would end it
+
+It ends if the zones without cells are shown to be hostile to the chemistry and not only to cells, for instance if nucleic acid put into such sediment does not last.

@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.135**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.136**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -888,7 +888,7 @@ What remains for the author: items 3 to 20 and 22 of the list, the twelve cited 
 
 - **Item 4, the ladder and H0b: keep them as one reading among two.** A paragraph in Section 3 says so and says that the choice depends on item 3 (Q-033), which stays open.
 - **Item 7, whether a mark moves a grade: the mark is shown beside the grade and moves nothing.** Dated note on D-0032.
-- **Item 11, what was never done as a kind of record: no.** The three obligations of `CLAUDE.md` stand; Q-030 stays open for the falsifiers of the 81 clues ~~and the twelve open threads~~ (the threads have theirs since version 5.135, D-0040).
+- **Item 11, what was never done as a kind of record: no.** The three obligations of `CLAUDE.md` stand; ~~Q-030 stays open for the falsifiers of the 81 clues and the twelve open threads.~~ The threads have theirs since version 5.135 (D-0040) and the clues since version 5.136 (D-0041). Q-030 has one step left, the grades of the clues set against their enders.
 - **Item 13, the construct: stated in Section 24.7, without a conjecture of its own.**
 
 What remains for the author, of the 23 items of the list: 3, 5, 6, 8, 9, 10, 12, 14 to 20 and 22, the twelve cited entries without an identifier, and the full texts.
@@ -1348,3 +1348,9 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 ## The sweep of thresholds: designed, not yet run (version 5.132)
 
 - **[done in version 5.133: by the threshold; no stretch of the sweep on which the count of groups holds still, and 22 of 50 names with a gap]** `python analysis/species_thresholds.py`. The design and expectations T1 to T4 are in Q-013 under version 5.132. **The result goes beside them, whichever way each comes out.**
+
+## After the clues were given what would end them (version 5.136)
+
+- **[work] The section *What would end it* of the clues is rendered by nothing.** It is in the 81 records and is counted by `EVIDENCE_GAPS.md`; the clue tables of the paper do not show it. Setting it there changes every clue table and its comparison in `tools/test_generators.py`.
+- **[work] The grades against the enders.** Where a clue's section says it ends on its own standard explanation, or has no weight to lose, its grade still says what it said. Each such case is a regrading, three edits, in its own pass.
+- **[work] The threads' section is rendered by nothing either,** as all of a thread's text has been.

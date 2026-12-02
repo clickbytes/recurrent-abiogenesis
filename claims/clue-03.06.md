@@ -33,3 +33,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.24 with the abstracts of `catalan2019` and `lee2022`. Both halves are there: numerical simulations in which circular replicons emerge from minimal circular RNAs, and a much later origin from mobile elements argued as "a far more parsimonious evolutionary scenario".
+
+## What would end it
+
+It ends if a clade of viroid-like replicons is dated by a method with a calibration of its own and comes out old. It rests on a simulation and a judgement of parsimony.

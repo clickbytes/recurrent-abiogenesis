@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **2**: the s
 ## Against the source
 
 Compared in version 5.24 with the abstracts of `zheludev2024` and `obeliskhotspring2026`, retrieved for this comparison, and with what their entries record as read. Found: "apparently circular" RNAs of about 1 kb "without detectable similarity to known biological agents"; 29,959 kinds; a distinct family in "acidic hot springs in Japan"; Streptococcus sanguinis as "a cellular host of a specific obelisk". Not in the abstracts: the survey of 2025 in the ocean, for which the clue cites no source; that this host is the only one identified; that Oblin-1 is probably essential for replication.
+
+## What would end it
+
+It ends if obelisks are joined to a known group by sequence or by structure, or if their ancestry is dated and is old. Inside the class most clusters have relatives (question Q-049, version 5.115); outside it none has been reported.

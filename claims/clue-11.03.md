@@ -32,3 +32,7 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power **1**: 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `lin2011`, retrieved for this comparison, and with what its entry records as read from the full text: a large number of strains "can be built on three basic Sup35 amyloid structures", from propagation across altered alleles.
+
+## What would end it
+
+It ends if further conformational types are found. The grouping is inferred from how strains propagate.

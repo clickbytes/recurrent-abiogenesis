@@ -32,3 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.26 with the abstract of the paper the clue cites, in Cell, retrieved for this comparison: "we identified 161,979 potential RNA virus species", with a method that "integrates both sequence and predicted structural information". Not in the abstract, and no longer claimed: that most of them were already present in public databases, narrowed in version 5.31. **A note on that pass:** its first attempt replaced the struck half with a sentence quoted from the preprint's abstract, which is the very error version 5.26 corrected in this clue. Caught before anything was committed, by the script that checks each quotation against the text it names. Version 5.24 marked this clue as differing from its source, on the abstract of the preprint of 2023, which gives 180,571 species; the bibliography entry had recorded the preprint's title and DOI in place of the paper's, and is corrected. The clue was right and the mark was wrong.
+
+## What would end it
+
+It ends on its own standard explanation: all of them share one polymerase gene and belong to known viruses.

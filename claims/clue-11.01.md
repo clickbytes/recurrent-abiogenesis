@@ -34,3 +34,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstracts of `szathmary2006`, `szathmary1997` and `li2010`. Found: a classification of replicators by whether their heredity is unlimited, and prions that mutate and are selected in cell culture. Not in the abstracts: that prions are named among the replicators with a closed set of states.
+
+## What would end it
+
+It ends as a clue for separate origins if every member of the category with a closed set of states is a component or a parasite of cells, which is its standard explanation.

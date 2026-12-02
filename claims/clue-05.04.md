@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstracts of `biller2014` and `mercier2013`: vesicles "containing proteins, DNA, and RNA" released by a marine cyanobacterium, and wall-less forms proliferating "independent of the normally essential FtsZ-based division machinery" by blebbing.
+
+## What would end it
+
+It ends if the vesicles and what they carry are consumed or broken down as fast as they are shed, so that nothing made from them lasts apart from cells.

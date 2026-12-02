@@ -32,3 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract and the title of `salehiashtiani2001`: selection from "an unbiased sample of random sequences" under "near-physiological conditions" recovered the hammerhead as "the most common" self-cleaving structure, under the title "In vitro evolution suggests multiple origins for the hammerhead ribozyme".
+
+## What would end it
+
+It ends as a clue for whole replicators converging if what random pools give back stops at motifs of the size the count of version 5.128 allows, about 21 to 30 positions that must be right together (question Q-042).

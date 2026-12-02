@@ -33,3 +33,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.24 with the abstracts of `bos2014` and `sabin2020`: about 70,000 years on modern genomes, "less than 6,000 years ago" from genomes 1,000 years old, and "between 2190 and 4501 before present".
+
+## What would end it
+
+It ends as a general clue if other lineages measured from dated material do not fall, and for this lineage if older strains are found in older remains: the figure is the age of what was sampled.

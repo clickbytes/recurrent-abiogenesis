@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `salehiashtiani2001`. Found: sporadic occurrence in highly divergent organisms, among them a newt, schistosomes and cave crickets. The abstract says the ribozyme was found "in a group of RNAs associated with plant viruses", where the clue says plant viroids.
+
+## What would end it
+
+It ends if a tree of the hammerhead sequences shows nested descent from one progenitor. Its authors state both readings.

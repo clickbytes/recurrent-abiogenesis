@@ -35,3 +35,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 Compared in version 5.76 with the open full text of `lauber2013`, held in `sources/fulltext/lauber2013-PMC3715407.xml`. Found, what the abstracts do not hold: "arteriviruses with genome sizes of 12.7 to 15.7 kb are separated in the tree from other nidoviruses with larger genomes", which the clue rounds to 12 to 16 kilobases. That this family lacks the enzyme follows from the abstract's own statement, compared in version 5.24, that the enzyme is encoded only by nidoviruses above 20 kb.
 
 The earlier comparison, kept as it was written: Compared in version 5.24 with the abstracts of `lauber2013` and `neuman2025`. Found: the proofreading enzyme is encoded only by nidoviruses with genomes above 20 kb, and its acquisition "enabled crossing of the 20 kb barrier"; 41.1 kb as the largest genome known before that study. The same abstract of `neuman2025` reports "a 64 kb RNA genome", so 41.1 kb is not the largest known; corrected to 64 in version 5.26. Not in the abstracts: the smallest family at 12 to 16 kb.
+
+## What would end it
+
+It ends if a large RNA genome is found without proofreading. It says nothing about origins, as its standard explanation notes.

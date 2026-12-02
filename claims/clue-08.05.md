@@ -38,3 +38,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 Compared in version 5.76 with the open full text of `metzger2016`, held in `sources/fulltext/metzger2016-PMC4939143.xml`, and **still found in part, with a figure the source does not give.** The paper's own count, in 2016, is: "We now know of eight transmissible cancers in nature: one lineage in dogs, two lineages in devils, and five lineages circulating in four species of molluscs, including one example of cross-species transmission". The clue says *at least ten times in shellfish, by the count of the group that studies them*; this source says five, and the clue cites no later source for ten. The 4,000 to 8,500 years rest on `baezortega2019`, which is not open.
 
 The earlier comparison, kept as it was written: Compared in version 5.24 with the abstracts of `baezortega2019` and `metzger2016`. Found: a dog tumour lineage that "arose several millennia ago" and passes between hosts; independent transmissible cancer lineages in several shellfish, one of them crossing between species. Not in the abstracts: 4,000 to 8,500 years, and the count of at least ten.
+
+## What would end it
+
+As new life it ends on its standard explanation: the lineages derive from their hosts. It stays as evidence that new self-propagating lineages form out of existing cells, which is the narrower claim of the article.

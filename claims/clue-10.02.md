@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **2**: the s
 ## Against the source
 
 Compared in version 5.24 with the passages the entries of `ochman1999` and `kuo2009` record as read from their full texts, and with the abstract of `kuo2009`: "Because bacteria do not have a robust fossil record"; rates assumed "similar to those of higher eukaryotes" or tied to geological events; variation that "cautions against the assumption of a universal molecular clock".
+
+## What would end it
+
+It ends if bacterial clocks are calibrated from dated material and the assumed ages are borne out.

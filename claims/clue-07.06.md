@@ -32,3 +32,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.24 with the abstract of `vetsigian2006`: a theory in which communal early life leads to a universal code, placed "before the emergence of vertical descent".
+
+## What would end it
+
+It is a model. It ends if the protein sequences shared across the domains are shown to require common descent, to which its standard explanation says they point.

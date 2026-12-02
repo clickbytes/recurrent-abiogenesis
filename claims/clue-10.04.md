@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `ho2011`: rates over short times "exceeded long-term substitution rates by an order of magnitude or more", with evidence summarised for "animals, bacteria and viruses".
+
+## What would end it
+
+It ends as support if the fall of rates over long times is accounted for in full by purifying selection and saturation, which its standard explanation says is well understood.

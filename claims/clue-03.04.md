@@ -33,3 +33,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.24 with what the entry of `sadiq2022` records as read from its full text: 36 of 40 mitovirus representatives with a single reading frame. Its abstract, retrieved for this comparison, holds nothing of the clue. Not recorded as read: the length under 4,000 nucleotides, and that they have no capsid and never leave the cell as a particle.
+
+## What would end it
+
+It ends as a clue for a minimal beginning if a tree places their polymerase inside that of the RNA bacteriophages: a reduced relative is not a start.

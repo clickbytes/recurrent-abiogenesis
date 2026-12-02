@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `krupovic2017`. Found: virion proteins "evolved on about 20 independent occasions", with likely ancestors among cellular proteins in some cases. Not in the abstract: that some recruitments are described as relatively recent, and the three examples.
+
+## What would end it
+
+As a clue for beginnings it ends on its own standard explanation: each such protein was taken from a host by a replicator that already existed, and the date is the particle's.

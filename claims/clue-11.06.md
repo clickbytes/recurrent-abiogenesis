@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.23 with the abstract of `starnawski2017`, as the note in the clue records. Found: growth far slower than in culture, and no change in diversity down to sediment more than 5,000 years old. Not in the abstract: any interval between divisions.
+
+## What would end it
+
+It ends as a clue if the buried microbes are dated by a tree and are old lineages, which is the standard reading. It says only that stillness does not date.

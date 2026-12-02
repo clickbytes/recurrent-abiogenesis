@@ -38,3 +38,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 Compared in version 5.76 with the open full text of `grote2012`, held in `sources/fulltext/grote2012-PMC3448164.xml`, and **still found in part, with a figure the source gives for one lineage only.** For the SAR11 clade: "The presence of a compact (mean genome size of 1.337 ± 0.08 Mbp), low G+C (28.6 to 32.3%) genome is a unifying characteristic of the SAR11 clade", so below 1.5 megabases. Prochlorococcus is named as the other line of evidence for the same selection, the two having "provided the first compelling evidence for the theory that streamlining selection has shaped the evolution of some major lineages of marine bacterioplankton". Not in the text: a genome size for Prochlorococcus, and that the two converged independently, in those words.
 
 The earlier comparison, kept as it was written: Compared in version 5.24 with the abstracts of `giovannoni2005` and `grote2012`. Found: the very small genomes of the SAR11 clade, read as streamlining in a habitat poor in nutrients. Not in the abstracts: Prochlorococcus, the figure of 1.5 megabases, and that the two lineages converged independently.
+
+## What would end it
+
+It carries no weight to lose: streamlining under selection inside one tree.

@@ -32,3 +32,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.24 with the abstract of `becraft2021`: genomes from three continents sharing more than 99.2 percent identity, "recent natural dispersal" rejected, and "only minimal evolution since their physical separation".
+
+## What would end it
+
+It ends if the isolation of the sites is dated independently and dispersal is excluded by sampling at the surface and between the sites.

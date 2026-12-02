@@ -35,3 +35,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 ## Against the source
 
 The two figures of September 2022 were read from the deposit's own sheets, as `analysis/gdzie-szukac-poczatku-2026-11-30.md` records. Not compared: the maximum of about 37 mM, which rests on `haas2024` at the level of a search extract; Europe PMC returned no record for its DOI on 1 December 2026.
+
+## What would end it
+
+Its own correction already narrowed it: the concentration does not stay. It ends as a clue if no natural water is found in which that phosphate and the conditions the other steps need are met together, which the vesicle result in the same lake speaks against.

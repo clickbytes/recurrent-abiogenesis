@@ -32,3 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `glavin2025`: amino acids "including 14 of the 20 used in terrestrial biology" and "all five nucleobases found in DNA and RNA", in samples kept from the Earth's biosphere.
+
+## What would end it
+
+It ends if the amino acids life uses are shown not to follow from the ones that form without life. Shared starting material does not give shared outcomes.

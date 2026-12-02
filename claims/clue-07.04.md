@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison: the age comes from "divergence time analysis of pre-LUCA gene duplicates".
+
+## What would end it
+
+It carries no weight to lose: the same record fits a single lineage, which is its standard explanation.

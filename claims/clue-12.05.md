@@ -33,3 +33,7 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power **1**: 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `yarus2009`: "a highly robust connection between amino acids and cognate coding triplets within their RNA binding sites".
+
+## What would end it
+
+It ends if the binding of amino acids to their own codons is not found again by others; the evidence is judged inconclusive.

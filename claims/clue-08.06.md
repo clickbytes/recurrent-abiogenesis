@@ -32,3 +32,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.24 with the abstract of `dvorak2014`: "extremely polyphyletic relationships in Synechococcus, which has not been observed in any other cyanobacteria", and a model "characterized by serial convergence of the features".
+
+## What would end it
+
+It ends if the genus is an artefact of naming. Either way it shows that form is not kinship inside one tree, and nothing about beginnings.

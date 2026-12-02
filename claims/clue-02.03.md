@@ -33,3 +33,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.73 with the abstract of `gianni2026`, which is open (PMC7618777) and held in `sources/abstracts/identifiers-12-2026-12-01/third-pass-web-search-candidates.json`. Found: "QT45, a 45-nucleotide polymerase ribozyme", and that "QT45 can synthesize both its complementary strand using a random triplet pool at 94.1% per-nucleotide fidelity and a copy of itself using defined substrates, both with yields of ~0.2% in 72 days". Nothing of the clue is left out. What the clue does not say: the two reactions are separate, with different substrates, and the yields are about 0.2 percent over 72 days; the abstract does not claim a self-replication cycle.
+
+## What would end it
+
+It ends as a step towards self-copying if the two reactions cannot be run as one cycle. Its source claims no cycle, and the clue's own note says so.

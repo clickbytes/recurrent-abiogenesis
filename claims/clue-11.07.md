@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built.
+
+## What would end it
+
+It carries no weight to lose: one old origin predicts the same scatter, and the count of clusters follows the threshold at which they are cut (question Q-013, version 5.133).

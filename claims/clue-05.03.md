@@ -33,3 +33,7 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `belilla2019`: "two physicochemical barriers to life in the presence of surface liquid water", one of them the hyperacid, salt-saturated brines.
+
+## What would end it
+
+It ends if life is confirmed in those brines, or if the brines are shown to destroy the polymers in question.

@@ -34,3 +34,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.69 with the abstract of `kretsch2025`. Found: structures of "three large ornate bacterial RNAs"; that "Both GOLLD and ROOL form distinct RNA-only multimeric nanocages with diameters larger than the ribosome"; and a conclusion about large RNA structures "that can assemble without any involvement of proteins". Not in the abstract: phages, and that the function is unknown. `ling2025` is identified in version 5.74 (Nature 2025, the ROOL RNA nanocage) and its abstract compared. Found there: that the RNA is "found in bacterial and phage genomes", that ROOL RNAs "form an octameric nanocage with a diameter of 28 nm", and that "their biological functions remain largely unexplored", said of the long non-coding RNAs of bacteria and bacteriophages. With the half from `kretsch2025` above, every part of the clue is now in a source: bacteria, phages, cages larger than the ribosome, no protein, and an unexplored function. The clue says *unknown* and the abstract *largely unexplored*, a milder word that is taken here as the same statement.
+
+## What would end it
+
+It ends when the cages are given an ordinary function in the cells that make them. It carries no weight to lose.

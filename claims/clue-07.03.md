@@ -33,3 +33,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.24 with the abstract of `moody2024`, retrieved for this comparison: it "possessed an early immune system".
+
+## What would end it
+
+It ends if the ancestor's immune system and the parasites it answered are traced to early genes of cells.

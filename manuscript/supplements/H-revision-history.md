@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.136
+
+| Change | Cut |
+| --- | --- |
+| **Each of the 81 clues now says what would end it as a clue** (decision D-0041, on the author's delegation; counted until now as 0 of 81). The observation is not touched. 15 clues say they have no weight to lose, because both views predict them; many of the rest end on their own standard explanation taken at its word, which is a statement about the clue and not a finding that the standard explanation is right. The grades have not been changed to match and that is owed to the next regrading. The sections are counted and are not yet set in the paper's tables | against |
+| Question Q-030, on the negative record, has one step left. Done: no new kind of record (version 5.61), one generated view of what is lacking (D-0036), and what would end a claim written down for every kind that carries an argument (D-0040, D-0041). Left: the grades of the clues set against their enders, which is a regrading and a pass of its own | neutral |
+
 #### Version 5.135
 
 | Change | Cut |

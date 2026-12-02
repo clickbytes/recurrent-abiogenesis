@@ -33,3 +33,7 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: 
 ## Against the source
 
 Compared in version 5.24 with the abstracts of `raoult2008` and `martel2008`. Both are there: not living organisms, and "self-propagating mineral complexes" formed with the protein fetuin.
+
+## What would end it
+
+It has ended as heredity: no variation passed on has been shown, and the authors call the particles non-living. It stays in the record as a thing that propagates without being a lineage.

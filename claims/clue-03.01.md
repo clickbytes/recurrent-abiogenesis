@@ -32,3 +32,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `li2010`. Found: prions "devoid of a nucleic acid genome" are "subject to mutation and selective amplification"; cell-adapted prions outcompeted brain-adapted ones, and the reverse on return to brain. Not in the abstract: that new strains have been generated de novo in cell-free systems.
+
+## What would end it
+
+It ends, as a clue for a beginning, if no prion strain is made or passed on without a protein that a cell's gene supplies. Heredity on protein that needs a living lineage is a property of that lineage.

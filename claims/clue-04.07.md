@@ -34,3 +34,7 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `randau2005`: "nine genes that encode tRNA halves", widely separated, with maturation to full-size tRNA shown.
+
+## What would end it
+
+It ends if split genes for transfer RNA are found only where genomes have been reduced, which would make them a by-product of reduction.

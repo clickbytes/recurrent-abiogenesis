@@ -34,3 +34,7 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power **0**: 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `villanueva2021`. Both sentences are there: the two kinds of membrane lipid, and bacteria that encode an archaeal pathway beside their own.
+
+## What would end it
+
+It ends if a mixed ancestral membrane that later sorted is shown. That is the leading account, and the clue carries no weight to lose.

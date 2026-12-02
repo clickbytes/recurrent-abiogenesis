@@ -34,3 +34,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Not compared: no source is cited. The statement is this paper's own reasoning about how species are placed in the tree.
+
+## What would end it
+
+It ends for a group when molecules from preserved material confirm the placement made by form. For groups that left no molecules it cannot end, and it states a limit of the record and not an observation.

@@ -32,3 +32,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.24 with the abstract of `raup1983`: "given as many as 10 independent origins of life, the odds are that all but one would have gone extinct".
+
+## What would end it
+
+It is a calculation of what is compatible and carries no evidential weight to lose. It fails as a calculation if origins are not independent or not equally fit.

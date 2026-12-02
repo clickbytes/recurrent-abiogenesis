@@ -37,3 +37,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 Compared in version 5.76 with the open full text of `shulgina2021`, held in `sources/fulltext/shulgina2021-PMC8629427.xml`. Found, what the abstracts do not hold: "the discovery of alternative genetic codes in over 30 different lineages of bacteria, eukaryotes, and mitochondria over the past four decades".
 
 The earlier comparison, kept as it was written: Compared in version 5.24 with the abstracts of `shulgina2021`, `kachale2023` and `borges2022`. Found: alternative codes; a protist with all three stop codons reassigned in which "UAA serves as the only termination codon"; phage codes "predicted to be incompatible with bacterial translation systems", such recoding having "evolved several times in closely related lineages". Not in the abstracts: the figure of over 30 lineages.
+
+## What would end it
+
+As a clue for another origin it ends on what is already the case: every variant derives from the standard code. It would count again only if a code that cannot be so derived were found (question Q-041).

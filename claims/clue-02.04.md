@@ -33,3 +33,7 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 ## Against the source
 
 Compared in version 5.74 with the open full text of `katla2025` (PMC12146737, held in `sources/abstracts/identifiers-12-2026-12-01/katla2025-fulltext-PMC12146737.xml`; the passages read are the significance statement and the introduction, and not every section). Found: that the vesicles are "fully abiotic" cells by its title, "chemically and autonomously generated in a light-stimulated one-pot reaction that starts from a homogeneous blend of non-self-assembling molecules", that they "grow and multiply (reproduce)", and that "As vesicles grow, they polymerize their contents, leading to their partial release and their reproduction into new vesicles, exhibiting a loose form of heritable variation". The abstract alone does not say the last, which is why version 5.73 left the entry unidentified.
+
+## What would end it
+
+It ends if what the vesicles pass on is no more than the material handed over, lost at the rate the material is diluted. That is what was found for another system, populations of vesicles under selection, in question Q-036.

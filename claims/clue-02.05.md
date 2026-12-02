@@ -35,3 +35,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 Compared in version 5.76 with the open full text of `mizuuchi2022`, held in `sources/fulltext/mizuuchi2022-PMC8933500.xml`. Found, what the abstract does not hold: "we continued the serial transfer experiment up to 240 rounds (1200 h)".
 
 The earlier comparison, kept as it was written: Compared in version 5.24 with the abstract of `mizuuchi2022`. Found: one RNA replicator diversifying into a network of five lineages. Not in the abstract: the 1,200 hours.
+
+## What would end it
+
+It ends as a clue for a beginning by its own design: it started from a replicase and a translation system that were supplied.

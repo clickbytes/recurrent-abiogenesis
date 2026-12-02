@@ -35,3 +35,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 Compared in version 5.76 with the open full text of `hess2021`, held in `sources/fulltext/hess2021-PMC7966383.xml`. Found, what the abstract does not hold: "we identify abundant accessory schreibersite spherules in a fulgurite formed from clay-rich soil", the fulgurite "having formed in clay-rich soils in Glen Ellyn, Illinois, USA in 2016", which is the modern fulgurite of the clue.
 
 The earlier comparison, kept as it was written: Compared in version 5.24 with the abstract of `hess2021`. Found: lightning argued as a source of phosphides such as schreibersite on the early Earth. Not in the abstract: schreibersite found in a modern fulgurite, which is what the clue reports as observed.
+
+## What would end it
+
+It ends if the mineral in the fulgurite is shown to have been there before the strike, or not to release phosphorus in water. That the quantities matter only locally is the standard reply, and the clue does not answer it.

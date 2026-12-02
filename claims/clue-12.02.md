@@ -33,3 +33,7 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: "A subset of obelisks includes a variant hammerhead self-cleaving ribozyme", and no detectable similarity to known agents. Not in the abstract: that the variants are of type III, and that they occur in both polarities.
+
+## What would end it
+
+It ends if the hammerheads of obelisks and of viroids are shown related by descent, by a likeness that is nested (question Q-038). Otherwise it stays as convergence on a motif small enough to be found twice.
