@@ -1,6 +1,10 @@
-# A version tag makes a release: the paper is checked, built and printed, and what
-# tools/release.py gathers is published with the tag. Started by hand it does the
-# same and publishes nothing; the files are then kept as an artifact of the run.
+# A release is made by a push to the main branch that carries a new version, and
+# this workflow creates the tag. The checks and tests run on every such push; then
+# `python tools/release.py --decide` says `release` (the version has no tag yet) or
+# `nothing` (the version is tagged and the paper is as it was: tooling only), or
+# refuses (the paper changed and the version did not). Only `release` builds, prints
+# and publishes. Started by hand it does the whole run and publishes nothing; the
+# files are then kept as an artifact of the run.
 #
 # A release is refused, not repaired: if a check or a test fails, or a table would be
 # cut off at the edge of the paper, the run stops and no release is made.
@@ -8,11 +12,15 @@ name: release
 
 on:
   push:
-    tags: ["v*"]
+    branches: [master, main]
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
 
 jobs:
   release:
@@ -28,6 +36,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          fetch-tags: true
 
       - uses: actions/setup-python@v5
         with:
@@ -53,20 +62,37 @@ jobs:
       - name: The helpers of the release
         run: python tools/release.py --self-test
 
+      - name: The checks of the popular summary
+        run: python tools/tldr.py --self-test
+
+      - name: Decide whether this push is a release
+        id: decide
+        run: |
+          OUTCOME=$(python tools/release.py --decide)
+          VERSION=$(python tools/release.py --version)
+          echo "outcome=$OUTCOME" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Decision for version $VERSION: $OUTCOME"
+
+      - name: Nothing to release
+        if: ${{ github.event_name != 'workflow_dispatch' && steps.decide.outputs.outcome == 'nothing' }}
+        run: |
+          echo "Nothing was released: version ${{ steps.decide.outputs.version }} is already tagged and the paper is unchanged since its tag (tooling only)." >> "$GITHUB_STEP_SUMMARY"
+
       - name: Build
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.decide.outputs.outcome == 'release' }}
         run: python build.py
 
       - name: Print
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.decide.outputs.outcome == 'release' }}
         run: python tools/pdf.py --only=paper,paper-reading,companion
-
-      - name: The checks of the popular summary
-        run: python tools/tldr.py --self-test
 
       # Written by an outside agent, so it can fail for reasons that are not the
       # paper's: the agent is not reached, or its text does not pass the checks. Then
       # the release goes out without it and its notes say so. The key is the
       # repository secret OPENCODE_API_KEY and the model the variable TLDR_MODEL.
       - name: Popular summary of five pages
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.decide.outputs.outcome == 'release' }}
         continue-on-error: true
         env:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
@@ -80,6 +106,7 @@ jobs:
       # For a person to look at; a failure to render them does not stop a release,
       # because the print itself has already been measured.
       - name: Pages of each print, to be looked at
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.decide.outputs.outcome == 'release' }}
         continue-on-error: true
         run: |
           choco install poppler -y --no-progress
@@ -90,30 +117,33 @@ jobs:
           pdfinfo build/paper.pdf
           if [ -f build/tldr.pdf ]; then pdftoppm -r 50 -png build/tldr.pdf pages/tldr; fi
 
-      - name: Gather for a tag
-        if: startsWith(github.ref, 'refs/tags/')
-        run: python tools/release.py --tag "${GITHUB_REF_NAME}"
+      - name: Gather for a push
+        if: ${{ github.event_name == 'push' && steps.decide.outputs.outcome == 'release' }}
+        run: python tools/release.py --expect-new
 
       - name: Gather for a run by hand
-        if: ${{ !startsWith(github.ref, 'refs/tags/') }}
+        if: ${{ github.event_name == 'workflow_dispatch' }}
         run: python tools/release.py
 
       - uses: actions/upload-artifact@v4
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.decide.outputs.outcome == 'release' }}
         with:
           name: release-files
           path: |
             dist/
             pages/
 
+      # Creates the tag on the pushed commit and the release in one call.
       - name: Publish
-        if: startsWith(github.ref, 'refs/tags/')
+        if: ${{ github.event_name == 'push' && steps.decide.outputs.outcome == 'release' }}
         env:
           GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.decide.outputs.version }}
         run: >
-          gh release create "${GITHUB_REF_NAME}"
-          --title "${GITHUB_REF_NAME}"
+          gh release create "v$VERSION"
+          --target "$GITHUB_SHA"
+          --title "v$VERSION"
           --notes-file dist/NOTES.md
-          --verify-tag
           dist/paper.pdf dist/paper-reading.pdf dist/companion.pdf
           dist/BRIEF.md dist/EVIDENCE_GAPS.md dist/OPEN_QUESTIONS.md
           dist/inputs.tsv dist/MANIFEST.txt
