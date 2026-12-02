@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.155
+
+| Change | Cut |
+| --- | --- |
+| **The pattern found for viruses does not repeat for bacteria** (Q-037, now answered). When the taxonomy of bacteria was rebuilt from genomes, 117 groups were divided and 114 joined over four ranks, by the count designed in version 5.154; at the phylum and the class more were joined than divided. For viruses this question had counted 49 divisions against 17 unions. A catalogue revised apart is what happened to the catalogue of viruses in ten years and is not what revision by sequence does as such | against |
+| The prediction gave 0.75 to the taxonomy by genome dividing more than it joins; the outcome is the one it gave 0.20 | neutral |
+| Found after the result and printed apart: the floor fixed beforehand cannot see a group joined from many small ones, and the one union the source paper names is such a case. A second rule that can see it gives 111 against 78 and the same reading. Counted by the parts and not by the groups, division is the larger at the two lower ranks and union at the two higher | neutral |
+
 #### Version 5.154
 
 | Change | Cut |

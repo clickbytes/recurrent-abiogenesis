@@ -1,0 +1,55 @@
+Divisions and unions between the taxonomy at NCBI and the taxonomy by genome (question Q-037)
+Design, floor and reading rule written in version 5.154, before the file was fetched.
+
+https://data.gtdb.ecogenomic.org/releases/release80/80.0/bac_metadata_r80.tsv
+115122674 bytes, sha256 b72e2060dfdb35ff88e8942299cc890661fecdc0376c3035c995825917f377e1; 94759 genomes
+
+With the floor: a part counts when it holds at least 5 percent of the taxon's followed genomes and at least 2
+  rank     followed  NCBI taxa  divided  database taxa  joined
+  phylum      84390        133        4             85       8
+  class       82493         96        7            138      10
+  order       81966        204       31            300      31
+  family      81550        438       75            665      65
+  sum                               117                    114
+
+READING, by the rule written beforehand: neither.
+
+Without the floor, printed and not read: one misfiled genome is enough for a division and a union
+  rank     NCBI taxa  divided  database taxa  joined
+  phylum         133       21             85      18
+  class           96       27            138      23
+  order          204       73            300      75
+  family         438      173            665     161
+
+Everything below was added after the lines above had been seen (version 5.155). It is not part of the test.
+How many parts: a divided taxon is counted once above, into however many taxa it was divided.
+  rank     divided  parts they went to  joined  parts they came from
+  phylum         4                   8       8                    16
+  class          7                  21      10                    25
+  order         31                  88      31                    70
+  family        75                 217      65                   160
+
+A second way of leaving strays out, tried because the floor cannot see a taxon joined from many small ones:
+a part counts when it is most of the taxon on its own side, and at least 2 genomes.
+  rank     divided  joined
+  phylum         4       9
+  class          8      10
+  order         27      23
+  family        72      36
+  sum          111      78
+  By the same reading rule this would be: neither. It is not the test.
+
+The phyla divided, with the parts above the floor and their genomes
+  Proteobacteria: Proteobacteria 35832, Epsilonbacteraeota 2659
+  Nitrospirae: Nitrospirae 49, Leptospirillaeota 7
+  Armatimonadetes: Armatimonadetes 16, Firmicutes 4
+  {undefined Bacteria phylum}: Cyanobacteria 4, Modulibacteria 2
+The phyla of the database joined from more than one NCBI phylum, with the parts above the floor
+  Verrucomicrobia: Chlamydiae 289, Verrucomicrobia 65
+  Desulfobacteraeota: Proteobacteria 99, Thermodesulfobacteria 14
+  Acidobacteria: Acidobacteria 65, Candidatus Aminicenantes 7
+  Fibrobacteres: Fibrobacteres 30, Candidatus Raymondbacteria 7
+  Methylomirabilaeota: Candidatus Rokubacteria 28, candidate division NC10 5
+  Gemmatimonadetes: Gemmatimonadetes 15, Candidatus Glassbacteria 2
+  Nitrospinae: Nitrospinae 12, Candidatus Tectomicrobia 2
+  AD3: Chloroflexi 4, Actinobacteria 3

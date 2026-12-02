@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 24 | work can start now |
+| `open` | 23 | work can start now |
 | `proposed` | 9 | raised, not yet argued in the manuscript |
-| `answered` | 13 | settled as posed, residual task remains |
+| `answered` | 14 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-117 of 238 steps complete across 49 questions.
+118 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-046, Q-014, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-035, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-046, Q-014, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -457,25 +457,6 @@ Closes when: The author saying which reading is meant. If the first, the answer 
 
 Full entry: [`questions/Q-034.md`](questions/Q-034.md)
 
-### [ ] Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
-
-**open** · threads T-13, T-04
-
-The question: Raised by the author on 1 December 2026 in this form: perhaps new organisms look like the ones we know, we file them wrongly, and give them a wrong age. That is three links, and this question tests the second: that a catalogue built by likeness over-joins, so that something which began separately is filed inside a group it does not descend from. The catalogue can be asked directly, because it is revised in public…
-
-Closes when: For every pair of consecutive master species lists of the International Committee on Taxonomy of Viruses from 2015 to 2025, the species present in both whose placement at each rank above the genus changed, and for each change whether it was a division, a union, a first assignment to a rank that…
-
-- [x] The master species lists of 2015 to 2025 obtained, with their checksums, and the change in placement of every species present in two consecutive lists counted by rank and by kind (version 5.29; the section of that version below)
-- [x] The realm counted apart: every taxon that entered, left or divided a realm (version 5.29)
-- [x] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read (version 5.141: the five documents that made the other realms searched; version 5.140: the three proposals read through; the one movement out of a realm was the correction of a clerical error, and both divisions were made because the parts proved unrelated to one another)
-- [x] The groups this paper relies on reported on their own: viroids, deltaviruses, ambiviruses, narnaviruses and mitoviruses (version 5.29)
-- [x] The prediction scored, each part as held or failed (version 5.29: one failed, three held)
-- [ ] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted
-
-> ⚠ A revision of a catalogue measures the catalogue. A division may reflect a change of method or of committee as much as a change of knowledge, and the introduction of four new ranks in 2018 and 2019 will dominate any count that does not keep first assignments apart. And none of this reaches cells: the classification of prokaryotes is governed elsewhere, and the common descent of cells is not in question (Section…
-
-Full entry: [`questions/Q-037.md`](questions/Q-037.md)
-
 ### [ ] Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 
 **open** · threads T-03, T-06
@@ -808,6 +789,25 @@ Closes when: - A statement, from sources read at least as abstracts, of whether 
 > ⚠ This lead is attractive because it sounds like the hypothesis. It is evidence about how much novelty arises *inside* life, which the standard view also expects. It cannot count toward the claim that life arises again from matter that was never alive.
 
 Full entry: [`questions/Q-035.md`](questions/Q-035.md)
+
+### [~] Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
+
+**answered** · threads T-13, T-04
+
+Where it stands: **Answered in version 5.155.** For the catalogue of viruses, 2015 to 2025, the prediction held: 49 divisions against 17 unions above the genus, two realms divided and none joined. Three things found since narrow what that means. The one movement out of a realm was the correction of a clerical error (version 5.140). Both divisions of a realm were of groups the committee had itself called unrelated or had joined as…
+
+Closes when: For every pair of consecutive master species lists of the International Committee on Taxonomy of Viruses from 2015 to 2025, the species present in both whose placement at each rank above the genus changed, and for each change whether it was a division, a union, a first assignment to a rank that…
+
+- [x] The master species lists of 2015 to 2025 obtained, with their checksums, and the change in placement of every species present in two consecutive lists counted by rank and by kind (version 5.29; the section of that version below)
+- [x] The realm counted apart: every taxon that entered, left or divided a realm (version 5.29)
+- [x] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read (version 5.141: the five documents that made the other realms searched; version 5.140: the three proposals read through; the one movement out of a realm was the correction of a clerical error, and both divisions were made because the parts proved unrelated to one another)
+- [x] The groups this paper relies on reported on their own: viroids, deltaviruses, ambiviruses, narnaviruses and mitoviruses (version 5.29)
+- [x] The prediction scored, each part as held or failed (version 5.29: one failed, three held)
+- [x] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted (version 5.154: it reports both and counts neither, and its files allow it; version 5.155: counted, 117 divided against 114 joined)
+
+> ⚠ A revision of a catalogue measures the catalogue. A division may reflect a change of method or of committee as much as a change of knowledge, and the introduction of four new ranks in 2018 and 2019 will dominate any count that does not keep first assignments apart. And none of this reaches cells: the classification of prokaryotes is governed elsewhere, and the common descent of cells is not in question (Section…
+
+Full entry: [`questions/Q-037.md`](questions/Q-037.md)
 
 ### [~] Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 

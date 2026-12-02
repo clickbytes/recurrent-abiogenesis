@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.154. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.155. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1709,11 +1709,11 @@ The track's report `research/functional-memory/reports/links-to-living-systems.m
 
 *Where it stands:* Proposed. On the present records the chain breaks between maintenance and heredity: nothing that is not already alive is documented to pass a state on. FM-007 looked for the step before that, a natural gel keeping a measured function after its active material had been replaced, and found no case. **After five passes and a reading of the two sources (versions 5.81 to 5.99).** The table as it stands is the last section of this record. Formation is measured for most of the natural objects and nothing beyond it for any. One model outlasts its material, as the droplets of a vial and not as a droplet that was followed; another carries a difference for one transfer, as wells of vesicles; and no difference is made again in new material anywhere outside a cell. *What would close it:* - The table above completed from the records, each cell citing the entry of the index it rests on, and marked where a cell is empty. - For each pair of neighbouring steps, a statement of whether any single study follows one object across, under the criterion of D-0031 (turnover measured, histories compared under common conditions, interval varied). The expected answer is none. - The author's word *successor* answered plainly: the nearest thing the records hold to a gel that went one step further is a self-propagating protein state inside a living cell, and it lives inside life, not before it. *Caveat:* A table of counterparts invites the reading that the left column *becomes* the right one. Nothing in the records shows that. A living counterpart can be the producer of the non-living structure, its user, or merely something that looks alike, and the report cited above keeps those three apart. *Full record: Supplement L.*
 
-**Q37. When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?** *Status: open.* Raised by the author on 1 December 2026 in this form: perhaps new organisms look like the ones we know, we file them wrongly, and give them a wrong age. That is three links, and this question tests the second: that a catalogue built by likeness over-joins, so that something which began separately is filed inside a group it does not descend from.
+**Q37. When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?** *Status: answered.* Raised by the author on 1 December 2026 in this form: perhaps new organisms look like the ones we know, we file them wrongly, and give them a wrong age. That is three links, and this question tests the second: that a catalogue built by likeness over-joins, so that something which began separately is filed inside a group it does not descend from.
 
 The catalogue can be asked directly, because it is revised in public and every revision is kept. If grouping by likeness over-joins, later revisions should mostly **divide**: members of one taxon placed into two or more. If it over-divides, they should mostly **join**. Step 12 of the programme asks only how often placements are reopened, and Q-002 records that nobody appears to report even that. Neither asks the direction.
 
-*What would close it:* For every pair of consecutive master species lists of the International Committee on Taxonomy of Viruses from 2015 to 2025, the species present in both whose placement at each rank above the genus changed, and for each change whether it was a division, a union, a first assignment to a rank that did not exist before, or a move between existing taxa; per release, overall, and for the groups this paper relies on. The same counted at the realm. Then the same question asked of the prokaryotes, where the comparison of a classification by phenotype with one by genome has been made at scale. *Caveat:* A revision of a catalogue measures the catalogue. A division may reflect a change of method or of committee as much as a change of knowledge, and the introduction of four new ranks in 2018 and 2019 will dominate any count that does not keep first assignments apart. And none of this reaches cells: the classification of prokaryotes is governed elsewhere, and the common descent of cells is not in question (Section 13.1). *Full record: Supplement L.*
+*Where it stands:* **Answered in version 5.155.** For the catalogue of viruses, 2015 to 2025, the prediction held: 49 divisions against 17 unions above the genus, two realms divided and none joined. Three things found since narrow what that means. The one movement out of a realm was the correction of a clerical error (version 5.140). Both divisions of a realm were of groups the committee had itself called unrelated or had joined as an operational move (versions 5.140 and 5.147). And the pattern does not repeat for bacteria: when their taxonomy was rebuilt from genomes, 117 groups were divided and 114 joined, with more joined than divided at the two highest ranks (version 5.155). So a catalogue revised apart is what happened to the catalogue of viruses in ten years, and is not a general property of revision by sequence. None of it reaches beginnings. What is left is work: fourteen of the seventeen proposals named for a movement out of a placement were not fetched, and the count for bacteria is of one release of one database against one earlier taxonomy. *What would close it:* For every pair of consecutive master species lists of the International Committee on Taxonomy of Viruses from 2015 to 2025, the species present in both whose placement at each rank above the genus changed, and for each change whether it was a division, a union, a first assignment to a rank that did not exist before, or a move between existing taxa; per release, overall, and for the groups this paper relies on. The same counted at the realm. Then the same question asked of the prokaryotes, where the comparison of a classification by phenotype with one by genome has been made at scale. *Caveat:* A revision of a catalogue measures the catalogue. A division may reflect a change of method or of committee as much as a change of knowledge, and the introduction of four new ranks in 2018 and 2019 will dominate any count that does not keep first assignments apart. And none of this reaches cells: the classification of prokaryotes is governed elsewhere, and the common descent of cells is not in question (Section 13.1). *Full record: Supplement L.*
 
 **Q38. Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?** *Status: proposed.* The first link of the hypothesis the author put on 1 December 2026: new beginnings come to look like what already exists, because few forms are possible (Line 12). If that happens, somewhere a group of small replicators is held together by a shared form, a rod-like fold or a self-cleaving motif, while its members do not descend from one another.
 
@@ -2853,7 +2853,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-19 of the 33 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+18 of the 32 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -5733,7 +5733,7 @@ The observation is the same in kind for every row, because D-0031 fixes it: the 
 
 ### Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
 
-**Status:** open · **Needs:** data · **Threads:** T-13, T-04
+**Status:** answered · **Needs:** data · **Threads:** T-13, T-04
 
 #### The question
 
@@ -5744,6 +5744,12 @@ The catalogue can be asked directly, because it is revised in public and every r
 #### What a division does and does not show
 
 At most ranks a division shows that an earlier grouping held together things a later analysis keeps apart, by sequence and structure, inside a descent nobody doubts. It says nothing about separate origins. **One rank is different.** The realm, the highest rank of virus taxonomy since 2018, is defined so that no common ancestry is established between realms. A taxon moved out of a realm into a new one, or a realm divided, is the catalogue stating that a group it had joined has no shown common origin with the rest. That is the one kind of revision that bears on this paper's question, and it is counted apart.
+
+#### Where it stands
+
+**Answered in version 5.155.** For the catalogue of viruses, 2015 to 2025, the prediction held: 49 divisions against 17 unions above the genus, two realms divided and none joined. Three things found since narrow what that means. The one movement out of a realm was the correction of a clerical error (version 5.140). Both divisions of a realm were of groups the committee had itself called unrelated or had joined as an operational move (versions 5.140 and 5.147). And the pattern does not repeat for bacteria: when their taxonomy was rebuilt from genomes, 117 groups were divided and 114 joined, with more joined than divided at the two highest ranks (version 5.155). So a catalogue revised apart is what happened to the catalogue of viruses in ten years, and is not a general property of revision by sequence. None of it reaches beginnings.
+
+What is left is work: fourteen of the seventeen proposals named for a movement out of a placement were not fetched, and the count for bacteria is of one release of one database against one earlier taxonomy.
 
 #### What would close it
 
@@ -5766,7 +5772,7 @@ The first prediction would not support the hypothesis if it held, for the reason
 - [x] The reason the committee gave for each change at the realm, from the proposals the lists name; none was read (version 5.141: the five documents that made the other realms searched; version 5.140: the three proposals read through; the one movement out of a realm was the correction of a clerical error, and both divisions were made because the parts proved unrelated to one another)
 - [x] The groups this paper relies on reported on their own: viroids, deltaviruses, ambiviruses, narnaviruses and mitoviruses (version 5.29)
 - [x] The prediction scored, each part as held or failed (version 5.29: one failed, three held)
-- [ ] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted
+- [x] The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted (version 5.154: it reports both and counts neither, and its files allow it; version 5.155: counted, 117 divided against 114 joined)
 
 #### Caveat
 
@@ -5917,6 +5923,33 @@ The last step of this question asks whether the published comparison of the taxo
 The forecast of 1 December for this question gave 0.90 to the result for viruses standing and 0.10 to another code's catalogue reversing it. *Reversing* is the third outcome here.
 
 **What it cannot show.** A division in this count is what the method makes: the database is built to remove groups that a tree of proteins does not keep together. So the count says how often the older taxonomy had joined what such a tree keeps apart, and not that nature divides. The taxonomy at NCBI is what genomes were filed under, which is not a taxonomy by phenotype alone. And none of it bears on beginnings: the common descent of bacteria is not in question.
+
+#### The bacteria, counted (version 5.155)
+
+Run as designed in version 5.154, on the file fetched after that version was committed: the first release of the Genome Taxonomy Database, 94,759 genomes. The saved run is `analysis/gtdb-revisions/results.txt`.
+
+**The count, with the floor fixed beforehand.**
+
+| Rank | Genomes followed | NCBI taxa | of them divided | Taxa of the database | of them joined |
+| --- | --- | --- | --- | --- | --- |
+| phylum | 84,390 | 133 | 4 | 85 | 8 |
+| class | 82,493 | 96 | 7 | 138 | 10 |
+| order | 81,966 | 204 | 31 | 300 | 31 |
+| family | 81,550 | 438 | 75 | 665 | 65 |
+| sum | | | 117 | | 114 |
+
+**By the rule written beforehand: neither.** Divisions exceed unions at one rank of the four, the family. At the phylum and the class there are more unions than divisions, and at the order as many of one as of the other. The prediction gave 0.75 to the taxonomy by genome dividing more than it joins, and 0.20 to this outcome.
+
+**So the result for viruses does not repeat.** In the catalogue of viruses this question counted 49 divisions against 17 unions above the genus. When the taxonomy of bacteria was rebuilt from genomes, as many groups were joined as were divided, and at the two highest ranks more were joined. A catalogue being revised apart is a fact about the catalogue of viruses in these ten years. It is not what revision by sequence does as such.
+
+**Added after the result was seen, and not part of the test.**
+
+- *The floor has a blind spot, and the paper's own headline case falls in it.* The paper names one union at the highest rank, the joining of the many candidate phyla of one radiation into a single phylum. That phylum is not among the eight the count finds joined, because no one of the phyla that went into it supplies 5 percent of its genomes. A floor on shares cannot see a taxon made of many small ones. It errs toward counting too few unions, which is against the direction the prediction went in.
+- *A second way of leaving stray genomes out,* tried because of that: a part counts when it is most of the taxon on its own side. It gives 4 divisions against 9 unions at the phylum, 8 against 10 at the class, 27 against 23 at the order and 72 against 36 at the family: 111 against 78, and by the same reading rule *neither*. The two ways agree that the highest ranks were joined more than divided and the family divided more than joined.
+- *How many parts.* A divided taxon is counted once, into however many taxa it went. The 75 divided families went into 217 taxa of the database, and the 65 joined families of the database came from 160. Counted by parts and not by taxa, division is the larger at the order (88 against 70) and at the family, and union at the phylum (8 against 16) and at the class (21 against 25).
+- *Without the floor* the counts are 21 against 18, 27 against 23, 73 against 75 and 173 against 161, a stray genome being enough for one of each.
+
+**What it does not show,** as the design said. A division here is what the method of the database makes, since it is built to remove groups a tree of proteins does not keep together; a union is what making ranks even makes. The taxonomy at NCBI is what the genomes were filed under and not a taxonomy by phenotype alone. And nothing here bears on beginnings.
 
 ### Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
 

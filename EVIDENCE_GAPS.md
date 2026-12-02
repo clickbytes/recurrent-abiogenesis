@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **33 questions are open**, with 109 of their 163 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 19 need public data alone.
+- **32 questions are open**, with 108 of their 157 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 18 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 33 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 32 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 33 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 11 |
-| data | public data, published literature, or this repository itself | 19 | 60 |
+| data | public data, published literature, or this repository itself | 18 | 59 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -311,12 +311,6 @@ The 33 open questions, by the first thing each needs. A question is listed once,
 - Not done:
   - If integration: read the sources of clue 8.3 in full; they are held at abstract level only (tried in version 5.148 and not reached: one answers 403 to an automated client and is free to a browser, the other is by subscription)
   - A literature pass for an integration followed through its taking-in within one series: a partnership from two free-living lines to a unit that divides as one, with the queries recorded (named in version 5.148)
-
-**Q-037. When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?**
-
-- Closes when: For every pair of consecutive master species lists of the International Committee on Taxonomy of Viruses from 2015 to 2025, the species present in both whose placement at each rank above the genus changed, and for each change whether it was a division, a union, a first assignment to a rank that did not exist before, or a move between existing taxa; per…
-- Not done:
-  - The prokaryotes: whether the published comparison of the taxonomy by phenotype with the taxonomy by genome reports divisions and unions separately, and if not, whether its files allow them to be counted
 
 **Q-038. Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?**
 
@@ -597,7 +591,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 33 of the 33 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 8 questions: Q-030, Q-035, Q-039, Q-040, Q-041, Q-043, Q-045, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 32 of the 32 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 9 questions: Q-030, Q-035, Q-037, Q-039, Q-040, Q-041, Q-043, Q-045, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 
@@ -1340,6 +1334,7 @@ A threshold, a definition or a method was changed after the result was in sight.
   - The conventions record that criteria here have moved after a result was seen. `CLAUDE.md`: "This project's own history includes criteria that moved after the result was seen"
   - Two of the four amendments to the design of one test were made after its data were opened, and are recorded as such. `questions/Q-038.md`: "A third amendment, made after the first run on the data had started"
   - The samples a control was to count were defined again after the first definition turned out to name none; the change was written down before any read was fetched. `questions/Q-001.md`: "This design was chosen after the orders were seen,"
+  - A floor fixed before the data could not see the one union its source names; a second rule was tried after the result, is printed apart and is not read as the test. `questions/Q-037.md`: "A floor on shares cannot see a taxon made of many small ones."
 - Looked for across the sources: in part. Since version 5.79 a prediction is written and committed before its data are read, and a change made afterwards is recorded as one. Earlier analyses have no such record.
 - What would check it: A registration outside this repository, which is the author's to make. Needs author.
 

@@ -38,6 +38,10 @@ What the count cannot show, said before it is run
   * A taxon that is both divided and joined is counted under both.
   * Nothing here bears on beginnings. The common descent of bacteria is not in question (Section 13.1).
 
+Added in version 5.155, after the result had been seen
+    How many parts the divided taxa went to and the joined ones came from, and the names at the rank of
+    phylum. Printed under a line that says it is not part of the test.
+
 Usage
     python analysis/gtdb_revisions.py FILE.tsv     the count
     python analysis/gtdb_revisions.py --self-test  constructed cases, labelled as such
@@ -86,6 +90,44 @@ def count(pairs, floor=FLOOR, min_genomes=MIN_GENOMES):
         return n
 
     return len(forward), split(forward), len(backward), split(backward)
+
+
+def parts(pairs, floor=FLOOR, min_genomes=MIN_GENOMES):
+    """({NCBI taxon: [(database taxon, genomes)]} for the divided, {database taxon: [(NCBI taxon, genomes)]} for
+    the joined), the parts being those above the floor, largest first."""
+    forward, backward = defaultdict(Counter), defaultdict(Counter)
+    for before, after in pairs:
+        forward[before][after] += 1
+        backward[after][before] += 1
+
+    def big(table):
+        out = {}
+        for name, held in table.items():
+            total = sum(held.values())
+            keep = sorted(((k, v) for k, v in held.items() if v >= min_genomes and v >= floor * total), key=lambda kv: (-kv[1], kv[0]))
+            if len(keep) >= 2:
+                out[name] = keep
+        return out
+
+    return big(forward), big(backward)
+
+
+def count_whole(pairs, most=0.5, min_genomes=MIN_GENOMES):
+    """(divisions, unions) by a second rule, added after the result: a part counts when it is most of the taxon
+    on its own side. A division is an NCBI taxon from which two or more taxa of the database each draw most of
+    their genomes; a union is a taxon of the database to which two or more NCBI taxa each send most of theirs.
+    A stray genome is most of nothing, and a taxon joined from many small ones is seen."""
+    forward, backward = defaultdict(Counter), defaultdict(Counter)
+    for before, after in pairs:
+        forward[before][after] += 1
+        backward[after][before] += 1
+    size_before = dict((k, sum(v.values())) for k, v in forward.items())
+    size_after = dict((k, sum(v.values())) for k, v in backward.items())
+    divisions = sum(1 for held in forward.values()
+                    if sum(1 for a, n in held.items() if n >= min_genomes and n >= most * size_after[a]) >= 2)
+    unions = sum(1 for held in backward.values()
+                 if sum(1 for b, n in held.items() if n >= min_genomes and n >= most * size_before[b]) >= 2)
+    return divisions, unions
 
 
 def reading(rows):
@@ -150,6 +192,33 @@ def report(path):
     for rank in RANKS:
         before, divided, after, joined = count(pairs_at(genomes, rank), 0.0, 1)
         print("  %-7s  %9d  %7d  %13d  %6d" % (rank, before, divided, after, joined))
+    print()
+    print("Everything below was added after the lines above had been seen (version 5.155). It is not part of the test.")
+    print("How many parts: a divided taxon is counted once above, into however many taxa it was divided.")
+    print("  rank     divided  parts they went to  joined  parts they came from")
+    for rank in RANKS:
+        divided, joined = parts(pairs_at(genomes, rank))
+        print("  %-7s  %7d  %18d  %6d  %20d" % (rank, len(divided), sum(len(v) for v in divided.values()),
+                                               len(joined), sum(len(v) for v in joined.values())))
+    print()
+    print("A second way of leaving strays out, tried because the floor cannot see a taxon joined from many small ones:")
+    print("a part counts when it is most of the taxon on its own side, and at least %d genomes." % MIN_GENOMES)
+    print("  rank     divided  joined")
+    whole = []
+    for rank in RANKS:
+        d, u = count_whole(pairs_at(genomes, rank))
+        whole.append((rank, d, u))
+        print("  %-7s  %7d  %6d" % (rank, d, u))
+    print("  sum      %7d  %6d" % (sum(d for _, d, _ in whole), sum(u for _, _, u in whole)))
+    print("  By the same reading rule this would be: %s. It is not the test." % reading(whole))
+    divided, joined = parts(pairs_at(genomes, "phylum"))
+    print()
+    print("The phyla divided, with the parts above the floor and their genomes")
+    for name in sorted(divided, key=lambda n: -sum(v for _, v in divided[n])):
+        print("  %s: %s" % (name, ", ".join("%s %d" % kv for kv in divided[name])))
+    print("The phyla of the database joined from more than one NCBI phylum, with the parts above the floor")
+    for name in sorted(joined, key=lambda n: -sum(v for _, v in joined[n])):
+        print("  %s: %s" % (name, ", ".join("%s %d" % kv for kv in joined[name])))
 
 
 def self_test():
@@ -177,6 +246,12 @@ def self_test():
     check("a part of one genome is not counted even when it is a quarter of the taxon", count(small) == (1, 0, 2, 0))
     check("a genome with no taxon at the rank in one taxonomy is not followed",
           pairs_at([(parse("p__A"), parse("p__X")), (parse("p__"), parse("p__X")), (parse("p__A"), parse("c__K"))], "phylum") == [("A", "X")])
+    d, j = parts([("A", "X")] * 10 + [("A", "Y")] * 10 + [("B", "Y")] * 5 + [("A", "Z")] * 1)
+    check("the parts of a divided taxon and of a joined one are named, largest first, and a part under the floor is left out",
+          d == {"A": [("X", 10), ("Y", 10)]} and j == {"Y": [("A", 10), ("B", 5)]})
+    many = [("P%d" % i, "U") for i in range(30) for _ in range(3)] + [("Q", "V")] * 40 + [("Q", "W")] * 40 + [("Q", "U")] * 1
+    check("a taxon joined from thirty small ones is no union by the floor and is one by the second rule; a division is one by both",
+          count(many)[3] == 0 and count_whole(many) == (1, 1) and count(many)[1] == 1)
     check("the reading rule has its three outcomes",
           reading([("a", 5, 1), ("b", 4, 2), ("c", 3, 0), ("d", 0, 1)]).endswith("divides more than it joins")
           and reading([("a", 1, 5), ("b", 2, 4), ("c", 0, 3), ("d", 1, 0)]).endswith("joins more than it divides")
