@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.198
+
+| Change | Cut |
+| --- | --- |
+| **Each release now carries a popular summary written by a language model and read by nobody before it is public** (`tldr.pdf`, five pages at most; the author's decision). The agent is given the generated brief and the two abstracts and nothing else; a script releases its text only if every number in it stands in that material, three sentences on the state of the evidence stand in it word for word, a list of overselling words is absent and the print fits. The page says above its first line who wrote it and that the paper is the text that binds. **This is the kind of text the project has been burnt by three times, and what the script cannot check is whether its sentences are true**: the first one read here added a clause that is not in its material | neutral |
+| Three runs of the workflow by hand before it was seen to work: the instructions sent on the command line reached the agent cut short and its text failed every check; the runner installed an older command of nearly the same name, which answered with its help; the third wrote a summary of four pages that passed. In the first two the summary was left out and the rest was made, as meant | neutral |
+
 #### Version 5.197
 
 | Change | Cut |
