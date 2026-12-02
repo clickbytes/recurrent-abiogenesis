@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.101
+
+| Change | Cut |
+| --- | --- |
+| **Step 1 of the search programme loses its hit, and the hit of step 2 is restated** (decision D-0037, on the author's delegation). *Any clade younger than 100,000 years* is met by the rate alone: at the rates this paper holds, a clade that can be dated is at most 82 to 560 years old by its own diversity, whatever its origin. A negative in the search for a precursor counts only for a replicon dated to within the 33 to 224 years in which the threshold could still find one, and only for the host that was searched. Both were read against numbers in version 5.64 and left for this pass | against |
+| The row of Section 2.2 that set the two views against each other on the age of clades is marked as not separating them. The first three steps of the programme no longer settle whether the entities are *young* | against |
+| For most replicons the programme points to no rate is held, so the time in which a negative would count cannot be computed: the programme's first possible hit is further off than the paper said, and the decision says so | against |
+
 #### Version 5.100
 
 | Change | Cut |

@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.101
+
+| Change | Cut |
+| --- | --- |
+| **Step 1 of the search programme loses its hit, and the hit of step 2 is restated** (decision D-0037, on the author's delegation). *Any clade younger than 100,000 years* is met by the rate alone: at the rates this paper holds, a clade that can be dated is at most 82 to 560 years old by its own diversity, whatever its origin. A negative in the search for a precursor counts only for a replicon dated to within the 33 to 224 years in which the threshold could still find one, and only for the host that was searched. Both were read against numbers in version 5.64 and left for this pass | against |
+| The row of Section 2.2 that set the two views against each other on the age of clades is marked as not separating them. The first three steps of the programme no longer settle whether the entities are *young* | against |
+| For most replicons the programme points to no rate is held, so the time in which a negative would count cannot be computed: the programme's first possible hit is further off than the paper said, and the decision says so | against |
+
 #### Version 5.100
 
 | Change | Cut |
@@ -4991,6 +4999,12 @@ The author asked on 1 December 2026 whether the hit that Section 18.1 names for 
 
 **What this pass does not do.** It does not change the wording of the hit in Section 18.1 or the thresholds, which were fixed before the comparison and stay as they were.
 
+#### Version 5.101: the hit of step 2 is restated, by decision D-0037
+
+The reading of version 5.64 is acted on. A negative of this question's kind is a hit only for a replicon dated to within the time in which the threshold could still find its precursor, and only for the host that was searched. The thresholds of this question are not changed.
+
+For this case the first condition holds by construction: the satellite appeared in the experiment that reported it. The second does not: the cultivar of the experiment is none of the four assemblies. And a precursor that replicated was found, a known satellite 96 percent identical along the internal region (Section 23.1). **By the restated hit this case is not one,** which is what Section 18.1 already said of it.
+
 ### Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
 
 **Status:** proposed · **Needs:** data · **Threads:** T-03, T-10
@@ -5020,7 +5034,7 @@ Not run. The obelisk sequences are public (Zheludev et al. 2024); sequence sets 
 - [ ] The horizon of Section 14.1 computed per class and not once
 - [ ] Each clade marked dated or bounded from below only
 - [ ] Whether the hit of step 1 can be met by a rate alone, stated for each class
-- [ ] Figure 7's caption brought to what the result is, in its own pass
+- [x] Figure 7's caption brought to what the result is, in its own pass (version 5.101: the caption says step 1 has no hit of its own, D-0037)
 
 #### Caveat
 
@@ -5037,6 +5051,12 @@ The author asked on 1 December 2026 whether the hit that Section 18.1 names for 
 **A prediction, written before any clade is assembled.** Every clade of viroid-like RNAs that this question assembles, and whose sequences are not saturated, will be bounded below 1,000 years. A clade bounded above 100,000 years would need a rate below 3.75 x 10^-6, and would be a result about the rate and not about the origin. The prediction is dated 1 December 2026; no clade has been assembled.
 
 **What this pass does not do.** It does not change the wording of the hit in Section 18.1, which is a reformulation of a criterion and a decision of its own, and it does not date any clade.
+
+#### Version 5.101: the hit of step 1 is withdrawn, by decision D-0037
+
+The reading of version 5.64 is acted on. Step 1 of the programme keeps its work, which is the row this question asks for, and has no hit of its own: a clade is *dated* or *bounded from below only*, in this question's words, and a young date is an input to step 2. Section 18.1 carries the restated cell and Figure 7's caption says so. The row of Section 2.2 on the age of clades is marked as not separating the two views.
+
+Nothing is dated by this. The question stays as it was: no clade has been assembled, and the prediction of version 5.64, that every clade of viroid-like RNAs that is not saturated will be bounded below 1,000 years, is untested.
 
 ### Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
 

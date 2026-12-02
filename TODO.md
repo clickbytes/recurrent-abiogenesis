@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.100**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.101**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -919,7 +919,7 @@ What remains for the author, of the 23 items of the list: 3, 9, 10, 16 to 18 and
 - **Item 3, incapacity or removal (Q-033): left open to the measurement.** A note in the question.
 - **Item 16, the hits of steps 1 and 2 of the programme: read against numbers.** Both are met by the rate or the age alone; see Q-047 and Q-046 and `analysis/programme_steps.py`.
 - **Item 18, the rate model: left as a known defect.** Section 25.2 already says it is not repaired.
-- **[work] The wording of the hits of steps 1 and 2 in Section 18.1 is owed** in its own pass, since changing a criterion is a decision; this pass found the gap and did not fill it.
+- **[done in version 5.101, D-0037]** ~~The wording of the hits of steps 1 and 2 in Section 18.1 is owed in its own pass, since changing a criterion is a decision; this pass found the gap and did not fill it.~~
 - **Item 10, the 28 clues that no conjecture rests on: the author said yes, each is to get a conjecture or a written reason.** Done in version 5.65 as a written reason for each; the 19 questions that unblock nothing are left as they are.
 
 
@@ -1014,7 +1014,7 @@ Closed on 1 December 2026 on the author's instruction: *close what we have, writ
 
 ### What this project can do unaided
 
-- **[work] The wording of the hits of steps 1 and 2 in Section 18.1.** Both are met by a rate or an age alone (version 5.64). Changing a criterion is a decision of its own.
+- **[done in version 5.101, D-0037]** ~~The wording of the hits of steps 1 and 2 in Section 18.1. Both are met by a rate or an age alone (version 5.64). Changing a criterion is a decision of its own.~~ Step 1 has no hit of its own; a negative of step 2 counts only inside the time its threshold can see and only for the host searched.
 - **[work] Eighteen clues found on an abstract that cite an open full text** (`python analysis/open_fulltext_survey.py` lists them). Nothing in them is missing; the reading would confirm the details.
 - **[work] Four clues found in part whose full text is held and did not settle them:** 1.6 (which of five glasses gave the product), 5.5 (*soon after the Earth became habitable* is our inference), 8.4 (the 60 days; the article is not open), 8.5 (the 4,000 to 8,500 years; its source is not open).
 - ~~**[work] Four clues not compared:** 1.2 (no abstract at either service), 5.1 and 5.6 (this paper's own estimates; `johnson2003` and `vaitilingom2012` unread), 9.2 (this paper's own reasoning).~~ **Version 5.82: three.** Clue 1.2 is found. For 5.1 and 5.6 the abstracts are withheld by the publisher (**[blocked]**, four routes tried); 9.2 cites nothing and is this paper's reasoning, so *not compared* is its right mark and not a debt.
@@ -1263,3 +1263,9 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 - **[work] Sources for the three examples that justify the rule:** the bottle, the dye and the flame are this document's own.
 - **[decide, the author's] Who reads it.** The first specialist who is sent it is to be asked to fill the blind sheet (`python life.py grader`), as decided in version 5.93. Sending it to anyone is the author's.
 - **[decide, the author's] Its title,** *Steps towards life: where each candidate stops*, was given in this pass and is easy to change: it is the first line of `manuscript/companion/00-front.md`.
+
+
+## After the hits of steps 1 and 2 were restated (version 5.101)
+
+- **[work] The record of the precursor search is behind its results.** Q-046 still says *Not run* under *Where it stands*, though both halves were run in versions 5.44 and 5.52; Section 23.1 has not been extended by them, which Q-046 lists as a step; and the paragraph after the table of Section 18.1 still says the comparison has not been run for this paper. One pass, the next.
+- **[work] A rate for the obelisks** (step 3 of the programme). Until one is held, the time in which a negative of step 2 would count cannot be computed for them, and D-0037 says so.

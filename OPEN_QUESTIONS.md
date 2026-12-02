@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-64 of 224 steps complete across 48 questions.
+65 of 224 steps complete across 48 questions.
 
 ## The dependency graph
 
@@ -753,7 +753,7 @@ Closes when: For each named clade, one row: how many sequences are held and unde
 - [ ] The horizon of Section 14.1 computed per class and not once
 - [ ] Each clade marked dated or bounded from below only
 - [ ] Whether the hit of step 1 can be met by a rate alone, stated for each class
-- [ ] Figure 7's caption brought to what the result is, in its own pass
+- [x] Figure 7's caption brought to what the result is, in its own pass (version 5.101: the caption says step 1 has no hit of its own, D-0037)
 
 > ⚠ A within-host rate applied to a lineage is an assumption, and a molecular clock for a recombining or host-switching RNA may not exist at all. Nothing in this question dates an origin: it dates, or fails to date, a clade, and a clade is what is left of descent after the horizon.
 

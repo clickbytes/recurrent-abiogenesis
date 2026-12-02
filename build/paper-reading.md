@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.100. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.101. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -216,7 +216,7 @@ Use of the host's enzymes, nucleotides and membranes does not count as derivatio
 | Observation or test | Standard view predicts | This hypothesis predicts | State today |
 | --- | --- | --- | --- |
 | Precursor of a small replicon in its host's genome | A precursor exists for every replicon, though it may be unrecognisable after divergence | Some replicons have no precursor anywhere | Precursors found for satellite RNAs; not sought systematically for obelisks or viroids |
-| Age of replicator clades | All clades are old, or derived from old material | Some clades are younger than 100,000 years | No clade has an age measured from dated material. Phylogenetic analyses exist and reach the opposite of co-divergence: one finds that cucumber mosaic virus and its satellite RNA did not coevolve (Kawakubo et al., 2025), which dates a relationship rather than a clade |
+| Age of replicator clades | All clades are old, or derived from old material | **Version 5.101 (D-0037):** this does not separate the two views. At the rates this paper holds every clade that can be dated is younger than that, whichever view is right (Q-047) | No clade has an age measured from dated material. Phylogenetic analyses exist and reach the opposite of co-divergence: one finds that cucumber mosaic virus and its satellite RNA did not coevolve (Kawakubo et al., 2025), which dates a relationship rather than a clade |
 | Error load across entities | Set by lineage history and selection; no particular pattern required | Nothing exceeds about one error per copy, and classes without proofreading are pinned near that limit | Holds across 50 estimates (Section 3.3); both views can accommodate it |
 | Free-living replicators between the error ceiling and the smallest cell | Possible; absence is a sampling matter | Absent, unless the entity has proofreading or borrows a ribosome | Consistent with the hypothesis; nidoviruses show the proofreading route (Section 3.4) |
 | Structure of variant genetic codes | All derive from the standard code by reassignment | Some may never have had it | Every variant examined derives from the standard code |
@@ -1065,12 +1065,12 @@ The steps are ordered by cost. The first seven use data that already exist.
 
 ![The search programme](figures/figure-07-programme.svg)
 
-**Figure 7.** The search programme. Sixteen steps. Those needing only public data are steps 1 to 7, 11, 12, 13 and 16; the rest need a laboratory or field access. Step 11 is the one to mark, not step 1: dating a clade no longer decides how the others are weighted, because the horizon calculated in Section 14.1 means a young clade is produced by one old origin as readily as by a recent one. What a measured appearance rate decides, nothing else in the programme does.
+**Figure 7.** The search programme. Sixteen steps. Those needing only public data are steps 1 to 7, 11, 12, 13 and 16; the rest need a laboratory or field access. Step 11 is the one to mark, not step 1: dating a clade no longer decides how the others are weighted, because the horizon calculated in Section 14.1 means a young clade is produced by one old origin as readily as by a recent one. What a measured appearance rate decides, nothing else in the programme does. From version 5.101 step 1 has no hit of its own (D-0037).
 
 | Step | What to do | A hit would be | Serves |
 | --- | --- | --- | --- |
-| 1 | Date the clades of obelisks, viroid-like RNAs and mycoviroids from time-stamped samples and host distribution. | Any clade younger than 100,000 years. | W3, W6 |
-| 2 | For each such replicon, search host genomes and transcriptomes for a precursor, and record separately whether any precursor found was itself a replicator, which is the distinction the rule of Section 4.3 turns on. Begin with the one case whose sequence is already public: compare GenBank DQ975201 with every known satellite of cucumber mosaic virus, with the helper virus and with the tobacco genome, at thresholds fixed beforehand. | A replicon with no precursor that replicated, where the method would have found one. Section 23 reports the DQ975201 comparison, which came out the other way. | W3 |
+| 1 | Date the clades of obelisks, viroid-like RNAs and mycoviroids from time-stamped samples and host distribution. | **Restated in version 5.101 (D-0037):** none of its own. At the rates this paper holds, every clade that can be dated is younger than that whatever its origin (Q-047). The step gives each clade a date, a rate and a horizon, which step 2 needs. | W3, W6 |
+| 2 | For each such replicon, search host genomes and transcriptomes for a precursor, and record separately whether any precursor found was itself a replicator, which is the distinction the rule of Section 4.3 turns on. Begin with the one case whose sequence is already public: compare GenBank DQ975201 with every known satellite of cucumber mosaic virus, with the helper virus and with the tobacco genome, at thresholds fixed beforehand. | **Restated in version 5.101 (D-0037):** a replicon dated to within the time in which a precursor would still be recognised at the thresholds fixed beforehand, 33 to 224 years at the rates this paper holds (Q-046), for which none that replicated is found in its helper and in the genome of the host it appeared in. Outside that time, or in a host not searched, a negative is not a hit. Section 23 reports the DQ975201 comparison, which came out the other way. | W3 |
 | 3 | For each class of replicator, set genome length against the inverse of its error rate; measure the rate where it is unknown, beginning with obelisks. | A class far below its ceiling, or an obelisk rate near one error per 1,000 nucleotides as predicted. | W1 |
 | 4 | Compile all lineages with both an assumed and a measured age, and record which calibration each assumed age rests on. | A systematic excess of assumed over measured age, or a calibration chain with no independent anchor. | W6 |
 | 5 | Map departures from the standard code against how isolated each genome is; chart the size distribution of all known replicators against whether each proofreads or borrows a ribosome. | Departures confined to isolated genomes; no replicator at cell scale with neither mechanism. | W2 |
@@ -1086,7 +1086,7 @@ The steps are ordered by cost. The first seven use data that already exist.
 | 15 | Search a graded series of settings, from sterile brine to biofilm, with one detector, and trace the result against biological density. | A curve. Monotonic decline favours the standard view, a peak at intermediate density favours this paper, flat refutes both. | W22, W3 |
 | 16 | Audit the primary de novo literature for the three distinctions of Q12. | Most papers stating none of the three, which would explain an unresolved forty-year dispute. | W23 |
 
-Steps 1, 2 and 3 are the ones we would run first. All three can be done with public sequence data and a modest laboratory, and between them they settle whether the entities the hypothesis points to are young, unparented and ceiling-bound, or none of those things. One comparison inside step 2 needs no laboratory and has not been run for this paper. The satellite that appeared in 2009 is deposited as DQ975201, and its distance from each known satellite, from the helper virus and from the host genome can be computed in an afternoon. A close match to an existing satellite along its whole length would close the case as descent. A mosaic of host segments would make it the first natural candidate for the rule of Section 4.3.
+Steps 1, 2 and 3 are the ones we would run first. All three can be done with public sequence data and a modest laboratory, and between them they settle whether the entities the hypothesis points to are unparented and ceiling-bound, or none of those things. **Version 5.101 (D-0037):** *young* is no longer among them, because at the rates this paper holds it is true of every clade that can be dated. One comparison inside step 2 needs no laboratory and has not been run for this paper. The satellite that appeared in 2009 is deposited as DQ975201, and its distance from each known satellite, from the helper virus and from the host genome can be computed in an afternoon. A close match to an existing satellite along its whole length would close the case as descent. A mosaic of host segments would make it the first natural candidate for the rule of Section 4.3.
 
 ### 18.2 Where
 
@@ -5846,6 +5846,12 @@ The author asked on 1 December 2026 whether the hit that Section 18.1 names for 
 
 **What this pass does not do.** It does not change the wording of the hit in Section 18.1 or the thresholds, which were fixed before the comparison and stay as they were.
 
+#### Version 5.101: the hit of step 2 is restated, by decision D-0037
+
+The reading of version 5.64 is acted on. A negative of this question's kind is a hit only for a replicon dated to within the time in which the threshold could still find its precursor, and only for the host that was searched. The thresholds of this question are not changed.
+
+For this case the first condition holds by construction: the satellite appeared in the experiment that reported it. The second does not: the cultivar of the experiment is none of the four assemblies. And a precursor that replicated was found, a known satellite 96 percent identical along the internal region (Section 23.1). **By the restated hit this case is not one,** which is what Section 18.1 already said of it.
+
 ### Q-047 · Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
 
 **Status:** proposed · **Needs:** data · **Threads:** T-03, T-10
@@ -5875,7 +5881,7 @@ Not run. The obelisk sequences are public (Zheludev et al. 2024); sequence sets 
 - [ ] The horizon of Section 14.1 computed per class and not once
 - [ ] Each clade marked dated or bounded from below only
 - [ ] Whether the hit of step 1 can be met by a rate alone, stated for each class
-- [ ] Figure 7's caption brought to what the result is, in its own pass
+- [x] Figure 7's caption brought to what the result is, in its own pass (version 5.101: the caption says step 1 has no hit of its own, D-0037)
 
 #### Caveat
 
@@ -5892,6 +5898,12 @@ The author asked on 1 December 2026 whether the hit that Section 18.1 names for 
 **A prediction, written before any clade is assembled.** Every clade of viroid-like RNAs that this question assembles, and whose sequences are not saturated, will be bounded below 1,000 years. A clade bounded above 100,000 years would need a rate below 3.75 x 10^-6, and would be a result about the rate and not about the origin. The prediction is dated 1 December 2026; no clade has been assembled.
 
 **What this pass does not do.** It does not change the wording of the hit in Section 18.1, which is a reformulation of a criterion and a decision of its own, and it does not date any clade.
+
+#### Version 5.101: the hit of step 1 is withdrawn, by decision D-0037
+
+The reading of version 5.64 is acted on. Step 1 of the programme keeps its work, which is the row this question asks for, and has no hit of its own: a clade is *dated* or *bounded from below only*, in this question's words, and a young date is an input to step 2. Section 18.1 carries the restated cell and Figure 7's caption says so. The row of Section 2.2 on the age of clades is marked as not separating the two views.
+
+Nothing is dated by this. The question stays as it was: no clade has been assembled, and the prediction of version 5.64, that every clade of viroid-like RNAs that is not saturated will be bounded below 1,000 years, is untested.
 
 ### Q-048 · How many core cellular systems exist in two unrelated versions, and are they more than replication alone?
 
