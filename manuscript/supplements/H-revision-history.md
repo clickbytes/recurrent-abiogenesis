@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.131
+
+| Change | Cut |
+| --- | --- |
+| **For each of the ten objects placed at formation or maintenance, what it lacks, what would supply it, what would show it and what would end the reading are written down before any is called a precursor** (Q-036, a step open since version 5.23). For every natural object of the ten the record names nothing that would supply the missing capacity. The table is this project's proposal and cites nothing beyond the entries | neutral |
+| One step of the same question stood unticked though the article has carried its answer since version 5.100: what measurement on a natural gel would fill the first empty cell | neutral |
+
 #### Version 5.130
 
 | Change | Cut |

@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 7 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-88 of 234 steps complete across 49 questions.
+90 of 234 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -695,8 +695,8 @@ Closes when: - The table above completed from the records, each cell citing the 
 
 - [x] Complete the table from the index of objects, cell by cell, with the empty cells marked (version 5.99: the table as it stands, in the last section; ~~five~~ six rows rest on the author's second manuscript and say so, a count corrected in version 5.100)
 - [ ] For each neighbouring pair, search for one study that follows a single object across the step
-- [ ] Say what measurement on a natural gel would fill the first empty cell, in the terms of D-0031
-- [ ] For each object placed at formation or maintenance, the transition named before the object is called a precursor: the capacity it lacks, what would supply it, the observation that would show a state passed on under D-0031, and the result that ends the reading. Q-016 has this for one RNA and nothing has it for the rest (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
+- [x] Say what measurement on a natural gel would fill the first empty cell, in the terms of D-0031 (said in the article since version 5.100, Sections 3.4 and 7.1: one gel followed through the replacement of its material, by a label, with a property measured before and after, under the four conditions of D-0031; this line stood unticked until version 5.131)
+- [x] (version 5.131, as this project's proposal, in the section of that version below) For each object placed at formation or maintenance, the transition named before the object is called a precursor: the capacity it lacks, what would supply it, the observation that would show a state passed on under D-0031, and the result that ends the reading. Q-016 has this for one RNA and nothing has it for the rest (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
 - [ ] For each object that copies itself slowly or is not seen to, what would tell three kinds of slowness apart, stated before the object is examined: a way of copying not yet efficient, an adaptation to scarcity, and a missing partner. A first proposal, made in version 5.23 and unchecked: copying that resumes when the partner or what it supplies is given back shows the third; the common machinery of translation in an object that stays slow under every supply shows the second; only an object with neither is left for the first
 
 > ⚠ A table of counterparts invites the reading that the left column *becomes* the right one. Nothing in the records shows that. A living counterpart can be the producer of the non-living structure, its user, or merely something that looks alike, and the report cited above keeps those three apart.
