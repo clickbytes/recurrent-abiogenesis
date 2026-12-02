@@ -22,11 +22,14 @@ As in `simulations/granule-growth-or-sorting/SPEC.md`.
 1. Blind test (`core.blind_test`) over P and R, for a grid of designs: `n_samples` in a list, `observe_label` on or off, `observe_continuity` on or off, `turnover` in a list. Classifier rules, stated in the README:
    - a sampled function of 0, or a break in continuity, means R;
    - with labels: a share of original units that falls to 0 between two samples while the previous sample was above `label_floor` means R; a smooth decline consistent with `exp(-turnover * t)` means P;
+   - with continuity observed: no break anywhere over the horizon means P (added in version 5.190, see below);
    - otherwise `"unresolved"`. With function only and no gap sampled, P and R look alike; the classifier must say so.
+
+   **Correction of version 5.190, made after the first run had been seen, 2 December 2026.** The rules as first written had no rule by which continuity could ever answer P: an object seen without a break over the whole horizon came out `"unresolved"`, so continuity alone could reach at most the share of R cases, 49 percent of the first run. That is a defect of the rules, not a property of the observation: in this model R always ends inside the horizon, so an unbroken record excludes it. The rule above is added; the first run's tables are kept in the README beside the corrected ones. The expectations below are not changed.
 2. For each design: correct, wrong, unresolved. Then the smallest design reaching correct ≥ 80 percent and wrong ≤ 5 percent, or the statement that none does.
 
 ## Self-test
-- S1. With `turnover = 0` and no end (`T_end` beyond the horizon), P and R give identical observations for the same streams, and the classifier answers `"unresolved"` for both.
+- S1. With `turnover = 0` and no end (`T_end` beyond the horizon), P and R give identical observations for the same streams, and the classifier answers `"unresolved"` for both. (From the correction of version 5.190: the answer is checked with continuity not observed, because an unbroken record observed now answers P by the added rule; the identity of observations is still checked with continuity on.)
 - S2. With `sd_label = 0`, the label share in P follows `(1 - turnover) ** t` in expectation (within 3 standard errors over replicates).
 - S3. Same seed, identical output.
 

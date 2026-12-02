@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 314 of the 343 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 319 of the 348 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 57 |
-| `abstract` | 220 |
+| `full text` | 60 |
+| `abstract` | 222 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -164,6 +164,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`ianeselli2022`** — Non-equilibrium conditions inside rock pores drive fission, maintenance and selection of coacervate protocells `[full text]`
 - **`ibba1997`** — A euryarchaeal lysyl-tRNA synthetase: resemblance to class I synthetases `[abstract]`
 - **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`
+- **`irvinefynn2011`** — In situ quantification of supraglacial cryoconite morphodynamics using time-lapse imaging: an example from Svalbard `[full text]`
 - **`ivan2026`** — Bistability of compartmentalized autocatalytic systems at the dawn of hereditary variation `[abstract]`
 - **`izban1998`** — Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016. `[abstract]`
 - **`jain2020`** — Transcription polymerase-catalyzed emergence of novel RNA replicons `[full text]`
@@ -319,11 +320,15 @@ Reading level is how far this work read the source, not a property of the public
 - **`szathmary2006`** — Szathmary, E. (2006). The origin of replicators and reproducers. Philos. Trans. R. Soc. B 361, 1761-1776. `[abstract]`
 - **`szathmary1997`** — Szathmary, E. and Maynard Smith, J. (1997). From replicators to reproducers: the first major transitions leading to life. J. Theor. Biol. 187, 555-571. `[abstract]`
 - **`szollosi2013`** — Szollosi, G. J. et al. (2013). Lateral gene transfer from the dead. Syst. Biol. 62, 386-397. `[full text]`
+- **`takeuchi2010`** — Structure and formation process of cryoconite granules on {\"U}r{\"u}mqi glacier No. 1, Tien Shan, China `[full text]`
 - **`tenasolsona2018`** — Self-selection of dissipative assemblies driven by primitive chemical reaction networks `[full text]`
 - **`theobald2010`** — Theobald, D. L. (2010). A formal test of the theory of universal common ancestry. Nature 465, 219-222. Cited here only as the subject of criticism.
 - **`theobald2011`** — Theobald, D. L. (2011). On universal common ancestry, sequence similarity, and phylogenetic structure: the sins of P-values and the virtues of Bayesian evidence. Biol Direct 6, 60. `[abstract]`
 - **`ictvprop2024autographivirales`** — Taxonomy proposal 2024.045B to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2024.045B.Autographivirales.zip `[full text]`
 - **`tutolo2024`** — Groundwater-Driven Evolution of Prebiotic Alkaline Lake Environments `[search extract]`
+- **`uetake2019`** — Bacterial community changes with granule size in cryoconite and their susceptibility to exogenous nutrients on NW Greenland glaciers `[abstract]`
+- **`uetake2019biorxiv`** — Bacterial community changes with cryoconite granule size and their susceptibility to exogenous nutrients on 10 glaciers in northwestern Greenland `[full text]`
+- **`uetake2016`** — Microbial community variation in cryoconite granules on Qaanaaq Glacier, NW Greenland `[abstract]`
 - **`uwins1998`** — Novel nano-organisms from Australian sandstones `[full text]`
 - **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
 - **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger) `[abstract]`

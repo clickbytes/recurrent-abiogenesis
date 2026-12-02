@@ -65,7 +65,7 @@ Across the whole history: **neutral 407, against 232, for 26, mixed 3** of 668 r
 | Entries of the index of objects whose statement was found in what was read | **26 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
-| Bibliography entries | 343, 314 with a reading level |
+| Bibliography entries | 348, 319 with a reading level |
 | Decisions in force | 40, and 1 superseded |
 | Open or proposed questions | 30 of 50 |
 
