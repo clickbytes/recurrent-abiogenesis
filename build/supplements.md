@@ -537,6 +537,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.147
+
+| Change | Cut |
+| --- | --- |
+| **The realm of viruses that was divided in 2025 was made in 2019 by a document that already called it polyphyletic**: "Phylogenomic analysis of ssDNA viruses strongly supports their polyphyly. Nevertheless, the close similarity of the genome structure and length as well as the gene compositions of these viruses justify the creation of a realm to encompass them all." Clue 4.1 reads the rising count of realms as data improving; for the three realms of 2025 the count rose because the committee stopped keeping together what it had itself called polyphyletic. Set in the clue | against |
+| The same sentence is Line 13's argument in the catalogue's own words at its highest rank: a group was filed on likeness of genome structure, length and gene content while its polyphyly was stated in the filing | for |
+| **The clerical error of 2018 is seen in the files and no longer rests on the committee's word** (Q-043). The text of the proposal that made the realm of RNA viruses names no viroid and sets the delta virus apart as an exception; the spreadsheet of the same proposal assigns the two families of viroids and the genus of the delta virus to the realm | neutral |
+| All eleven proposals fetched have been read in their bodies, the last four from a clean extraction of the files' text. Of the 17 that the lists name for a movement out of a placement, 14 were not fetched; version 5.140 had written eleven, a miscount corrected where it stood | neutral |
+
 #### Version 5.146
 
 | Change | Cut |
@@ -595,7 +604,7 @@ One subsection per pass. The thematic sections below, H.1 onwards, hold the same
 | **The removal of the viroids from a realm in 2019 was the correction of a clerical error, on the committee's own document, and this paper had read it as an act of the catalogue** (Q-043, now answered; Section 21 corrected). Their inclusion had at no time been "proposed or intended by the authors, or discussed by the EC or its subcommittees". No species has left a realm that anyone meant it to be in, so the sentence of Section 21 that placement is no ratchet loses its case at the highest rank. The viroids are kept out of the realm of RNA viruses by its criterion, a polymerase of the virus's own, which says nothing of their descent | against |
 | **Both divisions of a realm were made because the parts proved unrelated to one another, and where the documents name what a part came from it is a plasmid or a cellular protein** (Q-037, the step on the committee's reasons). *Independent origin* in these documents is the standard explanation of clue 4.1 in the words of the people who divide the realms, and it is set in that clue; for one new realm no source is named | against |
 | Every movement of a species out of a placement in the lists of 2015 to 2025 is now listed, 254 of them, with the proposal the later list names for each. Of the 221 that are not the clerical error, 218 are tailed phages left without an order or a family when their group was abolished or promoted. The committee writes that its families made by the shape of the particle "have been repeatedly shown not to be monophyletic": the catalogue saying of its own groups made by form what Section 21 says of such groups | for |
-| Six proposals were fetched from the committee's site; three were read through and three searched. Eleven of the seventeen named were not fetched, and the documents that made the other realms were not read | neutral |
+| Six proposals were fetched from the committee's site; three were read through and three searched. ~~Eleven~~ Fourteen of the seventeen named were not fetched (**corrected in version 5.147**: three of the six fetched are proposals about realms and are not among the seventeen), and the documents that made the other realms were not read | neutral |
 
 #### Version 5.139.1
 
@@ -5247,6 +5256,22 @@ The documents that made Riboviria, Varidnaviria and Monodnaviria were still only
 
 **Still only searched:** the document that promoted the family Autographiviridae, which bears on no realm.
 
+#### The last four documents read whole, and what the realm of 2019 knew of itself (version 5.147)
+
+Version 5.145 read three documents by a view that broke a paragraph at each citation and said so. The text has now been taken from the files by their text runs alone, which keeps a paragraph whole, and the bodies of all four documents not yet read through were read: those that made Riboviria, Varidnaviria and Monodnaviria, and the one that promoted the family Autographiviridae. The short paragraphs of the four documents read in version 5.144 were looked at in the same way and add nothing.
+
+**The realm that was divided in 2025 was made in 2019 by a document that already called it polyphyletic.** The proposal that made Monodnaviria says: "Phylogenomic analysis of ssDNA viruses strongly supports their polyphyly. Nevertheless, the close similarity of the genome structure and length as well as the gene compositions of these viruses justify the creation of a realm to encompass them all." It says their genes "indicate multiple, chimeric origins of these viruses", and calls the realm, as its two sister documents call theirs, an operational move. So when the document of 2025 divides the realm because its kingdoms are unrelated, that is not something found between 2019 and 2025. It was written down when the realm was made, and the realm was made all the same, on likeness of genome structure, length and gene content.
+
+**What that does to clue 4.1.** Its reading under the hypothesis says the count of realms *is rising as the data improve*. For the three realms added in 2025 the count rose because the committee stopped keeping together what its own founding document had called polyphyletic. That is a decision about a catalogue and not a discovery, and it is set in the clue. It is also Line 13's argument, that the catalogue files before it asks about ancestry, in the catalogue's own words at its highest rank.
+
+**Varidnaviria as first made rested on a guess that its dividing document replaced.** In 2019 the likeness of the two kinds of capsid protein was read as "suggesting that a gene fusion event gave rise to vertical DJR-MCPs"; the document of 2024 says the fusion happened in cells and that the viruses took the two proteins separately (version 5.140). The same document of 2019 notes that some of these viruses "also gave rise to two groups of capsid-less elements, mitochondrial and cytoplasmic linear plasmids found in fungi, plants, and some protists": a virus becoming a plasmid, which is the direction opposite to the one clue 4.1's standard explanation runs in.
+
+**Riboviria.** Read whole, it adds the sentence by which the realm was filled: "Accordingly, all established taxa of RNA viruses, from the ranks of species to order are assigned to the newly proposed taxon at the realm rank". Question Q-043 sets beside it what the proposal's spreadsheet holds.
+
+**The promotion of Autographiviridae.** Nothing on origins: families are made where "The proposed families form monophyletic clusters in proteome-based analyses and each share a number of core orthologous genes." It does not say why 55 species are left in the new order without a family.
+
+**All eleven proposals fetched have now been read in their bodies.** Of the 17 that the lists name for a movement out of a placement, three are among the eleven and 14 were not fetched. Version 5.140 wrote that eleven were not fetched: it subtracted the six it had fetched, and three of those are proposals about realms and are not among the 17.
+
 ### Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
 
 **Status:** proposed · **Needs:** data · **Threads:** T-12, T-13
@@ -5724,7 +5749,7 @@ The two differ in a way that can be measured over time. If being unplaced is a p
 
 **Answered in version 5.140, and the sentence this question opened on was this project's misreading.** The set of species with no taxon at a rank does not empty steadily (version 5.38), so being unplaced is not simply a stage of work. But the one case the paper cared about, the viroids taken out of a realm in 2019, was the correction of a clerical error: the committee's document says their inclusion had never been proposed, intended or discussed. They are left out of the realm of RNA viruses by its criterion, a polymerase of the virus's own, which is a property of the object, and no realm has been proposed for them, which is a matter of effort. Of the other 221 movements out of a placement in ten years, 218 are tailed phages left without an order or a family when the committee abolished its families made by form, as not monophyletic, or promoted a family to an order.
 
-What is left is work: eleven of the seventeen proposals named were not fetched, three of the six fetched were not read through, and no catalogue other than this one was looked at.
+What is left is work: ~~eleven of the seventeen proposals named were not fetched, three of the six fetched were not read through,~~ 14 of the seventeen proposals named were not fetched (**corrected in version 5.147** from eleven, a miscount), those fetched have since been read in their bodies, and no catalogue other than this one was looked at.
 
 #### What would close it
 
@@ -5818,7 +5843,25 @@ The step left open in version 5.38. The movements counted there are now listed o
 
 **Where the answer to this question now stands on the viroids.** Being left without a realm is, by the committee's own criterion, a property of the object: a viroid encodes no polymerase and the realm of RNA viruses asks for one. And it is a matter of effort that no other realm has been proposed for them, as one was for the deltaviruses in 2020. Neither says anything of where they came from.
 
-**What was read, and how far.** The six proposals were fetched on 2 December 2026 from the committee's site; their addresses, sizes and checksums are in `analysis/ictv-revisions/README.md`, and they are not kept. Three were read through (2019.009G, and the two that divided realms, which Q-037 reports) and three were searched for their titles, abstracts and reasons and not read through (the abolition of Caudovirales, the promotion of Autographiviridae, the realm of the deltaviruses). Eleven of the 17 proposals named were not fetched. The two columns of a list record the last change made to a species, which need not be the change that took its placement away.
+**What was read, and how far.** The six proposals were fetched on 2 December 2026 from the committee's site; their addresses, sizes and checksums are in `analysis/ictv-revisions/README.md`, and they are not kept. Three were read through (2019.009G, and the two that divided realms, which Q-037 reports) and three were searched for their titles, abstracts and reasons and not read through (the abolition of Caudovirales, the promotion of Autographiviridae, the realm of the deltaviruses). ~~Eleven of the 17 proposals named were not fetched.~~ **Corrected in version 5.147:** 14 of the 17 were not fetched. Three of the six fetched are proposals about realms and are not among the 17. The two columns of a list record the last change made to a species, which need not be the change that took its placement away.
+
+#### The clerical error, seen in the files (version 5.147)
+
+Version 5.140 quoted the committee's correction of 2019, which says the viroids and the delta virus stood in the realm Riboviria because of a clerical error in a spreadsheet. That is the committee's account of itself. The files it speaks of are public, and they show the same.
+
+**The document.** The proposal that made the realm, 2017.006G, read whole in version 5.147, does not hold the word viroid. It names the delta virus once, to set it apart: "ssRNA- viruses using RdRp, (with the exception of hepatitis delta virus, Baltimore class V) are monophyletic in respect to the RdRp palm domain of L protein". Its instruction for filling the realm is one sentence: "Accordingly, all established taxa of RNA viruses, from the ranks of species to order are assigned to the newly proposed taxon at the realm rank".
+
+**The spreadsheet of the same proposal,** the file the correction names. Among its rows are these three, cell for cell:
+
+| Taxon | Realm | Taxon | Change | What the row does |
+| --- | --- | --- | --- | --- |
+| Avsunviroidae | Riboviria | Avsunviroidae | Move | Assign family to realm |
+| Pospiviroidae | Riboviria | Pospiviroidae | Move | Assign family to realm |
+| Deltavirus | Riboviria | Deltavirus | Move | Assign genus to realm |
+
+So the text proposes a realm for viruses that copy themselves with a polymerase of their own, and its table assigns to it two families and a genus that have none. The list of 2018 followed the table. That is what the correction of 2019 says happened, and it can be checked without taking the committee's word.
+
+**What it adds to the answer.** Nothing changes in it. The reading that the catalogue had placed the viroids and then withdrawn them was wrong in version 5.140 on the committee's testimony, and is wrong here on the two files.
 
 ### Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
 

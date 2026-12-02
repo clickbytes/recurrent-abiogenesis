@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.147
+
+| Change | Cut |
+| --- | --- |
+| **The realm of viruses that was divided in 2025 was made in 2019 by a document that already called it polyphyletic**: "Phylogenomic analysis of ssDNA viruses strongly supports their polyphyly. Nevertheless, the close similarity of the genome structure and length as well as the gene compositions of these viruses justify the creation of a realm to encompass them all." Clue 4.1 reads the rising count of realms as data improving; for the three realms of 2025 the count rose because the committee stopped keeping together what it had itself called polyphyletic. Set in the clue | against |
+| The same sentence is Line 13's argument in the catalogue's own words at its highest rank: a group was filed on likeness of genome structure, length and gene content while its polyphyly was stated in the filing | for |
+| **The clerical error of 2018 is seen in the files and no longer rests on the committee's word** (Q-043). The text of the proposal that made the realm of RNA viruses names no viroid and sets the delta virus apart as an exception; the spreadsheet of the same proposal assigns the two families of viroids and the genus of the delta virus to the realm | neutral |
+| All eleven proposals fetched have been read in their bodies, the last four from a clean extraction of the files' text. Of the 17 that the lists name for a movement out of a placement, 14 were not fetched; version 5.140 had written eleven, a miscount corrected where it stood | neutral |
+
 #### Version 5.146
 
 | Change | Cut |
@@ -66,7 +75,7 @@ One subsection per pass. The thematic sections below, H.1 onwards, hold the same
 | **The removal of the viroids from a realm in 2019 was the correction of a clerical error, on the committee's own document, and this paper had read it as an act of the catalogue** (Q-043, now answered; Section 21 corrected). Their inclusion had at no time been "proposed or intended by the authors, or discussed by the EC or its subcommittees". No species has left a realm that anyone meant it to be in, so the sentence of Section 21 that placement is no ratchet loses its case at the highest rank. The viroids are kept out of the realm of RNA viruses by its criterion, a polymerase of the virus's own, which says nothing of their descent | against |
 | **Both divisions of a realm were made because the parts proved unrelated to one another, and where the documents name what a part came from it is a plasmid or a cellular protein** (Q-037, the step on the committee's reasons). *Independent origin* in these documents is the standard explanation of clue 4.1 in the words of the people who divide the realms, and it is set in that clue; for one new realm no source is named | against |
 | Every movement of a species out of a placement in the lists of 2015 to 2025 is now listed, 254 of them, with the proposal the later list names for each. Of the 221 that are not the clerical error, 218 are tailed phages left without an order or a family when their group was abolished or promoted. The committee writes that its families made by the shape of the particle "have been repeatedly shown not to be monophyletic": the catalogue saying of its own groups made by form what Section 21 says of such groups | for |
-| Six proposals were fetched from the committee's site; three were read through and three searched. Eleven of the seventeen named were not fetched, and the documents that made the other realms were not read | neutral |
+| Six proposals were fetched from the committee's site; three were read through and three searched. ~~Eleven~~ Fourteen of the seventeen named were not fetched (**corrected in version 5.147**: three of the six fetched are proposals about realms and are not among the seventeen), and the documents that made the other realms were not read | neutral |
 
 #### Version 5.139.1
 

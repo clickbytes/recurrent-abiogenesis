@@ -6,9 +6,9 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 51 |
+| `full text` | 55 |
 | `abstract` | 156 |
-| `search extract` | 17 |
+| `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
 
@@ -30,9 +30,6 @@ Reading level is how far this work read the source, not a property of the public
 - **`hdvwithinhost2016`** — Evidence of an Exponential Decay Pattern of the Hepatitis Delta Virus Evolution Rate and Fluctuations in Quasispecies Complexity in Long-Term Studies of Chronic Delta Infection `[full text]`
 - **`gholamalipour2018`** — 3' end additions by T7 RNA polymerase are RNA self-templated, distributive and diverse in character-RNA-Seq analyses `[secondary]`
 - **`miuvig2019`** — Minimum Information about an Uncultivated Virus Genome (MIUViG) `[search extract]`
-- **`ictvprop2019varidnaviria`** — Taxonomy proposal 2019.003G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.003G.zip `[search extract]`
-- **`ictvprop2019duplodnaviria`** — Taxonomy proposal 2019.004G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.004G.zip `[full text]`
-- **`ictvprop2019monodnaviria`** — Taxonomy proposal 2019.005G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.005G.zip `[search extract]`
 - **`dmiqe2020`** — The digital {MIQE} guidelines update: minimum information for publication of quantitative digital {PCR} experiments for 2020 `[secondary]`
 - **`mizuuchi2020`** — Structural transition of replicable RNAs during in vitro evolution with Qβ replicase `[secondary]`
 - **`viroiddiagnostics2022`** — Side-by-Side Comparison of Post-Entry Quarantine and High Throughput Sequencing Methods for Virus and Viroid Diagnosis `[secondary]`
@@ -112,7 +109,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`gianni2026`** — Gianni, F. et al. (2026). A self-replicating ribozyme of 45 nucleotides. (dagger) `[abstract]`
 - **`giovannoni2005`** — Giovannoni, S. J. et al. (2005). Genome streamlining in a cosmopolitan oceanic bacterium. Science 309, 1242-1245. `[abstract]`
 - **`glavin2025`** — Glavin, D. P. et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nat. Astron. 9, 199-213. `[abstract]`
-- **`ictvprop2017riboviria`** — Taxonomy proposal 2017.006G.A.v3.Riboviria to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2017.006G.A.v3.Riboviria.zip `[search extract]`
+- **`ictvprop2017riboviria`** — Taxonomy proposal 2017.006G.A.v3.Riboviria to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2017.006G.A.v3.Riboviria.zip `[full text]`
 - **`ictvprop2019riboviria`** — Taxonomy proposal 2019.009G to the International Committee on Taxonomy of Viruses, first submitted in July 2019. No DOI. Address: https://ictv.global/ictv/proposals/2019.009G.zip `[full text]`
 - **`griesemer2000`** — The units of evolutionary transition `[secondary]`
 - **`grote2012`** — Grote, J. et al. (2012). Streamlining and core genome conservation among highly divergent members of the SAR11 clade. mBio 3, e00252-12. `[abstract]`
@@ -158,6 +155,9 @@ Reading level is how far this work read the source, not a property of the public
 - **`kipping2025`** — Kipping, D. (2025). Strong evidence that abiogenesis is a rapid process on Earth analogs. arXiv:2504.05993. (Abstract only.) `[abstract]`
 - **`konarska1989`** — Konarska, M. M. and Sharp, P. A. (1989). Replication of RNA by the DNA-dependent RNA polymerase of phage T7. Cell 57, 423-431. `[abstract]`
 - **`ictvprop2024varidnaviria`** — Taxonomy proposal 2024.010D.Varidnaviria_reorg to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2024.010D.Varidnaviria_reorg.zip `[full text]`
+- **`ictvprop2019varidnaviria`** — Taxonomy proposal 2019.003G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.003G.zip `[full text]`
+- **`ictvprop2019duplodnaviria`** — Taxonomy proposal 2019.004G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.004G.zip `[full text]`
+- **`ictvprop2019monodnaviria`** — Taxonomy proposal 2019.005G to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2019.005G.zip `[full text]`
 - **`koonin2005`** — Koonin, E. V. and Martin, W. (2005). On the origin of genomes and cells within inorganic compartments. Trends Genet. 21, 647-654. `[abstract]`
 - **`koonin2009`** — Koonin, E. V. and Novozhilov, A. S. (2009). Origin and evolution of the genetic code: the universal enigma. IUBMB Life 61, 99-111. `[abstract]`
 - **`koonin2010`** — Koonin, E. V. and Wolf, Y. I. (2010). The common ancestry of life. Biol. Direct 5, 64.
@@ -260,7 +260,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`tenasolsona2018`** — Self-selection of dissipative assemblies driven by primitive chemical reaction networks `[full text]`
 - **`theobald2010`** — Theobald, D. L. (2010). A formal test of the theory of universal common ancestry. Nature 465, 219-222. Cited here only as the subject of criticism.
 - **`theobald2011`** — Theobald, D. L. (2011). On universal common ancestry, sequence similarity, and phylogenetic structure: the sins of P-values and the virtues of Bayesian evidence. Biol Direct 6, 60. `[abstract]`
-- **`ictvprop2024autographivirales`** — Taxonomy proposal 2024.045B to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2024.045B.Autographivirales.zip `[search extract]`
+- **`ictvprop2024autographivirales`** — Taxonomy proposal 2024.045B to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2024.045B.Autographivirales.zip `[full text]`
 - **`tutolo2024`** — Groundwater-Driven Evolution of Prebiotic Alkaline Lake Environments `[search extract]`
 - **`uwins1998`** — Novel nano-organisms from Australian sandstones `[full text]`
 - **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
