@@ -23,6 +23,7 @@ PY = [sys.executable, "-I"]
 STEPS = [
     ("validate",         ["tools/check.py"]),
     ("open questions",   ["tools/questions.py"]),
+    ("evidence gaps",    ["tools/gaps.py"]),
     ("bibliography",     ["tools/refs.py", "--render"]),
     ("figures",          ["analysis/make_figures.py"]),
     ("manuscript",       ["tools/assemble.py"]),

@@ -29,6 +29,8 @@ Until a kind exists, three obligations stand in its place, and they are the mini
 - **An attempt that failed to complete records how it failed and what would complete it.** A full text that could not be fetched records the routes tried, as Q-021 does. Data that returned an error record the error.
 - **A prediction is written down before it is looked at, with its date.** This project's own history includes criteria that moved after the result was seen, which is what Section 2.3 and Section 4.3 contradicting each other for three revisions was.
 
+From version 5.98 the scattered negative record is gathered in one generated view, `EVIDENCE_GAPS.md` (D-0036). It is a view and not a kind: nothing cites it, it carries no status, and the three obligations stand.
+
 Two further gaps measured at the same time, both inside existing kinds:
 
 - **The 81 clues carry no falsifier.** Each has what was observed, how it reads under the hypothesis, the standard explanation and a grade. The 21 register records each state a kill criterion. The entities whose descent is undemonstrated say what would retire them; the clues that carry the argument say nothing.
@@ -82,12 +84,13 @@ The repository was restructured in `v3.0` into a research compendium. The split 
 - A conjecture and the clues it rests on: `conjectures/`. An entity whose descent is undemonstrated: `register/`.
 - The index of objects: `entities/`, one entry per object named in the register, the atlas (`sources/atlas/`) or the track, with namespaced aliases (D-0028). It makes no claim about origin. `stage` places an object on the four-step axis of D-0030 (formation, maintenance, heredity, lineage) only on a statement of its source written in the entry; a register-only entry stays `unassessed`.
 - A fork in the thinking is a **question**: `questions/`, with `blocks` and `blocked_by`; `OPEN_QUESTIONS.md` is generated.
+- What is lacking is `EVIDENCE_GAPS.md`, generated (D-0036): what the case does not show, the work never performed, the sources not read in full, the statements not found in their sources, and every way a result may be inexact with whether it was ever looked for. One list in it is kept by hand because no record holds it, `manuscript/PRECISION.json`. Every case it says was met here quotes words from the file it names, and the `precision` check compares them. **A way of being inexact that a pass meets is added there, with the phrase that records it;** the file names gaps and corrects none.
 - The narrative is `manuscript/`, one file per section, in the order given by `ORDER.txt`. A second document, `manuscript/companion/`, states the claim the records actually support, from the same records and the same checks (D-0023): **the output is split and the record is not.** A branch is for a method, never for a claim — every finding of the last ten versions came from both claims sharing one register.
 - Code is `analysis/` and `tools/`; output is `build/`. All of it runs on the standard library.
 
 `python build.py` validates and then builds. Validate before building: a build from invalid sources produces a document that looks finished and is not.
 
-**Never hand-edit a generated file.** `OPEN_QUESTIONS.md`, `build/` and `figures/*.svg` are output. Editing them is work the next build discards.
+**Never hand-edit a generated file.** `OPEN_QUESTIONS.md`, `EVIDENCE_GAPS.md`, `build/` and `figures/*.svg` are output. Editing them is work the next build discards.
 
 **A regrading is three edits, all in data.** The atom, `manuscript/EXPECT.json`, and the sentence that quotes the count. The validator says which of the three disagrees; none of them is code.
 

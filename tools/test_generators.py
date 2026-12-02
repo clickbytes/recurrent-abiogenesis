@@ -246,6 +246,40 @@ def test_questions_file():
            len(re.findall(r"^- \[[ x]\] ", text, re.M)) == steps)
 
 
+def test_gaps(text=None):
+    """EVIDENCE_GAPS.md against the records it is rendered from (D-0036)."""
+    import gaps
+    import questions
+    if text is None:
+        text = atoms.read_text(os.path.join(ROOT, "EVIDENCE_GAPS.md"))
+    live = [q for q in questions.load() if q["status"] in ("open", "proposed")]
+    expect("EVIDENCE_GAPS.md: every open question once",
+           sorted(re.findall(r"^\*\*(Q-\d{3})\. ", text, re.M)) == sorted(q["id"] for q in live))
+    work = text[text.index("## 3. "):text.index("## 4. ")]
+    expect("EVIDENCE_GAPS.md: every step not done listed",
+           len(re.findall(r"^  - ", work, re.M)) == sum(1 for q in live for done, _ in q["steps"] if not done))
+    marks = text[text.index("## 5. "):text.index("## 6. ")]
+    owed = 0
+    for kind in ("clue", "record", "entity"):
+        every, _ = atoms.statement_tally(kind)
+        n = sum(v for state, v in every.items() if state != "found")
+        owed += n
+        m = re.search(r"^### The (\d+) %s not found whole$" % re.escape(gaps.KIND_WORDS[kind][1]), marks, re.M)
+        expect("EVIDENCE_GAPS.md: the %s not found whole are counted" % gaps.KIND_WORDS[kind][1],
+               bool(m) and int(m.group(1)) == n)
+    expect("EVIDENCE_GAPS.md: every statement not found whole listed",
+           len(re.findall(r"^- \*\*[^*]+\*\* \(", marks, re.M)) == owed)
+    prec = atoms.load_precision()
+    expect("EVIDENCE_GAPS.md: every way a result can be inexact once, in the order of its stages",
+           re.findall(r"^\*\*\d+\. .+\*\* · `([a-z0-9-]+)`$", text, re.M)
+           == [r["key"] for stage, _ in atoms.PRECISION_STAGE for r in prec if r["stage"] == stage])
+    ways = text[text.index("## 9. "):text.index("## 10. ")]
+    expect("EVIDENCE_GAPS.md: every case on record quoted with its file",
+           len(re.findall(r'^  - .+ `[^`]+`: "', ways, re.M)) == sum(len(r["seen"]) for r in prec))
+    expect("EVIDENCE_GAPS.md: every entry says whether it was looked for",
+           len(re.findall(r"^- Looked for across the sources: (never|in part|throughout)\.", ways, re.M)) == len(prec))
+
+
 def test_questions_entries(render=assemble.render_questions):
     """Section 22 gives each question its opening and the three sections that say where it stands.
 
@@ -546,12 +580,25 @@ def test_the_tests_can_fail():
     del problems[before:]
     expect("the comparison notices a listing that shows a different state", caught > 0)
 
+    before = len(problems)
+    real = atoms.read_text(os.path.join(ROOT, "EVIDENCE_GAPS.md"))
+    test_gaps(text=re.sub(r"^\*\*Q-001\. ", "**Q-999. ", real, count=1, flags=re.M))
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices a question missing from EVIDENCE_GAPS.md", caught > 0)
+    before = len(problems)
+    test_gaps(text=real.replace("- Looked for across the sources: never.", "- Looked for across the sources: surely.", 1))
+    caught = len(problems) - before
+    del problems[before:]
+    expect("the comparison notices an entry of EVIDENCE_GAPS.md that does not say whether it was looked for",
+           caught > 0)
+
 
 def main():
     for test in (test_claims, test_register, test_conjectures, test_entities, test_novelty,
                  test_provenance, test_statements, test_statements_of_the_register, test_numbers,
                  test_physical,
-                 test_questions_file,
+                 test_questions_file, test_gaps,
                  test_questions_entries, test_questions_full, test_references_file,
                  test_bibliography_fields,
                  test_brief, test_tables_are_whole, test_editions, test_figures,

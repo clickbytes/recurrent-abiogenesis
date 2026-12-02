@@ -711,14 +711,7 @@ def cmd_work(args):
     live = [a for a in index.values()
             if a["kind"] == "question"
             and a["fields"]["status"] in ("open", "proposed")]
-    GLOSS = [
-        ("data", "public data, published literature, or this repository itself"),
-        ("access", "a full text, dataset or credential not open from here"),
-        ("laboratory", "bench work: enzymes, read-outs, controls"),
-        ("field", "travel and a season"),
-        ("author", "a decision about scope, or contact with other people"),
-        ("person", "a second assessor; self-assessment cannot close it"),
-    ]
+    GLOSS = list(atoms.NEEDS_GLOSS)
     scope = "functional-memory " if args else ""
     head("%d live %squestions, by what each needs first" % (len(live), scope))
     for key, gloss in GLOSS:

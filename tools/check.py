@@ -15,6 +15,9 @@ Checks:
                was found in what was read (D-0032), and EXPECT.json counts them
   numbers      every number listed in manuscript/NUMBERS.json stands in the section it
                names, with where it comes from and whether it was found there
+  precision    every way a result can be inexact listed in manuscript/PRECISION.json has its
+               fields, and every case it says was met here quotes words that stand in the
+               file it names (D-0036)
   grades       the claim distribution matches EXPECT.json
   counts       conjecture and register counts match EXPECT.json
   prose        every phrase EXPECT.json lists occurs in the manuscript
@@ -296,6 +299,25 @@ def main():
             len(nums), ", ".join(sorted({n["section"] for n in nums})),
             ", ".join("%d %s" % (n_state[s], s) for s in atoms.STATEMENT)))
 
+    # The ways a result can be inexact (D-0036): the one list of EVIDENCE_GAPS.md that no record holds.
+    # Bound to the records in one direction: a case it says was met here quotes words of the file it names.
+    if not os.path.exists(atoms.PRECISION_PATH):
+        fail("precision", "manuscript/PRECISION.json is missing")
+    else:
+        try:
+            prec = atoms.load_precision()
+        except ValueError as error:
+            prec = None
+            fail("precision", "manuscript/PRECISION.json cannot be read: %s" % error)
+        if prec is not None:
+            for message in atoms.precision_problems(prec):
+                fail("precision", "manuscript/PRECISION.json: " + message)
+            if not failed("precision"):
+                ok("precision", "%d ways a result can be inexact; %d cases quoted from the records, each "
+                                "found in the file it names; %d never looked for"
+                   % (len(prec), sum(len(r["seen"]) for r in prec),
+                      sum(1 for r in prec if r["looked_for"] == "never")))
+
     # counts for conjectures and the register
     if conjectures or records:
         ej, er = expect.get("conjectures", {}), expect.get("register", {})
@@ -514,7 +536,7 @@ def main():
     # What a question needs before it can be worked on at all. `data` is the
     # only value that means this project can do it unaided; the field exists
     # to make the proportion computable rather than asserted.
-    NEEDS = ("data", "access", "laboratory", "field", "author", "person")
+    NEEDS = atoms.NEEDS
     history = "research/functional-memory/QUESTIONS.md"
     declared = set(re.findall(r"^\| (FM-Q\d+) \|", atoms.read_text(os.path.join(ROOT, history)), re.M))
     filed = {Path(path).stem for path, _, _ in fm_questions}
@@ -851,14 +873,15 @@ def main():
                  os.path.join(ROOT, "build", "paper-reading.html"),
                  os.path.join(ROOT, "build", "references.md"),
                  os.path.join(ROOT, "build", "BRIEF.md"),
-                 os.path.join(ROOT, "OPEN_QUESTIONS.md")]
+                 os.path.join(ROOT, "OPEN_QUESTIONS.md"),
+                 os.path.join(ROOT, "EVIDENCE_GAPS.md")]
     generated += sorted(str(p) for p in Path(ROOT, "figures").glob("*.svg"))
     if os.path.exists(generated[0]) and "--sources-only" not in sys.argv:
         before = {p: atoms.read_text(p) for p in generated if os.path.exists(p)}
         py = [sys.executable, "-I"]
         # The same generators build.py runs, in the same order; the brief last,
         # because it reads the assembled state.
-        steps = (["tools", "questions.py"], ["tools", "refs.py", "--render"],
+        steps = (["tools", "questions.py"], ["tools", "gaps.py"], ["tools", "refs.py", "--render"],
                  ["analysis", "make_figures.py"], ["tools", "assemble.py"],
                  ["tools", "compile.py"])
         runs = [subprocess.run(py + [os.path.join(ROOT, *s[:2])] + s[2:],

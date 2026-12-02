@@ -537,6 +537,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.98
+
+| Change | Cut |
+| --- | --- |
+| **What is lacking is listed in one generated file, `EVIDENCE_GAPS.md`** (decision D-0036, on the author's instruction of 2 December 2026). Computed from the records at every build: the paper's own list of what its case does not show, the rates never measured, the open questions with the steps not done by what each needs, how far the sources were read, the statements not found whole in their sources, and which kinds of record say what would end them | neutral |
+| **A list of 80 ways in which a result can be inexact, from the taking of a sample to this project's own reasoning** (`manuscript/PRECISION.json`): human error at the bench, conditions unlike nature or not held, controls not run, what a method cannot see, what a report leaves out, what an archive gets wrong, and this project's own reading, programs and judgement. For each: which way it would push the reading, the cases already on record here, and whether the paper's sources were ever looked through for it. **25 were never looked for**, 52 in part and 3 throughout; 23 would push the reading towards the hypothesis if present | against |
+| Every case the list says was met here quotes words from the file it names, and a new check, `precision`, refuses a quotation that is not there; nine negative cases were seen to fail, one of them by changing the record and not the list. The generated file is compared with the records by `tools/test_generators.py`. The list is kept by hand and is not a kind of record: the decision of version 5.61 stands and Q-030 stays open | neutral |
+| The words for what a question needs were typed in two programs and are now in one place. `README.md` held one row twice | neutral |
+
 #### Version 5.97
 
 | Change | Cut |
@@ -3477,6 +3486,16 @@ Raised in version 4.6, after the author asked what happens if the structure fail
 #### Decided in version 5.61: no kind of record for what was never done
 
 The author decided on 1 December 2026 that what was never done does **not** become a kind of record. The three obligations of `CLAUDE.md` stand in its place: an attempt not made is recorded where the thing it would have established is claimed; an attempt that failed to complete records how it failed and what would complete it; a prediction is written down before it is looked at, with its date. The cost, which the question set out and the author accepted, is that nothing structural prevents a third loss of the kind already suffered twice. **The question stays open for its other half:** the 81 clues carry no falsifier and the twelve open threads record nothing about what would end them, and the steps for those two stand.
+
+#### Version 5.98: what is lacking is now listed in one place, and is still not a kind
+
+On 2 December 2026 the author asked for a file listing the evidence and the studies that are lacking and every way in which the studies that exist may have been inexact. It is `EVIDENCE_GAPS.md`, generated at every build (decision D-0036).
+
+**What it does for this question.** The scattered negative record is gathered into one view: the open steps of every question by what each needs, the sources not read in full, the statements not found in their sources, and a count, computed and not typed, of which kinds of record say what would end them. The two gaps inside existing kinds that this question measured are now printed at every build: no clue and no thread says what would end it.
+
+**What it does not do.** The decision of version 5.61 stands: what was never done is still not a kind of record. The file is a view. It does not tie a gap to the claim that rests on it, so the validator still cannot refuse a high grade on an attempt never completed. It gives no denominator for this project's own effort. It is no ledger of predictions. Those are the three things this question asked of a kind, and none is met.
+
+**One list in it is kept by hand,** `manuscript/PRECISION.json`: 80 ways a result can be inexact, of which 25 were never looked for across the paper's sources. That is the risk this question named when it warned against a second list beside `TODO.md`. It is held to the records by one thing only: every case it says was met here quotes words that must stand in the file it names.
 
 ### Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
 

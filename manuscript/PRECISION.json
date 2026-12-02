@@ -1,0 +1,1745 @@
+[
+  {
+    "key": "samples-of-convenience",
+    "title": "Samples taken for another purpose",
+    "stage": "sample",
+    "what": "The samples were collected for another purpose, from people and places chosen because they were at hand. What is missing from them is not thereby missing from nature, and what is common in them need not be common anywhere else.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "thirty of 97 is still a sample",
+        "says": "The donors asked in the central measurement are a draw from one cohort, and the question says so."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "For the one measurement made here (Q-001) the cohort, the draw of donors and its power are written down. For the surveys the clues cite, how the samples were chosen was not recorded.",
+    "would_check": "For every survey a clue cites: who or what was sampled, chosen how, and what that choice leaves out.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "too-few-independent-cases",
+    "title": "Too few independent cases",
+    "stage": "sample",
+    "what": "A result rests on one donor, one site, one strain, one protein, one specimen or one run, and is quoted as if it described a kind.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "manuscript/04-measured-rates-of-birth.md",
+        "phrase": "The number is for one protein in one species under laboratory conditions",
+        "says": "A measured rate the paper quotes is for one protein in one species."
+      },
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "only 8 have full discriminating power, of which one rests on a single specimen",
+        "says": "One of the eight clues that discriminate rests on a single specimen."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "A field on every clue for the number of independent cases behind it (donors, sites, laboratories), filled from the source.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "time-points-too-far-apart",
+    "title": "Samples too far apart in time",
+    "stage": "sample",
+    "what": "Two samples months apart cannot tell an arrival from a level that rose above what the method sees, nor a loss from a dip. The time between them is not time under observation.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-026.md",
+        "phrase": "treating a campaign's length as the observation time of each litre",
+        "says": "The length of a campaign was at risk of being counted as the time each litre was watched."
+      },
+      {
+        "file": "CLAUDE.md",
+        "phrase": "Campaign length is not observation time either.",
+        "says": "The conventions record this as an error already made here."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "In Q-001 the time at risk is counted only between consecutive samples of one donor whose earlier sample was deep enough. It is not done for any series a clue cites.",
+    "would_check": "A series sampled often enough to watch a level rise, which no public deposit read here is.",
+    "needs": [
+      "data",
+      "field"
+    ]
+  },
+  {
+    "key": "wrong-name-on-a-sample",
+    "title": "A wrong name on a sample",
+    "stage": "sample",
+    "what": "A tube, a well or a file carries the wrong name or date, swapped at collection or at the bench. Nothing in the data says so.",
+    "misleads": "either",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "Internal marks of identity where a deposit has them (the same donor's other sequences in each of that donor's samples), and a question to the people who collected.",
+    "needs": [
+      "data",
+      "person"
+    ]
+  },
+  {
+    "key": "contamination-at-collection",
+    "title": "Contamination when the sample was taken",
+    "stage": "sample",
+    "what": "Material from the collector, the container, the neighbouring sample or the air enters the sample, and a sequence that came in from outside is read as one that arose inside.",
+    "misleads": "towards",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "Blank samples carried through collection beside the real ones, which only the people who collect can provide.",
+    "needs": [
+      "field",
+      "laboratory"
+    ]
+  },
+  {
+    "key": "loss-between-collection-and-reading",
+    "title": "Loss between collection and reading",
+    "stage": "sample",
+    "what": "RNA breaks down between collection and extraction, and extraction recovers some molecules better than others. What is fragile, small, circular or tightly folded is lost or kept at a rate nobody measured.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-020.md",
+        "phrase": "Read-level dilution locates a computational failure point; it does not reproduce extraction losses",
+        "says": "The detection test designed here can find where a computation fails and cannot reproduce what extraction loses."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "A known amount of a known molecule added at collection and counted at the end (Q-020).",
+    "needs": [
+      "laboratory"
+    ]
+  },
+  {
+    "key": "conditions-at-the-site-not-recorded",
+    "title": "Conditions at the site not recorded",
+    "stage": "sample",
+    "what": "Temperature, salt, acidity, water, light and the state of the site at the moment of sampling were not recorded, or were recorded for the campaign and not for the sample. The conditions the argument needs cannot then be matched to the result.",
+    "misleads": "either",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "For each natural record of the register, the conditions its source reports for the sample itself.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "not-sampled-where-it-would-happen",
+    "title": "Nothing sampled where it would happen",
+    "stage": "sample",
+    "what": "The places where the hypothesis puts its events (lysed cells, biofilm, pore water, a drying shore) have not, as far as this repository has found, been sampled with a method that could see an event there.",
+    "misleads": "away",
+    "seen": [
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "No bench experiment, field observation or sample collection was made for this paper",
+        "says": "This project collected nothing."
+      },
+      {
+        "file": "questions/Q-031.md",
+        "phrase": "On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?",
+        "says": "The one field observation designed here has not been made."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Q-026 computes what the published searches it found could have seen. Q-031 designs one observation. Neither is a sample.",
+    "would_check": "The field observation of Q-031 and the closed vessel of Q-022.",
+    "needs": [
+      "field",
+      "laboratory"
+    ]
+  },
+  {
+    "key": "conditions-unlike-nature",
+    "title": "Laboratory conditions unlike any natural setting",
+    "stage": "bench",
+    "what": "A laboratory system uses purified enzymes, chosen templates and concentrations, temperatures and salts that no natural setting offers. What happens there shows that a thing can happen, not that it does.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "manuscript/20-the-designed-experiment.md",
+        "phrase": "the mechanism works in a purified system, was not detected inside bacteria",
+        "says": "A mechanism the paper leans on works in a purified system and was not detected in cells."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Every register record says whether it is of the laboratory or of nature, and the paper counts them apart. How far each laboratory condition lies from a natural one is not recorded.",
+    "would_check": "For each laboratory record: each condition beside its nearest natural value, with the factor between them.",
+    "needs": [
+      "data",
+      "laboratory"
+    ]
+  },
+  {
+    "key": "conditions-not-held",
+    "title": "Conditions that drifted during the run",
+    "stage": "bench",
+    "what": "The conditions meant to be constant drifted: temperature, evaporation, the age of a reagent, the time a plate waited. A long experiment has more room for it and reports it less.",
+    "misleads": "either",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "The methods of each laboratory source, read for what was monitored during the run and not only set at its start.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "reagents-carry-material-in",
+    "title": "Reagents that bring material in",
+    "stage": "bench",
+    "what": "An enzyme preparation, a kit, the water or an earlier reaction brings nucleic acid with it, and a product taken to be made from nothing was seeded.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-012.md",
+        "phrase": "the earliest paper in the dispute gave a numerical contamination control",
+        "says": "Of thirty primary papers coded here for how precisely they state what they claim, the earliest in the dispute already gave a numerical control for contamination."
+      },
+      {
+        "file": "questions/Q-021.md",
+        "phrase": "what contamination controls were run, and what the history of the starting material was",
+        "says": "Two full texts were sought to read their contamination controls and could not be reached."
+      },
+      {
+        "file": "register/L3.md",
+        "phrase": "Two, and neither is contamination in the ordinary sense.",
+        "says": "The kill criterion of a laboratory record names two ways it could fall and sets ordinary contamination aside."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Thirty primary papers of one half-century dispute were coded for how precisely they state what they claim (Q-012, answered). Two of the full texts that would settle it could not be reached (Q-021). The other laboratory records were not read for their controls.",
+    "would_check": "The two full texts of Q-021, and the methods of every laboratory record, read for what was run with no template.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "what-the-experimenter-supplies",
+    "title": "What the experimenter supplies",
+    "stage": "bench",
+    "what": "The experiment works because something is supplied that the setting argued for would have to provide by itself: activated building blocks, a substrate, fresh material at every transfer.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-004.md",
+        "phrase": "The obvious confounder is that the substrate is supplied",
+        "says": "The assay proposed for a second carrier supplies its own substrate."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "in the source's use, that it is added as vesicles made beforehand",
+        "says": "In the vesicle series called unfed, fresh material was still supplied, as vesicles made beforehand."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Looked at for the candidates of Q-036 and for the assay of Q-004. Not for the laboratory records of the register.",
+    "would_check": "For each laboratory record: what is supplied at the start and what is supplied again during the run.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "no-control-or-none-reported",
+    "title": "No control, or none reported",
+    "stage": "bench",
+    "what": "No run in which nothing should appear, or none in which a known thing must appear, was made or reported. Without the first a positive may be an artefact; without the second a negative may be a failure of the method.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-016.md",
+        "phrase": "the paragraph names no control for extensions made while the library was prepared",
+        "says": "A count the paper uses comes from a paragraph that names no control for an artefact that would give the same mark."
+      },
+      {
+        "file": "manuscript/supplements/J-what-would-have-to-be-done-by-hand.md",
+        "phrase": "currently leaves Section 18.4 without a control",
+        "says": "One test the paper specifies has no control until the depositors of a dataset answer."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "A field on each clue and record saying which controls its source reports, filled from the full text.",
+    "needs": [
+      "access",
+      "data"
+    ]
+  },
+  {
+    "key": "two-facts-from-two-experiments",
+    "title": "Two facts from two experiments",
+    "stage": "bench",
+    "what": "A conclusion needs two facts together, and they come from different reactions, strains or days.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "CLAUDE.md",
+        "phrase": "The last record at the highest evidentiary level fell because its copying and its precursor were in different reactions of one publication.",
+        "says": "The register's last record at its highest level fell for this reason."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Asked of the register records at the higher levels. Not asked of the clues.",
+    "would_check": "The same question put to every clue whose statement joins two findings.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "a-slip-of-the-hand",
+    "title": "A slip of the hand",
+    "stage": "bench",
+    "what": "Human error at the bench: a wrong volume, a dilution off by ten, a tube out of order, a step forgotten, a plate read late. If it was not noticed it was not reported, and a published result cannot be searched for it.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-045.md",
+        "phrase": "An experiment repeated; experimental error",
+        "says": "One candidate closed against a separate origin is recorded as closed by an experiment repeated, with experimental error named."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "Only repetition by other hands finds it, and whether each result was repeated is itself not recorded here.",
+    "needs": [
+      "laboratory"
+    ]
+  },
+  {
+    "key": "never-repeated-by-others",
+    "title": "Never repeated by others",
+    "stage": "bench",
+    "what": "A result was reported once, by one laboratory, and nobody else has repeated it; or it was repeated and failed, and the failure is harder to find than the original.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-045.md",
+        "phrase": "An experiment repeated; experimental error",
+        "says": "A claim that had entered the paper's list of candidates was undone when others repeated the experiment."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "For the source of each clue that discriminates: a search for an independent repetition, with the queries kept.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "the-observer-expects-it",
+    "title": "An observer who expects the result",
+    "stage": "bench",
+    "what": "The people who ran or scored an experiment knew what they hoped to see. Scoring by eye, choosing which run to show and deciding when to stop all follow hope.",
+    "misleads": "towards",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "Whether each source that scores by eye says the scoring was blind.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "neighbours-resemble-each-other",
+    "title": "Neighbours that resemble each other",
+    "stage": "bench",
+    "what": "Wells side by side, runs of one day and lanes of one machine resemble each other for reasons that have nothing to do with what is measured, and the likeness is read as inheritance or as an effect.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "resemblance by position is not heredity",
+        "says": "In the vesicle data, wells that are neighbours on a plate may resemble each other for that reason alone."
+      },
+      {
+        "file": "questions/Q-020.md",
+        "phrase": "the preparation variants differ in working day and fragmentation",
+        "says": "The libraries proposed for a detection test differ in the day they were made."
+      },
+      {
+        "file": "manuscript/supplements/H-revision-history.md",
+        "phrase": "five series are still read by position and say so",
+        "says": "Five series of the vesicle deposit have unlabelled sheets and are read by position."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "In the vesicle analysis of Q-036 the baseline is split by whether two wells are neighbours. Nothing of the kind was done for any other source.",
+    "would_check": "The plate layouts of the five unlabelled series, from the depositors.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "too-short-to-show-it",
+    "title": "Too short a run",
+    "stage": "bench",
+    "what": "The experiment ran for hours or weeks. Either the process argued for needs longer, or a change measured over a short time is carried forward far beyond it.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "extrapolates a single exponential to seven times the time that was measured",
+        "says": "A table of the paper carries a decay to seven times the time that was measured."
+      },
+      {
+        "file": "claims/clue-08.09.md",
+        "phrase": "An experiment in one constant environment; the power law is an extrapolation.",
+        "says": "A clue on a long laboratory run records that its trend is an extrapolation."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Found for the numbers of three sections, which manuscript/NUMBERS.json lists. The other sections' numbers were not listed.",
+    "would_check": "Every figure with a time in it, beside the time that was actually measured.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "the-material-is-not-what-it-is-called",
+    "title": "Material that is not what it is called",
+    "stage": "bench",
+    "what": "A strain, a culture, an enzyme or a preparation is not what its label says: a culture is not pure, a line was misidentified, a mineral was taken for a cell.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "the arsenic-for-phosphorus claim was retracted and the nanobacteria were mineral",
+        "says": "Of the closed candidates of Supplement D.5, one claim was retracted and one object was mineral."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "For each laboratory record, what its source did to confirm the identity of its material.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "starting-material-with-a-past",
+    "title": "Starting material with a past",
+    "stage": "bench",
+    "what": "The stock an experiment starts from has a history: an enzyme made in cells, a template passed through earlier runs. Something called new may have been in the stock.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-021.md",
+        "phrase": "what contamination controls were run, and what the history of the starting material was",
+        "says": "The history of the starting material is one of the three things two unreachable papers were to be read for."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Asked in Q-021 of two papers whose full texts could not be reached.",
+    "would_check": "Those full texts.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "no-method-exists",
+    "title": "No method exists",
+    "stage": "bench",
+    "what": "The measurement the argument needs has no instrument. Nobody has built an assay that would see the thing, so its absence from the literature says nothing either way.",
+    "misleads": "away",
+    "seen": [
+      {
+        "file": "questions/Q-004.md",
+        "phrase": "W5 has stood untested since version 1.5 for want of a method",
+        "says": "One conjecture has stood untested for want of a method."
+      },
+      {
+        "file": "manuscript/04-measured-rates-of-birth.md",
+        "phrase": "No assay exists that would detect it",
+        "says": "One of the rates the paper needs has no assay."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Section 4.2 lists the rates never measured and why. Supplement J lists what would need a bench.",
+    "would_check": "The assays of Q-004, Q-005 and Q-006, built and pointed at a real sample.",
+    "needs": [
+      "laboratory"
+    ]
+  },
+  {
+    "key": "stopped-for-want-of-means",
+    "title": "Stopped for want of means",
+    "stage": "bench",
+    "what": "A study stopped where the money, the season, the permit or the instrument time ran out. Its last point is then read as its conclusion, and what it did not reach as an absence.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "which needs travel, equipment and a season",
+        "says": "A test this paper specifies is not done for want of travel, equipment and a season."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "For each survey cited for an absence: what its authors say they did not reach.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "below-what-the-method-sees",
+    "title": "Below what the method can see",
+    "stage": "method",
+    "what": "Every method has a level under which a thing that is present reads as absent. A zero in a table is a level not reached, and an appearance may be a level crossed.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "three of six zeros examined held reads",
+        "says": "Of six zeros in a survey's table that were checked in the reads, three held reads of the element."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "there remains about one chance in three that a level like the lowest seen elsewhere was there and missed",
+        "says": "The run on which the one appearance rests could miss a low level one time in three."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "a sample counted and found empty was followed by a detection in a donor already known to carry the element",
+        "says": "In one donor a sample counted and found empty in 15 million reads was followed by a detection three months later."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Computed for every run of the measurement made here (analysis/obelisk_power.py). Not stated by, and not computed for, the surveys the clues cite.",
+    "would_check": "For each cited absence: the depth of the run and the level it could have shown.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "preparation-chooses-what-is-read",
+    "title": "Preparation decides what is read",
+    "stage": "method",
+    "what": "Before anything is sequenced, molecules are chosen by their tail, their size, their ends or their ability to be copied. Circular, small, double-stranded or modified RNA is dropped, and the copying step can join two molecules into one that never existed.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-016.md",
+        "phrase": "a tail of this kind can only be made by library preparation, adapters, trimming or mapping",
+        "says": "The control designed for a count here rests on the fact that the preparation of a library can make the same mark."
+      },
+      {
+        "file": "questions/Q-020.md",
+        "phrase": "Six of the long-read sets are sequenced RT-PCR products rather than native long RNA.",
+        "says": "Some of the data proposed for a detection test are copies of chosen products and not native RNA."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "polyA-selected",
+        "says": "Two of the series listed for the central measurement were selected by tail."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Recorded for the deposits read here. Not recorded for the surveys behind the clues.",
+    "would_check": "The preparation of every library behind a cited presence or absence, and the test of Q-020 on what each preparation loses.",
+    "needs": [
+      "data",
+      "laboratory"
+    ]
+  },
+  {
+    "key": "the-method-finds-what-it-knows",
+    "title": "A method that finds what it already knows",
+    "stage": "method",
+    "what": "Primers, probes, reference sequences, marker genes and searches by likeness find things that resemble what is already known. A kind of object nobody has described cannot be found by them, whatever its abundance.",
+    "misleads": "away",
+    "seen": [
+      {
+        "file": "questions/Q-019.md",
+        "phrase": "Can the pipeline discover the object, or only recover it when given its sequence?",
+        "says": "Open: whether the pipelines can discover or only recover."
+      },
+      {
+        "file": "questions/Q-007.md",
+        "phrase": "Is there any detector that does not assume the answer?",
+        "says": "Open: whether any detector does not assume the answer."
+      },
+      {
+        "file": "questions/Q-006.md",
+        "phrase": "The assertion has never been tested against a real sample",
+        "says": "The paper's own assertion that sequencing is blind to one kind of polymer has never been tested on a sample."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Three questions are open on it (Q-007, Q-019, Q-020), each with a design and none with a result.",
+    "would_check": "The controlled detection test of Q-020.",
+    "needs": [
+      "data",
+      "laboratory"
+    ]
+  },
+  {
+    "key": "artefacts-of-copying-and-sequencing",
+    "title": "Artefacts of copying and sequencing",
+    "stage": "method",
+    "what": "Copying before sequencing makes chimeras; reads are assigned to the wrong sample when several share a run; a little of the previous run stays in the machine. Each puts a sequence where it never was.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "A stray read from this donor's own August library is not excluded, because the archive's read names do not carry the run and the lane.",
+        "says": "Two fragments found in a sample the table gives as zero could not be told from stray reads of the same donor's earlier library."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Asked once, of the two fragments of one sample in Q-001 (version 5.97), by comparing their variants with those of other samples. Which libraries shared a sequencing run could not be asked: the archive's read names do not carry the run and the lane.",
+    "would_check": "For each deposit read here: which samples shared a sequencing run, from the submitted files or from the depositors, and whether the few reads counted in one sample could have come from a neighbour that held many.",
+    "needs": [
+      "data",
+      "person"
+    ]
+  },
+  {
+    "key": "a-share-is-not-an-amount",
+    "title": "A share is not an amount",
+    "stage": "method",
+    "what": "Sequencing gives shares of a total. A share rises when the thing increases and also when everything else falls, and an RNA can appear because its host did.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-017.md",
+        "phrase": "Is an RNA appearing, or is its host?",
+        "says": "Open: whether an appearance is of the RNA or of the cell that carries it."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Q-017 is open on it, with no result.",
+    "would_check": "The abundance of the element and of its likely host followed together, where paired data exist.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "instrument-not-calibrated",
+    "title": "An instrument not calibrated",
+    "stage": "method",
+    "what": "A reader, a counter or a spectrometer drifts, or was never checked against a standard, and the numbers it gives are exact-looking and shifted.",
+    "misleads": "either",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "The methods of each source that reports a measured quantity, read for its standards.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "the-sample-interferes-with-the-assay",
+    "title": "A sample that interferes with the assay",
+    "stage": "method",
+    "what": "Something in the sample blocks the assay, so a thing present gives no signal; or gives a signal by itself, so a thing absent gives one.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-004.md",
+        "phrase": "soil matrices inhibit these assays",
+        "says": "The assay proposed for a second carrier is inhibited by soil."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Noted for the one assay Q-004 proposes.",
+    "would_check": "A known amount added to the real sample and recovered, for every assay the programme proposes.",
+    "needs": [
+      "laboratory"
+    ]
+  },
+  {
+    "key": "where-one-lineage-ends",
+    "title": "Where one lineage ends and the next begins",
+    "stage": "method",
+    "what": "Whether two sequences are one lineage or two is set by a threshold of likeness someone chose. Move it, and the number of lineages, of clusters and of appearances moves.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-018.md",
+        "phrase": "Sequences counted as one lineage at one identity threshold are separate lineages at another",
+        "says": "Open: which appearance events survive a change of the threshold."
+      },
+      {
+        "file": "claims/clue-11.07.md",
+        "phrase": "no tree joining the clusters was built",
+        "says": "A count of clusters the paper quotes comes with no tree joining them."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Two questions are open on it (Q-013, Q-018). The counts the paper quotes were not recomputed at other thresholds.",
+    "would_check": "The cluster counts the paper relies on, recomputed at several thresholds (Q-013).",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "filters-that-discard",
+    "title": "Filters that discard",
+    "stage": "computation",
+    "what": "Assembly and quality filters drop what is short, thinly covered, unlike anything known or lacking expected genes. The discarded part is seldom kept and seldom described.",
+    "misleads": "away",
+    "seen": [
+      {
+        "file": "claims/clue-06.06.md",
+        "phrase": "grade an assembly into four tiers by completeness and contamination",
+        "says": "The paper's own statement of what pipelines discard was wrong and was corrected against the full text of its source."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Corrected for the one source behind clue 6.6 (version 5.31). The filters of the surveys behind other clues were not read.",
+    "would_check": "The stage-by-stage loss record of Q-019.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "function-inferred-not-measured",
+    "title": "Function inferred, not measured",
+    "stage": "computation",
+    "what": "A sequence is called a ribozyme, a replicon or a gene because it resembles one or folds like one. Whether it does anything was not measured.",
+    "misleads": "towards",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "For each natural record of the register: whether an activity was measured or inferred from likeness.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "ages-from-assumed-rates",
+    "title": "Ages from assumed rates",
+    "stage": "computation",
+    "what": "An age is computed from a rate of change that was assumed, borrowed from another group or calibrated on recent samples. Fast-changing sites fill up, so the same data can make an old thing look young.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "claims/clue-10.02.md",
+        "phrase": "Bacterial molecular clocks have no calibration of their own.",
+        "says": "A clue records that bacterial clocks were calibrated from elsewhere."
+      },
+      {
+        "file": "manuscript/02-the-null-model.md",
+        "phrase": "Dating from time-stamped samples can establish that a clade is young. It cannot establish that a clade is old.",
+        "says": "The paper states that dating from dated samples can show youth and cannot show age."
+      },
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "The claim that anything arose recently rests on no measured age.",
+        "says": "Nothing in the paper is dated."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Q-044 asks for every lineage with both an assumed and a measured age, and has no result.",
+    "would_check": "The table of Q-044.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "statistics-of-the-source",
+    "title": "The statistics of the source",
+    "stage": "computation",
+    "what": "Counts that are not independent are treated as if they were; many comparisons are made and the best is reported; an estimate is given with no interval; a threshold was chosen after looking.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/supplements/B-the-error-load-calculation.md",
+        "phrase": "repeated estimates for one entity are not independent tests, so 50 estimates do not carry the evidential weight of 50 measurements",
+        "says": "A table of the paper counted repeated estimates of one entity as separate measurements."
+      },
+      {
+        "file": "questions/Q-026.md",
+        "phrase": "Image fields from one rainfall are nested inside one event and do not count separately",
+        "says": "A design of the paper had to say that fields of one event are not separate observations."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "For the source of each clue that discriminates: its unit of analysis, its number of comparisons and whether an interval is given.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "the-result-depends-on-the-model",
+    "title": "A result that depends on the model",
+    "stage": "computation",
+    "what": "A tree, an alignment or a fitted curve depends on choices: which sequences were put in, which model was fitted, which positions were kept. Another defensible choice gives another answer, and one was reported.",
+    "misleads": "either",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "For each cited tree or fit: whether the source reports it under more than one choice.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "no-relative-found-is-not-no-relative",
+    "title": "No relative found is not no relative",
+    "stage": "computation",
+    "what": "Beyond some distance, descent leaves nothing a comparison of sequences can find. An object with no detectable relative may be unrelated to everything, or related and old, and the comparison cannot say which.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-038.md",
+        "phrase": "The absence of nested likeness among the distant members of a family is not evidence that they arrived at the form independently",
+        "says": "On families whose descent is known, the likeness that descent leaves was not found among distant members."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Tested once, on families whose descent is known: the test missed two of four (Q-038, version 5.96). No method that passes its own controls has been found.",
+    "would_check": "A method that calls all four controls of Q-038 nested, then the same families again.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "errors-in-a-sources-programs",
+    "title": "Mistakes in a source's programs",
+    "stage": "computation",
+    "what": "The program behind a published number has a mistake. The code is rarely deposited and almost never rerun by a reader.",
+    "misleads": "either",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "A published number recomputed from its deposited data, wherever both exist.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "only-what-worked-is-published",
+    "title": "Only what worked is published",
+    "stage": "report",
+    "what": "Runs that gave nothing, searches that found nothing and repetitions that failed are not written up. The literature then holds more appearances and fewer absences than the bench did.",
+    "misleads": "towards",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "Not checkable from publications alone. Registered studies and deposited negative results are the only trace.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "words-stronger-than-the-data",
+    "title": "Words stronger than the data",
+    "stage": "report",
+    "what": "A title or an abstract says first, new, from nothing, abiotic or likely where the experiment shows something narrower, and the strong word is what gets quoted.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "questions/Q-045.md",
+        "phrase": "*likely* is the word; this is a closure by what is probable, not by a demonstration",
+        "says": "One candidate was closed in the literature on the word likely."
+      },
+      {
+        "file": "questions/Q-016.md",
+        "phrase": "The authors call this a preliminary analysis",
+        "says": "A count the paper uses is called preliminary by its own authors."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Every clue is marked for whether its statement is in what was read of its source. Whether the source's own wording exceeds its data can be asked only where the full text was read.",
+    "would_check": "The full text behind every clue read at the level of an abstract.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "a-number-without-its-conditions",
+    "title": "A number without its conditions",
+    "stage": "report",
+    "what": "A figure is given without what it was measured in, at what dilution, over what time or per what. Quoted elsewhere, it becomes a number about nature.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "the open full text says seawater diluted to 50% and to 1%",
+        "says": "A section of the paper described the water of a measurement wrongly, which the full text showed."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "For the numbers of three sections (manuscript/NUMBERS.json).",
+    "would_check": "The same list for every other section that states a number from a source.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "units-and-denominators",
+    "title": "Units and denominators",
+    "stage": "report",
+    "what": "Per copy, per cell, per generation, per infection, per litre, per year: two figures with different units are compared, or a percentage is quoted without what it is a percentage of.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/supplements/B-the-error-load-calculation.md",
+        "phrase": "not fully commensurable: per-copy, per-infection and per-generation rates are different quantities",
+        "says": "A table of the paper mixes rates of three different units."
+      },
+      {
+        "file": "questions/Q-003.md",
+        "phrase": "The two figures are different denominators of the same thing",
+        "says": "One fact was quoted as two percentages of two different totals."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Corrected where met. No pass has gone through every figure for its unit.",
+    "would_check": "The list of manuscript/NUMBERS.json extended to every section, with a column for the unit and the denominator.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "values-read-off-a-figure",
+    "title": "Values read off a figure",
+    "stage": "report",
+    "what": "A number is taken from a plot by eye, or from a legend that does not agree with the text.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "CLAUDE.md",
+        "phrase": "A rate was computed here by dividing a yield by a preincubation, from a figure legend quoted in the same pass.",
+        "says": "A rate was once computed here from a figure legend by dividing by the wrong time."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "A mark on every number saying whether it came from a sentence, a table or a figure.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "misprints-corrections-retractions",
+    "title": "Misprints, corrections and retractions",
+    "stage": "report",
+    "what": "A digit, an accession number or a table heading is wrong in print; or the paper was later corrected or withdrawn, and the citation still points at the first version.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "the arsenic-for-phosphorus claim was retracted",
+        "says": "One source the register once rested on was retracted."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "Each cited source asked, at Crossref and at Europe PMC, for a correction or a retraction notice. It needs no access and has not been done.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "data-behind-the-paper-not-available",
+    "title": "Data behind the paper not available",
+    "stage": "report",
+    "what": "The measurements behind a figure were never deposited, or are available on request from an address that no longer answers. The result can be quoted and cannot be recomputed.",
+    "misleads": "either",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "For the source of each clue that discriminates: whether its data are deposited, and where.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "descriptions-in-a-deposit-are-wrong",
+    "title": "Wrong descriptions in a deposit",
+    "stage": "archive",
+    "what": "The dates, donors, sample types and methods typed into a deposit disagree with the paper or with each other. They were entered by hand, once, by someone with other things to do.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/supplements/J-what-would-have-to-be-done-by-hand.md",
+        "phrase": "The depositors of one dataset are the only people who can resolve a metadata contradiction",
+        "says": "Two libraries of one deposit are described in two ways, and a test of the paper waits on the depositors."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "The deposit used in Q-001 was compared with its own summary sheet (analysis/obelisk_appearance.py). No other deposit was compared with the paper that describes it.",
+    "would_check": "Each deposit against its paper, and a question to the depositors where they disagree.",
+    "needs": [
+      "data",
+      "person"
+    ]
+  },
+  {
+    "key": "files-missing-or-damaged",
+    "title": "Files missing or damaged",
+    "stage": "archive",
+    "what": "A file in an archive is missing, cut short or replaced, or arrives damaged, and an analysis runs on what came.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "each file fetched whole and its MD5 compared with the archive's before anything is read from it",
+        "says": "Every read file counted here is checked against the archive's checksum before it is read."
+      },
+      {
+        "file": "analysis/obelisk-appearance/reads/README.md",
+        "phrase": "A download that stalled and was resumed gave a file of the right size and a wrong MD5",
+        "says": "A download that was resumed gave a file of the right size and the wrong content, more than once."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "its address returns an empty directory by HTTPS and no file by FTP",
+        "says": "One read file the archive lists with its size and checksum is not served, and its run is counted on the other file."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "one came at the full size with an MD5 that was not the archive's",
+        "says": "A download arrived at its full size with different content and no error."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Every read file counted here was fetched whole and compared with the archive's checksum. Spreadsheets and alignments from other archives are identified by a version, or by a checksum taken here, which shows that they did not change here and not that they are what the depositor meant.",
+    "would_check": "A checksum published by the depositor, for the deposits that have none.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "a-catalogue-is-a-decision",
+    "title": "A catalogue is a decision",
+    "stage": "archive",
+    "what": "A name, a rank or the word unassigned in a catalogue records what a committee decided and how much effort was spent, and changes when either does.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-043.md",
+        "phrase": "Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?",
+        "says": "Open: whether being left unplaced says anything about the object."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Q-037 followed the catalogue of viruses through its revisions and is answered. Q-043 is open.",
+    "would_check": "The report of Q-043: each unplaced object and what became of it.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "a-fraction-of-a-growing-archive",
+    "title": "A fraction of a growing archive",
+    "stage": "archive",
+    "what": "A share of an archive was true on the day it was computed. The archive grows, by what people choose to deposit, and the share moves.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "CLAUDE.md",
+        "phrase": "became wrong when the archive grew",
+        "says": "A share the paper quoted became wrong when the archive grew."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "The conventions now ask for a denominator and a date on every figure. Figures recorded before that were not all revisited.",
+    "would_check": "Every share of an archive in the manuscript, with the date it was taken.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "reference-sets-are-chosen",
+    "title": "Reference sets are chosen",
+    "stage": "archive",
+    "what": "A curated collection holds representatives someone picked. Its spread is the curator's and not nature's.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-038.md",
+        "phrase": "A seed alignment is a curated set of representatives and not a sample of nature.",
+        "says": "The one analysis here that used a curated set says so."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Said where the one analysis that used such a set reports its result (Q-038).",
+    "would_check": "The same test on the full alignments.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "labels-copied-from-the-nearest-match",
+    "title": "Labels copied from the nearest match",
+    "stage": "archive",
+    "what": "An archive entry is named after whatever it most resembled when it was deposited. A wrong name is copied onto everything that later resembles it, and a piece of host or of contaminant sits under the name of something else.",
+    "misleads": "either",
+    "seen": [],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "For each archive entry a record rests on: how it was named, and whether the name was ever tested.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "what-is-not-deposited",
+    "title": "What is never deposited",
+    "stage": "archive",
+    "what": "What does not fit an archive's form is deposited without the usual description or not at all, so an archive shows fewer odd things than were seen.",
+    "misleads": "away",
+    "seen": [
+      {
+        "file": "claims/clue-06.06.md",
+        "phrase": "objects outside the framework are deposited without its metadata or not deposited, so the archives under-represent them",
+        "says": "A clue states this as its reading under the hypothesis; it is an inference and not a count."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "Not checkable from the archives. It needs the people who hold sequences they did not deposit.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "an-abstract-read-in-place-of-the-paper",
+    "title": "An abstract read in place of the paper",
+    "stage": "reading",
+    "what": "Only the abstract was read. It gives the result and leaves out the conditions, the controls and the cases that went the other way.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "CLAUDE.md",
+        "phrase": "clue 11.6 carried an interval its source's abstract does not hold",
+        "says": "A clue carried a figure that the abstract it was read from does not contain."
+      },
+      {
+        "file": "CLAUDE.md",
+        "phrase": "one record held its own refutation for two versions",
+        "says": "A record quoted a sentence that refuted it."
+      }
+    ],
+    "looked_for": "throughout",
+    "how": "Every clue, every register record and every entry of the index carries a mark for whether its statement was found in what was read, with a note of what was missing. python life.py statements prints them.",
+    "would_check": "The full texts. analysis/open_fulltext_survey.py counts how many are not open from here.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "the-paper-read-was-not-the-paper-cited",
+    "title": "The paper read was not the paper cited",
+    "stage": "reading",
+    "what": "The text that was read and the entry that is cited are two different publications: a title joined to another paper's identifier, a later paper read for an earlier one.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "claims/clue-12.03.md",
+        "phrase": "the source read was not the source cited",
+        "says": "Twice a clue was marked against a paper that was not the one it cites."
+      },
+      {
+        "file": "manuscript/supplements/H-revision-history.md",
+        "phrase": "could join the title of one publication to the DOI of another, as `hou2024` did",
+        "says": "One bibliography entry joined the title of one publication to the identifier of another."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "The identifier, title and year of every entry held at Europe PMC were compared once, on 1 December 2026, by a script run once and not by a standing check.",
+    "would_check": "That comparison as a check the build runs.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "taken-from-another-readers-report",
+    "title": "A figure taken from another reader's report",
+    "stage": "reading",
+    "what": "A figure entered this paper from an outside review that had read the source, and the source itself is not held here.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "10 of the 18 rest on the audit of version 2.6 and on its reading of a source this repository does not hold",
+        "says": "Ten of eighteen listed numbers rest on a review's reading of a source not held here."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Marked for the numbers of three sections. The bibliography says of each entry how far it was read, and secondary is one of the levels.",
+    "would_check": "Each such source fetched and read here.",
+    "needs": [
+      "access",
+      "data"
+    ]
+  },
+  {
+    "key": "texts-that-could-not-be-reached",
+    "title": "Texts that could not be reached",
+    "stage": "reading",
+    "what": "A paper the argument needs is behind a wall or out of print, and the argument proceeds on what others say it contains.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-021.md",
+        "phrase": "Eight routes have now been tried for the two full texts.",
+        "says": "Eight routes were tried for two papers the programme needs, and are listed."
+      }
+    ],
+    "looked_for": "throughout",
+    "how": "Every cited source was asked at Europe PMC whether its full text is open (analysis/open_fulltext_survey.py).",
+    "would_check": "A library.",
+    "needs": [
+      "access"
+    ]
+  },
+  {
+    "key": "one-reader-and-not-a-person",
+    "title": "One reader, and not a person",
+    "stage": "reading",
+    "what": "The sources were read, the records written and the checks made by one reader, an AI system, which can misread, shorten wrongly, or supply from general knowledge what the text does not say. No second reader has gone over any of it.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/29-declarations.md",
+        "phrase": "This version was drafted with an AI system, which also carried out the literature checks",
+        "says": "The paper declares that an AI system drafted it and made its literature checks."
+      },
+      {
+        "file": "manuscript/supplements/J-what-would-have-to-be-done-by-hand.md",
+        "phrase": "An independent second grading of the register has been recommended since version 1.7 and never done.",
+        "says": "A second grading has been recommended since version 1.7 and never done."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "The marks on the statements are that same reader checking itself against the text, with quotations compared by script. A blind sheet for a second reader exists (python life.py grader) and has not been used.",
+    "would_check": "A second person reading the register blind, and a sample of the clues against their sources.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "the-search-for-literature",
+    "title": "How the literature was searched",
+    "stage": "reading",
+    "what": "No protocol fixed in advance decided what was searched for. A statement that nothing was found is as good as the queries behind it, and work in other languages, in books and in older journals lies outside what was searched.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "decisions/D-0031.md",
+        "phrase": "and found none",
+        "says": "A decision records a search that found no record of the thing sought."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "The conventions ask for the queries beside every absence, and the later ones carry them. Not every earlier absence does.",
+    "would_check": "Each absence the paper states, with its queries, searched again by a second person.",
+    "needs": [
+      "data",
+      "person"
+    ]
+  },
+  {
+    "key": "sources-chosen-by-the-party-arguing",
+    "title": "Sources chosen by the party arguing",
+    "stage": "reading",
+    "what": "The sources were gathered by a project that argues a case. What supports it was looked for harder than what does not.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "The paper advocates.",
+        "says": "The paper says of itself that it advocates."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Outside reviews are kept in sources/audit/ and acted on, corrections first. The history marks every change by the way it cut.",
+    "would_check": "A review by someone who would like the hypothesis to be false.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "terms-across-two-languages",
+    "title": "Terms across two languages",
+    "stage": "reading",
+    "what": "Part of the material was written in Polish and part in English. A term can shift between them, and a translation is not a second source.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "TODO.md",
+        "phrase": "The English version links the Polish file as its original, so the two are not independent.",
+        "says": "An entry was compared with a file and with its translation, which are one source and not two."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "The two versions of each such file read side by side by someone who reads both.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "mistakes-in-our-own-programs",
+    "title": "Mistakes in our own programs",
+    "stage": "analysis",
+    "what": "A program written here reads the wrong column, joins the wrong rows or simulates the wrong thing, and prints a number with four digits.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "The extra columns had shifted every plate.",
+        "says": "A reader of spreadsheets written here took the wrong columns, and two correlations came out near zero."
+      },
+      {
+        "file": "manuscript/supplements/H-revision-history.md",
+        "phrase": "The cross-check of version 5.16 pointed at the wrong donor.",
+        "says": "A cross-check written here doubted the wrong donor."
+      },
+      {
+        "file": "questions/Q-038.md",
+        "phrase": "A family could therefore be called flat on a power that the data never had.",
+        "says": "The power of a test written here was overstated until an unbelievable result showed it."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Each analysis program has a self-test on constructed cases, and all pass. None was read by a second person, and the three mistakes above were found by a comparison or by an unbelievable result and not by a test.",
+    "would_check": "A second person's reading of the programs, or a second implementation of the two measurements the paper quotes.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "exact-matches-only",
+    "title": "Exact matches only",
+    "stage": "analysis",
+    "what": "Sequencing misreads bases at a known rate. Counting only exact matches loses true reads; allowing mismatches would gain false ones. The count made here is of exact matches.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "An exact 31-mer is a floor on its own account.",
+        "says": "The count of the central measurement is stated as a floor."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "Donor 3034's own copy of the element differs from the reference so often that most stretches of its reads are not the reference's",
+        "says": "In one donor most stretches of the reads differ from the reference, so the exact match sees that copy poorly."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Stated as a floor wherever the count is quoted.",
+    "would_check": "The same count allowing one mismatch, beside it.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "data-made-for-another-question",
+    "title": "Data made for another question",
+    "stage": "analysis",
+    "what": "The measurement made here reuses a survey designed to ask something else. Its sampling, its depth and its word for absent were set for that purpose.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "*without the element* in the survey is not an absence at these depths",
+        "says": "What the survey calls without the element is not an absence at the depths of its runs."
+      },
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "A donor is asked once, on the date of its deepest run",
+        "says": "Each donor of the sample is asked on one date only."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "The power of each run and of the draw of donors was computed and recorded before the counts were read (version 5.94).",
+    "would_check": "A series designed for the question: the same people or places, sampled often, sequenced deeply (Q-001, Q-010).",
+    "needs": [
+      "field",
+      "laboratory"
+    ]
+  },
+  {
+    "key": "rules-changed-after-the-data",
+    "title": "Rules changed after the data",
+    "stage": "analysis",
+    "what": "A threshold, a definition or a method was changed after the result was in sight. However honest the reason, the test is no longer the one that was announced.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "CLAUDE.md",
+        "phrase": "This project's own history includes criteria that moved after the result was seen",
+        "says": "The conventions record that criteria here have moved after a result was seen."
+      },
+      {
+        "file": "questions/Q-038.md",
+        "phrase": "A third amendment, made after the first run on the data had started",
+        "says": "Two of the four amendments to the design of one test were made after its data were opened, and are recorded as such."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Since version 5.79 a prediction is written and committed before its data are read, and a change made afterwards is recorded as one. Earlier analyses have no such record.",
+    "would_check": "A registration outside this repository, which is the author's to make.",
+    "needs": [
+      "author"
+    ]
+  },
+  {
+    "key": "one-event",
+    "title": "One event",
+    "stage": "analysis",
+    "what": "A rate from one event, a fraction from six cases: the interval is wide and the next case can move the answer by half.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-001.md",
+        "phrase": "From one event the rate is",
+        "says": "The one rate measured here rests on a single event."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "The one rate measured here is quoted with its exact interval and never alone.",
+    "would_check": "More events, which means more donors and more dates than any deposit read here holds.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "a-simulation-stands-in-for-the-world",
+    "title": "A simulation in place of the world",
+    "stage": "analysis",
+    "what": "How well a test can see something is computed on simulated data, under a model of how the real data arose. If the model is unlike the world, the stated power is the model's.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-038.md",
+        "phrase": "its power says as much about that tree as about the test",
+        "says": "The power of one test depends on the kind of tree that was simulated."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Said where it applies: Q-038, and the header of analysis/obelisk_power.py.",
+    "would_check": "The same power under a second model, which Q-038 prints as exploratory.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "the-method-missed-what-is-known",
+    "title": "A method that missed what is known",
+    "stage": "analysis",
+    "what": "A method run on cases where the answer is known does not find it. Whatever it then says about the unknown cases is not a result.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-038.md",
+        "phrase": "N1 failed: two of four.",
+        "says": "The one test here with natural controls called two of four of them right."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Known cases were run beside the unknown ones in Q-038. The other analyses have constructed cases and no known natural ones.",
+    "would_check": "A known positive and a known negative from nature in every analysis that reads natural data.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "data-kept-outside-the-repository",
+    "title": "Data kept outside the repository",
+    "stage": "analysis",
+    "what": "The files the analyses read are too large to keep here. A result can be rerun only while the archive still serves the same version.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "Dryad, doi 10.5061/dryad.fbg79cp99, version 422652",
+        "says": "An analysis here names the version of the deposit it read, which is not kept in the repository."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Each analysis records the deposit, its version or checksum, and the command (analysis/README.md).",
+    "would_check": "A copy of every input deposited beside the repository.",
+    "needs": [
+      "author"
+    ]
+  },
+  {
+    "key": "the-grader-wants-the-answer",
+    "title": "A grader who wants the answer",
+    "stage": "reasoning",
+    "what": "The grades, the forecasts and the rules were set by the side that argues the hypothesis.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "manuscript/24-what-would-harden-this-hypothesis.md",
+        "phrase": "Figure 8 and every count derived from it are self-assessment",
+        "says": "The paper calls its own grading self-assessment."
+      },
+      {
+        "file": "questions/Q-038.md",
+        "phrase": "added after the data were opened, by the party that would like the answer",
+        "says": "A figure added to one test is marked as added by the party that would like the answer."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Every change in the history is marked by the way it cut, and python life.py stat prints the count.",
+    "would_check": "The blind second grading.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "one-fact-kept-in-two-places",
+    "title": "One fact kept in two places",
+    "stage": "reasoning",
+    "what": "A count or a status is typed in two places and one of them is changed.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "CLAUDE.md",
+        "phrase": "Figure 8 carried a discrepancy for four revisions because it was drawn by hand",
+        "says": "A figure drawn by hand disagreed with its data for four revisions."
+      },
+      {
+        "file": "CLAUDE.md",
+        "phrase": "Two commands counted the same rows and disagreed.",
+        "says": "Two commands counted the same rows and disagreed."
+      }
+    ],
+    "looked_for": "throughout",
+    "how": "Tables and figures are generated from the records and compared with them cell by cell (tools/test_generators.py). The counts the prose quotes are bound by manuscript/EXPECT.json.",
+    "would_check": "The numbers in the manuscript's own sentences that no file binds; Section 19.2c says which sections those are.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "the-paper-contradicts-itself",
+    "title": "The paper contradicts itself",
+    "stage": "reasoning",
+    "what": "Two sections say opposite things, each reasonable where it stands.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "CLAUDE.md",
+        "phrase": "Section 2.3 and Section 4.3 contradicting each other for three revisions",
+        "says": "Two sections contradicted each other for three revisions."
+      }
+    ],
+    "looked_for": "never",
+    "how": "",
+    "would_check": "A reading of the whole text by one person.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "one-thing-counted-as-another",
+    "title": "One thing counted as another",
+    "stage": "reasoning",
+    "what": "A gain of an ability is counted as a beginning; an event in which nothing began passes a test for beginnings; the word new is used in one sense and read in another.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "CLAUDE.md",
+        "phrase": "An acquisition is not an origin, and a result is credited to one hypothesis.",
+        "says": "A result was once credited to two hypotheses at once."
+      },
+      {
+        "file": "CLAUDE.md",
+        "phrase": "Parts 1 to 3 of the origin test are satisfiable by an event in which nothing began.",
+        "says": "Three parts of the paper's own test could be passed by an event in which nothing began."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Every register record states which meaning of new it reaches. The clues do not.",
+    "would_check": "The same field on the clues.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "not-reviewed",
+    "title": "Not reviewed",
+    "stage": "reasoning",
+    "what": "Nobody outside the project has examined the whole of it. It is not published and not peer reviewed.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/00-front.md",
+        "phrase": "Not peer reviewed.",
+        "says": "The front page says so."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Outside reviews of single versions are kept in sources/audit/, each with what was done about it.",
+    "would_check": "Review by people who work in the fields it touches.",
+    "needs": [
+      "author",
+      "person"
+    ]
+  },
+  {
+    "key": "the-record-lost-work",
+    "title": "Work lost from the record",
+    "stage": "reasoning",
+    "what": "A plan or an analysis was dropped without a note when the next idea came, and the paper went on as if it had been done.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "CLAUDE.md",
+        "phrase": "a plan specified down to its dataset accessions was abandoned without a note",
+        "says": "A plan was abandoned without a note, and found again only because an outside review asked."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "The working list (TODO.md) and the questions hold what is left undone. Nothing checks that they hold all of it.",
+    "would_check": "It cannot be checked from inside. An outside reader asking why the cheapest tests were not run has found it twice.",
+    "needs": [
+      "person"
+    ]
+  },
+  {
+    "key": "one-planet-already-alive",
+    "title": "One planet, already alive",
+    "stage": "reach",
+    "what": "There is one Earth and it is full of life. A beginning would be eaten, outgrown or mistaken for what is already there, and there is no lifeless Earth to compare with.",
+    "misleads": "away",
+    "seen": [
+      {
+        "file": "questions/Q-033.md",
+        "phrase": "we observe the survivors",
+        "says": "Open: whether beginnings stall or are removed before they are seen."
+      },
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "The best candidates depend on existing life.",
+        "says": "Every candidate the paper has depends on existing life."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Q-009 and Q-033 are open on it.",
+    "would_check": "A closed vessel in which the starting material is known (Q-022).",
+    "needs": [
+      "laboratory"
+    ]
+  },
+  {
+    "key": "arrival-and-beginning-look-alike",
+    "title": "An arrival and a beginning look alike",
+    "stage": "reach",
+    "what": "Something new in a series of samples either began there or arrived from elsewhere. No depth of sequencing tells the two apart.",
+    "misleads": "towards",
+    "seen": [
+      {
+        "file": "manuscript/04-measured-rates-of-birth.md",
+        "phrase": "An appearance in a sample series is an origination or an arrival, and no depth of sequencing separates the two",
+        "says": "The paper states that a series of samples cannot separate a beginning from an arrival."
+      },
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "No test in the programme is proof against arrival.",
+        "says": "No test in the paper's programme excludes arrival."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Stated where a rate is given; the one rate measured here is called a bound on first detections.",
+    "would_check": "A closed system, or a precursor and its product caught in one series (Q-010).",
+    "needs": [
+      "laboratory",
+      "field"
+    ]
+  },
+  {
+    "key": "no-agreed-line",
+    "title": "No agreed line",
+    "stage": "reach",
+    "what": "Where matter becomes alive, and what counts as a new lineage, are fixed by definition. A result can be moved across the line by moving the line.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "manuscript/19-strength-of-the-case-limitations-and-conclusions.md",
+        "phrase": "Whether dependence disqualifies them is a matter of definition",
+        "says": "Whether the paper's best candidates count is a matter of definition."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "The hypothesis is stated in steps with a rule for what enters (decision D-0035). The controls of that rule cite no source yet.",
+    "would_check": "The controls of the entry rule, each with a source.",
+    "needs": [
+      "data"
+    ]
+  },
+  {
+    "key": "more-searching-than-any-search-did",
+    "title": "More searching than any search has done",
+    "stage": "reach",
+    "what": "To bound the rate the hypothesis needs, a search must have had a real chance of seeing an event. For the published searches examined here, the chance that would be needed is greater than one.",
+    "misleads": "away",
+    "seen": [
+      {
+        "file": "questions/Q-026.md",
+        "phrase": "runs from 5.5 to 219, against a maximum of 1",
+        "says": "The detection probability published searches would need runs from 5.5 to 219."
+      },
+      {
+        "file": "questions/Q-030.md",
+        "phrase": "and has never stated its own",
+        "says": "This paper asks every search for its exposure and has not stated its own."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Computed for the published searches Q-026 could find.",
+    "would_check": "An observation that states its own chance of seeing an event before it starts (Q-031).",
+    "needs": [
+      "field"
+    ]
+  },
+  {
+    "key": "kinds-no-method-could-see",
+    "title": "Kinds that no method could see",
+    "stage": "reach",
+    "what": "A carrier that is not a nucleic acid, or a polymer of the other handedness, would pass through every method in use.",
+    "misleads": "away",
+    "seen": [
+      {
+        "file": "questions/Q-005.md",
+        "phrase": "How many particles are active but yield no reads?",
+        "says": "Open: how many active particles give no sequence at all."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Designs exist (Q-004, Q-005, Q-006). None was run.",
+    "would_check": "The spike-in of Q-006.",
+    "needs": [
+      "laboratory"
+    ]
+  },
+  {
+    "key": "the-past-cannot-be-rerun",
+    "title": "The past cannot be rerun",
+    "stage": "reach",
+    "what": "Whether the rate was ever zero, and what the first events were, cannot be observed. What is argued about them rests on what survived.",
+    "misleads": "either",
+    "seen": [
+      {
+        "file": "questions/Q-008.md",
+        "phrase": "Has the rate ever been zero?",
+        "says": "Open: whether the rate was ever zero."
+      }
+    ],
+    "looked_for": "in part",
+    "how": "Q-008 is open on it and asks for an upper bound for each epoch; it has no result.",
+    "would_check": "Dated clades (Q-047), which would bound recent events and say nothing of the first.",
+    "needs": [
+      "data"
+    ]
+  }
+]

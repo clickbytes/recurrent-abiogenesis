@@ -340,3 +340,115 @@ def find_cycle(pre):
             if found:
                 return found
     return None
+
+
+# What a question, or a check that was never made, needs before it can be done at all. `data` is the
+# only value that means this project can do it unaided. One list, with its glosses, for the validator,
+# for `life work` and for EVIDENCE_GAPS.md.
+NEEDS_GLOSS = (
+    ("data", "public data, published literature, or this repository itself"),
+    ("access", "a full text, dataset or credential not open from here"),
+    ("laboratory", "bench work: enzymes, read-outs, controls"),
+    ("field", "travel and a season"),
+    ("author", "a decision about scope, or contact with other people"),
+    ("person", "a second assessor; self-assessment cannot close it"),
+)
+NEEDS = tuple(k for k, _ in NEEDS_GLOSS)
+
+# The ways a result can be inexact, and whether each was looked for (D-0036): the one list in
+# EVIDENCE_GAPS.md that no record holds. It is bound to the records in one direction only: every case
+# it says was met here quotes a phrase that must stand in the file it names.
+PRECISION_PATH = os.path.join(ROOT, "manuscript", "PRECISION.json")
+PRECISION_FIELDS = ("key", "title", "stage", "what", "misleads", "seen", "looked_for", "how", "would_check", "needs")
+PRECISION_SEEN_FIELDS = ("file", "phrase", "says")
+PRECISION_STAGE = (
+    ("sample", "In the sample: what was collected, where, when and by whom"),
+    ("bench", "At the bench: conditions, materials and hands"),
+    ("method", "In the method: what an instrument or a procedure can and cannot see"),
+    ("computation", "In the computation of the original study"),
+    ("report", "In the report: what was written, shown and deposited"),
+    ("archive", "In archives and catalogues"),
+    ("reading", "In this project's reading of its sources"),
+    ("analysis", "In this project's own analyses and programs"),
+    ("reasoning", "In this project's reasoning and its record"),
+    ("reach", "In what can be tested at all"),
+)
+PRECISION_MISLEADS = (
+    ("towards", "towards the hypothesis"),
+    ("away", "away from it"),
+    ("either", "either way"),
+)
+PRECISION_LOOKED = ("never", "in part", "throughout")
+PRECISION_PHRASE_MIN = 12
+# A case met here is quoted from a source of this repository, never from something a generator writes.
+PRECISION_NOT_A_SOURCE = ("build/", "EVIDENCE_GAPS.md", "OPEN_QUESTIONS.md", "figures/")
+
+
+def load_precision():
+    import json
+    with io.open(PRECISION_PATH, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def precision_problems(rows):
+    """Everything wrong with the list of manuscript/PRECISION.json, as messages. Empty when it is sound.
+
+    Used by the validator and by the generator, which refuses to render a list that is not sound.
+    """
+    out = []
+    if not isinstance(rows, list):
+        return ["the file does not hold a list"]
+    stages = tuple(k for k, _ in PRECISION_STAGE)
+    misleads = tuple(k for k, _ in PRECISION_MISLEADS)
+    keys, texts = set(), {}
+    for i, r in enumerate(rows):
+        if not isinstance(r, dict):
+            out.append("entry %d is not an object" % (i + 1))
+            continue
+        key = r.get("key") or "(entry %d, no key)" % (i + 1)
+        absent = [f for f in PRECISION_FIELDS if f not in r]
+        extra = [f for f in r if f not in PRECISION_FIELDS]
+        if absent or extra:
+            out.append("%s lacks %s" % (key, ", ".join(absent)) if absent
+                       else "%s has a field nothing reads: %s" % (key, ", ".join(extra)))
+            continue
+        if not re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", str(key)):
+            out.append("%s is not a key of lower-case words joined by hyphens" % key)
+        if key in keys:
+            out.append("%s is used twice" % key)
+        keys.add(key)
+        for field, vocab in (("stage", stages), ("misleads", misleads), ("looked_for", PRECISION_LOOKED)):
+            if r[field] not in vocab:
+                out.append("%s has %s %r; the values are %s" % (key, field, r[field], ", ".join(vocab)))
+        for field in ("title", "what", "would_check"):
+            if not str(r[field]).strip():
+                out.append("%s says nothing under %s" % (key, field))
+        if r["looked_for"] == "never" and str(r["how"]).strip():
+            out.append("%s says it was never looked for and then says how it was" % key)
+        if r["looked_for"] in ("in part", "throughout") and not str(r["how"]).strip():
+            out.append("%s says it was looked for %s and does not say how" % (key, r["looked_for"]))
+        if not isinstance(r["needs"], list) or not r["needs"] or any(n not in NEEDS for n in r["needs"]):
+            out.append("%s has needs %r; the values are %s" % (key, r["needs"], ", ".join(NEEDS)))
+        if not isinstance(r["seen"], list):
+            out.append("%s gives its cases as something other than a list" % key)
+            continue
+        for s in r["seen"]:
+            if not isinstance(s, dict) or sorted(s) != sorted(PRECISION_SEEN_FIELDS):
+                out.append("%s has a case without exactly %s" % (key, ", ".join(PRECISION_SEEN_FIELDS)))
+                continue
+            rel = s["file"]
+            if rel.startswith(PRECISION_NOT_A_SOURCE) or ".." in rel:
+                out.append("%s quotes %s, which is not a source of this repository" % (key, rel))
+                continue
+            if rel not in texts:
+                p = os.path.join(ROOT, *rel.split("/"))
+                texts[rel] = " ".join(read_text(p).split()) if os.path.isfile(p) else None
+            if texts[rel] is None:
+                out.append("%s names %s, which does not exist" % (key, rel))
+            elif len(s["phrase"]) < PRECISION_PHRASE_MIN:
+                out.append("%s quotes fewer than %d characters of %s" % (key, PRECISION_PHRASE_MIN, rel))
+            elif " ".join(s["phrase"].split()) not in texts[rel]:
+                out.append("%s quotes words that are not in %s: %r" % (key, rel, s["phrase"]))
+            if not str(s["says"]).strip():
+                out.append("%s does not say what its case in %s is" % (key, rel))
+    return out

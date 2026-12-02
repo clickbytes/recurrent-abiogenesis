@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.98
+
+| Change | Cut |
+| --- | --- |
+| **What is lacking is listed in one generated file, `EVIDENCE_GAPS.md`** (decision D-0036, on the author's instruction of 2 December 2026). Computed from the records at every build: the paper's own list of what its case does not show, the rates never measured, the open questions with the steps not done by what each needs, how far the sources were read, the statements not found whole in their sources, and which kinds of record say what would end them | neutral |
+| **A list of 80 ways in which a result can be inexact, from the taking of a sample to this project's own reasoning** (`manuscript/PRECISION.json`): human error at the bench, conditions unlike nature or not held, controls not run, what a method cannot see, what a report leaves out, what an archive gets wrong, and this project's own reading, programs and judgement. For each: which way it would push the reading, the cases already on record here, and whether the paper's sources were ever looked through for it. **25 were never looked for**, 52 in part and 3 throughout; 23 would push the reading towards the hypothesis if present | against |
+| Every case the list says was met here quotes words from the file it names, and a new check, `precision`, refuses a quotation that is not there; nine negative cases were seen to fail, one of them by changing the record and not the list. The generated file is compared with the records by `tools/test_generators.py`. The list is kept by hand and is not a kind of record: the decision of version 5.61 stands and Q-030 stays open | neutral |
+| The words for what a question needs were typed in two programs and are now in one place. `README.md` held one row twice | neutral |
+
 #### Version 5.97
 
 | Change | Cut |

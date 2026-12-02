@@ -26,7 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 GIT = ["git", "-c", "safe.directory=" + ROOT.replace(os.sep, "/")]
 
 GENERATED = ["build/paper.md", "build/supplements.md", "build/paper.html",
-             "build/references.md", "OPEN_QUESTIONS.md",
+             "build/references.md", "OPEN_QUESTIONS.md", "EVIDENCE_GAPS.md",
              "figures/figure-01-axes.svg", "figures/figure-08-register.svg"]
 
 

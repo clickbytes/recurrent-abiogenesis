@@ -23,7 +23,7 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 | [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) | where the thinking forks, and what closing each fork unblocks |
 | [`TODO.md`](TODO.md) | outstanding work, marked for whether it needs work, a decision, or an answer from outside |
 | [`build/BRIEF.md`](build/BRIEF.md) | **the whole state of the project as one pasteable brief, generated** — what it holds, what it has already killed, and what it needs. Start here if you are auditing it |
-| [`build/BRIEF.md`](build/BRIEF.md) | **the whole state of the project as one pasteable brief, generated** — what it holds, what it has already killed, and what it needs. Start here if you are auditing it |
+| [`EVIDENCE_GAPS.md`](EVIDENCE_GAPS.md) | **what is lacking, generated**: what the case does not show, the work never performed, the sources not read in full, and every way a result here may be inexact, with whether it was ever looked for (D-0036) |
 
 Start with the abstract. It states the claim, then the results that run against it, which now outnumber what supports it: **no origin has been observed, no rate measured and no bound set**, and the abstract says so.
 

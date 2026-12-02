@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.97**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.98**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1227,3 +1227,18 @@ Four predictions held and one failed: a sample of donor 3034 counted as a zero h
 - **[work] What the December fragments are.** One mate shares variants with the donor's own August sample and with no other sample counted. Two things would say more: the reads of the August run that hold a diverged stretch and were not kept by the exact match, and which libraries shared a sequencing run with the December one. The archive's read names do not carry the run and the lane; the submitted files or the depositors would.
 - **[work] The same pattern before the appearance.** Two empty samples and then a detection is what the one appearance rests on, and the same donor now shows that pattern without a beginning. Whether Section 4.2 should still call it an appearance is a change of wording for its own pass.
 - **[work] The exact match in a diverged copy.** Most stretches of donor 3034's reads are not the reference's. A count that allows a mismatch, beside this one, would say how much the floor loses in such a donor.
+
+
+## What the list of gaps shows could be checked from here and never was (version 5.98)
+
+`EVIDENCE_GAPS.md` is generated from the records (D-0036); its ninth section is `manuscript/PRECISION.json`. The pass that made the list made none of the checks. In the order of what each costs:
+
+- **[work] Corrections and retractions.** Each of the 125 cited sources asked, at Crossref and at Europe PMC, for a correction or a retraction notice. It needs no access and has never been done; one source the paper once leaned on was retracted.
+- **[work] The zeros that held reads in Q-001, and reads from a neighbour.** Which samples of the cohort shared a sequencing run, and whether the few fragments counted in a sample the table gives as zero could have been assigned from a library that held many. The archive's read names do not carry the run and the lane (version 5.97), so this needs the submitted files or the depositors.
+- **[work] Was it ever repeated.** For the source of each of the eight clues that discriminate: a search for an independent repetition, with the queries kept.
+- **[work] How many independent cases.** A count, for each clue, of the donors, sites or laboratories behind it.
+- **[work] Controls reported.** For each laboratory record of the register, which controls its source reports; this needs the full texts, and 51 of 125 are open.
+- **[work] The numbers of the other sections.** `manuscript/NUMBERS.json` covers three sections.
+- **[work] A falsifier for each clue and each thread** (Q-030): the file now prints at every build that none has one.
+- **[work] The list itself.** A case met in a later pass is added with the phrase that records it. The list is one reader's; a second reader would add to it.
+- **[decide, the author's] Whether the list is rendered into the paper**, as a supplement beside Supplement J, or stays a file of the repository.

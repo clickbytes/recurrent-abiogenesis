@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.97. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.98. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1167,7 +1167,7 @@ The seven clues that carry most weight:
 
 **Nothing has been seen to arise in nature, and by the paper's own test nothing has been seen to arise in the laboratory either.** No experiment in this paper links an identified non-replicating precursor to the propagation of its own product within one experiment, which is what Section 4.3 requires (versions 3.6 and 3.9). H0a is supported by entities whose origin is unknown, not by an observed origin. The three measured birth rates in Section 4 are all S1: new heredity from the parts of old heredity.
 
-**No bench experiment, field observation or sample collection was made for this paper, and part of the physical work it leans on was inexact or wrong (added in version 5.63, on the author's instruction).** What it reports was done on public sequence data and published reports. Nothing was done in a laboratory or in the field, and Supplement J lists what would have to be, rendered from the questions that need hands. Two tests the paper specifies are therefore described as work not done: the search of a host plant's small RNAs for the locus of a satellite RNA (Section 18.4), which also waits for the depositors to say which experiment its two libraries are, and the watching of a soda-lake shore through one re-flooding (Q-031), which needs travel, equipment and a season. Of the physical work of others that the paper cites, some was inexact or wrong and is recorded as such: the arsenic-for-phosphorus claim was retracted and the nanobacteria were mineral (Supplement D.5); and the full texts of four papers that the programme would need could not be reached (Q-021). Where a figure rests on a measurement nobody made, the paper says so where the figure stands (Section 4.2, for the rates).
+**No bench experiment, field observation or sample collection was made for this paper, and part of the physical work it leans on was inexact or wrong (added in version 5.63, on the author's instruction).** What it reports was done on public sequence data and published reports. Nothing was done in a laboratory or in the field, and Supplement J lists what would have to be, rendered from the questions that need hands. Two tests the paper specifies are therefore described as work not done: the search of a host plant's small RNAs for the locus of a satellite RNA (Section 18.4), which also waits for the depositors to say which experiment its two libraries are, and the watching of a soda-lake shore through one re-flooding (Q-031), which needs travel, equipment and a season. Of the physical work of others that the paper cites, some was inexact or wrong and is recorded as such: the arsenic-for-phosphorus claim was retracted and the nanobacteria were mineral (Supplement D.5); and the full texts of four papers that the programme would need could not be reached (Q-021). Where a figure rests on a measurement nobody made, the paper says so where the figure stands (Section 4.2, for the rates). **Added in version 5.98:** what is lacking is listed in one generated file of the repository, `EVIDENCE_GAPS.md`, together with every way in which a study used here, or this project's own work, may have been inexact, and whether each was ever looked for (decision D-0036).
 
 **Nothing is dated.** The claim that anything arose recently rests on no measured age. Step 1 of the programme exists to change that.
 
@@ -4359,6 +4359,16 @@ Raised in version 4.6, after the author asked what happens if the structure fail
 #### Decided in version 5.61: no kind of record for what was never done
 
 The author decided on 1 December 2026 that what was never done does **not** become a kind of record. The three obligations of `CLAUDE.md` stand in its place: an attempt not made is recorded where the thing it would have established is claimed; an attempt that failed to complete records how it failed and what would complete it; a prediction is written down before it is looked at, with its date. The cost, which the question set out and the author accepted, is that nothing structural prevents a third loss of the kind already suffered twice. **The question stays open for its other half:** the 81 clues carry no falsifier and the twelve open threads record nothing about what would end them, and the steps for those two stand.
+
+#### Version 5.98: what is lacking is now listed in one place, and is still not a kind
+
+On 2 December 2026 the author asked for a file listing the evidence and the studies that are lacking and every way in which the studies that exist may have been inexact. It is `EVIDENCE_GAPS.md`, generated at every build (decision D-0036).
+
+**What it does for this question.** The scattered negative record is gathered into one view: the open steps of every question by what each needs, the sources not read in full, the statements not found in their sources, and a count, computed and not typed, of which kinds of record say what would end them. The two gaps inside existing kinds that this question measured are now printed at every build: no clue and no thread says what would end it.
+
+**What it does not do.** The decision of version 5.61 stands: what was never done is still not a kind of record. The file is a view. It does not tie a gap to the claim that rests on it, so the validator still cannot refuse a high grade on an attempt never completed. It gives no denominator for this project's own effort. It is no ledger of predictions. Those are the three things this question asked of a kind, and none is met.
+
+**One list in it is kept by hand,** `manuscript/PRECISION.json`: 80 ways a result can be inexact, of which 25 were never looked for across the paper's sources. That is the risk this question named when it warned against a second list beside `TODO.md`. It is held to the records by one thing only: every case it says was met here quotes words that must stand in the file it names.
 
 ### Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
 
