@@ -3,7 +3,7 @@ id: "8.5"
 kind: clue
 thread: T-08
 certainty: A
-discriminates: 1
+discriminates: 0
 strength: S1
 status: recorded
 statement: found in part
@@ -29,7 +29,7 @@ Derived from their hosts; not new life by any definition.
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.137**, when the grade was set against what would end the clue (question Q-030): the lineages are cancers, cells of an animal that came to pass between animals, and the source counts them as such: "We now know of eight transmissible cancers in nature". That such lineages form is the standard account and is not in dispute, so the observation does not tell the two views apart, whichever of the paper's two claims (decision D-0021) the grade is read against; for the narrower one, that new self-propagating lineages form, it remains an instance. The clue names no further consequence on which the two views differ.
 
 ## Against the source
 
@@ -42,3 +42,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 ## What would end it
 
 As new life it ends on its standard explanation: the lineages derive from their hosts. It stays as evidence that new self-propagating lineages form out of existing cells, which is the narrower claim of the article.
+
+**Version 5.137:** met as far as new life goes, on its source's own count of these lineages as cancers. The clue was regraded from A1 to A0, and stays an instance of the narrower claim.

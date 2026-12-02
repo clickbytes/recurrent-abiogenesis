@@ -537,6 +537,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.137
+
+| Change | Cut |
+| --- | --- |
+| **Five clues regraded from partly discriminating to not at all, each when its grade was set against what would end it** (the last step of Q-030): 6.3, 7.5 and 8.5 from A1 to A0, 7.7 and 8.1 from B1 to B0. By discriminating power the 81 clues stand at 8, 39 and 34 where they stood at 8, 44 and 29. A grade moved only where the clue names no further consequence on which the two views differ, which is the grade's own condition in Section 1.5, and where a sentence of a source read or of the paper itself settles its ender. A standard explanation taken at its word moved nothing, and three clues (4.1, 4.4, 4.10) were left for that reason | against |
+| The source of clue 7.5 was read in full, being open. Its donors from extinct lineages are, by its model, branches of the same tree, and the genes it analyses are families the group shares. It calls the analysis preliminary and says the accuracy of its method "has not been assessed", which the clue does not say. The clue's certainty of A was not looked at | against |
+| Found and not done: nine more clues whose own sections say they bear on something other than a beginning, one of them (6.5) at the highest grade; and the other 36 clues graded 1, which have not been read against the grade's condition | against |
+| Question Q-030, on the negative record, is answered. Its forecast of 1 December is scored: 38 of the 81 clues have no ender that present data could meet, which is the branch that had been given one half | neutral |
+
 #### Version 5.136
 
 | Change | Cut |
@@ -2218,7 +2227,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-24 of the 39 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+24 of the 38 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -4016,7 +4025,7 @@ A step of this question since version 4.1, and the article's Appendix A.12 names
 
 ### Q-030 · Should what was never done be a kind of record, and what else is the structure failing to hold?
 
-**Status:** open · **Needs:** author, data · **Threads:** T-13
+**Status:** answered · **Needs:** author, data · **Threads:** T-13
 
 #### The question
 
@@ -4042,6 +4051,12 @@ Not a to-do list. `TODO.md` is already that, and a second one would be the two-p
 - **Give the project a denominator for its own effort.** This paper demands effective exposure of everyone else — the detection probability required by published searches runs from 5.5 to 219 against a maximum of 1 — and has never stated its own. How many routes were tried, how much was read, how many queries. That is Line 13 turned on us again, which is where `life levels` and `life provenance` came from.
 - **Serve as the preregistration ledger.** An attempt recorded *before* it runs, with its expected reading and its date, is a preregistration. That folds a standing `[decide]` item into the structure instead of adding one.
 
+#### Where it stands
+
+**Answered in version 5.137, and the answer cost the paper the grades of five of its clues.** The question had three parts. *Should what was never done be a kind of record?* No: decided in version 5.61, and since version 5.98 the scattered negative record is gathered in one generated view, `EVIDENCE_GAPS.md` (decision D-0036), which is a view and not a kind. *The fourteen threads* said what they argue and not what would end them; each says it since version 5.135 (D-0040). *The 81 clues* carried no falsifier; each carries one since version 5.136 (D-0041), and when the grades were set against them five clues went from partly discriminating to not at all, so that the count is 8, 39 and 34 where it was 8, 44 and 29.
+
+What is left is work, and is in `TODO.md`. The sections are counted and are set in no table of the paper. The clues graded 1 have not been read against the grade's own condition, beyond the eight this question reached. And every ender was written by the party it binds, after the argument was made, which only a reader from outside can mend.
+
 #### What would close it
 
 A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs:
@@ -4059,7 +4074,7 @@ A decision, because a new kind is a reformulation of the structure and not a pie
 - [x] A falsifier and a status rationale for each of the 14 threads; they already record what they argue (version 5.135, decision D-0040: a section *What would end it* in each thread, with where the records stand against it)
 - [x] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose (no kind is added, by the decision of version 5.61 recorded two steps above, so this step has nothing to do; marked in version 5.136)
 - [x] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt (no kind is added; marked in version 5.136)
-- [ ] The grades of the clues set against what would end them: each clue whose section says it ends on its own standard explanation, or has no weight to lose, regraded or left as it is with the reason given (named in version 5.136)
+- [ ] The grades of the clues set against what would end them: each clue whose section says it ends on its own standard explanation, or has no weight to lose, regraded or left as it is with the reason given (named in version 5.136; done in version 5.137: 24 such clues, 16 of them at 0 already, five regraded from 1 to 0, three left with the reason)
 
 #### Caveat
 
@@ -4082,6 +4097,47 @@ On 2 December 2026 the author asked for a file listing the evidence and the stud
 **What it does not do.** The decision of version 5.61 stands: what was never done is still not a kind of record. The file is a view. It does not tie a gap to the claim that rests on it, so the validator still cannot refuse a high grade on an attempt never completed. It gives no denominator for this project's own effort. It is no ledger of predictions. Those are the three things this question asked of a kind, and none is met.
 
 **One list in it is kept by hand,** `manuscript/PRECISION.json`: 80 ways a result can be inexact, of which 25 were never looked for across the paper's sources. That is the risk this question named when it warned against a second list beside `TODO.md`. It is held to the records by one thing only: every case it says was met here quotes words that must stand in the file it names.
+
+#### Version 5.137: the grades set against what would end the clues
+
+The last step of this question. Version 5.136 wrote, for each clue, what would end it, and left every grade as it was. Twenty-four of the 81 sections say that the clue has no weight to lose (15), or that it has ended already: on its own standard explanation, by its own design, or because it cannot reach what it was entered for (9).
+
+**The rule of this pass.** The paper's own table, in Section 1.5, gives the grade of 1 to a clue of which "Both views predict it, but they predict different further consequences, named in the clue.", and the grade of 0 to one that "establishes that something is possible, nothing more". A grade moved here only where two things hold: the clue names no further consequence on which the two views differ, and what settles its ender is a sentence of a source read or of the paper itself, now quoted in the clue. A standard explanation taken at its word moved nothing.
+
+| Clues | Grade | Outcome |
+| --- | --- | --- |
+| 1.1, 2.5, 2.6, 3.7, 4.6, 4.8, 5.1, 5.5, 5.7, 7.4, 8.3, 8.4, 8.7, 8.8, 11.7, 12.6 | 0 already | Nothing to change: the grade and the section agree |
+| 6.3 | A1 to A0 | The search it reports was for one gene, the polymerase of the RNA viruses, on its abstract; what it found could not have been anything that cannot be placed |
+| 7.5 | A1 to A0 | Its source, read in full for this pass, takes every donor to be a branch of the same tree, and analyses gene families the group shares; a donor it can see is a relative on either view |
+| 7.7 | B1 to B0 | A calculation of what is compatible, which Section 2.5 itself uses to say that one tree is "equally expected" |
+| 8.1 | B1 to B0 | Both birds came of a population that survived, on the source's own account |
+| 8.5 | A1 to A0 | The lineages are cancers, on the source's own count; that they form is not in dispute on either view |
+| 4.1 | A1, left | It names the consequence: whether a realm's founding genes come from cells and older replicators. Nothing read settles that, and the clue's own statement that no ancestry is established between realms was not found in the list read |
+| 4.4 | A1, left | That every variant derives from the standard code is the clue's standard explanation, and no sentence of a source read was set against it. It names a consequence, that leaving the code isolates, and whether the two views differ on it was not settled |
+| 4.10 | A1, left | It names the consequence: whether the replicator is as young as its particle. The abstract read dates neither |
+
+**The count.** By discriminating power the 81 clues stand at 8, 39 and 34, where they stood at 8, 44 and 29. Five clues held the grade of partly discriminating while naming no consequence on which the two views differ; the grades were the authors', and so is this correction of them.
+
+**What the source of clue 7.5 holds that the clue does not.** It is open, and was read through except for its appendix. It calls its analysis of the 36 genomes "a preliminary analysis" and says that "the accuracy of our method to infer correct reconciliations and gene topologies has not been assessed". The clue stands at certainty A, which this pass did not look at.
+
+**What this pass found and did not do.**
+
+- The condition *named in the clue* was applied to eight clues. The other 36 graded 1, and the eight graded 2, have not been read against it.
+- Nine more sections say that their clue bears on something other than a beginning whichever way its ender falls: 6.5, 8.2, 8.6, 8.9, 9.2, 11.2, 11.5, 11.6 and 12.3. Their grades were not touched, because the step named two kinds of section and these are a third. Clue 6.5 is one of the eight at the highest grade.
+- Line 8 now has six of its nine clues at 0. Whether that meets the line's own ender is a decision of its own (D-0040).
+
+All three are entered in `TODO.md`.
+
+**The forecast of 1 December for this question** had two branches at one half each: that a falsifier *can be written for at least three quarters of the 81 clues*, and that *more than a quarter have none that present data could meet*. The sections as written, sorted by this project in the same sitting that wrote them:
+
+| What the section names | Clues | Count |
+| --- | --- | --- |
+| No finding at all | 2.6, 5.5, 7.4, 7.5, 7.7, 8.2, 8.3, 8.4, 8.7, 8.8, 11.7, 12.6 | 12 |
+| A finding the section says has been made | 2.5, 3.7, 4.4, 4.10, 6.3, 8.1, 8.5 | 7 |
+| A finding that data or texts now public could give | 1.6, 3.1, 3.2, 3.3, 3.4, 3.5, 4.1, 4.2, 4.3, 4.5, 4.6, 4.7, 4.9, 5.1, 5.6, 5.7, 6.2, 6.5, 6.6, 7.1, 7.2, 7.3, 7.6, 8.6, 10.3, 10.4, 10.5, 11.1, 11.2, 11.5, 11.6, 12.1, 12.2, 12.3, 12.4, 12.7 | 36 |
+| A finding that needs a new experiment, sample or measurement | 1.1, 1.2, 1.3, 1.4, 1.5, 2.1, 2.2, 2.3, 2.4, 3.6, 4.8, 5.2, 5.3, 5.4, 6.1, 6.4, 8.9, 9.1, 9.2, 10.1, 10.2, 10.6, 10.7, 11.3, 11.4, 12.5 | 26 |
+
+A finding is named for 69 of the 81, which is more than three quarters. One that present data could give, or have given, is named for 43, which is not. **38 of the 81 have none that present data could meet**, which is more than a quarter: the second branch came. The first is scored as not having come, because the two were written as alternatives; under its looser reading it came too, and at one half each the score is the same either way.
 
 ### Q-031 · On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?
 

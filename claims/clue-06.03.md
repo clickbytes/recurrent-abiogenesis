@@ -3,7 +3,7 @@ id: "6.3"
 kind: clue
 thread: T-06
 certainty: A
-discriminates: 1
+discriminates: 0
 strength: S2
 status: recorded
 statement: found in part
@@ -27,7 +27,7 @@ All of them share one polymerase gene and belong to known viruses, which is the 
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.137**, when the grade was set against what would end the clue (question Q-030): the search was for one gene. Its abstract says the method was built "to discover highly divergent RNA-dependent RNA polymerase (RdRP) sequences", so everything it found carries the polymerase of the RNA viruses and was found by it. That a search for a known gene finds more carriers of that gene is expected on either view, and what the clue's reading needs beyond it, something that cannot be placed, is what this search could not return. The clue names no further consequence on which the two views differ, which is the condition of the grade it held.
 
 ## Against the source
 
@@ -36,3 +36,5 @@ Compared in version 5.26 with the abstract of the paper the clue cites, in Cell,
 ## What would end it
 
 It ends on its own standard explanation: all of them share one polymerase gene and belong to known viruses.
+
+**Version 5.137:** met, on the abstract of its source: the search was for the polymerase gene of the RNA viruses. The clue was regraded from A1 to A0.

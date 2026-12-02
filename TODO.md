@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.136**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.137**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -888,7 +888,7 @@ What remains for the author: items 3 to 20 and 22 of the list, the twelve cited 
 
 - **Item 4, the ladder and H0b: keep them as one reading among two.** A paragraph in Section 3 says so and says that the choice depends on item 3 (Q-033), which stays open.
 - **Item 7, whether a mark moves a grade: the mark is shown beside the grade and moves nothing.** Dated note on D-0032.
-- **Item 11, what was never done as a kind of record: no.** The three obligations of `CLAUDE.md` stand; ~~Q-030 stays open for the falsifiers of the 81 clues and the twelve open threads.~~ The threads have theirs since version 5.135 (D-0040) and the clues since version 5.136 (D-0041). Q-030 has one step left, the grades of the clues set against their enders.
+- **Item 11, what was never done as a kind of record: no.** The three obligations of `CLAUDE.md` stand; ~~Q-030 stays open for the falsifiers of the 81 clues and the twelve open threads.~~ The threads have theirs since version 5.135 (D-0040) and the clues since version 5.136 (D-0041). ~~Q-030 has one step left, the grades of the clues set against their enders.~~ That step was done in version 5.137 and Q-030 is answered.
 - **Item 13, the construct: stated in Section 24.7, without a conjecture of its own.**
 
 What remains for the author, of the 23 items of the list: 3, 5, 6, 8, 9, 10, 12, 14 to 20 and 22, the twelve cited entries without an identifier, and the full texts.
@@ -1352,5 +1352,12 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 ## After the clues were given what would end them (version 5.136)
 
 - **[work] The section *What would end it* of the clues is rendered by nothing.** It is in the 81 records and is counted by `EVIDENCE_GAPS.md`; the clue tables of the paper do not show it. Setting it there changes every clue table and its comparison in `tools/test_generators.py`.
-- **[work] The grades against the enders.** Where a clue's section says it ends on its own standard explanation, or has no weight to lose, its grade still says what it said. Each such case is a regrading, three edits, in its own pass.
+- ~~**[work] The grades against the enders.** Where a clue's section says it ends on its own standard explanation, or has no weight to lose, its grade still says what it said. Each such case is a regrading, three edits, in its own pass.~~ **Done in version 5.137** for the 24 clues whose sections say so: five regraded from 1 to 0, three left with the reason, 16 at 0 already.
 - **[work] The threads' section is rendered by nothing either,** as all of a thread's text has been.
+
+## After the grades were set against the enders (version 5.137)
+
+- **[work] The other clues graded 1, against the grade's own condition.** Section 1.5 gives the grade of 1 to a clue whose two readings predict different further consequences *named in the clue*. Version 5.137 applied that to eight clues and moved five. The other 36 at grade 1, and the eight at grade 2, have not been read against it.
+- **[work] Nine sections that say their clue bears on something other than a beginning:** 6.5, 8.2, 8.6, 8.9, 9.2, 11.2, 11.5, 11.6 and 12.3. Their grades were not touched in version 5.137, because the step it closed named two kinds of section and these are a third. Clue 6.5 is one of the eight at the highest grade.
+- **[work] The certainty of clue 7.5.** Its figure rests on one study, which calls its analysis preliminary and says the accuracy of its method has not been assessed. The clue stands at certainty A.
+- **[work] Line 8 after two of its clues fell.** Six of its nine stand at 0 and three at 1 (8.2, 8.6, 8.9). Whether the line's own ender is met is a decision of its own (D-0040).

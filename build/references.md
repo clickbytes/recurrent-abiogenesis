@@ -6,8 +6,8 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 43 |
-| `abstract` | 157 |
+| `full text` | 44 |
+| `abstract` | 156 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -246,7 +246,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`szathmary2000`** — Szathmary, E. (2000). The evolution of replicators. Philos. Trans. R. Soc. B 355, 1669-1676.
 - **`szathmary2006`** — Szathmary, E. (2006). The origin of replicators and reproducers. Philos. Trans. R. Soc. B 361, 1761-1776. `[abstract]`
 - **`szathmary1997`** — Szathmary, E. and Maynard Smith, J. (1997). From replicators to reproducers: the first major transitions leading to life. J. Theor. Biol. 187, 555-571. `[abstract]`
-- **`szollosi2013`** — Szollosi, G. J. et al. (2013). Lateral gene transfer from the dead. Syst. Biol. 62, 386-397. `[abstract]`
+- **`szollosi2013`** — Szollosi, G. J. et al. (2013). Lateral gene transfer from the dead. Syst. Biol. 62, 386-397. `[full text]`
 - **`tenasolsona2018`** — Self-selection of dissipative assemblies driven by primitive chemical reaction networks `[full text]`
 - **`theobald2010`** — Theobald, D. L. (2010). A formal test of the theory of universal common ancestry. Nature 465, 219-222. Cited here only as the subject of criticism.
 - **`theobald2011`** — Theobald, D. L. (2011). On universal common ancestry, sequence similarity, and phylogenetic structure: the sins of P-values and the virtues of Bayesian evidence. Biol Direct 6, 60. `[abstract]`

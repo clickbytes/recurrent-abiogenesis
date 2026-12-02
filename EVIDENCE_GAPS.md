@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **39 questions are open**, with 128 of their 196 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
+- **38 questions are open**, with 127 of their 190 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 39 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 38 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ The 39 open questions, by the first thing each needs. A question is listed once,
 | field | travel and a season | 1 | 6 |
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
-| author | a decision about scope, or contact with other people | 3 | 12 |
+| author | a decision about scope, or contact with other people | 2 | 11 |
 | data | public data, published literature, or this repository itself | 24 | 78 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
@@ -195,12 +195,6 @@ The 39 open questions, by the first thing each needs. A question is listed once,
   - State the consequence for V12 in Supplement F, as a decision if it changes the variant's standing
   - [decide] Third meaning or fourth: see the table above
   - Build the negative control set: things that pass parts 1 to 3 and are known not to be beginnings
-
-**Q-030. Should what was never done be a kind of record, and what else is the structure failing to hold?** (also needs data)
-
-- Closes when: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a seventh kind, its schema, its checks, its backfill of about a…
-- Not done:
-  - The grades of the clues set against what would end them: each clue whose section says it ends on its own standard explanation, or has no weight to lose, regraded or left as it is with the reason given (named in version 5.136)
 
 **Q-033. Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?** (also needs data)
 
@@ -419,8 +413,8 @@ How far the best source under each clue was read (the table of Section 19.2a):
 
 | Of 81 clues, the best source is | Count | Of the 8 that discriminate |
 | --- | --- | --- |
-| read in full | 19 | 4 |
-| an abstract | 58 | 4 |
+| read in full | 20 | 4 |
+| an abstract | 57 | 4 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
 | cited, but with no reading level recorded | 2 | 0 |
@@ -648,7 +642,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 39 of the 39 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 2 questions: Q-039, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 38 of the 38 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 3 questions: Q-030, Q-039, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 
@@ -1445,6 +1439,7 @@ The grades, the forecasts and the rules were set by the side that argues the hyp
 - On record here:
   - The paper calls its own grading self-assessment. `manuscript/24-what-would-harden-this-hypothesis.md`: "Figure 8 and every count derived from it are self-assessment"
   - A figure added to one test is marked as added by the party that would like the answer. `questions/Q-038.md`: "added after the data were opened, by the party that would like the answer"
+  - Five clues held a grade whose own condition, a further consequence named in the clue, they did not meet; found when each grade was set against what would end the clue, and lowered. `questions/Q-030.md`: "Five clues held the grade of partly discriminating while naming no consequence on which the two views differ"
 - Looked for across the sources: in part. Every change in the history is marked by the way it cut, and python life.py stat prints the count.
 - What would check it: The blind second grading. Needs person.
 

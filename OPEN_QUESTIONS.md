@@ -6,9 +6,9 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 26 | work can start now |
+| `open` | 25 | work can start now |
 | `proposed` | 13 | raised, not yet argued in the manuscript |
-| `answered` | 7 | settled as posed, residual task remains |
+| `answered` | 8 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
 99 of 237 steps complete across 49 questions.
@@ -20,9 +20,6 @@ Q-001  At what rate do replicon lineages appear and disappear in nature?
   └─ unblocks Q-007  Is there any detector that does not assume the answer?
   └─ unblocks Q-010  Can a precursor and its product be captured in one series…
 Q-029  Does conditional replication make this paper's category of an origin…
-  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
-  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
-Q-030  Should what was never done be a kind of record, and what else is the…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
 Q-033  Is Line 11's mechanism incapacity or removal: do beginnings stall,…
@@ -61,6 +58,9 @@ Q-044  For every lineage with both an assumed and a measured age, what is…
 Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
+Q-030  Should what was never done be a kind of record, and what else is the…
+  └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
+  └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
 
 independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-043, Q-045, Q-046, Q-014, Q-035, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-049, Q-011, Q-012, Q-015
 ```
@@ -112,25 +112,6 @@ Closes when: - A statement of what distinguishes an acquisition of competence th
 - [ ] Build the negative control set: things that pass parts 1 to 3 and are known not to be beginnings
 
 Full entry: [`questions/Q-029.md`](questions/Q-029.md)
-
-### [ ] Q-030 · Should what was never done be a kind of record, and what else is the structure failing to hold?
-
-**open** · threads T-13 · unblocks Q-001, Q-022
-
-The question: This repository records what it asserts (`claims/`), what it does not know (`questions/`), what it decided (`decisions/`), what it might think (`conjectures/`) and what it holds (`register/`). **It does not record what it tried.** An attempt is a different object from a claim and from a question. It has an outcome that is neither a fact nor an uncertainty: never made, blocked, completed with insufficient data,…
-
-Closes when: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a…
-
-- [x] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it (version 5.61: the first, do nothing; the three obligations of `CLAUDE.md` stand in place of a kind)
-- [x] A falsifier for each of the 81 clues, or a stated reason why a clue needs none (version 5.136, decision D-0041: a section *What would end it* in each clue; 15 of the 81 say they have no weight to lose)
-- [x] A falsifier and a status rationale for each of the 14 threads; they already record what they argue (version 5.135, decision D-0040: a section *What would end it* in each thread, with where the records stand against it)
-- [x] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose (no kind is added, by the decision of version 5.61 recorded two steps above, so this step has nothing to do; marked in version 5.136)
-- [x] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt (no kind is added; marked in version 5.136)
-- [ ] The grades of the clues set against what would end them: each clue whose section says it ends on its own standard explanation, or has no weight to lose, regraded or left as it is with the reason given (named in version 5.136)
-
-> ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions (counts as of version 4.6), nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
-
-Full entry: [`questions/Q-030.md`](questions/Q-030.md)
 
 ### [ ] Q-033 · Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?
 
@@ -784,6 +765,25 @@ Closes when: - Each of the three read in full text, with the *cis* and *trans* e
 - [ ] A wider query, not closed: any case of copying in *trans* on material that had no prior replicon architecture
 
 Full entry: [`questions/Q-028.md`](questions/Q-028.md)
+
+### [~] Q-030 · Should what was never done be a kind of record, and what else is the structure failing to hold?
+
+**answered** · threads T-13 · unblocks Q-001, Q-022
+
+Where it stands: **Answered in version 5.137, and the answer cost the paper the grades of five of its clues.** The question had three parts. *Should what was never done be a kind of record?* No: decided in version 5.61, and since version 5.98 the scattered negative record is gathered in one generated view, `EVIDENCE_GAPS.md` (decision D-0036), which is a view and not a kind. *The fourteen threads* said what they argue and not what…
+
+Closes when: A decision, because a new kind is a reformulation of the structure and not a piece of work. Three alternatives, with costs: | | Do nothing | Fields on existing kinds | A new kind `attempts/` | | --- | --- | --- | --- | | Cost | none | small: a falsifier section on claims, bodies on threads | a…
+
+- [x] [decide] Which of the three, and if the third, whether `attempts/` is the right name for it (version 5.61: the first, do nothing; the three obligations of `CLAUDE.md` stand in place of a kind)
+- [x] A falsifier for each of the 81 clues, or a stated reason why a clue needs none (version 5.136, decision D-0041: a section *What would end it* in each clue; 15 of the 81 say they have no weight to lose)
+- [x] A falsifier and a status rationale for each of the 14 threads; they already record what they argue (version 5.135, decision D-0040: a section *What would end it* in each thread, with where the records stand against it)
+- [x] If a kind is added: the backfill, beginning with the dozen items already identifiable from the prose (no kind is added, by the decision of version 5.61 recorded two steps above, so this step has nothing to do; marked in version 5.136)
+- [x] If a kind is added: the check that refuses a high-certainty claim resting on an incomplete attempt (no kind is added; marked in version 5.136)
+- [ ] The grades of the clues set against what would end them: each clue whose section says it ends on its own standard explanation, or has no weight to lose, regraded or left as it is with the reason given (named in version 5.136; done in version 5.137: 24 such clues, 16 of them at 0 already, five regraded from 1 to 0, three left with the reason)
+
+> ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions (counts as of version 4.6), nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
+
+Full entry: [`questions/Q-030.md`](questions/Q-030.md)
 
 ### [~] Q-002 · How much of the catalogue has never been tested by sequence?
 

@@ -3,7 +3,7 @@ id: "8.1"
 kind: clue
 thread: T-08
 certainty: B
-discriminates: 1
+discriminates: 0
 strength: none
 status: recorded
 statement: found in part
@@ -27,7 +27,7 @@ Both birds descend from one surviving parent population, so the genes were the s
 
 ## Grade
 
-Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty **B**: published and not contradicted, resting on one study or specimen. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from B1 to B0 in version 5.137**, when the grade was set against what would end the clue (question Q-030): its source says the rail "colonized the atoll, most likely from Madagascar, and became flightless independently on each occasion", so both birds came of a population that survived elsewhere. That is the clue's standard explanation and it is the source's own account; Section 11.2 says of the clue that "Palaeontology calls this iterative evolution". The clue names no further consequence on which the two views differ, and the clues of the same kind in its line (8.3, 8.4, 8.7, 8.8) stand at 0.
 
 ## Against the source
 
@@ -38,3 +38,5 @@ Not compared: `hume2019` carries no reading level and no text of it is held.
 ## What would end it
 
 As a clue for beginnings it ends on its own standard explanation: both birds descend from one parent population that survived.
+
+**Version 5.137:** met, on its source's own account that the atoll was colonised again from a population that survived. The clue was regraded from B1 to B0.

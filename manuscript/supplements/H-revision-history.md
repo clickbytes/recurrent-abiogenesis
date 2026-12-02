@@ -8,6 +8,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.137
+
+| Change | Cut |
+| --- | --- |
+| **Five clues regraded from partly discriminating to not at all, each when its grade was set against what would end it** (the last step of Q-030): 6.3, 7.5 and 8.5 from A1 to A0, 7.7 and 8.1 from B1 to B0. By discriminating power the 81 clues stand at 8, 39 and 34 where they stood at 8, 44 and 29. A grade moved only where the clue names no further consequence on which the two views differ, which is the grade's own condition in Section 1.5, and where a sentence of a source read or of the paper itself settles its ender. A standard explanation taken at its word moved nothing, and three clues (4.1, 4.4, 4.10) were left for that reason | against |
+| The source of clue 7.5 was read in full, being open. Its donors from extinct lineages are, by its model, branches of the same tree, and the genes it analyses are families the group shares. It calls the analysis preliminary and says the accuracy of its method "has not been assessed", which the clue does not say. The clue's certainty of A was not looked at | against |
+| Found and not done: nine more clues whose own sections say they bear on something other than a beginning, one of them (6.5) at the highest grade; and the other 36 clues graded 1, which have not been read against the grade's condition | against |
+| Question Q-030, on the negative record, is answered. Its forecast of 1 December is scored: 38 of the 81 clues have no ender that present data could meet, which is the branch that had been given one half | neutral |
+
 #### Version 5.136
 
 | Change | Cut |

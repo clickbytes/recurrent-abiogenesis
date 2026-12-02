@@ -52,8 +52,8 @@ Q-027	1	none further	0.30	neutral	judgement
 Q-027	1	one with controls showing a template from a non-replicating precursor	0.10	for	judgement
 Q-029	2	a criterion separates a beginning from the permitting of a capacity	0.60	neutral	Section 1.4's four meanings already do part of it
 Q-029	2	no criterion does, and the category goes	0.40	against	judgement
-Q-030	2	a falsifier can be written for at least three quarters of the 81 clues	0.50	neutral	judgement
-Q-030	2	more than a quarter have none that present data could meet	0.50	against	29 of 81 clues have no discriminating power
+Q-030	2	a falsifier can be written for at least three quarters of the 81 clues	0.50	neutral	judgement	no
+Q-030	2	more than a quarter have none that present data could meet	0.50	against	29 of 81 clues have no discriminating power	yes
 Q-031	1	the observation is not made	0.90	neutral	needs travel, equipment and a season
 Q-031	1	made, and a boundary forms around matter already there	0.07	neutral	judgement
 Q-031	1	made, and none forms	0.03	neutral	judgement
