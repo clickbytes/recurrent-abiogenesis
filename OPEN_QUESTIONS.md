@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 23 | work can start now |
-| `proposed` | 13 | raised, not yet argued in the manuscript |
-| `answered` | 10 | settled as posed, residual task remains |
+| `proposed` | 12 | raised, not yet argued in the manuscript |
+| `answered` | 11 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-103 of 238 steps complete across 49 questions.
+107 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -47,8 +47,6 @@ Q-032  Has any single particle or microgel been watched keeping an activity…
   └─ unblocks Q-029  Does conditional replication make this paper's category of…
 Q-038  Inside a group joined by its form, is the members' likeness nested,…
   └─ unblocks Q-039  Is there one object for which all four links of the…
-Q-040  Which features shared by all known life follow from chemistry, and…
-  └─ unblocks Q-039  Is there one object for which all four links of the…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 Q-042  What is the longest functional structure recoverable twice from…
@@ -61,6 +59,8 @@ Q-028  Are the three reports of RNA appearing without an added template one…
 Q-030  Should what was never done be a kind of record, and what else is the…
   └─ unblocks Q-001  At what rate do replicon lineages appear and disappear in…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
+Q-040  Which features shared by all known life follow from chemistry, and…
+  └─ unblocks Q-039  Is there one object for which all four links of the…
 
 independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-046, Q-014, Q-035, Q-036, Q-047, Q-048, Q-002, Q-003, Q-025, Q-043, Q-045, Q-049, Q-011, Q-012, Q-015
 ```
@@ -296,7 +296,7 @@ Closes when: A spike-in of a defined mirror-image polymer into a real sample, re
 
 - [x] Primary reference for the chiral-detection proposal identified (v2.6)
 - [ ] Spike-in through a standard pipeline
-- [ ] Chiral measurement on an environmental polymer fraction
+- [ ] Chiral measurement on an environmental polymer fraction (this is the measurement the handedness row of Q-040 needs: of seven features shared by all known life, one handedness is one of the four placed as contingent in version 5.149, and nothing held would show the other hand)
 - [ ] The same added polymer followed in time in natural water, beside an ordinary polymer of the same length: whether what is not of the common chemistry is eaten at all. The reading of Q-033 by removal assumes that it is, and nothing held here has measured it (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
 
 > ⚠ The chiral half of this question duplicates a published proposal, which reports no detection and no validated field threshold. The spike-in half appears unreported.
@@ -542,23 +542,6 @@ Closes when: For one group joined by form, a statement of whether the likeness o
 
 Full entry: [`questions/Q-038.md`](questions/Q-038.md)
 
-### [ ] Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
-
-**proposed** · threads T-12, T-07 · unblocks Q-039 · blocked by Q-041
-
-The question: Raised by the author on 1 December 2026: all organisms have the same RNA and DNA, so perhaps those arise under particular conditions. The observation splits in two, and this project has never separated them. The **material** is shared: four bases, a sugar-phosphate backbone, one handedness. The **use** of the material is also shared: one genetic code, one ribosome, one direction of synthesis. For the hypothesis the…
-
-Closes when: Each shared feature placed in one of three classes, with the source that places it: - **forced**: a second beginning in this biosphere would arrive at it, and its presence is no evidence of descent - **contingent**: alternatives exist or are demonstrated, so its presence is evidence of descent -…
-
-- [ ] The table above completed from the records, every cell citing an entry, and marked where the cell is this paper's inference
-- [ ] For each feature in the contingent class: what a second beginning doing it differently would look like in data already held, and which step of the programme would see it
-- [ ] Section 15.2's table given a source per row, or marked as the authors' judgement
-- [ ] The handedness row carried into Q-006 as the measurement it needs: an enantiomeric measurement on an environmental polymer fraction, which Q-006 holds as a step and nobody has reported
-
-> ⚠ **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common…
-
-Full entry: [`questions/Q-040.md`](questions/Q-040.md)
-
 ### [ ] Q-041 · How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?
 
 **proposed** · threads T-06, T-07 · unblocks Q-040
@@ -743,6 +726,23 @@ Closes when: A decision, because a new kind is a reformulation of the structure 
 > ⚠ The gap is real and the remedy is not obviously worth its cost. This project's surface area has grown faster than its evidence for ten versions: twenty-three decisions, thirty questions (counts as of version 4.6), nothing established. A seventh kind adds surface. The argument for it is that the two losses it would prevent have both already happened, and that neither was found by us.
 
 Full entry: [`questions/Q-030.md`](questions/Q-030.md)
+
+### [~] Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
+
+**answered** · threads T-12, T-07 · unblocks Q-039 · blocked by Q-041
+
+Where it stands: **Answered in version 5.149, from the records alone, and the answer narrows one of the paper's own sentences.** Of seven features shared by all known life, none can be placed as forced by chemistry on anything held here. Three are shown to be available without life: the bases, polymers forming at all, and a short functional fold. Four are contingent: one handedness, the genetic code, the machinery that reads it and…
+
+Closes when: Each shared feature placed in one of three classes, with the source that places it: - **forced**: a second beginning in this biosphere would arrive at it, and its presence is no evidence of descent - **contingent**: alternatives exist or are demonstrated, so its presence is evidence of descent -…
+
+- [x] The table above completed from the records, every cell citing an entry, and marked where the cell is this paper's inference (version 5.149: three features unmeasured, four contingent, none forced)
+- [x] For each feature in the contingent class: what a second beginning doing it differently would look like in data already held, and which step of the programme would see it (version 5.149: steps 5, 6, 7 and 8 of Section 18.1, and Q-006, Q-041 and Q-048)
+- [x] Section 15.2's table given a source per row, or marked as the authors' judgement (version 5.149; one row corrected, which had cited a clue withdrawn in version 5.77)
+- [x] The handedness row carried into Q-006 as the measurement it needs: an enantiomeric measurement on an environmental polymer fraction, which Q-006 holds as a step and nobody has reported (version 5.149: named in that step of Q-006)
+
+> ⚠ **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common…
+
+Full entry: [`questions/Q-040.md`](questions/Q-040.md)
 
 ### [~] Q-002 · How much of the catalogue has never been tested by sequence?
 

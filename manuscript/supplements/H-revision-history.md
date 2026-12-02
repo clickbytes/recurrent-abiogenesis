@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.149
+
+| Change | Cut |
+| --- | --- |
+| **Of seven features shared by all known life, none can be placed as forced by chemistry on anything held here** (Q-040, answered from the records). Three are shown to be available without life: the bases, polymers forming at all, a short functional fold. Four are contingent: one handedness, the genetic code, the machinery that reads it and the machinery that copies DNA. Section 16.5 said a new system would look like a poorly known relative; that is narrowed to its chemistry and its short folds, since it would share the rest only by taking it from the life around it | against |
+| **A row of Section 15.2 still cited a clue for what the clue had withdrawn.** Clue 12.6 was corrected in version 5.77 and no longer says that two lineages reached a small genome independently; the table of where convergence stops went on citing it for seventy versions. The row is corrected, and every row of that table now has its source and reading level or is marked as the authors' judgement | against |
+| The forecast for Q-040 is scored: four of seven features contingent and none forced is the branch that had been given one half. The classes are this project's own placing, made from abstracts for six of the seven rows | neutral |
+
 #### Version 5.148
 
 | Change | Cut |

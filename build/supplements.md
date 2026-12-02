@@ -537,6 +537,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.149
+
+| Change | Cut |
+| --- | --- |
+| **Of seven features shared by all known life, none can be placed as forced by chemistry on anything held here** (Q-040, answered from the records). Three are shown to be available without life: the bases, polymers forming at all, a short functional fold. Four are contingent: one handedness, the genetic code, the machinery that reads it and the machinery that copies DNA. Section 16.5 said a new system would look like a poorly known relative; that is narrowed to its chemistry and its short folds, since it would share the rest only by taking it from the life around it | against |
+| **A row of Section 15.2 still cited a clue for what the clue had withdrawn.** Clue 12.6 was corrected in version 5.77 and no longer says that two lineages reached a small genome independently; the table of where convergence stops went on citing it for seventy versions. The row is corrected, and every row of that table now has its source and reading level or is marked as the authors' judgement | against |
+| The forecast for Q-040 is scored: four of seven features contingent and none forced is the branch that had been given one half. The classes are this project's own placing, made from abstracts for six of the seven rows | neutral |
+
 #### Version 5.148
 
 | Change | Cut |
@@ -2321,7 +2329,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-22 of the 36 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+21 of the 35 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -3035,7 +3043,7 @@ Clue 6.1 asserts that sequencing is blind to it. The assertion has never been te
 
 - [x] Primary reference for the chiral-detection proposal identified (v2.6)
 - [ ] Spike-in through a standard pipeline
-- [ ] Chiral measurement on an environmental polymer fraction
+- [ ] Chiral measurement on an environmental polymer fraction (this is the measurement the handedness row of Q-040 needs: of seven features shared by all known life, one handedness is one of the four placed as contingent in version 5.149, and nothing held would show the other hand)
 - [ ] The same added polymer followed in time in natural water, beside an ordinary polymer of the same length: whether what is not of the common chemistry is eaten at all. The reading of Q-033 by removal assumes that it is, and nothing held here has measured it (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
 
 #### Caveat
@@ -5587,7 +5595,7 @@ Made as the first was, from what the repository holds for each link and nothing 
 
 ### Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-12, T-07
+**Status:** answered · **Needs:** data · **Threads:** T-12, T-07
 
 #### The question
 
@@ -5613,6 +5621,12 @@ Each row is what this project holds today, with how far its source was read. Not
 
 **The row that does most work is the last.** It is this project's own best case for the author's reading: one molecule, DNA, taken up twice with two unrelated machines, inside a descent nobody disputes. It shows that sharing a molecule is not sharing an ancestor for that molecule's use. It also shows the limit of the argument, because what the source infers is a common ancestor that had DNA and did not replicate it as cells do, not two origins of life.
 
+#### Where it stands
+
+**Answered in version 5.149, from the records alone, and the answer narrows one of the paper's own sentences.** Of seven features shared by all known life, none can be placed as forced by chemistry on anything held here. Three are shown to be available without life: the bases, polymers forming at all, and a short functional fold. Four are contingent: one handedness, the genetic code, the machinery that reads it and the machinery that copies DNA. So a second beginning would share the building blocks and short folds of known life, and would share its handedness, its code and its machinery only by taking them from the life around it. Section 16.5 said such a system would look like a poorly known relative; it would in its chemistry and not in its genes.
+
+What is left: the row on the genetic code waits on Q-041, the row on the reading machinery rests on a sentence of the paper with no entry behind it, and six of the seven rows rest on a source read as an abstract.
+
 #### What would close it
 
 Each shared feature placed in one of three classes, with the source that places it:
@@ -5625,16 +5639,41 @@ And then the consequence stated where the paper argues from likeness: in Section
 
 #### Steps
 
-- [ ] The table above completed from the records, every cell citing an entry, and marked where the cell is this paper's inference
-- [ ] For each feature in the contingent class: what a second beginning doing it differently would look like in data already held, and which step of the programme would see it
-- [ ] Section 15.2's table given a source per row, or marked as the authors' judgement
-- [ ] The handedness row carried into Q-006 as the measurement it needs: an enantiomeric measurement on an environmental polymer fraction, which Q-006 holds as a step and nobody has reported
+- [x] The table above completed from the records, every cell citing an entry, and marked where the cell is this paper's inference (version 5.149: three features unmeasured, four contingent, none forced)
+- [x] For each feature in the contingent class: what a second beginning doing it differently would look like in data already held, and which step of the programme would see it (version 5.149: steps 5, 6, 7 and 8 of Section 18.1, and Q-006, Q-041 and Q-048)
+- [x] Section 15.2's table given a source per row, or marked as the authors' judgement (version 5.149; one row corrected, which had cited a clue withdrawn in version 5.77)
+- [x] The handedness row carried into Q-006 as the measurement it needs: an enantiomeric measurement on an environmental polymer fraction, which Q-006 holds as a step and nobody has reported (version 5.149: named in that step of Q-006)
 
 #### Caveat
 
 **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common ancestor.
 
 And *forced* is the hardest class to establish. That a structure is recoverable from a random pool at forty nucleotides says nothing about four hundred, which is the gap Q-042 measures. The honest default for every row is **unmeasured**.
+
+#### The table completed and the classes placed, from the records (version 5.149)
+
+All four steps of this question, done from what the repository holds and from nothing fetched. Every class below is this project's placing; the Caveat's rule was followed, that the default for a row is *unmeasured*.
+
+| Shared feature | Class | The entry it rests on, and how far its source was read | Whose statement |
+| --- | --- | --- | --- |
+| The bases of DNA and RNA | **unmeasured.** Shown to form without life; not shown that others do not form as readily | clue 12.4, `glavin2025`, abstract; found | the finding is the source's, the class this paper's |
+| Polymers forming at all | **unmeasured.** Shown once, on one kind of rock glass, and disputed | clue 1.6, `jerome2022`, abstract; found in part | the same |
+| Short functional folds | **unmeasured.** One motif recovered from random sequence; a pool is counted to hold a run of 21 to 30 fixed positions, which is a computation | clue 12.1, `salehiashtiani2001`, abstract; found. `analysis/pool_arithmetic.py` | the finding is the source's; the count and the class are this paper's |
+| One handedness | **contingent.** The other hand forms and is copied | clue 12.4: the chiral amino acids of the sample were "racemic or nearly so", and the handedness of life "may not be due to bias in prebiotic molecules delivered by impacts" (abstract). `mirrorimagepcr`, full text | the sources' |
+| The genetic code | **contingent.** Variants exist in over 30 lineages | clue 4.4, `shulgina2021`, full text; found. That every variant derives from the standard code is that clue's standard explanation, and no sentence of a source read has been set against it (version 5.137). Clue 12.5, abstracts, certainty C | the count is the source's; the derivation is unverified here, and how hard anyone looked for another is Q-041 |
+| The machinery that reads the code | **contingent** in this question's sense, that its presence is evidence of descent; no alternative is known | Section 10.3: "The universal genes of living cells are related to each other by descent." No clue is cited there | this paper's sentence, with no entry behind it |
+| The machinery that copies DNA | **contingent.** Two unrelated versions exist | clue 4.3, `leipe1999`, abstract; found: the replication of double-stranded DNA "evolved independently in the bacterial and archaeal/eukaryotic lineages" | the source's |
+
+**The count.** Of seven features none is placed as forced. Three are shown to be available without life and are unmeasured beyond that; four are contingent, of which one rests on a sentence of this paper with no entry behind it.
+
+**For each contingent feature, what a second beginning doing it differently would look like, and what would see it.**
+
+- *One handedness.* Polymers of the mirror-image units. Nothing in data already held would show them, because sequencing reads one hand only (clue 6.1). Step 8 of the programme, the calibration of the blind spot, and the chiral measurement that Q-006 holds as a step and nobody has reported.
+- *The genetic code.* A genome whose genes make sense only under a code that cannot be reached from the standard one by reassigning codons. In data already held it would lie among the coherent sequence with no hallmark genes that step 7 screens for; step 5 maps departures from the standard code. Whether the methods that infer a code could see one in a genome with no recognisable protein is Q-041.
+- *The machinery that reads the code.* A lineage with no ribosomal genes of the known family. Step 7, which asks for sequence "with no ribosomal, universal or viral hallmark genes and no structural relatives".
+- *The machinery that copies DNA.* It already exists in two unrelated versions inside one descent. A third would be a replicative polymerase related to neither. Step 6, the census of core systems in two unrelated versions, which is Q-048.
+
+**The consequence, where the paper argues from likeness.** Section 15.2's table now has a source for each row or is marked as the authors' judgement, and one of its rows is corrected: it cited clue 12.6 for two lineages reaching a small genome independently, which that clue withdrew in version 5.77. Section 16.5 says that a new system "looks like a poorly known relative". By this table that holds for its building blocks and its short folds and no further, and Section 16.5 now says so.
 
 ### Q-041 · How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?
 

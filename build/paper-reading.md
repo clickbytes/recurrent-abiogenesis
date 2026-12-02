@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.148. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.149. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -947,9 +947,22 @@ The answer appears to depend entirely on length. At the scale of a functional mo
 | Building blocks: amino acids, nucleobases, one handedness in a biosphere already full of it | Yes | Clue 12.4; abiotic synthesis generally |
 | Functional motifs of tens of nucleotides | Yes, demonstrated in a test tube | Clues 12.1, 12.2, 12.3 |
 | Parts of the genetic code | Possibly | Clue 12.5, disputed |
-| Cell form and genome size under identical selection | Yes, within known life | Clues 8.6, 12.6 |
+| Cell form under identical selection | Yes, within known life | Clue 8.6 **(corrected in version 5.149: clue 12.6 was corrected in version 5.77 and no longer says that two lineages reached a small genome independently; this row had gone on citing it)** |
 | A gene of several hundred nucleotides | Unknown. This is the open question | None |
 | A ribosomal RNA of about 1,500 nucleotides | No | The size of sequence space |
+
+**The sources of this table, row by row (version 5.149, question Q-040).** The table is this paper's own and carried no source for a row. Each row rests on clues, and a clue is read no further than its source was.
+
+| Row | What it rests on, and how far read | What is the authors' judgement |
+| --- | --- | --- |
+| Building blocks | clue 12.4, `glavin2025`, abstract | that one handedness is taken over from a biosphere already full of it: no source. The same abstract says the chiral amino acids of the sample were "racemic or nearly so" |
+| Functional motifs of tens of nucleotides | clue 12.1, `salehiashtiani2001`, abstract; clue 12.2, `zheludev2024`, full text; clue 12.3, `schuster1994`, abstract | *demonstrated in a test tube* is clue 12.1 alone. That a laboratory pool holds a given run of 21 to 30 fixed positions is a computation of this paper (version 5.128) and not a measurement |
+| Parts of the genetic code | clue 12.5, `yarus2009` and `koonin2009`, abstracts; certainty C | *Possibly* |
+| Cell form under identical selection | clue 8.6, `dvorak2014`, abstract | none. The genome size has no clue behind it since version 5.77 |
+| A gene of several hundred nucleotides | none | the whole row. The one count made here near that size, of two ribozymes of 70 to 90 nucleotides, found at most about 16 shared positions beyond chance (version 5.139) |
+| A ribosomal RNA of about 1,500 nucleotides | none | the reasoning from the size of sequence space, computed in version 5.128: a mole of molecules is expected to hold a given run of 43 positions |
+
+Every clue this table cites but 12.2 is graded as not discriminating since versions 5.143 and 5.146. The table says what is possible, which is what such a clue establishes.
 
 ### 15.3 What this line gives the hypothesis, and what it takes away
 
@@ -997,7 +1010,7 @@ Whatever arises without a ribosome is called a virus, a viroid, a plasmid, a pri
 
 ### 16.5 It resembles what exists
 
-If chemistry channels each origin toward the same building blocks and the same small set of folds, as Line 12 argues, a new system looks like a poorly known relative and is missed by any search for something alien.
+If chemistry channels each origin toward the same building blocks and the same small set of folds, as Line 12 argues, a new system looks like a poorly known relative and is missed by any search for something alien. **Narrowed in version 5.149 (question Q-040).** By the paper's own records this holds for the building blocks and for folds of tens of nucleotides, and no further. Nothing held shows one handedness, the genetic code or the machinery that reads it to be forced by chemistry: the other hand forms and is copied in the laboratory, the code has variants, and the machinery is inherited. A new system would share those only by taking them from the life around it. Without that it would look like a relative in its chemistry and like nothing known in its genes, which is what step 7 of the programme searches for.
 
 ### 16.6 Two mechanisms behind the single tree
 
@@ -1733,13 +1746,13 @@ That is a **conjunction of four links**, and this project had been arguing them 
 
 *Where it stands:* **Answered in version 5.127: no object of the register or of the index has the four links documented at once, 0 of 31, and the link missing in every row is the age.** The two tables and the answer are in the sections below. As this section was first written: The pieces are in the records and have never been laid in one row: the register's 21 records with their levels and signatures, the index of objects with its placements on the axis of D-0030, the clue tables of Lines 10, 12 and 13, and the run of Q-037. The obelisks are the obvious first row, and the run of Q-037 shows the second link does not hold for the viroids: the catalogue declines to place them at all rather than placing them wrongly. Whether that is true of obelisks, which have no rank in the catalogue either, is the first thing this question would find out. *What would close it:* A table of the objects in the register and the index, each against the four links, with the entry that documents each link or the word *none*: 1. **Molecules shared**: the object uses the common bases, backbone and handedness. For most of the register this is documented and trivially true, and that is itself the point: it is no evidence either way. 2. **Form shared with a group it is filed in**: a named structural feature it holds in common with that group, and the source that reports it. 3. **Filed by that form rather than by sequence or descent**: the placement, and the method behind it, from the publication or the catalogue that made it. 4. **An age inherited from the group rather than measured**: the age in circulation for the object, and the calibration chain behind it, or the absence of any age. Then, for any object where all four are filled: the test that would separate a recent beginning from a diverged member, which under Section 2.1 is the precursor search and nothing else. **What a complete row would and would not show.** It would show that the route exists, that an object can satisfy every condition of invisibility at once. It would not show that the object is recent, and it is not a candidate origin: the four links are conditions under which a beginning *would* be invisible, not evidence that one is there. An object with all four is an object worth the precursor search, and that is the whole of it. **Either answer is a result.** If no object fills all four, the route is a composite of mechanisms that do not co-occur in anything this project holds, and the paper should say so where it argues them. If several do, the paper has a shortlist for step 2 of the programme that it has never had. *Caveat:* This question adds surface, which Q-030 records as this project's standing defect: the records have grown faster than the evidence for ten versions. Its defence is that it adds no claim and removes one kind of argument, the kind that holds four separate mechanisms up as though their conjunction were documented. And the conjunction can be satisfied by a diverged member of an old group as easily as by a beginning. Every link is a condition on **what we would see**, not on what is there. That is why the table ends at the precursor search rather than at a candidate. *Full record: Supplement L.*
 
-**Q40. Which features shared by all known life follow from chemistry, and which are inherited?** *Status: proposed.* Raised by the author on 1 December 2026: all organisms have the same RNA and DNA, so perhaps those arise under particular conditions.
+**Q40. Which features shared by all known life follow from chemistry, and which are inherited?** *Status: answered.* Raised by the author on 1 December 2026: all organisms have the same RNA and DNA, so perhaps those arise under particular conditions.
 
 The observation splits in two, and this project has never separated them. The **material** is shared: four bases, a sugar-phosphate backbone, one handedness. The **use** of the material is also shared: one genetic code, one ribosome, one direction of synthesis. For the hypothesis the two have opposite consequences. A shared material that chemistry forces is no evidence of common descent, and it is the reason a new beginning would not look alien (Section 16.5). A shared use that chemistry does not force is evidence of common descent, and it is the reason the tree holds together.
 
 So the question is not whether the molecules are shared but **which of the shared features a second, independent beginning would have to arrive at anyway**, and which it would be free to do differently.
 
-*What would close it:* Each shared feature placed in one of three classes, with the source that places it: - **forced**: a second beginning in this biosphere would arrive at it, and its presence is no evidence of descent - **contingent**: alternatives exist or are demonstrated, so its presence is evidence of descent - **unmeasured**: no experiment separates the two, with what would And then the consequence stated where the paper argues from likeness: in Section 15.2's table of where convergence stops, which is this paper's own and carries no sources per row, and in Section 16.5. *Caveat:* **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common ancestor. And *forced* is the hardest class to establish. That a structure is recoverable from a random pool at forty nucleotides says nothing about four hundred, which is the gap Q-042 measures. The honest default for every row is **unmeasured**. *Full record: Supplement L.*
+*Where it stands:* **Answered in version 5.149, from the records alone, and the answer narrows one of the paper's own sentences.** Of seven features shared by all known life, none can be placed as forced by chemistry on anything held here. Three are shown to be available without life: the bases, polymers forming at all, and a short functional fold. Four are contingent: one handedness, the genetic code, the machinery that reads it and the machinery that copies DNA. So a second beginning would share the building blocks and short folds of known life, and would share its handedness, its code and its machinery only by taking them from the life around it. Section 16.5 said such a system would look like a poorly known relative; it would in its chemistry and not in its genes. What is left: the row on the genetic code waits on Q-041, the row on the reading machinery rests on a sentence of the paper with no entry behind it, and six of the seven rows rest on a source read as an abstract. *What would close it:* Each shared feature placed in one of three classes, with the source that places it: - **forced**: a second beginning in this biosphere would arrive at it, and its presence is no evidence of descent - **contingent**: alternatives exist or are demonstrated, so its presence is evidence of descent - **unmeasured**: no experiment separates the two, with what would And then the consequence stated where the paper argues from likeness: in Section 15.2's table of where convergence stops, which is this paper's own and carries no sources per row, and in Section 16.5. *Caveat:* **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common ancestor. And *forced* is the hardest class to establish. That a structure is recoverable from a random pool at forty nucleotides says nothing about four hundred, which is the gap Q-042 measures. The honest default for every row is **unmeasured**. *Full record: Supplement L.*
 
 **Q41. How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?** *Status: proposed.* Section 2.2 states, as the standard view's prediction and as the state of the evidence, that **every variant genetic code examined derives from the standard code by reassignment**. It is one of the strongest statements in the paper against its own hypothesis, and it is a statement about a search.
 
@@ -2834,7 +2847,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-22 of the 36 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+21 of the 35 live questions need data alone. The 12 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -3548,7 +3561,7 @@ Clue 6.1 asserts that sequencing is blind to it. The assertion has never been te
 
 - [x] Primary reference for the chiral-detection proposal identified (v2.6)
 - [ ] Spike-in through a standard pipeline
-- [ ] Chiral measurement on an environmental polymer fraction
+- [ ] Chiral measurement on an environmental polymer fraction (this is the measurement the handedness row of Q-040 needs: of seven features shared by all known life, one handedness is one of the four placed as contingent in version 5.149, and nothing held would show the other hand)
 - [ ] The same added polymer followed in time in natural water, beside an ordinary polymer of the same length: whether what is not of the common chemistry is eaten at all. The reading of Q-033 by removal assumes that it is, and nothing held here has measured it (added in version 5.23 from the assessment of 1 December 2026, `sources/audit/assessment-2026-12-01-seven-claims.md`)
 
 #### Caveat
@@ -6100,7 +6113,7 @@ Made as the first was, from what the repository holds for each link and nothing 
 
 ### Q-040 · Which features shared by all known life follow from chemistry, and which are inherited?
 
-**Status:** proposed · **Needs:** data · **Threads:** T-12, T-07
+**Status:** answered · **Needs:** data · **Threads:** T-12, T-07
 
 #### The question
 
@@ -6126,6 +6139,12 @@ Each row is what this project holds today, with how far its source was read. Not
 
 **The row that does most work is the last.** It is this project's own best case for the author's reading: one molecule, DNA, taken up twice with two unrelated machines, inside a descent nobody disputes. It shows that sharing a molecule is not sharing an ancestor for that molecule's use. It also shows the limit of the argument, because what the source infers is a common ancestor that had DNA and did not replicate it as cells do, not two origins of life.
 
+#### Where it stands
+
+**Answered in version 5.149, from the records alone, and the answer narrows one of the paper's own sentences.** Of seven features shared by all known life, none can be placed as forced by chemistry on anything held here. Three are shown to be available without life: the bases, polymers forming at all, and a short functional fold. Four are contingent: one handedness, the genetic code, the machinery that reads it and the machinery that copies DNA. So a second beginning would share the building blocks and short folds of known life, and would share its handedness, its code and its machinery only by taking them from the life around it. Section 16.5 said such a system would look like a poorly known relative; it would in its chemistry and not in its genes.
+
+What is left: the row on the genetic code waits on Q-041, the row on the reading machinery rests on a sentence of the paper with no entry behind it, and six of the seven rows rest on a source read as an abstract.
+
 #### What would close it
 
 Each shared feature placed in one of three classes, with the source that places it:
@@ -6138,16 +6157,41 @@ And then the consequence stated where the paper argues from likeness: in Section
 
 #### Steps
 
-- [ ] The table above completed from the records, every cell citing an entry, and marked where the cell is this paper's inference
-- [ ] For each feature in the contingent class: what a second beginning doing it differently would look like in data already held, and which step of the programme would see it
-- [ ] Section 15.2's table given a source per row, or marked as the authors' judgement
-- [ ] The handedness row carried into Q-006 as the measurement it needs: an enantiomeric measurement on an environmental polymer fraction, which Q-006 holds as a step and nobody has reported
+- [x] The table above completed from the records, every cell citing an entry, and marked where the cell is this paper's inference (version 5.149: three features unmeasured, four contingent, none forced)
+- [x] For each feature in the contingent class: what a second beginning doing it differently would look like in data already held, and which step of the programme would see it (version 5.149: steps 5, 6, 7 and 8 of Section 18.1, and Q-006, Q-041 and Q-048)
+- [x] Section 15.2's table given a source per row, or marked as the authors' judgement (version 5.149; one row corrected, which had cited a clue withdrawn in version 5.77)
+- [x] The handedness row carried into Q-006 as the measurement it needs: an enantiomeric measurement on an environmental polymer fraction, which Q-006 holds as a step and nobody has reported (version 5.149: named in that step of Q-006)
 
 #### Caveat
 
 **This question cannot support the paper's title claim and must not be read as doing so.** A feature forced by chemistry is shared by a second beginning *inside a biosphere that already supplies the material*, which is strength S2 at most and S1 in most readings. Abiogenesis in the strong sense is not reached by anything in the table, and clue 4.3 is about two lineages of cells, both of which descend from a common ancestor.
 
 And *forced* is the hardest class to establish. That a structure is recoverable from a random pool at forty nucleotides says nothing about four hundred, which is the gap Q-042 measures. The honest default for every row is **unmeasured**.
+
+#### The table completed and the classes placed, from the records (version 5.149)
+
+All four steps of this question, done from what the repository holds and from nothing fetched. Every class below is this project's placing; the Caveat's rule was followed, that the default for a row is *unmeasured*.
+
+| Shared feature | Class | The entry it rests on, and how far its source was read | Whose statement |
+| --- | --- | --- | --- |
+| The bases of DNA and RNA | **unmeasured.** Shown to form without life; not shown that others do not form as readily | clue 12.4, `glavin2025`, abstract; found | the finding is the source's, the class this paper's |
+| Polymers forming at all | **unmeasured.** Shown once, on one kind of rock glass, and disputed | clue 1.6, `jerome2022`, abstract; found in part | the same |
+| Short functional folds | **unmeasured.** One motif recovered from random sequence; a pool is counted to hold a run of 21 to 30 fixed positions, which is a computation | clue 12.1, `salehiashtiani2001`, abstract; found. `analysis/pool_arithmetic.py` | the finding is the source's; the count and the class are this paper's |
+| One handedness | **contingent.** The other hand forms and is copied | clue 12.4: the chiral amino acids of the sample were "racemic or nearly so", and the handedness of life "may not be due to bias in prebiotic molecules delivered by impacts" (abstract). `mirrorimagepcr`, full text | the sources' |
+| The genetic code | **contingent.** Variants exist in over 30 lineages | clue 4.4, `shulgina2021`, full text; found. That every variant derives from the standard code is that clue's standard explanation, and no sentence of a source read has been set against it (version 5.137). Clue 12.5, abstracts, certainty C | the count is the source's; the derivation is unverified here, and how hard anyone looked for another is Q-041 |
+| The machinery that reads the code | **contingent** in this question's sense, that its presence is evidence of descent; no alternative is known | Section 10.3: "The universal genes of living cells are related to each other by descent." No clue is cited there | this paper's sentence, with no entry behind it |
+| The machinery that copies DNA | **contingent.** Two unrelated versions exist | clue 4.3, `leipe1999`, abstract; found: the replication of double-stranded DNA "evolved independently in the bacterial and archaeal/eukaryotic lineages" | the source's |
+
+**The count.** Of seven features none is placed as forced. Three are shown to be available without life and are unmeasured beyond that; four are contingent, of which one rests on a sentence of this paper with no entry behind it.
+
+**For each contingent feature, what a second beginning doing it differently would look like, and what would see it.**
+
+- *One handedness.* Polymers of the mirror-image units. Nothing in data already held would show them, because sequencing reads one hand only (clue 6.1). Step 8 of the programme, the calibration of the blind spot, and the chiral measurement that Q-006 holds as a step and nobody has reported.
+- *The genetic code.* A genome whose genes make sense only under a code that cannot be reached from the standard one by reassigning codons. In data already held it would lie among the coherent sequence with no hallmark genes that step 7 screens for; step 5 maps departures from the standard code. Whether the methods that infer a code could see one in a genome with no recognisable protein is Q-041.
+- *The machinery that reads the code.* A lineage with no ribosomal genes of the known family. Step 7, which asks for sequence "with no ribosomal, universal or viral hallmark genes and no structural relatives".
+- *The machinery that copies DNA.* It already exists in two unrelated versions inside one descent. A third would be a replicative polymerase related to neither. Step 6, the census of core systems in two unrelated versions, which is Q-048.
+
+**The consequence, where the paper argues from likeness.** Section 15.2's table now has a source for each row or is marked as the authors' judgement, and one of its rows is corrected: it cited clue 12.6 for two lineages reaching a small genome independently, which that clue withdrew in version 5.77. Section 16.5 says that a new system "looks like a poorly known relative". By this table that holds for its building blocks and its short folds and no further, and Section 16.5 now says so.
 
 ### Q-041 · How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?
 

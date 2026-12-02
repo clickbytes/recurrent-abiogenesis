@@ -31,7 +31,7 @@ Whatever arises without a ribosome is called a virus, a viroid, a plasmid, a pri
 
 ### 16.5 It resembles what exists
 
-If chemistry channels each origin toward the same building blocks and the same small set of folds, as Line 12 argues, a new system looks like a poorly known relative and is missed by any search for something alien.
+If chemistry channels each origin toward the same building blocks and the same small set of folds, as Line 12 argues, a new system looks like a poorly known relative and is missed by any search for something alien. **Narrowed in version 5.149 (question Q-040).** By the paper's own records this holds for the building blocks and for folds of tens of nucleotides, and no further. Nothing held shows one handedness, the genetic code or the machinery that reads it to be forced by chemistry: the other hand forms and is copied in the laboratory, the code has variants, and the machinery is inherited. A new system would share those only by taking them from the life around it. Without that it would look like a relative in its chemistry and like nothing known in its genes, which is what step 7 of the programme searches for.
 
 ### 16.6 Two mechanisms behind the single tree
 

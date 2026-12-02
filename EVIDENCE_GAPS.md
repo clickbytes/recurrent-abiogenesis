@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **36 questions are open**, with 124 of their 175 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 22 need public data alone.
+- **35 questions are open**, with 120 of their 171 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 21 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 36 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 35 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 36 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 11 |
-| data | public data, published literature, or this repository itself | 22 | 75 |
+| data | public data, published literature, or this repository itself | 21 | 71 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -103,7 +103,7 @@ The 36 open questions, by the first thing each needs. A question is listed once,
 - Closes when: A spike-in of a defined mirror-image polymer into a real sample, recording the pipeline stage at which it disappears.
 - Not done:
   - Spike-in through a standard pipeline
-  - Chiral measurement on an environmental polymer fraction
+  - Chiral measurement on an environmental polymer fraction (this is the measurement the handedness row of Q-040 needs: of seven features shared by all known life, one handedness is one of the four placed as contingent in version 5.149, and nothing held would…
   - The same added polymer followed in time in natural water, beside an ordinary polymer of the same length: whether what is not of the common chemistry is eaten at all. The reading of Q-033 by removal assumes that it is, and nothing held here has measured it…
 
 **Q-007. Is there any detector that does not assume the answer?** (also needs data)
@@ -335,15 +335,6 @@ The 36 open questions, by the first thing each needs. A question is listed once,
   - The test run on the chosen group, and the result recorded whichever way it comes out
   - The consequence stated for clues 12.1, 12.2 and 12.7 if the likeness proves nested
   - Whether the published work on the group already reports it: `lee2023` built clusters and no tree, and whether it tested nestedness inside a cluster was not read
-
-**Q-040. Which features shared by all known life follow from chemistry, and which are inherited?**
-
-- Closes when: Each shared feature placed in one of three classes, with the source that places it: - forced: a second beginning in this biosphere would arrive at it, and its presence is no evidence of descent - contingent: alternatives exist or are demonstrated, so its presence is evidence of descent - unmeasured: no experiment separates the two, with what would And then…
-- Not done:
-  - The table above completed from the records, every cell citing an entry, and marked where the cell is this paper's inference
-  - For each feature in the contingent class: what a second beginning doing it differently would look like in data already held, and which step of the programme would see it
-  - Section 15.2's table given a source per row, or marked as the authors' judgement
-  - The handedness row carried into Q-006 as the measurement it needs: an enantiomeric measurement on an environmental polymer fraction, which Q-006 holds as a step and nobody has reported
 
 **Q-041. How hard has anyone looked for a genetic code that does not derive from the standard one, and could the search have found it?**
 
@@ -627,7 +618,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 36 of the 36 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 5 questions: Q-030, Q-039, Q-043, Q-045, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 35 of the 35 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. An outcome has been recorded against the forecast of 6 questions: Q-030, Q-039, Q-040, Q-043, Q-045, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 
