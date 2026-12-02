@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.188
+
+| Change | Cut |
+| --- | --- |
+| The speed of the cohort read through the cloud copy is corrected in the working list: the first five minutes at ten runs at a time had looked like one run a minute, and over the next 38 minutes it was about three a minute, 155 of 762 runs done by 13:55 with no failure line. It should take about three hours more. Nothing counted, no kept read opened | neutral |
+
 #### Version 5.187
 
 | Change | Cut |
@@ -2597,7 +2603,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 | Access | **Q-034** Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity? | -- |
 
-13 of the 29 live questions need data alone. The 14 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
+14 of the 29 live questions need data alone. The 14 above need an instrument, a season or access. A further 1 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -4415,7 +4421,7 @@ The audit is kept whole at `sources/audit/cis-trans-2026-11-30.md`, with every q
 
 ### Q-029 · Does conditional replication make this paper's category of an origin event incoherent?
 
-**Status:** open · **Needs:** data, author · **Threads:** T-11, T-13
+**Status:** open · **Needs:** data · **Threads:** T-11, T-13
 
 #### The question
 
@@ -4480,7 +4486,7 @@ D-0022 joins it up. Every record states which meaning it reaches, the test has a
 
 So the answer to the question as asked is: an event is the permitting of an old capacity when it reaches the third meaning and no further, and the paper now has a field that says so per record.
 
-#### What is left, and it is the author's
+#### The scope choice as it stood before D-0043
 
 One question, and it is about scope rather than evidence, which makes it answerable.
 
@@ -4498,7 +4504,7 @@ The paper currently claims the fourth and holds material at the second and third
 
 #### Steps added in version 4.3
 
-- [ ] [decide] Third meaning or fourth: see the table above
+- [x] [decide] Third meaning or fourth: author choice recorded in D-0043
 - ~~Obtain Miller, Ingmer and Cohen 1995 in full~~ (the first step of the section above; counted once from version 5.4.5)
 - ~~Record what each record's replication is conditional on~~ (the fourth step of the section above; counted once from version 5.4.5)
 - [ ] Build the negative control set: things that pass parts 1 to 3 and are known not to be beginnings
@@ -4549,6 +4555,10 @@ The full text is listed as free (PubMed Central, PMC177259) and was not reached.
 | The open-access service of PubMed Central | 404: the article is free and not in the open-access set |
 
 A person with a browser can open it. What the step still wants from it is what the abstract does not give: how replication of the fragment was shown, and what was done to exclude a copy of the whole plasmid.
+
+#### Author choice, 2 December 2026
+
+The approved author plan resolves the scope choice (D-0043). *Steps towards life* is the lead article for development and publication. It asks which step each case reaches in the unit actually observed and which measurement would establish the next step. It is not recast as a claim about the third meaning of *new*, and it does not claim evidence for the fourth. *Recurrent Abiogenesis on Earth* keeps its title and strong question as a separate account of the research programme. The existing output paths, shared register, and evidentiary rules remain unchanged. The question stays open for the outstanding source and data work above.
 
 ### Q-030 · Should what was never done be a kind of record, and what else is the structure failing to hold?
 
@@ -5749,6 +5759,31 @@ The observation is the same in kind for every row, because D-0031 fixes it: the 
 **What the table shows about the question.** For the natural objects the record names nothing that would supply the missing capacity, in any row. That is the content of the article's statement that the classification has listed objects and no candidate, set out object by object: none of them is called a precursor here, and this table is what would have to be filled before one could be.
 
 **What it is not.** It is a proposal by the party that argues the hypothesis and was not made with anyone who works on these objects. A column that says *the record names none* reports this repository and not the literature.
+
+#### Blind review inputs
+
+Use the names and order of *The table as it stands*, the table rendered in Section 2 of *Steps towards life*. The sources below resolve the article's source trail to primary studies or data. The grader exposes only the first two columns in the worksheet. The unit and stage are the authors' readings for the separate key, not independent review results. A model's construction is recorded separately from formation in nature.
+
+| Case | Sources for the reader | Authors' observation unit | Authors' stage assessment |
+| --- | --- | --- | --- |
+| Marine microgels and transparent exopolymer particles | [Chin et al. (1998)](https://doi.org/10.1038/35345) | Seawater preparation and its gel population | Formation |
+| Aster-like nanoparticles | [Colombet et al. (2019)](https://doi.org/10.3389/fmicb.2019.02376) | Imaged particles and environmental particle counts | Formation reported in the article's table. The particle producer was not resolved by the cited observation. |
+| Vesicles shed by cells | [Biller et al. (2014)](https://doi.org/10.1126/science.1243457) | Vesicles and their producing cells | Formation as cell products |
+| Mineral-organic particles in incubated natural water | [Wu et al. (2016)](https://doi.org/10.1038/srep28817) | Incubated water samples and their particles | Formation |
+| Nanobacteria, mineral and fetuin particles | [Martel and Young (2008)](https://doi.org/10.1073/pnas.0711744105), [Raoult et al. (2008)](https://doi.org/10.1371/journal.ppat.0040041) | Particles and successive bulk transfers | Formation by precipitation |
+| Nanobes of Australian sandstone | [Uwins et al. (1998)](https://doi.org/10.2138/am-1998-11-1242) | Extracted specimens and colonies | No qualifying step. Growth from spores is not parent-free formation. |
+| Structures of a biological soil crust across one rewetting | [Li et al. (2025)](https://doi.org/10.1016/j.xinn.2025.100947) | Labelled structures in fixed crust, imaged twice | No qualifying step. Continued visibility is not turnover. |
+| Particles of lake water | [Reche et al. (2025), with supplements](https://doi.org/10.1007/s10533-025-01284-x) | Vial-level particle-size readings | Formation and reassembly |
+| Fuel-fed droplets | [Tena-Solsona et al. (2018), including Table S3](https://doi.org/10.1038/s41467-018-04488-y) | Droplet phase in a vial, not a tracked droplet | Maintenance as a population, on a model-derived turnover estimate |
+| Droplets carrying supplied DNA that does not copy | [Machatzke et al. (2026)](https://doi.org/10.1038/s41467-026-71024-8) | Constructed droplets in a preparation | Construction and differences in persistence, without quantified carrier turnover |
+| Two-polymer droplets through five cycles of drying and wetting | [Fares et al. (2020)](https://doi.org/10.1038/s41467-020-19184-z) | Preparations at each cycle, not a droplet across cycles | Construction and composition effects, without maintenance of a unit |
+| Droplets in rainwater | [Agrawal et al. (2024)](https://doi.org/10.1126/sciadv.adn9657) | Individual droplets for retention in distilled water, populations for the rainwater fusion test | Retention, not maintenance |
+| A droplet dividing in a heated pore | [Ianeselli et al. (2022), with supplements](https://doi.org/10.1038/s41557-021-00830-y) | Individual division events and separate population averages | Division observed, without measured heredity or maintenance |
+| Vesicle populations in wells, under selection | [Sokolskyi and Baum (2026)](https://doi.org/10.1021/acs.langmuir.6c00275), [Dryad data](https://doi.org/10.5061/dryad.fbg79cp99) | Well, not an individual vesicle | Carriage between wells, not heredity |
+| Carbon-sulphur structures; chemical gardens | [Cosmidis and Templeton (2016)](https://doi.org/10.1038/ncomms12812), [McMahon (2019)](https://doi.org/10.1098/rspb.2019.2410) | Mineral and organic structures in laboratory preparations | Formation, as shape controls |
+| A prion-like state of yeast | [Brown and Lindquist (2009)](https://doi.org/10.1101/gad.1839109), [Jarosz et al. (2014)](https://doi.org/10.1016/j.cell.2014.07.025) | Protein-associated state in an existing yeast lineage | Heredity of a state, without a lineage or upkeep of its own |
+
+The standalone worksheet is at `review/steps/worksheet.md`. It is prepared for handoff, not sent. Whole-project records, including this question, carry the authors' readings and are not part of the blind package.
 
 ### Q-037 · When the catalogue of viruses and small replicators is revised, does it divide what it had joined, or join what it had divided, and at which rank?
 

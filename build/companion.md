@@ -1,8 +1,8 @@
 # Steps towards life: where each candidate stops
 
-**The article of the compendium *Recurrent Abiogenesis on Earth*, assembled from its records.** Unpublished and not peer reviewed. It was drafted with an AI system, which also read the sources and wrote the programs; the declarations of the main paper (its Section 29) apply here, and the human authors are responsible for the content. Cite the tag you read; the version is the main paper's.
+**The lead article of the compendium, assembled from its shared research records (D-0043).** Unpublished and not peer reviewed. It was drafted with an AI system, which also read the sources and wrote the programs; the declarations of the research programme (Section 29 of *Recurrent Abiogenesis on Earth*) apply here, and the human authors are responsible for the content. Cite the tag you read. The two texts share the compendium's version.
 
-**What this document is.** The main paper asks whether life is still arising on Earth, and by its own account it has nothing toward the strong reading of that question. On 1 December 2026 its hypothesis was restated in steps (decision D-0035): the first steps towards life are still being taken, and the question for each candidate is at which step it stops. This document is that statement worked through. It gives a classification of candidates by what has been measured in each, a rule for what enters it, the two measurements that exist, and the experiment the classification asks for.
+**What this document is.** For each case, it asks which step towards life was observed, in what unit, and what would demonstrate the next step. It gives a classification by what has been measured in each case, a rule for what enters it, the two quantitative model results, and the measurements the classification calls for. The steps were adopted in D-0035 and are not assumed to be a historical path.
 
 It was first written, in version 4.3, as a companion to the main paper, to state a narrower claim that the records do support: that new units of propagation keep forming out of existing life (decisions D-0021 and D-0023). That claim has not been withdrawn. It is Section 5 here, where it belongs: it is the third step, taken inside life. The companion's full statement of it is Appendix A.
 
@@ -10,15 +10,15 @@ It was first written, in version 4.3, as a companion to the main paper, to state
 
 **It is not a second paper on a branch.** A branch per hypothesis was considered and rejected: the compendium's findings came from its claims being forced through one register and one criterion, and two records with two standards of evidence is the failure its structure exists to prevent.
 
-**The main paper keeps its title and its question.** The author decided that in version 5.60, and nothing here reaches that decision. This document is the one a reader is given first, because it is short, and because it makes a claim that can fail.
+**The research programme keeps its title and its question.** *Recurrent Abiogenesis on Earth* remains a separate record of whether hereditary systems could still arise independently on Earth. The author chose *Steps towards life* as the article to develop without changing the stronger question or either document's evidentiary rules (D-0043).
 
 ## Abstract
 
-Whether life still arises on Earth cannot now be answered in its strong form: no hereditary system has been seen to arise from matter that was never alive, in nature or in a laboratory. We restate the question in steps and ask of each candidate where it stops. The steps are formation with no parent of its kind, the keeping of a property while the object's material is replaced, the passing of a difference to descendants, and a lineage. Each of the two middle steps has a weak form that almost anything passes, retention and carriage, and a strong form with a number: the time a property lasts over the time the material stays, and the resemblance of relatives against the generations back to their common ancestor. An object is listed when it forms with no parent of its kind. It is a candidate when one strong form is measured in it. It is a candidate for a beginning only when both are measured in the same object in one experiment.
+Which step towards life has been observed in each case, and what measurement would show the next? We classify sixteen cases by formation without a parent of the same kind, maintenance through replacement of material, heredity of a difference, and reproduction with descent. The two middle steps require more than retention of material or carriage of a difference by the material passed on. For each case we distinguish the unit measured from the object the result might otherwise be taken to describe.
 
-Sixteen rows from two collections are classified. For none of eight natural objects has anything beyond formation been measured, and none has a recorded genealogy. Two laboratory models carry a measurement; the papers behind both were read in full and their numbers recomputed or reanalysed. Droplets fed with a chemical fuel outlast their material at least 2 to 3.5 times in three hours, as the droplets of a vial and not as a droplet that was followed, and on a constant that was fitted and not measured. Populations of vesicles under selection pass on a third to a half of a difference at each transfer, about the fraction of the volume moved. The resemblance of two wells is gone two transfers back in twelve series, and with the material handed over held fixed a donor tells nothing more about its recipient. A selected line's lead therefore has a ceiling, *S b / (1 - b)*, of the size observed. The only heredity in the table is inside a living cell.
+None of the eight natural cases reaches maintenance or heredity, and none has a recorded genealogy. In a laboratory model, the fuel-fed droplet phase of a vial persists through an estimated 2 to 3.5 replacements of its material over three hours, on assumptions that include a fitted solubility. That is a population estimate, not the history of one droplet. In a second model, a well receives a third to a half of its donor well's difference, about the fraction of volume transferred. Resemblance is gone two transfers back in twelve series, and the test that holds the transferred material fixed finds no additional donor effect. This measures carriage between wells, not heredity of vesicles. The only demonstrated heredity in the table is a state transmitted within a living lineage.
 
-No row holds both strong forms, and no row holds either in a single object that was followed. In nature today the classification has listed objects and no candidate. That is a statement about measurements not made, and it names the two that would make one.
+For a natural object, the missing measurement is a property tracked in the same identified object through measured turnover. To test heredity as well, the experiment must follow its descendants and distinguish a difference rebuilt in new material from material carried over. None of the cases shows both in the same object. The classification identifies what to measure next, not an independent origin of life.
 
 ## 1. The question, in steps
 
@@ -310,7 +310,9 @@ The claim of Section 5 has a quantity of its own: the rate at which an ordinary 
 
 ## 8. How the three statements stand, and what the steps cost
 
-The compendium now holds three statements. This section sets them side by side, because the choice between them is the author's and is easier to make with all three in view.
+Which step was observed, and what would show the next? For the natural cases the table reaches at most formation. The missing measurement for maintenance is a property of the same identified object before and after measured replacement of its material. To show heredity, descendants also have to be identified and tested for a difference rebuilt rather than carried over. The laboratory droplet result concerns the droplet phase in a vial, not a single tracked droplet. The vesicle result concerns what wells receive at transfer, not what an individual vesicle passes to descendants.
+
+The author chose this classification as the lead article (D-0043). The other two statements remain distinct questions in the same research programme, not conclusions of the classification.
 
 ### 8.1 Three statements side by side
 
@@ -332,11 +334,11 @@ The compendium now holds three statements. This section sets them side by side, 
 
 **It keeps the question.** Whether life is still arising from non-living matter is a better question than whether new units of propagation keep forming, and the second is nearer to being already answered by everyone who has studied satellites. The steps do not retreat to the second. They keep the first and say how far any object has been shown to go toward it: for natural objects, one step.
 
-**And nothing forces a choice.** The main paper's position is coherent as it stands: a question worth asking, no evidence for it, and a documented account of why the evidence is so hard to get, including the impossibility of telling a beginning from an arrival, the arithmetic showing that published searches are orders of magnitude too small, and its own retractions. That is a result about method, and it does not need the claim to be true.
+**The choice is about the lead text, not the evidence.** The separate programme records why independent origin is difficult to establish, including the problem of telling a beginning from an arrival, the arithmetic showing that published searches are orders of magnitude too small, and its own retractions. Those are results about method. They do not require the strong claim to be true.
 
 ### 8.3 What this document is for
 
-Three things, none of which requires choosing it over the others.
+The classification gives each observation a next test without transferring evidence between claims.
 
 It stops one statement from borrowing another's evidence. Before version 4.3 the register's laboratory records were read as supporting the title. They do not, and each now says which meaning of *new* it reaches. In the same way, a droplet that outlasts its material is not evidence for heredity, and a population that carries a difference is not evidence for maintenance.
 

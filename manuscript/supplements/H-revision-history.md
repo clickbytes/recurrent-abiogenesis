@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.188
+
+| Change | Cut |
+| --- | --- |
+| The speed of the cohort read through the cloud copy is corrected in the working list: the first five minutes at ten runs at a time had looked like one run a minute, and over the next 38 minutes it was about three a minute, 155 of 762 runs done by 13:55 with no failure line. It should take about three hours more. Nothing counted, no kept read opened | neutral |
+
 #### Version 5.187
 
 | Change | Cut |

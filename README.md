@@ -25,9 +25,9 @@ Python 3 and the standard library. There is no pandoc, LaTeX, quarto or make her
 | [`build/BRIEF.md`](build/BRIEF.md) | **the whole state of the project as one pasteable brief, generated** — what it holds, what it has already killed, and what it needs. Start here if you are auditing it |
 | [`EVIDENCE_GAPS.md`](EVIDENCE_GAPS.md) | **what is lacking, generated**: what the case does not show, the work never performed, the sources not read in full, and every way a result here may be inexact, with whether it was ever looked for (D-0036) |
 
-Start with the abstract. It states the claim, then the results that run against it, which now outnumber what supports it: **no origin has been observed, no rate measured and no bound set**, and the abstract says so.
+Start with [*Steps towards life*](build/companion.md), the lead article (D-0043). It classifies sixteen cases by the step observed, the unit actually measured and the observation missing for the next step. A vessel-level result is not a trace of an individual object. The [blind worksheet](review/steps/worksheet.md) is prepared for independent review, but has not been sent.
 
-Then read [`build/companion.md`](build/companion.md), which is the article and is short. It asks the question in steps, classifies sixteen candidates by what has been measured in each, and finds listed objects and no candidate in nature (D-0035). The register was joined to the paper's own taxonomy of novelty in v4.3, and **no record reaches the meaning of *new* that the title claims** while six reach weaker ones. The companion states the claim those six do support, from the same records, so the two can be judged separately. Which of them is the paper is an open decision, with its costs in `questions/Q-029.md`.
+[*Recurrent Abiogenesis on Earth*](build/paper.md) remains the separate record of the research programme. Its abstract states the stronger question and the results that run against it. **No independent origin has been observed, no rate of origin measured and no bound set.** Both texts use the same register and evidence standard.
 
 ## First set-up of a clone
 

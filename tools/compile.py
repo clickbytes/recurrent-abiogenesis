@@ -258,8 +258,15 @@ def main(argv):
                                                  nov.get("unit", 0) + nov.get("state", 0)),
         "| A measurement in reach | no | yes, unmade |",
         "",
-        "Which of them is the paper is an open decision, in `questions/Q-029.md`. "
-        "**No result may be credited to both** (D-0021).",
+        "D-0043 records the author's choice in `questions/Q-029.md`: "
+        "*Steps towards life* (`build/companion.md`) is the lead article. "
+        "`build/paper.md` remains the separate research programme. "
+        "**No result may be credited to both claims** (D-0021).",
+        "",
+        "The article asks which step each case reaches at the unit actually observed "
+        "and what measurement is missing for the next step. The blind Q-036 worksheet "
+        "(`python life.py grader --steps`) is prepared, not sent. The author key and "
+        "the separate blind register grader are not part of that handoff.",
     ]
 
     # ── decisions ────────────────────────────────────────────────────

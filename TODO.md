@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.187**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.188**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -10,12 +10,18 @@ Three kinds of item, marked throughout:
 
 ---
 
+## Lead article and blind review (D-0043)
+
+- **[done]** The author selected *Steps towards life* for development and publication preparation. The other manuscript remains the separate record of the research programme.
+- **[ready, not sent]** The [sixteen-case worksheet](review/steps/worksheet.md) is ready to hand off without the [author key](review/steps-author-key.md). The independent classification and the original register's independent grading are both still outstanding.
+- **[next study, provisional until independent review]** Start with the existing natural marine microgel case. The [source audit and measurement gap](research/functional-memory/reports/k02-single-gel-renewal.md#next-study-after-the-steps-classification--2026-12-02) distinguish bulk exchange from measured constituent replacement on the same gel and identify the missing parent–offspring record. No new formation row was added.
+
 ## Stopped here, and what was left half done (version 5.187)
 
 Written on 2 December 2026 on the author's instruction to finish what could be finished, bring every document up to date, push, and put into this file whatever was left or interrupted. It takes precedence over the older block below it where the two differ.
 
 **A. Running when this was written: the read of the whole cohort (Q-001).** At 13:18 on 2 December 2026: 46 runs finished by the cloud road, 61 markers of finished files in all (the earlier files of the archive's own road included), 0 failures since the last corrected restart, 10 runs in flight. The work folder is `D:/Temp/cohort-work` (outside the repository), the kept reads go to `analysis/obelisk-appearance/reads-cohort/matching/`, which a line in `.git/info/exclude` keeps out of commits until the fetch is finished.
-- **The speed is not known well enough to promise a time.** At six runs at a time it did 2.6 runs a minute; at ten, over the five minutes after the restart, it did about one a minute, which would be twelve hours for what is left. Measure it before trusting either: `ls D:/Temp/cohort-work/*_sra.done | wc -l` twice, five minutes apart.
+- **The speed, measured.** At six runs at a time it did 2.6 runs a minute. At ten it did about one a minute over the first five minutes after the restart, and then, between 13:17 and 13:55 on 2 December, 115 runs in 38 minutes, **about three a minute, with no failure line**. At that speed what is left from 155 of 762 runs takes about three hours. Measure it again before trusting it: `ls D:/Temp/cohort-work/*_sra.done | wc -l` twice, five minutes apart. **Corrected in version 5.188:** this bullet first said that no time could be promised and that six was the safe number; ten has run for forty minutes without a failure.
 - **To see how it goes without breaking the design,** count the markers and read only the failure lines: `grep "FAILED" D:/Temp/cohort-work/progress.log`. **Do not read the other lines of the log or open a kept read** before the count is made; the lines of the archive's own road say how many bytes a file kept, and the design of version 5.180 was committed before either was looked at.
 - **If it stopped** (the machine was shut down, or the session closed), run the same command again; a finished run is skipped: `python analysis/obelisk_fetch_count.py --element both --source sra --workers 6 --work D:/Temp/cohort-work --metatranscriptomes`. Six is the safe number; ten may be limited by the processor and the network together and was not shown to be faster. The archive's own road (`--source ena`) stays the default and is forty times slower.
 - **Runs that fail** are named in the failure lines with the reason. A run with no free SRA file is retried by the archive's road, with `--source ena` and its accession on the command line.

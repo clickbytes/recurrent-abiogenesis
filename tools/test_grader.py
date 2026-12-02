@@ -11,6 +11,8 @@ Run after touching tools/grader.py.   python tools/test_grader.py
 """
 import copy
 import os
+import re
+import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -59,6 +61,38 @@ def main():
     case("four levels are read from Section 1.4", len(levels) == 4 and [n for n, _, _ in levels] == ["1", "2", "3", "4"])
     case("four meanings of new, without the sentence after them", len(meanings) == 4 and all("Conflating" not in s for _, s in meanings))
     case("at least eight signatures are read from Supplement D.1", len(sigs) >= 8)
+
+    cases = grader.steps_cases()
+    steps = grader.steps_sheet(cases)
+    step_key = grader.steps_key(cases)
+    from assemble import assemble
+    article, _, _ = assemble(os.path.join("manuscript", "companion"))
+    current_table = article.split("### 2.2 The table", 1)[1].split("### 2.3 What it says", 1)[0]
+    article_names = [row[0] for row in grader._table_rows(current_table[current_table.index("| Candidate") :].strip(), 7)]
+    case("the steps worksheet follows the 16 article cases in order",
+         re.findall(r"^## \d{2}\. (.+)$", steps, re.M) == article_names and len(article_names) == 16)
+    case("each case has primary sources and all four empty answer fields",
+         steps.count("\nSources: ") == 16 and
+         all(steps.count("\n- " + field) == 16 for field in
+             ("Observation unit:", "Stage assessment", "Justification and source location:",
+              "Missing measurement for the next step:")) and steps.count("____________________") == 64)
+    marked_cases = [(name, sources, *SENTINELS) for name, sources, *_ in cases]
+    case("steps worksheet is blind to unit, stage and entry rule",
+         steps == grader.steps_sheet(marked_cases) and not leaks(grader.steps_sheet(marked_cases)))
+    case("steps key contains the marked grades", leaks(grader.steps_key(marked_cases)) == list(SENTINELS))
+    case("saved reviewer package and separate key match their generators",
+         all(atoms.read_text(os.path.join(grader.ROOT, path)) == expected for path, expected in
+             ((grader.WORKSHEET_PATH, steps), (grader.STEPS_KEY_PATH, step_key))))
+
+    def cli(*args):
+        return subprocess.check_output(
+            [sys.executable, os.path.join(grader.ROOT, "life.py"), "grader", *args],
+            encoding="utf-8")
+
+    case("legacy grader CLI still prints its original sheet and key",
+         cli() == text and cli("--key") == grader.key())
+    case("steps CLI prints only the selected steps output",
+         cli("--steps") == steps and cli("--steps", "--key") == step_key)
 
     print("\n%d case(s) failed." % bad if bad else "\nAll cases passed.")
     return 1 if bad else 0
