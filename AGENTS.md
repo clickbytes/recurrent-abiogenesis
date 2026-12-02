@@ -11,10 +11,10 @@ The working conventions are [CLAUDE.md](CLAUDE.md), whatever agent or person you
 | `research/<name>`, `integration/unify-research` | one auxiliary track each, permanent | continue a track on its own branch; keep its remote branch after it has been brought into `next` |
 
 - **Push no version tag, ever.** The pipeline sets it when `next` is merged.
-- **Bring a research branch into `next`, never into `master`.** After the merge run `python build.py` and commit what it regenerates; never join `README.md`, `TODO.md`, `OPEN_QUESTIONS.md`, `EVIDENCE_GAPS.md` or anything under `build/` by hand.
-- **A research branch carries no version number.** The version line of the paper and the rows of Supplement H are written on `next`, by one agent at a time, by the skill `version-bump`. `python tools/release.py --decide` says whether a change needs a version: one that leaves the paper, its supplements and the lead article as they were needs none.
+- **Bring a research branch into `next`, never into `master`.** After the merge run `python build.py` and commit what it regenerates; never join `README.md`, `TODO.md`, `OPEN_QUESTIONS.md`, `EVIDENCE_GAPS.md` or anything under `build/` by hand. Where those files conflict, take either side, resolve the conflicts in the sources (records, manuscript, code), then build; if the build fails, the sources are not yet right, and the validator names the file.
+- **A research branch carries no version number.** The version line of the paper and the rows of Supplement H are written on `next`, by one agent at a time, by the skill `version-bump`. `python tools/release.py --decide` says whether a change needs a version: one that leaves the paper, its supplements and the lead article as they were needs none. **Every record shows in the supplements, so a branch that changes a question, a clue, a register record or the manuscript needs a version when it enters `next`**: say what changed and which way it cut, so that whoever closes the version can write the rows; a branch that adds only scripts, data and results beside them needs none.
 - **Before a commit** `python build.py --check`; **before a version** `python build.py --test`.
-- Push every completed change to its branch and verify that the remote branch points to the local commit. Follow the repository identity check before committing and pushing.
+- Push every completed change to its branch and verify that the remote branch points to the local commit. Run the repository identity check, `repo-check.ps1`, before a commit that will be pushed; `git rev-parse HEAD` and `git ls-remote origin <branch>` give the two commits to compare.
 
 ## Several checkouts
 
