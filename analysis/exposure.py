@@ -173,6 +173,32 @@ def longest_wait(half_life_h, brood):
 
 BROODS = (2, 10, 100, 1000)
 
+# Half-lives found by the literature pass of Q-033 (version 5.158), each read as an abstract and no further.
+# In hours. Two are given by their source as a rate constant per day and turned into a half-life here, ln 2 / k.
+# Turnover times, which several abstracts give in place of a half-life, are not in this list.
+FOUND = (("RNA of an eel in a tank, shortest", 4.5),
+         ("RNA of an eel in a tank, longest", 16.0),
+         ("DNA of a small mammal in water", 7.3 * 24),
+         ("DNA fragments in soil, fastest site", math.log(2) / 0.16 * 24),
+         ("DNA fragments in soil, slowest site", math.log(2) / 0.05 * 24),
+         ("DNA of a small mammal on a sheltered surface", 276.0 * 24))
+
+
+def found_table():
+    out = ["The same for the half-lives a literature pass found, each read as an abstract",
+           "-" * 74,
+           "  %-46s %10s %9s %10s" % ("setting", "half-life", "b = 2", "b = 1000"),
+           "  %-46s %10s %9s %10s" % ("", "days", "days", "days")]
+    for label, h in FOUND:
+        out.append("  %-46s %10.2f %9.2f %10.1f" % (label, h / 24.0, longest_wait(h, 2) / 24.0, longest_wait(h, 1000) / 24.0))
+    out += ["",
+            "  None is of free nucleic acid in sediment: no abstract found gives one, and",
+            "  the one study that sampled sediment reports that decay there did not follow",
+            "  a single rate. The longest wait any of these allows is %.1f years, for a" % (longest_wait(FOUND[-1][1], 1000) / 24.0 / 365.25),
+            "  thousand copies on a sheltered surface inside a nest box.",
+            ]
+    return "\n".join(out)
+
 
 def wait_table():
     out = ["How rarely a thing can copy itself and still persist",
@@ -249,6 +275,8 @@ def main(argv):
     out.append(q_table())
     out.append("")
     out.append(wait_table())
+    out.append("")
+    out.append(found_table())
     out.append("")
     for c in CASES:
         out.append(report(**c))

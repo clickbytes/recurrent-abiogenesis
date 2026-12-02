@@ -47,3 +47,5 @@ The API was reached after page fetches of the same articles had failed behind br
 `q044-2026-12-02.json` holds the five queries of the literature pass of Q-044, fixed and committed in version 5.152 before any was sent, with the number of records each finds and the first 25 of each as received on 2 December 2026: 83 different records, restricted to journals. Twenty-eight abstracts were read whole for version 5.153; sixteen are quoted in Q-044.
 
 `parks2018-2026-12-02.json` holds the two records Europe PMC returned on 2 December 2026 for the paper that introduced the Genome Taxonomy Database, the journal article and its preprint, with their abstracts as received (version 5.154, question Q-037).
+
+`q033-2026-12-02.json` and `q033-cited-2026-12-02.json` hold the two runs of the literature pass of Q-033 (version 5.158) on 2 December 2026: five queries fixed before any was run, the first 15 records of each as received; and four of the same queries sent again with the records ordered by citations, after the first run had returned mostly the newest records. 114 different records between them. Seven abstracts were read whole and are quoted in Q-033.

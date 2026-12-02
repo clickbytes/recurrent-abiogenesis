@@ -1,0 +1,863 @@
+{
+  "date": "2026-12-02",
+  "service": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "page_size": 15,
+  "restricted_to": "SRC:MED",
+  "queries": [
+    {
+      "query": "\"extracellular DNA\" AND sediment AND (\"half-life\" OR \"degradation rate\" OR turnover)",
+      "hit_count": 261,
+      "records": [
+        {
+          "title": "Substrate-Dependent Variation in Environmental DNA Persistence and Degradation From a Small Mammal.",
+          "authors": "Guthrie AM, Cooper CE, Bateman PW, van der Heyde M, Allentoft ME, Nevill P.",
+          "journal": "Molecular ecology resources",
+          "year": "2026",
+          "doi": "10.1111/1755-0998.70205",
+          "pmid": "42773627",
+          "pmcid": "PMC13598355",
+          "open_access": "Y",
+          "abstract": "Environmental DNA (eDNA) analyses have been applied to terrestrial environments for over a decade, yet knowledge of the dynamics of eDNA deposition, movement and degradation remains limited. To address this, we conducted a controlled experiment over 1 year to assess the persistence of eDNA from an arboreal mammal across four substrates (water, sediment, sheltered nest-box surfaces, and exposed nest-box surfaces). Environmental DNA deposited by captive individuals was sampled repeatedly following removal of animals and analysed using both species-specific qPCR and metabarcoding. We modelled degradation using quantitative decay, detection probability, and conditional decay frameworks, and applied a random breakage model to estimate theoretical fragment persistence. Decay followed first-order exponential kinetics in water and on nest box surfaces but not in sediment, which exhibited high stochasticity. We observed a large difference in degradation rates between substrates, with exponential decay models revealing half-lives ranging from 7.3 days in water to 276 days on sheltered internal surfaces. Rapid decay in water restricted detections to approximately 77 days, while persistence models predicted that sheltered surfaces could retain detectable DNA for more than 4 years (> 1700 days), indicating the potential for prolonged accumulation of legacy DNA in protected environments. While species-specific qPCR offered higher sensitivity than metabarcoding, both methods had parallel decay patterns. Our findings indicate that substrate selection is a critical decision when designing an eDNA survey, as there is a trade-off between maximising detection probability and maintaining temporal resolution."
+        },
+        {
+          "title": "Environmental DNA in the Ecological Risk Assessment of Water Pollution: Methods, Applications, Challenges, and Future Perspectives.",
+          "authors": "Zhang X, Gong X, Di S, Teng M.",
+          "journal": "Toxics",
+          "year": "2026",
+          "doi": "10.3390/toxics14070644",
+          "pmid": "42515209",
+          "pmcid": "PMC13417742",
+          "open_access": "Y",
+          "abstract": "Water pollution and its ecological consequences have become central concerns in watershed governance and aquatic ecosystem conservation. Conventional ecotoxicological research on water pollution has long relied on physicochemical monitoring, laboratory-based single-species exposure tests, and morphology-based biological surveys. Although these approaches have provided essential support for pollutant identification, toxicity characterization, and environmental standard setting, they remain insufficient for resolving community-level responses, food-web perturbations, and ecosystem degradation under multiple-stressor conditions. Environmental DNA (eDNA) has emerged as a promising molecular tool because it is non-invasive, highly sensitive, high-throughput, and capable of detecting multiple taxa simultaneously. In aquatic systems, eDNA applications have expanded from biodiversity detection to pollution diagnosis, ecological health assessment, restoration monitoring, and early warning of ecological risk, while increasingly being integrated with eRNA, multi-omics approaches, machine learning, hydrological modeling, and ecological network analysis. However, several challenges still constrain its broader application, including incomplete methodological standardization, false-positive and false-negative detections, insufficient reference databases, limited quantitative capacity, scale mismatches caused by transport and mixing, and difficulties in causal attribution. This review synthesizes recent progress in the use of eDNA for water-pollution research, with emphasis on its technical workflow, major application domains, integrative analytical frameworks, and methodological boundaries. More specifically, three main points are highlighted: (1) eDNA is shifting water-pollution research from single-species toxicity characterization toward community- and ecosystem-level ecological interpretation; (2) its greatest value lies in its integrative role at the interface of biodiversity monitoring, ecological risk assessment, and management-oriented decision support; and (3) future progress will depend on improvements in standardization, quantitative inference, regional reference databases, and multi-source data integration. Overall, this review clarifies how eDNA can contribute to more robust, ecologically meaningful, and management-relevant assessment of water pollution."
+        },
+        {
+          "title": "Soil extracellular DNA fragments show variable degradation rates among sequences and environmental conditions.",
+          "authors": "Li T, Zhang S, Wang Z, Huang W, Zhang Z, Wang F, Liu D, Cui X, Che R.",
+          "journal": "eLife",
+          "year": "2026",
+          "doi": "10.7554/elife.110251",
+          "pmid": "42696379",
+          "pmcid": "PMC13544911",
+          "open_access": "Y",
+          "abstract": "While extracellular DNA (eDNA) persistence substantially influences soil microbiome investigations, its degradation kinetics remain poorly quantified. Here, we developed a primer-labeled DNA approach coupled with microcosm incubation to determine the overall and sequence-specific degradation rates of eDNA amplicon fragments across China. We observed substantial variations in the overall degradation rates of extracellular 16S rRNA gene amplicon fragments among the study sites, with degradation rate constants ranging from 0.05 to 0.16 day<sup>-1</sup>. The overall degradation rate constants showed significant correlations with soil moisture content, prokaryotic abundance, prokaryotic community profiles, and mean annual precipitation. The significant influences of moisture content on the overall degradation rates were further verified by a moisture gradient microcosm experiment. The sequence-specific degradation rate constant profiles were additionally correlated with pH, nitrogen content, and mean annual temperature. Furthermore, propidium monoazide-based exclusion of eDNA signals significantly altered soil prokaryotic abundance, richness, and prokaryotic community profiles, and the pool sizes of sequence-specific extracellular 16S rRNA gene amplicon fragments were significantly correlated with their respective degradation rates. This study developed a methodology for determining the overall and sequence-specific degradation rates of eDNA amplicon fragments, highlighting the profound influences of eDNA on soil microbial research and informing the optimization of environmental DNA technologies."
+        },
+        {
+          "title": "Microeukaryotic Diversity and Habitat Structuring in a Desiccating Alkaline Maar Lake (Central Mexico).",
+          "authors": "Moguel B, Cerca M, Sanchez-Sanchez J, Muñoz-Velasco I, Vega-González M, Olmedo-Álvarez G.",
+          "journal": "The Journal of eukaryotic microbiology",
+          "year": "2026",
+          "doi": "10.1111/jeu.70127",
+          "pmid": "42836335",
+          "pmcid": "PMC13639906",
+          "open_access": "Y",
+          "abstract": "Microeukaryotes are important components of microbial food webs in saline and alkaline lakes, yet their diversity and distribution across distinct microhabitats remain poorly understood. We characterized microeukaryotic communities associated with microbialites, microbial mats, hypersaline waters, and sediments in the desiccating maar lake Rincón de Parangueo (central Mexico) using 18S rRNA gene amplicon sequencing. After quality filtering and rarefaction, 417 amplicon sequence variants (ASVs) belonging to 17 eukaryotic phyla were identified. Community composition differed among microhabitats, with mats harboring the highest number of exclusive genera and water containing the fewest. No genus was shared across all four microhabitats. The greatest taxonomic overlap occurred between mats and water, suggesting ecological connectivity between benthic and planktonic environments. Ordination analyses and environmental data indicated strong habitat filtering associated primarily with salinity and conductivity. Co-occurrence network analysis revealed a highly modular community structure (Q = 0.789), with distinct habitat-associated modules and limited connectivity among them. Chlorophyta dominated assemblages, particularly in microbialites and water, whereas Bacillariophyta, Amoebozoa, Discoba, Aphelidiomycota, and Rotifera were present. Recurrent taxa such as Dunaliella and Picocystis occupied central network positions. These results demonstrate strong microhabitat-scale structuring and highlight the importance of fine-scale environmental heterogeneity in shaping diversity within alkaline maar lakes."
+        },
+        {
+          "title": "Stochasticity dominated adaptive assembly of benthic microbiota across oasis-to-desert sections of an arid inland river.",
+          "authors": "Chen Y, Sun Y, Huang R, Li S, Liu Y, Yuan X, Chen X, Li J, Yin L, Ma C, Zhang F.",
+          "journal": "iScience",
+          "year": "2026",
+          "doi": "10.1016/j.isci.2026.117003",
+          "pmid": "42568814",
+          "pmcid": "PMC13448187",
+          "open_access": "Y",
+          "abstract": "Sediment microbial communities in arid inland rivers are important for biogeochemical cycling, but the assembly mechanisms and network responses across the transition from irrigated oases to desert margins remain unclear. We investigated bacterial and fungal communities in Yarkand River sediments along salinity and nutrient gradients using 16S rRNA and ITS sequencing, sediment chemistry, iCAMP null-model analysis, and co-occurrence networks. Downstream increases in electrical conductivity, total nitrogen, and pH were associated with reduced bacterial α-diversity and turnover from nutrient-responsive Pseudomonadota in the oasis midstream to stress-tolerant Chloroflexota and Actinomycetota in the desert downstream. Fungal diversity showed high inter-site variability without a linear decline. Despite strong physicochemical gradients, ecological drift dominated assembly in both kingdoms, while desert networks showed higher connectivity. These findings support a hierarchical assembly model in which salinity filters community composition, but stochastic processes and network densification shape benthic microbiota in arid river sediments."
+        },
+        {
+          "title": "Riverine woodlands as a dynamic source of the marine sedimentary carbon sink.",
+          "authors": "Herzschuh U, Weiß JF, Schild L, Kühn I, Kapsch ML, Zimmermann HH, Stoof-Leichsenring KR, Sachse D, Borchardt D.",
+          "journal": "PNAS nexus",
+          "year": "2026",
+          "doi": "10.1093/pnasnexus/pgag229",
+          "pmid": "42428248",
+          "pmcid": "PMC13347976",
+          "open_access": "Y",
+          "abstract": "Land plants account for a significant proportion of the organic matter found in marine sediments. However, due to methodological limitations, the specific ecosystems and taxa contributing to this carbon sink have largely remained unknown. By leveraging ancient DNA data from marine sediment cores, this perspective article identifies riverine woodlands as key sources of marine sedimentary organic matter. These highly productive ecosystems grow directly along the land-coastal-ocean carbon transport pathway that links the short-term biological with the long-term geological carbon cycle. Furthermore, they are characterized by taxa that are resistant to decay, such as willows in mid-to-high northern latitudes and mangroves in tropical regions. We hypothesize that at the end of the last glaciation, a major negative feedback loop was established, where warmer temperatures caused glacial melt and increased runoff, promoting riverine vegetation growth. This, in turn, enhanced carbon transport into marine sediments, reduced atmospheric CO<sub>2</sub> levels, and ultimately contributed to a cooling effect. The efficiency of organic matter burial was further amplified by the increased mineral supply and high sedimentation rates resulting from the mobilization of widespread unconsolidated glacial sediments. Pollen records and other data suggest that human land use led to the widespread disturbance of riverine woodlands globally in the last few hundred years, likely disrupting this feedback loop under current warming conditions. A comprehensive understanding of the interactions between climate, land use, riverine woodland loss, and marine carbon sinks is urgently needed to guide conservation strategies that aim to enhance this natural carbon capture and storage mechanism."
+        },
+        {
+          "title": "A Multilocus Nanopore eDNA Workflow for Red Algal Diversity Assessment in an Algal Reef System.",
+          "authors": "Fontana S, Chang WR, Liu SL.",
+          "journal": "Ecology and evolution",
+          "year": "2026",
+          "doi": "10.1002/ece3.74209",
+          "pmid": "42638804",
+          "pmcid": "PMC13500228",
+          "open_access": "Y",
+          "abstract": "Environmental DNA (eDNA) metabarcoding is a powerful tool for rapid biodiversity assessment through high-throughput sequencing of taxonomically informative genetic markers. However, the use of multiple high-resolution genetic markers in red algae (Rhodophyta) is often constrained by the short-read capacity of widely used platforms. To bridge this gap, we developed and evaluated a multilocus eDNA workflow optimized for red algal diversity using Oxford Nanopore Technologies (ONT) long-read sequencing. We targeted four genetic regions (<i>rbc</i>L, <i>rpoC1</i>, <i>psb</i>A, and COI-5P) and applied the workflow to one composite water sample and one composite sediment sample per site from two contrasting coastal habitats in northwestern Taiwan: a high-reef algal site (Yongan) primarily concreted by crustose coralline algae (CCA) and a low-reef sand-based site (Potou). The ONT workflow enabled commonly used red algal markers with different amplicon lengths, ranging from approximately 350 to 850 bp, to be sequenced within a single pooled run. This approach simultaneously recovered informative red algal assemblages. Marker comparison showed that although <i>rpoC1</i> yielded the highest OTU (Operational Taxonomic Unit) richness, broad taxonomic and phylogenetic coverage required a multilocus strategy using <i>rbc</i>L, <i>rpoC1</i>, and <i>psb</i>A, whereas COI-5P was not informative for red algal recovery in our pilot workflow. Rarefaction analysis indicated that sequencing depth was sufficient to recover most of the detectable red algal ASVs within most libraries, although low red algal read numbers limited <i>psb</i>A recovery in both Potou libraries, especially in sediment. Our results also highlight a methodological caveat where turf and frondose algae, rather than CCA, dominated the recovered red algal reads. This result may reflect differences in eDNA shedding among different algal growth forms. Overall, our study supports the use of long-read multilocus ONT strategies for future red algal biodiversity surveys, while highlighting the need for marker-specific interpretation, improved reference databases, and calibration against traditional surveys."
+        },
+        {
+          "title": "Getting to the Core of the Matter-Assessing the Role of Replication in Metabarcoding-Based sedaDNA.",
+          "authors": "Baños E, Segura CR, De Boer EJ, Cundy AB, Barrera XT, Nogué S, Holman LE, Rius M.",
+          "journal": "Molecular ecology resources",
+          "year": "2026",
+          "doi": "10.1111/1755-0998.70200",
+          "pmid": "42693766",
+          "pmcid": "PMC13542785",
+          "open_access": "Y",
+          "abstract": "Replication is central to most experimental and sampling designs, increasing inferential power and capturing fine-scale data heterogeneity. However, its importance remains poorly evaluated in some ecological and evolutionary settings. This is the case of metabarcoding studies using DNA recovered from sedimentary archives, in which biological signals integrate ecological information through depositional and burial processes, yet are commonly inferred from a single sediment core per site. Here, we evaluated the effect of different types of replication using sedimentary DNA metabarcoding data from two genetic markers (mitochondrial COI and nuclear 18S) using a nested sampling design. The design included three intertidal sites, three spatially separated sediment cores per site (biological replicates), two sediment horizons per core, and eight PCR (technical) replicates per sediment sample. Variance partitioning showed that site identity and sediment age group together explained > 70% of the variation in beta diversity, indicating that among-site spatial and stratigraphic differences were the dominant drivers of community composition. PERMANOVA likewise identified non-significant effects of biological replication. Among PCR replicates from the same sediment sample, richness varied substantially, whereas Shannon diversity was more consistent. Despite this variability, differences in community composition among technical replicates remained smaller than those associated with biological replication or site identity, indicating a limited influence on broader ecological patterns. Community composition was highly similar among replicate cores within sites, consistent with stratigraphic coherence. These results indicate limited within-site heterogeneity and suggest that, under stratigraphically coherent conditions, increasing biological replication may provide little additional information, whereas enhancing technical replication and stratigraphic resolution can improve ecological inference from sedimentary DNA metabarcoding datasets."
+        },
+        {
+          "title": "Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea.",
+          "authors": "Zheng R, Wang C, Sun C.",
+          "journal": "Nature communications",
+          "year": "2026",
+          "doi": "10.1038/s41467-026-76253-5",
+          "pmid": "42669679",
+          "pmcid": "PMC13526803",
+          "open_access": "Y",
+          "abstract": "The deep sea is home to a vast and largely unexplored microbial biosphere, along with large amounts of complex organic matter (COM). However, the functional capacity of the deep-sea microbiome to metabolize organic matter across diverse regions remains poorly understood. Here, we combine 16S rRNA gene amplicon sequencing, metagenomics, and metatranscriptomics to comprehensively characterize prokaryotic communities across different years (2018 and 2022) and habitats (cold seeps, hydrothermal vents, and seamounts). Our results reveal spatio-temporal community heterogeneity driven by geochemical gradients, alongside a widespread genetic potential for organic matter metabolism. Notably, the PVC (Planctomycetota-Verrucomicrobiota-Chlamydiota) superphylum exhibits extensive polysaccharide degradation capabilities, exemplified by the isolation of Planctomycetota strain WC338 and Lentisphaerota strain WC36 via laminarin enrichment. Growth experiments and transcriptomics confirm their strict laminarin dependence and characterize the underlying catabolic machinery-specifically, the deployment of different glycoside hydrolase (GH) families, which are broadly distributed and prevalent across the PVC superphylum. Furthermore, we demonstrate that laminarin acts as an effective selective substrate for enriching and isolating the deep-sea PVC superphylum bacteria. Collectively, these findings reveal that PVC bacteria-an overlooked group in laminarin degradation-possess specialized adaptations for polysaccharide breakdown and actively participate in laminarin turnover in deep-sea environments."
+        },
+        {
+          "title": "Beyond abundance: an evidence-aware framework for environmental conditioning, surveillance and infection potential in &lt;i&gt;Vibrio vulnificus&lt;/i&gt;.",
+          "authors": "Lewandowski F, Sathsarani N, Khan FA, Niedźwiedzka-Rystwej P.",
+          "journal": "Frontiers in microbiology",
+          "year": "2026",
+          "doi": "10.3389/fmicb.2026.1998627",
+          "pmid": "43041702",
+          "pmcid": "PMC13771636",
+          "open_access": "Y",
+          "abstract": "Increasing coastal-water temperatures, hydrological disturbance and expanding opportunities for human exposure have renewed concern about <i>Vibrio vulnificus</i>. Yet environmental suitability, the presence of species-specific DNA, culturability, cell viability and the ability to initiate infection are different biological propositions. Previous work has already established links among temperature, iron regulation, persistence and host-associated traits; consequently, the novelty of a state-centered perspective cannot rest on these links alone. This critical narrative review evaluates the strength and limitations of evidence across the environmental-to-host continuum and proposes an evidence-aware interpretation framework rather than an unvalidated pathogenicity score. We distinguish ecological compartments from physiological states, examine experimentally supported conditioning of motility, nutrient acquisition and stress responses, and identify the limited evidence that such conditioning persists after host entry or predicts human disease. We further contrast culture, DNA-based detection, membrane-integrity assays, activity-based approaches, phenotyping and sequencing according to the specific inference each can support. A staged surveillance workflow is illustrated with a hypothetical Baltic coastal scenario and explicitly incorporates exposure pathways and host susceptibility. Three testable priorities follow: demonstrating persistent effects of previous environmental exposure under controlled host-like conditions, quantifying phenotype differences independently of strain background and abundance, and testing whether physiological measurements improve prediction beyond conventional environmental and molecular indicators. The immediate contribution is therefore a transparent structure for interpreting discordant observations and designing validation studies, not proof that environmentally primed populations are more infectious."
+        },
+        {
+          "title": "Seasonally and niche-differentiated diversity of active, dormant and dead microbes in coastal waters and surface sediments.",
+          "authors": "Yu Y, Li G, Zhang H, Hu Z, Yu D, Gong J.",
+          "journal": "Communications biology",
+          "year": "2025",
+          "doi": "10.1038/s42003-025-08789-z",
+          "pmid": "41028250",
+          "pmcid": "PMC12484642",
+          "open_access": "Y",
+          "abstract": "Metabarcoding surveys have rarely discriminated metabolically active, dormant, and dead microbes in environmental samples. This study employed a triple metabarcoding approach targeting environmental 16S and 18S rRNA genes and their transcripts to investigate the diversity of these physiologically distinct assemblages in the water column and surface sediments of a tropical coastal region. We found that dead bacteria, archaea, and microeukaryotes (relic DNA) accounted for ≤5% of the planktonic DNA pools but significantly contributed to ASV richness (53%, 50%, and 32%, respectively), while dominating in sediments (44% of sequence, 80% of richness). In viable assemblages, dormant microbes were rarer but enriched richness, particularly in the water (20%, 62%, and 28%, respectively). Collectively, the proportions of microbes in different physiological states exhibited niche-specific and seasonal patterns, primarily driven by pH and temperature. Significant differences in richness and assemblage composition were observed between water, sediment, and seasons for all physiological fractions. Active microbial communities responded to distinct environmental drivers compared to DNA-characterized assemblages, suggesting that DNA-based methods may misidentify factors driving functional diversity in biogeochemical cycles. Dormant taxa exhibited a broader taxonomic distribution than previously recognized, underscoring the need for further research on microbial ecophysiology, function, and biogeography across temporal and spatial scales."
+        },
+        {
+          "title": "Urinary DNA Extraction in Uro-Oncology and Selected Non-Urological Malignancies: A Narrative Review.",
+          "authors": "Tichil BP, Besleaga A, Vica Matei ML, Florea A.",
+          "journal": "Journal of clinical medicine",
+          "year": "2026",
+          "doi": "10.3390/jcm15186943",
+          "pmid": "42795716",
+          "pmcid": "PMC13607306",
+          "open_access": "Y",
+          "abstract": "Urine is an attractive source of tumor-derived DNA because collection is non-invasive, repeatable, and compatible with large-volume or home-based sampling. Urinary DNA comprises biologically distinct fractions, principally cellular DNA from exfoliated cells and urinary cell-free DNA (cfDNA), which may originate from local release within the urinary tract or from transrenal passage of circulating DNA. Consequently, analytical performance is strongly influenced by urine collection, fractionation, stabilization, extraction, and downstream molecular analysis. This narrative review summarizes evidence from 58 studies addressing urinary DNA extraction and its application in oncology. Analytical studies, including experiments using healthy volunteers, synthetic DNA, and controlled laboratory conditions, demonstrate substantial differences between extraction platforms, particularly in the recovery of short and ultrashort cfDNA fragments. These findings establish analytical performance but should not be interpreted as evidence of clinical superiority. Clinical studies have subsequently demonstrated the feasibility of urinary DNA for mutation detection, methylation analysis, copy-number profiling, surveillance, and treatment-response monitoring, with the strongest evidence currently available in urothelial carcinoma. Applications have also been reported in selected non-urological malignancies. However, methodological standardization, prospective clinical validation, inter-laboratory reproducibility, control of biological and clinical confounders, demonstration of clinical utility, and cost-effectiveness remain necessary before urinary DNA analysis can be incorporated routinely into oncological practice."
+        },
+        {
+          "title": "Metagenomics identifies distinct functional and taxonomic profiles between freshwaters and associated sediments in alpine habitats.",
+          "authors": "Gattei A, Vettorazzo S, Pindo M, Salmaso N, Manghi P, Larsen S, Donati C.",
+          "journal": "Environmental microbiome",
+          "year": "2026",
+          "doi": "10.1186/s40793-026-00931-6",
+          "pmid": "42897614",
+          "pmcid": "PMC13679186",
+          "open_access": "Y",
+          "abstract": "<h4>Background</h4>Alpine freshwater habitats are biodiversity hotspots, home to uniquely adapted microbial communities. However, our understanding of how taxonomic composition and metabolic potential of microbial communities varies across habitat type and physiography remains limited.<h4>Results</h4>Using metagenomic sequencing, we examined microbial diversity and functions in sediment and water habitats across a physiographic gradient, including deep and shallow lakes, pasture ponds, ponds and peat bogs. Overall, sediments supported more diverse and even microbial communities. Conversely, waters displayed higher heterogeneity across the physiographic gradient in both taxonomic and functional composition. Notably, water communities from small water bodies, especially peat bogs and ponds, showed comparable diversity to their respective sediment communities, with higher taxonomic richness than aquatic communities from larger water bodies. Sediment microbial communities showed higher functional potential for nitrogen and methane metabolism, a pattern related to the likely anoxic conditions. By contrast, water bodies favored higher potential for carbohydrate metabolism, carbon oxidation and photosynthesis. Lastly, we recovered 496 bacterial and archaeal metagenome-assembled genomes and found that 73% could not be assigned at the species level.<h4>Conclusions</h4>Our findings shed new light on the microbial diversity and metabolic potential of alpine freshwater ecosystems, highlighting the vast and unknown diversity harbored by these fragile alpine ecosystems."
+        },
+        {
+          "title": "Surface sediment microbial communities remain viable, culturable, and metabolically active during sequential heating.",
+          "authors": "Mathes F, Roussel EG, Cragg BA, Weightman AJ, Sass H, Parkes RJ, Webster G.",
+          "journal": "Frontiers in microbiology",
+          "year": "2026",
+          "doi": "10.3389/fmicb.2026.1840877",
+          "pmid": "42358257",
+          "pmcid": "PMC13291160",
+          "open_access": "Y",
+          "abstract": "Marine sediments harbour a vast and diverse microbial biomass, yet it remains unclear how temperate surface sedimentary microbial communities transition to deep hot subsurface conditions. To simulate the effects of increasing temperature stress associated with deep burial, an estuarine surface sediment was sequentially heated from 15 °C to 90 °C over 434 days. Total cell counts increased during the first 210 days (42 °C), while FISH-detectable cells remained relatively constant for the first 56 days (15 °C). Overall culturability increased by one order of magnitude for heterotrophs and sulfate reducers, and by three orders of magnitude for methanogens. Subsequent heating from 42 °C to 90 °C resulted in a progressive decline in cell numbers, viability and culturability; however, culturable cells were detected throughout the experiment, including at the highest temperature (90 °C). Surprisingly, cells sampled at 90 °C were culturable across all incubation temperatures (15-90 °C) suggesting different members of the community were capable to grow across this large temperature range. Radiolabelled substrates were rapidly metabolised at 90 °C (≥1 day). Microbial community analysis demonstrated that with increasing temperature, members of the bacterial class Clostridia, mainly the Caldicoprobacteraceae (22.1%) and Peptococcaceae (10.5%) dominated the community. This study demonstrates that a phylogenetically diverse microbial community, originally adapted to temperate near-surface physicochemical conditions, can undergo functional and compositional restructuring and that certain members can become metabolically active under deep, thermally elevated sedimentary environments. This transition is likely mediated by the activation and selective enrichment of a cryptic thermophilic 'seed bank' present within the community and therefore may represent a mechanism of how deep sediments are inoculated with microbes and how the deep hot biosphere is sustained."
+        },
+        {
+          "title": "Microplastic-Bacteria Interactions: Toxicity, Colonisation, Degradation and Prospects.",
+          "authors": "Lan B, Ye Z, Yu C, Xie Z, Zou K, Jiang M, Hu S, Peng C, Liu J.",
+          "journal": "Environmental microbiology",
+          "year": "2026",
+          "doi": "10.1111/1462-2920.70397",
+          "pmid": "42552255",
+          "pmcid": "PMC13437769",
+          "open_access": "N",
+          "abstract": "Microplastics (MPs) have established complex bidirectional interactions with bacteria, encompassing both mutualism and antagonism. This review advances a unified 'Stress-Habitat-Degradation' triangular model that systematically integrates three interconnected dimensions: (1) MPs-induced biotoxic stress on bacterial communities in water, soil, guts and plant tissues; (2) the plastisphere as a colonisation substrate that enriches pathogens and facilitates ARG spread; and (3) enzymatic biodegradation by functional taxa like Pseudomonas via specific enzymatic pathways. This framework explicitly links microbial community dynamics to functional outcomes, demonstrating that the same MPs-bacteria interplay simultaneously drives toxicity/pathogen enrichment and beneficial degradation. Environmental factors (temperature, oxygen, soil organic matter) profoundly shape these interactions by regulating gene expression and community succession. Crucially, we identify and resolve apparent contradictions-such as differential Gram-positive/Gram-negative responses and conflicting diversity trends-by attributing them to variations in polymer type, particle size, concentration, exposure time, host species and test conditions. Overall, this synthesis provides a critical integration of MPs-bacterial interactions and proposes a novel pollution control strategy centred on these interactions, redefining environmental risk assessment and bioremediation approaches."
+        }
+      ]
+    },
+    {
+      "query": "\"extracellular RNA\" AND (seawater OR sediment OR soil) AND (\"half-life\" OR degradation OR persistence)",
+      "hit_count": 113,
+      "records": [
+        {
+          "title": "Adsorption Mechanisms of RNA on Advanced Porous Materials: Current Status and Future Perspectives in Environmental Remediation and Biosafety.",
+          "authors": "Wasilewska M, Bryś MS, Jaremek M, Kobyłka A, Korcz N, Gil-Kulik P.",
+          "journal": "Materials (Basel, Switzerland)",
+          "year": "2026",
+          "doi": "10.3390/ma19214536",
+          "pmid": "43031010",
+          "pmcid": "PMC13764241",
+          "open_access": "Y",
+          "abstract": "Environmental RNA (eRNA), derived from living organisms, pathogens, and double-stranded RNA (dsRNA)-based biopesticides, is becoming increasingly important in the contexts of environmental monitoring, biosafety, and environmental remediation. Although RNA is considered an unstable molecule, its stability can increase through interactions with solid surfaces and porous materials, thereby influencing its transport, accumulation, and bioavailability in the environment. This review summarizes the current state of knowledge regarding RNA adsorption onto advanced porous materials, including metal-organic frameworks (MOFs), covalent organic frameworks (COFs), mesoporous silica, carbon-based materials, biochar, porous polymers, and hybrid materials. It outlines RNA binding mechanisms-such as electrostatic interactions, hydrogen bonding, π-π interactions, and metal-ion complexation-as well as the influence of environmental factors such as pH, ionic strength, and the presence of organic substances. Methods for studying RNA adsorption, adsorbent regeneration and reusability, and potential applications in wastewater treatment, environmental monitoring, and the mitigation of the spread of biologically active RNA are also discussed. This review highlights the persistent gap between laboratory-scale adsorption studies and the real-world deployment of RNA-capturing materials in complex environmental matrices and proposes an integrative framework tracing how RNA type and material properties jointly shape adsorption mechanisms and, in turn, biosafety outcomes."
+        },
+        {
+          "title": "Environmental Exosomes/Small Extracellular Vesicles: Evidence of Extracellular RNA Release by Aquatic Organisms.",
+          "authors": "Yonezawa R, Meng L, Hashimoto N, Igarashi I, Kimura S, Yasuda N, Mitsuyama S, Kobayashi T, Yoshitake K, Kinoshita S, Bailey-Kobayashi N, Maeyama K, Nagai K, Watabe S, Yoshida T, Asakawa S.",
+          "journal": "Marine biotechnology (New York, N.Y.)",
+          "year": "2026",
+          "doi": "10.1007/s10126-026-10618-1",
+          "pmid": "42033498",
+          "pmcid": "PMC13110240",
+          "open_access": "Y",
+          "abstract": "Aquatic organisms continuously interact with surrounding water, yet whether they release extracellular vesicles into this vast medium remains unknown. We hypothesized that pearl oysters (Pinctada fucata) release exosomes/small extracellular vesicles (sEVs) into the aquatic environment. To this end, we collected exosome/sEV-sized components by ultrafiltration from tank water and open-sea culture areas. Microscopy revealed abundant vesicles consistent with exosome/sEV size, and small RNA sequencing identified pearl oyster-specific PIWI-interacting RNAs (piRNAs) that matched sequences previously detected in hemolymph exosomes. These findings demonstrate that pearl oysters actively released exosomes containing species-specific nucleic acids into surrounding water, effectively protecting the RNA from rapid degradation. We propose referring to these vesicles as environmental exosomes/environmental sEVs (eExosomes/esEVs). These findings suggest that aquatic exosomes/sEVs serve as carriers of RNA and may contribute to inter-organismal communication networks. Beyond their functional role, eExosomes/esEVs also hold promise as highly stable, novel targets for environmental DNA/RNA (eDNA/eRNA) analysis, offering new opportunities for ecological monitoring and biodiversity research."
+        },
+        {
+          "title": "Next-generation nanomaterials for environmental remediation: smart design, hybrid materials and sustainable use.",
+          "authors": "Singh H, Dhanu AS, Joshi AS, Mijakovic I, Singh P.",
+          "journal": "Frontiers in chemistry",
+          "year": "2026",
+          "doi": "10.3389/fchem.2026.1772161",
+          "pmid": "41928775",
+          "pmcid": "PMC13038622",
+          "open_access": "Y",
+          "abstract": "Environmental contamination has increased steadily over recent decades due to industrialization, urban expansion, intensive agriculture, and improper waste management. As a result, a wide range of pollutants, including per- and polyfluoroalkyl substances (PFAS), microplastics, pharmaceutical residues, endocrine-disrupting compounds, and heavy metals are now frequently detected in water, soil, and sediment systems worldwide. Many of these contaminants are chemically stable, persist for long periods in the environment, and can accumulate in living organisms, posing significant toxicological and ecological risks and making their removal particularly challenging. Engineered nanomaterials have emerged as promising tools for pollutant removal because of their tunable surface chemistry, and ability to interact with contaminants through multiple mechanisms. This review examines recent advances in eco-engineered nanomaterials for environmental remediation, with particular attention to green strategies, major material classes and their underlying removal mechanisms. Across the studies discussed, adsorption-based and hybrid systems frequently report high removal efficiencies for metals and dyes under controlled conditions, while framework-based materials show improved selectivity toward persistent pollutants (including PFAS) through combined electrostatic, hydrophobic, and hydrogen-bonding interactions. Photocatalytic and redox-active systems are highlighted for accelerating the degradation of recalcitrant organics through reactive oxygen species-mediated pathways. Recoverable designs, including magnetic and scaffold-immobilized composites, are also emphasized because they are often reported to retain substantial performance over multiple reuse cycles. Sustainability and deployment challenges are also discussed, including life-cycle assessment, material reuse, environmental fate, toxicity risks, and data-driven strategies for design and optimization."
+        },
+        {
+          "title": "Exosomes in Cancer: The Biology, Function, Diagnosis, and Therapy.",
+          "authors": "Wu J, Wu L, Yang K, Xie K, Lu T, Huang T, Wan D, Song T, Zhang L.",
+          "journal": "MedComm",
+          "year": "2026",
+          "doi": "10.1002/mco2.71074",
+          "pmid": "42910351",
+          "pmcid": "PMC13686425",
+          "open_access": "Y",
+          "abstract": "Exosomes are central mediators of intercellular communication in the tumor microenvironment, transferring proteins, lipids, metabolites, and nucleic acids that regulate cancer progression. Recent advances in multi-omics and extracellular vesicle profiling have revealed substantial molecular and functional heterogeneity, extending beyond classical membrane-bound exosomes to nonmembranous extracellular nanoparticles such as exomeres and supermeres. Here, we provide a pan-cancer synthesis of exosome biology, integrating mechanisms of biogenesis, cargo sorting, and secretion with emerging concepts of extracellular nanoparticle diversity. We examine how tumor-derived exosomes remodel local and distant microenvironments by promoting angiogenesis, metabolic reprogramming, immune suppression, premetastatic niche formation, and cancer-associated cachexia. We also discuss the relative contributions of active organotropic targeting and passive spatiotemporal accumulation to metastatic dissemination, together with tissue-specific mechanisms governing endothelial barrier crossing, myeloid-cell reprogramming, and intercellular network integration. Clinically, we evaluate exosome-based liquid biopsy, molecular subtyping, engineered delivery systems, and strategies that inhibit endogenous vesicle production or circulation. Finally, we outline key translational challenges, including single-vesicle heterogeneity, limited intravital tracking, and the absence of standardized cGMP manufacturing and analytical frameworks across diverse tumor types and clinically relevant biological contexts worldwide. This review defines a roadmap for exosome-guided precision oncology."
+        },
+        {
+          "title": "The architecture and behavioral phenotype of microbial cells housed in citadel-like biofilms.",
+          "authors": "Badaluta VA, Zachia-Zlatea I, Costea DA, Petrisor AI, Holban AM, Lazar V.",
+          "journal": "Frontiers in cellular and infection microbiology",
+          "year": "2026",
+          "doi": "10.3389/fcimb.2026.1927368",
+          "pmid": "43054398",
+          "pmcid": "PMC13778743",
+          "open_access": "Y",
+          "abstract": "Understanding how biofilms came to be recognized as spatially organized, three-dimensional (3D) communities (rather than isolated planktonic cells) requires tracing the conceptual shift that redefined bacterial life as architecturally structured. Biofilms, defined as surface-attached communities of microbial cells, represent the dominant mode of life for microorganisms, creating favorable microenvironments for their constituent cells that promote antimicrobial tolerance and persistence, ultimately contributing to the emergence of antimicrobial resistance (AMR). This review examines how the structural organization and phenotypic plasticity of biofilms generate preconditions that enable antimicrobial tolerance in biofilm-incorporated cells, thereby contributing to the amplification of AMR. To integrate these dimensions, this review proposes a framework comprising five interconnected and overlapping categories of biofilm resilience mechanisms: physical, chemical, physiological, social, and genetic.Physical resilience arises from the 3D organization of the extracellular matrix, which creates a protective physico-chemical environment that limits the penetration of antimicrobials and immune clearance. Properties such as matrix viscoelasticity further enable biofilms to withstand and recover from mechanical stress. Chemical resilience is mediated by degradative enzymes that inactivate antimicrobial compounds, as well as by efflux pumps and oxidative-stress neutralization.Physiological resilience arises from community heterogeneity and metabolic latency, including dormant or persister cells. Social resilience involves metabolic cooperation, cross-feeding, cross-protection, and collective coordination through quorum sensing (QS).Genetic resilience involves adaptive gene-expression changes, stress-associated hypermutability, enhanced acquisition of antimicrobial resistance genes (ARGs) through horizontal gene transfer (HGT), which, together with biofilm-associated tolerance, create conditions that facilitate the emergence and dissemination of AMR. Collectively, these features support the conceptualization of biofilms as organized microbial systems, or \"citadels\", capable of collective defense and long-term persistence. In this context, biofilms have emerged as programmed survival systems in which architecture drives selection, persistence, and resistance evolution. Key questions remain regarding how biofilm microenvironments modulate the balance between reversible antimicrobial tolerance and stable genetic resistance."
+        },
+        {
+          "title": "Clinical Utility of lncRNAs in Urothelial Carcinoma of the Bladder: Diagnostics, Risk Stratification, and Treatment Guidance.",
+          "authors": "Ławiński J, Franczyk B, Sagr A, Popek K, Tabarkiewicz J.",
+          "journal": "International journal of molecular sciences",
+          "year": "2026",
+          "doi": "10.3390/ijms27219461",
+          "pmid": "43027714",
+          "pmcid": "PMC13762533",
+          "open_access": "Y",
+          "abstract": "Urothelial carcinoma of the bladder remains challenging to assess in real time. Standard tools such as white-light cystoscopy and urine cytology are essential, but both have recognized limitations, particularly for carcinoma in situ, low-grade disease and repeated long-term surveillance in non-muscle-invasive bladder cancer (NMIBC). Conventional risk models also show imperfect performance in contemporary practice, contributing to both overtreatment and delayed escalation in biologically aggressive disease. Long non-coding RNAs (lncRNAs) are emerging as attractive biomarkers because of their context-specific expression, measurable expression in tumor tissue and detectability in urine and blood, including within extracellular vesicles (EVs), such as exosomes that protect RNA from degradation. The potential clinical role of lncRNAs is determined by the specimen, molecular compartment, disease setting, and intended use. Urinary cell-free and urinary EV-associated lncRNAs currently have the strongest translational evidence for hematuria triage diagnostic support, recurrence-risk assessment, and longitudinal molecular monitoring. Tissue lncRNAs are most relevant to biological classification and prognostic refinement after transurethral resection or cystectomy, whereas blood-based lncRNAs may provide complementary information on systemic disease burden and treatment-associated response, particularly in muscle-invasive or advanced disease. Although several urinary multi-lncRNA panels have functioned as stand-alone statistical classifiers in development cohorts, no lncRNA assay has been prospectively validated to replace cystoscopy, cytology, histopathology, or established treatment-selection biomarkers in routine care. Repeatedly studied candidates include UCA1 and several exosomal/uEV-associated lncRNAs (e.g., <i>TERC, SNHG16</i>), while multi-lncRNA panels and combined strategies (including integration with established urine tests such as NMP22) may stabilize performance across biological and pre-analytical variability. Evidence also supports the concept of longitudinal \"molecular response\" monitoring using liquid-based lncRNA readouts, although truly predictive, treatment-interaction evidence remains limited. Across studies, performance is strongly influenced by the urine compartment analyzed (pellet/sediment, cell-free urine, or urinary EVs (uEVs)/exosomes) and by pre-analytical handling and normalization choices. lncRNA assays are unlikely to replace cystoscopy in the near term, but they have clear potential as decision-support tests that complement clinical risk assessment, cytology, and other urine-based platforms. This work synthesizes mechanistic and clinically annotated evidence on lncRNAs in bladder cancer, with an emphasis on urine-based and uEV/exosomal assays. The search strategy covered publications from 1 January 2015 to 30 December 2025, with emphasis on most recent clinically relevant studies, and included mechanistic studies with functional validation, liquid biopsy/urine studies, and evidence syntheses."
+        },
+        {
+          "title": "Plant microRNA Mobility and Extracellular Vesicles: Current Understanding, Controversies and Therapeutic Potential of Plant-to-Animal Communication.",
+          "authors": "Brown A, Trigg NA, Schjenken JE, Nixon B, Oultram JMJ, Grof CPL, Eamens AL, Pegler JL.",
+          "journal": "Genes",
+          "year": "2026",
+          "doi": "10.3390/genes17111322",
+          "pmid": "43089318",
+          "pmcid": "PMC13804048",
+          "open_access": "Y",
+          "abstract": "MicroRNAs (miRNAs) are a predominant class of small non-coding RNA (sRNA) which regulates target gene expression to occupy fundamental roles in growth, development, metabolism, stress responses, pathogen defence, and disease onset and progression. Traditionally viewed as intracellular regulators, the discovery that specific miRNAs can move between cells, tissues, organs, and even organisms has reshaped our understanding of the extent of their biological significance. In plants, miRNA mobility is a well-established component of long-distance signalling networks that coordinate phase changes across development, nutrient uptake and homeostasis, and responses to the external environment. In animals, extracellular miRNAs are transported within extracellular vesicles, protein complexes, and lipoproteins, where they mediate intercellular communication. More recently, the identification of extracellular RNA transport systems in both kingdoms has led to considerable investigation into cross-kingdom RNA communication. A growing body of evidence indicates that plant extracellular vesicles (PEVs) play important roles in the transport and protection of their harboured miRNA cargo. The strongest evidence supporting cross-kingdom RNA silencing originates from plant-pathogen systems, where PEVs transport regulatory sRNAs into invading pathogens to silence the activity of genes associated with virulence and pathogenicity. Alongside these exciting discoveries, PEVs are attracting even more attention as potential mediators of plant-to-animal communication, thus acting as natural nanocarriers for delivery of therapeutic RNAs. Several studies have reported that plant-derived miRNAs can be detected in animal tissues, wherein they maintain functionality to regulate the expression of targeted genes associated with cancer, viral infection, inflammation, and metabolism. However, the physiological significance of dietary plant miRNA uptake remains highly debated. While some investigations provide evidence supporting cross-kingdom regulation, other reports detail limited uptake, low bioavailability, and an insufficient final concentration in host tissues to elicit any form of biologically relevant effect. Consequently, plant-to-animal miRNA transfer remains one of the most actively debated topics in RNA biology. In this review, we outline the production and mobility of miRNA silencing signals in both the plant and animal systems, discuss the biogenesis and biological functions of PEVs, evaluate evidence supporting cross-kingdom RNA transfer, critically assess the controversies surrounding plant miRNA-directed regulation of mammalian target gene expression, and provide an informed discussion on the future directions in plant-to-animal miRNA transfer."
+        },
+        {
+          "title": "Unlocking Barley's Phosphorus Efficiency: The Emerging Role of RNA Processing in Low-Phosphorus Adaptation.",
+          "authors": "Maruza TM, Shahzad M, Khan A, Zhang G.",
+          "journal": "Plants (Basel, Switzerland)",
+          "year": "2026",
+          "doi": "10.3390/plants15040547",
+          "pmid": "41754254",
+          "pmcid": "PMC12943880",
+          "open_access": "Y",
+          "abstract": "Improving phosphorus use efficiency (PUE) in crops is critical for sustainable agriculture. Although the transcriptional regulation of phosphate starvation responses, centered on regulators such as the PHR1 and SPX proteins, is well established, the post-transcriptional mechanisms remain incompletely understood. This gap hinders a comprehensive view of how plants adapt to low-P conditions. This review synthesizes current knowledge on the gene regulatory networks involved in low-P adaptation in barley, with a specific focus on the emerging role of RNA processing. It highlights the limited knowledge of how alternative splicing contributes to this response. AS provides a rapid and energy-efficient means of fine-tuning gene expression, expanding proteome diversity and enabling more sophisticated adaptation mechanisms than the relatively binary \"on/off\" mode of transcriptional control. Several core regulators of AS, including serine-arginine-rich proteins and hnRNPs, have been identified, with the former discussed in detail and illustrated with key examples. Building on the advanced mechanistic insights into AS gained from model crops such as rice, this review proposes a predictive framework to prioritize research targets and experimental strategies. Such an approach can accelerate the discovery of analogous mechanisms in barley, thereby bridging a critical knowledge gap and advancing strategies to improve PUE in this important cereal crop."
+        },
+        {
+          "title": "Endogenous and Exogenous Small RNA Signatures as Novel Tools for Postmortem Interval Determination.",
+          "authors": "Wang Y, Li B, Wang Y, Chen Q, Wang Z, Fu G, Li S, Zhang C, Zhou Z, Cong B.",
+          "journal": "Biomolecules",
+          "year": "2026",
+          "doi": "10.3390/biom16030474",
+          "pmid": "41897409",
+          "pmcid": "PMC13023955",
+          "open_access": "Y",
+          "abstract": "<h4>Background</h4>Accurate estimation of the postmortem interval (PMI), the time elapsed between death and body discovery, is a critical challenge in forensic science due to the complex interplay of factors affecting decomposition. Traditional methods based on macroscopic changes often lack precision, especially in later postmortem stages.<h4>Methods</h4>This study aimed to develop a novel PMI estimation framework by integrating the dynamics of endogenous small non-coding RNAs (sncRNAs) and exogenous bacterial-derived small RNAs (sRNAs) using sRNA transcriptomics and machine learning.<h4>Results</h4>Cardiac RNA degradation strongly correlated with PMI, with a random forest (RF) model achieving high accuracy (coefficient of determination (R<sup>2</sup>) = 0.939, mean absolute error (MAE) = 2.987 h). Employing PANDORA-seq, we profiled temporal changes in sncRNAs (miRNAs, tsRNAs and piRNAs) in postmortem cardiac tissue within 30 h in a mouse model, while simultaneously assessing RNA integrity (RIN) across eight organs. PANDORA-seq revealed stable sncRNA landscapes with specific dynamic shifts, leading to the identification of seven novel biomarkers (four tsRNAs, three piRNAs) for PMI prediction (R<sup>2</sup> = 0.760, MAE = 158.990 min). Bacterial-derived sRNAs, predominantly from <i>Staphylococcus aureus</i>, were upregulated at 30 h postmortem, suggesting complementary biomarker potential. Bioinformatics analysis indicated that host miRNAs may target bacterial mRNAs, hinting at cross-kingdom interactions.<h4>Conclusion</h4>These findings highlight the potential of integrated endogenous and exogenous sRNA analysis in PMI estimation, providing a high-precision, rapid diagnostic tool and revealing complex postmortem molecular processes."
+        },
+        {
+          "title": "Cell-Free Carbonic Anhydrase IX mRNA in Urine as Biomarker for Urogenital Cancers: The Relationship Between Urinary Extracellular RNA and Tumor-Cell-Associated RNA.",
+          "authors": "Malentacchi F, Mancini I, Villari D, Forster M, Marzocco A, Galli IC, Viola L, Masieri L, Nesi G, Pinzani P.",
+          "journal": "Current issues in molecular biology",
+          "year": "2024",
+          "doi": "10.3390/cimb46120829",
+          "pmid": "39727957",
+          "pmcid": "PMC11727587",
+          "open_access": "Y",
+          "abstract": "Circulating tumor cells and cell-free nucleic acids are novel diagnostic, prognostic and predictive tools for non-invasive and cost-effective cancer detection in liquid biopsy. Carbonic anhydrase IX (CAIX) has been proposed as a biomarker in urogenital tumors and urine sediment. Our aim was to evaluate CAIX full-length percentage (CAIX FL%) in urine-cell-free RNA (cfRNA) and its relationship with tumor-cell-associated RNA (TC-RNA). CAIX FL% was quantified by reverse transcription quantitative polymerase chain reaction (RT-qPCR) in patients with prostate, kidney or bladder carcinoma. When cfRNA and TC-RNA were analyzed, CAIX FL% was significantly higher in urine samples from cancer patients than from controls. Using a 10% cutoff for CAIX FL%, specificity, sensitivity, positive and negative predictive values, as well as accuracy for TC-RNA were higher than for cfRNA in all urogenital cancers, but varied according to tumor type. CAIX FL% distribution in TC-RNA differed significantly (<i>p</i> < 0.001) between control and tumor samples (37.5% and 96.2%, respectively); similar results were obtained for each tumor type. Additionally, the 10% cutoff showed a 77.9% concordance between TC-RNA and cfRNA. In conclusion, urine is proposed as an alternative biofluid for investigating CAIX FL% in urogenital cancers, and this parameter can be reliably measured as cfRNA and TC-RNA with different predictive capabilities depending on tumor type."
+        },
+        {
+          "title": "Citrullination in Tumor Metastasis, Inside and Outside the Cells.",
+          "authors": "Tomita T, Sharma P, Hiratsuka S.",
+          "journal": "Cancer science",
+          "year": "2025",
+          "doi": "10.1111/cas.70197",
+          "pmid": "40947418",
+          "pmcid": "PMC12666465",
+          "open_access": "Y",
+          "abstract": "Tumor metastasis remains a poor prognosis because it occurs in all tissues and is difficult to diagnose or prevent before metastatic tumor nodules form. Metastasis is a multi-step process involving tumor cells, bone marrow-derived cells, and tissue resident cells, making it a biological three-body problem. It has been shown that a pre-metastatic soil/niche (PMN) is formed in metastatic tissue before tumor cells physically appear at the metastatic site, and suppressing this PMN is key to preventing metastasis. Recent studies highlighted the importance of protein citrullination, an irreversible post-translational modification of proteins, in tumor metastasis. Peptidyl arginine deiminase (PADI) catalyzes the modification of arginine to citrulline. In this enzymatic reaction, the amino acid residue's net charge changes, inducing a structural change in the protein. This review discusses the role of protein citrullination in cancer metastasis. Intracellular citrullination regulates gene expression and genome structure by citrullinating RNA polymerase and histones, while extracellular citrullination provides a pro-metastatic environment. These factors play an important role in PMN formation. Additionally, we discuss PADI inhibitors and anti-metastatic immune cells from the viewpoint of metastasis prevention."
+        },
+        {
+          "title": "Cross-Kingdom RNA Transport Based on Extracellular Vesicles Provides Innovative Tools for Plant Protection.",
+          "authors": "Zhao Y, Zhou Y, Xu J, Fan S, Zhu N, Meng Q, Dai S, Yuan X.",
+          "journal": "Plants (Basel, Switzerland)",
+          "year": "2024",
+          "doi": "10.3390/plants13192712",
+          "pmid": "39409582",
+          "pmcid": "PMC11479161",
+          "open_access": "Y",
+          "abstract": "RNA interference (RNAi) shows great potential in plant defense against pathogens through RNA-mediated sequence-specific gene silencing. Among RNAi-based plant protection strategies, spray-induced gene silencing (SIGS) is considered a more promising approach because it utilizes the transfer of exogenous RNA between plants and microbes to silence target pathogen genes. The application of nanovesicles significantly enhances RNA stability and delivery efficiency, thereby improving the effectiveness of SIGS and further enhancing plant resistance to diseases and pathogens. This review explores the role of RNAi in plant protection, focusing on the cross-kingdom transport of small RNAs (sRNAs) via extracellular vesicles. It also explores the potential of nanotechnology to further optimize RNA-based plant protection, offering innovative tools and methods in modern plant biotechnology."
+        },
+        {
+          "title": "Cross-Kingdom Communication via Plant-Derived Extracellular Vesicle Nucleic Acids in Genetically Engineered &lt;i&gt;Nicotiana tabacum&lt;/i&gt;.",
+          "authors": "Urbanelli L, Delo F, Cerrotti G, Albertini E, Lucci J, Buratta S, Calzoni E, Giovagnoli S, Lugini L, Federici C, Fratini F, Mercati V, Emiliani C.",
+          "journal": "Genes",
+          "year": "2025",
+          "doi": "10.3390/genes16030356",
+          "pmid": "40149507",
+          "pmcid": "PMC11942166",
+          "open_access": "Y",
+          "abstract": "<h4>Background/objectives</h4>Plants release extracellularly lipid bilayer-enclosed vesicles of nanometric size that can be retrieved in their fluids. Plant-derived extracellular vesicles (PDEVs) have mostly been involved in modulating host-pathogen interaction, making them a tool for cross-kingdom communication with a key role in plant immunity. In addition, PDEVs have demonstrated promising therapeutic features, not only in terms of intrinsic nutraceutical properties but also of active molecules' delivery. Transgenic plants have been developed for a variety of purposes, i.e., to improve their functional properties like crops, but also to produce therapeutic molecules. However, it is unclear whether transgenes can end up in PDEVs, thus making them a vehicle for their cross-kingdom diffusion into the environment.<h4>Methods</h4>Here, we investigated the association of transgenic DNA and RNA with PDEVs secreted by tobacco (<i>Nicotiana tabacum</i>) engineered to express the neomycine phosphotransferase II (Npt-II) gene. PDEVs were isolated from leaf apoplastic fluid by ultracentrifugation and characterized for their morphology and size. The association of DNA and RNA was assessed by qRT-PCR and their immunomodulatory properties by assaying PDEVs-induced IL1β and IL10 on THP1 monocytes.<h4>Results</h4>Npt-II RNA, but not DNA, could be amplified from PDEVs, whereas no differences were observed between wt and transgenic tobacco PDEVs in terms of immunomodulatory properties.<h4>Conclusions</h4>Although a different behaviour by other types of RNAs or DNAs could still be possible, our findings indicate that in this model, PDEVs are not associated with transgenic DNA, but they can protect RNA, including transgenic RNA, from degradation, contributing to their cross-kingdom spreading."
+        },
+        {
+          "title": "Blood and Urine Transcriptomes Reveal Complementary Host Responses and a Creatinine-Associated Urinary Transcriptional Axis in Sepsis.",
+          "authors": "Beloussov V, Strochkov V, Sandybayev N, Lavrinenko A, Aitpenov T, Solomadin M.",
+          "journal": "Diagnostics (Basel, Switzerland)",
+          "year": "2026",
+          "doi": "10.3390/diagnostics16203410",
+          "pmid": "42938251",
+          "pmcid": "PMC13703452",
+          "open_access": "Y",
+          "abstract": "<b>Background/Objectives</b>: Sepsis is characterized by systemic immune dysregulation and organ dysfunction, but transcriptomic profiles from different biofluids may provide partially overlapping and distinct molecular readouts of the host response. We characterized transcriptomic profiles of whole blood and urinary cellular fractions in sepsis, with particular emphasis on a urinary transcriptional gradient associated with continuous serum creatinine and on whether this association was mirrored in matched blood. <b>Methods</b>: Targeted RNA sequencing was performed on whole blood from 35 patients with sepsis and 10 healthy controls and on urinary cellular fractions from 21 patients with sepsis and 7 controls using the Ion AmpliSeq Transcriptome Human Gene Expression workflow. Differential expression was assessed with DESeq2, with sequencing-adjusted sensitivity models where appropriate. Sensitivity analyses addressed the highest creatinine value, sex and age, and matched blood-urine creatinine-associated effects. <b>Results</b>: Whole-blood analysis identified 2659 differentially expressed genes (DEGs), including a robust core of 1796 genes characterized by neutrophil-myeloid activation and adaptive-immune suppression. The exploratory urine case-control comparison identified 1552 DEGs but was substantially confounded by sequencing chip. Continuous serum creatinine analysis identified 4064 chip-adjusted urinary DEGs, including a robust core of 3774 genes enriched for inflammatory, interferon, hypoxic, autophagic, lysosomal, vesicular, metabolic, and mitochondrial programs. Exclusion of the highest creatinine sample retained 3192/4064 strict DEGs with the same direction and 2926/3774 robust-core genes. In the same 21 patients, adjusted creatinine-associated effects were weakly concordant between blood and urine at the gene level (Pearson r = 0.192; Spearman ρ = 0.199), with five overlapping strict DEGs and no robust-core overlap. Hallmark concordance was greater but moderate (Pearson r = 0.293; Spearman ρ = 0.464), with 14 shared robust pathways. <b>Conclusions</b>: Transcriptomic profiles of whole blood and urinary cellular fractions showed distinct but partially overlapping host-response patterns in sepsis. The serum creatinine-associated urinary transcriptional axis was robust across sensitivity analyses and was only weakly mirrored at the gene level in matched blood, despite partial pathway-level convergence. These findings should be interpreted as serum creatinine-associated transcriptional patterns rather than as evidence of kidney-specific injury or validated diagnostic or prognostic signatures. Independent longitudinal cohorts and orthogonal molecular validation are required."
+        },
+        {
+          "title": "Regulation of Plant Genes with Exogenous RNAs.",
+          "authors": "Dubrovina AS, Suprun AR, Kiselev KV.",
+          "journal": "International journal of molecular sciences",
+          "year": "2025",
+          "doi": "10.3390/ijms26146773",
+          "pmid": "40725020",
+          "pmcid": "PMC12295431",
+          "open_access": "Y",
+          "abstract": "Exogenous RNA application, also known as spray-induced gene silencing (SIGS), is a new approach in plant biotechnology that utilizes RNA interference (RNAi) to modify plant traits. This technique involves applying RNA solutions of double-stranded RNA (dsRNA), hairpin RNA (hpRNA), small interfering RNA (siRNA), or microRNA (miRNA) directly onto plant surfaces. This triggers RNAi-mediated silencing of specific genes within the plant or invading pathogens. While extensively studied for enhancing resistance to pathogens, the application of exogenous RNA to regulate plant endogenous genes remains less explored, creating a rich area for further research. This review summarizes and analyzes the studies reporting on the exogenously induced silencing of plant endogenes and transgenes using various RNA types. We also discuss the RNA production and delivery approaches, analyze the uptake and transport of exogenous RNAs, and the mechanism of action. The analysis revealed that SIGS/exoRNAi affects the expression of plant genes, which may contribute to crop improvement and plant gene functional studies."
+        }
+      ]
+    },
+    {
+      "query": "\"environmental DNA\" AND \"decay rate\" AND (seawater OR freshwater) AND \"half-life\"",
+      "hit_count": 18,
+      "records": [
+        {
+          "title": "From rivers to the sea: a single gene assay for New Zealand freshwater eel eDNA monitoring.",
+          "authors": "Miller TC, Pochon X, Che-Pelicier A, Hampton H, Scriver M, Sabadel A, Barth JMI, Gubili C, Jehle R, Matschiner M, Ogutcen E, Schabetsberger R, Giles EC.",
+          "journal": "PeerJ",
+          "year": "2026",
+          "doi": "10.7717/peerj.21612",
+          "pmid": "42571530",
+          "pmcid": "PMC13452424",
+          "open_access": "Y",
+          "abstract": "Use of environmental DNA and RNA (eDNA and eRNA) is rapidly expanding as an unintrusive and timely method of studying rare or cryptic organisms. These methods have been proposed for studying the unknown migration routes and spawning sites of Aotearoa New Zealand longfin (<i>Anguilla dieffenbachii</i>) and shortfin (<i>Anguilla australis</i>) eels. However, these areas may be in sympatry with other members of the genus, necessitating species-specific eDNA and eRNA assays. Accurately comparing eDNA and eRNA quantity and degradation rates of two different species can only be done when assessed on the same gene. In this study, species-specific droplet digital polymerase chain reaction (ddPCR) primers and probes were developed for two closely-related species of catadromous eels, <i>A. dieffenbachii</i> and <i>A. australis</i>. Primer and probe assays were created using phylogenetic inference and novel software (assayID) to identify regions of the mitochondrial genome that remain conserved within species but are sufficiently differentiated between target species and other congenerics. In consensus trees, non-anguillid outgroups clustered separately from the Pacific anguillid taxa for the marker of interest, indicating that there is considerable divergence between the assay region in anguillids compared to other taxa. Assays were designed targeting the same region of the nicotinamide adenine dinucleotide hydride 5 (NADH5) mitochondrial gene. The targeted regions span 174 bp for <i>A. dieffenbachii</i> and 177 bp for <i>A. australis</i>. Primers were tested against other species of Pacific <i>Anguilla</i> in end-point PCR, and probes were evaluated in ddPCR. Although faint bands of non-target amplification were observed in end-point polymerase chain reaction (PCR), ddPCR showed minimal cross-reactivity. A ten-fold dilution series of target species' genomic DNA was used in a multiplex reaction with these primers and probes to assess limits of detection and quantification (LOD and LOQ). Both assays achieved high sensitivy with LOD and LOQ values of 0.20-0.51 copies/µL. Degradation rates of <i>A. dieffenbachii</i> and <i>A. australis</i> eDNA and eRNA were quantified by applying the developed ddPCR assays to a previously generated set of samples from a controlled in-tank degradation experiment conducted over 168 hours at nine time points. The eDNA half-life for both species ranged from 5 to 23 hours, and the eRNA half-life ranged from 4.5 to 16 hours. For both species, greater amounts of eDNA were detected than eRNA. For both assays, strong associations were found between the concentration of loaded DNA and ddPCR copy numbers. Future use of these assays on collections from the wild will further validate their utility in diverse environmental and sympatric contexts. These assays establish a reliable framework for species-specific detection of <i>A. dieffenbachii</i> and <i>A. australis</i> where multiple <i>Anguilla</i> species may be present and hold potential to unveil their migration routes and cryptic spawning areas."
+        },
+        {
+          "title": "Substrate-Dependent Variation in Environmental DNA Persistence and Degradation From a Small Mammal.",
+          "authors": "Guthrie AM, Cooper CE, Bateman PW, van der Heyde M, Allentoft ME, Nevill P.",
+          "journal": "Molecular ecology resources",
+          "year": "2026",
+          "doi": "10.1111/1755-0998.70205",
+          "pmid": "42773627",
+          "pmcid": "PMC13598355",
+          "open_access": "Y",
+          "abstract": "Environmental DNA (eDNA) analyses have been applied to terrestrial environments for over a decade, yet knowledge of the dynamics of eDNA deposition, movement and degradation remains limited. To address this, we conducted a controlled experiment over 1 year to assess the persistence of eDNA from an arboreal mammal across four substrates (water, sediment, sheltered nest-box surfaces, and exposed nest-box surfaces). Environmental DNA deposited by captive individuals was sampled repeatedly following removal of animals and analysed using both species-specific qPCR and metabarcoding. We modelled degradation using quantitative decay, detection probability, and conditional decay frameworks, and applied a random breakage model to estimate theoretical fragment persistence. Decay followed first-order exponential kinetics in water and on nest box surfaces but not in sediment, which exhibited high stochasticity. We observed a large difference in degradation rates between substrates, with exponential decay models revealing half-lives ranging from 7.3 days in water to 276 days on sheltered internal surfaces. Rapid decay in water restricted detections to approximately 77 days, while persistence models predicted that sheltered surfaces could retain detectable DNA for more than 4 years (> 1700 days), indicating the potential for prolonged accumulation of legacy DNA in protected environments. While species-specific qPCR offered higher sensitivity than metabarcoding, both methods had parallel decay patterns. Our findings indicate that substrate selection is a critical decision when designing an eDNA survey, as there is a trade-off between maximising detection probability and maintaining temporal resolution."
+        },
+        {
+          "title": "Improving Inference from Reported Concentrations in Environmental Surveillance by Modeling the Statistical Features of Digital PCR.",
+          "authors": "Lison A, Julian TR, Stadler T.",
+          "journal": "ACS ES&T water",
+          "year": "2026",
+          "doi": "10.1021/acsestwater.5c01051",
+          "pmid": "42454338",
+          "pmcid": "PMC13366574",
+          "open_access": "Y",
+          "abstract": "Digital polymerase chain reaction (dPCR) is a powerful technique for quantifying gene targets in environmental samples, with applications ranging from species monitoring to wastewater-based epidemiology. Although accurate statistical models for analyzing dPCR measurements exist, these require exact assay parameters and the number of positive and total PCR partitions. In practice, however, many environmental studies and monitoring programs analyze only concentration estimates, assuming normally or log-normally distributed measurements. Such assumptions ignore key statistical features of PCR assays, including concentration-dependent measurement noise and nondetects, leading to biased environmental estimates. In this work, we present a Bayesian model with a dPCR-specific likelihood that can be fitted directly to reported concentrations, while incorporating uncertainty in assay parameters through interpretable priors. Using real-world case studies of free-eDNA decay in seawater and pathogen transmission from wastewater, we show that our approach yields similar estimates as a fully informed model with partition counts, while avoiding biases from normal or log-normal approximations. This enables accurate inference from dPCR measurements even when partition count data and assay parameters are unavailable. The method is implemented in the R packages \"dPCRfit\" for regression analyses and \"EpiSewer\" for wastewater surveillance."
+        },
+        {
+          "title": "Fish Community Differences Revealed by Water and Sediment eDNA in Thermal-Discharge-Impacted Waters of the Hongyanhe Nuclear Power Plant.",
+          "authors": "Zhao S, Wu N, Yu J, Liu S, Cui X, Zheng N, Yang J, Zhang J.",
+          "journal": "Biology",
+          "year": "2026",
+          "doi": "10.3390/biology15222069",
+          "pmid": "43088709",
+          "pmcid": "PMC13799707",
+          "open_access": "Y",
+          "abstract": "Thermal discharge from coastal nuclear power plants forms persistent temperature gradients in waters adjacent to outfalls, and is one of the typical anthropogenic disturbances in nearshore waters. However, whether fish community patterns under thermal discharge are consistent between water and sediment, and whether the two media provide complementary information, remain poorly understood. In October 2024, we collected water (<i>n</i> = 16) and sediment (<i>n</i> = 15) samples near the Hongyanhe Nuclear Power Plant, Liaodong Bay, and applied environmental DNA (eDNA) metabarcoding to compare fish community composition and spatial patterns across media in near- and far-field zones. A total of 32 fish taxa were identified: 2 only in water, 6 only in sediment, and 24 in both media. α-Diversity calculated from OTU abundance data did not differ significantly among the four medium-zone groups, mean Shannon index was numerically higher in far-field water (1.64) than in near-field water (1.07), and Simpson index showed a similar non-significant trend. Water community similarity declined with both geographic and environmental distances (distance-decay pattern), and indicator taxon analysis identified <i>Acanthopagrus schlegelii</i> and <i>Lateolabrax maculatus</i> as near-field water indicators and <i>Sardinella zunasi</i> and <i>Thryssa kammalensis</i> as far-field water indicators. Sediment communities showed high within-group dispersion and no distance-decay pattern. PERMANOVA revealed a significant medium × zone interaction, indicating that near-far-field differences in fish community composition depended on sample medium. Water community structure was associated with seawater temperature, nitrate concentration, and salinity, whereas sediment community structure showed no significant associations with the measured environmental variables. Overall, water and sediment eDNA provided partially complementary information on fish detection; combined water-sediment sampling is recommended to broaden monitoring coverage. This single-survey study provides baseline data for multi-medium fish eDNA monitoring to support future management of thermal-discharge impacts."
+        },
+        {
+          "title": "Beyond Exponential Decay: How Biphasic and Delayed Decay Dynamics Shape Marine eDNA Dispersal.",
+          "authors": "Zanni MY, Trenkel VM, Albouy C, Vaz AC, Paris CB, Faillettaz R.",
+          "journal": "Ecology and evolution",
+          "year": "2026",
+          "doi": "10.1002/ece3.72987",
+          "pmid": "41601614",
+          "pmcid": "PMC12832204",
+          "open_access": "Y",
+          "abstract": "Accurate interpretation of marine environmental DNA (eDNA) monitoring surveys depends on understanding how eDNA concentrations change once released by organisms into the surrounding environment. Despite growing evidence for multiple eDNA decay patterns, such as biphasic and delayed decay, many studies assume by default a single-phase exponential decay model. Here, we took a multiprong approach with a literature review of eDNA decay experiments, an experimental study of empirical decay patterns, and high-resolution Lagrangian particle tracking to quantify how different decay patterns drive eDNA dispersal at two contrasted locations in the Bay of Biscay, Northeast Atlantic. Biphasic or delayed eDNA dynamic patterns were found in over half of the reviewed empirical studies and at 13°C and 20°C in our experiment, with the first 12 h being key to detecting biphasic or delayed decay dynamics. Compared to single-phase exponential decay, the alternative decay dynamics increased eDNA concentrations by about a factor of two to four after 24 h, depending on the decay pattern. Assuming an exponential decay may lead to under- or overestimation of the amount of eDNA released when the decay dynamics are actually biphasic or delayed, depending on local hydrodynamics. In conclusion, considering the appropriate eDNA decay type is critical for marine eDNA transport models and eDNA monitoring data interpretation."
+        },
+        {
+          "title": "Adsorption Mechanisms of RNA on Advanced Porous Materials: Current Status and Future Perspectives in Environmental Remediation and Biosafety.",
+          "authors": "Wasilewska M, Bryś MS, Jaremek M, Kobyłka A, Korcz N, Gil-Kulik P.",
+          "journal": "Materials (Basel, Switzerland)",
+          "year": "2026",
+          "doi": "10.3390/ma19214536",
+          "pmid": "43031010",
+          "pmcid": "PMC13764241",
+          "open_access": "Y",
+          "abstract": "Environmental RNA (eRNA), derived from living organisms, pathogens, and double-stranded RNA (dsRNA)-based biopesticides, is becoming increasingly important in the contexts of environmental monitoring, biosafety, and environmental remediation. Although RNA is considered an unstable molecule, its stability can increase through interactions with solid surfaces and porous materials, thereby influencing its transport, accumulation, and bioavailability in the environment. This review summarizes the current state of knowledge regarding RNA adsorption onto advanced porous materials, including metal-organic frameworks (MOFs), covalent organic frameworks (COFs), mesoporous silica, carbon-based materials, biochar, porous polymers, and hybrid materials. It outlines RNA binding mechanisms-such as electrostatic interactions, hydrogen bonding, π-π interactions, and metal-ion complexation-as well as the influence of environmental factors such as pH, ionic strength, and the presence of organic substances. Methods for studying RNA adsorption, adsorbent regeneration and reusability, and potential applications in wastewater treatment, environmental monitoring, and the mitigation of the spread of biologically active RNA are also discussed. This review highlights the persistent gap between laboratory-scale adsorption studies and the real-world deployment of RNA-capturing materials in complex environmental matrices and proposes an integrative framework tracing how RNA type and material properties jointly shape adsorption mechanisms and, in turn, biosafety outcomes."
+        },
+        {
+          "title": "Systematic review and meta-analysis: Water type and temperature affect environmental DNA decay.",
+          "authors": "Lamb PD, Fonseca VG, Maxwell DL, Nnanatu CC.",
+          "journal": "Molecular ecology resources",
+          "year": "2022",
+          "doi": "10.1111/1755-0998.13627",
+          "pmid": "35510730",
+          "pmcid": "PMC9541873",
+          "open_access": "Y",
+          "abstract": "Environmental DNA (eDNA) has been used in a variety of ecological studies and management applications. The rate at which eDNA decays has been widely studied but at present it is difficult to disentangle study-specific effects from factors that universally affect eDNA degradation. To address this, a systematic review and meta-analysis was conducted on aquatic eDNA studies. Analysis revealed eDNA decayed faster at higher temperatures and in marine environments (as opposed to freshwater). DNA type (mitochondrial or nuclear) and fragment length did not affect eDNA decay rate, although a preference for <200 bp sequences in the available literature means this relationship was not assessed with longer sequences (e.g. >800 bp). At present, factors such as ultraviolet light, pH, and microbial load lacked sufficient studies to feature in the meta-analysis. Moving forward, we advocate researching these factors to further refine our understanding of eDNA decay in aquatic environments."
+        },
+        {
+          "title": "The Multiple States of Environmental DNA and What Is Known about Their Persistence in Aquatic Environments.",
+          "authors": "Mauvisseau Q, Mauvisseau Q, Harper LR, Sander M, Hanner RH, Kleyer H, Deiner K.",
+          "journal": "Environmental science & technology",
+          "year": "2022",
+          "doi": "10.1021/acs.est.1c07638",
+          "pmid": "35435663",
+          "pmcid": "PMC9069692",
+          "open_access": "Y",
+          "abstract": "Increased use of environmental DNA (eDNA) analysis for indirect species detection has spurred the need to understand eDNA persistence in the environment. Understanding the persistence of eDNA is complex because it exists in a mixture of different states (e.g., dissolved, particle adsorbed, intracellular, and intraorganellar), and each state is expected to have a specific decay rate that depends on environmental parameters. Thus, improving knowledge about eDNA conversion rates between states and the reactions that degrade eDNA in different states is needed. Here, we focus on eukaryotic extraorganismal eDNA, outline how water chemistry and suspended mineral particles likely affect conversion among each eDNA state, and indicate how environmental parameters affect persistence of states in the water column. On the basis of deducing these controlling parameters, we synthesized the eDNA literature to assess whether we could already derive a general understanding of eDNA states persisting in the environment. However, we found that these parameters are often not being measured or reported when measured, and in many cases very few experimental data exist from which to draw conclusions. Therefore, further study of how environmental parameters affect eDNA state conversion and eDNA decay in aquatic environments is needed. We recommend analytic controls that can be used during the processing of water to assess potential losses of different eDNA states if all were present in a water sample, and we outline future experimental work that would help determine the dominant eDNA states in water."
+        },
+        {
+          "title": "Evaluating the sampling effort for the metabarcoding-based detection of fish environmental DNA in the open ocean.",
+          "authors": "Kawakami T, Yamazaki A, Asami M, Goto Y, Yamanaka H, Hyodo S, Ueno H, Kasai A.",
+          "journal": "Ecology and evolution",
+          "year": "2023",
+          "doi": "10.1002/ece3.9921",
+          "pmid": "36969932",
+          "pmcid": "PMC10037434",
+          "open_access": "Y",
+          "abstract": "Clarifying the effect of the sampling protocol on the detection of environmental DNA (eDNA) is essential for appropriately designing biodiversity research. However, technical issues influencing eDNA detection in the open ocean, which consists of water masses with varying environmental conditions, have not been thoroughly investigated. This study evaluated the sampling effort for the metabarcoding-based detection of fish eDNA using replicate sampling with filters of different pore sizes (0.22 and 0.45 μm) in the subtropical and subarctic northwestern Pacific Ocean and Arctic Chukchi Sea. The asymptotic analysis predicted that the accumulation curves for detected taxa did not saturate in most cases, indicating that our sampling effort (7 or 8 replicates, corresponding to 10.5-40 L of filtration in total) was insufficient to fully assess the species diversity in the open ocean and that tens of replicates or a substantial filtration volume were required. The Jaccard dissimilarities between filtration replicates were comparable with those between the filter types at any site. In subtropical and subarctic sites, turnover dominated the dissimilarity, suggesting that the filter pore size had a negligible effect. In contrast, nestedness dominated the dissimilarity in the Chukchi Sea, implying that the 0.22 μm filter could collect a broader range of eDNA than the 0.45 μm filter. Therefore, the effect of filter selection on the collection of fish eDNA likely varies depending on the region. These findings highlight the highly stochastic nature of fish eDNA collection in the open ocean and the difficulty of standardizing the sampling protocol across various water masses."
+        },
+        {
+          "title": "Assessing the use of environmental DNA (eDNA) as a tool in the detection of human DNA in water.",
+          "authors": "Antony Dass M, Sherman CDH, Nai YH, Ellis MR, van Oorschot RAH, Durdle A.",
+          "journal": "Journal of forensic sciences",
+          "year": "2022",
+          "doi": "10.1111/1556-4029.15124",
+          "pmid": "35974469",
+          "pmcid": "PMC9804157",
+          "open_access": "Y",
+          "abstract": "Environmental DNA (eDNA) is a highly sensitive and cost-effective tool that is increasingly being applied to studies of biodiversity and species detection. This non-invasive method relies on the collection of environmental samples that contain genetic material being shed into surrounding environment by the target organism/s. While forensic science has a long history of using molecular tools for collecting DNA from the environment, the detection of human DNA from environmental water samples has been limited. This study investigated the detection and degradation rates of human eDNA in water samples under controlled laboratory conditions. Using a human-specific qPCR assay targeting the ND1 region of human mitochondrial DNA, eDNA degradation over time in water spiked with human blood was assessed. Recovery of nuclear DNA was investigated by determining if routine DNA short tandem repeat (STR) profiles of the blood source could be generated. Results demonstrated that human eDNA remains detectable for up to 11 days under laboratory conditions in environmental water and up to 35 days in distilled water. Partial STR profiles could be recovered from environmental water only up to 24 h, while, in distilled water, partial profiles continued to be recovered up to 840 h. These findings demonstrate that sampling human eDNA from aquatic samples can provide reliable human DNA detection within relatively short time windows, assisting law enforcement agencies by providing information about the potential time an individual may have been present in an area or assisting in the detection and location of a body or remains in aquatic environments."
+        },
+        {
+          "title": "Persistence of environmental DNA in marine systems.",
+          "authors": "Collins RA, Wangensteen OS, O'Gorman EJ, Mariani S, Sims DW, Genner MJ.",
+          "journal": "Communications biology",
+          "year": "2018",
+          "doi": "10.1038/s42003-018-0192-6",
+          "pmid": "30417122",
+          "pmcid": "PMC6218555",
+          "open_access": "Y",
+          "abstract": "As environmental DNA (eDNA) becomes an increasingly valuable resource for marine ecosystem monitoring, understanding variation in its persistence across contrasting environments is critical. Here, we quantify the breakdown of macrobial eDNA over a spatio-temporal axis of locally extreme conditions, varying from ocean-influenced offshore to urban-inshore, and between winter and summer. We report that eDNA degrades 1.6 times faster in the inshore environment than the offshore environment, but contrary to expectation we find no difference over season. Analysis of environmental covariables show a spatial gradient of salinity and a temporal gradient of pH, with salinity-or the biotic correlates thereof-most important. Based on our estimated inshore eDNA half-life and naturally occurring eDNA concentrations, we estimate that eDNA may be detected for around 48 h, offering potential to collect ecological community data of high local fidelity. We conclude by placing these results in the context of previously published eDNA decay rates."
+        },
+        {
+          "title": "Utilizing the state of environmental DNA (eDNA) to incorporate time-scale information into eDNA analysis.",
+          "authors": "Jo TS.",
+          "journal": "Proceedings. Biological sciences",
+          "year": "2023",
+          "doi": "10.1098/rspb.2023.0979",
+          "pmid": "37253423",
+          "pmcid": "PMC10229230",
+          "open_access": "N",
+          "abstract": "Environmental DNA (eDNA) analysis allows cost-effective and non-destructive biomonitoring with a high detection sensitivity in terrestrial and aquatic environments. However, the eDNA results can sometimes include false-positive inferences of target organisms owing to the detection of aged eDNA that has long since been released from the individual and is more likely to be detected at a site further away from its source. In order to address the issue, this manuscript focuses on the state of eDNA, proposing new methodologies to estimate the age of eDNA: (1) DNA damage rate, (2) eDNA particle size distribution, and (3) viable cell-derived eDNA. In addition, the manuscript also focuses on the shorter persistence of environmental RNA (eRNA) compared with eDNA, highlighting the application of eRNA and environmental nucleic acid ratio for assessing the age of the genetic materials in water. Although substantial further research is essential to support the feasibility of these methodologies, incorporating time-scale information into eDNA analysis would update current eDNA analysis, improve the accuracy and reliability of eDNA-based monitoring, and further refine eDNA analysis as a useful monitoring tool in ecology, fisheries and various environmental sciences."
+        },
+        {
+          "title": "Effectiveness assessment of using riverine water eDNA to simultaneously monitor the riverine and riparian biodiversity information.",
+          "authors": "Yang H, Du H, Qi H, Yu L, Hou X, Zhang H, Li J, Wu J, Wang C, Zhou Q, Wei Q.",
+          "journal": "Scientific reports",
+          "year": "2021",
+          "doi": "10.1038/s41598-021-03733-7",
+          "pmid": "34930992",
+          "pmcid": "PMC8688430",
+          "open_access": "Y",
+          "abstract": "Both aquatic and terrestrial biodiversity information can be detected in riverine water environmental DNA (eDNA). However, the effectiveness of using riverine water eDNA to simultaneously monitor the riverine and terrestrial biodiversity information remains unidentified. Here, we proposed that the monitoring effectiveness could be approximated by the transportation effectiveness of land-to-river and upstream-to-downstream biodiversity information flows and described by three new indicators. Subsequently, we conducted a case study in a watershed on the Qinghai-Tibet Plateau. The results demonstrated that there was higher monitoring effectiveness on summer or autumn rainy days than in other seasons and weather conditions. The monitoring of the bacterial biodiversity information was more efficient than the monitoring of the eukaryotic biodiversity information. On summer rainy days, 43-76% of species information in riparian sites could be detected in adjacent riverine water eDNA samples, 92-99% of species information in riverine sites could be detected in a 1-km downstream eDNA sample, and half of dead bioinformation (the bioinformation labeling the biological material that lacked life activity and fertility) could be monitored 4-6 km downstream for eukaryotes and 13-19 km downstream for bacteria. The current study provided reference method and data for future monitoring projects design and for future monitoring results evaluation."
+        },
+        {
+          "title": "Environmental DNA reveals the fine-grained and hierarchical spatial structure of kelp forest fish communities.",
+          "authors": "Lamy T, Pitz KJ, Chavez FP, Yorke CE, Miller RJ.",
+          "journal": "Scientific reports",
+          "year": "2021",
+          "doi": "10.1038/s41598-021-93859-5",
+          "pmid": "34262101",
+          "pmcid": "PMC8280230",
+          "open_access": "Y",
+          "abstract": "Biodiversity is changing at an accelerating rate at both local and regional scales. Beta diversity, which quantifies species turnover between these two scales, is emerging as a key driver of ecosystem function that can inform spatial conservation. Yet measuring biodiversity remains a major challenge, especially in aquatic ecosystems. Decoding environmental DNA (eDNA) left behind by organisms offers the possibility of detecting species sans direct observation, a Rosetta Stone for biodiversity. While eDNA has proven useful to illuminate diversity in aquatic ecosystems, its utility for measuring beta diversity over spatial scales small enough to be relevant to conservation purposes is poorly known. Here we tested how eDNA performs relative to underwater visual census (UVC) to evaluate beta diversity of marine communities. We paired UVC with 12S eDNA metabarcoding and used a spatially structured hierarchical sampling design to assess key spatial metrics of fish communities on temperate rocky reefs in southern California. eDNA provided a more-detailed picture of the main sources of spatial variation in both taxonomic richness and community turnover, which primarily arose due to strong species filtering within and among rocky reefs. As expected, eDNA detected more taxa at the regional scale (69 vs. 38) which accumulated quickly with space and plateaued at only ~ 11 samples. Conversely, the discovery rate of new taxa was slower with no sign of saturation for UVC. Based on historical records in the region (2000-2018) we found that 6.9 times more UVC samples would be required to detect 50 taxa compared to eDNA. Our results show that eDNA metabarcoding can outperform diver counts to capture the spatial patterns in biodiversity at fine scales with less field effort and more power than traditional methods, supporting the notion that eDNA is a critical scientific tool for detecting biodiversity changes in aquatic ecosystems."
+        },
+        {
+          "title": "Environmental (e)RNA advances the reliability of eDNA by predicting its age.",
+          "authors": "Marshall NT, Vanderploeg HA, Chaganti SR.",
+          "journal": "Scientific reports",
+          "year": "2021",
+          "doi": "10.1038/s41598-021-82205-4",
+          "pmid": "33531558",
+          "pmcid": "PMC7854713",
+          "open_access": "Y",
+          "abstract": "Environmental DNA (eDNA) analysis has advanced conservation biology and biodiversity management. However, accurate estimation of age and origin of eDNA is complicated by particle transport and the presence of legacy genetic material, which can obscure accurate interpretation of eDNA detection and quantification. To understand the state of genomic material within the environment, we investigated the degradation relationships between (a) size of fragments (long vs short), (b) genomic origins (mitochondrial vs nuclear), (c) nucleic acids (eDNA vs eRNA), and (d) RNA types (messenger (m)RNA vs ribosomal (r)RNA) from non-indigenous Dreissena mussels. Initial concentrations of eRNA followed expected transcriptional trends, with rRNAs found at > 1000 × that of eDNA, and a mitosis-associated mRNA falling below detection limits within 24 h. Furthermore, the ratio of eRNA:eDNA significantly decreased throughout degradation, potentially providing an estimate for the age of genomic material. Thus, eRNA quantification can increase detection due to the high concentrations of rRNAs. Furthermore, it may improve interpretation of positive detections through the eRNA:eDNA ratio and/or by detecting low abundant mitosis-associated mRNAs that degrade within ~ 24 h."
+        }
+      ]
+    },
+    {
+      "query": "\"extracellular DNA\" AND \"marine sediments\" AND (turnover OR \"residence time\")",
+      "hit_count": 87,
+      "records": [
+        {
+          "title": "Riverine woodlands as a dynamic source of the marine sedimentary carbon sink.",
+          "authors": "Herzschuh U, Weiß JF, Schild L, Kühn I, Kapsch ML, Zimmermann HH, Stoof-Leichsenring KR, Sachse D, Borchardt D.",
+          "journal": "PNAS nexus",
+          "year": "2026",
+          "doi": "10.1093/pnasnexus/pgag229",
+          "pmid": "42428248",
+          "pmcid": "PMC13347976",
+          "open_access": "Y",
+          "abstract": "Land plants account for a significant proportion of the organic matter found in marine sediments. However, due to methodological limitations, the specific ecosystems and taxa contributing to this carbon sink have largely remained unknown. By leveraging ancient DNA data from marine sediment cores, this perspective article identifies riverine woodlands as key sources of marine sedimentary organic matter. These highly productive ecosystems grow directly along the land-coastal-ocean carbon transport pathway that links the short-term biological with the long-term geological carbon cycle. Furthermore, they are characterized by taxa that are resistant to decay, such as willows in mid-to-high northern latitudes and mangroves in tropical regions. We hypothesize that at the end of the last glaciation, a major negative feedback loop was established, where warmer temperatures caused glacial melt and increased runoff, promoting riverine vegetation growth. This, in turn, enhanced carbon transport into marine sediments, reduced atmospheric CO<sub>2</sub> levels, and ultimately contributed to a cooling effect. The efficiency of organic matter burial was further amplified by the increased mineral supply and high sedimentation rates resulting from the mobilization of widespread unconsolidated glacial sediments. Pollen records and other data suggest that human land use led to the widespread disturbance of riverine woodlands globally in the last few hundred years, likely disrupting this feedback loop under current warming conditions. A comprehensive understanding of the interactions between climate, land use, riverine woodland loss, and marine carbon sinks is urgently needed to guide conservation strategies that aim to enhance this natural carbon capture and storage mechanism."
+        },
+        {
+          "title": "Surface sediment microbial communities remain viable, culturable, and metabolically active during sequential heating.",
+          "authors": "Mathes F, Roussel EG, Cragg BA, Weightman AJ, Sass H, Parkes RJ, Webster G.",
+          "journal": "Frontiers in microbiology",
+          "year": "2026",
+          "doi": "10.3389/fmicb.2026.1840877",
+          "pmid": "42358257",
+          "pmcid": "PMC13291160",
+          "open_access": "Y",
+          "abstract": "Marine sediments harbour a vast and diverse microbial biomass, yet it remains unclear how temperate surface sedimentary microbial communities transition to deep hot subsurface conditions. To simulate the effects of increasing temperature stress associated with deep burial, an estuarine surface sediment was sequentially heated from 15 °C to 90 °C over 434 days. Total cell counts increased during the first 210 days (42 °C), while FISH-detectable cells remained relatively constant for the first 56 days (15 °C). Overall culturability increased by one order of magnitude for heterotrophs and sulfate reducers, and by three orders of magnitude for methanogens. Subsequent heating from 42 °C to 90 °C resulted in a progressive decline in cell numbers, viability and culturability; however, culturable cells were detected throughout the experiment, including at the highest temperature (90 °C). Surprisingly, cells sampled at 90 °C were culturable across all incubation temperatures (15-90 °C) suggesting different members of the community were capable to grow across this large temperature range. Radiolabelled substrates were rapidly metabolised at 90 °C (≥1 day). Microbial community analysis demonstrated that with increasing temperature, members of the bacterial class Clostridia, mainly the Caldicoprobacteraceae (22.1%) and Peptococcaceae (10.5%) dominated the community. This study demonstrates that a phylogenetically diverse microbial community, originally adapted to temperate near-surface physicochemical conditions, can undergo functional and compositional restructuring and that certain members can become metabolically active under deep, thermally elevated sedimentary environments. This transition is likely mediated by the activation and selective enrichment of a cryptic thermophilic 'seed bank' present within the community and therefore may represent a mechanism of how deep sediments are inoculated with microbes and how the deep hot biosphere is sustained."
+        },
+        {
+          "title": "Metagenomic Insights Into Red Sea Biodiversity Across the Web of Life.",
+          "authors": "Laiolo E, Hempel CA, Abukabbos BA, Abunayyan OI, Alam I, Alamoudi T, Alkhaldi WA, Almubarak ZM, Alnashri HA, Alothman A, Alqahtani TH, Alshaikh KA, Alsulaimani M, Alturki SA, Alva Garcia JV, Alzahrani AH, Amin SA, Ardan AA, Arossa S, Baalkhuyur F, Bähr S, Barozzi A, Barreca F, Breavington J, Daraghmeh N, Dhillon M, Dix M, Dunn N, English K, Ezeta Watts MA, Frappi S, Havlik MN, Imam KA, Kamau A, Kateb HA, Lim KK, Liu W, Mann H, Marchese F, Martynova A, Menzies J, Moret A, Muniz-Barreto M, Nolan MKB, Odobel C, Ogieglo JM, Parry AJ, Pedraza-Pohlenz R, Pluma N, Qutub A, Rabaoui LJ, Re E, Rivera Rosas DE, Roch C, Rodrigue M, Tayib FW, Terraneo TI, Thomson J, Villela H, Vimercati S, Angulo-Preckler C, Frühe L, Klein SG, Mineta K, Schmidt-Roach S, Steckbauer A, Benzoni F, Daffonchio D, Fox MD, Johnson MD, Agusti S, Aranda M, Berumen M, Gao X, Gojobori T, Peixoto R, van der Zwan FM, Pieribone V, Qurban M, Duarte CM.",
+          "journal": "Environmental microbiology",
+          "year": "2026",
+          "doi": "10.1111/1462-2920.70389",
+          "pmid": "42634957",
+          "pmcid": "PMC13501343",
+          "open_access": "Y",
+          "abstract": "Earth's biodiversity is central to ecosystem health and resilience, providing essential functions and services. The Red Sea is a recognised marine biodiversity hotspot with high endemism and unique environmental conditions that support extensive but poorly resolved biodiversity. Here, we applied metagenomic analyses to sediment samples collected from coastal to deep-sea environments during the Red Sea Decade Expedition 2022 to characterise biodiversity across the web of life. From a single shotgun assay per sample, this approach simultaneously characterised the sediment microbiome, which amplicon-based surveys recover only through parallel, targeted assays, and extended detection to higher eukaryotes. Using high-throughput sequencing, we generated 12.8 billion sequences, revealing taxa covering all domains of life. Although eukaryotic sequences represented only 0.7% of the taxonomically annotated dataset, we managed to identify 679 eukaryotic families. Prokaryotic diversity was high, as expected in a basin-scale sampling coupled with high sequencing depth, with groups covering a wide functional array. Community structure analyses revealed depth-driven stratification of open-ocean benthic microbial communities and latitudinal structuring of coastal benthic eukaryotes. Overall, this dataset provides an empirical reliability-coverage trade-off with direct consequences for the design of eDNA monitoring programmes targeting conservation-priority taxa, and clear priorities for taxa specific reference-database expansion."
+        },
+        {
+          "title": "Metagenomic insights into taxonomic and functional patterns in shallow coastal and deep subseafloor sediments in the Western Pacific.",
+          "authors": "Sun J, Hirai M, Takaki Y, Evans PN, Nunoura T, Rinke C.",
+          "journal": "Microbial genomics",
+          "year": "2025",
+          "doi": "10.1099/mgen.0.001351",
+          "pmid": "40100697",
+          "pmcid": "PMC11920076",
+          "open_access": "Y",
+          "abstract": "Marine sediments are vast, underexplored habitats and represent one of the largest carbon deposits on our planet. Microbial communities drive nutrient cycling in these sediments, but the full extent of their taxonomic and metabolic diversity remains to be explored. Here, we analysed shallow coastal and deep subseafloor sediment cores from 0.01 to nearly 600 metres below the seafloor, in the Western Pacific Region. Applying metagenomics, we identified several taxonomic clusters across all samples, which mainly aligned with depth and sediment type. Inferring functional patterns provided insights into possible ecological roles of the main microbial taxa. These included <i>Chloroflexota</i>, the most abundant phylum across all samples, whereby the classes <i>Dehalococcoida</i> and <i>Anaerolineae</i> dominated deep-subsurface and most shallow coastal sediments, respectively. <i>Thermoproteota</i> and <i>Asgardarchaeota</i> were the most abundant phyla among Archaea, contributing to high relative abundances of Archaea reaching over 50% in some samples. We recovered high-quality metagenome-assembled genomes for all main prokaryotic lineages and proposed names for three phyla, i.e. <i>Tangaroaeota</i> phyl. nov. (former RBG-13-66-14), <i>Ryujiniota</i> phyl. nov. (former UBA6262) and <i>Spongiamicota</i> phyl. nov. (former UBA8248). Metabolic capabilities across all samples ranged from aerobic respiration and photosynthesis in the shallowest sediment layers to heterotrophic carbon utilization, sulphate reduction and methanogenesis in deeper anoxic sediments. We also identified taxa with the potential to be involved in nitrogen and sulphur cycling and heterotrophic carbon utilization. In summary, this study contributes to our understanding of the taxonomic and functional diversity in benthic prokaryotic communities across marine sediments in the Western Pacific Region."
+        },
+        {
+          "title": "Sediment DNA can revolutionize archaeology-if it is used the right way.",
+          "authors": "Aldeias V, Stahlschmidt MC.",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "year": "2024",
+          "doi": "10.1073/pnas.2317042121",
+          "pmid": "38900796",
+          "pmcid": "PMC11214044",
+          "open_access": "Y",
+          "abstract": null
+        },
+        {
+          "title": "Distribution of methane-cycling archaea in buried ridge flank sediment: community zonation, activity, and potential environmental drivers.",
+          "authors": "Lever MA, Morono Y, Inagaki F, Teske AP.",
+          "journal": "Frontiers in microbiology",
+          "year": "2025",
+          "doi": "10.3389/fmicb.2025.1710699",
+          "pmid": "41367423",
+          "pmcid": "PMC12683337",
+          "open_access": "Y",
+          "abstract": "Subseafloor sediments harbor Earth's biggest reservoir of methane, with most of this methane being produced biologically by methanogenic archaea (methanogens). Yet, little is known about the controls on <i>in situ</i> abundances, community structure, and biochemical pathways of methanogens, and closely related anaerobic methane oxidizing archaea (ANMEs), in these environments. Here we examine the vertical distribution of methane-cycling archaea at Integrated Ocean Drilling Program Site U1301, an offshore drilling site on the eastern flank of the Juan de Fuca Ridge, that was previously characterized with respect to its <i>in situ</i> temperature profile, sediment provenance, geochemical gradients, and general microbial community structure. We integrate (1) functional gene analyses (<i>mcr</i>A) to analyze methane-cycling archaeal abundances and community structure with (2) sediment porewater concentration profiles of sulfate, methane, Mn<sup>2+</sup>, and Fe<sup>2+</sup> to shed light on the distributions of dominant microorganisms and processes involved in subseafloor methane cycling. These analyses indicate that sediments from the cold seafloor (2 °C) to the hot basement (64 °C), across zones of sulfate reduction (SR), anaerobic oxidation of methane (AOM), and methanogenesis (MG), were dominated by two phylogenetic clusters. These belonged to the family <i>Methanoperedenaceae</i>, which couples the oxidation of methane to the reduction of nitrate or metals, and the candidate order Methanophagales (group ANME-1a-b). The latter has mainly been linked to sulfate-dependent AOM, although a facultative methanogenic metabolism has also been proposed. Other groups of methane-cycling archaea (ANME-2c, -3, <i>Methanothrix</i>, <i>Methanocellales</i>, <i>Candidatus</i> Nezhaarchaeales) were only detected in single samples from the upper and lower AOM zones and the MG zone. No stimulation of methanogenic activity was evident at the deep sediment-basement interface; however, the dominant <i>Methanoperedenaceae</i> and Methanophagales phylotypes throughout the sediment column cluster phylogenetically with those previously detected in underlying basalt, suggesting dispersal and similar selective forces on methane-cycling archaea across this major lithological boundary. Based on the observed dominance of <i>Methanoperedenaceae</i> and porewater geochemical profiles which indicate decoupling between measured sulfate and methane concentrations in sediments with methane oxidation, we propose that a significant portion of AOM in the iron- and manganese-rich sediments of the Juan de Fuca Ridge Flank proceeds through the reduction of iron (III) and manganese (IV)."
+        },
+        {
+          "title": "TorpeDNA: a fit-for-purpose eDNA sampling device for marine biodiversity monitoring across applications and scales.",
+          "authors": "Pochon X, Urvois T, Quéméré E, Reynaud Y, Bomati E, Laroche O, Arnaud-Haond S, Trenkel VM, Baulier L, Boussarie G, Saenz-Agudelo P.",
+          "journal": "PeerJ",
+          "year": "2026",
+          "doi": "10.7717/peerj.21390",
+          "pmid": "42369745",
+          "pmcid": "PMC13296811",
+          "open_access": "Y",
+          "abstract": "<h4>Background</h4>Environmental DNA (eDNA) has revolutionized biodiversity monitoring by enabling species detection from microbes to megafauna without direct observation or capture. Yet most marine eDNA collection systems remain expensive and labor-intensive, limiting their deployment at scale or by non-specialists. To address these challenges, we developed TorpeDNA, a compact, low-cost, and user-friendly eDNA sampler designed to operate under diverse marine conditions, including high-speed towing and citizen-science use. This proof-of-concept study evaluates its performance, scalability, and limitations across three contrasting marine environments encompassing different trophic levels, taxa, and user contexts.<h4>Methods</h4>Three case studies were conducted. (1) In Northern Brittany (France), TorpeDNA (20 µm filters) was compared with large-capacity filtration capsule (0.45 µm) for characterising eukaryotic and vertebrates' communities using metabarcoding. (2) Along the French Atlantic coast, TorpeDNA was benchmarked against serial laboratory filtration (10-0.45 µm fraction) to assess bacterial assemblages near aquaculture and wastewater gradients. (3) In the South-West Pacific, TorpeDNA was deployed aboard a <i>Citizens of the Sea</i> vessel to sample open-ocean plankton communities from microbes to vertebrates along a 2,000 km transect between Aotearoa-New Zealand and Fiji.<h4>Results</h4>Across all studies, TorpeDNA generated biodiversity profiles broadly comparable to those from fine-pore or serial filtration methods. However, some notable differences were observed between methods, largely attributable to the different filter pore sizes and water volumes processed, which influenced the preferential capture or exclusion of host-associated or sediment-bound microbes, larger plankton forms, and/or rare taxa. TorpeDNA effectively recovered dominant microbial, phytoplankton, and zooplankton assemblages, reproducing known ecological and biogeographic gradients, from temperate to tropical plankton turnover and coastal-to-offshore transitions. Vertebrate DNA detection was limited in both methods, likely reflecting low natural eDNA concentrations, insufficient water volume processed, or marker inefficiency and highlighting the need for further optimization of sampling duration, flow rate, and assay sensitivity.<h4>Conclusion</h4>TorpeDNA achieves a practical balance between usability, versatility across trophic levels, and integration across spatial and methodological scales. Its robust, low-cost design and compatibility with different filter types and standard molecular workflows make it scalable across platforms, from small to large research vessels to citizen-science initiatives and offering a fit-for-purpose tool for global, inclusive, and scalable ocean biodiversity sampling."
+        },
+        {
+          "title": "A Multilocus Nanopore eDNA Workflow for Red Algal Diversity Assessment in an Algal Reef System.",
+          "authors": "Fontana S, Chang WR, Liu SL.",
+          "journal": "Ecology and evolution",
+          "year": "2026",
+          "doi": "10.1002/ece3.74209",
+          "pmid": "42638804",
+          "pmcid": "PMC13500228",
+          "open_access": "Y",
+          "abstract": "Environmental DNA (eDNA) metabarcoding is a powerful tool for rapid biodiversity assessment through high-throughput sequencing of taxonomically informative genetic markers. However, the use of multiple high-resolution genetic markers in red algae (Rhodophyta) is often constrained by the short-read capacity of widely used platforms. To bridge this gap, we developed and evaluated a multilocus eDNA workflow optimized for red algal diversity using Oxford Nanopore Technologies (ONT) long-read sequencing. We targeted four genetic regions (<i>rbc</i>L, <i>rpoC1</i>, <i>psb</i>A, and COI-5P) and applied the workflow to one composite water sample and one composite sediment sample per site from two contrasting coastal habitats in northwestern Taiwan: a high-reef algal site (Yongan) primarily concreted by crustose coralline algae (CCA) and a low-reef sand-based site (Potou). The ONT workflow enabled commonly used red algal markers with different amplicon lengths, ranging from approximately 350 to 850 bp, to be sequenced within a single pooled run. This approach simultaneously recovered informative red algal assemblages. Marker comparison showed that although <i>rpoC1</i> yielded the highest OTU (Operational Taxonomic Unit) richness, broad taxonomic and phylogenetic coverage required a multilocus strategy using <i>rbc</i>L, <i>rpoC1</i>, and <i>psb</i>A, whereas COI-5P was not informative for red algal recovery in our pilot workflow. Rarefaction analysis indicated that sequencing depth was sufficient to recover most of the detectable red algal ASVs within most libraries, although low red algal read numbers limited <i>psb</i>A recovery in both Potou libraries, especially in sediment. Our results also highlight a methodological caveat where turf and frondose algae, rather than CCA, dominated the recovered red algal reads. This result may reflect differences in eDNA shedding among different algal growth forms. Overall, our study supports the use of long-read multilocus ONT strategies for future red algal biodiversity surveys, while highlighting the need for marker-specific interpretation, improved reference databases, and calibration against traditional surveys."
+        },
+        {
+          "title": "The Origin, Function, Distribution, Quantification, and Research Advances of Extracellular DNA.",
+          "authors": "Yang K, Wang L, Cao X, Gu Z, Zhao G, Ran M, Yan Y, Yan J, Xu L, Gao C, Yang M.",
+          "journal": "International journal of molecular sciences",
+          "year": "2022",
+          "doi": "10.3390/ijms232213690",
+          "pmid": "36430193",
+          "pmcid": "PMC9698649",
+          "open_access": "Y",
+          "abstract": "In nature, DNA is ubiquitous, existing not only inside but also outside of the cells of organisms. Intracellular DNA (iDNA) plays an essential role in different stages of biological growth, and it is defined as the carrier of genetic information. In addition, extracellular DNA (eDNA) is not enclosed in living cells, accounting for a large proportion of total DNA in the environment. Both the lysis-dependent and lysis-independent pathways are involved in eDNA release, and the released DNA has diverse environmental functions. This review provides an insight into the origin as well as the multiple ecological functions of eDNA. Furthermore, the main research advancements of eDNA in the various ecological environments and the various model microorganisms are summarized. Furthermore, the major methods for eDNA extraction and quantification are evaluated."
+        },
+        {
+          "title": "Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea.",
+          "authors": "Zheng R, Wang C, Sun C.",
+          "journal": "Nature communications",
+          "year": "2026",
+          "doi": "10.1038/s41467-026-76253-5",
+          "pmid": "42669679",
+          "pmcid": "PMC13526803",
+          "open_access": "Y",
+          "abstract": "The deep sea is home to a vast and largely unexplored microbial biosphere, along with large amounts of complex organic matter (COM). However, the functional capacity of the deep-sea microbiome to metabolize organic matter across diverse regions remains poorly understood. Here, we combine 16S rRNA gene amplicon sequencing, metagenomics, and metatranscriptomics to comprehensively characterize prokaryotic communities across different years (2018 and 2022) and habitats (cold seeps, hydrothermal vents, and seamounts). Our results reveal spatio-temporal community heterogeneity driven by geochemical gradients, alongside a widespread genetic potential for organic matter metabolism. Notably, the PVC (Planctomycetota-Verrucomicrobiota-Chlamydiota) superphylum exhibits extensive polysaccharide degradation capabilities, exemplified by the isolation of Planctomycetota strain WC338 and Lentisphaerota strain WC36 via laminarin enrichment. Growth experiments and transcriptomics confirm their strict laminarin dependence and characterize the underlying catabolic machinery-specifically, the deployment of different glycoside hydrolase (GH) families, which are broadly distributed and prevalent across the PVC superphylum. Furthermore, we demonstrate that laminarin acts as an effective selective substrate for enriching and isolating the deep-sea PVC superphylum bacteria. Collectively, these findings reveal that PVC bacteria-an overlooked group in laminarin degradation-possess specialized adaptations for polysaccharide breakdown and actively participate in laminarin turnover in deep-sea environments."
+        },
+        {
+          "title": "Seasonally and niche-differentiated diversity of active, dormant and dead microbes in coastal waters and surface sediments.",
+          "authors": "Yu Y, Li G, Zhang H, Hu Z, Yu D, Gong J.",
+          "journal": "Communications biology",
+          "year": "2025",
+          "doi": "10.1038/s42003-025-08789-z",
+          "pmid": "41028250",
+          "pmcid": "PMC12484642",
+          "open_access": "Y",
+          "abstract": "Metabarcoding surveys have rarely discriminated metabolically active, dormant, and dead microbes in environmental samples. This study employed a triple metabarcoding approach targeting environmental 16S and 18S rRNA genes and their transcripts to investigate the diversity of these physiologically distinct assemblages in the water column and surface sediments of a tropical coastal region. We found that dead bacteria, archaea, and microeukaryotes (relic DNA) accounted for ≤5% of the planktonic DNA pools but significantly contributed to ASV richness (53%, 50%, and 32%, respectively), while dominating in sediments (44% of sequence, 80% of richness). In viable assemblages, dormant microbes were rarer but enriched richness, particularly in the water (20%, 62%, and 28%, respectively). Collectively, the proportions of microbes in different physiological states exhibited niche-specific and seasonal patterns, primarily driven by pH and temperature. Significant differences in richness and assemblage composition were observed between water, sediment, and seasons for all physiological fractions. Active microbial communities responded to distinct environmental drivers compared to DNA-characterized assemblages, suggesting that DNA-based methods may misidentify factors driving functional diversity in biogeochemical cycles. Dormant taxa exhibited a broader taxonomic distribution than previously recognized, underscoring the need for further research on microbial ecophysiology, function, and biogeography across temporal and spatial scales."
+        },
+        {
+          "title": "Contrasting diversity patterns between microeukaryotic and prokaryotic communities in cold-seep sediments.",
+          "authors": "Xu Z, Chen J, Liang W, Chen ZL, Wu W, Xia X, Chen B, He D, Liu H.",
+          "journal": "ISME communications",
+          "year": "2025",
+          "doi": "10.1093/ismeco/ycaf002",
+          "pmid": "40041702",
+          "pmcid": "PMC11879339",
+          "open_access": "Y",
+          "abstract": "Cold seeps are hotspots of biodiversity. However, the quantification of the microbial diversity, particularly that of microeukaryotes, remains scarce and little is known about the active groups. In this study we investigated the diversity and activity of prokaryotes and microeukaryotes in the Haima cold seep sediments in the northern South China Sea using both DNA (whole community) and RNA (active community) signatures. We found that, in general, prokaryotes had lower diversity in the seep sediment than in non-seep regions while microeukaryotes showed the opposite pattern. This finding could be explained by the dominance of homogeneous selection in the prokaryotic community while microeukaryotic communities were less affected by environmental selection, harboring high richness of abundant groups in the seep regions. The compositional difference between DNA and RNA communities was much larger in microeukaryotes than prokaryotes, which could be reflected by the large number of inactive microeukaryotic taxa. Compared to the whole community, the seep-active groups, e.g. among microeukaryotes, <i>Breviatea, Labyrinthulomycetes</i>, and <i>Apicomplexa</i> were more sensitive to and directly influenced by environmental factors, suggesting their pivotal roles in ecosystem biodiversity and functions. This study provides insight into the distinct diversity patterns and regulating mechanisms that occur between prokaryotic and microeukaryotic communities in cold-seep sediments, deepening our understanding of microbial ecology in deep-sea extreme habitats."
+        },
+        {
+          "title": "Unraveling the influence of microbial necromass on subsurface microbiomes: metabolite utilization and community dynamics.",
+          "authors": "Finley BK, Enalls BC, de Raad M, Al Said M, Chen M, Joyner DC, Hazen TC, Northen TR, Chakraborty R.",
+          "journal": "ISME communications",
+          "year": "2025",
+          "doi": "10.1093/ismeco/ycaf006",
+          "pmid": "39991274",
+          "pmcid": "PMC11843093",
+          "open_access": "Y",
+          "abstract": "The role of microbial necromass (nonliving microbial biomass), a significant component of belowground organic carbon, in nutrient cycling and its impact on the dynamics of microbial communities in subsurface systems remains poorly understood. It is currently unclear whether necromass metabolites from various microbes are different, whether certain groups of metabolites are preferentially utilized over others, or whether different microbial species respond to various necromass metabolites. In this study, we aimed to fill these knowledge gaps by designing enrichments with necromass as the sole nutrient source for subsurface microbial communities. We used the soluble fraction of necromass from bacterial isolates belonging to <i>Arthrobacter</i>, <i>Agrobacterium</i>, and <i>Pseudomonas</i> genera, and our results indicate that metabolite composition of necromass varied slightly across different strains but generally included amino acids, organic acids, and nucleic acid constituents. <i>Arthrobacter</i>-derived necromass appeared more recalcitrant. Necromass metabolites enriched diverse microbial genera, particularly <i>Massilia</i> sp. responded quickly regardless of the necromass source. Despite differences in necromass utilization, microbial community composition converged rapidly over time across the three different necromass amendments. Uracil, xanthine, valine, and phosphate-containing isomers were generally depleted over time, indicating microbial assimilation for maintenance and growth. However, numerous easily assimilable metabolites were not significantly depleted, suggesting efficient necromass recycling and the potential for necromass stabilization in systems. This study highlights the dynamic interactions between microbial necromass metabolites and subsurface microbial communities, revealing both selective utilization and rapid community and necromass convergence regardless of the necromass source."
+        },
+        {
+          "title": "Catabolic protein degradation in marine sediments confined to distinct archaea.",
+          "authors": "Yin X, Zhou G, Cai M, Zhu QZ, Richter-Heitmann T, Aromokeye DA, Liu Y, Nimzyk R, Zheng Q, Tang X, Tang X, Elvert M, Li M, Friedrich MW.",
+          "journal": "The ISME journal",
+          "year": "2022",
+          "doi": "10.1038/s41396-022-01210-1",
+          "pmid": "35220398",
+          "pmcid": "PMC9123169",
+          "open_access": "Y",
+          "abstract": "Metagenomic analysis has facilitated prediction of a variety of carbon utilization potentials by uncultivated archaea including degradation of protein, which is a wide-spread carbon polymer in marine sediments. However, the activity of detrital catabolic protein degradation is mostly unknown for the vast majority of archaea. Here, we show actively executed protein catabolism in three archaeal phyla (uncultivated Thermoplasmata, SG8-5; Bathyarchaeota subgroup 15; Lokiarchaeota subgroup 2c) by RNA- and lipid-stable isotope probing in incubations with different marine sediments. However, highly abundant potential protein degraders Thermoprofundales (MBG-D) and Lokiarchaeota subgroup 3 were not incorporating <sup>13</sup>C-label from protein during incubations. Nonetheless, we found that the pathway for protein utilization was present in metagenome associated genomes (MAGs) of active and inactive archaea. This finding was supported by screening extracellular peptidases in 180 archaeal MAGs, which appeared to be widespread but not correlated to organisms actively executing this process in our incubations. Thus, our results have important implications: (i) multiple low-abundant archaeal groups are actually catabolic protein degraders; (ii) the functional role of widespread extracellular peptidases is not an optimal tool to identify protein catabolism, and (iii) catabolic degradation of sedimentary protein is not a common feature of the abundant archaeal community in temperate and permanently cold marine sediments."
+        },
+        {
+          "title": "From dividing to dormant: embracing the full activity spectrum for environmental microorganisms.",
+          "authors": "Guigard L, Bal V, Bintarti AF, Buron M, Chavan E, Gonzalo M, Liu X, Zheng W, Shade A.",
+          "journal": "Microbiology and molecular biology reviews : MMBR",
+          "year": "2026",
+          "doi": "10.1128/mmbr.00354-25",
+          "pmid": "42345569",
+          "pmcid": "PMC13602961",
+          "open_access": "Y",
+          "abstract": "SUMMARYMicroorganisms can cope with stress by entering dormancy, a viable state of reduced metabolic activity that enables persistence, dispersal, and long-term survival. However, microbial life in environmental systems is best understood as a spectrum of metabolic activity, spanning from highly active, dividing cells to deeply dormant phenotypes. This spectrum reflects dynamic survival strategies under fluctuating conditions, with critical implications for ecosystem stability, gene dissemination, and resilience to disturbances in natural and human-influenced systems. Yet, microbial activity is often treated as binary (active vs. dormant), oversimplifying a biological continuity that remains technically difficult to quantify. Here, we synthesize advances in microbial dormancy to reconceptualize activity as a spectrum. We review current and emerging methods to quantify environmental activity, linking each to the Central Dogma of molecular biology (DNA to RNA to protein) to guide interpretation along a generalizable continuum. Through a literature synthesis of terrestrial, aquatic, and wastewater treatment ecosystems, we compare how methods estimate active cells and populations. We recommend standardized reporting of total community size, active cell abundance, and proportional activity to enrich the interpretation of microbiome 'omics data, with activity intensity and active-inactive switching providing deeper insights. To achieve this, we advocate for increased accessibility and throughput of precise activity-discriminating technologies, alongside renewed use of reliable methods like direct cell counts and activity stains. Adopting this spectrum-based perspective will improve our ability to tackle key societal challenges, such as understanding microbial contributions to ecosystem function under climate change and gene dispersal at human-environment interfaces."
+        }
+      ]
+    },
+    {
+      "query": "(\"dissolved RNA\" OR \"dissolved DNA\") AND seawater AND (turnover OR \"half-life\")",
+      "hit_count": 37,
+      "records": [
+        {
+          "title": "Extracellular rRNA Profiling Reveals the Sinking and Cell Lysis Dynamics of Marine Microeukaryotes.",
+          "authors": "Endo H, Yamagishi Y, Nguyen TT, Ogata H.",
+          "journal": "Environmental microbiology",
+          "year": "2025",
+          "doi": "10.1111/1462-2920.70164",
+          "pmid": "40763915",
+          "pmcid": "PMC12324905",
+          "open_access": "Y",
+          "abstract": "Marine plankton communities consist of numerous species, and their composition and physiological states are closely linked to ecosystem functions. Understanding biogeochemical cycles requires measuring taxon-specific mortality due to viral lysis, sloppy feeding, and other mechanical stresses as the dissolved organic matter released contributes to rapid nutrient recycling and long-term carbon sequestration following microbial transformation. To examine the lytic cell death of marine microeukaryotes, we applied a quantitative and comprehensive analysis of the dissolved constituents of seawater using the Mortality by Ribosomal Sequencing (MoRS) method. Our experimental pipeline successfully recovered 83% of cell-free rRNA. A higher number of protist phylotypes was significantly lysed in the mesopelagic zone than in the surface ecosystems, indicating that the mesopelagic zone is a potential hotspot for eukaryotic cell lysis. Many protist lineages, including phytoplankton such as haptophytes, were less susceptible to cell lysis in the epipelagic layer yet were actively lysed in the mesopelagic zone. Notably, over 86% of the significantly lysed species in the mesopelagic layer had a habitat preference for the epipelagic layer. These findings suggest that sinking from the surface and lysis in the mesopelagic may represent prevalent dynamics for various eukaryotes."
+        },
+        {
+          "title": "Pelagic Shuttles of Antibiotic Resistance Genes: Zooplankton as Overlooked Vectors Across Space and Food Webs.",
+          "authors": "Calbet A.",
+          "journal": "Microbial ecology",
+          "year": "2025",
+          "doi": "10.1007/s00248-025-02669-z",
+          "pmid": "41291089",
+          "pmcid": "PMC12774974",
+          "open_access": "Y",
+          "abstract": "Antibiotic resistance genes (ARGs) accumulate in aquatic environments, where they create reservoirs and transmission pathways that can undermine antimicrobial treatments and alter the microbial community structure in ways that ultimately affect human and animal health. However, the contribution of zooplankton in these pathways remains critically overlooked. Emerging evidence shows that compared with surrounding water, copepods and cladocerans accumulate ARG loads that are one to two orders of magnitude greater, acting as microbial hotspots that disperse resistant bacteria across seasons and depths. Inside protistan vacuoles, densely packed prey cells undergo conjugation, rapidly accelerating horizontal ARG transfer. Long-term archives reveal persistent ocean-wide dissemination of the class-1 integron integrase (intI1) and sul2 genes since at least the 1970s. Here, I synthesize mechanistic and field evidence, pinpoint knowledge gaps, and recommend priorities: integrate zooplankton into routine ARG surveillance, quantify biofilm-mediated exchanges, and mitigate contamination from coselective pollutants to curb zooplankton-driven ARG propagation. By framing zooplankton-associated ARG dynamics within the broader community ecology of antimicrobial resistance, this mini-review highlights how aquatic food-web processes feed back into the emergence, evolution, and transmission of resistance that concerns for One Health outcomes beyond the clinic."
+        },
+        {
+          "title": "Seasonally and niche-differentiated diversity of active, dormant and dead microbes in coastal waters and surface sediments.",
+          "authors": "Yu Y, Li G, Zhang H, Hu Z, Yu D, Gong J.",
+          "journal": "Communications biology",
+          "year": "2025",
+          "doi": "10.1038/s42003-025-08789-z",
+          "pmid": "41028250",
+          "pmcid": "PMC12484642",
+          "open_access": "Y",
+          "abstract": "Metabarcoding surveys have rarely discriminated metabolically active, dormant, and dead microbes in environmental samples. This study employed a triple metabarcoding approach targeting environmental 16S and 18S rRNA genes and their transcripts to investigate the diversity of these physiologically distinct assemblages in the water column and surface sediments of a tropical coastal region. We found that dead bacteria, archaea, and microeukaryotes (relic DNA) accounted for ≤5% of the planktonic DNA pools but significantly contributed to ASV richness (53%, 50%, and 32%, respectively), while dominating in sediments (44% of sequence, 80% of richness). In viable assemblages, dormant microbes were rarer but enriched richness, particularly in the water (20%, 62%, and 28%, respectively). Collectively, the proportions of microbes in different physiological states exhibited niche-specific and seasonal patterns, primarily driven by pH and temperature. Significant differences in richness and assemblage composition were observed between water, sediment, and seasons for all physiological fractions. Active microbial communities responded to distinct environmental drivers compared to DNA-characterized assemblages, suggesting that DNA-based methods may misidentify factors driving functional diversity in biogeochemical cycles. Dormant taxa exhibited a broader taxonomic distribution than previously recognized, underscoring the need for further research on microbial ecophysiology, function, and biogeography across temporal and spatial scales."
+        },
+        {
+          "title": "Metagenomic time series reveals a Western English Channel viral community dominated by members with strong seasonal signals.",
+          "authors": "Bolaños LM, Michelsen M, Temperton B.",
+          "journal": "The ISME journal",
+          "year": "2024",
+          "doi": "10.1093/ismejo/wrae216",
+          "pmid": "39441997",
+          "pmcid": "PMC11561400",
+          "open_access": "Y",
+          "abstract": "Marine viruses are key players of ocean biogeochemistry, profoundly influencing microbial community ecology and evolution. Despite their importance, few studies have explored continuous inter-seasonal viral metagenomic time series in marine environments. Viral dynamics are complex, influenced by multiple factors such as host population dynamics and environmental conditions. To disentangle the complexity of viral communities, we developed an unsupervised machine learning framework to classify viral contigs into \"chronotypes\" based on temporal abundance patterns. Analysing an inter-seasonal monthly time series of surface viral metagenomes from the Western English Channel, we identified chronotypes and compared their functional and evolutionary profiles. Results revealed a consistent annual cycle with steep compositional changes from winter to summer and steadier transitions from summer to winter. Seasonal chronotypes were enriched in potential auxiliary metabolic genes of the ferrochelatases and 2OG-Fe(II) oxygenase orthologous groups compared to non-seasonal types. Chronotypes clustered into four groups based on their correlation profiles with environmental parameters, primarily driven by temperature and nutrients. Viral contigs exhibited a rapid turnover of polymorphisms, akin to Red Queen dynamics. However, within seasonal chronotypes, some sequences exhibited annual polymorphism recurrence, suggesting that a fraction of the seasonal viral populations evolve more slowly. Classification into chronotypes revealed viral genomic signatures linked to temporal patterns, likely reflecting metabolic adaptations to environmental fluctuations and host dynamics. This novel framework enables the identification of long-term trends in viral composition, environmental influences on genomic structure, and potential viral interactions."
+        },
+        {
+          "title": "The Multiple States of Environmental DNA and What Is Known about Their Persistence in Aquatic Environments.",
+          "authors": "Mauvisseau Q, Mauvisseau Q, Harper LR, Sander M, Hanner RH, Kleyer H, Deiner K.",
+          "journal": "Environmental science & technology",
+          "year": "2022",
+          "doi": "10.1021/acs.est.1c07638",
+          "pmid": "35435663",
+          "pmcid": "PMC9069692",
+          "open_access": "Y",
+          "abstract": "Increased use of environmental DNA (eDNA) analysis for indirect species detection has spurred the need to understand eDNA persistence in the environment. Understanding the persistence of eDNA is complex because it exists in a mixture of different states (e.g., dissolved, particle adsorbed, intracellular, and intraorganellar), and each state is expected to have a specific decay rate that depends on environmental parameters. Thus, improving knowledge about eDNA conversion rates between states and the reactions that degrade eDNA in different states is needed. Here, we focus on eukaryotic extraorganismal eDNA, outline how water chemistry and suspended mineral particles likely affect conversion among each eDNA state, and indicate how environmental parameters affect persistence of states in the water column. On the basis of deducing these controlling parameters, we synthesized the eDNA literature to assess whether we could already derive a general understanding of eDNA states persisting in the environment. However, we found that these parameters are often not being measured or reported when measured, and in many cases very few experimental data exist from which to draw conclusions. Therefore, further study of how environmental parameters affect eDNA state conversion and eDNA decay in aquatic environments is needed. We recommend analytic controls that can be used during the processing of water to assess potential losses of different eDNA states if all were present in a water sample, and we outline future experimental work that would help determine the dominant eDNA states in water."
+        },
+        {
+          "title": "Seasonal variability in the persistence of dissolved environmental DNA (eDNA) in a marine system: The role of microbial nutrient limitation.",
+          "authors": "Salter I.",
+          "journal": "PloS one",
+          "year": "2018",
+          "doi": "10.1371/journal.pone.0192409",
+          "pmid": "29474423",
+          "pmcid": "PMC5825020",
+          "open_access": "Y",
+          "abstract": "Environmental DNA (eDNA) can be defined as the DNA pool recovered from an environmental sample that includes both extracellular and intracellular DNA. There has been a significant increase in the number of recent studies that have demonstrated the possibility to detect macroorganisms using eDNA. Despite the enormous potential of eDNA to serve as a biomonitoring and conservation tool in aquatic systems, there remain some important limitations concerning its application. One significant factor is the variable persistence of eDNA over natural environmental gradients, which imposes a critical constraint on the temporal and spatial scales of species detection. In the present study, a radiotracer bioassay approach was used to quantify the kinetic parameters of dissolved eDNA (d-eDNA), a component of extracellular DNA, over an annual cycle in the coastal Northwest Mediterranean. Significant seasonal variability in the biological uptake and turnover of d-eDNA was observed, the latter ranging from several hours to over one month. Maximum uptake rates of d-eDNA occurred in summer during a period of intense phosphate limitation (turnover <5 hrs). Corresponding increases in bacterial production and uptake of adenosine triphosphate (ATP) demonstrated the microbial utilization of d-eDNA as an organic phosphorus substrate. Higher temperatures during summer may amplify this effect through a general enhancement of microbial metabolism. A partial least squares regression (PLSR) model was able to reproduce the seasonal cycle in d-eDNA persistence and explained 60% of the variance in the observations. Rapid phosphate turnover and low concentrations of bioavailable phosphate, both indicative of phosphate limitation, were the most important parameters in the model. Abiotic factors such as pH, salinity and oxygen exerted minimal influence. The present study demonstrates significant seasonal variability in the persistence of d-eDNA in a natural marine environment that can be linked to the metabolic response of microbial communities to nutrient limitation. Future studies should consider the effect of natural environmental gradients on the seasonal persistence of eDNA, which will be of particular relevance for time-series biomonitoring programs."
+        },
+        {
+          "title": "Bioavailability of Organic Phosphorus Compounds to the Harmful Dinoflagellate <i>Karenia mikimotoi</i>.",
+          "authors": "Huang K, Zhuang Y, Wang Z, Ou L, Cen J, Lu S, Qi Y.",
+          "journal": "Microorganisms",
+          "year": "2021",
+          "doi": "10.3390/microorganisms9091961",
+          "pmid": "34576855",
+          "pmcid": "PMC8469735",
+          "open_access": "Y",
+          "abstract": "<i>Karenia mikimotoi</i> is one of the most well-known harmful bloom species in temperate coastal waters. The present study investigated the characteristics of alkaline phosphatase (APase) and phosphodiesterase (PDEase) activities in hydrolysis of two phosphomonoesters (adenosine triphosphate (ATP) and ribulose 5-phosphate (R5P)) and a phosphodiester (cyclic adenosine monophosphate (cAMP)) in <i>K. mikimotoi</i> and compared its growth and physiological responses to the different forms of phosphorus substrates. <i>K. mikimotoi</i> produced comparable quantities of APase and PDEase to hydrolyze the organic phosphorus substrates, although hydrolysis of the phosphomonoesters was much faster than that of the phosphodiester. The growth of <i>K. mikimotoi</i> on organic phosphorus substrates was comparable to or better than that on inorganic phosphate. The difference in particulate organic nutrients (carbon, nitrogen, and phosphorus) and hemolytic activity supported different rates of hydrolysis-assimilation of the various organic phosphorus substrates by <i>K. mikimotoi</i>. The hemolytic activities of <i>K. mikimotoi</i> in the presence of organic phosphorus substrates were several times those in the presence of inorganic phosphate during the exponential phase. This suggested the potential important role of organic phosphorus in <i>K. mikimotoi</i> blooms."
+        },
+        {
+          "title": "Microbial Sources of Exocellular DNA in the Ocean.",
+          "authors": "Linney MD, Eppley JM, Romano AE, Luo E, DeLong EF, Karl DM.",
+          "journal": "Applied and environmental microbiology",
+          "year": "2022",
+          "doi": "10.1128/aem.02093-21",
+          "pmid": "35311515",
+          "pmcid": "PMC9004351",
+          "open_access": "Y",
+          "abstract": "Exocellular DNA is operationally defined as the fraction of the total DNA pool that passes through a membrane filter (0.1 μm). It is composed of DNA-containing vesicles, viruses, and free DNA and is ubiquitous in all aquatic systems, although the sources, sinks, and ecological consequences are largely unknown. Using a method that provides separation of these three fractions, we compared open ocean depth profiles of DNA associated with each fraction. <i>Pelagibacter</i>-like DNA dominated the vesicle fractions for all samples examined over a depth range of 75 to 500 m. Viral DNA consisted predominantly of myovirus-like and podovirus-like DNA and contained the highest proportion of unannotated sequences. Euphotic zone free DNA (75 to 125 m) contained primarily bacterial and viral sequences, with bacteria dominating samples from the mesopelagic zone (500 to 1,000 m). A high proportion of mesopelagic zone free DNA sequences appeared to originate from surface waters, including a large amount of DNA contributed by high-light <i>Prochlorococcus</i> ecotypes. Throughout the water column, but especially in the mesopelagic zone, the composition of free DNA sequences was not always reflective of cooccurring microbial communities that inhabit the same sampling depth. These results reveal the composition of free DNA in different regions of the water column (euphotic and mesopelagic zones), with implications for dissolved organic matter cycling and export (by way of sinking particles and/or migratory zooplankton) as a delivery mechanism. <b>IMPORTANCE</b> With advances in metagenomic sequencing, the microbial composition of diverse environmental systems has been investigated, providing new perspectives on potential ecological dynamics and dimensions for experimental investigations. Here, we characterized exocellular free DNA via metagenomics, using a newly developed method that separates free DNA from cells, viruses, and vesicles, and facilitated the independent characterization of each fraction. The fate of this free DNA has both ecological consequences as a nutrient (N and P) source and potential evolutionary consequences as a source of genetic transformation. Here, we document different microbial sources of free DNA at the surface (0 to 200 m) versus depths of 250 to 1,000 m, suggesting that distinct free DNA production mechanisms may be present throughout the oligotrophic water column. Examining microbial processes through the lens of exocellular DNA provides insights into the production of labile dissolved organic matter (i.e., free DNA) at the surface (likely by viral lysis) and processes that influence the fate of sinking, surface-derived organic matter."
+        },
+        {
+          "title": "Extracellular DNA in Environmental Samples: Occurrence, Extraction, Quantification, and Impact on Microbial Biodiversity Assessment.",
+          "authors": "Bairoliya S, Koh Zhi Xiang J, Cao B.",
+          "journal": "Applied and environmental microbiology",
+          "year": "2022",
+          "doi": "10.1128/aem.01845-21",
+          "pmid": "34818108",
+          "pmcid": "PMC8824265",
+          "open_access": "N",
+          "abstract": "Environmental DNA, i.e., DNA extracted directly from environmental samples, has been used to understand microbial communities in the environment and to monitor contemporary biodiversity in the conservation context. Environmental DNA often contains both intracellular DNA (iDNA) and extracellular DNA (eDNA). eDNA can persist in the environment and complicate environmental DNA sequencing-based analyses of microbial communities and biodiversity. Although several studies acknowledged the impact of eDNA on DNA-based profiling of environmental communities, eDNA is still being neglected or ignored in most studies dealing with environmental samples. In this article, we summarize key findings on eDNA in environmental samples and discuss the methods used to extract and quantify eDNA as well as the importance of eDNA on the interpretation of experimental results. We then suggested several factors to consider when designing experiments and analyzing data to negate or determine the contribution of eDNA to environmental DNA-based community analyses. This field of research will be driven forward by (i) carefully designing environmental DNA extraction pipelines by taking into consideration technical details in methods for eDNA extraction/removal and membrane-based filtration and concentration; (ii) quantifying eDNA in extracted environmental DNA using multiple methods, including qPCR and fluorescent DNA binding dyes; (iii) carefully interpreting the effect of eDNA on DNA-based community analyses at different taxonomic levels; and (iv) when possible, removing eDNA from environmental samples for DNA-based community analyses."
+        },
+        {
+          "title": "Longitudinal and Vertical Variations of Dissolved Labile Phosphoric Monoesters and Diesters in the Subtropical North Pacific.",
+          "authors": "Yamaguchi T, Sato M, Hashihama F, Kato H, Sugiyama T, Ogawa H, Takahashi K, Furuya K.",
+          "journal": "Frontiers in microbiology",
+          "year": "2020",
+          "doi": "10.3389/fmicb.2020.570081",
+          "pmid": "33552003",
+          "pmcid": "PMC7854537",
+          "open_access": "Y",
+          "abstract": "The labile fraction of dissolved organic phosphorus (DOP) - predominantly consisting of phosphoric esters - is an important microbial P source in the subtropical oligotrophic ocean. However, unlike phosphate, knowledge for labile DOP is still limited due to the scarcity of broad and intensive observations. In this study, we examined the concentrations and size-fractionated hydrolysis rates of labile phosphoric monoesters and diesters along a >10,000 km longitudinal transect in the North Pacific (23°N; upper 200-m layer). Depth-integrated monoesters decreased westward with a maximum difference of fivefold. Vertical profiles of monoesters in the eastern and western basins showed decreasing and increasing trends with depth, respectively. The monoester-depleted shallow layer of the western basin was associated with phosphate depletion and monoesterase activity was predominant in the large size fraction (>0.8 μm), suggesting that monoesters are significant P sources particularly for large microbes. In contrast, diester concentrations were generally lower than monoester concentrations and showed no obvious horizontal or vertical variation in the study area. Despite the unclear distribution pattern of diesters, diesterase activity in the particulate fraction (>0.2 μm) increased in the phosphate-depleted shallow layer of the western basin, suggesting that the targeted diesters in the assay were also important microbial P sources. Diesterase activities in the dissolved fraction (<0.2 μm) were not correlated with ambient phosphate concentrations; however, cell-free diesterase likely played a key role in P cycling, as dissolved diesterase activities were substantially higher than those in the particulate fraction. The horizontal and vertical variability of labile monoesters in the subtropical North Pacific were therefore predominantly regulated by P stress in particularly large microbes, whereas the distributions of labile diesters and diesterase activities were generally independent of microbial P stress, indicating a more complex regulation of diesters to that of monoesters."
+        },
+        {
+          "title": "Single cell ecogenomics reveals mating types of individual cells and ssDNA viral infections in the smallest photosynthetic eukaryotes.",
+          "authors": "Benites LF, Poulton N, Labadie K, Sieracki ME, Grimsley N, Piganeau G.",
+          "journal": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
+          "year": "2019",
+          "doi": "10.1098/rstb.2019.0089",
+          "pmid": "31587637",
+          "pmcid": "PMC6792451",
+          "open_access": "N",
+          "abstract": "Planktonic photosynthetic organisms of the class Mamiellophyceae include the smallest eukaryotes (less than 2 µm), are globally distributed and form the basis of coastal marine ecosystems. Eight complete fully annotated 13-22 Mb genomes from three genera, <i>Ostreococcus</i>, <i>Bathycoccus</i> and <i>Micromonas</i>, are available from previously isolated clonal cultured strains and provide an ideal resource to explore the scope and challenges of analysing single cell amplified genomes (SAGs) isolated from a natural environment. We assembled data from 12 SAGs sampled during the Tara Oceans expedition to gain biological insights about their <i>in situ</i> ecology, which might be lost by isolation and strain culture. Although the assembled nuclear genomes were incomplete, they were large enough to infer the mating types of four <i>Ostreococcus</i> SAGs. The systematic occurrence of sequences from the mitochondria and chloroplast, representing less than 3% of the total cell's DNA, intimates that SAGs provide suitable substrates for detection of non-target sequences, such as those of virions. Analysis of the non-Mamiellophyceae assemblies, following filtering out cross-contaminations during the sequencing process, revealed two novel 1.6 and 1.8 kb circular DNA viruses, and the presence of specific Bacterial and Oomycete sequences suggests that these organisms might co-occur with the Mamiellales. This article is part of a discussion meeting issue 'Single cell ecology'."
+        },
+        {
+          "title": "Standard filtration practices may significantly distort planktonic microbial diversity estimates.",
+          "authors": "Padilla CC, Ganesh S, Gantt S, Huhman A, Parris DJ, Sarode N, Stewart FJ.",
+          "journal": "Frontiers in microbiology",
+          "year": "2015",
+          "doi": "10.3389/fmicb.2015.00547",
+          "pmid": "26082766",
+          "pmcid": "PMC4451414",
+          "open_access": "Y",
+          "abstract": "Fractionation of biomass by filtration is a standard method for sampling planktonic microbes. It is unclear how the taxonomic composition of filtered biomass changes depending on sample volume. Using seawater from a marine oxygen minimum zone, we quantified the 16S rRNA gene composition of biomass on a prefilter (1.6 μm pore-size) and a downstream 0.2 μm filter over sample volumes from 0.05 to 5 L. Significant community shifts occurred in both filter fractions, and were most dramatic in the prefilter community. Sequences matching Vibrionales decreased from ~40 to 60% of prefilter datasets at low volumes (0.05-0.5 L) to less than 5% at higher volumes, while groups such at the Chromatiales and Thiohalorhabdales followed opposite trends, increasing from minor representation to become the dominant taxa at higher volumes. Groups often associated with marine particles, including members of the Deltaproteobacteria, Planctomycetes, and Bacteroidetes, were among those showing the greatest increase with volume (4 to 27-fold). Taxon richness (97% similarity clusters) also varied significantly with volume, and in opposing directions depending on filter fraction, highlighting potential biases in community complexity estimates. These data raise concerns for studies using filter fractionation for quantitative comparisons of aquatic microbial diversity, for example between free-living and particle-associated communities."
+        },
+        {
+          "title": "Bioturbation as a key driver behind the dominance of Bacteria over Archaea in near-surface sediment.",
+          "authors": "Chen X, Andersen TJ, Morono Y, Inagaki F, Jørgensen BB, Lever MA.",
+          "journal": "Scientific reports",
+          "year": "2017",
+          "doi": "10.1038/s41598-017-02295-x",
+          "pmid": "28546547",
+          "pmcid": "PMC5445093",
+          "open_access": "Y",
+          "abstract": "The factors controlling the relative abundances of Archaea and Bacteria in marine sediments are poorly understood. We determined depth distributions of archaeal and bacterial 16S rRNA genes by quantitative PCR at eight stations in Aarhus Bay, Denmark. Bacterial outnumber archaeal genes 10-60-fold in uppermost sediments that are irrigated and mixed by macrofauna. This bioturbation is indicated by visual observations of sediment color and faunal tracks, by porewater profiles of dissolved inorganic carbon and sulfate, and by distributions of unsupported <sup>210</sup>Pb and <sup>137</sup>Cs. Below the depth of bioturbation, the relative abundances of archaeal genes increase, accounting for one third of 16S rRNA genes in the sulfate zone, and half of 16S rRNA genes in the sulfate-methane transition zone and methane zone. Phylogenetic analyses reveal a strong shift in bacterial and archaeal community structure from bioturbated sediments to underlying layers. Stable isotopic analyses on organic matter and porewater geochemical gradients suggest that macrofauna mediate bacterial dominance and affect microbial community structure in bioturbated sediment by introducing fresh organic matter and high-energy electron acceptors from overlying seawater. Below the zone of bioturbation, organic matter content and the presence of sulfate exert key influences on bacterial and archaeal abundances and overall microbial community structure."
+        },
+        {
+          "title": "Virus production and lysate recycling in different sub-basins of the northern Baltic Sea.",
+          "authors": "Holmfeldt K, Titelman J, Riemann L.",
+          "journal": "Microbial ecology",
+          "year": "2010",
+          "doi": "10.1007/s00248-010-9668-8",
+          "pmid": "20407893",
+          "pmcid": null,
+          "open_access": "N",
+          "abstract": "In the Gulf of Bothnia, northern Baltic Sea, a large freshwater inflow creates north-southerly gradients in physico-chemical and biological factors across the two sub-basins, the Bothnian Bay (BB) and the Bothnian Sea. In particular, the sub-basins differ in nutrient limitation (nitrogen vs. phosphorus; P). Since viruses are rich in P, and virus production is commonly connected with bacterial abundance and growth, we hypothesized that the role of viral lysis differs between the sub-basins. Thus, we examined virus production and the potential importance of lysate recycling in surface waters along a transect in the Gulf of Bothnia. Surprisingly, virus production and total P were negatively correlated. In the BB, virus production rates were double those elsewhere in the system, although bacterial abundance and production were the lowest. In the BB, virus-mediated cell lysates could account for 70-180% and 100-250% of the bacterial carbon and P demand, respectively, while only 4-15% and 8-21% at the other stations. Low concentrations of dissolved DNA (D-DNA) with a high proportion of encapsulated DNA (viruses) in the BB suggested rapid turnover and high uptake of free DNA. The correlation of D-DNA and total P indicates that D-DNA is a particularly important nutrient source in the P-limited BB. Our study demonstrates large and counterintuitive differences in virus-mediated recycling of carbon and nutrients in two basins of the Gulf of Bothnia, which differ in microbial community composition and nutrient limitation."
+        },
+        {
+          "title": "Diversity and metabolism of marine bacteria cultivated on dissolved DNA.",
+          "authors": "Lennon JT.",
+          "journal": "Applied and environmental microbiology",
+          "year": "2007",
+          "doi": "10.1128/aem.02674-06",
+          "pmid": "17337557",
+          "pmcid": "PMC1892854",
+          "open_access": "N",
+          "abstract": "Dissolved DNA (dDNA) is a potentially important source of energy and nutrients in aquatic ecosystems. However, little is known about the identity, metabolism, and interactions of the microorganisms capable of consuming dDNA. Bacteria from Eel Pond (Woods Hole, MA) were cultivated on low-molecular-weight (LMW) or high-molecular-weight (HMW) dDNA, which served as the primary source of carbon, nitrogen, and phosphorus. Cloning and sequencing of 16S rRNA genes revealed that distinct bacterial assemblages with comparable levels of taxon richness developed on LMW and HMW dDNA. Since the LMW and HMW dDNA used in this study were stoichiometrically identical, the results confirm that the size alone of dissolved organic matter can influence bacterial community composition. Variation in the growth and metabolism of isolates provided insight into mechanisms that may have generated differences in bacterial community composition. For example, bacteria from LMW dDNA enrichments generally grew better on LMW dDNA than on HMW dDNA. In contrast, bacteria isolated from HMW dDNA enrichments were more effective at degrading HMW dDNA than bacteria isolated from LMW dDNA enrichments. Thus, marine bacteria may experience a trade-off between their ability to compete for LMW dDNA and their ability to access HMW dDNA via extracellular nuclease production. Together, the results of this study suggest that dDNA turnover in marine ecosystems may involve a succession of microbial assemblages with specialized ecological strategies."
+        }
+      ]
+    }
+  ]
+}

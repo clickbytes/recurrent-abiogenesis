@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.157. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.158. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -5114,7 +5114,7 @@ Removal is a different mechanism for the same absence, and **no amount of sequen
 
 #### Steps
 
-- [ ] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded
+- [x] A literature pass for loss rates of free nucleic acids in sediment and in biologically active water, with the queries recorded (version 5.158: seven abstracts with a rate, for water, soil and a sheltered surface; none for sediment, with the queries)
 - [x] The three half-lives obtained at full-text level; they are currently held from an audit (done in version 5.35, by the pass on the numbers of the manuscript: all three are in Table 1 of the full text of `endo2025`, and `manuscript/NUMBERS.json` records it. The step stood unticked, and version 5.156 repeated its second half as if it were still so; ticked and corrected in version 5.156.1)
 - [ ] Abundance of the simplest replicons tested against local loss rate and against their own error load, as competing predictors
 - [ ] [decide] Which reading Line 11 asserts, and what Section 3 is for if it is the second
@@ -5160,6 +5160,40 @@ So in water, at the loss rates held, a line of unmaintained units cannot wait lo
 **The ceiling on *q*.** Written into Q-026 in the same version, with the table: for an unmaintained product in natural water the chance of still being there is 0.0546 after a day and 1.44e-09 after a week, and that is the most any search sampling at that interval can detect.
 
 **What neither does.** Tell removal from incapacity, which is this question. Both are consequences of the loss rate whichever reading is right, **(corrected in version 5.156.1: the three half-lives were found in the full text of their source in version 5.35)**.
+
+#### The literature pass for loss rates (version 5.158)
+
+**The queries.** Five, fixed before any was run, sent to the Europe PMC open API on 2 December 2026, the first 15 records of each kept, journals only:
+
+| Query | Records it finds |
+| --- | --- |
+| `"extracellular DNA" AND sediment AND ("half-life" OR "degradation rate" OR turnover)` | 261 |
+| `"extracellular RNA" AND (seawater OR sediment OR soil) AND ("half-life" OR degradation OR persistence)` | 113 |
+| `"environmental DNA" AND "decay rate" AND (seawater OR freshwater) AND "half-life"` | 18 |
+| `"extracellular DNA" AND "marine sediments" AND (turnover OR "residence time")` | 87 |
+| `("dissolved RNA" OR "dissolved DNA") AND seawater AND (turnover OR "half-life")` | 37 |
+
+**The first run mostly missed, and why.** The service returns the newest records first, and the first 15 of the two queries on sediment were nearly all of the last two years and unrelated. Four of the five queries were therefore sent again with the records ordered by how often they are cited. That second run was added after the first had been seen. Both are kept, in `sources/abstracts/q033-2026-12-02.json` and `sources/abstracts/q033-cited-2026-12-02.json`: 114 different records. Seven abstracts were read whole; no full text was read.
+
+**What the abstracts give.**
+
+| Setting | What is lost | The rate or the time, in the abstract's words | Source |
+| --- | --- | --- | --- |
+| A eutrophic estuary | dissolved DNA | "a turnover time for dissolved DNA as short as 6.5 h" | `paul1987` |
+| Two bodies of fresh water | extracellular DNA | "9.62 +/- 3.6 h in the Crystal River and 10.5 +/- 2.1 h in the Medard Reservoir" | `paul1989` |
+| Coastal sea, through a year | dissolved DNA | "the latter ranging from several hours to over one month" | `salter2018` |
+| Inshore sea | DNA shed by animals | "we estimate that eDNA may be detected for around 48 h" | `collins2018` |
+| Water in a tank | DNA and RNA shed by eels | "The eDNA half-life for both species ranged from 5 to 23 hours, and the eRNA half-life ranged from 4.5 to 16 hours." | `miller2026` |
+| Water, sediment and two kinds of surface | DNA shed by a small mammal | "half-lives ranging from 7.3 days in water to 276 days on sheltered internal surfaces" | `guthrie2026` |
+| Soil, at sites across China | DNA fragments | "degradation rate constants ranging from 0.05 to 0.16 day-1" | `li2026` |
+
+**For sediment, nothing.** No abstract returned by either run gives a loss rate for free nucleic acid in sediment. The one study that sampled sediment beside other substrates says of it: "Decay followed first-order exponential kinetics in water and on nest box surfaces but not in sediment, which exhibited high stochasticity." So the gap this question named stands, now with its queries: where a slow beginning would be proposed, no loss rate is held and the pass found none.
+
+**What the rest say.** In water, free DNA and RNA go in hours to days, by every one of five sources, which agrees with the three half-lives of ribosomes this project already held, 5.7 to 30.7 hours. In soil the loss is slower by one to two orders, half-lives of 4.3 to 13.9 days by the rate constants given, and on a sheltered surface inside a nest box slower again, 276 days. One abstract is of RNA: 4.5 to 16 hours in a tank.
+
+**The longest wait each allows,** by the same computation as version 5.156, in `analysis/exposure.py`. A line of unmaintained units that each leave two copies cannot wait longer than the half-life; that each leave a thousand, about ten times longer. For soil that is 4 to 14 days and 43 to 138 days; for the sheltered surface 276 days and 7.5 years. Nothing found allows a wait of years in water or soil.
+
+**What the pass cannot show.** These are loss rates of the DNA and RNA of living things, shed into settings full of life, measured by people looking for animals. None is of a molecule that could copy itself, and a turnover time is not a half-life: two of the seven figures are of the first kind and are given as their sources give them. Every figure is an abstract's.
 
 ### Q-034 · Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?
 

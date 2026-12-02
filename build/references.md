@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 260 of the 289 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 267 of the 296 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 55 |
-| `abstract` | 168 |
+| `abstract` | 175 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -87,6 +87,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`cleland2005`** — Cleland, C. E. and Copley, S. D. (2005). The possibility of alternative microbial life on Earth. International Journal of Astrobiology 4, 165-173. `[abstract]`
 - **`coale2024`** — Coale, T. H. et al. (2024). Nitrogen-fixing organelle in a marine alga. Science 384, 217-222. `[abstract]`
 - **`cohen2024`** — Natural soda lakes provide compatible conditions for RNA and membrane function that could have enabled the origin of life `[search extract]`
+- **`collins2018`** — Persistence of environmental DNA in marine systems `[abstract]`
 - **`darwin1871`** — Darwin, C. (1871). Letter to J. D. Hooker, 1 February 1871.
 - **`davies2005`** — Davies, P. C. W. and Lineweaver, C. H. (2005). Finding a second sample of life on Earth. Astrobiology 5, 154-163.
 - **`davies2009`** — Davies, P. C. W. et al. (2009). Signatures of a shadow biosphere. Astrobiology 9, 241-249. `[abstract]`
@@ -121,6 +122,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`gryseels2020`** — A near full-length HIV-1 genome from 1966 recovered from formalin-fixed paraffin-embedded tissue `[abstract]`
 - **`guellil2022`** — Ancient herpes simplex 1 genomes reveal recent viral structure in Eurasia `[abstract]`
 - **`gutekunst2018`** — Gutekunst, J. et al. (2018). Clonal genome evolution and rapid invasive spread of the marbled crayfish. Nat. Ecol. Evol. 2, 567-573. `[abstract]`
+- **`guthrie2026`** — Substrate-Dependent Variation in Environmental DNA Persistence and Degradation From a Small Mammal `[abstract]`
 - **`haasdata2023`** — Water and sediment biogeochemistry of Last Chance Lake and Goodenough Lake `[full text]`
 - **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake `[search extract]`
 - **`haba2025`** — Haba, Y. et al. (2025). The genomic origin of the London Underground mosquito. (dagger)
@@ -189,6 +191,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lezzhov2022`** — Lezzhov, A. A. et al. (2022). In-plant persistence and systemic transport of Nicotiana benthamiana retrozyme RNA. Int. J. Mol. Sci. 23, 13890. (Abstract only.) `[abstract]`
 - **`lezzhov2025`** — Lezzhov, A. A. et al. (2025). Expression of the Nicotiana benthamiana retrozyme 1 (NbRZ1) genomic locus. Plants 14, 1205. (Abstract only.) `[abstract]`
 - **`li2025`** — Migration and structural implication of cyanobacteria in biological soil crusts in response to water and particle burial `[full text]`
+- **`li2026`** — Soil extracellular DNA fragments show variable degradation rates among sequences and environmental conditions `[abstract]`
 - **`li2010`** — Li, J. et al. (2010). Darwinian evolution of prions in cell culture. Science 327, 869-872. `[abstract]`
 - **`lin2011`** — Lin, J.-Y., Liao, T.-Y., Lee, H.-C. and King, C.-Y. (2011). Inter-allelic prion propagation reveals conformational relationships among a multitude of [PSI] strains. PLoS Genet. DOI 10.1371/journal.pgen.1002297. (Full text. The study behind clue 11.3; conformational relationships from cross-propagation, not three atomic structures.) `[full text]`
 - **`ling2025`** — Ling, X. et al. (2025). Large self-assembling RNA cages of bacteria and phages. (dagger) `[abstract]`
@@ -214,6 +217,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`mercier2013`** — Mercier, R. et al. (2013). Excess membrane synthesis drives a primitive mode of cell proliferation. Cell 152, 997-1007. `[abstract]`
 - **`metzger2016`** — Metzger, M. J. et al. (2016). Widespread transmission of independent cancer lineages within multiple bivalve species. Nature 534, 705-709. `[abstract]`
 - **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)
+- **`miller2026`** — From rivers to the sea: a single gene assay for New Zealand freshwater eel eDNA monitoring `[abstract]`
 - **`miller1995`** — Boundaries of the {pSC101} minimal replicon are conditional `[abstract]`
 - **`mizuuchi2022`** — Mizuuchi, R. et al. (2022). Evolutionary transition from a single RNA replicator to a multiple replicator network. Nat. Commun. 13, 1460. `[full text]`
 - **`moody2024`** — Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nat. Ecol. Evol. 8, 1654-1666. `[abstract]`
@@ -230,6 +234,8 @@ Reading level is how far this work read the source, not a property of the public
 - **`ohara2016`** — O'Hara, T. D. et al. (2016). Dendrogramma is a siphonophore. Curr. Biol. 26, R457-R458. (dagger)
 - **`ochman1999`** — Ochman, H., Elwyn, S. and Moran, N. A. (1999). Calibrating bacterial evolution. Proc. Natl. Acad. Sci. USA 96, 12638-12643. `[full text]`
 - **`parks2018`** — A standardized bacterial taxonomy based on genome phylogeny substantially revises the tree of life `[abstract]`
+- **`paul1989`** — Turnover of extracellular DNA in eutrophic and oligotrophic freshwater environments of southwest Florida `[abstract]`
+- **`paul1987`** — Dynamics of extracellular DNA in the marine environment `[abstract]`
 - **`perezalvarez2003`** — Perez Alvarez, S., Xue, C. Y. and Zhou, X. P. (2003). A new satellite RNA variant in cucumber mosaic virus isolate P1. J. Zhejiang Univ. Sci. 4, 336-339. (Abstract only. The authors derive the new variant from an earlier population of satellites.) `[abstract]`
 - **`pinheiro2012`** — Pinheiro, V. B. et al. (2012). Synthetic genetic polymers capable of heredity and evolution. Science 336, 341-344. (Abstract only. Cited in Section 6.1 as a third carrier demonstrated in the laboratory.) `[abstract]`
 - **`plum2025`** — Spatial structure supports diversity in prebiotic autocatalytic chemical ecosystems `[abstract]`
@@ -247,6 +253,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`sage2011`** — Sage, R. F. et al. (2011). The C4 plant lineages of planet Earth. J. Exp. Bot. 62, 3155-3169.
 - **`salehiashtiani2001`** — Salehi-Ashtiani, K. and Szostak, J. W. (2001). In vitro evolution suggests multiple origins for the hammerhead ribozyme. Nature 414, 82-84. `[abstract]`
 - **`salehiashtiani2006`** — A genome-wide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene `[abstract]`
+- **`salter2018`** — Seasonal variability in the persistence of dissolved environmental DNA (eDNA) in a marine system: The role of microbial nutrient limitation `[abstract]`
 - **`sanjuan2010`** — Sanjuan, R. et al. (2010). Viral mutation rates. J. Virol. 84, 9733-9748. Data tables maintained by the author. `[abstract]`
 - **`sarcar2018`** — A specific, promoter-independent activity of T7 RNA polymerase suggests a general model for DNA/RNA editing in single subunit RNA Polymerases `[abstract]`
 - **`schaeffer2022`** — Schaeffer, G. et al. (2022). Reactive multi-component replicators. (dagger) `[abstract]`

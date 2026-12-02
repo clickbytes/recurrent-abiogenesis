@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.158
+
+| Change | Cut |
+| --- | --- |
+| **No loss rate for free nucleic acid in sediment was found** (Q-033, the literature pass). Five queries fixed beforehand, and four of them sent again ordered by citations after the first run returned mostly the newest and unrelated records, gave 114 records; seven abstracts hold a rate. In water free DNA and RNA are lost in hours to days by five sources, which agrees with the half-lives already held. In soil the half-life is 4 to 14 days, and on a sheltered surface 276 days. The one study that sampled sediment says decay there followed no single rate | neutral |
+| So a line of unmaintained units could wait at most days to months between copyings in soil, and years only on a sheltered surface and only if each unit leaves a thousand. Nothing found allows a wait of years in water or in soil | against |
+
 #### Version 5.157
 
 | Change | Cut |
