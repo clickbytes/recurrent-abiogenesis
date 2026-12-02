@@ -28,4 +28,6 @@ Two earlier full texts are in `sources/abstracts/identifiers-12-2026-12-01/` (ve
 | `reche2025` | the same folder, `10533_2025_1284_MOESM2_ESM.xls` | 37,888 | `677f0202318e2b9c09106b30eb35436cca7d0f8a1bdd147530043e18b11888d9` | a spreadsheet of data in the old binary format, not opened |
 | `reche2025` | the same folder, `10533_2025_1284_MOESM3_ESM.xls` | 39,424 | `d1119d6e93629529e5e1d6a87c2d96c097f866737d9dfc0e647e55023c09a45a` | a spreadsheet of data in the old binary format, not opened |
 
+The three spreadsheets of the last three lines were opened in version 5.130 with `analysis/xls_cells.py` and are kept, under the article's licence, in `analysis/lake-particles/`.
+
 **One text read and not kept.** The article on nanobes, doi 10.2138/am-1998-11-1242 (Uwins, Webb and Taylor, *American Mineralogist* 83:1541-1550, 1998), was read on 2 December 2026 from the free archive of the Mineralogical Society of America, `http://www.minsocam.org/MSA/AmMin/TOC/Articles_Free/1998/Uwins_p1541-1550_98.pdf` (315,703 bytes, SHA-256 `6fdec328c5a5f9c920cb13dac2d8f895f1614a559eb27b445ec09c029cfcf2d1`). It is given to be read and carries no licence to copy, so the file is not in this repository. The quotations in Q-036 were compared by script with the text extracted from that file, with its ligatures spelled out; a clone can do the same after fetching it and checking the sum.

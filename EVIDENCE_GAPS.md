@@ -1074,6 +1074,7 @@ Counts that are not independent are treated as if they were; many comparisons ar
   - A design of the paper had to say that fields of one event are not separate observations. `questions/Q-026.md`: "Image fields from one rainfall are nested inside one event and do not count separately"
   - A simulation made here shows that an estimate used as if it were exact finds an effect where there is none, 11 to 42 times in 100. `questions/Q-049.md`: "Taking the calibration for the truth says that something begins when nothing does."
   - A fall of particle size on binding an ion is given in the paper as a fall of means; the medians of its own supplementary table are far lower before the binding and in one group do not fall. `questions/Q-036.md`: "The sizes the paper gives are means of readings spread over an order of magnitude."
+  - The eighteen readings of a group in a source's table are two vials each analysed at nine settings of the instrument; and one group of that table is not reproduced from the source's own data. `questions/Q-036.md`: "A reading is not a sample."
 - Looked for across the sources: never.
 - What would check it: For the source of each clue that discriminates: its unit of analysis, its number of comparisons and whether an interval is given. Needs access.
 
@@ -1269,6 +1270,7 @@ Only the abstract was read. It gives the result and leaves out the conditions, t
   - A record quoted a sentence that refuted it. `CLAUDE.md`: "one record held its own refutation for two versions"
   - A figure of another manuscript was recorded as differing from its source on the reading of one legend; the source's own text has that figure. Moved here in version 5.120 from the entry on figures taken from another reader's report, where it had been entered as the other manuscript's fault. `questions/Q-036.md`: "the comparison had read the legend and not the text"
   - A row said droplets kept their RNA through five cycles of drying; read through, the source added the RNA afresh after every step. `questions/Q-036.md`: "The RNA never went through a cycle."
+  - A cell was corrected on a sentence of a paper; the paper's data, opened later, show more than the sentence allows. `questions/Q-036.md`: "The correction of version 5.116 was too strong."
 - Looked for across the sources: throughout. Every clue, every register record and every entry of the index carries a mark for whether its statement was found in what was read, with a note of what was missing. python life.py statements prints them.
 - What would check it: The full texts. analysis/open_fulltext_survey.py counts how many are not open from here. Needs access.
 

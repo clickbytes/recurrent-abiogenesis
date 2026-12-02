@@ -8,6 +8,14 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.130
+
+| Change | Cut |
+| --- | --- |
+| **A correction made in version 5.116 was too strong** (Q-036). It had the particles of lake water form again *with added iron no more than the control did*, on the paper's sentence. The paper's readings, opened with the reader of version 5.129, show a rise with iron at the dose it reports, to 3,998 nm against the control's 3,033, with five readings of ten above the control's largest; the paper's test does not tell the two apart. The cell is reworded, and the note on the author's second manuscript narrowed | against |
+| **A reading is not a sample, and the paper does not say so.** The eighteen readings of a group in its first experiment are two vials each analysed at nine settings of the instrument, and the spread over an order of magnitude is the spread from setting to setting. One of the eight groups of its supplementary table is not reproduced from its data, 1,969 and 601 nm against 2,148 and 611; three series of its second experiment are in the data and not in its text | neutral |
+| Of three expectations one held, one failed for one group of eight, and one held for calcium and failed for iron. Seven groups reproduced to the last figure are the test of the reader on real data | neutral |
+
 #### Version 5.129
 
 | Change | Cut |

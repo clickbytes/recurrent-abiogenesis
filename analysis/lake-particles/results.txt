@@ -1,0 +1,32 @@
+The readings of the first experiment, beside the paper's supplementary table. Sizes in nanometres.
+  lake         binder  when    readings  mean    median   the table's mean and median   agree to 2 in 100
+  Hummingbird  Ca      before  18        3960    4402     3960  and 4402                 yes
+  Hummingbird  Ca      after   18        1969    601      2148  and 611                  NO
+  Hummingbird  Fe      before  18        3513    526      3513  and 526                  yes
+  Hummingbird  Fe      after   18        921     296      921   and 296                  yes
+  Paul         Ca      before  18        2903    562      2903  and 562                  yes
+  Paul         Ca      after   18        387     369      387   and 369                  yes
+  Paul         Fe      before  18        2347    481      2347  and 481                  yes
+  Paul         Fe      after   18        501     492      501   and 492                  yes
+Groups that agree with the table: 7 of 8.
+
+How the readings before a binder was added are spread
+  lake         binder  under one micrometre   one to two   above two   values that are exact quarter-powers of ten
+  Hummingbird  Ca      6                      1            11          7 of 18
+  Hummingbird  Fe      10                     0            8           1 of 18
+  Paul         Ca      11                     0            7           5 of 18
+  Paul         Fe      12                     0            6           6 of 18
+
+The second experiment, after the binder: mean size in nanometres at each time, from ten readings
+  Control EDTA 6 mM  119 h: 3301   149 h: 3314   175 h: 1621   224 h: 2058   289 h: 3033
+  1 mM FeCl3         140 h: 2174   169 h: 3338   215 h: 3063   239 h: 3485   287 h: 3998
+  0.2 mM FeCl3       141 h: 3764   170 h: 3464   219 h: 4309   240 h: 4002   289 h: 2762
+  1 mM CaCl2         142 h: 4511   171 h: 6064   220 h: 4895   241 h: 5665   291 h: 5453
+  0.2 mM CaCl2       143 h: 5445   172 h: 4118   221 h: 5018   242 h: 5034   292 h: 5303
+  05 mM FeCl3 + 0.5 mM CaCl2 144 h: 3360   173 h: 3984   219 h: 3523   244 h: 3780   293 h: 4601
+At the last time of each: readings above every reading of the control at its last time (the largest of which is 4080)
+  1 mM FeCl3         mean 3998 against the control's 3033; 5 of 10 readings above the control's largest, 1 below its smallest
+  0.2 mM FeCl3       mean 2762 against the control's 3033; 3 of 10 readings above the control's largest, 5 below its smallest
+  1 mM CaCl2         mean 5453 against the control's 3033; 10 of 10 readings above the control's largest, 0 below its smallest
+  0.2 mM CaCl2       mean 5303 against the control's 3033; 9 of 10 readings above the control's largest, 0 below its smallest
+  05 mM FeCl3 + 0.5 mM CaCl2 mean 4601 against the control's 3033; 5 of 10 readings above the control's largest, 1 below its smallest

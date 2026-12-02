@@ -851,6 +851,11 @@
         "file": "questions/Q-036.md",
         "phrase": "The sizes the paper gives are means of readings spread over an order of magnitude.",
         "says": "A fall of particle size on binding an ion is given in the paper as a fall of means; the medians of its own supplementary table are far lower before the binding and in one group do not fall."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "A reading is not a sample.",
+        "says": "The eighteen readings of a group in a source's table are two vials each analysed at nine settings of the instrument; and one group of that table is not reproduced from the source's own data."
       }
     ],
     "looked_for": "never",
@@ -1254,6 +1259,11 @@
         "file": "questions/Q-036.md",
         "phrase": "The RNA never went through a cycle.",
         "says": "A row said droplets kept their RNA through five cycles of drying; read through, the source added the RNA afresh after every step."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "The correction of version 5.116 was too strong.",
+        "says": "A cell was corrected on a sentence of a paper; the paper's data, opened later, show more than the sentence allows."
       }
     ],
     "looked_for": "throughout",

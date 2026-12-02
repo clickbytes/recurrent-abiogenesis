@@ -10,4 +10,6 @@ Three spreadsheets, the supplementary data of Reche, Pace, Peralta-Maraver, Mazu
 
 They are in the old binary format of Excel. `python analysis/xls_cells.py FILE.xls` prints their cells; the reader was written for them in version 5.129 and run on constructed bytes only before that version was committed.
 
-**None of the three had been opened when this was written.** What is expected of them is in question Q-036 under version 5.129.
+~~**None of the three had been opened when this was written.** What is expected of them is in question Q-036 under version 5.129.~~ **Opened in version 5.130.** `python analysis/lake_particles.py` recomputes the paper's supplementary table from them and sets the series of the second experiment side by side; `results.txt` is its saved run, and question Q-036 holds the result beside what was expected.
+
+**What they hold.** `MOESM2` is the larger lake, Hummingbird, and `MOESM3` the smaller, Paul: a sheet of the assembly over time, five vials, and two sheets of sizes before and after a binder of calcium or of iron was added, two vials each at nine settings of the instrument labelled *First Delay*. `MOESM1` is the second experiment: the first phase, the binder at five concentrations, the ions added back, and a sheet of final data with six series of which the paper describes three.
