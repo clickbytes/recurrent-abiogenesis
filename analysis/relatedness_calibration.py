@@ -214,8 +214,9 @@ def interval(x, n, level=0.95):
     return low, high
 
 
-def calibrate(records, rng, columns, identity, gapped=GAPPED):
-    """[(species, family, records, found, relative's species, how)] for every species with enough records."""
+def calibrate(records, rng, columns, identity, gapped=GAPPED, decoy=None):
+    """[(species, family, records, found, relative's species, how)] for every species with enough records.
+    With `decoy`, each sequence asked is replaced by a decoy of itself (see decoy_of)."""
     by = {}
     for rec in records:
         by.setdefault(rec["species"], []).append(rec)
@@ -224,6 +225,7 @@ def calibrate(records, rng, columns, identity, gapped=GAPPED):
         rows = by[species]
         database += rows if len(rows) <= PER_SPECIES else rng.sample(rows, PER_SPECIES)
     index = build_index(database)
+    shuffler = random.Random(SEED + 1)
     out = []
     for species in sorted(by):
         rows = by[species]
@@ -232,7 +234,8 @@ def calibrate(records, rng, columns, identity, gapped=GAPPED):
         queries = rows if len(rows) <= QUERIES else rng.sample(rows, QUERIES)
         found = (False, "", "")
         for q in queries:
-            found = has_relative(q["sequence"], species, database, index, columns, identity, gapped)
+            asked = q["sequence"] if decoy is None else decoy_of(q["sequence"], decoy, shuffler)
+            found = has_relative(asked, species, database, index, columns, identity, gapped)
             if found[0]:
                 break
         out.append((species, rows[0]["family"], len(rows)) + found)
@@ -375,6 +378,18 @@ def report():
     for group, family, count, found, other, how in rows:
         label = group[0] if len(group) == 1 else "%s (+ %d other names)" % (group[0], len(group) - 1)
         print("  %-52s %-14s %5d records  %s" % (label[:52], family, count, ("relative in %s" % other) if found else "none found"))
+
+    print()
+    print("Added in version 5.121, after the calibration on the obelisks showed that a threshold can be met by")
+    print("chance: every sequence asked by names above is replaced by a decoy of itself, read backwards or with its")
+    print("letters in random order, and asked again in the same way.")
+    for columns, identity in THRESHOLDS:
+        for kind, words in (("reversed", "read backwards"), ("shuffled", "letters in random order")):
+            rows = calibrate(records, random.Random(SEED), columns, identity, GAPPED if (columns, identity) == THRESHOLDS[0] else 0, kind)
+            x, n = sum(1 for r in rows if r[3]), len(rows)
+            lo, hi = interval(x, n)
+            print("  %d columns at %.0f percent, %s: %d of %d species find a relative: %.2f (%.2f to %.2f)"
+                  % (columns, 100 * identity, words, x, n, x / float(n), lo, hi))
     return 0
 
 

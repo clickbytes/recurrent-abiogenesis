@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.120.1**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.121**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1318,7 +1318,7 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 ## After the calibration on the obelisks (version 5.115)
 
 - **[a first form run in version 5.118, from the survey's own assemblies: it cannot serve, since neither first assembly that can be checked is an appearance; the catalogue has to be made by counting reads]** The catalogue, which is the other half of the restated hit of step 11. Every cluster of obelisks looked for in every sample of a cohort, with the samples counted and found empty, so that an appearance is a first detection after an empty sample (the rule of Q-001). The survey's table has a column `experiment_ID` that was not read here. A design and a prediction come first, in a pass of their own.
-- **[work] The control on the viroids.** The calibration of version 5.111 never asked how often a decoy meets its thresholds; at the loosest one, in the obelisks, 5 to 12 in 100 do.
+- **[done in version 5.121: at most one decoy of 50 meets the loosest threshold, so the figure of 0.94 is above chance]** The control on the viroids. The calibration of version 5.111 never asked how often a decoy meets its thresholds; at the loosest one, in the obelisks, 5 to 12 in 100 do.
 - **[work] What the shared stretches are.** A stretch of 40 columns shared by two clusters may be a ribozyme, a gene or an element that moves; nothing was looked at but the count.
 - **[work] Whether the share differs between groups of obelisks,** as it did between two families of viroids.
 

@@ -114,3 +114,13 @@ over 80 percent of the shorter record at 90 percent or more), and a whole lineag
   Plum viroid I                                        Pospiviroidae     40 records  relative in Apscaviroid fossulamali
   Potato spindle tuber viroid (+ 1 other names)        Pospiviroidae   2987 records  relative in Columnea latent viroid
   Tomato apical stunt viroid (+ 2 other names)         Pospiviroidae     42 records  relative in Citrus exocortis viroid
+
+Added in version 5.121, after the calibration on the obelisks showed that a threshold can be met by
+chance: every sequence asked by names above is replaced by a decoy of itself, read backwards or with its
+letters in random order, and asked again in the same way.
+  40 columns at 85 percent, read backwards: 0 of 50 species find a relative: 0.00 (0.00 to 0.07)
+  40 columns at 85 percent, letters in random order: 0 of 50 species find a relative: 0.00 (0.00 to 0.07)
+  30 columns at 80 percent, read backwards: 0 of 50 species find a relative: 0.00 (0.00 to 0.07)
+  30 columns at 80 percent, letters in random order: 1 of 50 species find a relative: 0.02 (0.00 to 0.11)
+  60 columns at 90 percent, read backwards: 0 of 50 species find a relative: 0.00 (0.00 to 0.07)
+  60 columns at 90 percent, letters in random order: 0 of 50 species find a relative: 0.00 (0.00 to 0.07)

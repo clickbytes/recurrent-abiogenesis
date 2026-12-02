@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.121
+
+| Change | Cut |
+| --- | --- |
+| **A doubt this record raised about its own figure is withdrawn** (Q-049). Version 5.115 said that the share found for the viroids at the loosest threshold, 0.94, was not known to be above chance, because among the obelisks 5 to 12 decoys in 100 meet that threshold. The control was run on the viroids: none of 50 decoys read backwards and one of 50 with letters in random order meets it, and none meets either of the other two. A threshold has to be tried on decoys in the database it is used on | neutral |
+
 #### Version 5.120.1
 
 | Change | Cut |

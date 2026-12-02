@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.121
+
+| Change | Cut |
+| --- | --- |
+| **A doubt this record raised about its own figure is withdrawn** (Q-049). Version 5.115 said that the share found for the viroids at the loosest threshold, 0.94, was not known to be above chance, because among the obelisks 5 to 12 decoys in 100 meet that threshold. The control was run on the viroids: none of 50 decoys read backwards and one of 50 with letters in random order meets it, and none meets either of the other two. A threshold has to be tried on decoys in the database it is used on | neutral |
+
 #### Version 5.120.1
 
 | Change | Cut |
@@ -5603,7 +5609,7 @@ Run on 2 December 2026 after the design and the expectations of version 5.114 we
 
 **The program committed with the design could not have printed its result.** Its exact interval multiplied a binomial coefficient too large for a float at 1,744 trials, and stopped with an error. It was repaired before the run, in logarithms, with a constructed case for 1,744 trials, and the saved run for the viroids was reproduced exactly after the repair. The design, the thresholds and the data were not touched.
 
-**Added after the result was seen, and not predicted: how often a sequence with no relative meets the test.** Every sequence asked was replaced by a decoy of itself, read backwards or with its letters in random order, and asked again of the same database. At the threshold read, none of 1,744 decoys of either kind found a relative, and none did at 60 columns and 90 percent. **At 30 columns and 80 percent, 213 of 1,744 read backwards (0.122) and 87 with letters in random order (0.050) did.** So the loosest threshold is met by chance in a database of this size, and an unknown part of its figure of 0.967 is chance. The calibration on viroids of version 5.111 had no such control, and its figure at the same threshold, 0.94, is not known to be above chance.
+**Added after the result was seen, and not predicted: how often a sequence with no relative meets the test.** Every sequence asked was replaced by a decoy of itself, read backwards or with its letters in random order, and asked again of the same database. At the threshold read, none of 1,744 decoys of either kind found a relative, and none did at 60 columns and 90 percent. **At 30 columns and 80 percent, 213 of 1,744 read backwards (0.122) and 87 with letters in random order (0.050) did.** So the loosest threshold is met by chance in a database of this size, and an unknown part of its figure of 0.967 is chance. The calibration on viroids of version 5.111 had no such control, ~~and its figure at the same threshold, 0.94, is not known to be above chance.~~ **The control was run in version 5.121: at most one decoy of 50 meets that threshold, so the figure is above chance.**
 
 **The element whose appearance this project measured is one of the orphans.** The cluster of Obelisk-alpha, hidden, has no relative in another cluster at the threshold read, nor at the strict one; it has one only at the threshold that a decoy meets. Had it not been in the catalogue, its appearance in a donor would have counted as an appearance with no recognisable relative, which is the kind the restated hit of step 11 counts. About 17 known clusters in 100 would count so. It is one element, chosen because it was known, and it tests nothing.
 
@@ -5626,3 +5632,11 @@ The section of version 5.114 said what the result would be read against on the p
 - The shares are lower bounds: every fourth word is indexed and no alignment with gaps is tried.
 - The grain. A cohort's catalogue has to be cut into the same units as the calibration, clusters at 80 percent identity, or the share does not apply to it.
 - All 7,202 come from one survey's search of public data, and where each was assembled was not used.
+
+#### Version 5.121: the control that the calibration on viroids lacked
+
+Version 5.115 found that among the obelisks a sequence with no relative meets the loosest threshold in 5 to 12 cases in 100, and said that the figure given for the viroids at that threshold, 0.94, was not known to be above chance. **It is above chance.** The same control was run on the viroids on 2 December 2026: every sequence asked in version 5.111 was replaced by a decoy of itself, read backwards or with its letters in random order, and asked again in the same way; the saved run is `analysis/relatedness-calibration-results.txt`, whose earlier lines are reproduced exactly.
+
+At 40 columns and 85 percent, and at 60 columns and 90 percent, no decoy of the 50 species finds a relative, of either kind. At 30 columns and 80 percent none of 50 read backwards does, and one of 50 with its letters in random order (0.02, interval 0.00 to 0.11). Against that, 47 of the 50 species found one.
+
+So the doubt of version 5.115 is withdrawn for the viroids. The two classes differ in this as well: a threshold that chance meets among 7,202 sequences of about a thousand nucleotides is one it hardly meets among viroids of a third that length. **A threshold has to be tried on decoys in the database it is used on.** With 50 species the control cannot see a rate of chance below about seven in a hundred, which is the upper end of the interval for none of 50.
