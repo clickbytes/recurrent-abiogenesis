@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.148
+
+| Change | Cut |
+| --- | --- |
+| **The integration of two lineages into one reproducing unit, set against the paper's own test of an origin** (Q-034, a step open since version 5.15). The two organelle cases of clue 8.3 reach the third meaning of *new*, meet the continuity of the unit best, and do not meet the order of events: in both the step is read off its result and nobody watched it. They stand where every record of the paper stands. Done from the two abstracts; the full texts were tried and not reached, one being refused to an automated client and the other by subscription | neutral |
+
 #### Version 5.147
 
 | Change | Cut |
@@ -4586,12 +4592,39 @@ One limit has to be stated beside it. The two partners were separate lineages, n
 #### Steps
 
 - [x] [decide] The author states which reading of *rung* is meant. Answered on 1 December 2026: the second, integration, and wider than the one case. In the author's words, perhaps these were two separate beings that developed separately, or, as the better hypothesis, perhaps there were more such examples
-- [ ] If integration: state what an observation of the step would look like under the test of Section 4.3, and which of its four parts the organelle cases of clue 8.3 meet
-- [ ] If integration: read the sources of clue 8.3 in full; they are held at abstract level only
+- [x] If integration: state what an observation of the step would look like under the test of Section 4.3, and which of its four parts the organelle cases of clue 8.3 meet (version 5.148, from the abstracts: both reach the third meaning, both meet continuity best, neither meets the order of events)
+- [ ] If integration: read the sources of clue 8.3 in full; they are held at abstract level only (tried in version 5.148 and not reached: one answers 403 to an automated client and is free to a browser, the other is by subscription)
+- [ ] A literature pass for an integration followed through its taking-in within one series: a partnership from two free-living lines to a unit that divides as one, with the queries recorded (named in version 5.148)
 
 #### Caveat
 
 Under either reading this question concerns the second or third meaning of *new* and not the fourth. An integration of two existing lineages is a transition inside life; it cannot count toward the claim that life arises again from matter that was never alive.
+
+#### The step of integration under the test of Section 4.3 (version 5.148)
+
+A step of this question since the author's answer of version 5.15. It is done from Section 4.3 and from the abstracts of the two sources of clue 8.3, which is all of them that is held; their full texts were tried for this pass and not reached, and the routes are at the end.
+
+**What an observation of the step would have to be.** The test asks four things of any claimed origin. For two lineages becoming one reproducing unit they read as follows.
+
+1. *A trace of origin.* Material from before the unit existed holds a recognisable precursor of each partner: the partner that was taken in, living free, and the host line without it.
+2. *The order of events.* The free-living partner and the later unit are linked within one experiment or one series of samples: the taking-in is watched, or a dated series runs across it. Two living relatives set side by side give an inferred order and not that link.
+3. *Continuity of the new unit.* The two reproduce as one: the partner divides with the host and passes to its daughters, which is told apart from being taken up anew in each generation.
+4. *Which kind of novelty.* The third meaning of Section 1.4, several partners forming one reproducing organisation. Section 4.3 says so in its own words, of "Two partners forming one reproducing organisation". It is not the fourth.
+
+**Which parts the two organelle cases meet, on their abstracts.**
+
+| Part | The chromatophore of *Paulinella* (`nowack2008`) | UCYN-A in a marine alga (`coale2024`) |
+| --- | --- | --- |
+| 1. A trace of origin | In part. A free-living relative is named: "Compared to Synechococcus WH5701, a free-living relative of the chromatophore, only 26% of the genes were retained". A living relative is not material from before the event | In part. The partner is "a metabolically streamlined N2-fixing cyanobacterium previously reported to be an endosymbiont of a marine unicellular alga"; no free-living relative is named in the abstract |
+| 2. The order of events | Not met. The event is inferred: the chromatophores "originated from an independent, more recent primary endosymbiotic event". There is no series across it | Not met. The abstract reports a state, that UCYN-A "functions as an early evolutionary stage N2-fixing organelle", and no transition |
+| 3. Continuity of the new unit | Met as dependence: "absolutely dependent on its host for growth and survival". That the chromatophore is passed to daughter cells is not in the abstract | Met: "tightly integrated into algal cell architecture and organellar division and that it imports proteins encoded by the algal genome" |
+| 4. Which kind of novelty | The third meaning | The third meaning |
+
+**What it comes to.** Part 4 places both cases, and part 3 is the part they meet best. Part 2 is met by neither: in both, the step is read off its result. So the best-documented cases of this kind of novelty in living lineages stand where every record of the paper stands, short of the order of events, and for the same reason: nobody watched. What would meet part 2 is a partnership followed from two free-living lines to a unit that divides as one, in one series. Whether such a series exists in the literature has not been looked for, and is entered as a step.
+
+**What it does not touch.** An integration is of two lineages that already existed. Under any outcome of this test it reaches the third meaning and says nothing about a beginning.
+
+**The full texts, tried and not reached.** For `nowack2008` the open literature index holds no full text and lists the publisher's file as free; three addresses of the publisher (two at cell.com, one at sciencedirect.com) each answered 403 to an automated client on 2 December 2026. A person with a browser can open it. For `coale2024` the index lists only the journal's own address, by subscription. The step that asks for both stays open.
 
 ### Q-035 · Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?
 

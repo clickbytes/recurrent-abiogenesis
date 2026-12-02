@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.148
+
+| Change | Cut |
+| --- | --- |
+| **The integration of two lineages into one reproducing unit, set against the paper's own test of an origin** (Q-034, a step open since version 5.15). The two organelle cases of clue 8.3 reach the third meaning of *new*, meet the continuity of the unit best, and do not meet the order of events: in both the step is read off its result and nobody watched it. They stand where every record of the paper stands. Done from the two abstracts; the full texts were tried and not reached, one being refused to an automated client and the other by subscription | neutral |
+
 #### Version 5.147
 
 | Change | Cut |

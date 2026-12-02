@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **36 questions are open**, with 124 of their 174 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 22 need public data alone.
+- **36 questions are open**, with 124 of their 175 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 22 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -309,8 +309,8 @@ The 36 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: The author saying which reading is meant. If the first, the answer is already in Section 3 and the question closes as answered. If the second, it becomes a conjecture: that the transition to the eukaryotic cell is a case of the third meaning that this paper can study, because it is the best-documented instance of partners becoming one unit of reproduction.
 - Not done:
-  - If integration: state what an observation of the step would look like under the test of Section 4.3, and which of its four parts the organelle cases of clue 8.3 meet
-  - If integration: read the sources of clue 8.3 in full; they are held at abstract level only
+  - If integration: read the sources of clue 8.3 in full; they are held at abstract level only (tried in version 5.148 and not reached: one answers 403 to an automated client and is free to a browser, the other is by subscription)
+  - A literature pass for an integration followed through its taking-in within one series: a partnership from two free-living lines to a unit that divides as one, with the queries recorded (named in version 5.148)
 
 **Q-035. Is the formation of new genes inside existing genomes common, and which meaning of new does it reach?**
 

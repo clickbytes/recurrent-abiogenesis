@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 10 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-102 of 237 steps complete across 49 questions.
+103 of 238 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -427,8 +427,9 @@ Where it stands: Proposed, with no literature pass of its own. What the records 
 Closes when: The author saying which reading is meant. If the first, the answer is already in Section 3 and the question closes as answered. If the second, it becomes a conjecture: that the transition to the eukaryotic cell is a case of the third meaning that this paper can study, because it is the…
 
 - [x] [decide] The author states which reading of *rung* is meant. Answered on 1 December 2026: the second, integration, and wider than the one case. In the author's words, perhaps these were two separate beings that developed separately, or, as the better hypothesis, perhaps there were more such examples
-- [ ] If integration: state what an observation of the step would look like under the test of Section 4.3, and which of its four parts the organelle cases of clue 8.3 meet
-- [ ] If integration: read the sources of clue 8.3 in full; they are held at abstract level only
+- [x] If integration: state what an observation of the step would look like under the test of Section 4.3, and which of its four parts the organelle cases of clue 8.3 meet (version 5.148, from the abstracts: both reach the third meaning, both meet continuity best, neither meets the order of events)
+- [ ] If integration: read the sources of clue 8.3 in full; they are held at abstract level only (tried in version 5.148 and not reached: one answers 403 to an automated client and is free to a browser, the other is by subscription)
+- [ ] A literature pass for an integration followed through its taking-in within one series: a partnership from two free-living lines to a unit that divides as one, with the queries recorded (named in version 5.148)
 
 > ⚠ Under either reading this question concerns the second or third meaning of *new* and not the fourth. An integration of two existing lineages is a transition inside life; it cannot count toward the claim that life arises again from matter that was never alive.
 
