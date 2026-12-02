@@ -10,6 +10,35 @@ Three kinds of item, marked throughout:
 
 ---
 
+## Versions as branches, and the final paper always built from the newest (raised by the author, 2 December 2026; planned, nothing changed yet)
+
+The author's wish: versioning by branches that are bumped, and a pipeline that always puts out the final PDF on the main branch from the newest version. **Nothing of it is done.** The plan was put to the author in conversation on 2 December 2026; what it would change, so that it is not lost if the thread moves:
+
+- **[decide]** The shape. Proposed: one working branch on which versions are closed (the version line and the history row, as now); the main branch only ever receives a closed version, by a pull request the author merges; the merge, not a pushed tag, makes the release, and the pipeline sets the tag itself. A pull request builds the same files as a draft that is public to nobody. Alternative: one short branch for each version number.
+- **[decide]** Whether `master` is renamed `main`. Three other checkouts are open under `external/` and every link in `README.md`, `AGENTS.md` and the workflow names the branch.
+- **[work]** What it has to settle, each a thing that went wrong on 2 December 2026: two branches took version numbers apart (5.188 and 5.189 on one, 5.190 on another); a merge changed the paper with no version and no history row (`3b87378`, repaired in 5.199); a tag pushed by hand is public at once, so nothing is looked at first; the run a tag starts can come twenty minutes late (5.198), and the run started by hand meanwhile made the later one fail on a release that already existed; `build/` and the two generated lists are tracked, so two branches that both rebuild them conflict on merge.
+- **[work]** What must move together when it is done: `.github/workflows/release.yml`, `tools/release.py` (which refuses a tag that is not the front page's version), `CLAUDE.md`, `AGENTS.md`, `.claude/skills/version-bump/SKILL.md`, the README's links, and `python life.py diff <tag>`, which needs the tags to go on existing.
+
+## What may be wrong in the follow-up of version 5.199 (written 2 December 2026, on the author's word; nothing here is corrected yet)
+
+Each is a way the result may be inexact or over-read. None was checked.
+
+- **[work] The sentence that a donor with a first detection of alpha "is no more likely to be positive again" says more than 2 of 48 can carry.** Two events cannot exclude a rate several times the background one; the comparison was also made after the result was seen. It stands in Section 4.2, in Q-001 and in the history row of 5.199. Owed: the interval on 2 of 48 beside it, and the wording *no difference was seen* in place of *no more likely*; struck and dated, in its own pass.
+- **[work] I did not read how an "own" fragment is told from "any".** The reading that a single own fragment is a true relative of alpha, and not a fragment of a related element sharing a 31-mer, rests on `analysis/obelisk_cohort_count.py` and its references, which another pass wrote. Read it, and look at the twelve single fragments themselves: where on the element they fall, and whether twelve fall in one place.
+- **[work] Time at risk ends at the first positive run, but the event lies somewhere between the last empty run and it;** donors with one run give no time; donors positive at their first run are left out although their own beginning is as unknown. The rate assumes it is constant over two and a half years and alike between donors, and the clinical group of a donor was not used at all.
+- **[work] The thresholds of two and four fragments were chosen after the counts were seen.** They also move donors between "positive from the first run" and "first detected later", so the 4 and the 15 are not counts of the same donors.
+- **[work] "Delta is missing from two thirds of its carriers' later runs" pools six donors.** One donor with many runs can carry it. Per-donor shares are not in the report.
+- **[work] Sequencing depth was compared by the median of reads of a run; the reads are those of the whole run, and what share of them is the microbial RNA the element lives in was not looked at.**
+- **[blocked] Carry-over between samples sequenced together is not testable without the batch of each run.** Until it is, every statement about alpha's single fragments has two readings.
+- **[work] The three failed predictions of the whole-cohort count (C3, C5, C6) were not read against this.** C6 for alpha rests on single fragments; whether C3 does was not computed.
+
+## Smaller things left on 2 December 2026
+
+- The run a version tag starts may begin late. **Do not start the workflow by hand on a tag that has just been pushed:** for 5.198 both ran and the later one failed. Wait; look at the list of runs.
+- The local `master` could not be moved because it is checked out in `external/main-integration`, another agent's checkout, which is behind the remote by version 5.199.
+- The popular summary of 5.198 took a row of the revision history about the summary tool itself for one of the project's errors. The brief it is given leads with recent history rows whatever they are about. Either the tool's rows stay out of the brief or the instructions say what counts.
+- The summary reads as a short report and not as popular science: runs of counts, terms left unexplained. A limit on how many numbers it may hold, and a better model (`TLDR_MODEL`), are the two levers.
+
 ## What the completed cohort count can say about a first detection (begun 2 December 2026, on the author's word)
 
 - **Done in version 5.199:** predictions F1 to F6 and their outcome are in `questions/Q-001.md`; `analysis/obelisk_cohort_followup.py` computes them from `by_run.tsv`. The row for the merge `3b87378`, which changed the paper with no version, is in the history under 5.199.
