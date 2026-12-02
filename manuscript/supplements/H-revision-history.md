@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.168
+
+| Change | Cut |
+| --- | --- |
+| The step for the pair of clue 12.2 is checked and cannot be done on this machine as it stands: no aligner of a structured RNA is installed, and no obelisk hammerhead sequence or alignment is held. Recorded with what would complete it, a read of the source's supplementary material or an aligner installed by the author. Nothing measured | neutral |
+
 #### Version 5.167
 
 | Change | Cut |
