@@ -100,7 +100,7 @@ def make_classify(sc, turnover):
         # rule 2: a break in continuity means R
         if obs["C"] is not None and any(obs["C"]):
             return "R"
-        # rules 3 and 4: labels
+        # rule 3: abrupt fall of the label means R
         if obs["L"] is not None:
             t, L = obs["t"], obs["L"]
             for k in range(1, len(t)):
@@ -108,6 +108,12 @@ def make_classify(sc, turnover):
                     exp_k = L[k - 1] * keep ** (t[k] - t[k - 1])
                     if L[k] <= c["label_zero"] and exp_k - L[k] > tol(exp_k):
                         return "R"
+        # rule 4: no break anywhere over the horizon means P (R always ends inside it)
+        if obs["C"] is not None:
+            return "P"
+        # rule 5: smooth decline of the label means P
+        if obs["L"] is not None:
+            t, L = obs["t"], obs["L"]
             info = [k for k in range(1, len(t)) if keep ** t[k] > c["label_floor"]]
             drops = [k for k in info if keep ** t[k] <= 1.0 - c["label_min_drop"]]
             if drops and all(abs(L[k] - keep ** t[k]) <= tol(keep ** t[k]) for k in info):
@@ -224,6 +230,7 @@ def self_test(sc):
     d = {"turnover": 0.0, "n_samples": 7, "observe_label": True, "observe_continuity": True}
     obs_c = make_observe(sc, d)
     cl = make_classify(sc, 0.0)
+    obs_nc = make_observe(sc, dict(d, observe_continuity=False))  # rule 4 would answer P on an unbroken record
     same, answers = True, set()
     N = 50
     for i in range(N):
@@ -233,9 +240,9 @@ def self_test(sc):
         oP = obs_c(sP, core.streams(sc["seed"], rid)["observer"])
         oR = obs_c(sR, core.streams(sc["seed"], rid)["observer"])
         same = same and oP == oR
-        answers.add(cl(oP))
-        answers.add(cl(oR))
-    check("S1 turnover 0, no end: P and R observations identical, classifier unresolved",
+        answers.add(cl(obs_nc(sP, core.streams(sc["seed"], rid)["observer"])))
+        answers.add(cl(obs_nc(sR, core.streams(sc["seed"], rid)["observer"])))
+    check("S1 turnover 0, no end: P and R observations identical, classifier unresolved (continuity not observed)",
           same and answers == {"unresolved"}, f"{N} runs, answers {sorted(answers)}")
 
     # S2

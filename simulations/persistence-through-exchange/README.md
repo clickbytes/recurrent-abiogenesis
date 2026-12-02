@@ -34,10 +34,11 @@ Applied in this order; every threshold is in `scenario.json` under `classifier`.
 1. **Function zero.** Any measured function below `function_zero_frac * F0` (0.25 of F0) means R.
 2. **Continuity break.** If continuity is observed and any interval is flagged, R.
 3. **Abrupt fall of the label.** If labels are observed: for a pair of consecutive samples with `L_{k-1} > label_floor` (0.1), let `expected = L_{k-1} * keep ** (t_k - t_{k-1})`. If `L_k <= label_zero` (0.08) and `expected - L_k > tol(expected)`, i.e. decay alone does not account for the fall, R.
-4. **Smooth decline.** P if, among samples k >= 1 with `keep ** t_k > label_floor` (those where a decline can be seen above the floor), (a) there is at least one with `keep ** t_k <= 1 - label_min_drop` (0.2), so that the expected decline is large enough to be told from no decline, and (b) every one of them has `abs(L_k - keep ** t_k) <= tol(keep ** t_k)`.
-5. Otherwise `"unresolved"`.
+4. **Unbroken record.** If continuity is observed and no interval is flagged anywhere over the horizon (rule 2 did not fire, and rule 3 did not fire), P. In this model R always ends inside the horizon, so an unbroken record excludes R. Added after review; an R signal (rules 1 to 3) still wins.
+5. **Smooth decline.** P if, among samples k >= 1 with `keep ** t_k > label_floor` (those where a decline can be seen above the floor), (a) there is at least one with `keep ** t_k <= 1 - label_min_drop` (0.2), so that the expected decline is large enough to be told from no decline, and (b) every one of them has `abs(L_k - keep ** t_k) <= tol(keep ** t_k)`.
+6. Otherwise `"unresolved"`.
 
-With function only, and no sample inside the gap, P and R look alike and the classifier answers `"unresolved"`: it never answers P from function alone. A consequence worth stating: with turnover 0 the label share stays at 1, rule 4(a) fails, and the answer is `"unresolved"` for both worlds (self-test S1).
+With function only, and no sample inside the gap, P and R look alike and the classifier answers `"unresolved"`: it never answers P from function alone. A consequence worth stating: with turnover 0 the label share stays at 1, rule 5(a) fails, and the answer is `"unresolved"` for both worlds (self-test S1, which is run with continuity not observed, because with continuity observed and no end the unbroken record would answer P under rule 4; the observations are still checked identical with continuity observed).
 
 ## Output
 
@@ -47,12 +48,82 @@ With function only, and no sample inside the gap, P and R look alike and the cla
 ### Expected output (synthetic), from `--self-test`
 
 ```text
-PASS S1 turnover 0, no end: P and R observations identical, classifier unresolved -- 50 runs, answers ['unresolved']
-PASS S2 sd_label 0: label share follows (1 - turnover)**t within 3 SE and observer adds nothing -- t=10: mean 0.7352 vs 0.7374, z=-1.01; t=30: mean 0.3994 vs 0.4010, z=-0.65; t=50: mean 0.2123 vs 0.2181, z=-2.79
+PASS S1 turnover 0, no end: P and R observations identical, classifier unresolved (continuity not observed) -- 50 runs, answers ['unresolved']
+PASS S2 sd_label 0: label share follows (1 - turnover)**t within 3 SE and observer adds nothing -- t=10: mean 0.7381 vs 0.7374, z=+1.04; t=30: mean 0.4013 vs 0.4010, z=+0.32; t=50: mean 0.2172 vs 0.2181, z=-1.30
 PASS S3 same seed gives identical output (and another seed differs) -- 40 blind cases
 ```
 
 ### Expected output (synthetic), from the default run
+
+```text
+synthetic inputs: synthetic: every value below is an assumption chosen for the model, none is read from a source
+seed 20261202, horizon 60, n_units 100, gap 6.0, n_blind 300 per design (P and R drawn at random)
+
+Table 1. Blind test per design (counts out of n; percent in brackets)
+turnover n_samp interval label contin        correct          wrong     unresolved
+   0.005      3     30.0     0      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+   0.005      3     30.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      3     30.0     1      0    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+   0.005      3     30.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      7     10.0     0      0     88 ( 29.3)      0 (  0.0)    212 ( 70.7)
+   0.005      7     10.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      7     10.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005      7     10.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     13      5.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005     13      5.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     13      5.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     13      5.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     31      2.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+   0.005     31      2.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+   0.005     31      2.0     1      0    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+   0.005     31      2.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03      3     30.0     0      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+    0.03      3     30.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03      3     30.0     1      0    262 ( 87.3)     37 ( 12.3)      1 (  0.3)
+    0.03      3     30.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03      7     10.0     0      0     88 ( 29.3)      0 (  0.0)    212 ( 70.7)
+    0.03      7     10.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03      7     10.0     1      0    293 ( 97.7)      7 (  2.3)      0 (  0.0)
+    0.03      7     10.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     13      5.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03     13      5.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     13      5.0     1      0    299 ( 99.7)      0 (  0.0)      1 (  0.3)
+    0.03     13      5.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     31      2.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.03     31      2.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     31      2.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.03     31      2.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15      3     30.0     0      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+    0.15      3     30.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15      3     30.0     1      0     27 (  9.0)      0 (  0.0)    273 ( 91.0)
+    0.15      3     30.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15      7     10.0     0      0     88 ( 29.3)      0 (  0.0)    212 ( 70.7)
+    0.15      7     10.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15      7     10.0     1      0    253 ( 84.3)     47 ( 15.7)      0 (  0.0)
+    0.15      7     10.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     13      5.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15     13      5.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     13      5.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     13      5.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     31      2.0     0      0    147 ( 49.0)      0 (  0.0)    153 ( 51.0)
+    0.15     31      2.0     0      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     31      2.0     1      0    300 (100.0)      0 (  0.0)      0 (  0.0)
+    0.15     31      2.0     1      1    300 (100.0)      0 (  0.0)      0 (  0.0)
+
+Table 2. Smallest design with correct >= 80 percent and wrong <= 5 percent (smaller = fewer samples, then fewer kinds of observation)
+  turnover 0.005: n_samples 3, label 0, continuity 1 (correct 100.0, wrong 0.0, unresolved 0.0)
+  turnover 0.03: n_samples 3, label 0, continuity 1 (correct 100.0, wrong 0.0, unresolved 0.0)
+  turnover 0.15: n_samples 3, label 0, continuity 1 (correct 100.0, wrong 0.0, unresolved 0.0)
+  at every turnover in the grid: n_samples 3, label 0, continuity 1
+
+Table 3. Designs lacking both labels and continuity (function only)
+  reaching the threshold: 0 of 12
+  best correct percent: 49.0; lowest wrong percent: 0.0
+```
+
+### First run, under the rules as first written (superseded)
+
+The rules as first written had no rule by which continuity could answer P: an unbroken record fell through to "unresolved", so continuity alone could not exceed the share of R cases. This was found at review, after this run was seen, and rule 4 above was added in a new commit; nothing else in the rules changed. The first run, kept as it was (the first self-test passed S1 to S3 with 400 replicates in S2; its S2 values were t=10 z=-1.01, t=30 z=-0.65, t=50 z=-2.79):
 
 ```text
 synthetic inputs: synthetic: every value below is an assumption chosen for the model, none is read from a source

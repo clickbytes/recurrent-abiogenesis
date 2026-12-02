@@ -30,7 +30,7 @@
     "label_tol_var_floor": 0.0025
   },
   "self_test": {
-    "replicates": 400,
+    "replicates": 4000,
     "s2_times": [10, 30, 50],
     "s2_turnover": 0.03,
     "s3_n_blind": 40
