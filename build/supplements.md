@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.179
+
+| Change | Cut |
+| --- | --- |
+| **On the author's word the decision of version 5.131.1 not to read the whole cohort is reversed,** and the 762 runs are to be fetched, filtered and deleted, a few at a time, for both elements at once. The script gains a mode for it; its self-test passed. Which count is made of what is kept is fixed in a section of its own before any kept file is opened | neutral |
+| A covariance-model aligner, Infernal 1.1.5, is built in the user's own folder of the Linux environment, which removes one of the two things the step for the pair of clue 12.2 waited on. Nothing has been run with it | neutral |
+
 #### Version 5.178
 
 | Change | Cut |
@@ -3122,6 +3129,20 @@ Version 5.128.1 put a choice with its costs: to stop here, to count the second e
 The ground. The cohort holds two clusters of the class by assembly; versions 5.115 and 5.118 put the 300 appearances the test of step 11 needs some two orders of magnitude beyond it; so no count of this cohort can change what Section 18 says of that step. The thirty donors would bound how many carry the second element and give no rate. The whole cohort would give each element's rate a denominator, at the cost of the author's connection for a day and a half, and an earlier fetch was stopped on the author's word.
 
 What it leaves undone, said plainly: the second element has been looked for in seven donors of 104, and its one appearance has no rate.
+
+#### Version 5.179: the author's word reverses the decision of version 5.131.1, and the whole cohort is fetched
+
+Written on 2 December 2026, before the fetch has begun. Asked in a dialog which of several things should be done next, each of which changes the machine, takes much room or puts something outside, the author chose three: *Pobrać całą kohortę (ok. 500 GB, 762 przebiegi)*, *Zainstalować program do wyrównywania RNA (Infernal)* and *Przygotować materiały do wstępnej rejestracji i DOI, bez wystawiania*. The decision of version 5.131.1 not to read the whole cohort was taken on delegation and said that it could be reversed by the author's word. This is that word, and it is recorded as such.
+
+**What is to be read.** The 762 metatranscriptomic runs of PRJNA398089 in the list held in `analysis/obelisk-appearance/ena_read_run.tsv`: 5,845,837,536 reads and 1,031.5 billion bases, about 500 GB compressed, which the archive's own byte counts give run by run. The machine's drive for the work has 635 GB free; the read files are fetched a few at a time, checked against the archive's MD5 sum, filtered and deleted, so that no more than a few gigabytes are ever held.
+
+**How.** `analysis/obelisk_fetch_count.py` with a new mode, `--element both`, whose seeds are the union of those of the first element and of the second, 5,082 exact 31-mers on both strands in all. It keeps every read that holds one, with its header, in `analysis/obelisk-appearance/reads-cohort/matching/`, and deletes the read file. It counts nothing and decides nothing. A run already done is skipped on a restart, by its marker. The work folder is outside the repository. The self-test of ten constructed cases passed after the mode was added.
+
+**What is not decided here, and is fixed before any kept read is opened.** How the kept reads are counted, with the rule for a fragment and for an appearance, the criterion for the element's own reads, and what is expected, are written in a section of their own and committed while the fetch runs. No kept file is opened before then.
+
+**What the fetch can change and what it cannot.** By the arithmetic of versions 5.115 and 5.118 the 300 appearances that the test of step 11 needs lie some two orders of magnitude beyond this cohort, so no count of it changes what Section 18 says of that step. What it gives is a denominator for each element: how many of the 762 samples hold it, and in how many donors, where the second element has so far been looked for in seven donors of 104.
+
+**It can be stopped by the author's word,** as an earlier fetch was.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 
@@ -6152,6 +6173,12 @@ Written on 2 December 2026, for the last step of this question. The article is `
 **The ratio the clue needs.** The clue says about 89 percent of the 11,378 have no detectable similarity to a known agent. The text gives 10,181 "unrelated to known viroids", which is 89.5 percent of 11,378, found as two numbers and not as a percentage in the text.
 
 **So the last step is done,** with the answer no. Nothing in the published work answers this question for these groups, and a test of it is the one made here.
+
+#### The aligner is built (version 5.179)
+
+Written on 2 December 2026. The author chose to have a covariance-model aligner installed, and version 5.168 had named its absence as what the step for the pair of clue 12.2 waits on. Infernal 1.1.5 was built from its source in the Linux environment of this machine, in the user's own folder and without administrator rights: the source file `infernal-1.1.5.tar.gz`, 31,300,142 bytes, SHA-256 `ad4ddae02f924ca7c85bc8c4a79c9f875af8df96aeb726702fa985cbe752497f`, from eddylab.org; the programs are in `~/.local/bin` of that environment, and `cmsearch` and `cmalign` answered their help. The checksum is the one of the file as fetched and was not compared with a published one.
+
+**What this changes of the step, and what it does not.** It removes the missing program. The step still lacks a design written before it is run, the position of the hammerhead in each of the 198 obelisks, which a search with the model of the type III family can supply, and the covariance model of the authors' own variant, which was not in the files read; an alignment to the family's model does not need it. Nothing has been run with the program.
 
 ### Q-039 · Is there one object for which all four links of the invisibility route are documented at once?
 

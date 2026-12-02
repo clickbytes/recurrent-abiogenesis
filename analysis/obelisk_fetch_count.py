@@ -37,6 +37,12 @@ API and ftp.sra.ebi.ac.uk over HTTPS. Needs gzip and grep on the path. The read 
                                                              its seeds are those of the seven sequences of its
                                                              cluster, and the kept reads go to
                                                              obelisk-appearance/reads-delta/matching/
+    python analysis/obelisk_fetch_count.py --element both --work DIR RUN [RUN ...]
+                                                             the seeds of both elements at once, for reading a whole
+                                                             cohort in one pass (version 5.179): every read that holds
+                                                             an exact 31-mer of either goes to
+                                                             obelisk-appearance/reads-cohort/matching/. It counts nothing;
+                                                             which element a kept read holds is told afterwards.
     python analysis/obelisk_fetch_count.py --self-test       a constructed file, labelled as such
 """
 import csv
@@ -91,7 +97,10 @@ def element(name):
     if name == "delta":
         import obelisk_delta_count as odc
         return odc.seeds(), os.path.join(odc.DATA, "matching")
-    raise SystemExit("no element named %s: alpha or delta" % name)
+    if name == "both":
+        import obelisk_delta_count as odc
+        return orc.seeds_of(orc.reference()) | odc.seeds(), os.path.join(HERE, "obelisk-appearance", "reads-cohort", "matching")
+    raise SystemExit("no element named %s: alpha, delta or both" % name)
 
 
 def write_seeds(path, name="alpha"):
@@ -227,7 +236,11 @@ def self_test():
     pair = jobs_of({"run_accession": "SRR1", "fastq_ftp": "host/x/SRR1_1.fastq.gz;host/x/SRR1_2.fastq.gz", "fastq_bytes": "5;6", "fastq_md5": "m;n", "read_count": "1"})
     alpha_seeds, alpha_dir = element("alpha")
     delta_seeds, delta_dir = element("delta")
-    checks = [("the matching read is kept and the other two are not", rcs == (0, 0) and kept == [("@r2/1", hit)]),
+    both_seeds, both_dir = element("both")
+    checks = [("both elements at once: the seeds are the union of the two and the folder is its own",
+               both_seeds == (alpha_seeds | delta_seeds) and len(both_seeds) == len(alpha_seeds) + len(delta_seeds)
+               and both_dir.endswith(os.path.join("reads-cohort", "matching")) and both_dir not in (alpha_dir, delta_dir)),
+              ("the matching read is kept and the other two are not", rcs == (0, 0) and kept == [("@r2/1", hit)]),
               ("the second element has seeds of its own and a folder of its own",
                len(delta_seeds) > 1000 and not (delta_seeds & alpha_seeds) and delta_dir != alpha_dir
                and delta_dir.endswith(os.path.join("reads-delta", "matching"))),

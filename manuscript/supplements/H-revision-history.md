@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.179
+
+| Change | Cut |
+| --- | --- |
+| **On the author's word the decision of version 5.131.1 not to read the whole cohort is reversed,** and the 762 runs are to be fetched, filtered and deleted, a few at a time, for both elements at once. The script gains a mode for it; its self-test passed. Which count is made of what is kept is fixed in a section of its own before any kept file is opened | neutral |
+| A covariance-model aligner, Infernal 1.1.5, is built in the user's own folder of the Linux environment, which removes one of the two things the step for the pair of clue 12.2 waited on. Nothing has been run with it | neutral |
+
 #### Version 5.178
 
 | Change | Cut |
