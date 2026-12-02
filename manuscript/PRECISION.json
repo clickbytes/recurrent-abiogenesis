@@ -1115,6 +1115,11 @@
         "file": "questions/Q-043.md",
         "phrase": "Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?",
         "says": "Open: whether being left unplaced says anything about the object."
+      },
+      {
+        "file": "questions/Q-049.md",
+        "phrase": "So a species hidden under one name was found under the other,",
+        "says": "A calibration made here counted names of organism as lineages, and the database holds one species under two names."
       }
     ],
     "looked_for": "in part",

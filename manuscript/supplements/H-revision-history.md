@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.111
+
+| Change | Cut |
+| --- | --- |
+| **A first calibration of how often a hidden lineage still has a relative: nine in ten in one viroid family and none of five in the other** (Q-049). The share on which the cohort design turns is not one number even inside one class of one database, so a calibration cannot be borrowed from one class for another, and the simulation's assumption that calibration lineages are like arriving ones is the part most likely to fail. For the class a cohort of people would catalogue it has not been made | against |
+| **The design counted names of organism as lineages, and the database holds one species under two names.** By names, 44 of 50 species had a relative when hidden; with names joined into lineages by sequence, 30 of 38. The caution was written in the design and not acted on; the recount was made after the result was seen and is marked exploratory. Of five expectations two held and three failed: the share is higher, leans on the threshold less and has a narrower interval than was expected | against |
+
 #### Version 5.110
 
 | Change | Cut |

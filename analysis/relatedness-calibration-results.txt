@@ -1,0 +1,116 @@
+Records read: 16427, of 87 names of organism; 50 names have at least 5 records and are asked.
+Names with fewer, and so not asked: 37, holding 57 records.
+
+A relative is 40 columns at 85 percent (the threshold read):
+  44 of 50 species still have a relative when hidden: 0.88, 95 percent interval 0.76 to 0.95
+    Pospiviroidae  39 of 42: 0.93 (0.81 to 0.99)
+    Avsunviroidae  5 of 8: 0.62 (0.24 to 0.91)
+
+A relative is 30 columns at 80 percent (for comparison, without the alignment with gaps):
+  47 of 50 species still have a relative when hidden: 0.94, 95 percent interval 0.83 to 0.99
+    Pospiviroidae  42 of 42: 1.00 (0.92 to 1.00)
+    Avsunviroidae  5 of 8: 0.62 (0.24 to 0.91)
+
+A relative is 60 columns at 90 percent (for comparison, without the alignment with gaps):
+  38 of 50 species still have a relative when hidden: 0.76, 95 percent interval 0.62 to 0.87
+    Pospiviroidae  33 of 42: 0.79 (0.63 to 0.90)
+    Avsunviroidae  5 of 8: 0.62 (0.24 to 0.91)
+
+Species by species, at the threshold read:
+  Apple hammerhead viroid-like circular RNA    Avsunviroidae     12 records  relative in Pelamoviroid malleusmali, by a window without gaps
+  Apscaviroid cicatricimali                    Pospiviroidae    267 records  relative in Apple scar skin viroid-C, by a window without gaps
+  Apscaviroid fossulamali                      Pospiviroidae     62 records  relative in Plum viroid I, by a window without gaps
+  Australian grapevine viroid                  Pospiviroidae    229 records  relative in Grapevine viroid, by a window without gaps
+  Avocado sunblotch viroid                     Avsunviroidae    189 records  relative in Avocado sunblotch viroid B, by a window without gaps
+  Avocado sunblotch viroid B                   Avsunviroidae      6 records  relative in Avocado sunblotch viroid, by a window without gaps
+  Avocado sunblotch viroid Sc                  Avsunviroidae     10 records  relative in Avocado sunblotch viroid, by a window without gaps
+  Chrysanthemum chlorotic mottle viroid        Avsunviroidae    391 records  none found
+  Chrysanthemum stunt viroid                   Pospiviroidae    517 records  relative in Tomato apical stunt viroid, by a window without gaps
+  Citrus bark cracking viroid                  Pospiviroidae    130 records  relative in Hop latent viroid, by a window without gaps
+  Citrus bent leaf viroid                      Pospiviroidae    108 records  relative in Citrus viroid Ia, by a window without gaps
+  Citrus dwarfing viroid                       Pospiviroidae    285 records  relative in Citrus viroid IIIc, by a window without gaps
+  Citrus exocortis Yucatan viroid              Pospiviroidae     28 records  relative in Citrus exocortis viroid, by a window without gaps
+  Citrus exocortis viroid                      Pospiviroidae    392 records  relative in Citrus exocortis viroid (CEVdg-M), by a window without gaps
+  Citrus viroid Ia                             Pospiviroidae     11 records  relative in Citrus bent leaf viroid, by a window without gaps
+  Citrus viroid V                              Pospiviroidae     67 records  relative in Citrus dwarfing viroid, by a window without gaps
+  Citrus viroid VI                             Pospiviroidae     34 records  relative in Grapevine latent viroid, by a window without gaps
+  Citrus viroid VII                            Pospiviroidae     68 records  relative in Australian grapevine viroid, by a window without gaps
+  Citrus viroid-I-LSS                          Pospiviroidae     20 records  relative in Citrus bent leaf viroid, by a window without gaps
+  Coconut cadang-cadang viroid                 Pospiviroidae     26 records  none found
+  Coleus blumei viroid 1                       Pospiviroidae     24 records  relative in Coleus blumei viroid 1-RL, by a window without gaps
+  Coleus blumei viroid 2                       Pospiviroidae      8 records  relative in Coleus blumei viroid 2-RL, by a window without gaps
+  Coleus blumei viroid 3                       Pospiviroidae      5 records  relative in Coleus blumei viroid 3-BV, by a window without gaps
+  Coleus blumei viroid 5                       Pospiviroidae     10 records  relative in Coleus blumei viroid 6, by a window without gaps
+  Coleus blumei viroid 6                       Pospiviroidae      5 records  relative in Coleus blumei viroid 3, by a window without gaps
+  Columnea latent viroid                       Pospiviroidae    122 records  relative in Columnea latent viroid-B, by a window without gaps
+  Dahlia latent viroid                         Pospiviroidae      9 records  none found
+  Dendrobium viroid                            Pospiviroidae     18 records  relative in Citrus viroid VI, by a window without gaps
+  Eggplant latent viroid                       Avsunviroidae    108 records  none found
+  Grapevine latent viroid                      Pospiviroidae     11 records  relative in Citrus viroid VI, by a window without gaps
+  Grapevine viroid                             Pospiviroidae      5 records  relative in Australian grapevine viroid, by a window without gaps
+  Grapevine yellow speckle viroid              Pospiviroidae     22 records  relative in Grapevine yellow speckle viroid 1, by a window without gaps
+  Grapevine yellow speckle viroid 1            Pospiviroidae    480 records  relative in Grapevine yellow speckle viroid, by a window without gaps
+  Grapevine yellow speckle viroid 2            Pospiviroidae    180 records  relative in Grapevine yellow speckle viroid, by a window without gaps
+  Grapevine yellow speckle viroid 3            Pospiviroidae     10 records  relative in Grapevine yellow speckle viroid 1, by a window without gaps
+  Hop latent viroid                            Pospiviroidae    224 records  relative in Citrus bark cracking viroid, by a window without gaps
+  Hop stunt viroid                             Pospiviroidae   1407 records  relative in Hop stunt viroid - citrus, by a window without gaps
+  Hop stunt viroid - citrus                    Pospiviroidae     80 records  relative in Hop stunt viroid, by a window without gaps
+  Iresine viroid 1                             Pospiviroidae     14 records  relative in Portulaca latent viroid, by a window without gaps
+  Mexican papita viroid                        Pospiviroidae     20 records  relative in Mexican papita viroid-chimera 1, by a window without gaps
+  Peach latent mosaic viroid                   Avsunviroidae   7269 records  none found
+  Pear blister canker viroid                   Pospiviroidae     85 records  relative in Citrus exocortis viroid, by a window without gaps
+  Pelamoviroid malleusmali                     Avsunviroidae    192 records  relative in Apple hammerhead viroid-like circular RNA, by a window without gaps
+  Pepper chat fruit viroid                     Pospiviroidae    132 records  relative in Tomato apical stunt viroid, by a window without gaps
+  Persimmon viroid                             Pospiviroidae      5 records  none found
+  Plum viroid I                                Pospiviroidae     40 records  relative in Apscaviroid fossulamali, by a window without gaps
+  Potato spindle tuber viroid                  Pospiviroidae   2954 records  relative in Tomato chlorotic dwarf viroid, by a window without gaps
+  Tomato apical stunt viroid                   Pospiviroidae     40 records  relative in Tomato apical stunt viroid Sj1, by a window without gaps
+  Tomato chlorotic dwarf viroid                Pospiviroidae     33 records  relative in Potato spindle tuber viroid, by a window without gaps
+  Tomato planta macho viroid                   Pospiviroidae      6 records  relative in Mexican papita viroid, by a window without gaps
+
+Exploratory, added after the result above was seen. The database holds one species under two names,
+an old and a new, or a species and a named variant of it, and a species hidden under one name was found
+under the other. Names are joined here where their records are one lineage by sequence (an alignment
+over 80 percent of the shorter record at 90 percent or more), and a whole lineage is hidden.
+  lineages with at least 5 records: 38, made of 77 names
+  30 of 38 lineages still have a relative when hidden: 0.79, 95 percent interval 0.63 to 0.90
+    Pospiviroidae  30 of 33: 0.91 (0.76 to 0.98)
+    Avsunviroidae  0 of 5: 0.00 (0.00 to 0.52)
+  Apple hammerhead viroid-like circular RNA (+ 1 other Avsunviroidae    204 records  none found
+  Apple scar skin viroid-C (+ 3 other names)           Pospiviroidae    270 records  relative in Citrus viroid V
+  Apscaviroid fossulamali                              Pospiviroidae     62 records  relative in Citrus viroid IIIb
+  Australian grapevine viroid (+ 7 other names)        Pospiviroidae   1729 records  relative in Columnea latent viroid
+  Avocado sunblotch viroid (+ 3 other names)           Avsunviroidae    206 records  none found
+  Chrysanthemum chlorotic mottle viroid                Avsunviroidae    391 records  none found
+  Chrysanthemum stunt viroid                           Pospiviroidae    517 records  relative in Tomato apical stunt viroid
+  Citrus bark cracking viroid                          Pospiviroidae    130 records  relative in Citrus exocortis viroid
+  Citrus bent leaf viroid (+ 1 other names)            Pospiviroidae    119 records  relative in Citrus viroid-I-LSS
+  Citrus dwarfing viroid (+ 3 other names)             Pospiviroidae    290 records  relative in Citrus bark cracking viroid
+  Citrus exocortis Yucatan viroid (+ 6 other names)    Pospiviroidae    425 records  relative in Tomato apical stunt viroid
+  Citrus viroid V                                      Pospiviroidae     67 records  relative in Lychee viroid-like RNA
+  Citrus viroid VI                                     Pospiviroidae     34 records  relative in Grapevine latent viroid
+  Citrus viroid VII                                    Pospiviroidae     68 records  relative in Australian grapevine viroid
+  Citrus viroid-I-LSS                                  Pospiviroidae     20 records  relative in Citrus bent leaf viroid
+  Coconut cadang-cadang viroid                         Pospiviroidae     26 records  none found
+  Coleus blumei viroid (+ 4 other names)               Pospiviroidae     10 records  relative in Coleus blumei viroid 6
+  Coleus blumei viroid 1 (+ 1 other names)             Pospiviroidae     25 records  relative in Coleus blumei viroid 2
+  Coleus blumei viroid 2 (+ 1 other names)             Pospiviroidae      9 records  relative in Coleus blumei viroid 3-RL
+  Coleus blumei viroid 5 (+ 1 other names)             Pospiviroidae     15 records  relative in Coleus blumei viroid 7
+  Columnea latent viroid (+ 1 other names)             Pospiviroidae    123 records  relative in Tomato chlorotic dwarf viroid
+  Dahlia latent viroid                                 Pospiviroidae      9 records  none found
+  Dendrobium viroid                                    Pospiviroidae     18 records  relative in Citrus viroid VI
+  Eggplant latent viroid                               Avsunviroidae    108 records  none found
+  Grapevine latent viroid                              Pospiviroidae     11 records  relative in Citrus viroid VI
+  Grapevine yellow speckle viroid (+ 1 other names)    Pospiviroidae    502 records  relative in Grapevine yellow speckle viroid 2
+  Grapevine yellow speckle viroid 2                    Pospiviroidae    180 records  relative in Grapevine yellow speckle viroid 1
+  Grapevine yellow speckle viroid 3                    Pospiviroidae     10 records  relative in Grapevine yellow speckle viroid 1
+  Hop latent viroid                                    Pospiviroidae    224 records  relative in Citrus bark cracking viroid
+  Iresine viroid 1                                     Pospiviroidae     14 records  relative in Portulaca latent viroid
+  Mexican papita viroid (+ 3 other names)              Pospiviroidae     30 records  relative in Potato spindle tuber viroid
+  Peach latent mosaic viroid                           Avsunviroidae   7269 records  none found
+  Pear blister canker viroid                           Pospiviroidae     85 records  relative in Citrus exocortis viroid
+  Pepper chat fruit viroid                             Pospiviroidae    132 records  relative in Columnea latent viroid
+  Persimmon viroid                                     Pospiviroidae      5 records  none found
+  Plum viroid I                                        Pospiviroidae     40 records  relative in Apscaviroid fossulamali
+  Potato spindle tuber viroid (+ 1 other names)        Pospiviroidae   2987 records  relative in Columnea latent viroid
+  Tomato apical stunt viroid (+ 2 other names)         Pospiviroidae     42 records  relative in Citrus exocortis viroid

@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 5 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-72 of 230 steps complete across 49 questions.
+73 of 230 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -498,7 +498,7 @@ Closes when: A table of the measurements the programme names: what each picture 
 
 - [x] The two pictures written as a model with parameters, and the designs to be simulated named (version 5.105)
 - [x] The simulation run, and its tables set beside what was expected (version 5.106: three of four expectations held in whole or in part, one failed)
-- [ ] The calibration that the first design needs, specified against a real database: which known lineages, hidden how
+- [x] The calibration that the first design needs, specified against a real database: which known lineages, hidden how (version 5.111: taken once, for the viroids; it has to be made again on the class a cohort would catalogue, and that is not done)
 - [x] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own (version 5.108)
 - [ ] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; a decision for its own pass)
 

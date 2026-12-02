@@ -144,11 +144,12 @@ def build_index(records):
 def has_relative(query, hidden, records, index, columns, identity, gapped=GAPPED):
     """Whether any record of another species than `hidden` is a relative of the query: (found, species, how)."""
     need = int(math.ceil(columns * identity))
+    hidden = {hidden} if isinstance(hidden, str) else set(hidden)
     shared = {}
     for strand, seq in (("+", query), ("-", revcomp(query))):
         for word, i in words_of(seq):
             for r, j in index.get(word, ()):
-                if records[r]["species"] != hidden:
+                if records[r]["species"] not in hidden:
                     shared.setdefault((r, strand), []).append((i, j))
     order = sorted(shared, key=lambda k: -len(shared[k]))
     for r, strand in order:
@@ -219,6 +220,92 @@ def calibrate(records, rng, columns, identity, gapped=GAPPED):
     return out
 
 
+SAME_COVER = 0.8      # two names are one lineage if an alignment covers this share of the shorter record
+SAME_IDENTITY = 0.90  # at this identity or more
+
+
+def same_lineage(a, b):
+    """Whether two records are one lineage by sequence: an alignment with gaps over most of the shorter one,
+    at 90 percent or more. The first is read as a circle, on both strands."""
+    if HERE not in sys.path:
+        sys.path.insert(0, HERE)
+    import helper_comparison as hc
+    for seq in (a, revcomp(a)):
+        _score, cols, same = hc.local_align(seq + seq, b)[:3]
+        if cols >= SAME_COVER * min(len(a), len(b)) and same >= SAME_IDENTITY * cols:
+            return True
+    return False
+
+
+def merged_names(records, rng):
+    """Names of organism joined where their records are one lineage by sequence: {name: the lineage's names}.
+
+    Added after the result by names was seen: the database holds one species under two names, an old one and
+    a new one, or a species and a named variant of it, and a species hidden under one name was found under
+    the other. For every name, one of its records is compared with the record of every other name that shares
+    most exact words with it."""
+    by = {}
+    for rec in records:
+        by.setdefault(rec["species"], []).append(rec)
+    sample = {name: rows if len(rows) <= 20 else rng.sample(rows, 20) for name, rows in sorted(by.items())}
+    flat = [r for name in sorted(sample) for r in sample[name]]
+    index = build_index(flat)
+    parent = {name: name for name in by}
+
+    def root(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    for name in sorted(by):
+        query = sample[name][0]["sequence"]
+        shared = {}
+        for seq in (query, revcomp(query)):
+            for word, _i in words_of(seq):
+                for r, _j in index.get(word, ()):
+                    if flat[r]["species"] != name:
+                        shared[r] = shared.get(r, 0) + 1
+        best = {}
+        for r, n in sorted(shared.items()):
+            other = flat[r]["species"]
+            if n > best.get(other, (0, None))[0]:
+                best[other] = (n, r)
+        for other, (n, r) in sorted(best.items()):
+            if root(other) != root(name) and same_lineage(query, flat[r]["sequence"]):
+                parent[root(other)] = root(name)
+    groups = {}
+    for name in by:
+        groups.setdefault(root(name), set()).add(name)
+    return {name: groups[root(name)] for name in by}
+
+
+def calibrate_merged(records, rng, columns, identity):
+    """The calibration with a lineage taken as a set of names that are one by sequence."""
+    lineage = merged_names(records, rng)
+    by, names = {}, {}
+    for rec in records:
+        by.setdefault(frozenset(lineage[rec["species"]]), []).append(rec)
+        names.setdefault(rec["species"], []).append(rec)
+    database = []
+    for species in sorted(names):
+        rows = names[species]
+        database += rows if len(rows) <= PER_SPECIES else rng.sample(rows, PER_SPECIES)
+    index = build_index(database)
+    out = []
+    for group in sorted(by, key=lambda g: sorted(g)[0]):
+        rows = by[group]
+        if len(rows) < MIN_RECORDS:
+            continue
+        queries = rows if len(rows) <= QUERIES else rng.sample(rows, QUERIES)
+        found = (False, "", "")
+        for q in queries:
+            found = has_relative(q["sequence"], group, database, index, columns, identity, GAPPED)
+            if found[0]:
+                break
+        out.append((sorted(group), rows[0]["family"], len(rows)) + found)
+    return out
+
+
 def report():
     if not os.path.isfile(DATA):
         raise SystemExit("%s is missing; fetch it with --fetch" % os.path.relpath(DATA, os.path.dirname(HERE)))
@@ -249,6 +336,26 @@ def report():
     print("\nSpecies by species, at the threshold read:")
     for species, family, n, found, other, how in first:
         print("  %-44s %-14s %5d records  %s" % (species[:44], family, n, ("relative in %s, by %s" % (other, how)) if found else "none found"))
+
+    print()
+    print("Exploratory, added after the result above was seen. The database holds one species under two names,")
+    print("an old and a new, or a species and a named variant of it, and a species hidden under one name was found")
+    print("under the other. Names are joined here where their records are one lineage by sequence (an alignment")
+    print("over %.0f percent of the shorter record at %.0f percent or more), and a whole lineage is hidden."
+          % (100 * SAME_COVER, 100 * SAME_IDENTITY))
+    rows = calibrate_merged(records, random.Random(SEED), THRESHOLDS[0][0], THRESHOLDS[0][1])
+    x, n = sum(1 for r in rows if r[3]), len(rows)
+    lo, hi = interval(x, n)
+    print("  lineages with at least %d records: %d, made of %d names" % (MIN_RECORDS, n, sum(len(r[0]) for r in rows)))
+    print("  %d of %d lineages still have a relative when hidden: %.2f, 95 percent interval %.2f to %.2f" % (x, n, x / float(n), lo, hi))
+    for family in FAMILIES:
+        fam = [r for r in rows if r[1] == family]
+        fx = sum(1 for r in fam if r[3])
+        flo, fhi = interval(fx, len(fam)) if fam else (0, 1)
+        print("    %-14s %d of %d: %.2f (%.2f to %.2f)" % (family, fx, len(fam), fx / float(len(fam)) if fam else 0, flo, fhi))
+    for group, family, count, found, other, how in rows:
+        label = group[0] if len(group) == 1 else "%s (+ %d other names)" % (group[0], len(group) - 1)
+        print("  %-52s %-14s %5d records  %s" % (label[:52], family, count, ("relative in %s" % other) if found else "none found"))
     return 0
 
 

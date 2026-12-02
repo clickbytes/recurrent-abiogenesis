@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.111
+
+| Change | Cut |
+| --- | --- |
+| **A first calibration of how often a hidden lineage still has a relative: nine in ten in one viroid family and none of five in the other** (Q-049). The share on which the cohort design turns is not one number even inside one class of one database, so a calibration cannot be borrowed from one class for another, and the simulation's assumption that calibration lineages are like arriving ones is the part most likely to fail. For the class a cohort of people would catalogue it has not been made | against |
+| **The design counted names of organism as lineages, and the database holds one species under two names.** By names, 44 of 50 species had a relative when hidden; with names joined into lineages by sequence, 30 of 38. The caution was written in the design and not acted on; the recount was made after the result was seen and is marked exploratory. Of five expectations two held and three failed: the share is higher, leans on the threshold less and has a narrower interval than was expected | against |
+
 #### Version 5.110
 
 | Change | Cut |
@@ -5237,13 +5244,13 @@ A table of the measurements the programme names: what each picture predicts for 
 
 #### Where it stands
 
-Open. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages at the least, and that calibration has not been made. A closed vessel can, with controls several times its own exposure and three to eight beginnings expected in it. Neither is in hand.
+Open. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages at the least, and that calibration has not been made. A closed vessel can, with controls several times its own exposure and three to eight beginnings expected in it. Neither is in hand. **A first calibration was made in version 5.111, on the viroids:** with names joined into lineages, 30 of 38 still have a relative when hidden, nine in ten in one family and none of five in the other. The share is not one number, and a calibration cannot be borrowed from one class for another.
 
 #### Steps
 
 - [x] The two pictures written as a model with parameters, and the designs to be simulated named (version 5.105)
 - [x] The simulation run, and its tables set beside what was expected (version 5.106: three of four expectations held in whole or in part, one failed)
-- [ ] The calibration that the first design needs, specified against a real database: which known lineages, hidden how
+- [x] The calibration that the first design needs, specified against a real database: which known lineages, hidden how (version 5.111: taken once, for the viroids; it has to be made again on the class a cohort would catalogue, and that is not done)
 - [x] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own (version 5.108)
 - [ ] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; a decision for its own pass)
 
@@ -5354,3 +5361,25 @@ Written on 2 December 2026. The cohort design of version 5.106 turns on one unkn
 - **C5.** The share is higher in the family *Pospiviroidae* than in *Avsunviroidae*.
 
 **What it will not show, whichever way it comes out.** Viroids are pathogens of crop plants, sought, named and kept by the people who study those crops; a class of circular RNA met in a cohort of people may be sampled quite differently, and its share may be nothing like this one. A species name is not a lineage of the kind a catalogue of appearances would hold. And a relative that shares no exact word of 16 nucleotides is not looked for, so the share found is a lower bound.
+
+#### Version 5.111: the result. Nine in ten in one family and none in five in the other, and a name is not a lineage
+
+Run on 2 December 2026 after the design and the expectations of version 5.110 were committed; the saved run is `analysis/relatedness-calibration-results.txt`. Of the 16,717 records, 16,427 hold only the four letters and were read; they carry 87 names of organism, and 50 names have at least five records.
+
+| Expectation | Result | |
+| --- | --- | --- |
+| C1. Between 30 and 60 species have at least five records | 50 | held |
+| C2. At the threshold read, four to eight species in ten have a relative when hidden | **44 of 50, 0.88** (95 percent interval 0.76 to 0.95) | failed: it is higher |
+| C3. Fewer than four in ten at 60 columns and 90 percent; more than seven in ten at 30 columns and 80 percent | 0.76 and 0.94 | failed in its first half: the share leans on the threshold much less than was expected |
+| C4. The interval at the threshold read is at least 0.25 wide | 0.19 | failed |
+| C5. The share is higher in *Pospiviroidae* than in *Avsunviroidae* | 39 of 42 against 5 of 8 | held |
+
+**The design counted names, and a name is not a lineage.** This was said in the design as a caution and not acted on, and it decided the result. The database holds one species under two names, an old one and a new one, or a species and a named variant of it: *Avocado sunblotch viroid* and *Avocado sunblotch viroid B*, *Hop stunt viroid* and *Hop stunt viroid - citrus*, a species under its common name and under its new binomial. **So a species hidden under one name was found under the other,** and the share was pushed up by the catalogue and not by descent.
+
+**Recounted with names joined, after the result was seen, and so exploratory.** Names are joined where their records are one lineage by sequence, an alignment over 80 percent of the shorter record at 90 percent or more, and a whole lineage is hidden. The 77 names with relatives of that kind make 38 lineages with at least five records. **Thirty of the 38 still have a relative when hidden: 0.79, with an interval of 0.63 to 0.90.** The joining is by single links, and one name that stands between two species joins them; one lineage here holds eight names and 1,729 records, which is more than one species.
+
+**The share is not one number.** In *Pospiviroidae* 30 of 33 lineages have a relative in another lineage. In *Avsunviroidae* none of 5 has. The two families are one class in every catalogue, deposited by the same community in the same database, and a lineage hidden from one is nearly always recognised while a lineage hidden from the other never is. **A calibration made on one class of circular RNA says nothing of another,** and the assumption the simulation of version 5.106 rests on, that the calibration lineages are like the arriving ones, is the part of the cohort design most likely to fail.
+
+**What it means for the cohort design, with the table of version 5.106 beside it.** A calibration on 38 lineages with a share near eight tenths tells the two pictures apart only where beginnings are at least about as many as three for every ten arrivals, and with a hundred appearances or more. That is for viroids. For the class a cohort of people would catalogue, the calibration has not been made, and this result says it has to be made on that class and cannot be borrowed.
+
+**What it does not show.** Anything about the circular RNAs of a human cohort. That the eight lineages with no relative arose apart from the others: a relative that shares no exact word of 16 nucleotides was not looked for, and the share found is a lower bound. And the names were joined by a rule made after the result was seen.

@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **41 questions are open**, with 148 of their 200 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 26 need public data alone.
+- **41 questions are open**, with 147 of their 200 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 26 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 41 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 3 | 16 |
-| data | public data, published literature, or this repository itself | 26 | 90 |
+| data | public data, published literature, or this repository itself | 26 | 89 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -440,7 +440,6 @@ The 41 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a matter of kind, the reason is given from the record.
 - Not done:
-  - The calibration that the first design needs, specified against a real database: which known lineages, hidden how
   - The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; a decision for its own pass)
 
 ## 4. Sources not read in full
@@ -1231,6 +1230,7 @@ A name, a rank or the word unassigned in a catalogue records what a committee de
 - Would push the reading: either way.
 - On record here:
   - Open: whether being left unplaced says anything about the object. `questions/Q-043.md`: "Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?"
+  - A calibration made here counted names of organism as lineages, and the database holds one species under two names. `questions/Q-049.md`: "So a species hidden under one name was found under the other,"
 - Looked for across the sources: in part. Q-037 followed the catalogue of viruses through its revisions and is answered. Q-043 is open.
 - What would check it: The report of Q-043: each unplaced object and what became of it. Needs data.
 
