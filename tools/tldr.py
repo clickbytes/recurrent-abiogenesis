@@ -147,7 +147,7 @@ def ask(model, prompt, source):
     exe = shutil.which("opencode")
     if not exe:
         raise SystemExit("opencode is not installed, so no summary is written "
-                         "(npm install -g opencode-ai)")
+                         "(npm install -g @opencode/cli)")
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as empty:
         given = os.path.join(empty, "material.md")
         with open(given, "w", encoding="utf-8", newline="\n") as fh:

@@ -72,7 +72,9 @@ jobs:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           TLDR_MODEL: ${{ vars.TLDR_MODEL }}
         run: |
-          npm install -g opencode-ai
+          # the package and version the tool was written against: the package named
+          # opencode-ai is an older command with other options, and answered with its help
+          npm install -g @opencode/cli@2.0.18
           python tools/tldr.py
 
       # For a person to look at; a failure to render them does not stop a release,
