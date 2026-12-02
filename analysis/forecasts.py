@@ -106,15 +106,18 @@ def at_least_one(ps):
 
 def report():
     f, live = load(), live_questions()
-    missing, extra = sorted(set(live) - set(f)), sorted(set(f) - set(live))
+    # a question that has closed keeps its forecast, with an outcome on every branch, and is scored below
+    closed = sorted(q for q in f if q not in live and all(b[4] in ("yes", "no") for b in f[q][1]))
+    missing, extra = sorted(set(live) - set(f)), sorted(set(f) - set(live) - set(closed))
     if missing or extra:
         raise SystemExit("forecasts and live questions disagree: no forecast for %s; forecast for a question not live: %s" % (missing, extra))
-    print("Forecasts for the %d live questions of the graph, %d branches: written on 1 December 2026, and for a" % (len(f), sum(len(b) for _, b in f.values())))
+    open_ones = sorted(q for q in f if q in live)
+    print("Forecasts for the %d live questions of the graph, %d branches: written on 1 December 2026, and for a" % (len(open_ones), sum(len(f[q][1]) for q in open_ones)))
     print("question raised since, on the day its file is named for (%s)." % ", ".join(os.path.basename(p) for p in files()))
     print("A probability is a dated judgement with its ground, not a measurement.")
     print()
     rows = []
-    for q in sorted(f):
+    for q in open_ones:
         w, branches = f[q]
         h = entropy([b[1] for b in branches])
         c = cost_of(live[q])
@@ -144,7 +147,11 @@ def report():
     print("The questions that need more than data, by the same index:")
     for q, w, c, h, idx, branches in sorted([r for r in rows if r[2] > 1], key=lambda r: -r[4])[:8]:
         print("  %.2f  %s  weight %d  cost %d  %s" % (idx, q, w, c, live[q]["title"][:80]))
-    settled = [(b[1], 1.0 if b[4] == "yes" else 0.0) for r in rows for b in r[5] if b[4] in ("yes", "no")]
+    settled = [(b[1], 1.0 if b[4] == "yes" else 0.0) for q in sorted(f) for b in f[q][1] if b[4] in ("yes", "no")]
+    if closed:
+        print()
+        print("Questions that have closed, with the branch that came: %s" % "; ".join(
+            "%s (%.2f was given to it)" % (q, next(b[1] for b in f[q][1] if b[4] == "yes")) for q in closed if any(b[4] == "yes" for b in f[q][1])))
     print()
     if settled:
         print("Settled branches: %d; Brier score %.3f (0 is perfect, 0.25 is a coin)" % (len(settled), sum((p - o) ** 2 for p, o in settled) / len(settled)))

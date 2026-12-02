@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.112
+
+| Change | Cut |
+| --- | --- |
+| **The step the programme marks as its most decisive had a hit that could not fail to be met, and it is restated** (decision D-0038, on the author's delegation). *Any non-zero appearance rate* is what arrival gives under either of the paper's two pictures. The hit is now an excess of appearances with no recognisable relative over what a calibration made on the same class allows, by a test that carries the calibration's uncertainty. Nothing this project holds can evaluate it: there is no catalogue of every lineage at each visit and no calibration on the class of a human cohort | against |
+| **Question Q-049 is answered, against the programme as it stood:** no measurement in hand can tell beginnings that are frequent and get stuck from beginnings that were few and long ago. One task is left, the calibration on the class a cohort would catalogue. Its forecast is the first of this repository to be scored: 0.70 had been given to the branch that came. The forecasts program now scores a question that has closed and still asks every live question for a forecast | neutral |
+
 #### Version 5.111
 
 | Change | Cut |

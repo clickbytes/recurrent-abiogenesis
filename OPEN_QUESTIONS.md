@@ -6,12 +6,12 @@ This is the branch point: where the thinking forks, what each fork would need to
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `open` | 25 | work can start now |
+| `open` | 24 | work can start now |
 | `proposed` | 16 | raised, not yet argued in the manuscript |
-| `answered` | 5 | settled as posed, residual task remains |
+| `answered` | 6 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-73 of 230 steps complete across 49 questions.
+74 of 231 steps complete across 49 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-028  Are the three reports of RNA appearing without an added template one…
   └─ unblocks Q-022  In a closed vessel, what is the rate at which a product…
   └─ unblocks Q-023  Do the laboratory products share a recognisable property?
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-043, Q-046, Q-049, Q-014, Q-035, Q-036, Q-045, Q-047, Q-048, Q-002, Q-003, Q-025, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-016, Q-019, Q-027, Q-034, Q-037, Q-043, Q-046, Q-014, Q-035, Q-036, Q-045, Q-047, Q-048, Q-002, Q-003, Q-025, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -488,24 +488,6 @@ Closes when: The table of every alignment reaching the thresholds, or the statem
 
 Full entry: [`questions/Q-046.md`](questions/Q-046.md)
 
-### [ ] Q-049 · Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?
-
-**open** · threads T-06, T-13
-
-Where it stands: Open. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages…
-
-Closes when: A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a…
-
-- [x] The two pictures written as a model with parameters, and the designs to be simulated named (version 5.105)
-- [x] The simulation run, and its tables set beside what was expected (version 5.106: three of four expectations held in whole or in part, one failed)
-- [x] The calibration that the first design needs, specified against a real database: which known lineages, hidden how (version 5.111: taken once, for the viroids; it has to be made again on the class a cohort would catalogue, and that is not done)
-- [x] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own (version 5.108)
-- [ ] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; a decision for its own pass)
-
-> ⚠ A simulation says what a design could see if the world were like the model. Every input here is a parameter and none is measured. It can show that a design cannot tell the pictures apart; it cannot show that one which could, will.
-
-Full entry: [`questions/Q-049.md`](questions/Q-049.md)
-
 ### [ ] Q-013 · Are species boundaries in the simplest organisms set by data or by a threshold?
 
 **proposed** · threads T-13 · unblocks Q-001
@@ -879,6 +861,25 @@ Closes when: One lineage observed to acquire replication competence and later to
 > ⚠ Loss of competence and loss of the molecule look identical in sequence data, which is the same conflation Q-017 raises for hosts. A conditional competence demonstrated in vitro is weaker evidence than one observed to vary in a lineage that persists.
 
 Full entry: [`questions/Q-025.md`](questions/Q-025.md)
+
+### [~] Q-049 · Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?
+
+**answered** · threads T-06, T-13
+
+Where it stands: **Answered in version 5.112, and against the programme as it stood.** No measurement the programme has in hand can tell the two pictures apart. Five cannot as a matter of kind. The step it marked as most decisive had a hit, a rate above zero, that arrival meets under either picture; it is restated (D-0038). What could tell them apart is a cohort with every lineage catalogued, read against a calibration made on the…
+
+Closes when: A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a…
+
+- [x] The two pictures written as a model with parameters, and the designs to be simulated named (version 5.105)
+- [x] The simulation run, and its tables set beside what was expected (version 5.106: three of four expectations held in whole or in part, one failed)
+- [x] The calibration that the first design needs, specified against a real database: which known lineages, hidden how (version 5.111: taken once, for the viroids; it has to be made again on the class a cohort would catalogue, and that is not done)
+- [x] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own (version 5.108)
+- [x] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; restated in version 5.112, D-0038)
+- [ ] The calibration made on the class that a cohort of people would catalogue, with lineages defined by sequence before anything is hidden (a residual task; version 5.111 says why the one on viroids cannot be borrowed)
+
+> ⚠ A simulation says what a design could see if the world were like the model. Every input here is a parameter and none is measured. It can show that a design cannot tell the pictures apart; it cannot show that one which could, will.
+
+Full entry: [`questions/Q-049.md`](questions/Q-049.md)
 
 ### [x] Q-011 · For short replicators, is the number of origins recoverable from sequence at all?
 

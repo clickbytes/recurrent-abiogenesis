@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.111. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.112. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -1079,7 +1079,7 @@ The steps are ordered by cost. The first seven use data that already exist.
 | 8 | Calibrate the blind spot: spike-in controls with defined artificial entities; re-analyse existing activity-labelling and sorting data for labelled particles yielding no assignable reads; screens for self-propagating protein states. | Active particles that yield no reads. | W5, W13 |
 | 9 | Measure the convergence threshold: independent in vitro selections from separate random pools, recording the longest structure recovered more than once. | A threshold length, and where 399 nucleotides falls relative to it. | W7, W15 |
 | 10 | Watch it happen: closed microcosms of lysate and biofilm; mineral chambers behind 0.02 micrometre filters left at vents and springs for years. | A replicator or organised chemistry absent from controls. | W3, W12 |
-| 11 | Fit appearance and loss rates for replicon lineages across a published longitudinal series, by visit and by subject. | Any non-zero appearance rate, which would be the first such rate measured in nature. | W16, W20 |
+| 11 | Fit appearance and loss rates for replicon lineages across a published longitudinal series, by visit and by subject. | **Restated in version 5.112 (D-0038):** where every lineage of a class is catalogued at each visit, more appearances with no recognisable relative than a calibration made on that class allows, by a test that carries the calibration's own uncertainty (Q-049). A rate above zero is what arrival gives under either picture, and is a result and not a hit. | W16, W20 |
 | 12 | Count the named taxa with no sequence in the public archives, and the placements reopened per year. | A large unsequenced fraction concentrated where an unplaced lineage could still sit. | W17 |
 | 13 | Cluster the public fold archives at structure level and report clusters with no sequence-detectable relative. | A measured orphan fraction, which Supplement E.2 requires and nobody has supplied. | W18, W13 |
 | 14 | Run amyloid-seeding assays on environmental samples, with serial transfer. | **Narrowed in version 5.6.3 (D-0029):** a signal persisting through serial transfer, which is necessary for a propagating protein state outside any host and does not establish one. | W19, W5 |
@@ -1101,7 +1101,7 @@ Steps 1, 2 and 3 are the ones we would run first. All three can be done with pub
 
 Two measurements made outside the numbered steps cannot tell them apart either: whether likeness among the distant members of a group is nested or flat, where the one method tried does not see descent that is known (Q-038); and which organisms come and go with an element, which bears on what appeared and not on which picture holds (Q-017).
 
-**One thing this shows about step 11 that is not repaired here.** Its hit is *any non-zero appearance rate*. Lineages arrive under both pictures, so that hit is met by arrivals alone, as the hits of steps 1 and 2 were met by a rate and an age. Restating it is a decision for a pass of its own.
+**One thing this shows about step 11 that is not repaired here.** Its hit is *any non-zero appearance rate*. Lineages arrive under both pictures, so that hit is met by arrivals alone, as the hits of steps 1 and 2 were met by a rate and an age. **Restated in version 5.112 (D-0038),** in the table above.
 
 **So no measurement the programme has in hand tells the two pictures apart.** The order of work that follows is the calibration first: how often a lineage that is known has a relative that would still be recognised if it were hidden. Nothing is to be fetched for step 11 before it.
 
@@ -1782,11 +1782,11 @@ What the abstract of the paper says was passaged is the progeny of molecularly c
 
 *Where it stands:* Not run. The only doubled system with a source read here is replication, at the level of an abstract. *What would close it:* A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or inferred from the absence of a sequence match, which Q-045's distinction between a relative found and an ancestor found applies to. Then the count against replication alone. **The candidate systems are named here from memory and not from a source read in this repository, and are marked so:** membrane lipid stereochemistry, cell division, the packaging of the chromosome, and the machinery of DNA repair. None has been read for this question. *Caveat:* Two versions of a system are the same event as one origin with a divergence that erased their likeness, or as two origins, and a sequence method cannot tell them apart below its threshold (Q-042). A doubled system is the hypothesis's test and not its proof, and a count of one, replication alone, is the paper's standing result and is not made worse by this question. *Full record: Supplement L.*
 
-**Q49. Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?** *Status: open.* The paper sets two pictures against each other. In one, beginnings are frequent and get stuck: new lineages keep starting and nearly all stay small. In the other they were few and long ago: everything seen now descends from old lineages, and what appears in a sample has arrived from somewhere else.
+**Q49. Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?** *Status: answered.* The paper sets two pictures against each other. In one, beginnings are frequent and get stuck: new lineages keep starting and nearly all stay small. In the other they were few and long ago: everything seen now descends from old lineages, and what appears in a sample has arrived from somewhere else.
 
 The search programme of Section 18.1 was put together one step at a time, and what each step could tell was found afterwards. Version 5.64 found that two of its steps are met by a rate or an age alone, whichever picture is true; version 5.96 that the one method tried for a third misses descent that is known; version 5.97 that the one rate measured follows an element whose sequence was known in advance, which makes its appearance an arrival or a return under either picture. So the question is asked before any more data are fetched: **for each measurement, what does each picture predict, and is the difference larger than the noise at a size that can be reached?**
 
-*Where it stands:* Open. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages at the least, and that calibration has not been made. A closed vessel can, with controls several times its own exposure and three to eight beginnings expected in it. Neither is in hand. **A first calibration was made in version 5.111, on the viroids:** with names joined into lineages, 30 of 38 still have a relative when hidden, nine in ten in one family and none of five in the other. The share is not one number, and a calibration cannot be borrowed from one class for another. *What would close it:* A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a matter of kind, the reason is given from the record. *Caveat:* A simulation says what a design could see if the world were like the model. Every input here is a parameter and none is measured. It can show that a design cannot tell the pictures apart; it cannot show that one which could, will. *Full record: Supplement L.*
+*Where it stands:* **Answered in version 5.112, and against the programme as it stood.** No measurement the programme has in hand can tell the two pictures apart. Five cannot as a matter of kind. The step it marked as most decisive had a hit, a rate above zero, that arrival meets under either picture; it is restated (D-0038). What could tell them apart is a cohort with every lineage catalogued, read against a calibration made on the same class, or a closed vessel with controls larger than itself, and neither exists. One task is left: the calibration on the class a cohort would catalogue. The account of how this was reached follows, as it was written. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages at the least, and that calibration has not been made. A closed vessel can, with controls several times its own exposure and three to eight beginnings expected in it. Neither is in hand. **A first calibration was made in version 5.111, on the viroids:** with names joined into lineages, 30 of 38 still have a relative when hidden, nine in ten in one family and none of five in the other. The share is not one number, and a calibration cannot be borrowed from one class for another. *What would close it:* A table of the measurements the programme names: what each picture predicts for it, whether it can tell them apart, and at what amount of observation. For the measurements where it is a matter of amount, the amount comes from a simulation of the design under both pictures. For those where it is a matter of kind, the reason is given from the record. *Caveat:* A simulation says what a design could see if the world were like the model. Every input here is a parameter and none is measured. It can show that a design cannot tell the pictures apart; it cannot show that one which could, will. *Full record: Supplement L.*
 
 ### 22.2 The data that has never been searched for them
 
@@ -2825,7 +2825,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-26 of the 41 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+25 of the 40 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -6035,7 +6035,7 @@ Two versions of a system are the same event as one origin with a divergence that
 
 ### Q-049 · Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?
 
-**Status:** open · **Needs:** data · **Threads:** T-06, T-13
+**Status:** answered · **Needs:** data · **Threads:** T-06, T-13
 
 #### The question
 
@@ -6049,7 +6049,9 @@ A table of the measurements the programme names: what each picture predicts for 
 
 #### Where it stands
 
-Open. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages at the least, and that calibration has not been made. A closed vessel can, with controls several times its own exposure and three to eight beginnings expected in it. Neither is in hand. **A first calibration was made in version 5.111, on the viroids:** with names joined into lineages, 30 of 38 still have a relative when hidden, nine in ten in one family and none of five in the other. The share is not one number, and a calibration cannot be borrowed from one class for another.
+**Answered in version 5.112, and against the programme as it stood.** No measurement the programme has in hand can tell the two pictures apart. Five cannot as a matter of kind. The step it marked as most decisive had a hit, a rate above zero, that arrival meets under either picture; it is restated (D-0038). What could tell them apart is a cohort with every lineage catalogued, read against a calibration made on the same class, or a closed vessel with controls larger than itself, and neither exists. One task is left: the calibration on the class a cohort would catalogue.
+
+The account of how this was reached follows, as it was written. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages at the least, and that calibration has not been made. A closed vessel can, with controls several times its own exposure and three to eight beginnings expected in it. Neither is in hand. **A first calibration was made in version 5.111, on the viroids:** with names joined into lineages, 30 of 38 still have a relative when hidden, nine in ten in one family and none of five in the other. The share is not one number, and a calibration cannot be borrowed from one class for another.
 
 #### Steps
 
@@ -6057,7 +6059,8 @@ Open. The model, the two designs to be simulated and what is expected of them ar
 - [x] The simulation run, and its tables set beside what was expected (version 5.106: three of four expectations held in whole or in part, one failed)
 - [x] The calibration that the first design needs, specified against a real database: which known lineages, hidden how (version 5.111: taken once, for the viroids; it has to be made again on the class a cohort would catalogue, and that is not done)
 - [x] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own (version 5.108)
-- [ ] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; a decision for its own pass)
+- [x] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; restated in version 5.112, D-0038)
+- [ ] The calibration made on the class that a cohort of people would catalogue, with lineages defined by sequence before anything is hidden (a residual task; version 5.111 says why the one on viroids cannot be borrowed)
 
 #### Caveat
 
@@ -6188,3 +6191,11 @@ Run on 2 December 2026 after the design and the expectations of version 5.110 we
 **What it means for the cohort design, with the table of version 5.106 beside it.** A calibration on 38 lineages with a share near eight tenths tells the two pictures apart only where beginnings are at least about as many as three for every ten arrivals, and with a hundred appearances or more. That is for viroids. For the class a cohort of people would catalogue, the calibration has not been made, and this result says it has to be made on that class and cannot be borrowed.
 
 **What it does not show.** Anything about the circular RNAs of a human cohort. That the eight lineages with no relative arose apart from the others: a relative that shares no exact word of 16 nucleotides was not looked for, and the share found is a lower bound. And the names were joined by a rule made after the result was seen.
+
+#### Version 5.112: answered, and its forecast scored
+
+The last step that was open, the hit of step 11, is restated by decision D-0038: not a rate of appearance above zero, which arrival gives under either picture, but an excess of appearances with no recognisable relative over what a calibration on the same class allows.
+
+**The question as it was put is answered.** For each measurement the programme names, what each picture predicts and whether the difference can be seen at a size that can be reached: the table is in Section 18.1 and the amounts are in the section of version 5.106. One task is left, and the question is marked answered and not closed for that reason.
+
+**The forecast of 2 December 2026** gave 0.70 to the branch that came: a cohort design with a ceiling set by its calibration and far beyond the present cohort, and a closed vessel that can tell with controls several times its size. It gave 0.25 to neither design being able to tell at any size that could be reached, and 0.05 to a cohort of the present size being able to. This is the first forecast of this repository to be scored, and it is one question; the program prints the score.

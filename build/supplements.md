@@ -537,6 +537,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.112
+
+| Change | Cut |
+| --- | --- |
+| **The step the programme marks as its most decisive had a hit that could not fail to be met, and it is restated** (decision D-0038, on the author's delegation). *Any non-zero appearance rate* is what arrival gives under either of the paper's two pictures. The hit is now an excess of appearances with no recognisable relative over what a calibration made on the same class allows, by a test that carries the calibration's uncertainty. Nothing this project holds can evaluate it: there is no catalogue of every lineage at each visit and no calibration on the class of a human cohort | against |
+| **Question Q-049 is answered, against the programme as it stood:** no measurement in hand can tell beginnings that are frequent and get stuck from beginnings that were few and long ago. One task is left, the calibration on the class a cohort would catalogue. Its forecast is the first of this repository to be scored: 0.70 had been given to the branch that came. The forecasts program now scores a question that has closed and still asks every live question for a forecast | neutral |
+
 #### Version 5.111
 
 | Change | Cut |
@@ -2020,7 +2027,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Field | **Q-031** On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there? | author |
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 
-26 of the 41 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
+25 of the 40 live questions need data alone. The 12 above need an instrument, a season or access. A further 3 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -5230,7 +5237,7 @@ Two versions of a system are the same event as one origin with a divergence that
 
 ### Q-049 · Which measurements can tell beginnings that are frequent and get stuck from beginnings that were few and long ago?
 
-**Status:** open · **Needs:** data · **Threads:** T-06, T-13
+**Status:** answered · **Needs:** data · **Threads:** T-06, T-13
 
 #### The question
 
@@ -5244,7 +5251,9 @@ A table of the measurements the programme names: what each picture predicts for 
 
 #### Where it stands
 
-Open. The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages at the least, and that calibration has not been made. A closed vessel can, with controls several times its own exposure and three to eight beginnings expected in it. Neither is in hand. **A first calibration was made in version 5.111, on the viroids:** with names joined into lineages, 30 of 38 still have a relative when hidden, nine in ten in one family and none of five in the other. The share is not one number, and a calibration cannot be borrowed from one class for another.
+**Answered in version 5.112, and against the programme as it stood.** No measurement the programme has in hand can tell the two pictures apart. Five cannot as a matter of kind. The step it marked as most decisive had a hit, a rate above zero, that arrival meets under either picture; it is restated (D-0038). What could tell them apart is a cohort with every lineage catalogued, read against a calibration made on the same class, or a closed vessel with controls larger than itself, and neither exists. One task is left: the calibration on the class a cohort would catalogue.
+
+The account of how this was reached follows, as it was written. ~~Open.~~ The model, the two designs to be simulated and what is expected of them are in the section of version 5.105 below, written before the simulation was run. **Run in version 5.106.** Five measurements of the programme cannot tell the pictures apart as a matter of kind. A cohort with a full catalogue can, only through a calibration of how often an arrival has a recognisable relative, on a hundred known lineages at the least, and that calibration has not been made. A closed vessel can, with controls several times its own exposure and three to eight beginnings expected in it. Neither is in hand. **A first calibration was made in version 5.111, on the viroids:** with names joined into lineages, 30 of 38 still have a relative when hidden, nine in ten in one family and none of five in the other. The share is not one number, and a calibration cannot be borrowed from one class for another.
 
 #### Steps
 
@@ -5252,7 +5261,8 @@ Open. The model, the two designs to be simulated and what is expected of them ar
 - [x] The simulation run, and its tables set beside what was expected (version 5.106: three of four expectations held in whole or in part, one failed)
 - [x] The calibration that the first design needs, specified against a real database: which known lineages, hidden how (version 5.111: taken once, for the viroids; it has to be made again on the class a cohort would catalogue, and that is not done)
 - [x] The verdict for each step entered where the programme lists it, in Section 18.1, in a pass of its own (version 5.108)
-- [ ] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; a decision for its own pass)
+- [x] The hit of step 11, *any non-zero appearance rate*, restated: it is met by arrivals under both pictures (found in version 5.108; restated in version 5.112, D-0038)
+- [ ] The calibration made on the class that a cohort of people would catalogue, with lineages defined by sequence before anything is hidden (a residual task; version 5.111 says why the one on viroids cannot be borrowed)
 
 #### Caveat
 
@@ -5383,3 +5393,11 @@ Run on 2 December 2026 after the design and the expectations of version 5.110 we
 **What it means for the cohort design, with the table of version 5.106 beside it.** A calibration on 38 lineages with a share near eight tenths tells the two pictures apart only where beginnings are at least about as many as three for every ten arrivals, and with a hundred appearances or more. That is for viroids. For the class a cohort of people would catalogue, the calibration has not been made, and this result says it has to be made on that class and cannot be borrowed.
 
 **What it does not show.** Anything about the circular RNAs of a human cohort. That the eight lineages with no relative arose apart from the others: a relative that shares no exact word of 16 nucleotides was not looked for, and the share found is a lower bound. And the names were joined by a rule made after the result was seen.
+
+#### Version 5.112: answered, and its forecast scored
+
+The last step that was open, the hit of step 11, is restated by decision D-0038: not a rate of appearance above zero, which arrival gives under either picture, but an excess of appearances with no recognisable relative over what a calibration on the same class allows.
+
+**The question as it was put is answered.** For each measurement the programme names, what each picture predicts and whether the difference can be seen at a size that can be reached: the table is in Section 18.1 and the amounts are in the section of version 5.106. One task is left, and the question is marked answered and not closed for that reason.
+
+**The forecast of 2 December 2026** gave 0.70 to the branch that came: a cohort design with a ceiling set by its calibration and far beyond the present cohort, and a closed vessel that can tell with controls several times its size. It gave 0.25 to neither design being able to tell at any size that could be reached, and 0.05 to a cohort of the present size being able to. This is the first forecast of this repository to be scored, and it is one question; the program prints the score.
