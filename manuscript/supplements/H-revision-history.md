@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.163
+
+| Change | Cut |
+| --- | --- |
+| **A correction owed since version 5.96 is made.** Section 15.3 said that the line on few possible forms removes the need to explain why obelisks and viroids share a motif without sharing ancestry. That they do not share ancestry was never shown; what is known is that they share no detectable sequence. This project's own test of version 5.96 found that two of four RNAs inherited with every cell could not be told from independent arrivals once close relatives were set aside, so a shared form without shared sequence is also what known descent looks like at a distance. The sentence is struck where it stood | against |
+| The conjecture that each origin converges on the same folds no longer says it is strengthened by that line: four of the five clues it rests on were regraded to 0 in versions 5.143 and 5.146, and its own test has been run by nobody at the length of a viroid. The working list had carried both corrections as owed for sixty-seven versions | against |
+
 #### Version 5.162
 
 | Change | Cut |

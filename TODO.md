@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.162**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.163**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1216,7 +1216,7 @@ On 1 December 2026 the author asked for the probability of every standing questi
 The variance test called two of four known cases of descent nested, so by its own rule it gives no verdict.
 
 - **[work] A method that passes the gate.** What failed is sensitivity among distant members. Candidates, none tried: a null that keeps column and pair composition and not the composition of sequences, read beside this one; the count restricted to slowly changing columns; the agreement of the tree from one half of the columns with the tree from the other; and the full alignments in place of the curated seeds. Each is to be tried on the four controls first, and on constructed alignments before that.
-- **[work] Line 12 and conjecture W7** lean on likeness without shared sequence as a sign of repeated arrival. This result says that such an absence is also what known descent looks like at a distance. The sections are not edited in this pass, which found the gap.
+- **[done in version 5.163: Section 15.3 is corrected where it stood and the conjecture's standing no longer says strengthened]** **Line 12 and conjecture W7** lean on likeness without shared sequence as a sign of repeated arrival. This result says that such an absence is also what known descent looks like at a distance. The sections are not edited in this pass, which found the gap.
 - **[work] Seen and not read:** the hammerhead family of clue 12.7 crosses the threshold at the level read (1.52, 14 sequences).
 
 
