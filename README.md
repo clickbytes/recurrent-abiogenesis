@@ -29,6 +29,10 @@ Start with the abstract. It states the claim, then the results that run against 
 
 Then read [`build/companion.md`](build/companion.md), which is the article and is short. It asks the question in steps, classifies sixteen candidates by what has been measured in each, and finds listed objects and no candidate in nature (D-0035). The register was joined to the paper's own taxonomy of novelty in v4.3, and **no record reaches the meaning of *new* that the title claims** while six reach weaker ones. The companion states the claim those six do support, from the same records, so the two can be judged separately. Which of them is the paper is an open decision, with its costs in `questions/Q-029.md`.
 
+## First set-up of a clone
+
+`python init.py` checks the machine, installs the commit gate, fetches the inputs that are not committed (a few tens of megabytes by default, each checked against its size and checksum, into `external/`) and validates. `python init.py --check` says what is present, `--large` adds the large inputs and `--only NAME` fetches one; `python init.py --aligner` builds Infernal in the Linux environment. The inputs, their addresses, licences and the command that reads each are in [`tools/inputs.tsv`](tools/inputs.tsv).
+
 ## Research branches
 
 The main manuscript and validated record remain on `master`. Separate research branches develop and test auxiliary hypotheses without changing the central claim or its standards of evidence. They are primarily theoretical where appropriate; laboratory work is proposed as validation, not reported as completed.

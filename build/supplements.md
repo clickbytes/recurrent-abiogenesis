@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.184
+
+| Change | Cut |
+| --- | --- |
+| **The first fetch of a clone is one command.** `init.py` checks the machine, installs the commit gate, fetches the inputs that are not committed into `external/`, each checked against its size and checksum, and validates; it can build the aligner and fetch the large inputs on request. The inputs are listed once, with address, size, checksum, licence and the command that reads each, in `tools/inputs.tsv`. Run for real, it fetched three inputs, each matching its checksum, and the twelve ICTV lists, each matching theirs. Its self-test of ten constructed cases includes a wrong checksum, a changed file, a member with two dots in its name and a command that does not start with the analysis directory, each refused. Seven inputs are listed and the rest are in the working list | neutral |
+
 #### Version 5.183
 
 | Change | Cut |

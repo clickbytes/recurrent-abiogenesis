@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.183**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.184**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -38,6 +38,12 @@ Written on 2 December 2026 on the author's instruction to close this stage, push
 - **Q-044, Q-027, Q-033, Q-019, Q-020, Q-017, Q-023:** each has its remaining steps in its own record; the ones that need a laboratory are marked so by `python life.py work`.
 
 **6. Tools and checks run at this version.** `python build.py --check` is green. The self-tests of the programs added in versions 5.164 to 5.183 pass: `nested_split_half.py` 13 of 13, `species_thresholds_survey.py` 6 of 6, `obelisk_hhr3_extract.py` 4 of 4, `obelisk_cohort_count.py` 10 of 10, `obelisk_fetch_count.py` 12 of 12, `tools/deposit.py` 8 of 8.
+
+**7. The first set-up of a clone (version 5.184): `python init.py`, and what is still to do for it.** Done: the script, `tools/inputs.tsv` with seven inputs (three small ones that were checked against their checksums when run for real, the ICTV lists, the GTDB file, one tobacco assembly and the cohort reads), `tools/install_infernal.sh` for the aligner, a line in `CLAUDE.md`, the front page and the analysis guide; its self-test is `python init.py --self-test`, 10 of 10.
+- **[work] Add the other inputs to the manifest.** The four tobacco assemblies of `host_screen.py` (their addresses and checksums are in `analysis/host-screen-results.txt` and the folder's README), the public reads of `cis_extension_count.py` (it has its own `--fetch DIR`; the manifest could call it as a command), the model of the type III hammerhead family from Rfam for Q-038 (`RF00008`), and any input that a future analysis names as not committed. Each row needs an address, a size, a checksum read from a fetched copy, and the command that reads it.
+- **[work] Let the scripts find their inputs without a path argument.** They take a path today; each could default to the place `init.py` puts it (`external/NAME/...`) and say so when it is absent, which also gives a clone one command to run each analysis.
+- **[work] Run `python init.py --self-test` where the other suites are run** (the hook, `build.py --check`, or a line in `CLAUDE.md` as now), and try `init.py` once on a clean clone on another machine; it was run here on the working copy only, with the commit gate and the validator left out of the real run, and `--aligner` was exercised by hand, not through the script, and not on Linux or macOS.
+- **[work] The one fetch that takes days has its own command** (item 1). `init.py --only cohort-reads` starts it in a work folder of its own and does not resume the one running now, which is in `D:/Temp/cohort-work`.
 
 ---
 

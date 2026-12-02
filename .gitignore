@@ -16,3 +16,6 @@ __pycache__/
 # it was made, so it cannot be compared with the sources.
 /build/*.pdf
 /build/*.print.html
+
+# Inputs fetched by init.py
+external/

@@ -1,6 +1,6 @@
 # Analyses
 
-Run the commands below from the repository root with Python 3 and the standard library. The manuscript section gives the question and assumptions. The script and its inputs show how to check the number.
+Run the commands below from the repository root with Python 3 and the standard library. Most of the inputs they name are not committed: `python init.py` fetches them to `external/`, checks each against its checksum and prints the command that reads it (the list is `tools/inputs.tsv`). The manuscript section gives the question and assumptions. The script and its inputs show how to check the number.
 
 ## Which command checks which result
 
