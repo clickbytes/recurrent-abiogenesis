@@ -1,8 +1,8 @@
 # Steps towards life: where each candidate stops
 
-**The article of the compendium *Recurrent Abiogenesis on Earth*, assembled from its records.** Unpublished and not peer reviewed. It was drafted with an AI system, which also read the sources and wrote the programs; the declarations of the main paper (its Section 29) apply here, and the human authors are responsible for the content. Cite the tag you read; the version is the main paper's.
+**The lead article of the compendium, assembled from its shared research records (D-0043).** Unpublished and not peer reviewed. It was drafted with an AI system, which also read the sources and wrote the programs; the declarations of the research programme (Section 29 of *Recurrent Abiogenesis on Earth*) apply here, and the human authors are responsible for the content. Cite the tag you read. The two texts share the compendium's version.
 
-**What this document is.** The main paper asks whether life is still arising on Earth, and by its own account it has nothing toward the strong reading of that question. On 1 December 2026 its hypothesis was restated in steps (decision D-0035): the first steps towards life are still being taken, and the question for each candidate is at which step it stops. This document is that statement worked through. It gives a classification of candidates by what has been measured in each, a rule for what enters it, the two measurements that exist, and the experiment the classification asks for.
+**What this document is.** For each case, it asks which step towards life was observed, in what unit, and what would demonstrate the next step. It gives a classification by what has been measured in each case, a rule for what enters it, the two quantitative model results, and the measurements the classification calls for. The steps were adopted in D-0035 and are not assumed to be a historical path.
 
 It was first written, in version 4.3, as a companion to the main paper, to state a narrower claim that the records do support: that new units of propagation keep forming out of existing life (decisions D-0021 and D-0023). That claim has not been withdrawn. It is Section 5 here, where it belongs: it is the third step, taken inside life. The companion's full statement of it is Appendix A.
 
@@ -10,4 +10,4 @@ It was first written, in version 4.3, as a companion to the main paper, to state
 
 **It is not a second paper on a branch.** A branch per hypothesis was considered and rejected: the compendium's findings came from its claims being forced through one register and one criterion, and two records with two standards of evidence is the failure its structure exists to prevent.
 
-**The main paper keeps its title and its question.** The author decided that in version 5.60, and nothing here reaches that decision. This document is the one a reader is given first, because it is short, and because it makes a claim that can fail.
+**The research programme keeps its title and its question.** *Recurrent Abiogenesis on Earth* remains a separate record of whether hereditary systems could still arise independently on Earth. The author chose *Steps towards life* as the article to develop without changing the stronger question or either document's evidentiary rules (D-0043).

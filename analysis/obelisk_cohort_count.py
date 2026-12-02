@@ -13,8 +13,8 @@ Inputs
   obelisk-appearance/ena_read_run.tsv       the 762 metatranscriptomic runs: sample alias, collection date
   obelisk-appearance/reads-cohort/matching/ every read of each read file that holds an exact 31-mer of
                                             either element, kept by obelisk_fetch_count.py --element both
-  obelisk-appearance/reads-cohort/files.tsv size and MD5 of each file as fetched and as the archive gives
-                                            them, copied from the work folder of the fetch
+  obelisk-appearance/reads-cohort/ena-files.tsv   ENA's independent inventory of the original FASTQ sets
+  obelisk-appearance/reads-cohort/files.tsv       verified selection and kept-file SHA-256 for replay
   obelisk-appearance/alpha_by_run.tsv       the survey's own relative content of Obelisk-alpha, for the 43
                                             runs of its seven donors, for a check
 
@@ -25,26 +25,30 @@ Rules, those of versions 5.79 and 5.119 unchanged
   an appearance  a first sample with a fragment, preceded by a sample counted and found to hold none
   a donor        the four digits of the sample alias, as in obelisk_appearance.py
 
-The count is made on the whole cohort or not at all. If any run lacks a file that the fetch's record lists, or
-the record lacks a run, the program stops and names them. `--partial` describes what has been fetched and says
-in its first line that it is not the registered count.
+The count is made on the whole cohort or not at all. Verify each complete kept set against the archive
+inventory and fetch receipts. A verified SRA set replaces the entire ENA set. Status modes never count.
 
-    python analysis/obelisk_cohort_count.py              the result, written to reads-cohort/by_run.tsv and printed
-    python analysis/obelisk_cohort_count.py --partial    what has been fetched so far, labelled
-    python analysis/obelisk_cohort_count.py --self-test  constructed kept files, labelled as such
+    python analysis/obelisk_cohort_count.py --work DIR --status   metadata-only coverage
+    python analysis/obelisk_cohort_count.py --work DIR            verify the completed fetch and count it
+    python analysis/obelisk_cohort_count.py                       replay from files.tsv and kept reads
+    python analysis/obelisk_cohort_count.py --self-test           constructed kept files, labelled as such
 """
+import argparse
 import csv
 import io
 import os
 import re
 import sys
 import tempfile
+from pathlib import Path
+from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import obelisk_read_count as orc  # noqa: E402
 import obelisk_delta_count as odc  # noqa: E402
+import obelisk_cohort_inputs as inputs  # noqa: E402
 
 DATA = os.path.join(HERE, "obelisk-appearance")
 COHORT = os.path.join(DATA, "reads-cohort")
@@ -85,37 +89,10 @@ def count_files(paths, alpha, delta):
     return dict((k, len(v)) for k, v in sets.items())
 
 
-def expected_files(files_tsv):
-    """{run: set of mates} from the fetch's record of what it fetched."""
-    out = {}
-    with io.open(files_tsv, encoding="utf-8") as fh:
-        for r in csv.DictReader(fh, delimiter="\t"):
-            out.setdefault(r["run"], set()).add(r["mate"])
-    return out
-
-
-def coverage(runs, folder, files_tsv):
-    """(runs with every file, runs missing something, with what)."""
-    have = expected_files(files_tsv) if os.path.exists(files_tsv) else {}
-    complete, missing = [], []
-    for r in runs:
-        mates = have.get(r["run"], set())
-        if not mates:
-            missing.append((r["run"], "not in the record of the fetch"))
-            continue
-        absent = [m for m in sorted(mates) if not os.path.exists(os.path.join(folder, "%s_%s.txt" % (r["run"], m)))]
-        if absent:
-            missing.append((r["run"], "no kept file for mate " + ",".join(absent)))
-        else:
-            complete.append(r)
-    return complete, missing
-
-
-def tally(runs, folder, files_tsv, alpha, delta):
-    have = expected_files(files_tsv)
+def tally(runs, folder, picked, alpha, delta):
     rows = []
     for r in runs:
-        paths = [os.path.join(folder, "%s_%s.txt" % (r["run"], m)) for m in sorted(have[r["run"]])]
+        paths = [inputs.kept_path(folder, row) for row in picked[r["run"]]]
         c = count_files(paths, alpha, delta)
         rows.append(dict(r, **c))
     return rows
@@ -128,6 +105,22 @@ def by_donor(rows):
     for d in out:
         out[d].sort(key=lambda r: (r["date"], r["run"]))
     return out
+
+
+def appearances(donors, key, merge_dates=False):
+    """Keep the original run-order result. Merging dates is a separate sensitivity check."""
+    verdicts = {}
+    for donor, series in donors.items():
+        if merge_dates:
+            dates = {}
+            for row in series:
+                date = row["date"]
+                dates[date] = dates.get(date, False) or row[key] > 0
+            series = list(dates.items())
+        else:
+            series = [(r["date"], r[key]) for r in series]
+        verdicts[donor] = odc.verdicts(series)[1]
+    return verdicts
 
 
 def summary(rows, title):
@@ -143,8 +136,7 @@ def summary(rows, title):
     for name in ("alpha", "delta"):
         key = name + "_own"
         verdicts = {}
-        for d, series in sorted(donors.items()):
-            _, v = odc.verdicts([(r["date"], r[key]) for r in series])
+        for v in appearances(donors, key).values():
             verdicts[v] = verdicts.get(v, 0) + 1
         lines.append("  %-6s by donor, own: %s" % (name, ", ".join("%s %d" % (k, v) for k, v in sorted(verdicts.items()))))
     return lines
@@ -166,31 +158,86 @@ def survey_check(rows):
     return lines, len(pos), len(seen), len(found)
 
 
-def main(partial):
+def predictions(rows, survey):
+    _, total, seen, found = survey
+    if (total, seen) != (28, 28):
+        raise ValueError(f"C1 expected all 28 control runs; survey has {total}, tally covers {seen}")
+    donors = by_donor(rows)
+    repeat_dates = sum(n > 1 for n in Counter((r["donor"], r["date"]) for r in rows).values())
+    alpha = [r for r in rows if r["alpha_own"] > 0]
+    delta = [r for r in rows if r["delta_own"] > 0]
+    alpha_donors = len({r["donor"] for r in alpha})
+    delta_donors = len({r["donor"] for r in delta})
+
+    def result(label, observation, held):
+        return f"{label}: {observation} ({'held' if held else 'failed'})."
+
+    lines = [
+        result("C1", f"{found}/28 positive controls recovered with own alpha fragments", found >= 26),
+        result("C2", f"{len(alpha)} runs with own alpha fragments (expected 28–80)", 28 <= len(alpha) <= 80),
+        result("C3", f"{alpha_donors} donors with own alpha fragments (expected 7–12)", 7 <= alpha_donors <= 12),
+        result("C4", f"{delta_donors} donors with own delta fragments (expected >2)", delta_donors > 2),
+        result("C5", f"{len(delta)} runs with own delta fragments (expected at most 10)", len(delta) <= 10),
+    ]
+    sensitivity = [f"Separate sensitivity, not C6: {repeat_dates} donor-date groups with multiple runs. "
+                   "A donor-date is positive if any run that day has an own fragment."]
+    for element, ceiling in (("alpha", 3), ("delta", 2)):
+        base = appearances(donors, element + "_own")
+        merged = appearances(donors, element + "_own", merge_dates=True)
+        first = {d for d, v in base.items() if v == "appearance"}
+        after = {d for d, v in merged.items() if v == "appearance"}
+        lines.append(result(f"C6 {element}", f"{len(first)} donors with a first detection after an empty run "
+                            f"(expected at most {ceiling})", len(first) <= ceiling))
+        sensitivity.append(f"  {element}: {len(first)} run-order first detections -> {len(after)} after merging"
+                           + (f"; changed donor(s): {', '.join(sorted(first ^ after))}." if first != after else "; unchanged."))
+    if found < 26:
+        lines.insert(1, "C1 detection limitation: exact 31-mers miss some survey detections. "
+                        "The fragment and carrier tallies are lower bounds under this detector. "
+                        "Missed earlier positives can also change the classification of first detections.")
+    return lines + sensitivity
+
+
+def main(args):
     runs = load_runs()
+    if (len(runs), len({r["run"] for r in runs}), len(by_donor(runs))) != (762, 762, 104) or any(
+            not r["donor"] or not r["date"] for r in runs):
+        raise ValueError("the cohort metadata must name 762 distinct runs of 104 dated donors")
     folder = os.path.join(COHORT, "matching")
     files_tsv = os.path.join(COHORT, "files.tsv")
-    complete, missing = coverage(runs, folder, files_tsv)
+    receipts_path = args.work / "files_new.tsv" if args.work else Path(files_tsv)
+    archive = inputs.inventory(os.path.join(COHORT, "ena-files.tsv"))
+    receipt_rows = inputs.read_tsv(receipts_path) if receipts_path.exists() else []
+    picked, missing = inputs.coverage(runs, folder, archive, receipt_rows, args.work)
+    if args.missing_runs:
+        for run, _ in missing:
+            print(run)
+        return 2 if missing else 0
+    if args.status or missing:
+        print("%d/%d runs have one verified complete kept set (SRA %d, ENA %d)." % (
+            len(picked), len(runs), sum(r[0]["bytes_archive"] == "sra" for r in picked.values()),
+            sum(r[0]["bytes_archive"] != "sra" for r in picked.values())))
+        if missing:
+            print("The count is not made: %d incomplete or ambiguous runs." % len(missing))
+            for run, why in missing[:20]:
+                print("  %s: %s" % (run, why))
+        return 2 if missing else 0
+    manifest = inputs.checksums(picked, folder, replay=not args.work)
     alpha = orc.seeds_of(orc.reference())
     delta = odc.seeds()
-    if missing and not partial:
-        print("The count is not made: %d of %d runs lack something." % (len(missing), len(runs)))
-        for run, why in missing[:20]:
-            print("  %s: %s" % (run, why))
-        return 2
-    rows = tally(complete, folder, files_tsv, alpha, delta)
-    title = "PARTIAL, NOT THE REGISTERED COUNT: %d of %d runs." % (len(rows), len(runs)) if partial and missing else "The count of the whole cohort."
-    for line in summary(rows, title):
-        print(line)
-    for line in survey_check(rows)[0]:
-        print(line)
-    if not missing:
-        out = os.path.join(COHORT, "by_run.tsv")
-        with io.open(out, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write("\t".join(["run", "donor", "date", "reads", "alpha_any", "alpha_own", "delta_any", "delta_own"]) + "\n")
-            for r in sorted(rows, key=lambda r: (r["donor"], r["date"], r["run"])):
-                fh.write("\t".join(str(r[k]) for k in ("run", "donor", "date", "reads", "alpha_any", "alpha_own", "delta_any", "delta_own")) + "\n")
-        print("wrote reads-cohort/by_run.tsv")
+    rows = tally(runs, folder, picked, alpha, delta)
+    survey = survey_check(rows)
+    report = summary(rows, "The count of the whole cohort.") + survey[0] + predictions(rows, survey)
+    if args.work:
+        inputs.write_manifest(files_tsv, manifest)
+    out = os.path.join(COHORT, "by_run.tsv")
+    with io.open(out, "w", encoding="utf-8", newline="\n") as fh:
+        cols = ("run", "donor", "date", "reads", "alpha_any", "alpha_own", "delta_any", "delta_own")
+        fh.write("\t".join(cols) + "\n")
+        for r in sorted(rows, key=lambda r: (r["donor"], r["date"], r["run"])):
+            fh.write("\t".join(str(r[k]) for k in cols) + "\n")
+    with io.open(os.path.join(COHORT, "results.txt"), "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("\n".join(report) + "\n")
+    print("\n".join(report))
     return 0
 
 
@@ -206,7 +253,7 @@ def self_test():
         print("  %s %s %s" % ("ok  " if good else "FAIL", name, detail))
         bad += not good
 
-    with tempfile.TemporaryDirectory() as d:
+    with tempfile.TemporaryDirectory(dir=HERE) as d:
         folder = os.path.join(d, "matching")
         os.makedirs(folder)
         # run X1: one fragment of alpha in mate 1; run X2: none; run Y1: one fragment of delta in each mate, and a read that holds one 31-mer of alpha among foreign sequence
@@ -215,21 +262,44 @@ def self_test():
                 for h, s in reads:
                     fh.write("%s\n%s\n--\n" % (h, s))
         put("X1_1.txt", [("@f1/1", a_ref[200:300])])
-        put("X1_2.txt", [])
+        put("X1_2.txt", [("@unrelated-fragment/2", a_ref[400:500])])
         put("X2_1.txt", [])
         put("X2_2.txt", [])
         put("Y1_1.txt", [("@g1/1", d_seq[100:200]), ("@g2/1", "ACGT" * 8 + a_ref[0:31] + "ACGT" * 8)])
         put("Y1_2.txt", [("@g1/2", d_seq[300:400])])
-        files = os.path.join(d, "files.tsv")
-        with io.open(files, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write("run\tmate\n")
-            for r in ("X1", "X2", "Y1"):
-                for m in ("1", "2"):
-                    fh.write("%s\t%s\n" % (r, m))
+        md5 = "1234567890abcdef" * 2
+        work = Path(d)
+        archive = {r: (10, {m: ("12", md5) for m in ("1", "2")}) for r in ("X1", "X2", "Y1")}
+        ena = [dict(zip(inputs.FIELDS, (r, m, "12", md5, "12", md5, "10")))
+               for r in archive for m in ("1", "2")]
+        sra = dict(zip(inputs.FIELDS, ("X1", "1", "sra", "vdb-validate: consistent; X1 spots=10 records_dumped=20", "sra", "sra", "10")))
         runs = [{"run": "X1", "alias": "M1111C1_MTX", "donor": "1111", "date": "2015-01-01", "reads": 10},
                 {"run": "X2", "alias": "M1111C2_MTX", "donor": "1111", "date": "2015-02-01", "reads": 10},
                 {"run": "Y1", "alias": "M2222C1_MTX", "donor": "2222", "date": "2015-01-01", "reads": 10}]
-        rows = tally(runs, folder, files, alpha, delta)
+        # Set unambiguous artificial ordering even on a coarse file system.
+        def dated(path, second):
+            stamp = (1_700_000_000 + second) * 1_000_000_000
+            os.utime(path, ns=(stamp, stamp))
+        for row in ena:
+            marker = work / f"{row['run']}_{row['mate']}.done"
+            marker.touch()
+            dated(marker, 0)
+            dated(inputs.kept_path(folder, row), -1)
+        (work / "X1_sra.done").touch()
+        (work / "sra").mkdir()
+        (work / "sra" / "X1.counts").write_text("X1 spots=10 records_dumped=20\n", encoding="utf-8")
+        dated(Path(folder) / "X1_1.txt", 1)
+        dated(work / "X1_sra.done", 2)
+        picked, missing = inputs.coverage(runs, folder, archive, ena + [sra], work)
+        case("complete combined SRA and two complete ENA sets pass", len(picked) == 3 and not missing)
+        case("mixed receipt selects SRA, not the residual ENA mate", picked.get("X1") == [sra])
+        wrongly_ordered, _ = inputs.coverage(runs, folder, archive, [sra] + ena, work)
+        case("shared-path SRA is refused when ENA has the later receipt", "X1" not in wrongly_ordered)
+        dated(Path(folder) / "X1_1.txt", 3)
+        overwritten, _ = inputs.coverage(runs, folder, archive, ena + [sra], work)
+        case("shared-path SRA is refused after a later unmarked overwrite", "X1" not in overwritten)
+        dated(Path(folder) / "X1_1.txt", 1)
+        rows = tally(runs, folder, picked, alpha, delta)
         by = dict((r["run"], r) for r in rows)
         case("a read of alpha is a fragment of alpha and its own", by["X1"]["alpha_any"] == 1 and by["X1"]["alpha_own"] == 1 and by["X1"]["delta_any"] == 0)
         case("a run with empty kept files holds nothing", by["X2"]["alpha_any"] == 0 and by["X2"]["delta_any"] == 0)
@@ -244,16 +314,44 @@ def self_test():
                 r["date"] = "2015-03-01"
         _, v2 = odc.verdicts([(r["date"], r["alpha_own"]) for r in by_donor(reversed_rows)["1111"]])
         case("a first fragment after an empty sample is an appearance", v2 == "appearance")
-        complete, missing = coverage(runs, folder, files)
-        case("with every file present nothing is missing", len(complete) == 3 and not missing)
+        same_day = [dict(r, date="2015-01-01") for r in reversed_rows]
+        for r in same_day:
+            if r["run"] == "X2":
+                r["run"] = "X0"
+        case("same-day sensitivity leaves the registered result intact",
+             appearances(by_donor(same_day), "alpha_own")["1111"] == "appearance"
+             and appearances(by_donor(same_day), "alpha_own", merge_dates=True)["1111"] == "present at the first sample")
+        manifest = inputs.checksums(picked, folder, replay=False)
+        manifest_path = work / "files.tsv"
+        inputs.write_manifest(manifest_path, manifest)
+        replay, missing = inputs.coverage(runs, folder, archive, inputs.read_tsv(manifest_path))
+        case("selected manifest replays with the same SHA-256 values",
+             not missing and inputs.checksums(replay, folder, replay=True) == manifest)
         os.remove(os.path.join(folder, "Y1_2.txt"))
-        complete, missing = coverage(runs, folder, files)
-        case("a missing file is named and the run is not counted", len(complete) == 2 and missing == [("Y1", "no kept file for mate 2")])
-        complete, missing = coverage(runs + [{"run": "Z9", "alias": "M3333C1", "donor": "3333", "date": "2015-01-01", "reads": 1}], folder, files)
-        case("a run the fetch's record does not list is named", ("Z9", "not in the record of the fetch") in missing)
+        picked, missing = inputs.coverage(runs, folder, archive, ena + [sra], work)
+        case("a missing file is named and the run is incomplete", len(picked) == 2 and missing == [("Y1", "kept file missing for mate 2")])
+        picked, missing = inputs.coverage(runs, folder, archive, ena[:-1] + [sra], work)
+        case("a paired ENA run with only one manifest row is incomplete", "Y1" not in picked and len(missing) == 1)
+        half = dict(sra, md5_fetched="vdb-validate: consistent; X1 spots=10 records_dumped=10")
+        picked, missing = inputs.coverage(runs, folder, archive, ena + [half], work)
+        case("a one-read-per-spot SRA export cannot replace a paired set or mix with ENA", "X1" not in picked)
+        single_archive = dict(archive, X1=(10, {"1": ("12", md5)}))
+        (work / "sra" / "X1.counts").write_text("X1 spots=10 records_dumped=10\n", encoding="utf-8")
+        picked, missing = inputs.coverage(runs[:1], folder, single_archive, ena + [half], work)
+        case("the archive's one-file exports can use the verified one-read SRA set", not missing and picked.get("X1") == [half])
+        picked, missing = inputs.coverage(runs, folder, archive, ena + [sra, sra], work)
+        case("duplicate SRA receipts are ambiguous", "X1" not in picked)
+        put("X1_1.txt", [])
+        try:
+            inputs.checksums({"X1": replay["X1"]}, folder, replay=True)
+        except ValueError:
+            changed_detected = True
+        else:
+            changed_detected = False
+        case("manifest replay rejects a changed kept file", changed_detected)
     case("the runs are read from the list held, 762 of them", len(load_runs()) == 762)
     case("the donor is the four digits of the alias", donor_of("C3003C17_MTX") == "3003" and donor_of("nonsense") is None)
-    print("Self-test: %d of 10 constructed cases as expected." % (10 - bad))
+    print("Self-test: %s." % ("passed" if not bad else f"{bad} failed"))
     return 1 if bad else 0
 
 
@@ -263,6 +361,15 @@ if __name__ == "__main__":
             stream.reconfigure(encoding="utf-8", errors="replace")
         except Exception:
             pass
-    if "--self-test" in sys.argv:
-        sys.exit(self_test())
-    sys.exit(main("--partial" in sys.argv))
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--self-test", action="store_true")
+    parser.add_argument("--work", type=Path, help="directory with the live fetch receipts and markers")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--status", action="store_true", help="verify coverage without counting reads")
+    mode.add_argument("--missing-runs", action="store_true", help="print incomplete accessions without counting reads")
+    args = parser.parse_args()
+    try:
+        sys.exit(self_test() if args.self_test else main(args))
+    except (OSError, ValueError, KeyError) as error:
+        print(f"The count is not made: {error}", file=sys.stderr)
+        sys.exit(2)

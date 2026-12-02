@@ -249,7 +249,7 @@ def main(argv):
         "The output is split and the record is not (D-0023). One register, one "
         "bibliography, one validator, two assembled documents.",
         "",
-        "| | `build/paper.md` | `build/companion.md` |",
+        "| | Research-programme hypothesis | Narrower claim in the article's Section 5 |",
         "| --- | --- | --- |",
         "| Claims | hereditary systems arise from matter that was never alive | "
         "replication competence is a state ordinary nucleic acids enter and leave |",
@@ -258,8 +258,19 @@ def main(argv):
                                                  nov.get("unit", 0) + nov.get("state", 0)),
         "| A measurement in reach | no | yes, unmade |",
         "",
-        "Which of them is the paper is an open decision, in `questions/Q-029.md`. "
-        "**No result may be credited to both** (D-0021).",
+        "D-0043 records the author's choice in `questions/Q-029.md`: "
+        "*Steps towards life* (`build/companion.md`) is the lead article. "
+        "`build/paper.md` remains the separate research programme. "
+        "**No result may be credited to both claims** (D-0021).",
+        "",
+        "The article asks which step each case reaches at the unit actually observed "
+        "and what measurement is missing for the next step. The blind Q-036 worksheet "
+        "(`python life.py grader --steps`) is prepared, not sent. The author key and "
+        "the separate blind register grader are not part of that handoff.",
+        "",
+        "Q-001 stays open. The 762-run cohort count requires a verified complete set "
+        "for every run. Its registered C6 result and the same-date sensitivity are "
+        "separate. Neither can resolve import or earlier non-detection.",
     ]
 
     # ── decisions ────────────────────────────────────────────────────

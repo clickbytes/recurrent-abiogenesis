@@ -117,9 +117,11 @@ Of the 18 numbers, the statement is found for 11, found in part for 5, differs f
 
 ### 19.3 Conclusions
 
-The question whether life is still arising on Earth is usually closed by pointing to the single tree of life. This paper has argued that the tree records something narrower: the descendants of the one lineage that became able to evolve without limit.
+The single cellular tree supports shared ancestry of known cells. The number of independent starts and the number of lineages that ever crossed the threshold of open-ended evolution remain unresolved because extinct lineages can leave no sampled descendants.
 
-Below that threshold, hereditary systems exist on several carriers, some have no known ancestry, their ages have not been measured, and the error load of every one of them is pinned within reach of a limit they cannot cross. Theory explains why such systems would stay simple for as long as they exist, and the one case where the limit was crossed shows that crossing it took a specific invention.
+Existing life can produce new hereditary states. The origin of an independently hereditary system in a contemporary natural setting remains an open question. The sampled error loads in Section 3 constrain particular copying systems. They supply no survival fraction for all newly formed systems, since systems that disappeared before sampling are missing from the denominator.
+
+The claim-by-claim reassessment in `analysis/contemporary-origins.md` records the observation, competing explanation and discriminating measurement for each proposition. We retain the measured transition in yeast and incomplete detection of a named element. We withdraw frequent and uninterrupted origination as empirical conclusions. Formation from biosphere debris and formation from abiotic precursors remain separate, unresolved propositions. Q-001 can revise the frequency of first detection for the cohort's named elements. Its original design leaves import and earlier low abundance compatible with a first detection. Three reproducible simulations in the reassessment show how sustained function, family resemblance and enrichment can each arise through competing mechanisms under specified assumptions.
 
 Lamarck was wrong that simple organisms are young because they have not yet climbed. He may have been right that the simplest hereditary things are still being made.
 

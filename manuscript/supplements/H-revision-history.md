@@ -58,6 +58,20 @@ Made on the branch `research/cryoconite-simulations`, from `master` at version 5
 | A shared simulation core, `simulations/lib`, standard library only, each of its nine test cases seen to fail on a broken copy; three models, `granule-growth-or-sorting`, `fragment-inheritance` and `persistence-through-exchange`, specified with dated expectations before any code, written by smaller agents to the specifications, reviewed, and each README checked line by line against an actual run. Fragment inheritance: no design reaches the target once measurement noise equals the spread between parents, and noisy measurements give confident wrong answers. Persistence: function alone never decides; an unbroken watch, or labels sampled faster than turnover, do | neutral |
 | The paths check no longer walks `external/`, which git ignores and which now holds a worktree of another branch; `test_check.py` 92 of 92. This change went into the commit of the results, because the commit gate refused it alone while the build was stale | neutral |
 
+#### Version 5.189
+
+| Change | Cut |
+| --- | --- |
+| The author moves active Q-001 work to ignored `external/cohort-work` and native Windows SRA Toolkit 3.4.1. All 250 verified runs survive the move. Download verification and count rules are unchanged | neutral |
+| The whole-cohort counter requires one complete kept set per run against the pinned archive inventory and verified receipts. A complete SRA export replaces, rather than adds to, ENA files. The original C6 uses run order, with a separate same-date sensitivity check. No full-cohort result yet | neutral |
+
+#### Version 5.188
+
+| Change | Cut |
+| --- | --- |
+| D-0043 records the author's selection of *Steps towards life* as the lead article. The research programme stays separate. A blind sixteen-case worksheet and separate author key are prepared but not sent. The source audit identifies the missing same-object and offspring measurements for the natural microgel case | neutral |
+| The speed of the cohort read through the cloud copy is corrected in the working list: the first five minutes at ten runs at a time had looked like one run a minute, and over the next 38 minutes it was about three a minute, 155 of 762 runs done by 13:55 with no failure line. It should take about three hours more. Nothing counted, no kept read opened | neutral |
+
 #### Version 5.187
 
 | Change | Cut |

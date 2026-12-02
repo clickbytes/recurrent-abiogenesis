@@ -27,6 +27,9 @@ Reads through tools/atoms.py. No second parser, no dependencies.
                               record or entity was found in what was read of its
                               source (D-0032); kind is clue (the default), record
                               or entity
+    life grader [--key]       independent worksheet for the register or author key
+    life grader --steps [--key | --write]
+                              Q-036 worksheet, separate author key, or regenerate both files
 """
 
 import os
@@ -876,10 +879,16 @@ def cmd_new(args):
     return 0
 
 def cmd_grader(args):
-    """A blind sheet for a second reader of the register, or with --key the authors' own grading."""
+    """The register worksheet by default, or the Q-036 worksheet with --steps."""
     import grader
     sys.stdout.reconfigure(encoding="utf-8")
-    print(grader.key() if "--key" in args else grader.sheet(), end="")
+    if "--steps" in args:
+        if "--write" in args and "--key" not in args:
+            grader.write_steps()
+        else:
+            print(grader.steps_key() if "--key" in args else grader.steps_sheet(), end="")
+    else:
+        print(grader.key() if "--key" in args else grader.sheet(), end="")
 
 
 COMMANDS = {

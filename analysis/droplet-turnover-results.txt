@@ -3,13 +3,13 @@ Fuel-driven droplets (Tena-Solsona et al. 2018), anhydride C5C5 in competition w
   a molecule in solution, with no droplet: mean life 1/k5 = 9.3 minutes
   check against the text: from a peak of 7 mM, after one hour 1.8 mM is left (the text: 'more than 2 mM')
 
-  pool at peak   mean pool over the hour   time a molecule stays   replacements in the 3 hours watched
+  pool at peak   mean pool over the hour   pool turnover time     mean pools hydrolysed in 3 hours
      7 mM        4.4 mM                   0.85 hours              3.5
     10 mM        7.4 mM                   1.43 hours              2.1
 
-  The droplets are there at the end, so the number of the second step is AT LEAST these: about two to three and a half.
+  The droplet phase was present across the observation window. The calculation uses the total anhydride pool.
   Material lost in the three hours: 15.6 mM, against a pool of 7 to 10 mM at its peaks.
-  The same molecule outside a droplet lasts 9 minutes; in the droplet phase it stays 51 to 86 minutes.
+  Individual droplet residence times were unmeasured.
 
   What this rests on that is not measured: the solubility is a value the paper fitted with its
   kinetic model; and the droplets were imaged in fresh portions of the reaction every five minutes,

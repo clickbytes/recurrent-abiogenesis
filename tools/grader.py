@@ -12,6 +12,7 @@ in the same section, and the signature table of Supplement D.1. If a definition 
 sheet with a hole in it.
 """
 import glob
+import hashlib
 import os
 import re
 
@@ -117,3 +118,124 @@ def key(records=None):
     for path, fm, body in sorted(records, key=lambda r: r[1]["id"]):
         out.append("| %s | %s | %s | %s | %s |" % (fm["id"], fm["entity"], fm["level"], fm["novelty"], ", ".join(atoms.aslist(fm, "signatures"))))
     return "\n".join(out) + "\n"
+
+
+WORKSHEET_PATH = os.path.join("review", "steps", "worksheet.md")
+STEPS_KEY_PATH = os.path.join("review", "steps-author-key.md")
+
+
+def _table_rows(table, columns):
+    """Split the repository's Q-036 tables, omitting blank group-heading rows."""
+    for line in table.splitlines()[2:]:
+        cells = tuple(cell.strip() for cell in line.strip("|").split("|"))
+        if len(cells) != columns:
+            raise SystemExit("steps grader: malformed table row: " + line)
+        if any(cells[1:]):
+            yield cells
+
+
+def steps_cases():
+    """Use the exact table rendered in the article. Join Q-036's source and key inputs by name."""
+    from assemble import TABLE_MARKER, render_record_table
+
+    section = atoms.read_text(os.path.join(ROOT, "manuscript", "companion", "02-the-candidates.md"))
+    markers = TABLE_MARKER.findall(section)
+    if len(markers) != 1 or markers[0][0] != "Q-036":
+        raise SystemExit("steps grader: expected one Q-036 table in the article's case section")
+    qid, number, heading = markers[0]
+    article_rows = list(_table_rows(render_record_table(qid, int(number), heading), 7))
+    inputs = list(_table_rows(render_record_table(qid, 1, "Blind review inputs"), 6))
+    names = [row[0] for row in article_rows]
+    by_name = {row[0]: row[1:] for row in inputs}
+    if len(names) != 16 or len(set(names)) != 16:
+        raise SystemExit("steps grader: expected exactly 16 unique cases in the article table")
+    if len(inputs) != len(by_name) or set(by_name) != set(names):
+        raise SystemExit("steps grader: review inputs do not match the article's case list")
+
+    out = []
+    for name, *_, entry, _refs in article_rows:
+        sources, unit, stage, evidence, missing = by_name[name]
+        if not re.fullmatch(r"\[[^\]\n]+\]\(https?://[^)\s]+\)(?:, \[[^\]\n]+\]\(https?://[^)\s]+\))*", sources):
+            raise SystemExit("steps grader: expected primary-source links for " + name)
+        if not all((unit, stage, entry, evidence, missing)):
+            raise SystemExit("steps grader: incomplete author key for " + name)
+        out.append((name, sources, unit, stage, entry, evidence, missing))
+    return out
+
+
+def steps_revision():
+    """Identify the exact assembled manuscript independently of checkout or line endings."""
+    from assemble import assemble
+
+    article, _, _ = assemble(os.path.join("manuscript", "companion"))
+    return "Article SHA-256: " + hashlib.sha256(article.encode("utf-8")).hexdigest()
+
+
+def steps_sheet(cases=None):
+    """Return a standalone reviewer copy. Only case names and source links are carried over."""
+    cases = steps_cases() if cases is None else cases
+    out = [
+        "# Independent review worksheet · Steps towards life",
+        "",
+        steps_revision(), "",
+        "Read the primary sources listed for each of the 16 cases and complete the four fields. "
+        "Cite the figure, table or passage that supports your judgement. If you cannot access a source, "
+        "or a measurement is not reported, say so. Distinguish an unmeasured result from a measured negative.",
+        "",
+        "## Definitions",
+        "",
+        "- **Formation** means a structure forms without a parent of its kind. Note whether it formed in "
+        "nature, was made by an experimenter, or was produced by known life.",
+        "- **Maintenance** means a property persists through measured replacement of the material of the unit. "
+        "Compare how long the property lasts with how long the material stays. A value near one is retention, "
+        "not evidence that the property outlasts the material.",
+        "- **Heredity** means a difference is rebuilt in new material in descendants. Compare resemblance "
+        "with distance back to a shared ancestor and test what persists beyond what was physically carried over. "
+        "A single division or resemblance immediately after a transfer does not distinguish carriage from heredity.",
+        "- **Lineage** means repeated reproduction with descent. Note whose lineage it is if the state or "
+        "structure belongs to an existing organism.",
+        "",
+        "State what was actually observed (for example one tracked object, a population in a vial, or a well). "
+        "Do not give an individual object credit for a vessel-level result. An object qualifies for listing by "
+        "parent-free formation. A unit, including a population, may qualify as a candidate by quantified "
+        "maintenance or heredity. A candidate for a beginning requires both strong forms in one experiment on "
+        "the same object, with its own boundary and division. That classification alone does not establish an "
+        "origin independent of life.",
+        "",
+    ]
+    for i, (name, sources, *_author_key) in enumerate(cases, 1):
+        out += [
+            "## %02d. %s" % (i, name), "",
+            "Sources: " + sources, "",
+            "- Observation unit: ____________________",
+            "- Stage assessment (including weak form or not demonstrated where appropriate): ____________________",
+            "- Justification and source location: ____________________",
+            "- Missing measurement for the next step: ____________________", "",
+        ]
+    return "\n".join(out).rstrip() + "\n"
+
+
+def steps_key(cases=None):
+    """Return the author-only comparison. Never include it in the reviewer handoff."""
+    cases = steps_cases() if cases is None else cases
+    out = [
+        "# Author key · Steps towards life",
+        "",
+        steps_revision(), "",
+        "Keep separate from the independent worksheet until the reviewer has returned their assessment. "
+        "These are the authors' readings of Q-036, not independent review results.",
+        "",
+        "| ID | Case | Observation unit | Stage assessment | By the article's entry rule | Justification and source location | Missing measurement for the next step |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    for i, (name, _sources, unit, stage, entry, evidence, missing) in enumerate(cases, 1):
+        out.append("| %02d | %s | %s | %s | %s | %s | %s |" % (i, name, unit, stage, entry, evidence, missing))
+    return "\n".join(out) + "\n"
+
+
+def write_steps():
+    cases = steps_cases()
+    for rel, content in ((WORKSHEET_PATH, steps_sheet(cases)), (STEPS_KEY_PATH, steps_key(cases))):
+        path = os.path.join(ROOT, rel)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        atoms.write_text(path, content)

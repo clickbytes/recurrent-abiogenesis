@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 418, against 244, for 26, mixed 3** of 691 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 422, against 244, for 26, mixed 3** of 695 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.194
 
@@ -48,17 +48,19 @@ Across the whole history: **neutral 418, against 244, for 26, mixed 3** of 691 r
 - *(neutral)* A shared simulation core, `simulations/lib`, standard library only, each of its nine test cases seen to fail on a broken copy;
 - *(neutral)* The paths check no longer walks `external/`, which git ignores and which now holds a worktree of another branch;
 
+### Version 5.189
+
+- *(neutral)* The author moves active Q-001 work to ignored `external/cohort-work` and native Windows SRA Toolkit 3.4.1
+- *(neutral)* The whole-cohort counter requires one complete kept set per run against the pinned archive inventory and verified receipts
+
+### Version 5.188
+
+- *(neutral)* D-0043 records the author's selection of *Steps towards life* as the lead article
+- *(neutral)* The speed of the cohort read through the cloud copy is corrected in the working list: the first five minutes at ten runs at a time had looked like one run a minute,
+
 ### Version 5.187
 
 - *(neutral)* The stage is closed for now, on the author's instruction
-
-### Version 5.186
-
-- *(neutral)* The cohort is read by another road, about forty times faster
-
-### Version 5.185
-
-- *(neutral)* The cohort fetch failed at eight files at a time and is repaired
 
 ## 2. Where it stands, in numbers that are computed
 
@@ -84,7 +86,7 @@ Across the whole history: **neutral 418, against 244, for 26, mixed 3** of 691 r
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
 | Bibliography entries | 348, 319 with a reading level |
-| Decisions in force | 40, and 1 superseded |
+| Decisions in force | 41, and 1 superseded |
 | Open or proposed questions | 30 of 50 |
 
 Five things follow from the table and are stated plainly, because a reader who misses them will waste effort:
@@ -99,14 +101,18 @@ Five things follow from the table and are stated plainly, because a reader who m
 
 The output is split and the record is not (D-0023). One register, one bibliography, one validator, two assembled documents.
 
-| | `build/paper.md` | `build/companion.md` |
+| | Research-programme hypothesis | Narrower claim in the article's Section 5 |
 | --- | --- | --- |
 | Claims | hereditary systems arise from matter that was never alive | replication competence is a state ordinary nucleic acids enter and leave |
 | Meaning of *new* | the fourth | the third |
 | Records supporting it | 0 | 6 |
 | A measurement in reach | no | yes, unmade |
 
-Which of them is the paper is an open decision, in `questions/Q-029.md`. **No result may be credited to both** (D-0021).
+D-0043 records the author's choice in `questions/Q-029.md`: *Steps towards life* (`build/companion.md`) is the lead article. `build/paper.md` remains the separate research programme. **No result may be credited to both claims** (D-0021).
+
+The article asks which step each case reaches at the unit actually observed and what measurement is missing for the next step. The blind Q-036 worksheet (`python life.py grader --steps`) is prepared, not sent. The author key and the separate blind register grader are not part of that handoff.
+
+Q-001 stays open. The 762-run cohort count requires a verified complete set for every run. Its registered C6 result and the same-date sensitivity are separate. Neither can resolve import or earlier non-detection.
 
 ## 4. Decisions in force
 
@@ -153,6 +159,7 @@ Dated, numbered, never deleted. A reformulation that contradicts one of these ne
 - **D-0040** Each thread states what would end it
 - **D-0041** Each clue states what would end it as a clue
 - **D-0042** Line 8 is kept as an analogy and is no longer counted as evidence
+- **D-0043** Steps towards life is the lead article; Recurrent Abiogenesis on Earth remains the research programme
 
 ## 5. The register
 

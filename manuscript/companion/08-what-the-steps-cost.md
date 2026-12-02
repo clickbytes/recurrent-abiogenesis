@@ -1,6 +1,8 @@
 ## 8. How the three statements stand, and what the steps cost
 
-The compendium now holds three statements. This section sets them side by side, because the choice between them is the author's and is easier to make with all three in view.
+Which step was observed, and what would show the next? For the natural cases the table reaches at most formation. The missing measurement for maintenance is a property of the same identified object before and after measured replacement of its material. To show heredity, descendants also have to be identified and tested for a difference rebuilt rather than carried over. The laboratory droplet result concerns the droplet phase in a vial, not a single tracked droplet. The vesicle result concerns what wells receive at transfer, not what an individual vesicle passes to descendants.
+
+The author chose this classification as the lead article (D-0043). The other two statements remain distinct questions in the same research programme, not conclusions of the classification.
 
 ### 8.1 Three statements side by side
 
@@ -22,11 +24,11 @@ The compendium now holds three statements. This section sets them side by side, 
 
 **It keeps the question.** Whether life is still arising from non-living matter is a better question than whether new units of propagation keep forming, and the second is nearer to being already answered by everyone who has studied satellites. The steps do not retreat to the second. They keep the first and say how far any object has been shown to go toward it: for natural objects, one step.
 
-**And nothing forces a choice.** The main paper's position is coherent as it stands: a question worth asking, no evidence for it, and a documented account of why the evidence is so hard to get, including the impossibility of telling a beginning from an arrival, the arithmetic showing that published searches are orders of magnitude too small, and its own retractions. That is a result about method, and it does not need the claim to be true.
+**The choice is about the lead text, not the evidence.** The separate programme records why independent origin is difficult to establish, including the problem of telling a beginning from an arrival, the arithmetic showing that published searches are orders of magnitude too small, and its own retractions. Those are results about method. They do not require the strong claim to be true.
 
 ### 8.3 What this document is for
 
-Three things, none of which requires choosing it over the others.
+The classification gives each observation a next test without transferring evidence between claims.
 
 It stops one statement from borrowing another's evidence. Before version 4.3 the register's laboratory records were read as supporting the title. They do not, and each now says which meaning of *new* it reaches. In the same way, a droplet that outlasts its material is not evidence for heredity, and a population that carries a difference is not evidence for maintenance.
 

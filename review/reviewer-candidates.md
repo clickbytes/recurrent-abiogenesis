@@ -1,0 +1,10 @@
+# Independent readers for Steps towards life
+
+The compiling author named in CITATION.cff is Paweł Potępa. On 2 December 2026 the compiling author selected both readers for independent assessments of the same sixteen cases. Contact awaits a separate decision by the author.
+
+| Candidate | Relevant judgement | Public conflict check, 2 December 2026 |
+| --- | --- | --- |
+| Kepa Ruiz-Mirazo | His work separates the maintenance of individual protocells from evolutionary processes across generations. He could test whether the transition from formation to maintenance uses a consistent unit in cases 01–13. [Research on prebiotic organization](https://link.springer.com/chapter/10.1007/978-3-031-38968-9_9) | The cited work lists Álvaro Moreno as coauthor. Ruiz-Mirazo does not appear on the bylines of the primary studies listed in the worksheet. Ruiz-Mirazo has published a distinct theory of biological autonomy, an intellectual position relevant to his reading. [Published framework](https://doi.org/10.1023/B:ORIG.0000016440.53346.DC) |
+| Peter Godfrey-Smith | His work on reproduction and biological individuality addresses how to distinguish a reproducing unit from a collective or recurring product. This bears directly on a well as a proposed unit of descent in case 14 and a cellular lineage in case 16. [Chapter on reproduction and individuality](https://www.petergodfreysmith.com/Dpops_PGS_Sample_Chapter_4.pdf) | Godfrey-Smith does not appear on the bylines of the worksheet studies. The relevant monograph is single-authored. His public list of work on individuality did not identify a collaboration with Potępa. His published framework gives criteria of its own for reproduction. [Research bibliography](https://petergodfreysmith.com/philosophy/philosophy-of-biology) |
+
+The case-study bylines, cited works, and a public search pairing the compiling author's name with each candidate disclosed no direct coauthorship with the compiling author. This screen does not establish financial, supervisory, personal or unpublished relationships. A selected reader can declare relevant relationships before receiving the worksheet. No invitation has been sent.

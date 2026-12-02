@@ -2,7 +2,7 @@
 
 ### 7.1 The measurements that would enter a candidate
 
-The classification has no natural candidate because two measurements have not been made on any natural object. Each is specific.
+The classification has no natural candidate because the primary sources for its eight natural cases do not report the two measurements below. Each is specific.
 
 **A genealogy.** Resemblance against generations back needs a record of which object came from which, and no natural object of the table has one. For particles that form, grow and break in a vessel it could be made: follow the parts of one object, and ask whether what distinguishes one family from another is still there after the second division. A resemblance that does not fall with depth enters a candidate.
 

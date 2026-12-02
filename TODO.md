@@ -1,12 +1,21 @@
 # Outstanding work
 
-State at **v5.187**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.189**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
 - **[blocked]** waiting on an answer from outside this document set
 - **[decide]** needs the author's judgement, not more work
 - **[work]** can be done now by whoever picks it up
+
+---
+
+## Lead article and blind review (D-0043)
+
+- **[done]** The author selected *Steps towards life* for development and publication preparation. The other manuscript remains the separate record of the research programme.
+- **[ready, not sent]** The [sixteen-case worksheet](review/steps/worksheet.md) is ready to hand off without the [author key](review/steps-author-key.md). The independent classification and the original register's independent grading are both still outstanding.
+- **[ready for design review]** The [natural microgel adhesion study](research/functional-memory/reports/k02-adhesion-study.md) specifies how to distinguish persistence through material replacement from decay, including an inconclusive outcome and a separate daughter test. The additional archive documents single observations of field gels and repeat observations of culture gels.
+- The author selected [Kepa Ruiz-Mirazo and Peter Godfrey-Smith](review/reviewer-candidates.md) for two independent readings. Contact awaits the author's decision. The [assessment of contemporary origins](analysis/contemporary-origins.md) records separate verdicts for formation, survival and detectability.
 
 ---
 
@@ -36,7 +45,7 @@ Not done, with the reason: *mineral filter* (the public adsorption data measure 
 - ~~**[blocked]** Tables S1 and S3 of the Supporting Information of uetake2016: per-site carbon by fraction, and totals for all five sites; two sites can be read from the text.~~ **Corrected in version 5.194:** Table S1 (per-site carbon by fraction) is still wanted and blocked. Table S3 was wanted for a comparison that is withdrawn: a sample's total is of the final material and does not give the starting level.
 - **[work]** Q-050, from the audit of version 5.194, none of it done: match the extent of aggregation between the worlds (world B leaves 715 objects where A and C leave 290, an effect of the cap on the merge probability); let the classifier see, or be denied, the size distribution on purpose; fit the absolute carbon levels and not the ratio only; count added matter as organic matter and not as pure carbon.
 - **[decide]** Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the measurement a record must hold for the second step: an unbroken watch of the object, or labelled material sampled faster than it is replaced.
-- **[decide]** Whether this branch is merged into `integration/unify-research`, and pushed; nothing of it has been pushed.
+- ~~**[decide]** Whether this branch is merged into `integration/unify-research`, and pushed; nothing of it has been pushed.~~ **Merged on 2 December 2026** on the author's word to bring the branches level: this branch and `integration/unify-research` are one line from that merge on. **[decide]** Whether it is pushed, and whether `master` takes it.
 
 **How the work is divided.** The assistant coordinating writes the specifications, the expectations before each run, every record, and reviews and merges; smaller agents implement the shared core and each model to a specification, in their own worktrees, and others run the self-tests and compare the documented outputs with the real ones. No agent writes to the records.
 
@@ -46,13 +55,10 @@ Not done, with the reason: *mineral filter* (the public adsorption data measure 
 
 Written on 2 December 2026 on the author's instruction to finish what could be finished, bring every document up to date, push, and put into this file whatever was left or interrupted. It takes precedence over the older block below it where the two differ.
 
-**A. Running when this was written: the read of the whole cohort (Q-001).** At 13:18 on 2 December 2026: 46 runs finished by the cloud road, 61 markers of finished files in all (the earlier files of the archive's own road included), 0 failures since the last corrected restart, 10 runs in flight. The work folder is `D:/Temp/cohort-work` (outside the repository), the kept reads go to `analysis/obelisk-appearance/reads-cohort/matching/`, which a line in `.git/info/exclude` keeps out of commits until the fetch is finished.
-- **The speed is not known well enough to promise a time.** At six runs at a time it did 2.6 runs a minute; at ten, over the five minutes after the restart, it did about one a minute, which would be twelve hours for what is left. Measure it before trusting either: `ls D:/Temp/cohort-work/*_sra.done | wc -l` twice, five minutes apart.
-- **To see how it goes without breaking the design,** count the markers and read only the failure lines: `grep "FAILED" D:/Temp/cohort-work/progress.log`. **Do not read the other lines of the log or open a kept read** before the count is made; the lines of the archive's own road say how many bytes a file kept, and the design of version 5.180 was committed before either was looked at.
-- **If it stopped** (the machine was shut down, or the session closed), run the same command again; a finished run is skipped: `python analysis/obelisk_fetch_count.py --element both --source sra --workers 6 --work D:/Temp/cohort-work --metatranscriptomes`. Six is the safe number; ten may be limited by the processor and the network together and was not shown to be faster. The archive's own road (`--source ena`) stays the default and is forty times slower.
-- **Runs that fail** are named in the failure lines with the reason. A run with no free SRA file is retried by the archive's road, with `--source ena` and its accession on the command line.
-- **To stop it:** stop the Python process that runs `obelisk_fetch_count.py`, and in the Linux environment `pkill -f sra_filter.sh; pkill -f fastq-dump`. The markers keep what is done.
-- **When every run has a marker,** in this order: copy `D:/Temp/cohort-work/files_new.tsv` to `analysis/obelisk-appearance/reads-cohort/files.tsv`; remove the line `analysis/obelisk-appearance/reads-cohort/` from `.git/info/exclude`; run `python analysis/obelisk_cohort_count.py`, which refuses a partial cohort; write the result into Q-001 beside the six expectations C1 to C6 of version 5.180, whichever way each came out, and the forecasts if a branch settles; commit the kept reads and `by_run.tsv` with it. **That is the end of this stage, as the author said.**
+**A. Q-001 acquisition on 2 December 2026.** The integration checkout is `D:/Git/life/external/integration-worktree`. At handover the existing markers and retained files verified for 308 of 762 runs (302 SRA, six ENA). Six other completed markers had retained-file timestamps outside the validation window. The host process tree showed no active downloader. A single native Windows process resumed the incomplete list with six workers.
+- From the integration checkout, use `python analysis/obelisk_cohort_count.py --work D:/Git/life/external/cohort-work --status`. Retained reads are under this checkout's ignored `analysis/obelisk-appearance/reads-cohort/matching/`. The tools are in the original checkout under `external/cohort-tools/`.
+- Use the verified missing-run list and [acquisition instructions](analysis/obelisk-appearance/reads-cohort/README.md) for recovery. A stale completion marker requires fresh acquisition evidence.
+- **After the downloader exits and all 762 runs verify,** run the counter without `--status`. Record C1–C6, the separate same-date sensitivity, and commit the selected manifest, tally, full report and instructions. The retained reads stay local. This completes the cohort stage, not Q-001.
 
 **B. Left half done, none of it running.**
 - **The pair of clue 12.2 (Q-038).** Infernal 1.1.5 is built in the Linux environment (`wsl -d Ubuntu-24.04`, programs in `~/.local/bin`, source checksum in `tools/install_infernal.sh`); the 198 obelisks with the variant hammerhead are in `analysis/obelisk-hammerheads/Ob_HHR3.fa`. To do, in order: write the design, with its expectations, before running anything; fetch the model of the type III family from Rfam (`RF00008`); `cmsearch` it against the 198 sequences to find the hammerhead in each; `cmalign` those and the viroid-type members of the seed together; read them by the second method of version 5.164 with its controls.
