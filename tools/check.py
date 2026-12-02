@@ -870,13 +870,12 @@ def main():
     # Every file a generator writes. Until version 5.13 the brief, the
     # rendered bibliography, the page and the figures were listed or left
     # out without their generators being run, so a stale copy of any of them
-    # passed: the check compared a file with itself.
+    # passed: the check compared a file with itself. The two HTML pages are not
+    # here: they are not tracked, and the release publishes them as a site.
     generated = [os.path.join(ROOT, "build", "paper.md"),
                  os.path.join(ROOT, "build", "supplements.md"),
                  os.path.join(ROOT, "build", "companion.md"),
-                 os.path.join(ROOT, "build", "paper.html"),
                  os.path.join(ROOT, "build", "paper-reading.md"),
-                 os.path.join(ROOT, "build", "paper-reading.html"),
                  os.path.join(ROOT, "build", "references.md"),
                  os.path.join(ROOT, "build", "BRIEF.md"),
                  os.path.join(ROOT, "OPEN_QUESTIONS.md"),

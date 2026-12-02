@@ -32,7 +32,7 @@ Start here for a summary of the work integrated from `integration/unify-research
 
 Each track preserves its assumptions, negative results, provenance and unresolved questions. Results return to the main record only after review against the original hypothesis and its evidentiary criteria. Opening a track does not close any outstanding main-programme work.
 
-The assembled one-page edition is [`build/paper.html`](../build/paper.html). The [blind worksheet](../review/steps/worksheet.md) for *Steps towards life* was prepared for independent review and, when the README was last written by hand, had not been sent.
+The assembled one-page edition is not tracked: `python build.py` writes it locally as `build/paper.html`, and the release pipeline publishes it as a site. `python build.py --test` runs every test suite, each as its own process, and stops at the first failure. The [blind worksheet](../review/steps/worksheet.md) for *Steps towards life* was prepared for independent review and, when the README was last written by hand, had not been sent.
 
 ## First set-up of a clone
 
