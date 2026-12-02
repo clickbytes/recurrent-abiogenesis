@@ -15,7 +15,7 @@ Three kinds of item, marked throughout:
 - **[done]** The author selected *Steps towards life* for development and publication preparation. The other manuscript remains the separate record of the research programme.
 - **[ready, not sent]** The [sixteen-case worksheet](review/steps/worksheet.md) is ready to hand off without the [author key](review/steps-author-key.md). The independent classification and the original register's independent grading are both still outstanding.
 - **[ready for design review]** The [natural microgel adhesion study](research/functional-memory/reports/k02-adhesion-study.md) specifies how to distinguish persistence through material replacement from decay, including an inconclusive outcome and a separate daughter test. The additional archive documents single observations of field gels and repeat observations of culture gels.
-- The [reviewer shortlist](review/reviewer-candidates.md) is awaiting the author's selection. The [assessment of contemporary origins](analysis/contemporary-origins.md) records separate verdicts for formation, survival and detectability.
+- The author selected [Kepa Ruiz-Mirazo and Peter Godfrey-Smith](review/reviewer-candidates.md) for two independent readings. Contact awaits the author's decision. The [assessment of contemporary origins](analysis/contemporary-origins.md) records separate verdicts for formation, survival and detectability.
 
 ## Stopped here, and what was left half done (version 5.187)
 

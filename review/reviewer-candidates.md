@@ -1,6 +1,6 @@
 # Independent readers for Steps towards life
 
-The compiling author named in CITATION.cff is Paweł Potępa. The following are alternatives for the same blind assessment. Selection and contact rest with the compiling author.
+The compiling author named in CITATION.cff is Paweł Potępa. On 2 December 2026 the compiling author selected both readers for independent assessments of the same sixteen cases. Contact awaits a separate decision by the author.
 
 | Candidate | Relevant judgement | Public conflict check, 2 December 2026 |
 | --- | --- | --- |
