@@ -1,0 +1,316 @@
+"""fragment-inheritance model, implemented to simulations/fragment-inheritance/SPEC.md.
+
+All inputs are synthetic (scenario.json). Standard library only.
+Usage: python simulations/fragment-inheritance/run.py [scenario.json] [--self-test] [--out results.csv]
+"""
+import argparse
+import copy
+import json
+import math
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
+import core  # noqa: E402
+
+WORLDS = ["F", "S", "R"]
+HERE = Path(__file__).resolve().parent
+
+
+def load_scenario(path):
+    with open(path, encoding="utf-8") as f:
+        scn = json.load(f)
+    if scn.get("synthetic") is not True:
+        raise ValueError(f"scenario {path}: field 'synthetic' must be true")
+    return scn
+
+
+# ---------------------------------------------------------------- statistics
+def icc_oneway(groups):
+    """One-way ANOVA ICC(1) over parents, unbalanced groups allowed.
+
+    k groups, n_i observations in group i, N = sum n_i, m_i group means, M grand mean.
+    MSB = sum n_i (m_i - M)^2 / (k - 1)
+    MSW = sum_i sum_j (x_ij - m_i)^2 / (N - k)
+    n0  = (N - sum n_i^2 / N) / (k - 1)
+    ICC = (MSB - MSW) / (MSB + (n0 - 1) MSW)
+    Groups with no observation are ignored. Returns None when undefined
+    (fewer than 2 groups, N == k, or zero denominator).
+    """
+    groups = [[x for x in g if x is not None] for g in groups]
+    groups = [g for g in groups if g]
+    k = len(groups)
+    n_tot = sum(len(g) for g in groups)
+    if k < 2 or n_tot <= k:
+        return None
+    grand = sum(sum(g) for g in groups) / n_tot
+    means = [sum(g) / len(g) for g in groups]
+    msb = sum(len(g) * (m - grand) ** 2 for g, m in zip(groups, means)) / (k - 1)
+    msw = sum(sum((x - m) ** 2 for x in g) for g, m in zip(groups, means)) / (n_tot - k)
+    n0 = (n_tot - sum(len(g) ** 2 for g in groups) / n_tot) / (k - 1)
+    den = msb + (n0 - 1) * msw
+    if den <= 0:
+        return None
+    return (msb - msw) / den
+
+
+def mean(xs):
+    return sum(xs) / len(xs)
+
+
+def sd(xs):
+    m = mean(xs)
+    return math.sqrt(sum((x - m) ** 2 for x in xs) / (len(xs) - 1))
+
+
+def pct(xs, q):
+    s = sorted(xs)
+    pos = q * (len(s) - 1)
+    lo = int(math.floor(pos))
+    hi = min(lo + 1, len(s) - 1)
+    return s[lo] + (s[hi] - s[lo]) * (pos - lo)
+
+
+# --------------------------------------------------------------------- model
+def simulate(world, st, p, times):
+    """True fragment traits at each time. Draw order is identical in every world,
+    so the same streams give the same E, u and e whatever the world."""
+    if world not in WORLDS:
+        raise ValueError(f"simulate: unknown world {world!r}")
+    n, nf = p["n_granules"], p["n_fragments"]
+    E = st["params"].gauss(p["env_mean"], p["sd_env"])
+    u = [st["params"].gauss(0.0, p["sd_parent"]) for _ in range(n)]
+    e = [[st["dynamics"].gauss(0.0, p["sd_regrow"]) for _ in range(nf)] for _ in range(n)]
+    traits = []  # traits[ti][i][j]
+    for t in times:
+        decay = math.exp(-t / p["tau"])
+        row = []
+        for i in range(n):
+            if world == "F":
+                row.append([E + u[i] + e[i][j] for j in range(nf)])
+            elif world == "S":
+                row.append([E + u[i] * decay + e[i][j] for j in range(nf)])
+            else:
+                row.append([E + e[i][j] for j in range(nf)])
+        traits.append(row)
+    return {"times": list(times), "traits": traits, "parent": [E + x for x in u]}
+
+
+def observe(state, rng, p):
+    """Add measurement noise to every fragment (and the parent if observe_parent),
+    then lose measurements with probability p_missing. Order of draws is fixed."""
+    flat, keys = [], []
+    for ti, row in enumerate(state["traits"]):
+        for i, frags in enumerate(row):
+            for x in frags:
+                flat.append(x + rng.gauss(0.0, p["sd_measure"]))
+                keys.append((ti, i))
+            if p["observe_parent"]:
+                flat.append(state["parent"][i] + rng.gauss(0.0, p["sd_measure"]))
+                keys.append((ti, i))
+    flat = core.drop(flat, p["p_missing"], rng)
+    nt, n = len(state["times"]), len(state["parent"])
+    groups = [[[] for _ in range(n)] for _ in range(nt)]
+    for (ti, i), x in zip(keys, flat):
+        groups[ti][i].append(x)
+    return {"times": state["times"], "groups": groups}
+
+
+def iccs_of(obs):
+    return [icc_oneway(g) for g in obs["groups"]]
+
+
+def classify(obs, p):
+    """F if ICC stays above icc_threshold at every time; S if it falls by more than
+    fall_threshold between first and last time; R if the first ICC is below
+    icc_threshold; else "unresolved" (tested in that order). With one time point F and
+    S cannot be separated: answer R if the ICC is below the threshold, else unresolved."""
+    iccs = iccs_of(obs)
+    if any(v is None for v in iccs):
+        return "unresolved"
+    thr, fall = p["icc_threshold"], p["fall_threshold"]
+    if len(iccs) == 1:
+        return "R" if iccs[0] < thr else "unresolved"
+    if all(v > thr for v in iccs):
+        return "F"
+    if iccs[0] - iccs[-1] > fall:
+        return "S"
+    if iccs[0] < thr:
+        return "R"
+    return "unresolved"
+
+
+# --------------------------------------------------------------------- tables
+def icc_table(p, seed):
+    rows, lines = [], []
+    lines.append(f"n_granules={p['n_granules']} sd_measure={p['sd_measure']} "
+                 f"sd_parent={p['sd_parent']} sd_regrow={p['sd_regrow']} tau={p['tau']} "
+                 f"replicates={p['replicates']}  [synthetic]")
+    lines.append(f"{'world':<6}{'time':>6}{'mean ICC':>10}{'p05':>8}{'p95':>8}")
+    for w in WORLDS:
+        per_t = [[] for _ in p["times"]]
+        for r in range(p["replicates"]):
+            s = core.streams(seed, f"rep-{r}")
+            state = simulate(w, s, p, p["times"])
+            obs = observe(state, s["observer"], p)
+            for ti, v in enumerate(iccs_of(obs)):
+                if v is not None:
+                    per_t[ti].append(v)
+        for ti, t in enumerate(p["times"]):
+            v = per_t[ti]
+            m, lo, hi = mean(v), pct(v, 0.05), pct(v, 0.95)
+            lines.append(f"{w:<6}{t:>6.1f}{m:>10.3f}{lo:>8.3f}{hi:>8.3f}")
+            rows.append({"table": "icc", "world": w, "time": t, "mean_icc": round(m, 6),
+                         "p05": round(lo, 6), "p95": round(hi, 6)})
+    return lines, rows
+
+
+def blind_grid(p, seed):
+    g = p["grid"]
+    rows, lines = [], []
+    lines.append(f"{'sd_meas':>7}{'n_gran':>7}{'n_times':>8}{'correct%':>10}{'wrong%':>8}{'unres%':>8}")
+    for sdm in g["sd_measure"]:
+        for n in g["n_granules"]:
+            for k in sorted(g["design_times"], key=int):
+                q = dict(p, sd_measure=sdm, n_granules=n)
+                times = g["design_times"][k]
+                res = core.blind_test(
+                    WORLDS,
+                    lambda w, st, q=q, times=times: simulate(w, st, q, times),
+                    lambda state, rng, q=q: observe(state, rng, q),
+                    lambda obs, q=q: classify(obs, q),
+                    p["n_blind"], seed)
+                nb = res["n"]
+                c, wr, un = res["correct"] / nb, res["wrong"] / nb, res["unresolved"] / nb
+                lines.append(f"{sdm:>7.2f}{n:>7d}{int(k):>8d}{100*c:>10.1f}{100*wr:>8.1f}{100*un:>8.1f}")
+                rows.append({"table": "blind", "sd_measure": sdm, "n_granules": n,
+                             "n_times": int(k), "n_blind": nb, "correct": res["correct"],
+                             "wrong": res["wrong"], "unresolved": res["unresolved"]})
+    return lines, rows
+
+
+def smallest_design(rows, p):
+    """Per sd_measure, the design with smallest n_granules (then fewest time points)
+    reaching correct >= target_correct and wrong <= target_wrong."""
+    lines = [f"Target: correct >= {100*p['target_correct']:.0f}% and wrong <= "
+             f"{100*p['target_wrong']:.0f}%  [synthetic]"]
+    for sdm in p["grid"]["sd_measure"]:
+        ok = [r for r in rows if r["table"] == "blind" and r["sd_measure"] == sdm
+              and r["correct"] / r["n_blind"] >= p["target_correct"]
+              and r["wrong"] / r["n_blind"] <= p["target_wrong"]]
+        if ok:
+            b = min(ok, key=lambda r: (r["n_granules"], r["n_times"]))
+            lines.append(f"sd_measure={sdm}: smallest design n_granules={b['n_granules']}, "
+                         f"time points={b['n_times']}")
+        else:
+            lines.append(f"sd_measure={sdm}: no design in the grid reaches the target")
+    return lines
+
+
+def compute(p):
+    seed = p["seed"]
+    out = ["fragment-inheritance (all numbers synthetic)", ""]
+    out.append("1. ICC by time, mean and 5-95% range over replicates")
+    l1, r1 = icc_table(p, seed)
+    out += l1 + [""]
+    out.append(f"2. Blind test over worlds F, S, R, n_blind={p['n_blind']} per design")
+    l2, r2 = blind_grid(p, seed)
+    out += l2 + [""]
+    out.append("3. Smallest design reaching the target")
+    out += smallest_design(r2, p)
+    return out, r1 + r2
+
+
+# ------------------------------------------------------------------ self-test
+def self_test(p):
+    results = []
+
+    def check(name, ok, detail):
+        results.append(ok)
+        print(f"{'PASS' if ok else 'FAIL'} {name}: {detail}")
+
+    seed = p["seed"]
+    reps = p["replicates"]
+
+    # S1
+    q = dict(p, sd_measure=0.0, p_missing=0.0)
+    vals = []
+    for r in range(reps):
+        s = core.streams(seed, f"s1-{r}")
+        obs = observe(simulate("R", s, q, [0.0]), s["observer"], q)
+        vals.append(iccs_of(obs)[0])
+    m, se = mean(vals), sd(vals) / math.sqrt(len(vals))
+    check("S1 world R, sd_measure=0: ICC mean ~ 0", abs(m) < 3 * se,
+          f"mean={m:.5f} se={se:.5f} (|mean| < 3 se)")
+
+    # S2
+    q = dict(p, sd_regrow=0.0, sd_measure=0.0, p_missing=0.0)
+    worst = 0.0
+    for r in range(20):
+        s = core.streams(seed, f"s2-{r}")
+        obs = observe(simulate("F", s, q, q["times"]), s["observer"], q)
+        for v in iccs_of(obs):
+            worst = max(worst, abs(v - 1.0))
+    check("S2 world F, sd_regrow=0, sd_measure=0: ICC == 1", worst < 1e-9,
+          f"max |ICC-1|={worst:.2e}")
+
+    # S3
+    q = dict(p, p_missing=0.0)
+    same = True
+    for r in range(20):
+        sf, ss = core.streams(seed, f"s3-{r}"), core.streams(seed, f"s3-{r}")
+        a = simulate("F", sf, q, [0.0])["traits"]
+        b = simulate("S", ss, q, [0.0])["traits"]
+        same = same and a == b
+    check("S3a world S at t=0 equals world F, same streams", same, "identical traits in 20 runs")
+    vs, vr = [], []
+    for r in range(reps):
+        s1, s2 = core.streams(seed, f"s3b-{r}"), core.streams(seed, f"s3b-{r}")
+        vs.append(iccs_of(observe(simulate("S", s1, q, [40.0 * q["tau"]]), s1["observer"], q))[0])
+        vr.append(iccs_of(observe(simulate("R", s2, q, [40.0 * q["tau"]]), s2["observer"], q))[0])
+    diff = abs(mean(vs) - mean(vr))
+    se = sd(vr) / math.sqrt(len(vr))
+    check("S3b world S at t >> tau is within sampling error of world R", diff < 3 * se,
+          f"|mean_S - mean_R|={diff:.6f} se_R={se:.5f}")
+
+    # S4
+    small = dict(p, replicates=20, n_blind=40,
+                 grid=dict(p["grid"], n_granules=[10, 20], sd_measure=[0.5]))
+    a, _ = compute(small)
+    b, _ = compute(copy.deepcopy(small))
+    check("S4 same seed, identical output", a == b, f"{len(a)} lines compared")
+
+    # Extra: classifier says unresolved with one time point when ICC is high
+    obs = {"times": [0.0], "groups": [[[1.0, 1.0], [2.0, 2.0], [3.0, 3.0]]]}
+    check("S5 one time point, high ICC: classifier answers unresolved",
+          classify(obs, p) == "unresolved", f"answer={classify(obs, p)!r}")
+
+    ok = all(results)
+    print("ALL PASS" if ok else "SOME FAILED")
+    return 0 if ok else 1
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("scenario", nargs="?", default=str(HERE / "scenario.json"))
+    ap.add_argument("--self-test", action="store_true")
+    ap.add_argument("--out")
+    a = ap.parse_args()
+    p = load_scenario(a.scenario)
+    if a.self_test:
+        sys.exit(self_test(p))
+    lines, rows = compute(p)
+    print("\n".join(lines))
+    if a.out:
+        meta = {"model": "fragment-inheritance", "seed": p["seed"],
+                "scenario_sha256": core.scenario_sha256(a.scenario),
+                "commit": core.git_commit(), "synthetic": True}
+        # rows of the two tables have different columns: write each with a shared superset
+        cols = ["table", "world", "time", "mean_icc", "p05", "p95", "sd_measure",
+                "n_granules", "n_times", "n_blind", "correct", "wrong", "unresolved"]
+        full = [{c: r.get(c, "") for c in cols} for r in rows]
+        core.write_csv(a.out, full, meta)
+
+
+if __name__ == "__main__":
+    main()

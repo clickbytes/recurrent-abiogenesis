@@ -1,0 +1,132 @@
+# fragment-inheritance
+
+All inputs and all outputs of this model are **synthetic**: the numbers come from `scenario.json`, chosen by the model's author, and from simulation. None was measured or read from a source.
+
+## Question
+
+It has been proposed that cryoconite granules break and that the fragments grow again. If fragments regain a capacity to bind grains, what carries it: (F) living filaments transferred with the fragment, which keep the parent's character; (S) an inherited sticky sheath whose effect fades as it is replaced; or (R) recolonisation from the shared pool of the hole, with nothing inherited? The model asks which observation, of what size, would tell F, S and R apart. Its result is a prescription for a measurement, not a statement about any real system. Specification: `SPEC.md` in this directory.
+
+## How to run
+
+From the repository root, Python 3, standard library only:
+
+```sh
+python simulations/fragment-inheritance/run.py                 # tables only
+python simulations/fragment-inheritance/run.py --out results.csv   # also writes every row
+python simulations/fragment-inheritance/run.py --self-test     # checks, exit code 1 on any FAIL
+python simulations/fragment-inheritance/run.py other.json      # another scenario
+```
+
+Seed `20261202`, `replicates` = 200 for the ICC table, `n_blind` = 600 cases per design. The default run takes about 7 seconds on one core.
+
+## Assumptions
+
+- One hole, `n_granules` parents. Binding trait `b = E + u`: `E` is one value per hole (`Normal(env_mean, sd_env)`), `u ~ Normal(0, sd_parent)` is the granule's own effect.
+- Each parent breaks into `n_fragments` (2) fragments. One `e ~ Normal(0, sd_regrow)` is drawn per fragment and kept for all times (it is that fragment's own regrowth effect). Trait at time `t` after breakage: F `E+u+e`; S `E+u*exp(-t/tau)+e`; R `E+e`. The draw order is the same in every world, so the same streams give the same `E`, `u`, `e`.
+- Observer: measures each fragment at each time with noise `Normal(0, sd_measure)`, loses a measurement with probability `p_missing` (`core.drop`). Only fragments and their parent labels are used; the parent itself is measured only if `observe_parent` is true (then it enters its own family as one more member).
+- Statistic: one-way ANOVA intraclass correlation over parents, at each time. With k parents having n_i usable measurements, N = sum n_i, family means m_i, grand mean M:
+  MSB = sum n_i (m_i - M)^2 / (k - 1); MSW = sum (x_ij - m_i)^2 / (N - k); n0 = (N - sum n_i^2 / N) / (k - 1);
+  **ICC = (MSB - MSW) / (MSB + (n0 - 1) MSW)**. Lost measurements are skipped; the ICC is undefined (and the classifier answers unresolved) if fewer than two families remain or N = k. It can be negative by sampling.
+- Classifier, applied in this order to the ICC series: F if the ICC is above `icc_threshold` (0.4) at every time; S if it falls by more than `fall_threshold` (0.25) from the first to the last time; R if the first ICC is below `icc_threshold`; otherwise `"unresolved"`. With one time point F and S cannot be separated, so it answers R if the ICC is below the threshold and `"unresolved"` otherwise. The thresholds are inputs chosen by the author before any run; they were not tuned.
+- Blind test: `core.blind_test` over worlds F, S, R; the classifier never receives the true world. Design grid: `n_granules` 10, 20, 40, 80; `sd_measure` 0.5, 1.0, 2.0 (with `sd_parent` = 1.0); time points 1 (t = 0), 2 (t = 0, 4) or 4 (t = 0, 1, 2, 4), with `tau` = 2. Every design uses the same random streams for the same case (common random numbers).
+- "Smallest design": for each `sd_measure`, the design with the fewest granules (then fewest time points) at which correct >= 80% and wrong <= 5%.
+- `wrong` is a confident wrong answer; `unresolved` is reported separately.
+
+## Expected result that checks the implementation
+
+Self-test (`--self-test`): S1 world R with `sd_measure` = 0 has mean ICC within 3 standard errors of 0; S2 world F with `sd_regrow` = 0 and `sd_measure` = 0 has ICC = 1 to 1e-9; S3 world S at t = 0 gives the same fragments as F, and at t much greater than `tau` is within sampling error of R; S4 the same seed gives identical output. An additional check S5 confirms the one-time-point classifier answers `"unresolved"` for a high ICC.
+
+## Expected output (default scenario, copied from an actual run; synthetic)
+
+`--self-test`:
+
+```
+PASS S1 world R, sd_measure=0: ICC mean ~ 0: mean=0.01092 se=0.01106 (|mean| < 3 se)
+PASS S2 world F, sd_regrow=0, sd_measure=0: ICC == 1: max |ICC-1|=0.00e+00
+PASS S3a world S at t=0 equals world F, same streams: identical traits in 20 runs
+PASS S3b world S at t >> tau is within sampling error of world R: |mean_S - mean_R|=0.000000 se_R=0.01180
+PASS S4 same seed, identical output: 33 lines compared
+PASS S5 one time point, high ICC: classifier answers unresolved: answer='unresolved'
+ALL PASS
+```
+
+Default run:
+
+```
+fragment-inheritance (all numbers synthetic)
+
+1. ICC by time, mean and 5-95% range over replicates
+n_granules=40 sd_measure=0.5 sd_parent=1.0 sd_regrow=0.5 tau=2.0 replicates=200  [synthetic]
+world   time  mean ICC     p05     p95
+F        0.0     0.657   0.484   0.789
+F        1.0     0.657   0.471   0.776
+F        2.0     0.666   0.519   0.790
+F        4.0     0.653   0.480   0.771
+F        8.0     0.665   0.508   0.789
+S        0.0     0.657   0.484   0.789
+S        1.0     0.413   0.164   0.609
+S        2.0     0.226   0.010   0.489
+S        4.0     0.034  -0.218   0.287
+S        8.0     0.022  -0.257   0.251
+R        0.0     0.007  -0.311   0.255
+R        1.0     0.002  -0.293   0.285
+R        2.0     0.015  -0.261   0.308
+R        4.0     0.002  -0.262   0.268
+R        8.0     0.021  -0.260   0.246
+
+2. Blind test over worlds F, S, R, n_blind=600 per design
+sd_meas n_gran n_times  correct%  wrong%  unres%
+   0.50     10       1      30.8     8.0    61.2
+   0.50     10       2      79.7    19.0     1.3
+   0.50     10       4      73.8    18.3     7.8
+   0.50     20       1      34.3     2.0    63.7
+   0.50     20       2      84.5    13.0     2.5
+   0.50     20       4      83.7    12.2     4.2
+   0.50     40       1      34.8     0.5    64.7
+   0.50     40       2      94.2     5.5     0.3
+   0.50     40       4      93.3     5.7     1.0
+   0.50     80       1      35.7     0.0    64.3
+   0.50     80       2      98.3     1.7     0.0
+   0.50     80       4      97.8     2.2     0.0
+   1.00     10       1      30.8    25.2    44.0
+   1.00     10       2      61.3    34.8     3.8
+   1.00     10       4      52.5    35.2    12.3
+   1.00     20       1      33.3    24.3    42.3
+   1.00     20       2      64.0    31.0     5.0
+   1.00     20       4      59.2    30.3    10.5
+   1.00     40       1      35.2    24.2    40.7
+   1.00     40       2      69.7    24.7     5.7
+   1.00     40       4      65.2    25.0     9.8
+   1.00     80       1      35.7    21.8    42.5
+   1.00     80       2      78.0    17.0     5.0
+   1.00     80       4      70.0    17.2    12.8
+   2.00     10       1      31.3    47.7    21.0
+   2.00     10       2      45.2    52.3     2.5
+   2.00     10       4      41.8    52.2     6.0
+   2.00     20       1      33.2    53.3    13.5
+   2.00     20       2      41.3    56.0     2.7
+   2.00     20       4      41.8    53.5     4.7
+   2.00     40       1      35.7    58.0     6.3
+   2.00     40       2      41.0    57.0     2.0
+   2.00     40       4      43.3    54.8     1.8
+   2.00     80       1      35.7    62.2     2.2
+   2.00     80       2      45.5    54.2     0.3
+   2.00     80       4      43.5    56.2     0.3
+
+3. Smallest design reaching the target
+Target: correct >= 80% and wrong <= 5%  [synthetic]
+sd_measure=0.5: smallest design n_granules=80, time points=2
+sd_measure=1.0: no design in the grid reaches the target
+sd_measure=2.0: no design in the grid reaches the target
+```
+
+## Expectations, written 2 December 2026 before anything was run
+
+- E1. With one time point, F and S cannot be told apart, at any size.
+- E2. R separates from F and S with a few tens of parent granules when `sd_measure` is not larger than `sd_parent`.
+- E3. Separating S from F needs at least two time points spanning about `tau`, and at that, more granules than separating R.
+- E4. When `sd_measure` is twice `sd_parent`, no design in the default grid reaches the threshold.
+
+## Applying it to nature: the observation that would be needed
+
+The model prescribes a measurement design; it does not say which of F, S or R occurs. To apply it, one would need: individual granules identified and tracked through breakage, so that each fragment carries a parent label; a repeatable measurement of the binding capacity (or a proxy for it) of each fragment, taken at two or more times after breakage that span the time over which a sheath, if any, would fade; an estimate of the measurement noise relative to the spread between parent granules (here `sd_measure` against `sd_parent`), obtained from repeated measurements of the same fragment; and a number of parent granules from one hole, not pooled across holes. The synthetic numbers here (sizes, thresholds, `tau`) are placeholders and would have to be replaced by values from such measurements.
