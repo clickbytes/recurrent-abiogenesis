@@ -1088,6 +1088,7 @@ Counts that are not independent are treated as if they were; many comparisons ar
   - A table of the paper counted repeated estimates of one entity as separate measurements. `manuscript/supplements/B-the-error-load-calculation.md`: "repeated estimates for one entity are not independent tests, so 50 estimates do not carry the evidential weight of 50 measurements"
   - A design of the paper had to say that fields of one event are not separate observations. `questions/Q-026.md`: "Image fields from one rainfall are nested inside one event and do not count separately"
   - A simulation made here shows that an estimate used as if it were exact finds an effect where there is none, 11 to 42 times in 100. `questions/Q-049.md`: "Taking the calibration for the truth says that something begins when nothing does."
+  - A fall of particle size on binding an ion is given in the paper as a fall of means; the medians of its own supplementary table are far lower before the binding and in one group do not fall. `questions/Q-036.md`: "The sizes the paper gives are means of readings spread over an order of magnitude."
 - Looked for across the sources: never.
 - What would check it: For the source of each clue that discriminates: its unit of analysis, its number of comparisons and whether an interval is given. Needs access.
 
@@ -1315,6 +1316,7 @@ A paper the argument needs is behind a wall or out of print, and the argument pr
 - On record here:
   - Eight routes were tried for two papers the programme needs, and are listed. `questions/Q-021.md`: "Eight routes have now been tried for the two full texts."
   - Two sources were recorded as out of reach after one route; one stood in the free archive of its society and the other at its publisher under an open licence. `questions/Q-036.md`: "One route had been tried, and the rows were written down as blocked."
+  - Supplements listed in a report as out of reach had not been asked for; the open literature service returns them in one archive. `questions/Q-036.md`: "They are open."
 - Looked for across the sources: throughout. Every cited source was asked at Europe PMC whether its full text is open (analysis/open_fulltext_survey.py).
 - What would check it: A library. Needs access.
 

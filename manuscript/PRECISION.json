@@ -846,6 +846,11 @@
         "file": "questions/Q-049.md",
         "phrase": "Taking the calibration for the truth says that something begins when nothing does.",
         "says": "A simulation made here shows that an estimate used as if it were exact finds an effect where there is none, 11 to 42 times in 100."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "The sizes the paper gives are means of readings spread over an order of magnitude.",
+        "says": "A fall of particle size on binding an ion is given in the paper as a fall of means; the medians of its own supplementary table are far lower before the binding and in one group do not fall."
       }
     ],
     "looked_for": "never",
@@ -1320,6 +1325,11 @@
         "file": "questions/Q-036.md",
         "phrase": "One route had been tried, and the rows were written down as blocked.",
         "says": "Two sources were recorded as out of reach after one route; one stood in the free archive of its society and the other at its publisher under an open licence."
+      },
+      {
+        "file": "questions/Q-036.md",
+        "phrase": "They are open.",
+        "says": "Supplements listed in a report as out of reach had not been asked for; the open literature service returns them in one archive."
       }
     ],
     "looked_for": "throughout",

@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.126
+
+| Change | Cut |
+| --- | --- |
+| **The supplements that the last report called out of reach were open, and one of them weakens a row** (Q-036). For the particles of lake water the paper's sizes are means of readings spread over an order of magnitude: by the medians of its supplementary table, three of the four groups stood at about half a micrometre before anything was bound, and in one the median does not fall. The paper's test on ranks finds a fall over all groups, so the cell stands with this beside it | against |
+| The supplements of the other four add to three cells and overturn none: droplets dried in buffer leave no sign of themselves, so those of the next cycle are made anew; the droplets held at an interface change in composition while they are held; one division took about 200 seconds. Not read: the cells of fifteen tables of fitted values, five films, and three spreadsheets of data in a format this repository cannot open | neutral |
+
 #### Version 5.125
 
 | Change | Cut |

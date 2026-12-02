@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.125**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.126**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -1325,7 +1325,7 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 ## After the last two rows were read in their sources (version 5.116)
 
-- **[work] The supplement of Reche and others 2025,** where its data are said to be: not fetched, so the sizes quoted are the paper's and were not recomputed.
+- **[work] The spreadsheets of Reche and others 2025,** where its data are: fetched in version 5.126 and not opened, being in the old binary format of Excel, for which this repository has no reader. Its supplementary table was read: the sizes the paper quotes are means of readings whose medians are far lower. ~~not fetched, so the sizes quoted are the paper's and were not recomputed.~~
 - **[for the author] One statement of the second manuscript differs from its source.** Its line 19, at commit `ebf1484`, has reassembly in lake water depending on calcium and iron; the source found it with calcium and, against the control, not with iron (Q-036, version 5.116). Nothing was written to that repository.
 - **[work] Sources marked blocked after one route.** Two were found open by a second. The other items marked blocked in this file were not gone through again in this pass.
 
@@ -1337,7 +1337,7 @@ Every item of the order of work fixed in version 5.93 has now been taken once: t
 
 ## After the four sources were read through (version 5.120)
 
-- **[work] The supplements of the six sources of the rows taken from the second manuscript.** None was read. Three hold the figures and videos their texts point to, and one the data of its paper.
+- **[done in version 5.126 for the five that have one, less the cells of fifteen tables, five films and three spreadsheets]** The supplements of the six sources of the rows taken from the second manuscript. ~~None was read.~~ Three hold the figures and videos their texts point to, and one the data of its paper.
 - **[for the author] The second manuscript's two days for the longer RNA are in its source.** Version 5.109 recorded them as differing; that was this record's error and is withdrawn (Q-036, version 5.120).
 
 ## After the reads of the second element (version 5.122)
