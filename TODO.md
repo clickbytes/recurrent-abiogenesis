@@ -10,6 +10,11 @@ Three kinds of item, marked throughout:
 
 ---
 
+## What the completed cohort count can say about a first detection (begun 2 December 2026, on the author's word)
+
+- **[work]** Predictions F1 to F6 are in `questions/Q-001.md`, written before the count; `analysis/obelisk_cohort_followup.py` computes them from `by_run.tsv`. The result goes beside the predictions whichever way it falls.
+- **Left by this thread:** the paper's text was changed by the merge `3b87378` (two paragraphs on the cohort count) with no version and no row in the revision history; the release of version 5.198 does not hold it. The row is owed with the next version.
+
 ## A release for every version (begun 2 December 2026, on the author's word)
 
 The author asked that a new version compile itself into a release with a PDF, as a research paper, with nothing that matters left behind; and decided on **one large paper for now**, the split into several to be thought about later.
