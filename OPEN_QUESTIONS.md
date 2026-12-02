@@ -11,7 +11,7 @@ This is the branch point: where the thinking forks, what each fork would need to
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-139 of 244 steps complete across 50 questions.
+143 of 247 steps complete across 50 questions.
 
 ## The dependency graph
 
@@ -588,14 +588,17 @@ Full entry: [`questions/Q-047.md`](questions/Q-047.md)
 
 **proposed** · threads T-03, T-06
 
-Where it stands: Proposed in version 5.190. The source has not yet been identified in this repository and nothing has been run.
+Where it stands: **Open; the simulation is run, the data are not in hand (version 5.190).** On fraction means alone the simulated worlds were told apart far better than expected: of 46 cases of sorting or growth, 5 came out wrong or unresolved, where more than a third was expected (E3 failed). Adding the spread of carbon between single small particles brought it to 1 of 46. So in the model the kind of measurement published can tell…
 
 Closes when: A simulation (`simulations/granule-growth-or-sorting/` on the branch `research/cryoconite-simulations`) of four worlds from one starting population, A random aggregation, B aggregation favouring carbon-rich particles, C carbon added within growing granules, D both, each passed through an observer…
 
-- [ ] Identify the Qaanaaq source and read the per-fraction carbon and nitrogen values from it, with a quotation and a reading level; mark each number found or not found
-- [ ] The shared core `simulations/lib/` with tests seen to fail on broken copies
-- [ ] The model, with a self-test: in world A the carbon share of every fraction equals that of the starting population
-- [ ] The blind test of the four worlds on fraction means alone
+- [x] Identify the Qaanaaq source (version 5.190: uetake2016, abstract only; the full text answered 403; the per-fraction values not found)
+- [ ] Read the per-fraction carbon and nitrogen values from the full text of uetake2016, which a person in a browser may reach; mark each number found or not found
+- [x] The shared core `simulations/lib/` with tests seen to fail on broken copies (version 5.190, nine cases)
+- [x] The model, with a self-test: in world A the carbon share of every fraction equals that of the starting population (version 5.190)
+- [x] The blind test of the four worlds on fraction means alone (version 5.190; result below)
+- [ ] The blind test again with only the two size classes the source's abstract gives, 30–249 and over 250 µm, which is the resolution actually published
+- [ ] Why the means discriminate: print the mean carbon share of each fraction per world and check the reading given below, which was made after the result
 - [ ] The Qaanaaq means set against it, the result written beside the expectations below whichever way it came out
 
 > ⚠ The simulation is synthetic: its rates are parameters and its time has no calibration. It can say what fraction means could or could not tell apart, and how strong a sorting would have to be to reproduce them; it cannot say which process happened on the glacier. The species names attached to cryoconite cyanobacteria are uncertain between publications, and this question is posed so that it does not depend on them.

@@ -36,9 +36,9 @@ def run_round(M, C, N, beta, g, c_mean, k, pairs, rng, corrupt=None):
     before = totals(M, C)
     if beta > 0.0 and M:
         ws = [(C[i] / M[i] / c_mean) ** beta for i in range(len(M))]
-        wmax = sum(ws) / len(ws)  # w_mean of the current objects
+        w_mean = sum(ws) / len(ws)  # mean weight of the current objects
     else:
-        wmax = 1.0
+        w_mean = 1.0
     for _ in range(pairs):
         n = len(M)
         if n < 2:
@@ -50,7 +50,7 @@ def run_round(M, C, N, beta, g, c_mean, k, pairs, rng, corrupt=None):
         if beta > 0.0:
             wi = (C[i] / M[i] / c_mean) ** beta
             wj = (C[j] / M[j] / c_mean) ** beta
-            p = k * wi * wj / (wmax * wmax)
+            p = k * wi * wj / (w_mean * w_mean)
         else:
             p = k
         if rng.random() < min(1.0, p):

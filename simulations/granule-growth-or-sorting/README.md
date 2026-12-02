@@ -24,7 +24,7 @@ Seed 20261202 and all sizes are in `scenario.json`. The default scenario has 300
 - Starting masses are lognormal; carbon share is a two-valued mixture. All placeholders.
 - **Density assumption.** Diameter is d = d_ref * (m / m_ref)^(1/3), one parameter pair (d_ref = 80 micrometres at m_ref = 1, arbitrary mass unit). Every object has the same bulk density, whatever its carbon content, and none has pore space.
 - **Added matter is carbon share 1.** In worlds C and D each aggregate (an object made of two or more starting particles; the number of constituents is tracked) gains carbon mass g * m per round and its mass grows by the same amount; single particles gain nothing. The added matter is treated as pure carbon, a simplification. Total mass and total carbon are checked after every round (`core.check_balance`).
-- Merge probability is k * w_i * w_j / w_max^2 with w = (carbon share / mean)^beta, capped at 1; w_mean is the mean weight of the current objects, recomputed each round.
+- Merge probability is min(1, k * w_i * w_j / w_mean^2) with w = (carbon share / mean)^beta; w_mean is the mean weight of the current objects, recomputed each round.
 - The observer breaks objects above `fragile_min_um` into two equal halves with probability p_break, sieves them, pools each fraction, applies multiplicative lognormal noise and loses samples at random. The extra observation of Table 3 is the standard deviation of single-particle carbon share in the smallest fraction.
 - Classifier: nearest neighbours (k = 7, per-dimension scaling by the reference library, missing entries skipped), answering unresolved below a majority of 0.5. The reference library seed is the run seed plus one.
 - The target in `scenario.json` has status `synthetic`; it is a placeholder.

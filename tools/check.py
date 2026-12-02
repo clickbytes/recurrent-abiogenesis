@@ -74,7 +74,7 @@ REQUIRED = {
     "entity": ["id", "kind", "name", "aliases", "role", "stage", "introduced", "statement"],
 }
 RETIRED = ["paper.md", "supplements.md", "references.md"]
-SCAN_SKIP = ("build", "sources", ".git")
+SCAN_SKIP = ("build", "sources", ".git", "external")  # external/ is ignored by git: fetched inputs, and worktrees
 
 failures, notes = [], []
 

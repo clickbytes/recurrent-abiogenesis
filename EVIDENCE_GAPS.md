@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **30 questions are open**, with 92 of their 149 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 14 need public data alone.
+- **30 questions are open**, with 91 of their 152 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 14 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
 - **The statement was found whole in what was read of its source** for 47 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 30 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 2 | 7 |
-| data | public data, published literature, or this repository itself | 14 | 45 |
+| data | public data, published literature, or this repository itself | 14 | 44 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -326,10 +326,9 @@ The 30 open questions, by the first thing each needs. A question is listed once,
 
 - Closes when: A simulation (`simulations/granule-growth-or-sorting/` on the branch `research/cryoconite-simulations`) of four worlds from one starting population, A random aggregation, B aggregation favouring carbon-rich particles, C carbon added within growing granules, D both, each passed through an observer that sieves as the source did and reports fraction means;…
 - Not done:
-  - Identify the Qaanaaq source and read the per-fraction carbon and nitrogen values from it, with a quotation and a reading level; mark each number found or not found
-  - The shared core `simulations/lib/` with tests seen to fail on broken copies
-  - The model, with a self-test: in world A the carbon share of every fraction equals that of the starting population
-  - The blind test of the four worlds on fraction means alone
+  - Read the per-fraction carbon and nitrogen values from the full text of uetake2016, which a person in a browser may reach; mark each number found or not found
+  - The blind test again with only the two size classes the source's abstract gives, 30–249 and over 250 µm, which is the resolution actually published
+  - Why the means discriminate: print the mean carbon share of each fraction per world and check the reading given below, which was made after the result
   - The Qaanaaq means set against it, the result written beside the expectations below whichever way it came out
 
 ## 4. Sources not read in full

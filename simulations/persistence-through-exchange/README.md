@@ -201,3 +201,14 @@ Table 3. Designs lacking both labels and continuity (function only)
 ## What observation would be needed to apply this to nature
 
 For a real record, at least: repeated measurements of the same object's function over time, with their times; for the same object, a marker that tells original material from material added later (an isotopic or other label, with its own noise and the turnover it implies, measured and not assumed); and an observation of whether the object was continuously present between measurements, including the length of any possible gap relative to the sampling interval. The turnover and the gap length would have to be known or measured, because the classifier here is told the turnover. None of these is in this model's inputs from any source: all are synthetic here.
+
+## The result beside the expectations (coordinator, version 5.190)
+
+Written by the coordinating assistant on 2 December 2026, after the run above; the expectations were not changed. The rules were corrected once after the first run had been seen (see `SPEC.md`); both runs are above.
+
+- **E1 holds.** Function alone never reaches the target: at sampling intervals of 30 and 10, longer than the gap of 6, 91 and 71 percent are unresolved; at shorter intervals 51 percent, because function alone can show that an object ended but never that it persisted.
+- **E2 holds, with a qualification.** Labels alone give 99.7 to 100 percent at the slowest turnover, and 9 percent at the fastest with three samples; but at the fastest turnover 13 or 31 samples restore 100 percent. What fails is sampling slower than the replacement of material, not fast turnover as such. Labels alone also give 2 to 16 percent confidently wrong answers in three designs, where an object that ended after the last informative sample looks like one that persisted.
+- **E3 holds under the corrected rules, and more broadly than expected, by construction.** Continuity alone gives 100 percent at every interval and every turnover, including intervals longer than the gap, because continuity here is an unbroken watch observed without error, and the replaced object always ends inside the horizon. Under the rules as first written it gave 49 percent, which was the defect corrected. The result says that an unbroken watch decides; it does not say how good a real one is.
+- **E4 holds.** None of the 12 designs with function only reaches the target; the best gives 49 percent correct.
+
+**What it prescribes.** For the second step of the classification, a record that one object kept a function through the replacement of its material needs either an unbroken watch of the object over the whole interval, or labelled material sampled faster than it is replaced. Repeated measurements of the function alone, however many, do not suffice.

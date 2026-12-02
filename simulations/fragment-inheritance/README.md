@@ -130,3 +130,14 @@ sd_measure=2.0: no design in the grid reaches the target
 ## Applying it to nature: the observation that would be needed
 
 The model prescribes a measurement design; it does not say which of F, S or R occurs. To apply it, one would need: individual granules identified and tracked through breakage, so that each fragment carries a parent label; a repeatable measurement of the binding capacity (or a proxy for it) of each fragment, taken at two or more times after breakage that span the time over which a sheath, if any, would fade; an estimate of the measurement noise relative to the spread between parent granules (here `sd_measure` against `sd_parent`), obtained from repeated measurements of the same fragment; and a number of parent granules from one hole, not pooled across holes. The synthetic numbers here (sizes, thresholds, `tau`) are placeholders and would have to be replaced by values from such measurements.
+
+## The result beside the expectations (coordinator, version 5.190)
+
+Written by the coordinating assistant on 2 December 2026, after the run above; the expectations were not changed.
+
+- **E1 holds, by construction, so it tests nothing.** At the first time point world S is world F (self-test S3a), and the classifier answers *unresolved* whenever one time point would have to separate them.
+- **E2 holds in part.** At `sd_measure` half of `sd_parent`, the 5–95 percent range of R's ICC (−0.31 to 0.25 at time 0) does not overlap F's (0.48 to 0.79) with 40 granules. The blind test does not print R against the other two separately, so E2 at `sd_measure` equal to `sd_parent` cannot be read from the output.
+- **E3 holds.** One time point leaves 61 to 65 percent unresolved at the lowest measurement noise, at any size; with two time points spanning twice `tau`, 80 granules reach the target at the lowest measurement noise and nothing smaller does.
+- **E4 holds, and more than was expected.** No design reaches the target at `sd_measure` twice `sd_parent`, nor at `sd_measure` equal to it. At twice, 48 to 62 percent of answers are confidently **wrong**, not unresolved: a noisy measurement of fragments does not stay silent, it misleads. That is a property of this classifier's thresholds as much as of the measurement, and a classifier that knew the noise would say *unresolved* more often.
+
+**What it prescribes.** To say what carries a fragment's capacity to bind grains, a record needs fragments known to come from one parent, measured at least twice over the time in which an inherited sheath would be replaced, on several tens of parents, with a measurement error clearly smaller than the differences between parents. Irvine-Fynn et al. (2011) tracked the movement of 50 granules a day on Svalbard and not their breakage; no record read here follows fragments.
