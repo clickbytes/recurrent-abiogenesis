@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.181
+
+| Change | Cut |
+| --- | --- |
+| The materials for a deposit and for the registration of the analysis of Q-001 are prepared on the author's word, by a tool that sends nothing: the metadata, the archive of the latest tag with its checksum, a registration text generated from the record with the tag and date of each section written before a count, and a leak check of the archive. The tool tells a heading that says *written before* from one that says *fixed beforehand*, which a first version did not, and it refused an output folder inside the repository in its own test | neutral |
+
 #### Version 5.180
 
 | Change | Cut |

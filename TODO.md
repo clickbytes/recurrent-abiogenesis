@@ -1,6 +1,6 @@
 # Outstanding work
 
-State at **v5.180**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
+State at **v5.181**. Run `python build.py --check` before trusting any count in this file, and `python life.py stat` for the current ones. The authoritative history of corrections is `manuscript/supplements/H-revision-history.md`; this file is the working view, ordered by what unblocks what. Section numbers refer to the assembled manuscript, `build/paper.md`.
 
 Three kinds of item, marked throughout:
 
@@ -933,7 +933,7 @@ What remains for the author, of the 23 items of the list: 9 (a second grader of 
 ## Taken by the assistant, to be confirmed (version 5.66)
 
 - **Item 17, what counts as one event in Q-022: a working definition in D-0034, proposed.** The author was asked and said to carry on, and the invention of a criterion is the assistant's part. **[decide] Confirm or change it;** changing it is a decision that supersedes D-0034.
-- **Item 20, a DOI for the repository and preregistration of Q-001: not done.** It puts material in front of others and cannot be undone as to what was deposited, so it waits for the author's word.
+- **Item 20, a DOI for the repository and preregistration of Q-001: not done.** **Version 5.181, on the author's word of 2 December 2026 to prepare the materials without sending them:** `python tools/deposit.py OUTDIR` makes, outside the repository, the metadata of a Zenodo deposit from CITATION.cff, the archive of the latest tag with its checksum, a text of the registration generated from the sections of Q-001 written before a count with their tags and dates, and a README with a leak check of the archive (62 e-mail addresses, all in other people's published papers or records under `sources/` and `analysis/archive/`, none in a file of the project's own). Nothing was sent. Whether to deposit, and what to register where, stay the author's. It puts material in front of others and cannot be undone as to what was deposited, so it waits for the author's word.
 
 
 ## A sheet for the second reader of the register (version 5.67)
