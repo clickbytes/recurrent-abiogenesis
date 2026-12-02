@@ -537,6 +537,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.117
+
+| Change | Cut |
+| --- | --- |
+| **A first catalogue of the whole class in the cohort is designed, before the survey's table is joined to the cohort's runs** (Q-001). The table of 7,202 obelisks names the run each was assembled from, so first assemblies of a cluster in a donor can be counted and the test of the restated hit of step 11 applied. An earlier sample is one with no assembly in the table, and not one counted and found empty, so an appearance here is an upper bound. Four expectations are on record, the third that the test does not reject and has a power below 0.2 | neutral |
+
 #### Version 5.116
 
 | Change | Cut |
@@ -2241,6 +2247,7 @@ So the question survives in a form two steps narrower than it was first written:
 - [x] Reads counted in the three runs the remaining return and losses rest on, against the prediction written in the section of version 5.18 below (version 5.20: the prediction held; the return and one loss fell)
 - [x] Reads counted in a sample of the runs of donors the survey reports as without the element, and in the nine zeros of its table not yet examined (version 5.97: the zeros were ten; one held two fragments and one loss moved; none of thirty donors holds a fragment)
 - [ ] Detection floor measured by matched-matrix spike-in dilution
+- [ ] A first catalogue of the whole class from the survey's own assemblies, with the test of the restated hit of step 11 applied to it (designed in version 5.117, in the section of that version below)
 - [ ] Per-visit catalogue built with the circularity and strand-co-occurrence detector
 - [ ] Appearance and loss rates fitted with detection probability as a separate parameter
 - [ ] Each appearance tested for a precursor that itself replicated
@@ -2470,6 +2477,25 @@ Counted on 2 December 2026, when both fetches had finished and not before. Forty
 - **No count was read before both stages had finished**, except what version 5.80 records as seen when the first attempt was stopped.
 
 **The forecast of version 5.92** is not scored: the question is not closed. What happened is on its second branch as much as its first: the appearance stands as a bound, and the same donor shows that a detection after empty samples need not be an arrival.
+
+#### Version 5.117: a first catalogue of the whole class, by the survey's assemblies, designed before the tables are joined
+
+Written on 2 December 2026. Everything this question has measured is of one element, chosen because the survey followed it in this cohort. Decision D-0038 restated the hit of step 11 as a property of a catalogue: more appearances with no recognisable relative than a calibration allows. The calibration was made in version 5.115 (Q-049). **The catalogue has a cheap first form that was not seen until the calibration's table was open:** the survey's table of 7,202 obelisks names, for each, the run it was assembled from, and this repository holds the cohort's runs with donor and date.
+
+**What is counted** (`analysis/obelisk_catalogue.py`, whose header states the rule). A detection is an obelisk of the table assembled from a metatranscriptome of the cohort. An appearance is the first detection of a cluster in a donor who has a metatranscriptome of an earlier date. An orphan is a cluster that, hidden, has no relative in another cluster at the threshold read in version 5.115. The test is the one of the simulation: are orphans a larger share of the appearing clusters than of the other clusters of the table, by Fisher's exact test, one-sided.
+
+**What is weaker here than the rule of version 5.79, said before the result.** That rule asks for a sample *counted and found empty* before a first detection. Here an earlier sample only has no obelisk of that cluster in the survey's table. The table does not say which runs the survey searched, and an obelisk too thin to assemble is not in it; version 5.97 found two fragments of the element in a sample the survey's own table gave as zero. **So an appearance by assembly is an upper bound on appearances,** and arrival, a return from below what assembly sees, and a beginning all give one.
+
+**What is known before the tables are joined.** From this question: one appearance of Obelisk-alpha by counted reads, among seven donors who carry it. From the table, looked at for its form only: its first three rows are of alpha in runs of two donors of this cohort, and ten of its 7,202 values begin with the cohort's own prefix. From version 5.115: alpha's cluster is an orphan when hidden.
+
+**What is expected.**
+
+- **E1.** Between 10 and 60 obelisks of the table were assembled from this cohort's metatranscriptomes, in one to eight clusters.
+- **E2.** Between one and ten appearances by assembly, all clusters together.
+- **E3. The test does not reject,** and with that number of appearances its power, at one beginning for every ten arrivals, is below 0.2. A cohort of this size cannot do what step 11 asks, whichever picture holds.
+- **E4.** More than half of the pairs of donor and cluster are of alpha's cluster.
+
+**What it would mean.** If E3 holds, the gain is a number the programme has lacked: how many appearances a real cohort yields for every donor-year, and so how large a cohort the 300 appearances of version 5.115 ask for. If the test rejects, the first thing to doubt is the catalogue and the second is the assumption that clusters found in people are like the rest of the table; a rejection here would be reported as a result about the method.
 
 ### Q-002 · How much of the catalogue has never been tested by sequence?
 

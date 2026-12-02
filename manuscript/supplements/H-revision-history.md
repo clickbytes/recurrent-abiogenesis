@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.117
+
+| Change | Cut |
+| --- | --- |
+| **A first catalogue of the whole class in the cohort is designed, before the survey's table is joined to the cohort's runs** (Q-001). The table of 7,202 obelisks names the run each was assembled from, so first assemblies of a cluster in a donor can be counted and the test of the restated hit of step 11 applied. An earlier sample is one with no assembly in the table, and not one counted and found empty, so an appearance here is an upper bound. Four expectations are on record, the third that the test does not reject and has a power below 0.2 | neutral |
+
 #### Version 5.116
 
 | Change | Cut |
