@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **39 questions are open**, with 143 of their 193 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
+- **39 questions are open**, with 141 of their 193 steps not done. 11 of them need a laboratory or a season in the field, which this project has not got; 24 need public data alone.
 - **Of 125 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 74 it is not.
 - **The statement was found whole in what was read of its source** for 46 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 0 of 81 clues, 0 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -74,7 +74,7 @@ The 39 open questions, by the first thing each needs. A question is listed once,
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
-| laboratory | bench work: enzymes, read-outs, controls | 10 | 33 |
+| laboratory | bench work: enzymes, read-outs, controls | 10 | 31 |
 | field | travel and a season | 1 | 6 |
 | access | a full text, dataset or credential not open from here | 1 | 3 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
@@ -160,8 +160,6 @@ The 39 open questions, by the first thing each needs. A question is listed once,
 - Closes when: Independent in vitro selections from separate random pools, run for a defined activity, with the longest structure recovered more than once reported as a length. Published selections may already supply part of it: every selection that recovered a known motif from a random pool is one trial, and the lengths are in those publications. A bound from published…
 - Not done:
   - The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one
-  - The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion
-  - Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly
   - [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
   - The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
   - The longest structure recovered by two independent selections, with the pool size and the activity (not stated in any abstract found; needs the full texts of the hammerhead and biotin papers)
@@ -1091,6 +1089,7 @@ A tree, an alignment or a fitted curve depends on choices: which sequences were 
 - Would push the reading: either way.
 - On record here:
   - A constant that the droplet calculation of this repository uses was fitted by its source's model and not measured. `sources/fulltext/tenasolsona2018-PMC5966463.xml`: "The solubilities of the anhydrides could not be determined empirically due to their short half-life."
+  - A ceiling on what random pools can hold is counted here for a structure taken as a run of fixed letters, which a real motif is not; the count is a bound from the hard side. `questions/Q-042.md`: "A real motif is easier to find than a run of fixed letters"
 - Looked for across the sources: never.
 - What would check it: For each cited tree or fit: whether the source reports it under more than one choice. Needs access.
 

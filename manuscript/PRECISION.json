@@ -871,6 +871,11 @@
         "file": "sources/fulltext/tenasolsona2018-PMC5966463.xml",
         "phrase": "The solubilities of the anhydrides could not be determined empirically due to their short half-life.",
         "says": "A constant that the droplet calculation of this repository uses was fitted by its source's model and not measured."
+      },
+      {
+        "file": "questions/Q-042.md",
+        "phrase": "A real motif is easier to find than a run of fixed letters",
+        "says": "A ceiling on what random pools can hold is counted here for a structure taken as a run of fixed letters, which a real motif is not; the count is a bound from the hard side."
       }
     ],
     "looked_for": "never",

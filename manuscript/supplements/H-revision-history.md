@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.128
+
+| Change | Cut |
+| --- | --- |
+| **The ceiling of Line 12 is given its arithmetic, and the reason the paper gave for it is not the one that carries it** (Q-042, Section 15.2). The paper says a ribosomal RNA of 1,500 nucleotides cannot be found twice because no pool samples 4^1500 sequences. No pool samples the sequences of 100 nucleotides either. Counted on stated assumptions, a laboratory pool holds any one given run of 21 to 30 fixed positions and a mole of molecules 43: the count turns on how many positions must be right together and not on the length. A viroid of 399 nucleotides is beyond reach if more than eight in a hundred of its positions must be, and that number is not held here | against |
+| Two steps of Q-042 that had stood since version 5.30 are done from the repository alone; the author's decision of version 5.63, that the quantity stays a length, is unchanged | neutral |
+
 #### Version 5.127
 
 | Change | Cut |

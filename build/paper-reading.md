@@ -6,7 +6,7 @@ Nov 29, 2026 · @KeaneV
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.127. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
+Version 5.128. Hypothesis paper. Not peer reviewed. Author names and affiliations are to be supplied by the responsible human authors.
 
 ## Abstract
 
@@ -934,7 +934,7 @@ The answer appears to depend entirely on length. At the scale of a functional mo
 | 12.6 | **Corrected in version 5.77** to what its source says: the SAR11 clade has compact genomes, with a "mean genome size of 1.337 ± 0.08 Mbp", which "provided crucial support for the theory that streamlining selection can drive genome reduction in low-nutrient environments"; the source names Prochlorococcus as the other marine lineage whose genomes gave evidence of the same selection. A genome size for Prochlorococcus, and that the two converged independently, are not in the source and are withdrawn. | Even whole-genome architecture converges when the selective problem is the same. | Genome streamlining under selection, within one tree. | B0 | none | Giovannoni et al. 2005; Grote et al. 2012 |
 | 12.7 | The hammerhead ribozyme occurs sporadically in highly divergent organisms: plant viroids, a newt, schistosomes, cave crickets. | A distribution with no phylogenetic pattern is what repeated invention produces. | Very early evolution of the motif, with all extant examples descended from one progenitor; the authors state both readings. | A0 | none | Salehi-Ashtiani and Szostak 2001 · *found in part* |
 
-**Upgrade test.** The question has a measurable answer. Run independent in vitro selections from separate random pools and record the longest functional structure recovered more than once. The hammerhead core, a few tens of nucleotides, is recoverable. A ribosomal RNA, about 1,500 nucleotides, is not: there are 4^1500 sequences of that length, which no pool can sample. Somewhere between lies a threshold, and a viroid of 399 nucleotides sits in the unmeasured interval.
+**Upgrade test.** The question has a measurable answer. Run independent in vitro selections from separate random pools and record the longest functional structure recovered more than once. The hammerhead core, a few tens of nucleotides, is recoverable. A ribosomal RNA, about 1,500 nucleotides, is not: there are 4^1500 sequences of that length, which no pool can sample. Somewhere between lies a threshold, and a viroid of 399 nucleotides sits in the unmeasured interval. **Added in version 5.128, the basis of that figure** (`analysis/pool_arithmetic.py`, question Q-042; counted on stated assumptions, not measured): a laboratory pool of a million million to ten thousand million million random molecules is expected to hold any one given run of 21 to 30 fixed positions and no longer one, and a mole of molecules 43. What the count turns on is how many positions must be right together, and not how long the molecule is. A ribosomal RNA is out of reach on that count if more than two in a hundred of its positions must be right together, and a viroid of 399 nucleotides if more than eight in a hundred; how many must be, for either, is not a figure this paper holds, and that is what the interval is unmeasured in.
 
 **A correction to how a shared motif may be read, from version 3.2.** Self-cleaving ribozymes of the kind this line relies on have since been reported in **linear** RNA virus genomes, where they can support the initiation of translation. The same motif therefore implies neither the same function nor a separate replicon. For a candidate this means its full context has to be established — whether it is part of a longer molecule, a product of that molecule's processing, or a unit with a cycle of its own — before a shared motif is read as evidence about the history of anything but the module. A shared ribozyme may record the history of one module; the history of the system around it needs separate data.
 
@@ -5809,8 +5809,8 @@ A bound from published work would be enough to start: the longest structure that
 #### Steps
 
 - [ ] The floor assembled from published selections: for each, the activity, the pool size, the length of the structure recovered, and whether another selection recovered the same one
-- [ ] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion
-- [ ] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly
+- [x] The arithmetic of what a pool can sample written out, so that the ceiling of 1,500 nucleotides in Section 15.2 has a stated basis instead of being an assertion (version 5.128: `analysis/pool_arithmetic.py`; the basis is the number of positions that must be right, about 21 to 30 for a laboratory pool)
+- [x] Where 399 and about 1,000 nucleotides fall relative to the floor and the ceiling, stated plainly (version 5.128: beyond any laboratory pool if more than eight and three in a hundred of their positions must be right together; how many must is not held here)
 - [ ] [laboratory] If the interval is still open: two independent selections from separate pools for one activity, at a length above the floor
 - [ ] The consequence written into Sections 15.2, 15.3 and 16.5, including the case where the threshold proves low, which weakens all three
 
@@ -5845,6 +5845,25 @@ The question's smaller step is a floor, *the longest structure that any two inde
 #### Decided in version 5.63: the length stays as a ceiling
 
 The author decided on 1 December 2026 to keep the quantity of this question as a **length, a ceiling on what is certain**, and not to replace it by a per-motif abundance, which would have been a new question and a reformulation of a falsifier. Section 15.3 says that the threshold in length may be the wrong variable, as the first pass found: two motifs of similar size reached with very different ease. What stays open is the per-motif abundance as a measurement of difficulty, which no question holds.
+
+#### Version 5.128: the arithmetic of what a pool can hold, and what it makes of the ceiling
+
+Section 15.2 says that a ribosomal RNA of about 1,500 nucleotides cannot be recovered twice, because "there are 4^1500 sequences of that length, which no pool can sample". The steps of this question have asked since version 5.30 for that arithmetic to be written out. It is `analysis/pool_arithmetic.py`, with its saved run beside it. **Nothing in it is measured.** It counts, on assumptions the script states: sequences drawn at random with four letters equally likely, pools of a million million to ten thousand million million molecules, which are the script's own choices and not figures from a source held here, and a structure taken as a run of positions that must each hold one given letter.
+
+| | A pool of 10^12 | 10^14 | 10^16 | One mole |
+| --- | --- | --- | --- | --- |
+| The longest sequence of which the pool holds every variant | 19 nucleotides | 23 | 26 | 39 |
+| The longest run of fixed positions expected once in the pool, anywhere along a random tract of 100 | 23 | 26 | 29 | 42 |
+
+One copy of every sequence of 40 nucleotides weighs some tens of kilograms; of 100 nucleotides, 10^13 times the Earth.
+
+**So the figure in Section 15.2 is right and its reason is not the one that carries it.** No pool samples the sequences of 1,500 nucleotides; no pool samples those of 100 either. What a pool can hold is set by the number of positions that must be right together, about 21 to 30 for a laboratory pool and 43 for a mole of molecules, and the rest of the molecule is free. **The count turns on how many positions must be right, and not on how long the molecule is.**
+
+**Where 399 and about 1,000 fall.** A viroid of 399 nucleotides is beyond what any laboratory pool is expected to hold if more than 30 of its positions must be right together, which is eight in every hundred; an obelisk of about 1,000 if more than three in every hundred; a ribosomal RNA if more than two. How many positions of a viroid or of an obelisk must be right together is not a figure this repository holds. The floor, from the first pass, is a motif with 14 conserved pairs recovered in every independent selection for one activity, which is inside the range the arithmetic allows.
+
+**What this does to the question.** The author decided in version 5.63 that the quantity stays a length, as a ceiling on what is certain, and that stands: this pass changes no criterion. It gives the ceiling its basis and says what the basis is a ceiling on. In length the certain part ends near 40 nucleotides, for a sequence every position of which must be right. Above that, nothing is certain from length alone in either direction, and the interval the paper calls unmeasured is an interval in constrained positions.
+
+**What it does not show.** A real motif is easier to find than a run of fixed letters: it accepts several letters at many positions, its parts can sit apart, and it can be built in more than one way; the count is a bound from the hard side. And a structure made of several small parts, each within reach, joined afterwards, is not counted at all.
 
 ### Q-043 · Is being left unplaced a property of the object or of the effort spent on it, and does the unplaced set grow or shrink?
 

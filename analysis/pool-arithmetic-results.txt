@@ -1,0 +1,37 @@
+What a pool of random sequences can hold. Counting on stated assumptions, not a measurement.
+
+1. The longest sequence of which a pool holds every variant
+  a pool of a million million            (1e+12 molecules): 19 nucleotides
+  a pool of ten million million          (1e+13 molecules): 21 nucleotides
+  a pool of a hundred million million    (1e+14 molecules): 23 nucleotides
+  a pool of a thousand million million   (1e+15 molecules): 24 nucleotides
+  a pool of ten thousand million million (1e+16 molecules): 26 nucleotides
+  a pool of one mole                     (6e+23 molecules): 39 nucleotides
+
+2. The largest number of positions that can be fixed, as one run anywhere along a random tract, and
+   still be expected once in the pool. A second pool of the same size has the same expectation.
+   pool            tract of 30    tract of 50    tract of 100   tract of 200   
+   1e+12           21             22             23             23             
+   1e+13           23             23             24             25             
+   1e+14           24             25             26             26             
+   1e+15           26             27             28             28             
+   1e+16           27             28             29             30             
+   6e+23           30             41             42             43             
+
+3. The number of sequences of a length, and the weight of one copy of each
+     25 nucleotides: 10^15 sequences; one copy of each weighs 10^-5 grams, 10^-33 of the Earth
+     40 nucleotides: 10^24 sequences; one copy of each weighs 10^4 grams, 10^-23 of the Earth
+    100 nucleotides: 10^60 sequences; one copy of each weighs 10^41 grams, 10^13 times the Earth
+    399 nucleotides: 10^240 sequences; one copy of each weighs 10^222 grams, 10^194 times the Earth
+   1000 nucleotides: 10^602 sequences; one copy of each weighs 10^584 grams, 10^556 times the Earth
+   1500 nucleotides: 10^903 sequences; one copy of each weighs 10^885 grams, 10^857 times the Earth
+
+So, on these assumptions: a laboratory pool is expected to hold a given run of 21 to 30 fixed positions
+and no more, and a mole of molecules 43. What the count turns on is the number of positions that must be
+right, and not the length of the molecule: the other positions are free.
+  a molecule of 399 nucleotides is above that if more than 30 of its positions must be right together,
+    which is 8 in every hundred of them.
+  a molecule of 1000 nucleotides is above that if more than 30 of its positions must be right together,
+    which is 3 in every hundred of them.
+  a molecule of 1500 nucleotides is above that if more than 30 of its positions must be right together,
+    which is 2 in every hundred of them.
