@@ -22,7 +22,7 @@ Start with [*Steps towards life*](build/companion.md), the lead article. It clas
 
 ## Research branches
 
-The main manuscript and validated record remain on `master`. Separate research branches develop and test auxiliary hypotheses without changing the central claim or its standards of evidence. They are primarily theoretical where appropriate; laboratory work is proposed as validation, not reported as completed. Results return to the main record only after review against the original hypothesis and its evidentiary criteria. The [simulation catalogue](simulations/README.md) explains how to find and reproduce models across branches.
+The last closed version of the manuscript and the validated record are on `main`; work towards the following version is on `next`. Separate research branches develop and test auxiliary hypotheses without changing the central claim or its standards of evidence. They are primarily theoretical where appropriate; laboratory work is proposed as validation, not reported as completed. Results return to the main record only after review against the original hypothesis and its evidentiary criteria. The [simulation catalogue](simulations/README.md) explains how to find and reproduce models across branches.
 
 <!-- readme:branches -->
 

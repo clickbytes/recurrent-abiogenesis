@@ -26,4 +26,4 @@ The [sampling-cadence example on the sampling research branch](https://github.co
 1. On the branch developing the model, create `simulations/<model>/README.md`. This file registers the model automatically. For a variant of the same model, keep its directory name and describe which assumption changed.
 2. Put the executable and its default inputs beside the README. Give a command to run from the repository root, the units and origin of each input, and any dependencies. For a random simulation, record the seed and number of trials.
 3. In the README, state the question, what the model assumes, one expected result that checks the implementation, and which observation would be needed to apply the model to nature. Label synthetic inputs and outputs explicitly.
-4. Commit and push on that branch. Anyone fetching the branch can discover the model from `master`. A manuscript that uses a result can link directly to the model directory at the exact commit.
+4. Commit and push on that branch. Anyone fetching the branch can discover the model from `main`. A manuscript that uses a result can link directly to the model directory at the exact commit.
