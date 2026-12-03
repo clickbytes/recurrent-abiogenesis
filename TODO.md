@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-155 open: 21 decide, 16 blocked, 118 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+154 open: 21 decide, 16 blocked, 117 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -55,7 +55,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (118)
+## Work that can be done (117)
 
 - [**T-0353**](tasks/T-0353.md) [data] Seven corrections owed to clues after their figures were looked for in the full texts
 - [**T-0352**](tasks/T-0352.md) [data] The check of the figures a clue quotes finds a figure anywhere its digits stand, also inside a longer number
@@ -86,7 +86,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0275**](tasks/T-0275.md) [data] Run python init.py --self-test where the other suites are run
 - [**T-0274**](tasks/T-0274.md) [data] The one fetch that takes days has its own command
 - [**T-0258**](tasks/T-0258.md) [data] Q-032: has any single particle or microgel been watched keeping an activity while its active material was
-- [**T-0256**](tasks/T-0256.md) [data] Record how far the sources under the nine discriminating clues were read
 - [**T-0253**](tasks/T-0253.md) [data] Build the negative control set, which now tests part 4 of the test
 - [**T-0251**](tasks/T-0251.md) [data] Q-022 — the first measurement of a transition rate
 - [**T-0250**](tasks/T-0250.md) [data] Q-026 — the design side
@@ -176,4 +175,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 133 done, 5 dropped, 58 superseded.
+Not listed: 134 done, 5 dropped, 58 superseded.
