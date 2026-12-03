@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Self-replicating programs arise from random code with no fitness function.
+~~Self-replicating programs arise from random code with no fitness function.~~ **Corrected in version 5.203 (task T-0354):** Self-replicating programs tend to arise from random code with no explicit fitness function, in about 40 percent of the runs of the preprint's main setting; the runs compete for scarce resources, which the preprint calls an implicit competition.
 
 ## How it reads under the hypothesis
 

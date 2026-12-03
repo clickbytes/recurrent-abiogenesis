@@ -335,9 +335,9 @@ How far the best source under each clue was read (the table of Section 19.2a):
 
 | Of 81 clues, the best source is | Count | Of the 5 that discriminate |
 | --- | --- | --- |
-| read in full | 28 | 3 |
-| an abstract | 50 | 2 |
-| a search extract | 1 | 0 |
+| read in full | 31 | 3 |
+| an abstract | 48 | 2 |
+| a search extract | 0 | 0 |
 | secondary | 0 | 0 |
 | cited, but with no reading level recorded | 1 | 0 |
 | not cited at all, with the reason given in the clue | 1 | 0 |

@@ -15,7 +15,7 @@ sources:
 
 ## What was observed
 
-~~The replication genes that define viral realms have no counterparts in cells.~~ **Narrowed in version 5.31 to what the source states.** Its scenario is that "different types of primordial, selfish replicons gave rise to viruses by recruiting host proteins for virion formation": the module that builds the particle came from hosts, and the module that replicates the genome descends from pre-cellular replicons. The source presents this as a scenario it outlines, not as an observation that the replication genes have no cellular counterpart, and this clue had stated it as the observation.
+~~The replication genes that define viral realms have no counterparts in cells.~~ **Narrowed in version 5.31 to what the source states.** Its scenario is that "different types of primordial, selfish replicons gave rise to viruses by recruiting host proteins for virion formation": the module that builds the particle came from hosts, and the module that replicates the genome descends from pre-cellular replicons. ~~The source presents this as a scenario it outlines, not as an observation that the replication genes have no cellular counterpart, and this clue had stated it as the observation.~~ **Corrected in version 5.203 (task T-0354):** The source outlines this as a scenario, and argues it from an observation it does state, in its authors' manuscript: that hallmark replication genes have no close homologs in cellular life. What it does not state is the clue's old wording, *no counterparts in cells* without qualification, nor anything of *realms*.
 
 ## How it reads under the hypothesis
 

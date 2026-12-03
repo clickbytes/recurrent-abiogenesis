@@ -6,9 +6,9 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 82 |
-| `abstract` | 211 |
-| `search extract` | 13 |
+| `full text` | 85 |
+| `abstract` | 209 |
+| `search extract` | 12 |
 | `secondary` | 24 |
 | `unstated` | 24 |
 
@@ -147,7 +147,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`guthrie2026`** — Substrate-Dependent Variation in Environmental DNA Persistence and Degradation From a Small Mammal `[abstract]`
 - **`gabelein2022`** — Engineering Endosymbiotic Growth of E. coli in Mammalian Cells `[abstract]`
 - **`haasdata2023`** — Water and sediment biogeochemistry of Last Chance Lake and Goodenough Lake `[full text]`
-- **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake `[search extract]`
+- **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake `[full text]`
 - **`haba2025`** — Haba, Y. et al. (2025). The genomic origin of the London Underground mosquito. (dagger)
 - **`hadland2025`** — Three eruptions at the Fagradalsfjall Volcano in Iceland show rapid and predictable microbial community establishment `[search extract]`
 - **`hajimorad2009`** — Hajimorad, M. R., Ghabrial, S. A. and Roossinck, M. J. (2009). De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts. Arch. Virol. 154, 137-140. `[full text]`
@@ -208,7 +208,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`kretsch2025`** — Kretsch, R. C. et al. (2025). Naturally ocurring large RNA nanostructures. (dagger) `[abstract]`
 - **`ictvprop2025monodnaviria`** — Taxonomy proposal 2025.002G.Monodnaviria_reorg_4nr to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2025.002G.Monodnaviria_reorg_4nr.zip `[full text]`
 - **`ictvprop2020adnaviria`** — Taxonomy proposal 2020.186B.R.Adnaviria to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2020.186B.R.Adnaviria.zip `[full text]`
-- **`krupovic2017`** — Krupovic, M. and Koonin, E. V. (2017). Multiple origins of viral capsid proteins from cellular ancestors. Proc. Natl. Acad. Sci. USA 114, E2401-E2410. (Read in part, through a summarising tool.) `[abstract]`
+- **`krupovic2017`** — Krupovic, M. and Koonin, E. V. (2017). Multiple origins of viral capsid proteins from cellular ancestors. Proc. Natl. Acad. Sci. USA 114, E2401-E2410. (Read in part, through a summarising tool.) `[full text]`
 - **`krupovic2019`** — Krupovic, M., Dolja, V. V. and Koonin, E. V. (2019). Origin of viruses: primordial replicators recruiting capsids from hosts. Nat. Rev. Microbiol. 17, 449-458. `[abstract]`
 - **`kuo2009`** — Kuo, C.-H. and Ochman, H. (2009). Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria. Biol. Direct 4, 35. `[full text]`
 - **`kvist2013`** — Kvist, S. (2013). Barcoding in the dark? A critical view of the sufficiency of zoological DNA barcoding databases and a plea for broader integration of taxonomic knowledge. Phylogenet. Evol. DOI 10.1016/j.ympev.2013.05.012. (Abstract. Origin of the 15.13 percent coverage figure, for one marker at one historical database state.) `[abstract]`
@@ -354,7 +354,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`wubisaro2025`** — Five things to consider before proposing that a circular RNA is a viroid `[full text]`
 - **`xiang2023`** — Progress on the non-canonical mismatch repair in Mycobacterium and its role in antibiotic resistance `[abstract]`
 - **`yamaguchi2012`** — Yamaguchi, M. et al. (2012). Prokaryote or eukaryote? A unique microorganism from the deep sea. J. Electron Microsc. 61, 423-431. `[abstract]`
-- **`yarus2009`** — Yarus, M. et al. (2009). RNA-amino acid binding: a stereochemical era for the genetic code. J. Mol. Evol. 69, 406-429. `[abstract]`
+- **`yarus2009`** — Yarus, M. et al. (2009). RNA-amino acid binding: a stereochemical era for the genetic code. J. Mol. Evol. 69, 406-429. `[full text]`
 - **`yonezawa2010`** — Yonezawa, T. and Hasegawa, M. (2010). Was the universal common ancestry proved? Nature 468, E9.
 - **`yonezawa2012`** — Yonezawa, T. and Hasegawa, M. (2012). Some problems in proving the existence of the universal common ancestor of life on Earth. Sci. World J. 2012, 479824.
 - **`yuan2017`** — Yuan, A. H. and Hochschild, A. (2017). A bacterial global regulator forms a prion. Science 355, 198-201. `[abstract]`
