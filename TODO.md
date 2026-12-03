@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-155 open: 21 decide, 15 blocked, 119 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+154 open: 21 decide, 16 blocked, 117 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -36,8 +36,9 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0028**](tasks/T-0028.md) [author] Whether the list is rendered into the paper
 - [**T-0021**](tasks/T-0021.md) [author] Its title
 
-## Blocked (15)
+## Blocked (16)
 
+- [**T-0349**](tasks/T-0349.md) [access] Six texts behind the closed cases of Supplement D.5, and one retraction notice, were not reached in full
 - [**T-0308**](tasks/T-0308.md) [access] Carry-over between samples sequenced together is not testable without the batch of each run
 - [**T-0283**](tasks/T-0283.md) [access] Three full texts that an automated client cannot reach and a browser can: nowack2008 at cell.com and
 - [**T-0269**](tasks/T-0269.md) [access] Four full texts
@@ -54,8 +55,10 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (119)
+## Work that can be done (117)
 
+- [**T-0351**](tasks/T-0351.md) [data] The human origin of HDV is counted as a closed case and no source read says it was refuted
+- [**T-0350**](tasks/T-0350.md) [data] Four wordings of Supplement D.5 were not found in the sources read; corrections owed, each struck and dated
 - [**T-0348**](tasks/T-0348.md) [data] Section 10.3 says the later criticism of the formal test is not answered by the reply; the later papers answer it
 - [**T-0347**](tasks/T-0347.md) [data] Section 4.1 gives a cause for the result of 1996 in cells that its source does not give
 - [**T-0346**](tasks/T-0346.md) [data] The certainty of a clue has never been read against its condition
@@ -117,7 +120,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0158**](tasks/T-0158.md) [data] Q-047's worry about step 1 is a worry
 - [**T-0154**](tasks/T-0154.md) [data] The species with no realm are mostly satellites and the Baculoviridae
 - [**T-0153**](tasks/T-0153.md) [data] One catalogue, one domain
-- [**T-0151**](tasks/T-0151.md) [data] Read the five closing sources
 - [**T-0148**](tasks/T-0148.md) [data] Direction of the lentivirus case
 - [**T-0145**](tasks/T-0145.md) [data] The sizes of the byproducts are the measurement Q-027 and Q-016 both need
 - [**T-0141**](tasks/T-0141.md) [data] The full texts of the hammerhead and biotin papers
@@ -137,10 +139,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0112**](tasks/T-0112.md) [data] life set changes one field and not the three edits of a regrading
 - [**T-0109**](tasks/T-0109.md) [data] The renderers themselves are tested by comparison with the records, not on constructed input
 - [**T-0108**](tasks/T-0108.md) [data] to_html has no test of its own
-- [**T-0100**](tasks/T-0100.md) [data] The year of the giant-virus row (2015 in D.5, 2014 in the candidate) and the phrase that the topology was
 - [**T-0094**](tasks/T-0094.md) [data] The clue marks that can still move
-- [**T-0091**](tasks/T-0091.md) [data] The years of the HDV row (2018 to 2021)
-- [**T-0090**](tasks/T-0090.md) [data] The full texts
 - [**T-0071**](tasks/T-0071.md) [data] Questions with no measurement yet
 - [**T-0063**](tasks/T-0063.md) [data] Forty-six numbers of that manuscript are not in the source text that could be read
 - [**T-0062**](tasks/T-0062.md) [data] Five rows of the table in Q-036 rest on that manuscript's text
@@ -176,4 +175,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 128 done, 5 dropped, 58 superseded.
+Not listed: 132 done, 5 dropped, 58 superseded.

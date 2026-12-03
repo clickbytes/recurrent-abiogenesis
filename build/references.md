@@ -6,8 +6,8 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 79 |
-| `abstract` | 213 |
+| `full text` | 82 |
+| `abstract` | 210 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 25 |
@@ -345,10 +345,10 @@ Reading level is how far this work read the source, not a property of the public
 - **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[full text]`
 - **`weisman2020`** — Weisman, C. M., Murray, A. W. and Eddy, S. R. (2020). Many, but not all, lineage-specific genes can be explained by homology detection failure. PLoS Biol. 18, e3000862. (Read in part, through a summarising tool.)
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
-- **`wille2018`** — A Divergent Hepatitis D-Like Agent in Birds `[abstract]`
+- **`wille2018`** — A Divergent Hepatitis D-Like Agent in Birds `[full text]`
 - **`wilson1998`** — Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot `[abstract]`
 - **`woese2002`** — Woese, C. R. (2002). On the evolution of cells. Proc. Natl. Acad. Sci. USA 99, 8742-8747.
-- **`wu2011`** — Stalking the fourth domain in metagenomic data: searching for, discovering, and interpreting novel, deep branches in marker gene phylogenetic trees `[abstract]`
+- **`wu2011`** — Stalking the fourth domain in metagenomic data: searching for, discovering, and interpreting novel, deep branches in marker gene phylogenetic trees `[full text]`
 - **`wu2025`** — Discovery of a novel viroid-like circular RNA in colorectal cancer `[full text]`
 - **`wu2016`** — Microbial metagenomes from three aquifers in the Fennoscandian shield terrestrial deep biosphere reveal metabolic partitioning among populations `[abstract]`
 - **`wubisaro2025`** — Five things to consider before proposing that a circular RNA is a viroid `[full text]`
@@ -358,7 +358,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`yonezawa2010`** — Yonezawa, T. and Hasegawa, M. (2010). Was the universal common ancestry proved? Nature 468, E9.
 - **`yonezawa2012`** — Yonezawa, T. and Hasegawa, M. (2012). Some problems in proving the existence of the universal common ancestor of life on Earth. Sci. World J. 2012, 479824.
 - **`yuan2017`** — Yuan, A. H. and Hochschild, A. (2017). A bacterial global regulator forms a prion. Science 355, 198-201. `[abstract]`
-- **`yutin2014`** — Origin of giant viruses from smaller DNA viruses not from a fourth domain of cellular life `[abstract]`
+- **`yutin2014`** — Origin of giant viruses from smaller DNA viruses not from a fourth domain of cellular life `[full text]`
 - **`zaher2004`** — Zaher, H. S. and Unrau, P. J. (2004). T7 RNA polymerase mediates fast promoter-independent extension of unstable nucleic acid complexes. Biochemistry 43, 7873-7880. `[abstract]`
 - **`zahid2015`** — Zahid, K. et al. (2015). Nicotiana small RNA sequences support a host genome origin of cucumber mosaic virus satellite RNA. PLoS Genet. 11, e1004906. (Read through a summarising tool.) Not yet merged into the alphabetical list. The note after each says how much was read. These entries are not yet merged into the alphabetical list above. The note after each says how much of the source was read.
 - **`zhang2019`** — Rapid evolution of protein diversity by de novo origination in Oryza `[abstract]`
