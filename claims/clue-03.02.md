@@ -40,3 +40,5 @@ Compared in version 5.24 with the abstracts of `halfmann2012`, `kelly2013` and `
 It ends as a clue for anything outside life if the wild prions are states of proteins that the organism encodes and regulates, which is its standard explanation. It then shows the carrier is common inside life.
 
 **Version 5.146:** the clue was regraded from A1 to A0, because its text does not meet the condition of the grade it held. Its statement is unchanged.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `halfmann2012` and `yuan2017` read in full: 690 yeast strains, [PSI+] amyloid in ten, [RNQ+] in 43 (the percentages are computed, not in the text); about 60,000 bacterial genomes mined and the Rho of *Clostridium botulinum* as a prion candidate. `kelly2013` (an Extra View) does not state the clue's claim: it says fitness cost 'contributes to their rarity in natural yeast isolates'. The mark stays *found in part*.

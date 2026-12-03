@@ -36,3 +36,5 @@ Compared in version 5.24 with the abstract of `li2010`. Found: prions "devoid of
 ## What would end it
 
 It ends, as a clue for a beginning, if no prion strain is made or passed on without a protein that a cell's gene supplies. Heredity on protein that needs a living lineage is a property of that lineage.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `li2010` read in full (author manuscript): cell-adapted prions outcompeted brain-adapted ones and the opposite on return (Discussion). De novo strains in cell-free systems are in the Introduction as background citing other work (refs 11 and 12), not as a result of this paper. The mark stays *found in part*.

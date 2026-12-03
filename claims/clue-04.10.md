@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `krupovic2017`. Found: virion prot
 ## What would end it
 
 As a clue for beginnings it ends on its own standard explanation: each such protein was taken from a host by a replicator that already existed, and the date is the particle's.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `krupovic2017` read in full (PMC HTML page; the XML is a stub): virion proteins evolved on about 20 independent occasions, with ancestors among cellular proteins, and recent recruitments such as the protease of alphavirus capsids and the RING domain and cyclophilin of arenaviruses and mononegaviruses. Every statement of the clue is in the text. The mark stays *found in part* until the other sources of the clue are read.

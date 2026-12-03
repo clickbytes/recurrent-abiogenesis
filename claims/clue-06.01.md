@@ -39,3 +39,5 @@ Compared in version 5.24 with what the entry of `mirrorimagepcr` records as read
 It ends if a method that is not specific to natural nucleic acid of one handedness, with a measured floor, is run on the settings in question and finds nothing (thread T-06).
 
 **Version 5.146:** the clue was regraded from A2 to A1, because its text does not meet the condition of the grade it held. Its statement is unchanged.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `mirrorimagepcr` read in full: both the natural and mirror-image systems 'operate with strict chiral specificity', and 'a practical l-DNA sequencing technology is currently unavailable'. **The clue's 'sequencing enzymes are specific to natural DNA/RNA of one handedness' and 'every survey of the biosphere' are the paper's inference at best and not in it;** the paper speaks of PCR polymerases. The mark stays *found in part*.

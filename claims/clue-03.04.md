@@ -37,3 +37,5 @@ Compared in version 5.24 with what the entry of `sadiq2022` records as read from
 ## What would end it
 
 It ends as a clue for a minimal beginning if a tree places their polymerase inside that of the RNA bacteriophages: a reduced relative is not a start.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `sadiq2022` read in full: 36 of 40 representative mitoviruses carry a single RdRp ORF, the other four carry additional genes; no capsid is stated of the family (citing Hillman and Cai 2013). **'Never leave the cell as a particle' is not in the text;** only that they lack a capsid protein. The mark stays *found in part*.

@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstracts of `zheludev2024` and `obeliskhotspr
 ## What would end it
 
 It ends if obelisks are joined to a known group by sequence or by structure, or if their ancestry is dated and is old. Inside the class most clusters have relatives (question Q-049, version 5.115); outside it none has been reported.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `zheludev2024` and the hot-spring paper of 2026 read in full: apparently circular RNAs of about 1 kb with no detectable similarity to known agents; the hot-spring family in acidic Japanese springs; a single protein, Oblin-1, 'in all likelihood essential for their replication', with some groups having additional genes; a host identified for one obelisk only (*Streptococcus sanguinis*). **'Intracellular population of small circular RNAs' is not in these words in either.** The clue's ocean survey of 2025 is cited to no source; the hot-spring paper gives it as Lopez-Simon et al., ISME J 2025 (PMC11922315, open, not read). The mark stays *found in part*.

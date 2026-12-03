@@ -36,3 +36,5 @@ Compared in version 5.24 with the abstract of `menez2018`. Found: aromatic amino
 ## What would end it
 
 It ends if the amino acids are traced to cells or to the drilling: by their isotopes, by their handedness, or by a control core. It carries no weight to lose: a precursor made without life is expected on either view.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `menez2018` is not open (Europe PMC, paywalled page); read to the abstract and the figure legends only: tryptophan by Fe-rich saponite (Fig. 3), the sample recovered at 173.15 m below the sea floor (Fig. 1), and 'aromatic amino acids formed abiotically and subsequently preserved at depth' (abstract) cover every statement of the clue, but the body is not read. The mark stays *found in part*.
