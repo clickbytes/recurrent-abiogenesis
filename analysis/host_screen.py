@@ -32,6 +32,7 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import helper_comparison as hc  # noqa: E402
+import polite  # noqa: E402
 
 WORD = 16
 CHUNK = 32 * 1024 * 1024
@@ -114,7 +115,9 @@ def work(args):
 def screen(path, query, workers):
     total = {"words": 0, "hits": 0, "loose": 0, "cands": [], "length": 0}
     jobs = [(path, (k, workers), query) for k in range(workers)]
-    with mp.Pool(workers) as pool:
+    # The genome is cut into `workers` parts whatever the machine; the processes that read them are
+    # as many as give way to the person at it (analysis/polite.py). The result does not depend on it.
+    with polite.pool(workers) as pool:
         for r in pool.imap_unordered(work, jobs):
             for k in ("words", "hits", "loose"):
                 total[k] += r[k]

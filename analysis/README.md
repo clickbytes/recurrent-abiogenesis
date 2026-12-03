@@ -62,6 +62,8 @@ For the sample behind the third example in Jain et al., Fig. S20C, the [Q-028 pr
 
 The [supporting archive](archive/README.md) contains saved inputs and working tools for this and earlier source checks.
 
+A calculation that starts several processes takes its pool from [polite.py](polite.py): low priority, the upper half of the logical processors, one worker pinned to each, so that the machine stays usable while it runs. [host_screen.py](host_screen.py) and [nested_split_half.py](nested_split_half.py) use it, and no result depends on it. `python analysis/polite.py --self-test` starts a real pool and two broken ones that must be caught; it is one of the suites of `python build.py --test`.
+
 For [Q-032 on mineral surface function](archive/mineral-function/README.md), run `python analysis/archive/mineral-function/compare.py` to reproduce both film-activity ratios from the authors' workbook.
 
 ## Re-running the satellite comparison

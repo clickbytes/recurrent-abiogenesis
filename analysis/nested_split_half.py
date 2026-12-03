@@ -33,13 +33,13 @@ was run on anything.
     python analysis/nested_split_half.py --self-test    constructed alignments, labelled as such
 """
 import bisect
-import multiprocessing
 import os
 import random
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nested_or_flat as nf  # noqa: E402
+import polite  # noqa: E402
 
 OLD_CONTROLS = ("RF00001", "RF00010", "RF00023", "RF00169")
 # RNase P and RNase MRP: typed as ribozymes by Rfam, inherited with the cell. The first method read them as
@@ -235,7 +235,7 @@ def report(path):
     for acc, fid in wrong:
         print("NOT USED as a control: %s is %s in this file, not what it was named as" % (acc, fid))
     print()
-    with multiprocessing.Pool(min(12, os.cpu_count() or 2)) as pool:
+    with polite.pool(12) as pool:  # low priority, half the processors: analysis/polite.py
         results = pool.map(read_family, jobs, 1)
         by_acc = dict((r["acc"], r) for r in results)
         controls_at_level = []
