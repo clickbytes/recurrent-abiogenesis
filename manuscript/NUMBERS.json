@@ -6,13 +6,14 @@
   "text": "138 pM in summer and 57 pM in winter",
   "origin": "audit-derived",
   "source": "dissolved ATP at the ALOHA station, doi 10.3354/ame039193",
-  "read_by": "audit",
+  "read_by": "here",
   "level": "full text",
   "state": "found in part",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/README.md"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit of version 2.6. The audit reports the pools of dissolved ATP in the upper 100 m as 13.8 ± 1.1 and 5.7 ± 1.1 µmol per square metre and says that it divided them by the thickness of the layer: \"Dzieląc przez grubość warstwy, otrzymuję średnio\". **The concentrations of 138 and 57 pM are the audit's arithmetic and not a figure of the source,** which this section gives as a measurement. The source was read by the audit as a full text and is not held here."
+  "note": "Compared in version 5.35 with section 5 of the audit of version 2.6. The audit reports the pools of dissolved ATP in the upper 100 m as 13.8 ± 1.1 and 5.7 ± 1.1 µmol per square metre and says that it divided them by the thickness of the layer: \"Dzieląc przez grubość warstwy, otrzymuję średnio\". **The concentrations of 138 and 57 pM are the audit's arithmetic and not a figure of the source,** which this section gives as a measurement. The source was read by the audit as a full text and is not held here. **Version 5.203 (task T-0169):** the article was reached at its publisher and read here (not kept; `sources/fulltext/README.md`). It prints the pools and no concentration for a season: \"Depth-integrated D-ATP inventories over the upper euphotic zone (0 to 100 m) were about twice as high during summer compared to winter\", with the two values the audit gives, 13.8 and 5.7 micromoles per square metre, each of three cruises. Divided by 100 m they give 138 and 57 pM exactly. So the figures are a computation that takes the concentration to be even through the layer, and neither is printed in the source; the mark stays."
  },
  {
   "id": "N-02",
@@ -21,13 +22,14 @@
   "text": "pool turnover of one to two days",
   "origin": "audit",
   "source": "dissolved ATP at the ALOHA station, doi 10.3354/ame039193",
-  "read_by": "audit",
+  "read_by": "here",
   "level": "full text",
   "state": "found",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/README.md"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit. Found: the turnover time of the pool at the station as about one to two days, from the full text of the source as the audit read it. The source is not held here."
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: the turnover time of the pool at the station as about one to two days, from the full text of the source as the audit read it. The source is not held here. **Version 5.203 (task T-0169):** the article was reached at its publisher and read here (not kept). Its abstract: \"the turnover time of the ambient D-ATP pool was estimated to be 1 to 2 d\". Its discussion gives the same for the lowest rate seen, \"even at the lowest rate observed, the entire D-ATP pool in this oligotrophic system could turn over in 1 to 2 d\", after saying \"The D-ATP concentrations tested were higher than ambient\". The reading agent reports that the table of the experiments prints turnover times of 4.2 to 230 days for the concentrations added (read from the table, not a checked quotation). So the figure is the source's estimate, from the uptake of labelled ATP by unfiltered water taken at 5 m, and not a turnover measured in place."
  },
  {
   "id": "N-03",
@@ -40,9 +42,10 @@
   "level": "full text",
   "state": "found in part",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/README.md"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit. Found for adenosine: 23.9 to 58.4 pM at the surface and 28.6 to 70.3 pM at reef depth. **Not for the others:** inosine at reef depth is 3.44 to 13.0 pM, thymidine 0 to 16.7 pM, xanthosine 0 to 6.33 pM and guanosine 0 to 39.0 pM, and the audit says a zero in a table that includes non-detections is not proof of chemical absence. The tens of picomolar hold for one nucleoside."
+  "note": "Compared in version 5.35 with section 5 of the audit. Found for adenosine: 23.9 to 58.4 pM at the surface and 28.6 to 70.3 pM at reef depth. **Not for the others:** inosine at reef depth is 3.44 to 13.0 pM, thymidine 0 to 16.7 pM, xanthosine 0 to 6.33 pM and guanosine 0 to 39.0 pM, and the audit says a zero in a table that includes non-detections is not proof of chemical absence. The tens of picomolar hold for one nucleoside. **Version 5.203 (task T-0169):** **the supplement was not reached.** The DOI of the file answers with the page of the article, the publisher's addresses for the file answer 403 or 404, and the public metabolomics record of the study holds a table with the nucleosides named and every cell empty. The article itself was reached (open, not kept) and holds none of the ranges: it says \"All quantified metabolites had nanomolar or picomolar concentrations in reef and off reef seawater\" and that it \"determined the dissolved concentrations of five nucleosides\". So the ranges, and *tens of picomolar*, still rest on the audit's reading of the supplement."
  },
  {
   "id": "N-04",
@@ -55,9 +58,10 @@
   "level": "full text",
   "state": "found in part",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/README.md"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit. Found: extracellular ATP of 0.48 ± 0.06 µM. **The setting is not what the section says:** the audit gives it as a reactor for biological removal of phosphorus, with sludge inoculated with microbes, and says that it does \"Nie ustalają wartości dla naturalnego biofilmu morskiego.\" The section does not say it is a reactor. `Three orders of magnitude above seawater` is the section's own comparison with N-01, which is the audit's derived figure: 0.48 µM is about 3,500 times 138 pM."
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: extracellular ATP of 0.48 ± 0.06 µM. **The setting is not what the section says:** the audit gives it as a reactor for biological removal of phosphorus, with sludge inoculated with microbes, and says that it does \"Nie ustalają wartości dla naturalnego biofilmu morskiego.\" The section does not say it is a reactor. `Three orders of magnitude above seawater` is the section's own comparison with N-01, which is the audit's derived figure: 0.48 µM is about 3,500 times 138 pM. **Version 5.203 (task T-0169):** **the published article was not reached** (the publisher answers 403). The authors' preprint of the same work was (bioRxiv, posted 1 September 2025; not kept), and what follows is the preprint. Its table has \"0.48 +/- 0.07 0.48 +/- 0.06 0.66 +/- 0.08 0.14 +/- 0.02\" for ATP, ADP, AMP and GTP outside the cells, so ATP is 0.48 ± 0.07 there and the ± 0.06 of the audit is the next column; the published table may differ. The setting is as the audit has it: \"A lab scale EBPR system was run in a 1L\". What was measured is a filtered sample of the broth, \"an extraction was performed on a filtered broth sample, representing the extracellular environment\", and the preprint reads the amount as small: \"Extracellular nucleotide concentrations were found to contribute to less than 1% to the total broth concentration (Table 1), confirming that extracellular metabolite levels are negligible\". It holds no figure for seawater."
  },
  {
   "id": "N-05",
@@ -66,13 +70,14 @@
   "text": "dissolved RNA at 51 µg per litre in a bay and 54 to 193 µg per litre in the porewater of its sediment",
   "origin": "audit",
   "source": "Kahana Bay, doi 10.4319/lo.1989.34.3.0543",
-  "read_by": "audit",
-  "level": "search extract",
+  "read_by": "here",
+  "level": "full text",
   "state": "found",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/README.md"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit. All of it is there: 51.1 µg of RNA per litre in the water of Kahana Bay and 54.4 to 192.8 µg per litre in the porewater of the upper 15 cm of its sediment. The audit read it as a search extract of the authors' primary table, not as the paper."
+  "note": "Compared in version 5.35 with section 5 of the audit. All of it is there: 51.1 µg of RNA per litre in the water of Kahana Bay and 54.4 to 192.8 µg per litre in the porewater of the upper 15 cm of its sediment. The audit read it as a search extract of the authors' primary table, not as the paper. **Version 5.203 (task T-0169):** the paper itself was reached, as a scan of the printed article kept by a web archive (not kept here), and its table was read here: \"Summary of D-DNA and D-RNA measurements in aquatic habitats\". The two rows are Kahana Bay in March 1988, the water column at 51.1 micrograms of RNA per litre, and the pore water of its sediment, a range over several depths of the upper 15 cm, at 54.4-192.8. The rows were read from the image of the page by the reading agent; the text layer of the scan holds both figures. One month and one value for the water, with no spread given; and the reading agent reports from the page that the paper calls its colorimetric reaction not specific for RNA (not a checked quotation)."
  },
  {
   "id": "N-06",
@@ -101,9 +106,10 @@
   "level": "full text",
   "state": "found",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/README.md"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit. Found: about 6 × 10^9 per litre in surface coastal water of Vineyard Sound. The audit says the per-litre figure is its own conversion, \"Przeliczenie własne z liczby na ml\", from a count per millilitre, and that the authors treat their environmental counts as lower estimates."
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: about 6 × 10^9 per litre in surface coastal water of Vineyard Sound. The audit says the per-litre figure is its own conversion, \"Przeliczenie własne z liczby na ml\", from a count per millilitre, and that the authors treat their environmental counts as lower estimates. **Version 5.203 (task T-0169):** **the paper was not reached.** The publisher answers 403, the article is not in PubMed Central, and the two files of the authors' final manuscript in their university's repository answered 429 on every try of 3 December 2026 (five by the reading agent, one more later). The abstract holds no count; it says only that such vesicles \"are abundant in coastal and open-ocean seawater samples\". So the figure, its conversion from a count per millilitre and the lower estimate all still rest on the audit's word."
  },
  {
   "id": "N-08",
@@ -112,13 +118,14 @@
   "text": "extracellular DNA turning over in 29 to 93 days in sediment and under half a day in the water above it",
   "origin": "audit",
   "source": "three Adriatic sediments and their water, doi 10.1128/AEM.70.7.4384-4386.2004",
-  "read_by": "audit",
+  "read_by": "here",
   "level": "full text",
   "state": "found",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/README.md"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit. Found: turnover of the pool in sediment of 93, 45 and 29 days, and 0.41 day in the water beside the first site. The audit says what these are: \"Nie jest to zmierzony czas połowicznego zaniku konkretnej cząsteczki.\" The section says turning over, which is what was computed from the pool and the rate of hydrolysis."
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: turnover of the pool in sediment of 93, 45 and 29 days, and 0.41 day in the water beside the first site. The audit says what these are: \"Nie jest to zmierzony czas połowicznego zaniku konkretnej cząsteczki.\" The section says turning over, which is what was computed from the pool and the rate of hydrolysis. **Version 5.203 (task T-0169):** the article was reached at PubMed Central and read here (not kept). Its table gives 93, 45 and 29 days for the three sediments and 0.41 day for seawater, and its text \"turnover times were much shorter in seawater (29 to 93 days in sediments versus about 10 h in seawater)\". They are computed, \"calculated as the ratio between extracellular DNA concentrations and degradation rates\". Three things the section's sentence does not carry. The water is not said to be the water above the sediment: \"surface water samples were collected for the analyses of DNase activity and dissolved extracellular DNA\", outside one harbour, one value. The rate is that of a made substrate, \"a fluorescent DNA analog\". And the pool is the part that nucleases can break down: \"This procedure allows quantification of the bioavailable (i.e., hydrolyzable by nucleases) fraction of the extracellular DNA pool\"."
  },
  {
   "id": "N-09",
@@ -127,13 +134,14 @@
   "text": "environmental DNA with a signal half-life near 26 hours",
   "origin": "audit",
   "source": "Collins et al., doi 10.1038/s42003-018-0192-6",
-  "read_by": "audit",
+  "read_by": "here",
   "level": "full text",
   "state": "found",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/collins2018-PMC6218555.xml"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit. Found: an overall signal half-life of 26.2 h for natural samples, in experiments with two animals. The audit adds that it is the decay of detectable eDNA in the conditions studied and that \"environmental\" includes DNA bound to particles."
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: an overall signal half-life of 26.2 h for natural samples, in experiments with two animals. The audit adds that it is the decay of detectable eDNA in the conditions studied and that \"environmental\" includes DNA bound to particles. **Version 5.203 (task T-0169):** the article is open and is now held, `sources/fulltext/collins2018-PMC6218555.xml`, and was read here. \"which translates to an eDNA half-life of 26.2 h\", for \"the natural treatments (synthetic control excluded)\"; the table gives the interval, \"26.2 [23.4, 29.7]\". The sentence prints the rate as 0.27 and the table as 0.027 with the same half-life, which is a misprint of the source. The source says *eDNA half-life*; *signal* is the audit's word. The figure is the output of a model fitted to counts by qPCR, for two animals kept in tanks of sea water, pooled over water from near the shore and from off it; made sea water gave \"36.8 [31.2, 44.7]\". The audit's remark that *environmental* takes in DNA bound to particles is not in the article, where the word particle does not occur; what it gives is the filter that caught the DNA, of 0.22 micrometres."
  },
  {
   "id": "N-10",
@@ -142,13 +150,14 @@
   "text": "added double-stranded RNA in soil with a half-life of 15 to 28 hours by chemical and biological readout alike",
   "origin": "audit",
   "source": "DvSnf7 dsRNA in three soils, doi 10.1371/journal.pone.0093155",
-  "read_by": "audit",
+  "read_by": "here",
   "level": "full text",
   "state": "found in part",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/dubelman2014-PMC3968063.xml"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit. Found: for added DvSnf7 dsRNA the molecular readout gave DT50 of 19, 28 and 15 h in soils of Illinois, Missouri and North Dakota, which is 15 to 28 h; the parallel biological readout gave 18, 29 and 14 h, which is 14 to 29. `Alike` is loose by an hour at each end. The audit adds that the function measured in that work was not the capacity to replicate."
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: for added DvSnf7 dsRNA the molecular readout gave DT50 of 19, 28 and 15 h in soils of Illinois, Missouri and North Dakota, which is 15 to 28 h; the parallel biological readout gave 18, 29 and 14 h, which is 14 to 29. `Alike` is loose by an hour at each end. The audit adds that the function measured in that work was not the capacity to replicate. **Version 5.203 (task T-0169):** the article is open and is now held, `sources/fulltext/dubelman2014-PMC3968063.xml` (it has no entry in the bibliography), and was read here. \"soils were 19, 28, and 15 h based on QuantiGene, and 18, 29, and 14 h based on insect bioassay, respectively\", and its own summary is \"half-lives ranging from about 14 to 30 h\". What *added double-stranded RNA in soil* leaves out: the times of the table are for soil mixed with maize tissue and with RNA made in a tube, \"DvSnf7 RNA into soil\" being added with \"insect-protected maize biomass\"; for soil alone the text gives a bound, \"less than 24 h in soil alone regardless of soil type\"; and each time comes from a fitted curve with a lag at its start, \"3-parameter logistic equation\", and is not the half-life of a simple decay."
  },
  {
   "id": "N-11",
@@ -189,13 +198,14 @@
   "text": "persisting at least ten days in it",
   "origin": "audit",
   "source": "RNA after lysis in whole water, filtrate and ultrapure water, doi 10.1038/s41396-022-01327-3",
-  "read_by": "audit",
+  "read_by": "here",
   "level": "full text",
   "state": "found",
   "compared_with": [
-   "sources/audit/results_1.md"
+   "sources/audit/results_1.md",
+   "sources/fulltext/README.md"
   ],
-  "note": "Compared in version 5.35 with section 5 of the audit. Found: \"W warunkach badania sygnał utrzymywał się co najmniej 10 dni.\" The audit adds that this is a direct comparison for the persistence of that material, and not a measurement of the loss of a replicator before propagation."
+  "note": "Compared in version 5.35 with section 5 of the audit. Found: \"W warunkach badania sygnał utrzymywał się co najmniej 10 dni.\" The audit adds that this is a direct comparison for the persistence of that material, and not a measurement of the loss of a replicator before propagation. **Version 5.203 (task T-0169):** the article was reached at PubMed Central and read here (not kept; its licence is exclusive). \"After at least ten days of incubation in the dark at 21\" degrees, \"there were no detectable changes in the concentrations of\" the RNA in any of the three waters. What persisted is ribosomal RNA outside cells, from a culture of one bacterium burst by a phage, counted by qRT-PCR after each sample was passed through a filter of 0.22 micrometres, in two tubes of one batch of sea water. The source reads its own result as a figure of the laboratory: \"in situ turnover rates would be faster because of other factors contributing to the decay of\" that RNA, and suggests that it is kept from decay inside ribosomes."
  },
  {
   "id": "N-14",

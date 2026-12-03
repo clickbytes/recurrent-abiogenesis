@@ -519,7 +519,7 @@ A sentence in a section is not a record, so no field reaches the numbers it stat
 - **N-04**, Section 25.2 (found in part): extracellular ATP in a granular biofilm at 0.48 µM, three orders of magnitude above seawater
   - Compared in version 5.35 with section 5 of the audit. Found: extracellular ATP of 0.48 ± 0.06 µM. The setting is not what the section says: the audit gives it as a reactor for biological removal of phosphorus, with sludge inoculated with microbes, and says that it does "Nie ustalają wartości dla naturalnego biofilmu morskiego." The section does not say it is a reactor. `Three orders of magnitude above seawater` is…
 - **N-10**, Section 25.2 (found in part): added double-stranded RNA in soil with a half-life of 15 to 28 hours by chemical and biological readout alike
-  - Compared in version 5.35 with section 5 of the audit. Found: for added DvSnf7 dsRNA the molecular readout gave DT50 of 19, 28 and 15 h in soils of Illinois, Missouri and North Dakota, which is 15 to 28 h; the parallel biological readout gave 18, 29 and 14 h, which is 14 to 29. `Alike` is loose by an hour at each end. The audit adds that the function measured in that work was not the capacity to replicate.
+  - Compared in version 5.35 with section 5 of the audit. Found: for added DvSnf7 dsRNA the molecular readout gave DT50 of 19, 28 and 15 h in soils of Illinois, Missouri and North Dakota, which is 15 to 28 h; the parallel biological readout gave 18, 29 and 14 h, which is 14 to 29. `Alike` is loose by an hour at each end. The audit adds that the function measured in that work was not the capacity to replicate. Version…
 
 ## 7. What would end a claim
 

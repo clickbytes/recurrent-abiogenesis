@@ -112,3 +112,21 @@ The file of `gutekunst2018` is the text layer of the publisher's PDF, `https://n
 | `webb2009` | the authors' manuscript at PubMed Central (NIHMS308050), main text only | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3159031` | 18,306 | `e17bd06f031d57d2ebb28c11f18db6b2810ef3f26fdb82695919ed5d522dacad` | the licence for text mining |
 | `zetabetaviroid2026` | the preprint, bioRxiv, posted 19 September 2026 | `https://www.biorxiv.org/content/biorxiv/early/2026/09/19/2026.09.16.752053.full.pdf` | 3,518,341 | `74f7f495a19db42d14bdd90d7d476c0e7e76e4b05df22f34e794dbaa6c4ee896` | all rights reserved, no reuse without permission |
 
+**Held for the numbers of Section 25.2 (version 5.203, task T-0169).** Fetched from Europe PMC on 3 December 2026 by a reading agent; each names its DOI and states its licence in the file. The second has no entry in the bibliography: the number cites it by its DOI.
+
+| File | For | DOI | Bytes | SHA-256 | Licence in the file | From |
+| --- | --- | --- | --- | --- | --- | --- |
+| `collins2018-PMC6218555.xml` | N-09 | 10.1038/s42003-018-0192-6 | 151,797 | `cfabba959dee5826a43fdd43c993270df9f864a3303eb7ba9cc22a58a6d7ebfe` | CC BY 4.0 | `https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6218555/fullTextXML` |
+| `dubelman2014-PMC3968063.xml` | N-10 | 10.1371/journal.pone.0093155 | 79,942 | `f53ab97013f59c204bf536afdfcc8cfb58b38aba4f6c78b174763d13222143d3` | CC BY | `https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3968063/fullTextXML` |
+
+**Read for the numbers of Section 25.2 and not kept (version 5.203).** Reached on 3 December 2026 by two reading agents and set against the numbers of `manuscript/NUMBERS.json` named; the quotations in the notes of those numbers were compared by script with the text extracted from these copies.
+
+| For | What it is | Address | Bytes | SHA-256 | Why not kept |
+| --- | --- | --- | --- | --- | --- |
+| N-01, N-02 | doi 10.3354/ame039193, the published article | `https://www.int-res.com/articles/ame2005/39/a039p193.pdf` | 120,480 | `4a34134381f3364cbf019c52986bd7b9f40f2f2b295d90b528e802c5bdc57a2e` | not open: republication not permitted without consent |
+| N-03 | doi 10.3389/fmars.2020.582161, the article (the supplement that holds the figures was not reached) | `https://public-pages-files-2025.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.582161/pdf` | 4,299,994 | `460e0f16733831c53c53cfea5cb9591fd7b002b2b6a66e9e0dfcebce628b13db` | open, CC BY; it holds none of the figures |
+| N-04 | bioRxiv 10.1101/2025.08.27.672571 v1, the authors' preprint of doi 10.1002/hlca.70103 | `https://www.biorxiv.org/content/10.1101/2025.08.27.672571v1.full.pdf` | 1,154,949 | `cc28e5d2b593851e128815b535eb48061010f8ca069bda64442761a52e666874` | CC BY 4.0; a preprint, not the article |
+| N-05 | doi 10.4319/lo.1989.34.3.0543, a scan of the printed article | `http://web.archive.org/web/20060622150907if_/http://aslo.org:80/lo/toc/vol_34/issue_3/0543.pdf` | 1,772,035 | `89652bdedb0ed8e8fae95afe102ebd84d7d7537c4d6d224b124e44586a3c1059` | copyright of the society, 1989 |
+| N-08 | doi 10.1128/AEM.70.7.4384-4386.2004, the article as PubMed Central serves it | `https://pmc.ncbi.nlm.nih.gov/articles/PMC444808/` | 123,124 | `fb4c6b2003d0105635769480734875ae8ac7717165c25bbc8a696b033c40b7cc` | copyright of the society, 2004 |
+| N-13 | doi 10.1038/s41396-022-01327-3, the article as PubMed Central serves it | `https://pmc.ncbi.nlm.nih.gov/articles/PMC9751121/` | 250,272 | `38e57a61fe098ef75fb415ee099cb9aee3e4f7e41d5d83bad9c659c56200d124` | an exclusive licence to the society |
+

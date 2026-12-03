@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-155 open: 21 decide, 16 blocked, 118 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+156 open: 21 decide, 17 blocked, 118 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -36,8 +36,9 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0028**](tasks/T-0028.md) [author] Whether the list is rendered into the paper
 - [**T-0021**](tasks/T-0021.md) [author] Its title
 
-## Blocked (16)
+## Blocked (17)
 
+- [**T-0356**](tasks/T-0356.md) [access] Three sources behind numbers of Section 25.2 were not reached
 - [**T-0349**](tasks/T-0349.md) [access] Six texts behind the closed cases of Supplement D.5, and one retraction notice, were not reached in full
 - [**T-0308**](tasks/T-0308.md) [access] Carry-over between samples sequenced together is not testable without the batch of each run
 - [**T-0283**](tasks/T-0283.md) [access] Three full texts that an automated client cannot reach and a browser can: nowack2008 at cell.com and
@@ -57,6 +58,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (118)
 
+- [**T-0355**](tasks/T-0355.md) [data] Sentences of Section 25.2 leave out conditions their sources state; corrections owed
 - [**T-0354**](tasks/T-0354.md) [data] Corrections owed to clues and records after the second-route readings
 - [**T-0353**](tasks/T-0353.md) [data] Seven corrections owed to clues after their figures were looked for in the full texts
 - [**T-0352**](tasks/T-0352.md) [data] The check of the figures a clue quotes finds a figure anywhere its digits stand, also inside a longer number
@@ -113,7 +115,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0185**](tasks/T-0185.md) [data] The print of the reading edition and the history were not looked at
 - [**T-0177**](tasks/T-0177.md) [data] The Note of 18 register records and of conjecture W21 is rendered by nothing
 - [**T-0174**](tasks/T-0174.md) [data] The entries rest on the atlas and the track, and neither is a primary source
-- [**T-0169**](tasks/T-0169.md) [data] Ten of the 18 rest on the audit's reading of a source this repository does not hold (N-01 to N-05, N-07 to
 - [**T-0163**](tasks/T-0163.md) [data] Step 3 is held by arithmetic and by no measurement
 - [**T-0162**](tasks/T-0162.md) [data] Step 5 is held in half
 - [**T-0161**](tasks/T-0161.md) [data] Step 7 is held by nothing that runs it
@@ -176,4 +177,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 134 done, 5 dropped, 58 superseded.
+Not listed: 135 done, 5 dropped, 58 superseded.
