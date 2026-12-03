@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-163 open: 21 decide, 15 blocked, 127 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+161 open: 21 decide, 15 blocked, 125 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -54,7 +54,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (127)
+## Work that can be done (125)
 
 - [**T-0345**](tasks/T-0345.md) [data] Whether the kill criterion of register record R5 is met by the expression of concern
 - [**T-0344**](tasks/T-0344.md) [data] Read the cited sources for which a second route answered
@@ -109,8 +109,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0191**](tasks/T-0191.md) [data] The pass sees only What was observed
 - [**T-0186**](tasks/T-0186.md) [data] to_html has no case for a fenced block, a blockquote or an image inside a record body
 - [**T-0185**](tasks/T-0185.md) [data] The print of the reading edition and the history were not looked at
-- [**T-0183**](tasks/T-0183.md) [data] Record R1 rests on a review that holds neither its size nor its level
-- [**T-0178**](tasks/T-0178.md) [data] Record L3 is compared with a passage that an entry's annotation quotes from a full text read in version 3.9
 - [**T-0177**](tasks/T-0177.md) [data] The Note of 18 register records and of conjecture W21 is rendered by nothing
 - [**T-0174**](tasks/T-0174.md) [data] The entries rest on the atlas and the track, and neither is a primary source
 - [**T-0169**](tasks/T-0169.md) [data] Ten of the 18 rest on the audit's reading of a source this repository does not hold (N-01 to N-05, N-07 to
@@ -184,4 +182,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 117 done, 5 dropped, 58 superseded.
+Not listed: 119 done, 5 dropped, 58 superseded.

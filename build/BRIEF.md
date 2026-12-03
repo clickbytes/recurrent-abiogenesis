@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 458, against 266, for 27, mixed 3** of 754 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 459, against 266, for 27, mixed 3** of 755 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -18,6 +18,7 @@ Across the whole history: **neutral 458, against 266, for 27, mixed 3** of 754 r
 - *(for)* Section 26.3 still gave the register's base rate as zero of seven; it is zero of six closed cases, with one reopened
 - *(neutral)* The source of clue 7.1 had been held in full since version 5.76 and stood as read at its abstract; it is read in full
 - *(neutral)* Three register records cited no source; each now cites the article its name or its figure is in
+- *(neutral)* Record R1, viroids, was marked *not found* against the abstract of its source; the full text holds its size and its replication
 
 ### Version 5.202
 
@@ -107,13 +108,13 @@ Across the whole history: **neutral 458, against 266, for 27, mixed 3** of 754 r
 | ...whose statement differs from its source, or was not found in it | **0** |
 | ...whose statement was never compared with a text | **3** |
 | Register records whose level and signatures were found in what was read | **5 of 21** |
-| ...differing from their source, or absent from it | **1** |
+| ...differing from their source, or absent from it | **0** |
 | Numbers in the paper's own sentences (sections 3.5, 9.1 and 25.2) whose statement was found | **14 of 18** |
 | ...differing from their source, or absent from it | **0** |
 | Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
-| Bibliography entries | 353, 324 with a reading level |
+| Bibliography entries | 354, 325 with a reading level |
 | Decisions in force | 43, and 1 superseded |
 | Open or proposed questions | 30 of 50 |
 
@@ -210,7 +211,7 @@ Dated, numbered, never deleted. A reformulation that contradicts one of these ne
 | P3 | Zeta viruses | 2-3 | undetermined | zetabetaviroid2026 |
 | P4 | Betaviroid-like RNAs | 2-3 | undetermined | zetabetaviroid2026 |
 | P5 | Deltaviruses | 3 | undetermined | bergner2021 |
-| R1 | Viroids | 3 | undetermined | diener2016 |
+| R1 | Viroids | 3 | undetermined | diener2016, flores2022 |
 | R2 | Retrozymes | 2-3 | undetermined | cervera2016, lezzhov2022, lezzhov2025 |
 | R3 | Unassigned circular RNA set | 1 | undetermined | lee2023 |
 | R4 | DmlaVdlRNA1 | 2 | undetermined | daghino2026 |

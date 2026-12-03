@@ -12,7 +12,7 @@ Everything here is computed from the records, with one exception that is said wh
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
 - **30 questions are open**, with 89 of their 158 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
-- **Of 133 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 82 it is not.
+- **Of 134 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 83 it is not.
 - **The statement was found whole in what was read of its source** for 49 of 81 clues, 5 of 21 register records and 34 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
 - **81 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 53 were looked for in part and 3 throughout. For 74 of them a case is already on record in this repository.
@@ -342,7 +342,7 @@ How far the best source under each clue was read (the table of Section 19.2a):
 | cited, but with no reading level recorded | 2 | 0 |
 | not cited at all, with the reason given in the clue | 1 | 0 |
 
-Whether the full text of each of the 133 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
+Whether the full text of each of the 134 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
 
 | Europe PMC says | Sources |
 | --- | --- |
@@ -350,12 +350,12 @@ Whether the full text of each of the 133 sources cited by a clue or a register r
 | in PMC, not open | 31 |
 | not in PMC | 34 |
 | no record | 7 |
-| not asked | 10 |
+| not asked | 11 |
 | error | 0 |
 
-The 82 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `daghino2026`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `ltee2015sustained`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `wiser2013`, `wu2025`, `wu2025concern`, `wubisaro2025`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
+The 83 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `daghino2026`, `digiulio2009`, `drake1991`, `dvorak2014`, `flores2022`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `ltee2015sustained`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `wiser2013`, `wu2025`, `wu2025concern`, `wubisaro2025`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 353 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 354 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -364,7 +364,7 @@ Every clue, register record and entry of the index says whether its statement wa
 | | found | found in part | differs | not found | not compared |
 | --- | --- | --- | --- | --- | --- |
 | Clues | 49 | 29 | 0 | 0 | 3 |
-| Register records | 5 | 15 | 0 | 1 | 0 |
+| Register records | 5 | 16 | 0 | 0 | 0 |
 | Entries of the index of objects | 34 | 0 | 0 | 0 | 18 |
 
 ### The 32 clues not found whole
@@ -456,7 +456,7 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Compared in version 5.33 with the abstract of `zetabetaviroid2026`, a preprint, retrieved for this pass. Found: the same confirmation of both strands and of self-cleavage as for P3, which is why the level is 2-3, and that "betaviroid-like ORFs are not endless but longer than the unit-length genome". Not in the abstract: the size of 286 to 685 nucleotides, and a host, which fits HU.
 - **P5** (found in part). Deltaviruses
   - Against the source: Compared in version 5.33 with the abstract of `bergner2021`, retrieved for this pass. Found: that deltaviruses are an agent that "replicates using host machinery but exploits hepatitis B virus (HBV) to mobilize its spread", which is level 3; and the kill criterion's question, "How this seemingly improbable hyperparasitic lifestyle emerged is unknown". Not in the abstract: the size of about 1,700 nucleotides, and…
-- **R1** (not found). Viroids
+- **R1** (found in part). Viroids
   - Against the source: Compared in version 5.33 with the abstract of `diener2016`, held since version 5.10. It is a review of the origin of viroids, and it holds none of what this record states: not the size of 250 to 400 nucleotides, not that they replicate, which is level 3, and not NC, NH or MI. What it supports is the record's novelty, undetermined: "My analysis reveals no unequivocal evidence for an ancient origin of viroids". The…
 - **R2** (found in part). Retrozymes
   - Against the source: Compared in version 5.33 with the abstracts of `cervera2016`, `lezzhov2022` and `lezzhov2025`, retrieved for this pass. Found, and it is why the level is 2-3: "retrozyme RNA is capable of replication and systemic transport in plants", beside "The LTR contains a promoter directing retrozyme transcription", so the pool of RNA has two possible sources; and "we detected the presence of RNAs of both retrozyme…
