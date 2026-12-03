@@ -16,6 +16,7 @@ checks.
 | `pamiec-chemiczna-prog-transferu-2026-11-30.md` | v5.6.3, D-0029 | how long an apparently heritable chemical state can persist; narrowed the upgrade test of Section 5 and step 14 of Section 18 |
 | `review-2026-12-01-v5.18.md` | v5.21, with five points left in `TODO.md` | an outside reading of version 5.18 in full: arithmetic and all 81 grades confirmed, eleven corrections of bookkeeping made; its own section below |
 | `assessment-2026-12-01-seven-claims.md` | v5.23, with the full text behind clue 11.6 left in `TODO.md` | another assistant's assessment of seven claims in the author's own words, written without sight of this repository; six gaps entered as steps on existing questions, eleven sources read as abstracts, one clue and two sections marked |
+| `outside-chat-2026-12-01-prereproductive.md` | v5.48; D-0033 in v5.60 | the author's conversation with another assistant on pre-reproductive life; nothing of this repository's overturned, one bridge narrowed, five of the conversation's own claims not found as stated; steps added to Q-005 and Q-032. This row was missing until 3 December 2026, so the generated brief said nothing had been done with the file |
 
 ## The duplicate removed in version 4.5
 

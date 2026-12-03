@@ -300,7 +300,7 @@ Whether an audit was acted on is recorded in `sources/audit/README.md`, which is
 
 - `assessment-2026-12-01-seven-claims.md` (26 KB) — integrated in v5.23, with the full text behind clue 11.6 left in `TODO.md`
 - `cis-trans-2026-11-30.md` (20 KB) — integrated in v3.9
-- `outside-chat-2026-12-01-prereproductive.md` (7 KB) — **NOT LISTED IN THE INDEX — nothing done with it**
+- `outside-chat-2026-12-01-prereproductive.md` (7 KB) — integrated in v5.48; D-0033 in v5.60
 - `pamiec-chemiczna-prog-transferu-2026-11-30.md` (8 KB) — integrated in v5.6.3, D-0029
 - `results_1.md` (93 KB) — integrated in v2.6, Supplement I
 - `review-2026-11-30-pattern.md` (9 KB) — integrated in v3.4
