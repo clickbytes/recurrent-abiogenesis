@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Networks that inherit composition reproduce, and cannot depart from their built-in steady state.
+~~Networks that inherit composition reproduce, and cannot depart from their built-in steady state.~~ **Qualified in version 5.202 (task T-0335), against the full text of `vasas2015`.** The abstract of `vasas2010` says that compositional inheritance in such networks lets them "propagate compositional information" but "cannot substantially depart from the asymptotic steady-state solution already built-in" (full text not open). `vasas2015` finds that an autocatalytic set "produced multiple attractors ... that cannot be selected for", and concludes that a network of many autocatalytic cores in compartments can evolve ("only when a chemical reaction network consists of many such viable cores, can it be evolvable"): autocatalytic sets alone are not evolvable, compartmentalised networks with many cores can be. The words 'steady state' and 'built-in' are not in `vasas2015`.
 
 ## How it reads under the hypothesis
 
