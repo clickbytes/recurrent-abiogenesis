@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-A subset of obelisks encodes specific variants of the type-III hammerhead ribozyme, in both polarities, while sharing no detectable similarity with viroids or any other known agent.
+A subset of obelisks encodes specific variants of the type-III hammerhead ribozyme, ~~in both polarities, while sharing no detectable similarity with viroids or any other known agent.~~ **Corrected in version 5.202 (task T-0337), against the full text:** `zheludev2024` finds that "some Obelisks appear to include a bidirectional pair" of these ribozymes; the hot-spring paper says most lie on the strand complementary to the Oblin-1 strand and only a few on the sense strand. That the subset shares no similarity with viroids is stated of obelisks as a class (no detectable similarity to known biological agents), not of this subset in a sentence.
 
 ## How it reads under the hypothesis
 

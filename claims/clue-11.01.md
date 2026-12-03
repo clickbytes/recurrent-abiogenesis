@@ -17,7 +17,7 @@ sources:
 
 ## What was observed
 
-Replicators are formally divided into those with a closed set of heritable states and those with an open one. Prions are named among the first, and mammalian prions in cell culture mutate and are selected all the same (Li et al. 2010).
+Replicators are formally divided into those with a closed set of heritable states and those with an open one. ~~Prions are named among the first, and mammalian prions in cell culture mutate and are selected all the same (Li et al. 2010).~~ **Corrected in version 5.202 (task T-0337), against the full text:** `szathmary2006` does not name prions among the replicators of limited heredity (its examples are composomes and metabolic replicators); `li2010` finds that prions, "devoid of a nucleic acid genome, are thus subject to mutation and selective amplification" in a mouse cell line. That prions belong to the closed class is this paper's placing and not the first source's.
 
 ## How it reads under the hypothesis
 

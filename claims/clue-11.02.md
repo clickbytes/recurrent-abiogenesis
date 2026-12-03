@@ -18,7 +18,7 @@ sources:
 
 ## What was observed
 
-Across 50 published rate estimates for 28 entities, no replicator carries much more than one copying error per genome per copy; RNA replicators cluster within a factor of ten of that limit and a viroid of 399 nucleotides sits on it exactly.
+Across 50 published rate estimates for 28 entities, ~~no replicator carries much more than one copying error per genome per copy; RNA replicators cluster within a factor of ten of that limit and a viroid of 399 nucleotides sits on it exactly.~~ **Corrected in version 5.202 (task T-0337), against the full text:** this is the paper's own compilation of 50 estimates for 28 entities. `sanjuan2010` gives the rates of 23 viruses, says the RNA genome with the highest rate, a hammerhead viroid, is "one order of magnitude smaller than the smallest RNA virus genomes", and takes "more than four mutations per genome" as an excessive load; the 399 nucleotides is not in it. `drake1991` gives a mean of 0.0033 per DNA replication for DNA microbes, far below one per genome.
 
 ## How it reads under the hypothesis
 
