@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 449, against 262, for 26, mixed 3** of 740 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 450, against 262, for 26, mixed 3** of 741 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -36,6 +36,7 @@ Across the whole history: **neutral 449, against 262, for 26, mixed 3** of 740 r
 - *(neutral)* First detections of alpha read at the 59 variable sites (`analysis/obelisk_first_detection_sites.py`;
 - *(neutral)* Two simulation variants, predictions committed first (synthetic;
 - *(neutral)* Three Q-050 variants (`simulations/granule-growth-or-sorting/variants.py`;
+- *(neutral)* All 26 abstracts of the dsRNA query behind Q-027's second pass were read through (T-0146): none says that an RNA made by in vitro transcription was copied again;
 
 ### Version 5.201
 

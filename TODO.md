@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-211 open: 36 decide, 10 blocked, 165 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+210 open: 36 decide, 10 blocked, 164 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (165)
+## Work that can be done (164)
 
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
@@ -155,7 +155,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0149**](tasks/T-0149.md) [data] Identify the publication that gives 70,000 years for tuberculosis as an assumed age
 - [**T-0148**](tasks/T-0148.md) [data] Direction of the lentivirus case
 - [**T-0147**](tasks/T-0147.md) [data] Section 19.2's base rate is not restated in the section
-- [**T-0146**](tasks/T-0146.md) [data] Only four of the 26 abstracts of the impurity literature were read through
 - [**T-0145**](tasks/T-0145.md) [data] The sizes of the byproducts are the measurement Q-027 and Q-016 both need
 - [**T-0141**](tasks/T-0141.md) [data] The full texts of the hammerhead and biotin papers
 - [**T-0140**](tasks/T-0140.md) [data] The search was six queries of one service, and the two papers of 2026 it returned were known by title only
@@ -232,4 +231,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 71 done, 2 dropped, 48 superseded.
+Not listed: 72 done, 2 dropped, 48 superseded.
