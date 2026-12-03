@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-243 open: 36 decide, 10 blocked, 197 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+241 open: 36 decide, 10 blocked, 195 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (197)
+## Work that can be done (195)
 
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
@@ -156,9 +156,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0179**](tasks/T-0179.md) [data] Eleven records are found in part, each for what its abstract lacks, and for five of them the full text is
 - [**T-0178**](tasks/T-0178.md) [data] Record L3 is compared with a passage that an entry's annotation quotes from a full text read in version 3.9
 - [**T-0177**](tasks/T-0177.md) [data] The Note of 18 register records and of conjecture W21 is rendered by nothing
-- [**T-0175**](tasks/T-0175.md) [data] Eight entries are found in part, each a correction owed in a pass of its own
 - [**T-0174**](tasks/T-0174.md) [data] The entries rest on the atlas and the track, and neither is a primary source
-- [**T-0173**](tasks/T-0173.md) [data] Four entries give the atlas's downgrade criterion as its verdict
 - [**T-0172**](tasks/T-0172.md) [data] The track is partly in Polish
 - [**T-0170**](tasks/T-0170.md) [data] Three figures in the same paragraph are not measurements of what the paragraph says (N-01, N-03, N-04)
 - [**T-0169**](tasks/T-0169.md) [data] Ten of the 18 rest on the audit's reading of a source this repository does not hold (N-01 to N-05, N-07 to
@@ -264,4 +262,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 36 done, 2 dropped, 48 superseded.
+Not listed: 38 done, 2 dropped, 48 superseded.

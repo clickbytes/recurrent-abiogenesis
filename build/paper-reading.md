@@ -2927,8 +2927,8 @@ Decision D-0030 places an object on an axis of four steps, formation, maintenanc
 | --- | --- | --- | --- | --- |
 | ENT-025 | Eggplant latent viroid (ELVd) | atlas:06 | control | lineage |
 | ENT-027 | Saccharibacteria TM7x | atlas:09 | control | lineage |
-| ENT-028 | Nanoarchaeum equitans | atlas:10 | control | lineage · *found in part* |
-| ENT-029 | Prometheoarchaeum syntrophicum MK-D1 | atlas:11 | control | lineage · *found in part* |
+| ENT-028 | Nanoarchaeum equitans | atlas:10 | control | lineage |
+| ENT-029 | Prometheoarchaeum syntrophicum MK-D1 | atlas:11 | control | lineage |
 | ENT-030 | Deep-biosphere community at IODP Site C0020 | atlas:12 | control | lineage |
 | ENT-031 | Dormant Micrococcus luteus | atlas:13 | control | lineage |
 | ENT-032 | Bacillus subtilis L-forms | atlas:14 | control | lineage |
@@ -2936,20 +2936,20 @@ Decision D-0030 places an object on an axis of four steps, formation, maintenanc
 | ENT-036 | Fractofusus and rangeomorphs | atlas:18 | candidate | lineage |
 | ENT-037 | Lokiarchaeum | atlas:19 | context | lineage |
 | ENT-040 | Dickinsonia | atlas:K3 | control | lineage |
-| ENT-046 | Known microorganisms and their extracellular material | fm:C03 | control | lineage · *found in part* |
+| ENT-046 | Known microorganisms and their extracellular material | fm:C03 | control | lineage |
 | ENT-026 | Yeast [GAR+] prion-like state | atlas:07 | candidate | heredity |
 | ENT-050 | Droplets protected during starvation (Tena-Solsona et al. 2018) | fm:C07 | control | maintenance |
 | ENT-052 | Droplets carrying supplied noncopying DNA (Machatzke et al. 2026) | fm:C09 | control | maintenance |
 | ENT-022 | Aster-like nanoparticles (ALNs) | atlas:01 | candidate | formation |
 | ENT-023 | Marine microgels and transparent exopolymer particles | atlas:02, fm:K02 | candidate | formation |
 | ENT-024 | Prochlorococcus extracellular vesicles | atlas:03 | control | formation |
-| ENT-038 | Nanobacteria (mineralo-fetuin particles) | atlas:K1, fm:C01 | control | formation · *found in part* |
+| ENT-038 | Nanobacteria (mineralo-fetuin particles) | atlas:K1, fm:C01 | control | formation |
 | ENT-041 | Mineral-organic particles in incubated natural water | fm:K01 | control | formation |
 | ENT-042 | Carbon-sulphur organic structures | fm:K03 | candidate | formation |
 | ENT-043 | Chemical gardens | fm:K04, fm:C02 | candidate | formation |
 | ENT-044 | Bacterial extracellular vesicles and other particles | fm:K05 | candidate | formation |
 | ENT-001 | Parakaryon myojinensis | register:C1 | candidate | unassessed · *not compared with the source* |
-| ENT-002 | Borgs | register:G1, atlas:08 | candidate | unassessed · *found in part* |
+| ENT-002 | Borgs | register:G1, atlas:08 | candidate | unassessed |
 | ENT-003 | RNA selected from supplied random copolymer libraries | register:K1 | control | unassessed · *not compared with the source* |
 | ENT-004 | RQ135 RNA | register:L1 | candidate | unassessed · *not compared with the source* |
 | ENT-005 | Template derived from a transfer RNA of E. coli | register:L2 | candidate | unassessed · *not compared with the source* |
@@ -2973,9 +2973,9 @@ Decision D-0030 places an object on an axis of four steps, formation, maintenanc
 | ENT-035 | Nuvvuagittuq hematite filaments | atlas:17 | candidate | unassessed |
 | ENT-039 | Apex chert microstructures | atlas:K2 | control | unassessed |
 | ENT-051 | Active coacervates that fragment on dissolution | fm:C08 | control | unassessed |
-| ENT-045 | Active microfractures under heat flow | fm:K06 | candidate | not-applicable · *found in part* |
-| ENT-047 | FM-001 bistability model | fm:C04 | model | not-applicable · *found in part* |
-| ENT-048 | FM-002 finite-growth model | fm:C05 | model | not-applicable · *found in part* |
+| ENT-045 | Active microfractures under heat flow | fm:K06 | candidate | not-applicable |
+| ENT-047 | FM-001 bistability model | fm:C04 | model | not-applicable |
+| ENT-048 | FM-002 finite-growth model | fm:C05 | model | not-applicable |
 | ENT-049 | Formation, maintenance and dissolution thresholds (Chen et al. 2026) | fm:C06 | model | not-applicable |
 
 ### K.1 Whether the statement each entry quotes is in its source, which this index could not say until version 5.34
@@ -2984,8 +2984,8 @@ Every entry rests its step on a statement of the atlas or of the functional-memo
 
 | Of 52 entries, the statement is | Count | Of the 23 that are placed on a step |
 | --- | --- | --- |
-| found in what was read of its source | 26 | 19 |
-| found in part | 8 | 4 |
+| found in what was read of its source | 34 | 23 |
+| found in part | 0 | 0 |
 | different from what the source says | 0 | 0 |
 | not found in what was read | 0 | 0 |
 | not compared with any text | 18 | 0 |
@@ -2993,7 +2993,6 @@ Every entry rests its step on a statement of the atlas or of the functional-memo
 | Entity | Statement | What it was compared with, and what was not found |
 | --- | --- | --- |
 | entity ENT-001 | not compared | Not compared: the entry is known here only from register record C1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9. |
-| entity ENT-002 | found in part | Compared in version 5.34 with the atlas, case 08. Found: the words the entry quotes, in "Precise origins, replication mechanisms and the roles of many genes remain unresolved." **The list they are attached to is the entry's:** the atlas does not say that host assignment remains unresolved, it puts it among the next tests, "Resolve physical location, host assignment, copying and transmission". The entry's quotation is the atlas's, and the list in front of it is not. |
 | entity ENT-003 | not compared | Not compared: the entry is known here only from register record K1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9. |
 | entity ENT-004 | not compared | Not compared: the entry is known here only from register record L1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9. |
 | entity ENT-005 | not compared | Not compared: the entry is known here only from register record L2 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9. |
@@ -3011,15 +3010,8 @@ Every entry rests its step on a statement of the atlas or of the functional-memo
 | entity ENT-019 | not compared | Not compared: the entry is known here only from register record R4 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9. |
 | entity ENT-020 | not compared | Not compared: the entry is known here only from register record R5 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9. |
 | entity ENT-021 | not compared | Not compared: the entry is known here only from register record X1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9. |
-| entity ENT-028 | found in part | Compared in version 5.34 with the atlas, case 10. The words are the atlas's and **the quotation stops before the condition they stand under.** The atlas says "Established archaeal ancestry and reproduction make this a control, absent extraordinary additional evidence of an independent origin." The entry closes the quotation with a full stop after "a control", which the atlas does not have there, and leaves out "absent extraordinary additional evidence of an independent origin". |
-| entity ENT-029 | found in part | Compared in version 5.34 with the atlas, case 11. Found: "Once reproduction and archaeal genealogy are established, retain as a detection-method control, not a new origin." The entry quotes it with its first letter lowered and stops before ", not a new origin". **One word differs:** the entry says a reported doubling time, and the atlas says "Reported culture lag: 30-60 d" beside "Estimated doubling time: 14-25 d". The doubling time is an estimate in the atlas, and a reported one in the entry. |
-| entity ENT-038 | found in part | Compared in version 5.34 with the atlas, control K1. Found: that the particles were "reported to form and increase in number" and that work in 2008 "implicated mineral-protein complexes containing fetuin rather than bacterial cells". **The second quotation is the entry's wording.** The atlas draws it as two labels, "More particles" and "≠ new lineage", and the entry writes the symbol as words inside quotation marks, `not a new lineage`. The meaning is the same and the words are not the atlas's. |
-| entity ENT-045 | found in part | Compared in version 5.34 with the track's English candidate register, K06. Found, and it is the setting: "Heat flow in model fissures selectively concentrates over 50 compounds and promotes a specified reaction." **That a setting is not an object that could be at a step is the entry's reading** and the track does not say it. |
-| entity ENT-046 | found in part | Compared in version 5.34 with the track's candidate register, C03. The Polish original says "jednoznaczne przykłady znanych mikroorganizmów i ich materiału pozakomórkowego, pozytywna kontrola"; the English version says "Known microorganisms and their extracellular material provide positive morphology-recognition controls." **The entry's quotation, `unambiguous examples of known microorganisms`, is its own translation of the Polish,** and is in neither of the track's two texts as English. |
-| entity ENT-047 | found in part | Compared in version 5.34 with the track's candidate register, C04, and the track's README. Found: "FM-001 chemical bistability with renewal controls for equating memory with heredity." and, in the track's README, "constructed and checked a bistable renewal counterexample". Not found: that it is a mathematical model, which the entry says. |
-| entity ENT-048 | found in part | Compared in version 5.34 with the track's candidate register, C05, and the track's README. Found: "FM-002 finite growth followed by loss controls for equating amplification with a persistent lineage." and, in the README, "ran an independent seeded-growth model". Not found: the entry's description of it as a finite-growth model in those words. |
 
-Of the 52 entries, the statement is found for 26, found in part for 8 and not compared for 18. Four things this does and does not mean. First, the 18 not compared are exactly the entries known here only from a register record: they quote nothing, so there is nothing to compare, and the validator refuses any other state for them, as it refuses *not compared* for an entry placed on a step. Second, what is compared is the statement written in the entry and never the step, which is this index's reading under D-0030, and *found* means that the atlas or the track says it: both are secondary to the papers they name, and the atlas states in its own README that nothing in it is entered as evidence. Third, several sentences that entries quote are the atlas's downgrade criteria, the conditions under which a case would be retired, and an entry that quotes one as the atlas's verdict has made it stronger than a condition: ENT-025, ENT-027, ENT-028 and ENT-029 do, and are marked *found* or *found in part* by whether the words are the atlas's. Fourth, the eight found in part are each small and say where. An atlas phrase is attached to a list the atlas does not give it (ENT-002); a quotation stops before the condition it stands under (ENT-028); one word is changed, estimated to reported, in a doubling time (ENT-029); a symbol is written as words inside quotation marks (ENT-038); and four describe a model or a setting in words the track does not use (ENT-045 to ENT-048), one of them a translation presented as a quotation (ENT-046). They are corrections owed, each in a pass of its own, and **the pass that marks does not correct**.
+ **Corrected in version 5.202:** of the 52 entries, the statement is found for 34, found in part for 0 and not compared for 18, after the eight corrections owed were made in a pass of their own (T-0173, T-0175; the paragraph at the end of this one). Four things this does and does not mean. First, the 18 not compared are exactly the entries known here only from a register record: they quote nothing, so there is nothing to compare, and the validator refuses any other state for them, as it refuses *not compared* for an entry placed on a step. Second, what is compared is the statement written in the entry and never the step, which is this index's reading under D-0030, and *found* means that the atlas or the track says it: both are secondary to the papers they name, and the atlas states in its own README that nothing in it is entered as evidence. Third, several sentences that entries quote are the atlas's downgrade criteria, the conditions under which a case would be retired, and an entry that quotes one as the atlas's verdict has made it stronger than a condition: ENT-025, ENT-027, ENT-028 and ENT-029 do, and are marked *found* or *found in part* by whether the words are the atlas's. Fourth, the eight found in part are each small and say where. An atlas phrase is attached to a list the atlas does not give it (ENT-002); a quotation stops before the condition it stands under (ENT-028); one word is changed, estimated to reported, in a doubling time (ENT-029); a symbol is written as words inside quotation marks (ENT-038); and four describe a model or a setting in words the track does not use (ENT-045 to ENT-048), one of them a translation presented as a quotation (ENT-046). They are corrections owed, each in a pass of its own, and **the pass that marks does not correct**. **Made in version 5.202:** each of the eight now carries the source's own words or says that the reading is this index's, ENT-025, ENT-027, ENT-028 and ENT-029 give the atlas's downgrade criterion as a condition and not a verdict, and ENT-028 carries the condition its quotation had left out; the old line of each entry is kept in its own record under *Corrected in version 5.202*. The mark of each of the eight is now *found*.
 
 Read with that warning, the table says something the main text should not be read without. Everything at lineage is a known organism, a known replicator or a fossil of one. The only candidates placed beyond formation are two fossils of extinct organisms and one heritable state of an existing cell. Nothing in any of the three collections is documented crossing from one step to the next, which is the event the hypothesis is about.
 

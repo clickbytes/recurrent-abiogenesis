@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 436, against 255, for 26, mixed 3** of 720 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 436, against 256, for 26, mixed 3** of 721 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -16,6 +16,7 @@ Across the whole history: **neutral 436, against 255, for 26, mixed 3** of 720 r
 - *(against)* Q-026's third reason and the sentence that a chamber opened once has a detection probability that is zero for every purpose were too strong, and are struck and dated
 - *(against)* The three media of the half-lives were named in two ways, and the older names are corrected where they are read as measurements
 - *(against)* Sections 25.2 and Q-009 did not say at what concentration of nucleotides an extension has been shown
+- *(against)* Eight entries of the index were found in part and four gave the atlas's downgrade criterion as its verdict; all are corrected in one pass of their own
 
 ### Version 5.201
 
@@ -79,7 +80,7 @@ Across the whole history: **neutral 436, against 255, for 26, mixed 3** of 720 r
 | ...differing from their source, or absent from it | **1** |
 | Numbers in the paper's own sentences (sections 3.5, 9.1 and 25.2) whose statement was found | **14 of 18** |
 | ...differing from their source, or absent from it | **0** |
-| Entries of the index of objects whose statement was found in what was read | **26 of 52** |
+| Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
 | Bibliography entries | 348, 319 with a reading level |

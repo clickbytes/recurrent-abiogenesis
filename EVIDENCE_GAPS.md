@@ -13,7 +13,7 @@ Everything here is computed from the records, with one exception that is said wh
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
 - **30 questions are open**, with 89 of their 158 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
 - **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
-- **The statement was found whole in what was read of its source** for 48 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
+- **The statement was found whole in what was read of its source** for 48 of 81 clues, 5 of 21 register records and 34 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
 - **81 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 53 were looked for in part and 3 throughout. For 74 of them a case is already on record in this repository.
 
@@ -365,7 +365,7 @@ Every clue, register record and entry of the index says whether its statement wa
 | --- | --- | --- | --- | --- | --- |
 | Clues | 48 | 30 | 0 | 0 | 3 |
 | Register records | 5 | 12 | 0 | 1 | 3 |
-| Entries of the index of objects | 26 | 8 | 0 | 0 | 18 |
+| Entries of the index of objects | 34 | 0 | 0 | 0 | 18 |
 
 ### The 33 clues not found whole
 
@@ -471,12 +471,10 @@ Every clue, register record and entry of the index says whether its statement wa
 - **X1** (found in part). Yeast prion \[PSI+\]
   - Against the source: Compared in version 5.33 with the abstract of `lancaster2010`, retrieved for this pass, whose entry had carried no reading level. Found: that it is a heritable state with no genome of its own, "Epigenetically inherited aggregates of the yeast prion [PSI+]"; and that its appearance rate was measured, "measure this epimutation rate accurately and precisely as 5.8 x 10(-7) per generation", which is why it reaches…
 
-### The 26 entries of the index of objects not found whole
+### The 18 entries of the index of objects not found whole
 
 - **ENT-001** (not compared). Parakaryon myojinensis
   - Against the source: Not compared: the entry is known here only from register record C1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9.
-- **ENT-002** (found in part). Borgs
-  - Against the source: Compared in version 5.34 with the atlas, case 08. Found: the words the entry quotes, in "Precise origins, replication mechanisms and the roles of many genes remain unresolved." The list they are attached to is the entry's: the atlas does not say that host assignment remains unresolved, it puts it among the next tests, "Resolve physical location, host assignment, copying and transmission". The entry's quotation is…
 - **ENT-003** (not compared). RNA selected from supplied random copolymer libraries
   - Against the source: Not compared: the entry is known here only from register record K1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9.
 - **ENT-004** (not compared). RQ135 RNA
@@ -511,20 +509,6 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Not compared: the entry is known here only from register record R5 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9.
 - **ENT-021** (not compared). Yeast prion [PSI+]
   - Against the source: Not compared: the entry is known here only from register record X1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9.
-- **ENT-028** (found in part). Nanoarchaeum equitans
-  - Against the source: Compared in version 5.34 with the atlas, case 10. The words are the atlas's and the quotation stops before the condition they stand under. The atlas says "Established archaeal ancestry and reproduction make this a control, absent extraordinary additional evidence of an independent origin." The entry closes the quotation with a full stop after "a control", which the atlas does not have there, and leaves out "absent…
-- **ENT-029** (found in part). Prometheoarchaeum syntrophicum MK-D1
-  - Against the source: Compared in version 5.34 with the atlas, case 11. Found: "Once reproduction and archaeal genealogy are established, retain as a detection-method control, not a new origin." The entry quotes it with its first letter lowered and stops before ", not a new origin". One word differs: the entry says a reported doubling time, and the atlas says "Reported culture lag: 30-60 d" beside "Estimated doubling time: 14-25 d". The…
-- **ENT-038** (found in part). Nanobacteria (mineralo-fetuin particles)
-  - Against the source: Compared in version 5.34 with the atlas, control K1. Found: that the particles were "reported to form and increase in number" and that work in 2008 "implicated mineral-protein complexes containing fetuin rather than bacterial cells". The second quotation is the entry's wording. The atlas draws it as two labels, "More particles" and "≠ new lineage", and the entry writes the symbol as words inside quotation marks,…
-- **ENT-045** (found in part). Active microfractures under heat flow
-  - Against the source: Compared in version 5.34 with the track's English candidate register, K06. Found, and it is the setting: "Heat flow in model fissures selectively concentrates over 50 compounds and promotes a specified reaction." That a setting is not an object that could be at a step is the entry's reading and the track does not say it.
-- **ENT-046** (found in part). Known microorganisms and their extracellular material
-  - Against the source: Compared in version 5.34 with the track's candidate register, C03. The Polish original says "jednoznaczne przykłady znanych mikroorganizmów i ich materiału pozakomórkowego, pozytywna kontrola"; the English version says "Known microorganisms and their extracellular material provide positive morphology-recognition controls." The entry's quotation, `unambiguous examples of known microorganisms`, is its own translation…
-- **ENT-047** (found in part). FM-001 bistability model
-  - Against the source: Compared in version 5.34 with the track's candidate register, C04, and the track's README. Found: "FM-001 chemical bistability with renewal controls for equating memory with heredity." and, in the track's README, "constructed and checked a bistable renewal counterexample". Not found: that it is a mathematical model, which the entry says.
-- **ENT-048** (found in part). FM-002 finite-growth model
-  - Against the source: Compared in version 5.34 with the track's candidate register, C05, and the track's README. Found: "FM-002 finite growth followed by loss controls for equating amplification with a persistent lineage." and, in the README, "ran an independent seeded-growth model". Not found: the entry's description of it as a finite-growth model in those words.
 
 ## 6. Numbers in the paper's own sentences
 
