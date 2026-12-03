@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-246 open: 36 decide, 10 blocked, 200 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+245 open: 36 decide, 10 blocked, 199 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (200)
+## Work that can be done (199)
 
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
 - [**T-0327**](tasks/T-0327.md) [data] Q-001: are the four single-fragment first detections of alpha at positions 131 to 146 a coverage effect?
@@ -80,7 +80,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0304**](tasks/T-0304.md) [data] analysis/contemporary-origins.md says the full-cohort counts require a denominator derived under the same
 - [**T-0302**](tasks/T-0302.md) [data] The summary's checks compare numbers and three sentences
 - [**T-0301**](tasks/T-0301.md) [data] Later, the split into several papers from the same records: the lead article, the programme record, a paper
-- [**T-0299**](tasks/T-0299.md) [data] A correction owed, found by the merge and not made in it
 - [**T-0298**](tasks/T-0298.md) [data] The three media of the half-lives are named in two ways: natural water, a tenth of that water and artificial
 - [**T-0297**](tasks/T-0297.md) [data] Growth or sorting (Q-050): whether large granules hold more carbon because organic matter is added as they
 - [**T-0296**](tasks/T-0296.md) [data] Fragment inheritance: when a granule breaks, what carries the capacity to bind grains to its fragments
@@ -267,4 +266,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 32 done, 2 dropped, 48 superseded.
+Not listed: 33 done, 2 dropped, 48 superseded.

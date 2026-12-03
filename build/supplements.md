@@ -542,6 +542,7 @@ One subsection per pass. The thematic sections below, H.1 onwards, hold the same
 | Change | Cut |
 | --- | --- |
 | **The sentence that a donor with a first detection of alpha is no more likely to be positive again says more than 2 of 48 later runs can carry.** Section 4.2 and Q-001 said so, and the row of version 5.199 repeats it. Struck and dated: the interval on 2 of 48 is 0.5 to 14.3 percent, against 1.5 to 4.4 for 15 of 561, Fisher's exact test p = 0.64, and a rate up to five times the background one is not excluded. The wording is now that no difference was seen. The comparison was made after the result was seen and the runs of one donor are not independent. Task T-0314 closed | against |
+| **Q-026's third reason and the sentence that a chamber opened once has a detection probability that is zero for every purpose were too strong, and are struck and dated.** Written in version 5.156 on a table of the share left of a product made at one moment; for products released at times spread evenly through the wait the share left is 0.049 at a week for the shortest half-life held and about 0.001 to 0.005 at a year, not 1.44e-09 or zero. The first two reasons stand alone, so the answer, that there is no bound, stands. Task T-0299 closed | against |
 
 #### Version 5.201
 
@@ -4392,7 +4393,7 @@ E in litre-years, or an equivalent unit, for each published search for unplaceab
 
 #### Where it stands
 
-**Answered in version 5.156: there is no bound, and the reasons are three.** The exposure of each published search held here is computed, and each is too small by a factor of 5.5 to 219 to bound one event per litre-year even at perfect detection. None of them looked for the event in question. And for a product that is not maintained, the loss rate of its setting puts a ceiling on detection that falls to nothing within days. The searches this paper proposes are no better placed: the one that is specified can bound only rates above a million events per litre-year, and the other has no volume or duration to compute from.
+**Answered in version 5.156: there is no bound, and the reasons are three.** The exposure of each published search held here is computed, and each is too small by a factor of 5.5 to 219 to bound one event per litre-year even at perfect detection. None of them looked for the event in question. ~~And for a product that is not maintained, the loss rate of its setting puts a ceiling on detection that falls to nothing within days.~~ **Corrected in version 5.202:** and for a product that is not maintained, the loss rate of its setting puts a ceiling on detection that falls roughly as the inverse of the wait, not to nothing: averaged over release times spread evenly through the wait, 0.049 at a week for the shortest half-life held and about 0.001 at a year (the table below the correction). The first two reasons stand alone, so there is still no bound; this one is weaker than it was written. The searches this paper proposes are no better placed: the one that is specified can bound only rates above a million events per litre-year, and the other has no volume or duration to compute from.
 
 *The standing before version 5.156, kept as it was written:* **Without this the paper has no upper bound on the rate of origination in any setting at all** — not a weak bound, none. Section 9.1 gives the Poisson value 2.996/E for zero detections, and E has never been reported by anyone, this paper included. Raised in version 3.4, and it is the item that makes Stage 3 of the track different from Section 20: a search with an unknown expected yield cannot bound anything, whichever way it comes out.
 
@@ -4484,7 +4485,15 @@ None could bound one event per litre-year at any efficiency. The surveys of unas
 | diluted, 18.71 h | 0.964 | 0.411 | 0.00198 | 2.6e-12 |
 | artificial, 30.70 h | 0.978 | 0.582 | 0.0225 | 8.71e-08 |
 
-So a chamber left for years and opened once has, for anything unmaintained, a *q* that is zero for every purpose: step 10 as written can find a lineage that keeps itself going, and can bound nothing about products that do not.
+~~So a chamber left for years and opened once has, for anything unmaintained, a *q* that is zero for every purpose: step 10 as written can find a lineage that keeps itself going, and can bound nothing about products that do not.~~ **Corrected in version 5.202:** the table is the share left of a product made at one moment and sampled that long afterwards. For products released at times spread evenly through the wait the share left on average is (1 - e^(-lambda T)) / (lambda T), which `mean_remaining` in `analysis/exposure.py` computes:
+
+| Half-life held | after 1 hour | 24 hours | 7 days | 30 days | a year |
+| --- | --- | --- | --- | --- | --- |
+| natural water, 5.72 h | 0.942 | 0.325 | 0.0491 | 0.0115 | 0.000942 |
+| diluted, 18.71 h | 0.982 | 0.662 | 0.16 | 0.0375 | 0.00308 |
+| artificial, 30.70 h | 0.989 | 0.772 | 0.258 | 0.0615 | 0.00506 |
+
+So a chamber left for years and opened once has, for anything unmaintained, a *q* of about 0.001 to 0.005, not zero. That is still small: step 10 as written can find a lineage that keeps itself going, and can bound very little about products that do not, and a product made at the start of the wait is gone. The media are named here as the table above names them; their names in the source's Table 1 are the item of T-0298.
 
 **Said at the merge of 2 December 2026 (version 5.195), and not repaired here.** This section was written in version 5.156 on a line that did not hold the correction of 1 December above. The table is the share left of a product made at one moment and sampled that long afterwards. For products released at times spread evenly over the wait, the share left on average is (1 − e^(−λT))/(λT): 0.049 for the 5.72-hour half-life at weekly sampling, the correction's figure, where the table's row gives 1.44e-09; for a wait of a year it is about 0.0009. *Zero for every purpose* is therefore too strong as it stands: it holds for a product made at the start of the wait and not for one made near its end. **A correction owed, in a pass of its own.**
 

@@ -25,7 +25,7 @@ Computed from the records of version 5.202 when this file is generated; nothing 
 | Graded clues | 81: 6 discriminate fully, 30 partly, 45 not at all |
 | Open or proposed questions | 30 of 50 |
 | Decisions | 43 in force, 1 superseded |
-| Changes in the revision history, by the direction each cut | 252 against, 26 for, 436 neutral, 3 mixed, of 717 |
+| Changes in the revision history, by the direction each cut | 253 against, 26 for, 436 neutral, 3 mixed, of 718 |
 
 ## What to read
 

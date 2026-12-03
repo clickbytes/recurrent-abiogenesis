@@ -13,6 +13,7 @@ One subsection per pass. The thematic sections below, H.1 onwards, hold the same
 | Change | Cut |
 | --- | --- |
 | **The sentence that a donor with a first detection of alpha is no more likely to be positive again says more than 2 of 48 later runs can carry.** Section 4.2 and Q-001 said so, and the row of version 5.199 repeats it. Struck and dated: the interval on 2 of 48 is 0.5 to 14.3 percent, against 1.5 to 4.4 for 15 of 561, Fisher's exact test p = 0.64, and a rate up to five times the background one is not excluded. The wording is now that no difference was seen. The comparison was made after the result was seen and the runs of one donor are not independent. Task T-0314 closed | against |
+| **Q-026's third reason and the sentence that a chamber opened once has a detection probability that is zero for every purpose were too strong, and are struck and dated.** Written in version 5.156 on a table of the share left of a product made at one moment; for products released at times spread evenly through the wait the share left is 0.049 at a week for the shortest half-life held and about 0.001 to 0.005 at a year, not 1.44e-09 or zero. The first two reasons stand alone, so the answer, that there is no bound, stands. Task T-0299 closed | against |
 
 #### Version 5.201
 
