@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-164 open: 21 decide, 15 blocked, 128 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+163 open: 21 decide, 15 blocked, 127 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -54,7 +54,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (128)
+## Work that can be done (127)
 
 - [**T-0341**](tasks/T-0341.md) [data] The checksums pinned for the SRA toolkit and Infernal installers were never compared with published ones
 - [**T-0340**](tasks/T-0340.md) [data] The manuscript step of the build waits 28 seconds while using one second of processor
@@ -141,7 +141,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0112**](tasks/T-0112.md) [data] life set changes one field and not the three edits of a regrading
 - [**T-0109**](tasks/T-0109.md) [data] The renderers themselves are tested by comparison with the records, not on constructed input
 - [**T-0108**](tasks/T-0108.md) [data] to_html has no test of its own
-- [**T-0101**](tasks/T-0101.md) [data] A correction owed to Supplement D.5, in its own pass
 - [**T-0100**](tasks/T-0100.md) [data] The year of the giant-virus row (2015 in D.5, 2014 in the candidate) and the phrase that the topology was
 - [**T-0094**](tasks/T-0094.md) [data] The clue marks that can still move
 - [**T-0091**](tasks/T-0091.md) [data] The years of the HDV row (2018 to 2021)
@@ -185,4 +184,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 112 done, 5 dropped, 58 superseded.
+Not listed: 113 done, 5 dropped, 58 superseded.
