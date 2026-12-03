@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-219 open: 36 decide, 10 blocked, 173 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+215 open: 36 decide, 10 blocked, 169 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (173)
+## Work that can be done (169)
 
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
@@ -78,12 +78,8 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0302**](tasks/T-0302.md) [data] The summary's checks compare numbers and three sentences
 - [**T-0301**](tasks/T-0301.md) [data] Later, the split into several papers from the same records: the lead article, the programme record, a paper
 - [**T-0297**](tasks/T-0297.md) [data] Growth or sorting (Q-050): whether large granules hold more carbon because organic matter is added as they
-- [**T-0296**](tasks/T-0296.md) [data] Fragment inheritance: when a granule breaks, what carries the capacity to bind grains to its fragments
-- [**T-0295**](tasks/T-0295.md) [data] Persistence through exchange: what measurement shows that one object kept a function while its material was
 - [**T-0294**](tasks/T-0294.md) [data] Q-050: set the model against the ranges found, in a pass of its own, with what is expected written first
 - [**T-0293**](tasks/T-0293.md) [data] Q-050: the blind test again with the two size classes the source's abstract gives (30–249 and over 250 µm)
-- [**T-0292**](tasks/T-0292.md) [data] Fragment inheritance: print R against F and S separately, so that its E2 can be read; a classifier told the
-- [**T-0291**](tasks/T-0291.md) [data] Persistence: continuity observed with error, since an error-free watch decides by construction
 - [**T-0290**](tasks/T-0290.md) [data] A variant that measures what Q-050 now says is missing: the starting carbon level known to a stated error
 - [**T-0289**](tasks/T-0289.md) [data] Q-050, from the audit of version 5.194, none of it done: match the extent of aggregation between the worlds
 - [**T-0277**](tasks/T-0277.md) [data] Add the other inputs to the manifest
@@ -240,4 +236,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 63 done, 2 dropped, 48 superseded.
+Not listed: 67 done, 2 dropped, 48 superseded.
