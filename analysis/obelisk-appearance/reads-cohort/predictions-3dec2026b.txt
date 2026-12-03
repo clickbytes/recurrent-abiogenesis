@@ -1,0 +1,57 @@
+Predictions for T-0306 and T-0307 (and the answer for T-0309), written before any of it was computed.
+Written 2026-12-03 (clock time recorded at commit; see the commit of this file alone). What had been
+seen: followup.txt, robustness.txt, obelisk-single-fragments-results.txt (positions and mismatch
+counts of the twelve single own fragments of alpha's first detections: every mate aligns to the
+1,167-nt reference with 0 to 4 mismatches in 78 to 97 nt), the VCF header and genotype rows (59
+sites, 29 runs of 7 donors: 2077, 6038, 2068, 5001, 2025, 2071, 3034), and that the VCF's contig is
+1,164 nt long, not the stored 1,167, so its coordinates do not equal the reference's and must be
+placed first. No fragment base at any site had been looked at. None of the 15 first-detection
+donors is among the 7 donors of the VCF, so "the donor's own sequence" is not in the VCF and the
+comparison can only be with the 7 carriers.
+
+T-0306  the kept reads of alpha's first detections against the 59 sites of lp_SNPs.vcf
+  Sites are placed on the stored reference by matching the VCF's REF allele with a piecewise offset
+  (contig 1,164 vs 1,167: at least one indel); a site whose placement cannot be anchored is not used.
+  Only single-base sites (46 of 59) are read; the 13 multi-base sites are not.
+  Predicted:
+  - At least 10 of the 12 single own fragments (both mates together) cover at least one usable site;
+    at most 2 cover none. (A mate of 92 to 97 nt on a reference with 59 sites at a mean spacing of
+    about 20 nt should reach about four.) Also predicted: the 3 first detections that are not single
+    fragments cover sites too.
+  - Of the fragments that cover a site, at least half cover only sites at which the 7 carriers do
+    not all agree is unlikely: predicted that at least 5 of 12 fragments cover no site at which
+    the carriers' called bases differ among donors, so decide nothing between carriers; at most 4
+    of the 12 single fragments are consistent with exactly one carrier donor or a subset of fewer
+    than all seven.
+  - Of covered single-base sites, at least 85% show the REF or the first ALT allele of the VCF
+    (a base outside both is a sequencing error or a different variant); mismatches against the
+    reference seen in the earlier results (0 to 4 per mate) are mostly sites of the VCF: at least
+    half of the mismatching positions in the 22 mates are at VCF sites.
+  - No fragment matches one carrier donor's sequence at every covered site while differing from
+    all the others at a site where they differ, for more than 3 of the 12; that is, the result does
+    not make carry-over from a single carrier the likely reading for most fragments.
+  The result changes if: fewer than 8 of 12 single fragments cover a usable site; or more than 6 are
+  consistent with exactly one carrier donor; or under 70% of covered bases are REF or ALT.
+  What this cannot show (said now): no sequencing batch is held, so a match to a carrier is not
+  carry-over; a fragment of one to a few informative sites is weak; the VCF reference and the stored
+  reference are different sequences and the placement is mine.
+
+T-0307  C3 and C6 against single fragments
+  C3 (alpha in 7 to 12 donors) is 23 donors with one own fragment or more. 23 = 8 donors positive in
+  the first run + 15 first detections. Predicted: removing donors whose only positive evidence is
+  one own fragment in one run leaves 10 to 12 donors (11 expected), so C3 would have held, inside 7
+  to 12, with a positive threshold of two own fragments in some run. Counting donors by "positive in
+  two or more runs" instead gives 8 to 11.
+  C6 (alpha first detections at most 3): 15 as registered; 4 when a positive run needs two own
+  fragments (seen in followup.txt); 3 when the 12 single-fragment first detections are removed
+  outright; 3 at four fragments. Predicted: C6 failed as registered and held at the threshold of
+  four fragments, failed by one at two fragments.
+  The result changes if: the donors without a multi-fragment run number more than 12 or fewer than
+  9 (then C3 would not be within the band).
+
+T-0309  share of a run's reads that is microbial RNA the element lives in
+  Predicted: the held data do not allow it. by_run.tsv and ena_read_run.tsv hold only the reads and
+  bases of a run; host/taxonomic_profiles.tsv.gz is the MetaPhlAn relative abundance of metagenomes
+  (relative among assigned microbes), not the share of reads that is microbial in a metatranscriptome.
+  Looked at to say this: the READMEs and the first rows only. A one-line answer in the results file;
+  no analysis is run.
