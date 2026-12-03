@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-244 open: 36 decide, 10 blocked, 198 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+243 open: 36 decide, 10 blocked, 197 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,8 +64,9 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (198)
+## Work that can be done (197)
 
+- [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
 - [**T-0327**](tasks/T-0327.md) [data] Q-001: are the four single-fragment first detections of alpha at positions 131 to 146 a coverage effect?
 - [**T-0326**](tasks/T-0326.md) [data] The rebuild of the repository's form: what is done and what is left (D-0044, D-0045)
@@ -136,13 +137,11 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0209**](tasks/T-0209.md) [data] Thirty-five clues are found in part
 - [**T-0208**](tasks/T-0208.md) [data] Conjectures and questions
 - [**T-0207**](tasks/T-0207.md) [data] The comparison is one reader's, made once
-- [**T-0204**](tasks/T-0204.md) [data] The concentration of nucleotides is unstated where the argument needs it
 - [**T-0203**](tasks/T-0203.md) [data] The reports this pass could not find by its method
 - [**T-0202**](tasks/T-0202.md) [data] The strongest case the records allow is written nowhere in the repository
 - [**T-0201**](tasks/T-0201.md) [data] A PMID for the source of clue 2.3 turned up in the search for Q-027
 - [**T-0200**](tasks/T-0200.md) [data] Q-042 first, because it can take two links away
 - [**T-0199**](tasks/T-0199.md) [data] Q-043 is a report the script of Q-037 does not print
-- [**T-0198**](tasks/T-0198.md) [data] Section 15.2's table of where convergence stops carries no source per row
 - [**T-0195**](tasks/T-0195.md) [data] Seven questions were added and no clue, record or conjecture
 - [**T-0192**](tasks/T-0192.md) [data] Twenty-two of the thirty-five clues that quote a figure quote at least one that is in no text held
 - [**T-0191**](tasks/T-0191.md) [data] The pass sees only What was observed
@@ -265,4 +264,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 34 done, 2 dropped, 48 superseded.
+Not listed: 36 done, 2 dropped, 48 superseded.

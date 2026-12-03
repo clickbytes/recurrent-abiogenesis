@@ -8,13 +8,14 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 436, against 254, for 26, mixed 3** of 719 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 436, against 255, for 26, mixed 3** of 720 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
 - *(against)* The sentence that a donor with a first detection of alpha is no more likely to be positive again says more than 2 of 48 later runs can carry
 - *(against)* Q-026's third reason and the sentence that a chamber opened once has a detection probability that is zero for every purpose were too strong, and are struck and dated
 - *(against)* The three media of the half-lives were named in two ways, and the older names are corrected where they are read as measurements
+- *(against)* Sections 25.2 and Q-009 did not say at what concentration of nucleotides an extension has been shown
 
 ### Version 5.201
 
