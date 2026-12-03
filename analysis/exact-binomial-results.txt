@@ -1,0 +1,3 @@
+first: 2 of 48 = 4.2 percent, exact 95 percent interval 0.5 to 14.3
+second: 15 of 561 = 2.7 percent, exact 95 percent interval 1.5 to 4.4
+Fisher exact, two-sided: p = 0.64; ratio of proportions 1.56

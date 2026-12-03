@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.202
+
+| Change | Cut |
+| --- | --- |
+| **The sentence that a donor with a first detection of alpha is no more likely to be positive again says more than 2 of 48 later runs can carry.** Section 4.2 and Q-001 said so, and the row of version 5.199 repeats it. Struck and dated: the interval on 2 of 48 is 0.5 to 14.3 percent, against 1.5 to 4.4 for 15 of 561, Fisher's exact test p = 0.64, and a rate up to five times the background one is not excluded. The wording is now that no difference was seen. The comparison was made after the result was seen and the runs of one donor are not independent. Task T-0314 closed | against |
+
 #### Version 5.201
 
 | Change | Cut |
