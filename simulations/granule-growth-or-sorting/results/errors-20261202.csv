@@ -1,0 +1,117 @@
+# seed: 20261202
+# scenario_sha256: 1dbec8e9386cb4255fc2e96d0ba4667e2e2a9fe0f8f8f3cbc909ceb32da0c77e
+# commit: 0d9cbeb0e4def73c5aa9db84f7ff7fba4c25f463
+# scenario: scenario-variants.json
+# synthetic: true
+# mode: errors seed=20261202
+table,label,metric,value
+E,gmin=2 tau=0.0 sd_cv=0.1,BC_bad_spread,1
+E,gmin=2 tau=0.0 sd_cv=0.1,BC_n,80
+E,gmin=2 tau=0.0 sd_cv=0.3,BC_bad_spread,1
+E,gmin=2 tau=0.0 sd_cv=0.3,BC_n,80
+E,gmin=2 tau=0.0 sd_cv=0.6,BC_bad_spread,2
+E,gmin=2 tau=0.0 sd_cv=0.6,BC_n,80
+E,gmin=2 tau=0.0 sd_cv=1.0,BC_bad_spread,4
+E,gmin=2 tau=0.0 sd_cv=1.0,BC_n,80
+E,gmin=2 tau=0.0,BC_bad_means,1
+E,gmin=2 tau=0.0,BC_n_means,80
+E,gmin=2 tau=0.0,kept,40/40/40/40/40/40
+E,gmin=2 tau=0.1 sd_cv=0.1,BC_bad_spread,3
+E,gmin=2 tau=0.1 sd_cv=0.1,BC_n,80
+E,gmin=2 tau=0.1 sd_cv=0.3,BC_bad_spread,3
+E,gmin=2 tau=0.1 sd_cv=0.3,BC_n,80
+E,gmin=2 tau=0.1 sd_cv=0.6,BC_bad_spread,3
+E,gmin=2 tau=0.1 sd_cv=0.6,BC_n,80
+E,gmin=2 tau=0.1 sd_cv=1.0,BC_bad_spread,4
+E,gmin=2 tau=0.1 sd_cv=1.0,BC_n,80
+E,gmin=2 tau=0.1,BC_bad_means,4
+E,gmin=2 tau=0.1,BC_n_means,80
+E,gmin=2 tau=0.1,kept,40/40/40/40/40/40
+E,gmin=2 tau=0.2 sd_cv=0.1,BC_bad_spread,2
+E,gmin=2 tau=0.2 sd_cv=0.1,BC_n,80
+E,gmin=2 tau=0.2 sd_cv=0.3,BC_bad_spread,5
+E,gmin=2 tau=0.2 sd_cv=0.3,BC_n,80
+E,gmin=2 tau=0.2 sd_cv=0.6,BC_bad_spread,5
+E,gmin=2 tau=0.2 sd_cv=0.6,BC_n,80
+E,gmin=2 tau=0.2 sd_cv=1.0,BC_bad_spread,5
+E,gmin=2 tau=0.2 sd_cv=1.0,BC_n,80
+E,gmin=2 tau=0.2,BC_bad_means,4
+E,gmin=2 tau=0.2,BC_n_means,80
+E,gmin=2 tau=0.2,kept,40/40/40/40/40/40
+E,gmin=2 tau=0.35 sd_cv=0.1,BC_bad_spread,5
+E,gmin=2 tau=0.35 sd_cv=0.1,BC_n,80
+E,gmin=2 tau=0.35 sd_cv=0.3,BC_bad_spread,5
+E,gmin=2 tau=0.35 sd_cv=0.3,BC_n,80
+E,gmin=2 tau=0.35 sd_cv=0.6,BC_bad_spread,5
+E,gmin=2 tau=0.35 sd_cv=0.6,BC_n,80
+E,gmin=2 tau=0.35 sd_cv=1.0,BC_bad_spread,6
+E,gmin=2 tau=0.35 sd_cv=1.0,BC_n,80
+E,gmin=2 tau=0.35,BC_bad_means,6
+E,gmin=2 tau=0.35,BC_n_means,80
+E,gmin=2 tau=0.35,kept,40/40/40/40/40/40
+E,gmin=2 tau=0.5 sd_cv=0.1,BC_bad_spread,12
+E,gmin=2 tau=0.5 sd_cv=0.1,BC_n,80
+E,gmin=2 tau=0.5 sd_cv=0.3,BC_bad_spread,16
+E,gmin=2 tau=0.5 sd_cv=0.3,BC_n,80
+E,gmin=2 tau=0.5 sd_cv=0.6,BC_bad_spread,17
+E,gmin=2 tau=0.5 sd_cv=0.6,BC_n,80
+E,gmin=2 tau=0.5 sd_cv=1.0,BC_bad_spread,18
+E,gmin=2 tau=0.5 sd_cv=1.0,BC_n,80
+E,gmin=2 tau=0.5,BC_bad_means,16
+E,gmin=2 tau=0.5,BC_n_means,80
+E,gmin=2 tau=0.5,kept,40/40/40/40/40/40
+E,gmin=10 tau=0.0 sd_cv=0.1,BC_bad_spread,2
+E,gmin=10 tau=0.0 sd_cv=0.1,BC_n,80
+E,gmin=10 tau=0.0 sd_cv=0.3,BC_bad_spread,2
+E,gmin=10 tau=0.0 sd_cv=0.3,BC_n,80
+E,gmin=10 tau=0.0 sd_cv=0.6,BC_bad_spread,2
+E,gmin=10 tau=0.0 sd_cv=0.6,BC_n,80
+E,gmin=10 tau=0.0 sd_cv=1.0,BC_bad_spread,1
+E,gmin=10 tau=0.0 sd_cv=1.0,BC_n,80
+E,gmin=10 tau=0.0,BC_bad_means,1
+E,gmin=10 tau=0.0,BC_n_means,80
+E,gmin=10 tau=0.0,kept,40/40/40/40/40/40
+E,gmin=10 tau=0.1 sd_cv=0.1,BC_bad_spread,9
+E,gmin=10 tau=0.1 sd_cv=0.1,BC_n,80
+E,gmin=10 tau=0.1 sd_cv=0.3,BC_bad_spread,7
+E,gmin=10 tau=0.1 sd_cv=0.3,BC_n,80
+E,gmin=10 tau=0.1 sd_cv=0.6,BC_bad_spread,8
+E,gmin=10 tau=0.1 sd_cv=0.6,BC_n,80
+E,gmin=10 tau=0.1 sd_cv=1.0,BC_bad_spread,6
+E,gmin=10 tau=0.1 sd_cv=1.0,BC_n,80
+E,gmin=10 tau=0.1,BC_bad_means,8
+E,gmin=10 tau=0.1,BC_n_means,80
+E,gmin=10 tau=0.1,kept,40/40/40/40/40/40
+E,gmin=10 tau=0.2 sd_cv=0.1,BC_bad_spread,10
+E,gmin=10 tau=0.2 sd_cv=0.1,BC_n,80
+E,gmin=10 tau=0.2 sd_cv=0.3,BC_bad_spread,14
+E,gmin=10 tau=0.2 sd_cv=0.3,BC_n,80
+E,gmin=10 tau=0.2 sd_cv=0.6,BC_bad_spread,13
+E,gmin=10 tau=0.2 sd_cv=0.6,BC_n,80
+E,gmin=10 tau=0.2 sd_cv=1.0,BC_bad_spread,17
+E,gmin=10 tau=0.2 sd_cv=1.0,BC_n,80
+E,gmin=10 tau=0.2,BC_bad_means,16
+E,gmin=10 tau=0.2,BC_n_means,80
+E,gmin=10 tau=0.2,kept,40/40/40/40/40/40
+E,gmin=10 tau=0.35 sd_cv=0.1,BC_bad_spread,7
+E,gmin=10 tau=0.35 sd_cv=0.1,BC_n,80
+E,gmin=10 tau=0.35 sd_cv=0.3,BC_bad_spread,18
+E,gmin=10 tau=0.35 sd_cv=0.3,BC_n,80
+E,gmin=10 tau=0.35 sd_cv=0.6,BC_bad_spread,18
+E,gmin=10 tau=0.35 sd_cv=0.6,BC_n,80
+E,gmin=10 tau=0.35 sd_cv=1.0,BC_bad_spread,20
+E,gmin=10 tau=0.35 sd_cv=1.0,BC_n,80
+E,gmin=10 tau=0.35,BC_bad_means,18
+E,gmin=10 tau=0.35,BC_n_means,80
+E,gmin=10 tau=0.35,kept,40/40/40/40/40/40
+E,gmin=10 tau=0.5 sd_cv=0.1,BC_bad_spread,15
+E,gmin=10 tau=0.5 sd_cv=0.1,BC_n,80
+E,gmin=10 tau=0.5 sd_cv=0.3,BC_bad_spread,25
+E,gmin=10 tau=0.5 sd_cv=0.3,BC_n,80
+E,gmin=10 tau=0.5 sd_cv=0.6,BC_bad_spread,26
+E,gmin=10 tau=0.5 sd_cv=0.6,BC_n,80
+E,gmin=10 tau=0.5 sd_cv=1.0,BC_bad_spread,32
+E,gmin=10 tau=0.5 sd_cv=1.0,BC_n,80
+E,gmin=10 tau=0.5,BC_bad_means,33
+E,gmin=10 tau=0.5,BC_n_means,80
+E,gmin=10 tau=0.5,kept,40/40/40/40/40/40

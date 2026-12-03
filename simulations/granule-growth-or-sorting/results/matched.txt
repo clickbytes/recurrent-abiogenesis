@@ -1,0 +1,52 @@
+variants --matched (T-0289): ALL NUMBERS BELOW ARE SYNTHETIC
+merges per round 90 (objects at the end: 300), added matter carbon share f_org=0.5, seed=20261202
+
+Table M1. Structure with and without matching (default priors, observer noise and missing off)
+  replicates per row 30; means over replicates with smallest and largest fractions present
+  mode     world   small/start small/whole large/whole  objects  n small  valid
+  unmatchedA             0.982       0.982       0.992      294       39     30
+  unmatchedB             0.592       0.592       1.145      621      250     15
+  unmatchedC             1.128       0.839       1.012      310       41     30
+  unmatchedD             0.627       0.488       1.172      689      326     18
+  matched  A             0.987       0.987       0.991      300       40     30
+  matched  B             0.559       0.559       1.081      300      101     30
+  matched  C             1.113       0.829       1.009      300       38     30
+  matched  D             0.582       0.444       1.074      300      120     30
+
+Table M2. Prior draws whose observed absolute carbon shares fall in both published ranges
+  small fraction 0.81-1.19 percent and large fraction 2.1-4.54 percent at once; starting level factor sd 0.5; prior {'beta_range': [0.25, 1.5], 'g_range': [0.0001, 0.004]}
+  world   kept (library)  tries  share %    kept (test)  tries  share %
+  A                    0   4000     0.00              0   4000     0.00
+  B                   40    490     8.16             40    670     5.97
+  C                   40   1437     2.78             40   1101     3.63
+  D                   40    247    16.19             40    208    19.23
+  (caps: 4000 tries per world and set; a world with fewer than 10 kept in the library is left out: A)
+
+Table M3. Blind test among draws inside the absolute ranges (SYNTHETIC)
+  worlds in the classifier: B, C, D
+  absolute means alone       B and C wrong or unresolved: 33 of 80 (41.2 percent)
+    true \ answer           B           C           D  unresolved
+    B                     28           6           0           6
+    C                      7          19          11           3
+    D                      7          13          16           4
+  absolute means + spread    B and C wrong or unresolved: 7 of 80 (8.8 percent)
+    true \ answer           B           C           D  unresolved
+    B                     35           4           0           1
+    C                      0          38           2           0
+    D                      4           8          24           4
+  relative means alone       B and C wrong or unresolved: 33 of 80 (41.2 percent)
+    true \ answer           B           C           D  unresolved
+    B                     25          11           0           4
+    C                      6          22          10           2
+    D                      4          13          19           4
+  relative means + spread    B and C wrong or unresolved: 14 of 80 (17.5 percent)
+    true \ answer           B           C           D  unresolved
+    B                     34           2           2           2
+    C                      1          32           4           3
+    D                      5           8          23           4
+
+wrote simulations/granule-growth-or-sorting/results/matched.csv
+
+real	3m2.466s
+user	0m0.000s
+sys	0m0.015s

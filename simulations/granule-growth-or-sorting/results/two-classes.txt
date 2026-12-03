@@ -1,0 +1,47 @@
+granule-growth-or-sorting --published: ALL NUMBERS BELOW ARE SYNTHETIC
+seed=20261202  window for the ratio of the largest to the smallest fraction: 1.76 - 5.6
+published ranges [ranges over five sites found in uetake2016 (full text, 2016, FEMS Microbiology Ecology); the per-site values, its Table S1, are not held]:
+  30-100 um: 0.81 - 1.19 percent carbon; 250-1000 um: 2.1 - 4.54 percent; ratio of centres 3.32
+
+Table P1. Ratio of largest to smallest fraction, extended grids (SYNTHETIC)
+  replicates per row: 20
+  world param     value  ratio mean  valid  in window  >= centre
+  B     beta     0.5000       1.208     19          0          0
+  B     beta     1.0000       1.162     18          0          0
+  B     beta     1.5000       1.352      6          0          0
+  C     g        0.0010       1.013     20          0          0
+  C     g        0.0020       1.042     19          0          0
+  C     g        0.0030       1.002     17          0          0
+  C     g        0.0040       1.042     20          0          0
+
+Table P2. Prior draws whose observed ratio falls in the window (SYNTHETIC)
+  extended prior: beta [0.25, 1.5], g [0.0001, 0.004]
+  world   kept (library)  tries  share %    kept (test)  tries  share %
+  A                    0    300      0.0              0    300      0.0
+  B                    0    300      0.0              2    300      0.7
+  C                    0    300      0.0              0    300      0.0
+  D                    2    300      0.7              8    300      2.7
+  (tries stop at 300 per world; a world with fewer than 10 kept in the library is left out of the classifier)
+
+Table P3a. Conditional blind test, fraction means alone (SYNTHETIC)
+  not run: 0 world(s) kept in the library (need 2); kept: none
+
+Table P3b. Conditional blind test, means plus spread of single small particles (SYNTHETIC)
+  not run: 0 world(s) kept in the library (need 2); kept: none
+
+Table P4. Mean carbon share of each fraction relative to the population's, default priors (SYNTHETIC)
+  replicates per world: 30; sieve edges [30.0, 250.0, 1000.0] um
+  world       fraction 0      fraction 1
+  A         1.015 (n=29)    0.994 (n=29)
+  B         0.979 (n=29)    1.146 (n=18)
+  C         1.804 (n=29)    1.829 (n=30)
+  D         1.441 (n=29)    1.788 (n=20)
+
+Table P5. Conditional blind test with the starting carbon level unknown (SYNTHETIC)
+  starting shares multiplied per case by a lognormal factor, sd 0.5 in the logarithm
+  kept in the library / tries: A 0/300, B 2/300, C 0/300, D 4/300
+  worlds in the classifier: ; left out: A, B, C, D
+  not run: 0 world(s) kept in the library (need 2)
+
+
+wrote simulations/granule-growth-or-sorting/results/two-classes.csv
