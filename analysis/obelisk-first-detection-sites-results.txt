@@ -1,0 +1,211 @@
+Folder read: D:/Git/life/external/integration-worktree/analysis/obelisk-appearance/reads-cohort; VCF D:/Git/life/external/integration-worktree/analysis/obelisk-appearance/lp_SNPs.vcf
+PART 1 (T-0306): first-detection fragments of alpha at the 59 sites of lp_SNPs.vcf (29 runs of 7 carrier donors: 2025, 2068, 2071, 2077, 3034, 5001, 6038)
+VCF contig 1,164 nt; reference 1167 nt. Placement offsets (pos + offset = 0-based reference position): -496 x19, -493 x32, -492 x8
+Sites: 37 single-base anchored by REF (strict), 10 by first ALT (weak), 0 single-base not anchored, 12 multi-base.
+Usable sites: 47; of them, carriers' called alleles differ among donors at 29.
+
+15 first detections; each own fragment, each mate. 'covers' = usable sites inside the mate; base = the read's base on the reference strand; 'allele' = REF, ALTn or other; holders = carrier donors with that allele called in any run.
+2008 SRR5949152 2014-02-19 (single) fragment 6988836: covers 13 usable sites, 9 where carriers differ; mismatches to reference 4, at VCF sites 3; non-REF alleles 0; carriers not excluded: 2071,2077
+    /1 vcf pos  657 ref pos  163 + strict base G REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  675 ref pos  181 + strict base G REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+    /1 vcf pos  717 ref pos  223 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  723 ref pos  229 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 7 called
+    /2 vcf pos  717 ref pos  223 - strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  723 ref pos  229 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 7 called
+    /2 vcf pos  753 ref pos  259 - strict base G other holders - of 7 called
+    /2 vcf pos  759 ref pos  265 - weak base C REF   holders 2071,2077,3034,5001 of 7 called
+    /2 vcf pos  774 ref pos  280 - strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  780 ref pos  286 - strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos  786 ref pos  292 - strict base C REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+    /2 vcf pos  795 ref pos  301 - weak base T REF   holders 2025,2068,2071,2077,3034,5001 of 7 called
+    /2 vcf pos  796 ref pos  302 - strict base A REF   holders 2025,2071,2077,6038 of 7 called
+2028 SRR5949535 2015-02-03 (single) fragment 917812: covers 5 usable sites, 2 where carriers differ; mismatches to reference 1, at VCF sites 1; non-REF alleles 0; carriers not excluded: 2025,2071,2077,3034
+    /1 vcf pos  627 ref pos  133 + strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  657 ref pos  163 + strict base G REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  675 ref pos  181 + strict base G REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+    /2 vcf pos  972 ref pos  478 - weak base A REF   holders 2025,2071,2077,5001 of 6 called
+    /2 vcf pos  979 ref pos  485 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+2048 SRR5949559 2015-08-04 (single) fragment 158171: covers 5 usable sites, 3 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,5001,6038
+    /1 vcf pos 1062 ref pos  568 + strict base T REF   holders 2025,2071,2077,5001,6038 of 7 called
+    /1 vcf pos 1097 ref pos  603 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos 1097 ref pos  603 - strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos   19 ref pos  689 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos   21 ref pos  691 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+2069 SRR5950246 2015-10-29 (single) fragment 424964: covers 3 usable sites, 2 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,3034,5001,6038
+    /1 vcf pos  571 ref pos   77 - strict base G REF   holders 2025,2071,2077,5001,6038 of 6 called
+    /1 vcf pos  627 ref pos  133 - strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  571 ref pos   77 + strict base G REF   holders 2025,2071,2077,5001,6038 of 6 called
+2072 SRR5949436 2015-07-07 (single) fragment 2454481: covers 13 usable sites, 10 where carriers differ; mismatches to reference 4, at VCF sites 3; non-REF alleles 0; carriers not excluded: 2071,2077
+    /1 vcf pos  717 ref pos  223 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  723 ref pos  229 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 7 called
+    /1 vcf pos  753 ref pos  259 + strict base T REF   holders 2071,2077,3034,6038 of 7 called
+    /1 vcf pos  759 ref pos  265 + weak base C REF   holders 2071,2077,3034,5001 of 7 called
+    /1 vcf pos  774 ref pos  280 + strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  753 ref pos  259 - strict base T REF   holders 2071,2077,3034,6038 of 7 called
+    /2 vcf pos  759 ref pos  265 - weak base C REF   holders 2071,2077,3034,5001 of 7 called
+    /2 vcf pos  774 ref pos  280 - strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  780 ref pos  286 - strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos  786 ref pos  292 - strict base C REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+    /2 vcf pos  795 ref pos  301 - weak base T REF   holders 2025,2068,2071,2077,3034,5001 of 7 called
+    /2 vcf pos  796 ref pos  302 - strict base A REF   holders 2025,2071,2077,6038 of 7 called
+    /2 vcf pos  828 ref pos  334 - strict base T REF   holders 2025,2068,2077,6038 of 6 called
+2079 SRR5950279 2016-02-25 (7 own fragments) fragment 2129533: covers 3 usable sites, 3 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,5001,6038
+    /1 vcf pos 1062 ref pos  568 + strict base T REF   holders 2025,2071,2077,5001,6038 of 7 called
+    /1 vcf pos 1097 ref pos  603 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos 1097 ref pos  603 - strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+2079 SRR5950279 2016-02-25 (7 own fragments) fragment 3042129: covers 3 usable sites, 3 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,5001,6038
+    /1 vcf pos 1062 ref pos  568 + strict base T REF   holders 2025,2071,2077,5001,6038 of 7 called
+    /1 vcf pos 1097 ref pos  603 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos 1097 ref pos  603 - strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+2079 SRR5950279 2016-02-25 (7 own fragments) fragment 4749344: covers 10 usable sites, 7 where carriers differ; mismatches to reference 11, at VCF sites 2; non-REF alleles 0; carriers not excluded: 2077
+    /1 vcf pos  237 ref pos  907 + strict base T REF   holders 2068,2071,2077,3034,5001,6038 of 7 called
+    /1 vcf pos  245 ref pos  915 + strict base T REF   holders 2025,2068,2071,2077,6038 of 7 called
+    /1 vcf pos  252 ref pos  922 + strict base G REF   holders 2025,2068,2077,3034,5001,6038 of 7 called
+    /1 vcf pos  256 ref pos  926 + strict base G REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  349 ref pos 1023 - strict base G REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  376 ref pos 1050 - strict base G REF   holders 2025,2068,2071,2077,5001,6038 of 6 called
+    /2 vcf pos  383 ref pos 1057 - weak base G REF   holders 2071,2077 of 6 called
+    /2 vcf pos  395 ref pos 1069 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  405 ref pos 1079 - weak base A REF   holders 2068,2071,2077,5001 of 6 called
+    /2 vcf pos  407 ref pos 1081 - strict base T REF   holders 2025,2071,2077,5001,6038 of 6 called
+2079 SRR5950279 2016-02-25 (7 own fragments) fragment 5516450: covers 14 usable sites, 10 where carriers differ; mismatches to reference 17, at VCF sites 4; non-REF alleles 0; carriers not excluded: 2071,2077,3034
+    /1 vcf pos  858 ref pos  364 + weak base T REF   holders 2068,2071,2077,3034,5001 of 6 called
+    /1 vcf pos  860 ref pos  366 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  864 ref pos  370 + weak base A REF   holders 2068,2071,2077,3034,5001 of 7 called
+    /1 vcf pos  870 ref pos  376 + strict base T REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+    /1 vcf pos  891 ref pos  397 + strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  897 ref pos  403 + strict base T REF   holders 2025,2071,2077,3034,5001,6038 of 7 called
+    /1 vcf pos  915 ref pos  421 + strict base T REF   holders 2025,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos  858 ref pos  364 - weak base T REF   holders 2068,2071,2077,3034,5001 of 6 called
+    /2 vcf pos  860 ref pos  366 - strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  864 ref pos  370 - weak base A REF   holders 2068,2071,2077,3034,5001 of 7 called
+    /2 vcf pos  870 ref pos  376 - strict base T REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+    /2 vcf pos  891 ref pos  397 - strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  897 ref pos  403 - strict base T REF   holders 2025,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos  915 ref pos  421 - strict base T REF   holders 2025,2071,2077,3034,5001,6038 of 7 called
+2079 SRR5950279 2016-02-25 (7 own fragments) fragment 6313034: covers 3 usable sites, 3 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,5001,6038
+    /1 vcf pos 1062 ref pos  568 + strict base T REF   holders 2025,2071,2077,5001,6038 of 7 called
+    /1 vcf pos 1097 ref pos  603 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos 1097 ref pos  603 - strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+2079 SRR5950279 2016-02-25 (7 own fragments) fragment 6532709: covers 3 usable sites, 3 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,5001,6038
+    /1 vcf pos 1062 ref pos  568 + strict base T REF   holders 2025,2071,2077,5001,6038 of 7 called
+    /1 vcf pos 1097 ref pos  603 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos 1097 ref pos  603 - strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+2079 SRR5950279 2016-02-25 (7 own fragments) fragment 6858037: covers 14 usable sites, 10 where carriers differ; mismatches to reference 6, at VCF sites 4; non-REF alleles 0; carriers not excluded: 2071,2077,3034
+    /1 vcf pos  858 ref pos  364 + weak base T REF   holders 2068,2071,2077,3034,5001 of 6 called
+    /1 vcf pos  860 ref pos  366 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  864 ref pos  370 + weak base A REF   holders 2068,2071,2077,3034,5001 of 7 called
+    /1 vcf pos  870 ref pos  376 + strict base T REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+    /1 vcf pos  891 ref pos  397 + strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  897 ref pos  403 + strict base T REF   holders 2025,2071,2077,3034,5001,6038 of 7 called
+    /1 vcf pos  915 ref pos  421 + strict base T REF   holders 2025,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos  858 ref pos  364 - weak base T REF   holders 2068,2071,2077,3034,5001 of 6 called
+    /2 vcf pos  860 ref pos  366 - strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  864 ref pos  370 - weak base A REF   holders 2068,2071,2077,3034,5001 of 7 called
+    /2 vcf pos  870 ref pos  376 - strict base T REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+    /2 vcf pos  891 ref pos  397 - strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  897 ref pos  403 - strict base T REF   holders 2025,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos  915 ref pos  421 - strict base T REF   holders 2025,2071,2077,3034,5001,6038 of 7 called
+2084 SRR5949459 2015-08-25 (single) fragment 1636321: covers 5 usable sites, 1 where carriers differ; mismatches to reference 2, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2068,2071,2077,3034,5001,6038
+    /1 vcf pos   19 ref pos  689 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos   21 ref pos  691 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos   46 ref pos  716 + strict base G REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  138 ref pos  808 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  139 ref pos  809 - strict base A REF   holders 2068,2071,2077,5001,6038 of 6 called
+3003 SRR5949302 2014-11-06 (single) fragment 2566172: covers 3 usable sites, 1 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2068,2071,2077,3034,6038
+    /1 vcf pos  627 ref pos  133 + strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  657 ref pos  163 + strict base G REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  675 ref pos  181 + strict base G REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+3015 SRR5949349 2015-02-17 (single) fragment 3827028: covers 1 usable sites, 1 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,5001,6038
+    /1 vcf pos 1062 ref pos  568 - strict base T REF   holders 2025,2071,2077,5001,6038 of 7 called
+3034 SRR5950332 2015-12-11 (2 own fragments) fragment 3341496: covers 6 usable sites, 2 where carriers differ; mismatches to reference 4, at VCF sites 1; non-REF alleles 0; carriers not excluded: 2071,2077,3034
+    /1 vcf pos   19 ref pos  689 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos   21 ref pos  691 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos   46 ref pos  716 + strict base G REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos   99 ref pos  769 + weak base A REF   holders 2071,2077 of 6 called
+    /2 vcf pos  138 ref pos  808 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  139 ref pos  809 - strict base A REF   holders 2068,2071,2077,5001,6038 of 6 called
+3034 SRR5950332 2015-12-11 (2 own fragments) fragment 7905976: covers 3 usable sites, 2 where carriers differ; mismatches to reference 9, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,3034,5001,6038
+    /1 vcf pos  349 ref pos 1023 + strict base G REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos  376 ref pos 1050 + strict base G REF   holders 2025,2068,2071,2077,5001,6038 of 6 called
+    /2 vcf pos  571 ref pos   77 - strict base G REF   holders 2025,2071,2077,5001,6038 of 6 called
+3037 SRR5950400 2015-09-23 (single) fragment 9244852: covers 5 usable sites, 1 where carriers differ; mismatches to reference 1, at VCF sites 0; non-REF alleles 1; carriers not excluded: 2068,3034,6038
+    /1 vcf pos   19 ref pos  689 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos   21 ref pos  691 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos   46 ref pos  716 - strict base G REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  972 ref pos  478 + weak base T ALT1  holders 2068,6038 of 6 called
+    /2 vcf pos  979 ref pos  485 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+4010 SRR5949581 2015-06-05 (single) fragment 4608823: covers 8 usable sites, 4 where carriers differ; mismatches to reference 4, at VCF sites 2; non-REF alleles 0; carriers not excluded: 2071,2077,3034
+    /1 vcf pos   99 ref pos  769 + weak base A REF   holders 2071,2077 of 6 called
+    /1 vcf pos  108 ref pos  778 + weak base C REF   holders 2071,2077 of 6 called
+    /1 vcf pos  113 ref pos  783 + strict base A REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos  122 ref pos  792 + strict base A REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos  138 ref pos  808 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos  139 ref pos  809 + strict base A REF   holders 2068,2071,2077,5001,6038 of 6 called
+    /2 vcf pos  138 ref pos  808 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  139 ref pos  809 - strict base A REF   holders 2068,2071,2077,5001,6038 of 6 called
+5009 SRR5949551 2015-01-26 (single) fragment 2304916: covers 5 usable sites, 2 where carriers differ; mismatches to reference 2, at VCF sites 2; non-REF alleles 1; carriers not excluded: 5001
+    /1 vcf pos  657 ref pos  163 + strict base G REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  675 ref pos  181 + strict base A ALT1  holders 5001 of 7 called
+    /1 vcf pos  717 ref pos  223 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  972 ref pos  478 - weak base A REF   holders 2025,2071,2077,5001 of 6 called
+    /2 vcf pos  979 ref pos  485 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+6018 SRR5950412 2016-01-04 (3 own fragments) fragment 1155576: covers 4 usable sites, 2 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,5001,6038
+    /1 vcf pos 1062 ref pos  568 + strict base T REF   holders 2025,2071,2077,5001,6038 of 7 called
+    /1 vcf pos 1097 ref pos  603 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos   19 ref pos  689 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos   21 ref pos  691 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+6018 SRR5950412 2016-01-04 (3 own fragments) fragment 4387132: covers 4 usable sites, 2 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 0; carriers not excluded: 2025,2071,2077,5001,6038
+    /1 vcf pos 1062 ref pos  568 + strict base T REF   holders 2025,2071,2077,5001,6038 of 7 called
+    /1 vcf pos 1097 ref pos  603 + strict base T REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called
+    /2 vcf pos   19 ref pos  689 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos   21 ref pos  691 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+6018 SRR5950412 2016-01-04 (3 own fragments) fragment 9004724: covers 7 usable sites, 2 where carriers differ; mismatches to reference 6, at VCF sites 1; non-REF alleles 1; carriers not excluded: none
+    /1 vcf pos  627 ref pos  133 + strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  657 ref pos  163 + strict base G REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /1 vcf pos  675 ref pos  181 + strict base G REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+    /1 vcf pos  717 ref pos  223 + strict base C ALT1  holders - of 7 called (carriers agree)
+    /2 vcf pos  627 ref pos  133 - strict base A REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  657 ref pos  163 - strict base G REF   holders 2025,2068,2071,2077,3034,5001,6038 of 7 called (carriers agree)
+    /2 vcf pos  675 ref pos  181 - strict base G REF   holders 2025,2068,2071,2077,3034,6038 of 7 called
+6037 SRR5950282 2016-03-03 (single) fragment 209973: covers 9 usable sites, 3 where carriers differ; mismatches to reference 0, at VCF sites 0; non-REF alleles 2; carriers not excluded: 2068,3034,5001,6038
+    /1 vcf pos   19 ref pos  689 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos   21 ref pos  691 + strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /1 vcf pos   46 ref pos  716 + strict base G REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos   99 ref pos  769 - weak base G ALT1  holders 2025,2068,5001,6038 of 6 called
+    /2 vcf pos  108 ref pos  778 - weak base A ALT1  holders 2025,2068,5001,6038 of 6 called
+    /2 vcf pos  113 ref pos  783 - strict base A REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  122 ref pos  792 - strict base A REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  138 ref pos  808 - strict base T REF   holders 2025,2068,2071,2077,5001,6038 of 6 called (carriers agree)
+    /2 vcf pos  139 ref pos  809 - strict base A REF   holders 2068,2071,2077,5001,6038 of 6 called
+
+Summary over own fragments of first detections (single-fragment first detections separately)
+    carriers not excluded, per fragment: 1 carriers x1, 2 carriers x2, 3 carriers x2, 4 carriers x2, 5 carriers x2, 6 carriers x3
+  single-fragment events: 12 fragments; 12 cover at least one usable site (0 cover none and decide nothing); 12 cover a site where carriers' alleles differ among donors
+    of those covering a site: 0 exclude no carrier donor (fit all seven, decide nothing between them); 12 exclude some but not all carriers; 0 exclude every carrier; 3 hold at least one non-REF (ALT) allele
+    bases read at usable sites 75, of which 1 outside REF and the VCF's ALT alleles (99% REF or ALT); mismatches to the reference 18, at VCF sites 11
+    carriers not excluded, per fragment: 0 carriers x1, 1 carriers x2, 2 carriers x2, 3 carriers x5, 4 carriers x2, 5 carriers x8, 6 carriers x4
+  all first-detection fragments: 24 fragments; 24 cover at least one usable site (0 cover none and decide nothing); 24 cover a site where carriers' alleles differ among donors
+    of those covering a site: 0 exclude no carrier donor (fit all seven, decide nothing between them); 23 exclude some but not all carriers; 1 exclude every carrier; 4 hold at least one non-REF (ALT) allele
+    bases read at usable sites 149, of which 1 outside REF and the VCF's ALT alleles (99% REF or ALT); mismatches to the reference 71, at VCF sites 23
+
+PART 2 (T-0307): C3 and C6 of the whole-cohort count, alpha, own fragments, 762 runs, 104 donors
+C3 as registered (donors with at least one own fragment in some run): 23 (band 7 to 12)
+C3 with a positive run needing t own fragments (donor counted if any run reaches t):
+  t=1: 23 donors  (outside 7 to 12)
+  t=2: 11 donors  (inside 7 to 12)
+  t=3: 10 donors  (inside 7 to 12)
+  t=4: 9 donors  (inside 7 to 12)
+  t=6: 8 donors  (inside 7 to 12)
+  t=8: 7 donors  (inside 7 to 12)
+Donors whose only positive evidence is one own fragment in one run: 11
+C3 without them: 12 donors (band 7 to 12: inside)
+Donors positive (any own fragment) in two or more runs: 9
+C6 as registered (first detections after an empty run, at most 3): 15
+  of them on one own fragment: 12; on more: 3
+  with the single-fragment events removed outright: 3 (at most 3: held)
+  positive run needs 2 own fragments: 4 first detections (failed)
+  positive run needs 3 own fragments: 4 first detections (failed)
+  positive run needs 4 own fragments: 3 first detections (held)
+  positive run needs 6 own fragments: 3 first detections (held)
+  positive run needs 8 own fragments: 2 first detections (held)

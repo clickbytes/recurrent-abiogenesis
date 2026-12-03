@@ -55,3 +55,36 @@ T-0309  share of a run's reads that is microbial RNA the element lives in
   (relative among assigned microbes), not the share of reads that is microbial in a metatranscriptome.
   Looked at to say this: the READMEs and the first rows only. A one-line answer in the results file;
   no analysis is run.
+
+Outcome, added after the run (the predictions above are unchanged). Run 3 December 2026 with
+analysis/obelisk_first_detection_sites.py; numbers in analysis/obelisk-first-detection-sites-results.txt.
+Placement of the VCF's sites needed offsets -496, -493 and -492 (three indels or more between the VCF's
+contig and the stored reference); 47 of 59 sites usable (37 anchored by REF, 10 by the first ALT only);
+12 multi-base sites not read.
+  T-0306: held: all 12 single fragments cover at least one usable site (1 to 13); 99% of 75 bases read at
+    usable sites are REF or ALT (1 other); 11 of 18 mismatches to the reference in the single fragments
+    are at VCF sites (61%).
+    FAILED: "at least 5 of 12 cover no site where carriers differ": 0 of 12 (every fragment covers a
+    site at which the seven carriers' alleles differ; the criterion counted 29 of 47 usable sites as
+    differing, wider than I assumed). FAILED: "at most 4 of 12 consistent with a proper subset of the
+    carriers": all 12 exclude at least one carrier donor, because a carrier with a call that is not the
+    base read is excluded; the carriers still consistent are 1 for one fragment (5009, alleles at 2
+    VCF-site mismatches, only donor 5001 not excluded), 2 for two, 3 for two, 4 for two, 5 for two, 6
+    for three. HELD in the sense that 1 fragment, not more than 3, is consistent with exactly one
+    carrier and 6 of 12 non-REF alleles occur in only 3 fragments (the other 9 read REF at every
+    site, which almost every carrier also holds). The result "changes if" conditions: not met.
+    What it shows and does not: nine of twelve single fragments carry only the allele nearly every
+    carrier holds, so they decide almost nothing between carriers or against a donor's own sequence;
+    three carry an ALT allele and narrow the carriers to 1 (5009), 3 (3037) and 4 (6037). No fragment
+    is shown to be a transmission from one carrier; none is shown not to be.
+  T-0307: C3: 23 donors as registered. A donor counted only if a run reaches t own fragments: 11
+    (t=2), 10 (t=3), 9 (t=4), 8 (t=6), 7 (t=8). Donors whose only positive evidence is one own
+    fragment in one run: 11 (predicted 12 on the arithmetic of 12 events; two of the 12 donors are
+    positive again later or the numbers overlap), leaving 12 donors, inside 7 to 12 at the top of the
+    band, not the 11 predicted (range 10 to 12 held). Donors positive in two or more runs: 9 (8 to 11
+    held). C6: 15 as registered, 12 of them single; removing the 12 outright leaves 3 (held); a
+    threshold of 2 or 3 fragments gives 4 (failed by one), 4 or 6 gives 3, 8 gives 2 (held). All as
+    predicted. So the failure of C3 as registered and of C6 as registered rests on single fragments:
+    both would have held at a threshold of four own fragments (9 donors; 3 first detections).
+  T-0309: as predicted, not computed; no table held gives the share of a run's reads that is
+    microbial RNA.
