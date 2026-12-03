@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-221 open: 36 decide, 10 blocked, 175 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+219 open: 36 decide, 10 blocked, 173 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (175)
+## Work that can be done (173)
 
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
@@ -75,8 +75,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0322**](tasks/T-0322.md) [data] Look at the 48 unmarked items of the old list's recent sections for work that was never marked
 - [**T-0312**](tasks/T-0312.md) [data] Time at risk ends at the first positive run, but the event lies somewhere between the last empty run and it
 - [**T-0309**](tasks/T-0309.md) [data] Sequencing depth was compared by the median of reads of a run; the reads are those of the whole run, and what
-- [**T-0307**](tasks/T-0307.md) [data] The three failed predictions of the whole-cohort count (C3, C5, C6) were not read against this
-- [**T-0306**](tasks/T-0306.md) [data] The next step, not begun: the kept reads of each first detection (in the integration checkout's
 - [**T-0302**](tasks/T-0302.md) [data] The summary's checks compare numbers and three sentences
 - [**T-0301**](tasks/T-0301.md) [data] Later, the split into several papers from the same records: the lead article, the programme record, a paper
 - [**T-0297**](tasks/T-0297.md) [data] Growth or sorting (Q-050): whether large granules hold more carbon because organic matter is added as they
@@ -242,4 +240,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 61 done, 2 dropped, 48 superseded.
+Not listed: 63 done, 2 dropped, 48 superseded.
