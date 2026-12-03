@@ -10,10 +10,11 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-147 open: 21 decide, 17 blocked, 109 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+149 open: 22 decide, 17 blocked, 110 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
-## Waiting for the author's decision (21)
+## Waiting for the author's decision (22)
 
+- [**T-0358**](tasks/T-0358.md) [author] The repository is public and holds no licence file, while CITATION.cff names CC-BY-4.0
 - [**T-0300**](tasks/T-0300.md) [author] A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI)
 - [**T-0288**](tasks/T-0288.md) [author] Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the
 - [**T-0287**](tasks/T-0287.md) [author] An independent second reader of the register: python life.py grader > sheet.md; sent to no one
@@ -56,8 +57,9 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (109)
+## Work that can be done (110)
 
+- [**T-0357**](tasks/T-0357.md) [data] Full review of 3 December 2026: what the records, the tools and the pipeline say of one another
 - [**T-0352**](tasks/T-0352.md) [data] The check of the figures a clue quotes finds a figure anywhere its digits stand, also inside a longer number
 - [**T-0346**](tasks/T-0346.md) [data] The certainty of a clue has never been read against its condition
 - [**T-0345**](tasks/T-0345.md) [data] Whether the kill criterion of register record R5 is met by the expression of concern
