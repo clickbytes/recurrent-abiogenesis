@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 437, against 259, for 26, mixed 3** of 725 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 438, against 260, for 26, mixed 3** of 727 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -21,6 +21,8 @@ Across the whole history: **neutral 437, against 259, for 26, mixed 3** of 725 r
 - *(against)* Clue 7.5 regraded from certainty A to B
 - *(against)* Section 25.2's paragraph that opened *The factors now have measured values, for the first time in this paper* is struck and qualified
 - *(neutral)* ENT-029 now names the paper that isolated its organism, `imachi2020`, which the atlas gives as the case's primary source and the entry did not cite;
+- *(against)* Clue 8.9 narrowed and regraded from A to B; clue 4.2 regraded from A to C; clue 12.3 marked as resting on one source
+- *(neutral)* The 15 percent figure of Supplement G has its origin (Kvist 2013, a barcode-coverage figure of one gene and not of sequence data of any kind), and the 2026
 
 ### Version 5.201
 
@@ -77,7 +79,7 @@ Across the whole history: **neutral 437, against 259, for 26, mixed 3** of 725 r
 | Graded clues | 81 |
 | ...discriminating fully / partly / not at all | 6 / 30 / 45 |
 | ...resting on a source shown to be read in full | **22** |
-| ...whose statement was found in what was read of its source | **48** |
+| ...whose statement was found in what was read of its source | **49** |
 | ...whose statement differs from its source, or was not found in it | **0** |
 | ...whose statement was never compared with a text | **3** |
 | Register records whose level and signatures were found in what was read | **5 of 21** |
@@ -87,7 +89,7 @@ Across the whole history: **neutral 437, against 259, for 26, mixed 3** of 725 r
 | Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
-| Bibliography entries | 348, 319 with a reading level |
+| Bibliography entries | 350, 321 with a reading level |
 | Decisions in force | 43, and 1 superseded |
 | Open or proposed questions | 30 of 50 |
 

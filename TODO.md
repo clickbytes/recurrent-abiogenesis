@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-236 open: 36 decide, 10 blocked, 190 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+232 open: 36 decide, 10 blocked, 186 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (190)
+## Work that can be done (186)
 
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
@@ -105,7 +105,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0246**](tasks/T-0246.md) [data] Q-001 — appearance and loss in dated sample series
 - [**T-0245**](tasks/T-0245.md) [data] Nine register records cite no source at all
 - [**T-0243**](tasks/T-0243.md) [data] Figures held secondhand
-- [**T-0242**](tasks/T-0242.md) [data] Citation verification, the older ten items
 - [**T-0241**](tasks/T-0241.md) [data] The full-library check of SRR10059936
 - [**T-0240**](tasks/T-0240.md) [data] introduced is coarse
 - [**T-0239**](tasks/T-0239.md) [data] Supplement B's 50 rows
@@ -129,8 +128,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0216**](tasks/T-0216.md) [data] The figures the assessment gives that its sources' abstracts do not hold
 - [**T-0215**](tasks/T-0215.md) [data] The first proposal for telling three kinds of slowness apart
 - [**T-0213**](tasks/T-0213.md) [data] The reply to the criticism of the formal test
-- [**T-0212**](tasks/T-0212.md) [data] Clue 6.6, one of the nine that discriminate, is not in its source's abstract
-- [**T-0211**](tasks/T-0211.md) [data] Clues 4.2 and 12.3 assert what the abstract of their source does not contain
 - [**T-0210**](tasks/T-0210.md) [data] Twelve clues were compared with nothing
 - [**T-0209**](tasks/T-0209.md) [data] Thirty-five clues are found in part
 - [**T-0208**](tasks/T-0208.md) [data] Conjectures and questions
@@ -223,7 +220,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0047**](tasks/T-0047.md) [data] What the carried material does in the recipient
 - [**T-0046**](tasks/T-0046.md) [data] Score them
 - [**T-0045**](tasks/T-0045.md) [data] The sixteen live questions of the functional-memory track have no forecast
-- [**T-0044**](tasks/T-0044.md) [data] Clue 8.9, a correction owed
 - [**T-0041**](tasks/T-0041.md) [data] The pair of clue 12.2 read together
 - [**T-0040**](tasks/T-0040.md) [data] The 70 percent level
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
@@ -257,4 +253,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 43 done, 2 dropped, 48 superseded.
+Not listed: 47 done, 2 dropped, 48 superseded.

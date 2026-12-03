@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 319 of the 348 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 321 of the 350 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 62 |
-| `abstract` | 220 |
+| `abstract` | 222 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -27,6 +27,8 @@ Reading level is how far this work read the source, not a property of the public
 - **`ictv9th`** — Virus Taxonomy: Ninth Report of the International Committee on Taxonomy of Viruses `[full text]`
 - **`occupancyfalsepositives2013`** — Determining Occurrence Dynamics when False Positives Occur: Estimating the Range Dynamics of Wolves from Public Survey Data `[secondary]`
 - **`wagner2013`** — RNA polymerase II acts as an RNA-dependent RNA polymerase to extend and destabilize a non-coding RNA `[secondary]`
+- **`wiser2013`** — Long-term dynamics of adaptation in asexual populations `[abstract]`
+- **`ltee2015sustained`** — Sustained fitness gains and variability in fitness trajectories in the long-term evolution experiment with Escherichia coli `[abstract]`
 - **`hdvwithinhost2016`** — Evidence of an Exponential Decay Pattern of the Hepatitis Delta Virus Evolution Rate and Fluctuations in Quasispecies Complexity in Long-Term Studies of Chronic Delta Infection `[full text]`
 - **`gholamalipour2018`** — 3' end additions by T7 RNA polymerase are RNA self-templated, distributive and diverse in character-RNA-Seq analyses `[secondary]`
 - **`miuvig2019`** — Minimum Information about an Uncultivated Virus Genome (MIUViG) `[search extract]`
