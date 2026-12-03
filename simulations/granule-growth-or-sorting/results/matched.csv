@@ -1,0 +1,71 @@
+# seed: 20261202
+# scenario_sha256: 1dbec8e9386cb4255fc2e96d0ba4667e2e2a9fe0f8f8f3cbc909ceb32da0c77e
+# commit: 0d9cbeb0e4def73c5aa9db84f7ff7fba4c25f463
+# scenario: scenario-variants.json
+# synthetic: true
+# mode: matched
+table,label,metric,value
+M1,unmatched A,small_start,0.981862
+M1,unmatched A,small_whole,0.981862
+M1,unmatched A,large_whole,0.991905
+M1,unmatched A,objects,293.866667
+M1,unmatched A,n_small,38.6
+M1,unmatched B,small_start,0.592399
+M1,unmatched B,small_whole,0.592399
+M1,unmatched B,large_whole,1.144559
+M1,unmatched B,objects,621.0
+M1,unmatched B,n_small,249.933333
+M1,unmatched C,small_start,1.12789
+M1,unmatched C,small_whole,0.839299
+M1,unmatched C,large_whole,1.011896
+M1,unmatched C,objects,310.3
+M1,unmatched C,n_small,40.566667
+M1,unmatched D,small_start,0.627455
+M1,unmatched D,small_whole,0.4883
+M1,unmatched D,large_whole,1.172018
+M1,unmatched D,objects,688.611111
+M1,unmatched D,n_small,326.166667
+M1,matched A,small_start,0.987366
+M1,matched A,small_whole,0.987366
+M1,matched A,large_whole,0.990722
+M1,matched A,objects,300.0
+M1,matched A,n_small,40.2
+M1,matched B,small_start,0.558507
+M1,matched B,small_whole,0.558507
+M1,matched B,large_whole,1.080693
+M1,matched B,objects,300.0
+M1,matched B,n_small,101.1
+M1,matched C,small_start,1.112957
+M1,matched C,small_whole,0.829129
+M1,matched C,large_whole,1.008923
+M1,matched C,objects,300.0
+M1,matched C,n_small,37.733333
+M1,matched D,small_start,0.581723
+M1,matched D,small_whole,0.443976
+M1,matched D,large_whole,1.073608
+M1,matched D,objects,300.0
+M1,matched D,n_small,119.766667
+M2,A,kept_library,0
+M2,A,tries_library,4000
+M2,A,kept_test,0
+M2,A,tries_test,4000
+M2,B,kept_library,40
+M2,B,tries_library,490
+M2,B,kept_test,40
+M2,B,tries_test,670
+M2,C,kept_library,40
+M2,C,tries_library,1437
+M2,C,kept_test,40
+M2,C,tries_test,1101
+M2,D,kept_library,40
+M2,D,tries_library,247
+M2,D,kept_test,40
+M2,D,tries_test,208
+M3,absolute means alone,BC_bad,33
+M3,absolute means alone,BC_n,80
+M3,absolute means + spread,BC_bad,7
+M3,absolute means + spread,BC_n,80
+M3,relative means alone,BC_bad,33
+M3,relative means alone,BC_n,80
+M3,relative means + spread,BC_bad,14
+M3,relative means + spread,BC_n,80

@@ -1,0 +1,37 @@
+granule-growth-or-sorting: ALL NUMBERS BELOW ARE SYNTHETIC
+seed=20261202  n_particles=3000  steps=30
+
+Table 1. Reproduction: carbon share of largest / smallest fraction (SYNTHETIC)
+  replicates per row: 20; range is 5-95 percent of replicates
+  world param     value   pop %C  ratio mean            5-95%  valid
+  B     beta     0.0000    1.459       0.996    0.771 -  1.134     16
+  B     beta     0.2500    1.462       1.077    0.933 -  1.248     17
+  B     beta     0.5000    1.456       1.204    1.003 -  1.360     17
+  B     beta     1.0000    1.471       1.195    1.060 -  1.386     18
+  B     beta     1.5000    1.466       1.360    1.041 -  1.706      5
+  C     g        0.0000    1.464       0.997    0.816 -  1.201     17
+  C     g        0.0002    1.458       1.051    0.829 -  1.258     19
+  C     g        0.0005    1.462       1.050    0.882 -  1.252     19
+  C     g        0.0008    1.466       1.089    0.926 -  1.356     19
+  C     g        0.0010    1.463       1.081    0.940 -  1.288     19
+  target ratio [status: synthetic]: 3.00 (range 2.00 - 4.00)
+
+Table 2. Blind test on fraction means alone (SYNTHETIC)
+  true \ answer            A           B           C           D  unresolved
+  A                        6          16           0           0           3
+  B                        5          17           1           0           4
+  C                        0           0           9          10           0
+  D                        2           2           9          10           6
+  n=100  correct=42  wrong=45  unresolved=13
+  B and C cases unresolved or wrong: 20 of 46 (43.5 percent)
+
+Table 3. Blind test, means plus spread of single small particles (SYNTHETIC)
+  true \ answer            A           B           C           D  unresolved
+  A                       14           9           0           0           2
+  B                       10          16           0           0           1
+  C                        0           0          15           3           1
+  D                        0           2           3          21           3
+  n=100  correct=66  wrong=27  unresolved=7
+  B and C cases unresolved or wrong: 15 of 46 (32.6 percent)
+
+wrote simulations/granule-growth-or-sorting/results/two-classes-unconditional.csv

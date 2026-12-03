@@ -1,0 +1,85 @@
+granule-growth-or-sorting --published: ALL NUMBERS BELOW ARE SYNTHETIC
+seed=20261202  window for the ratio of the largest to the smallest fraction: 1.15 - 5.6
+published ranges [ranges over five sites found in uetake2016 (full text, 2016, FEMS Microbiology Ecology); the per-site values, its Table S1, are not held]:
+  30-100 um: 0.81 - 1.19 percent carbon; 250-1000 um: 2.1 - 4.54 percent; ratio of centres 1.5
+
+Table P1. Ratio of largest to smallest fraction, extended grids (SYNTHETIC)
+  replicates per row: 20
+  world param     value  ratio mean  valid  in window  >= centre
+  B     beta     0.5000       1.208     19         14          0
+  B     beta     1.0000       1.162     18          9          1
+  B     beta     1.5000       1.352      6          5          2
+  C     g        0.0010       1.013     20          3          0
+  C     g        0.0020       1.042     19          7          0
+  C     g        0.0030       1.002     17          3          0
+  C     g        0.0040       1.042     20          5          0
+
+Table P2. Prior draws whose observed ratio falls in the window (SYNTHETIC)
+  extended prior: beta [0.25, 1.5], g [0.0001, 0.004]
+  world   kept (library)  tries  share %    kept (test)  tries  share %
+  A                   47    300     15.7             40    276     14.5
+  B                   50    128     39.1             40    106     37.7
+  C                   50    229     21.8             40    186     21.5
+  D                   50    113     44.2             40     88     45.5
+  (tries stop at 300 per world; a world with fewer than 10 kept in the library is left out of the classifier)
+
+Table P3a. Conditional blind test, fraction means alone (SYNTHETIC)
+  worlds in the classifier: A, B, C, D; left out: none
+  true \ answer            A           B           C           D  unresolved
+  A                       24          16           0           0           0
+  B                       12          28           0           0           0
+  C                        0           1          24          15           0
+  D                        0           3          11          25           1
+  B and C cases unresolved or wrong: 28 of 80 (35.0 percent)
+
+Table P3b. Conditional blind test, means plus spread of single small particles (SYNTHETIC)
+  worlds in the classifier: A, B, C, D; left out: none
+  true \ answer            A           B           C           D  unresolved
+  A                       26          14           0           0           0
+  B                       11          29           0           0           0
+  C                        0           0          30           9           1
+  D                        0           1           6          30           3
+  B and C cases unresolved or wrong: 21 of 80 (26.2 percent)
+
+Table P4. Mean carbon share of each fraction relative to the population's, default priors (SYNTHETIC)
+  replicates per world: 30; sieve edges [30.0, 250.0, 1000.0] um
+  world       fraction 0      fraction 1
+  A         1.015 (n=29)    0.994 (n=29)
+  B         0.979 (n=29)    1.146 (n=18)
+  C         1.804 (n=29)    1.829 (n=30)
+  D         1.441 (n=29)    1.788 (n=20)
+
+Table P5. Conditional blind test with the starting carbon level unknown (SYNTHETIC)
+  starting shares multiplied per case by a lognormal factor, sd 0.5 in the logarithm
+  kept in the library / tries: A 48/300, B 50/126, C 50/208, D 50/117
+  worlds in the classifier: A, B, C, D; left out: none
+  absolute means alone  
+    true \ answer            A           B           C           D  unresolved
+    A                       18          11           2           4           5
+    B                       14          15           2           2           7
+    C                        0           4          18           9           9
+    D                        0           1          16          16           7
+    B and C cases unresolved or wrong: 47 of 80 (58.8 percent)
+  absolute means + spread
+    true \ answer            A           B           C           D  unresolved
+    A                       19           9           1           2           9
+    B                        7          21           4           2           6
+    C                        0           4          26           4           6
+    D                        2           2           7          27           2
+    B and C cases unresolved or wrong: 33 of 80 (41.2 percent)
+  relative means alone  
+    true \ answer            A           B           C           D  unresolved
+    A                        3           2           3           3          29
+    B                        4           3           3           6          24
+    C                        5           2           5           1          27
+    D                        3           5           2           5          25
+    B and C cases unresolved or wrong: 72 of 80 (90.0 percent)
+  relative means + spread
+    true \ answer            A           B           C           D  unresolved
+    A                       16           2           1           5          16
+    B                        3           6           6           1          24
+    C                        3           3           4           2          28
+    D                        7           0           1          13          19
+    B and C cases unresolved or wrong: 70 of 80 (87.5 percent)
+
+wrote simulations/granule-growth-or-sorting/results/two-classes-lowwindow.csv
