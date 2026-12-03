@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `moody2024`, retrieved for this co
 ## What would end it
 
 It ends if the ancestor's immune system and the parasites it answered are traced to early genes of cells.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `moody2024` read in full: the abstract says LUCA 'possessed an early immune system'; the body says the absence of Cas1 and Cas2 'may suggest LUCA encoded an early Cas system', with Cas6, Cas3 and Csm/Cas10 inferred at posterior probabilities of 0.80 to 0.98 per gene. The clue states the abstract's wording without the body's hedges. The mark stays *found*.

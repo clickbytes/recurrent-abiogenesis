@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `moody2024`, retrieved for this co
 ## What would end it
 
 It carries no weight to lose: the same record fits a single lineage, which is its standard explanation.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `moody2024` read in full: five pre-LUCA paralogues (ATP synthase subunits, EF-Tu/G, SRP/SR, Tyr/Trp tRNA synthetases), dated by Bayesian node dating with cross-bracing; 'the root in these gene trees represents this duplication preceding LUCA'. The mark stays *found*.

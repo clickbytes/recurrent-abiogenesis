@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstracts of `catalan2019` and `lee2022`. Both
 ## What would end it
 
 It ends if a clade of viroid-like replicons is dated by a method with a calibration of its own and comes out old. It rests on a simulation and a judgement of parsimony.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `catalan2019` and `lee2022` read in full: simulations show circular RNA replicons analogous to Pospiviroidae 'emerge if evolution is seeded with minimal circular RNAs' (`catalan2019`, hedged in the body as 'might emerge de novo with relative ease'); `lee2022` says a much later origin 'possibly' from retrozymes is 'a far more parsimonious evolutionary scenario'. The clue generalises retrozymes to mobile elements and drops 'possibly'. The mark stays *found*.

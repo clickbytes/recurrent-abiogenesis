@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `ho2011`: rates over short times "
 ## What would end it
 
 It ends as support if the fall of rates over long times is accounted for in full by purifying selection and saturation, which its standard explanation says is well understood.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `duchene2016` read in full: for bacteria (36 data sets) a negative association of rate with sampling time (slope -0.701), and a predicted rate over ten years 'more than an order of magnitude higher' than over a hundred. **Viruses and animals are not in this paper's results;** the triple claim rests on `ho2011`, not read here. The mark stays *found*.
