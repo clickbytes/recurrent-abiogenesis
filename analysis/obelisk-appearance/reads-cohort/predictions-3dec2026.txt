@@ -46,3 +46,19 @@ T-0312  the event lies between the last empty run and the first positive run; do
   rate in the later part is between 0.5 and 2 times that of the earlier part for each element.
   The result changes if: a rate leaves its F1 band under either bound; the censored rate differs
   from the registered by more than 25%; or the later-to-earlier rate ratio is outside 0.5 to 2.
+
+Outcome, added after the run (the predictions above are unchanged). Run 3 December 2026 with
+analysis/obelisk_cohort_robustness.py; numbers in robustness.txt.
+  T-0310: held, shares differ (0% to 89%), leave-one-out 55% to 74%, median 58%. FAILED: the largest
+    donor (6010) supplies 38% of the 47 runs, over the 30% predicted; only 3 of 6 donors are empty in
+    more than half of their later runs, which is one of the stated conditions for the result changing.
+  T-0311: held for delta at t=3 (13), t=4 (12), carriers 4 to 6, alpha appearances 4 or fewer and alpha
+    rate under 0.10 at t of 2 or more, delta rate in the band up to t=4. FAILED: delta at t=8 has 11
+    first detections (5 to 10 predicted) and a rate of 0.168, inside the band, not under 0.15; alpha
+    moves 17 distinct donors (6 or fewer predicted); delta 13 (14 or fewer held).
+  T-0312: held: both bounds inside the F1 bands, 2 donors with one run, mean last gap 0.14 and 0.11
+    years. FAILED: the censored rate is 1.8% (alpha) and 2.0% (delta) above the registered, not 3% to
+    15%; the 1.25-year split leaves 0.7 and 1.7 donor-years beyond it (follow-up per donor is a median
+    of about 0.65 years), so the prediction about it could not be tested, and a split at 0.5 years was
+    added afterwards; FAILED: for delta, site H (11 first detections in 28 donors) has a rate whose
+    interval excludes the pooled rate.
