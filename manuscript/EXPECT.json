@@ -14,7 +14,7 @@
     "phrases": [
       "The register holds 81 clues",
       "2 for 5 of them, 1 for 31, and 0 for 45",
-      "five A2 and one C2",
+      "four A2 and one C2",
       "45 of 81 clues have no discriminating power"
     ]
   },
@@ -72,6 +72,17 @@
       "Of the five clues that discriminate, three are found and two found in part",
       "the statement is found for 5, found in part for 16, differs for 0, not found for 0 and not compared for 0",
       "the statement is found for 34, found in part for 0 and not compared for 18"
+    ]
+  },
+  "closed_cases": {
+    "_comment": "The base rate of Supplement D.5 is stated in six places and held by no record. These phrases bind them: a change of the count must change every one, and this list with them (version 5.204, task T-0357).",
+    "phrases": [
+      "five are examined to a conclusion and two are open",
+      "zero of five closed, with two cases open",
+      "five have reached a conclusion and two are open",
+      "zero of five closed cases from version 5.203, two cases being open",
+      "zero of five closed cases, with two open",
+      "five closed cases resolved the other way"
     ]
   },
   "numbers": {

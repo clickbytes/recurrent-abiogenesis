@@ -65,12 +65,46 @@ SUITES = [
     ("cohort recovery", ["analysis/test_obelisk_cohort_recover.py"]),
     # A pool that gives way to the person at the machine, and two broken ones that must be caught.
     ("polite",    ["analysis/polite.py", "--self-test"]),
+    ("gate, the question it asks", ["tools/hooks/test_pre_commit_check.py"]),
+    ("task migration", ["tools/migrate_todo.py", "--verify"]),
+    ("deposit",   ["tools/deposit.py", "--self-test"]),
+    ("simulations", ["simulations/lib/test_core.py"]),
 ]
+
+
+def self_tested(folder):
+    """The scripts of a folder that carry a self-test, by name, from their own text."""
+    found = []
+    for name in sorted(os.listdir(os.path.join(ROOT, folder))):
+        if not name.endswith(".py") or name.startswith("test_"):
+            continue
+        with open(os.path.join(ROOT, folder, name), encoding="utf-8") as fh:
+            if "--self-test" in fh.read():
+                found.append("%s/%s" % (folder, name))
+    return found
+
+
+def all_suites():
+    """SUITES, and the self-test of every analysis script that has one.
+
+    Until 3 December 2026 the list above was the whole of it, and thirty-five scripts of
+    analysis/ carried a self-test nothing ran (T-0357). They are found by their text and not
+    listed, so one written tomorrow is run. A tool is listed by hand, and one that carries a
+    self-test and is not in the list stops the run: its test would otherwise pass unrun.
+    """
+    listed = set(args[0] for _, args in SUITES)
+    unlisted = [p for p in self_tested("tools") if p not in listed]
+    if unlisted:
+        raise SystemExit("build.py: a self-test nothing runs: %s. Add it to SUITES."
+                         % ", ".join(unlisted))
+    more = [("analysis: " + os.path.basename(p)[:-3], [p, "--self-test"])
+            for p in self_tested("analysis") if p not in listed]
+    return SUITES + more
 
 
 def run_tests():
     passed = []
-    for name, args in SUITES:
+    for name, args in all_suites():
         code = run("test: " + name, args)
         if code != 0:
             print("\nSuite failed: %s (exit %d)" % (name, code))

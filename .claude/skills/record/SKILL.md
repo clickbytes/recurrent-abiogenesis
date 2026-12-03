@@ -17,6 +17,8 @@ Records are the source of truth; the manuscript's tables are rendered from them.
 | conjecture | `conjectures/W-NN.md` | `id, kind, clues` |
 | register record | `register/<ID>.md` | `id, kind, entity, origin, level, signatures, novelty, statement` |
 | decision | `decisions/D-NNNN.md` | `id, kind, title, status, introduced` |
+| task | `tasks/T-NNNN.md`, made by `python life.py new task` | `id, kind, title, status, sort, needs, raised, section, checked` |
+| entry of the index of objects | `entities/ENT-NNN.md` | see `REQUIRED` in `tools/check.py` |
 
 Also set `introduced:` to the version that adds it, `cites:` on a clue, and `uncited_because:` whenever `cites` is empty. A clue that no conjecture lists also needs `no_conjecture_because:` (version 5.65), and the validator refuses one that a conjecture does list and that still carries it. `tools/check.py` holds the authoritative list in its `REQUIRED` table.
 
@@ -38,7 +40,7 @@ Also set `introduced:` to the version that adds it, `cites:` on a clue, and `unc
 
 Every clue needs `cites:` with keys from `references.bib`. Find a key with `python life.py cites <key>`, or `python life.py uncited` for entries nothing cites yet. If the source is the method itself or this paper's own reasoning, leave `cites: []` and give `uncited_because:` — the validator requires one or the other.
 
-If the source is not in `references.bib`, add it there first, with `readinglevel` set to how far it was actually read: `full-text`, `abstract`, `search-extract` or `secondary`. **Where a title or the authors are not in hand, leave those fields out rather than inventing them** — three entries do exactly that.
+If the source is not in `references.bib`, add it there first, with `readinglevel` set to how far it was actually read: `full text`, `abstract`, `search extract` or `secondary`, written so (the validator refuses a hyphen). **When a source is read further, its level is raised in the same pass**, with a line in its `annotation` saying when and against which record. **Where a title or the authors are not in hand, leave those fields out rather than inventing them** — three entries do exactly that.
 
 ## Counts the prose asserts
 

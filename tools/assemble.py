@@ -67,7 +67,7 @@ TABLE_MARKER = re.compile(r"^<!-- table: (Q-\d{3}) #(\d+) @ (.+?) -->$", re.M)
 # The header of the clue tables, and so the one table that is set as cards.
 CLAIM_HEAD = ["No.", "Clue", "Reading under the hypothesis", "Standard explanation",
               "Grade", "Tag", "Source"]
-STRUCK = re.compile(r"~~(.+?)~~")
+STRUCK = atoms.STRUCK
 
 READING_BANNER = (
     "**Reading edition.** This is the paper and its supplements, generated from the same "

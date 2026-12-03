@@ -80,13 +80,13 @@ Its more uncomfortable facts came from these commands rather than from reading. 
 
 ## Guarding the build
 
-`build/` is tracked, so a stale build can be committed silently — which happened twice. `tools/hooks/pre_commit_check.py` refuses a commit when the checks fail, and also when the checks pass but a regenerated file is not staged, since the checker repairs a stale build as it compares it. It runs automatically under Claude Code via `.claude/settings.json`. For work outside it, install the git hook once:
+`build/` is tracked, so a stale build can be committed silently — which happened twice. `tools/hooks/pre_commit_check.py` refuses a commit when the checks fail, and also when the checks pass but a regenerated file is not staged, since the checker repairs a stale build as it compares it. It runs automatically under Claude Code via `.claude/settings.json`. For work outside it, install the git hook once (`python init.py` does it as part of the first set-up):
 
 ```sh
-cp tools/hooks/pre-commit .git/hooks/pre-commit
+python tools/hooks/install.py
 ```
 
-Both paths and all eight of their outcomes are tested: `python tools/hooks/test_gate_end_to_end.py` and `test_pre_commit_check.py`.
+Both paths are tested, end to end and by the question the gate asks: `python tools/hooks/test_gate_end_to_end.py` and `python tools/hooks/test_pre_commit_check.py`, both run by `python build.py --test`.
 
 ## Structure
 
@@ -95,8 +95,8 @@ The split is by **how durable a thing is**, because that is what went wrong befo
 | Directory | What it holds | How it changes |
 | --- | --- | --- |
 | `references.bib`, `sources/` | every source, with how far it was read and what was taken from it | **append-only** — a misreading is corrected by annotation, never by rewriting |
-| `claims/` | 81 graded clues, one file each | status and grade change; the statement does not |
-| `threads/` | the fourteen lines of argument | each has its own status and can die without taking the hypothesis with it |
+| `claims/` | the graded clues, one file each | status and grade change; the statement does not |
+| `threads/` | the lines of argument | each has its own status and can die without taking the hypothesis with it |
 | `questions/` | open questions with dependencies | steps get checked; `OPEN_QUESTIONS.md` and Section 22 are both rendered from them |
 | `conjectures/` | the what-ifs, each naming the clues it rests on | standing changes; the clue references are checked |
 | `register/` | entities whose descent is undemonstrated, each naming its source where one is known | signatures and level change as searches are run |
@@ -119,9 +119,9 @@ Each check has been seen to fail on a deliberately broken input, and `python too
 
 ## What this paper is careful about
 
-**No clue is evidence.** Every observation has a standard explanation that has not been excluded. By the paper's own grading, 45 of 81 (29 until version 5.137, 34 until version 5.143, 40 until version 5.146) discriminate nothing between the hypothesis and the standard view, and only 6 discriminate fully — of which five are undisputed and one rests on a single specimen found once.
+**No clue is evidence.** Every observation has a standard explanation that has not been excluded. By the paper's own grading most of the clues discriminate nothing between the hypothesis and the standard view and only a few discriminate fully; `python life.py stat` prints today's counts, and Section 19.2 gives them with every earlier count struck and dated.
 
-**It records what goes against it.** Of seven historical candidates for an independent origin, none resolved in favour of one. Six were examined to a conclusion; the seventh was reopened in version 5.60, when the only source found for its closure turned out to resolve nothing; and one of the six was closed on a likeness that does not tell descent from a second finding (version 5.139). Both analyses the authors performed moved their own best material towards ordinary descent. An external audit of six of its questions overturned four of its claims, corrected one of its calculations, and supplied a measurement it had said did not exist. Supplement H lists every change with the direction it cut: as of v4.1, 54 against the hypothesis, 11 for it and 45 neutral, which `python life.py stat` recounts.
+**It records what goes against it.** Of seven historical candidates for an independent origin, none resolved in favour of one. How many of them count as closed has moved as their sources were read: Supplement D.5 gives the count, and each case that was reopened with the version that reopened it. One was closed on a likeness that does not tell descent from a second finding (version 5.139). Both analyses the authors performed moved their own best material towards ordinary descent. An external audit of six of its questions overturned four of its claims, corrected one of its calculations, and supplied a measurement it had said did not exist. Supplement H lists every change with the direction it cut: as of v4.1, 54 against the hypothesis, 11 for it and 45 neutral, which `python life.py stat` recounts.
 
 **Its corrections are the record.** A wrong claim is struck through and dated, never deleted. The reason to believe what the paper currently says is the visible history of what it got wrong.
 

@@ -100,6 +100,13 @@ CASES = [
          find="Twenty-five conjectures follow from the hypothesis",
          repl="Some conjectures follow from the hypothesis",
          says="Twenty-five conjectures"),
+    # The same sentence corrected as corrections are made here, struck and left standing: the
+    # phrase is still in the file and is no longer what the paper says.
+    dict(check="prose",
+         rel="manuscript/17-register-of-what-ifs.md",
+         find="Twenty-five conjectures follow from the hypothesis",
+         repl="~~Twenty-five conjectures follow from the hypothesis~~ Some conjectures follow from the hypothesis",
+         says="only struck through"),
     dict(check="refs",
          rel="decisions/D-0017.md",
          find="status: accepted", repl="status: accepted\nsupersedes: [D-9999]",
@@ -324,7 +331,7 @@ CASES = [
          find='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},', repl='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {A title of another publication altogether},',
          says="the title of abrahao2018 shares too few words with Europe PMC's title"),
     dict(check="bibliography", rel="references.bib",
-         find='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},\n  year         = {2018},\n  note         = {Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749.},\n  readinglevel = {abstract},\n  doi          = {10.1038/s41467-018-03168-1},', repl='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},\n  year         = {2018},\n  note         = {Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749.},\n  readinglevel = {abstract},\n  doi          = {10.1128/jvi.00593-16},',
+         find='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},\n  year         = {2018},\n  note         = {Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749.},\n  readinglevel = {full text},\n  doi          = {10.1038/s41467-018-03168-1},', repl='@article{abrahao2018,\n  author       = {Abrahao, J. et al},\n  title        = {Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere},\n  year         = {2018},\n  note         = {Abrahao, J. et al. (2018). Tailed giant Tupanvirus possesses the most complete translational apparatus of the known virosphere. Nat. Commun. 9, 749.},\n  readinglevel = {full text},\n  doi          = {10.1128/jvi.00593-16},',
          says='carry one DOI'),
     # Version 5.43: the level of a register record is written twice and the two may not differ. R2 carried
     # 3 in its field and 2-3 in its section until version 5.21.

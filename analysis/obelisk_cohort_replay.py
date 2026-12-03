@@ -6,7 +6,9 @@ from pathlib import Path
 import re
 import sys
 
-import obelisk_cohort_inputs as inputs
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I drops the script's own directory
+
+import obelisk_cohort_inputs as inputs  # noqa: E402
 from obelisk_delta_count import members
 from obelisk_read_count import reference
 

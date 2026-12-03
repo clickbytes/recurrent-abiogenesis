@@ -403,7 +403,7 @@ Version 1.9 was preceded by an attempt to relax or replace the conditions of the
 
 | Variant | Claim | Standing against the evidence in this paper |
 | --- | --- | --- |
-| V1 | A second kind of life, of separate origin, lives beside us now | No record. All ~~seven~~ six closed cases resolved the other way (D.5; one case reopened in version 5.60). |
+| V1 | A second kind of life, of separate origin, lives beside us now | No record. All ~~seven~~ ~~six~~ five closed cases resolved the other way (D.5; one case reopened in version 5.60 and one in version 5.203). |
 | V2 | The process still runs and its products are consumed | Cannot be tested where life is present. Testable in water without life (Section 20.6). |
 | V3 | Life began many times early, and the beginnings merged | W8 and W9. Hard to tell apart from one origin that diversified. |
 | V4 | Life began many times early, and one lineage survived | Supported as a probability (Section 2.5), and quantified long before this paper: one surviving genealogy is a weak constraint on the number of starts (Section 1.4a). Silent about the present. |
@@ -536,6 +536,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 ### H.0 Changes by version, newest first
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
+
+#### Version 5.204
+
+| Change | Cut |
+| --- | --- |
+| **The base rate of version 5.203 had reached three of the places that state it and not the others.** Supplement D.5, Section 19.2 and Section 26.3 said zero of five closed cases with two open; the abstract, Section 23.1, the row V1 of Supplement F and question Q-045 went on saying six, and the popular summary of version 5.203 repeated six from the abstract. All now say five. The count is held by no record, so its sentences are named in `manuscript/EXPECT.json` and the build stops when one moves without the others. Found by a review of the whole after the release (task T-0357) | neutral |
+| **The abstract no longer says that not one clue rests on a source read in full, and the reading levels of 37 sources follow the readings.** The sentence was true from version 3.8 to version 5.6 and Section 19.2a struck it in version 5.12; the abstract kept it under a paragraph that says where the paper stands now. And for 37 sources a clue, or the list of numbers, records a reading in full made in versions 5.76 to 5.203, while the bibliography still gave the level as an abstract: the table of Section 19.2a said 31 of 81 clues rest on a source read in full, and it is 56. Two sentences of Sections 19.2a and 19.2b that said most clues rest on an abstract are struck. No statement mark and no grade is changed by it: a source read in full is not a clue confirmed. Nine sources that were reached and whose records do not say they were read through are left as they were (task T-0359) | for |
 
 #### Version 5.203
 
@@ -7538,6 +7545,12 @@ Run as designed in version 5.138, on the two seed alignments, which were fetched
 **What it does to the closure.** Supplement D.5 closes the claim that the HDV ribozyme has no cellular counterpart, and that stands: a counterpart of the same fold exists. What does not follow is that the counterpart is a relative by descent. This question's own second point reads: *A relative found at a length above the convergence threshold of Q-042 distinguishes them; below it, the same finding is consistent with both.* This one is below. Of the three cases closed as descent, the satellite RNA is closed by its letters, 306 of 318, and the HDV ribozyme by a fold with at most about 16 letters beyond chance.
 
 **What it does not show.** That the fold was found twice. A pool that can hold 16 positions is a reason why a second finding is not excluded by the letters, and no more; the selection of version 5.41 reads the structure as rare. Paired positions that changed together are not counted at all. And the count rests on this script's setting of two structures drawn by the database's curators, by a rule written before they were seen and checked by no one who works on this ribozyme.
+
+#### Version 5.204: the count this question holds moved in version 5.203, and this record had not followed
+
+The answer of version 5.139 above counts six candidates examined to a conclusion and one reopened. Version 5.203 reopened a second: the human origin of HDV, because no source read says it was refuted and the one read in full, `wille2018`, says its origin is unknown and lists origination from the human transcriptome among the current hypotheses (task T-0351). **The base rate is zero of five closed cases, with two open.** Of the five, two closed as artefact, one as experimental error and two as descent, and what the answer above says of each of those five stands. None of the seven resolved in favour of an independent origin, as before.
+
+The change was written into Supplement D.5, Section 19.2 and Section 26.3 and into none of the other places that state the count: the abstract, Section 23.1, Supplement F and this record said six for one released version. A review of 3 December 2026 found it (task T-0357). From version 5.204 the sentences are named in `manuscript/EXPECT.json`, so that the build stops when one of them is changed and the list is not.
 
 ### Q-046 · Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 

@@ -12,6 +12,14 @@ on:
 permissions:
   contents: read
 
+# One run for a branch at a time: a newer push takes the place of the run of an older
+# one, which would only report on a state the branch has left. Nine ran at once on
+# 3 December 2026. A pull request keeps a run of its own, which is the one the main
+# branch asks for before a merge.
+concurrency:
+  group: ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   draft:
     # Windows, for the same reason as in release.yml: the page was laid out with the
@@ -22,12 +30,12 @@ jobs:
       run:
         shell: bash
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           fetch-tags: true
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.14"
 
@@ -79,7 +87,7 @@ jobs:
       - name: The site, as it would be published
         run: python tools/site.py
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: draft
           path: |

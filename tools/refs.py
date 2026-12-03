@@ -104,8 +104,8 @@ def migrate():
         "% maintained here since. The DOI is the key wherever one exists.",
         "%",
         "% readinglevel is a non-standard field: it records how far WE read the",
-        "% source, not a property of the publication. full-text | abstract |",
-        "% search-extract | secondary.",
+        "% source, not a property of the publication. full text | abstract |",
+        "% search extract | secondary.",
         "",
     ]
     for e in entries:
