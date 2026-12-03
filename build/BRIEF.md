@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 444, against 262, for 26, mixed 3** of 735 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 445, against 262, for 26, mixed 3** of 736 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -31,6 +31,7 @@ Across the whole history: **neutral 444, against 262, for 26, mixed 3** of 735 r
 - *(against)* Clue 4.5 is corrected:
 - *(neutral)* Eight more clues found on abstracts were read against open full texts (7.1 to 7.4 and 5.5 on `moody2024`;
 - *(neutral)* Robustness of the whole-cohort first-detection rates, three analyses with predictions committed before they ran (`analysis/obelisk_cohort_robustness.py`)
+- *(neutral)* Six more clues read against open full texts (1.3, 1.6, 2.5, 8.4, 8.8, 12.6;
 
 ### Version 5.201
 

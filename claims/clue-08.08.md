@@ -39,3 +39,5 @@ Compared in version 5.24 with the abstracts of `gutekunst2018` and `lamichhaney2
 ## What would end it
 
 It carries no weight to lose: ordinary speciation.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `gutekunst2018` (open on the publisher's page, no PMC copy) and `vallejomarin2015` read in full: the oldest known stock of marbled crayfish founded in Germany in 1995, and *Mimulus peregrinus* 'formed within the last 140 years'. `lamichhaney2018` is not open (403 at the publisher) and stays at abstract level, so the 'three generations' is not re-read. 'Within living memory or recorded history' is this clue's wording. The mark stays *found in part*.

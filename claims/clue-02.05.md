@@ -39,3 +39,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 ## What would end it
 
 It ends as a clue for a beginning by its own design: it started from a replicase and a translation system that were supplied.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `mizuuchi2022` read in full: 240 rounds (1,200 h) of serial transfer, and a final population of five RNA lineages forming a replicator network. The mark stays *found*.

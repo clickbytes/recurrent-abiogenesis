@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-224 open: 36 decide, 10 blocked, 178 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+223 open: 36 decide, 10 blocked, 177 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (178)
+## Work that can be done (177)
 
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
@@ -198,7 +198,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0091**](tasks/T-0091.md) [data] The years of the HDV row (2018 to 2021)
 - [**T-0090**](tasks/T-0090.md) [data] The full texts
 - [**T-0087**](tasks/T-0087.md) [data] The pass that marks is owed for the five
-- [**T-0086**](tasks/T-0086.md) [data] The fourteen clues found in part that cite an open full text
 - [**T-0075**](tasks/T-0075.md) [data] Eighteen clues found on an abstract that cite an open full text
 - [**T-0071**](tasks/T-0071.md) [data] Questions with no measurement yet
 - [**T-0063**](tasks/T-0063.md) [data] Forty-six numbers of that manuscript are not in the source text that could be read
@@ -245,4 +244,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 58 done, 2 dropped, 48 superseded.
+Not listed: 59 done, 2 dropped, 48 superseded.
