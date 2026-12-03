@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-230 open: 36 decide, 10 blocked, 184 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+229 open: 36 decide, 10 blocked, 183 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,8 +64,9 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (184)
+## Work that can be done (183)
 
+- [**T-0332**](tasks/T-0332.md) [data] Correct R2 and M3 against the full texts read in version 5.202
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
 - [**T-0327**](tasks/T-0327.md) [data] Q-001: are the four single-fragment first detections of alpha at positions 131 to 146 a coverage effect?
@@ -148,7 +149,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0182**](tasks/T-0182.md) [data] Record R2's size
 - [**T-0181**](tasks/T-0181.md) [data] Record M2's second source, salehiashtiani2006, has no abstract at Europe PMC under its title
 - [**T-0180**](tasks/T-0180.md) [data] The signatures are the register's own reading
-- [**T-0179**](tasks/T-0179.md) [data] Eleven records are found in part, each for what its abstract lacks, and for five of them the full text is
 - [**T-0178**](tasks/T-0178.md) [data] Record L3 is compared with a passage that an entry's annotation quotes from a full text read in version 3.9
 - [**T-0177**](tasks/T-0177.md) [data] The Note of 18 register records and of conjecture W21 is rendered by nothing
 - [**T-0174**](tasks/T-0174.md) [data] The entries rest on the atlas and the track, and neither is a primary source
@@ -171,7 +171,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0147**](tasks/T-0147.md) [data] Section 19.2's base rate is not restated in the section
 - [**T-0146**](tasks/T-0146.md) [data] Only four of the 26 abstracts of the impurity literature were read through
 - [**T-0145**](tasks/T-0145.md) [data] The sizes of the byproducts are the measurement Q-027 and Q-016 both need
-- [**T-0144**](tasks/T-0144.md) [data] sarcar2018 is open access and was read as an abstract
 - [**T-0141**](tasks/T-0141.md) [data] The full texts of the hammerhead and biotin papers
 - [**T-0140**](tasks/T-0140.md) [data] The search was six queries of one service, and the two papers of 2026 it returned were known by title only
 - [**T-0139**](tasks/T-0139.md) [data] A selection that recovers a known motif from a random pool is one trial, as Q-042 says, and the count of
@@ -251,4 +250,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 49 done, 2 dropped, 48 superseded.
+Not listed: 51 done, 2 dropped, 48 superseded.

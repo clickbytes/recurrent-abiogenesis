@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 439, against 260, for 26, mixed 3** of 728 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 440, against 260, for 26, mixed 3** of 729 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -24,6 +24,7 @@ Across the whole history: **neutral 439, against 260, for 26, mixed 3** of 728 r
 - *(against)* Clue 8.9 narrowed and regraded from A to B; clue 4.2 regraded from A to C; clue 12.3 marked as resting on one source
 - *(neutral)* The 15 percent figure of Supplement G has its origin (Kvist 2013, a barcode-coverage figure of one gene and not of sequence data of any kind), and the 2026
 - *(neutral)* Seven bibliography entries gain a PMID, and six of them a note saying that the title in their older note is the audit's wording and not the paper's (ghafari2021,
+- *(neutral)* Six sources read in full instead of in abstract (`cervera2016`, `lezzhov2022`, `lezzhov2025`, `roth2014`, `weinberg2015`, `sarcar2018`), all open access
 
 ### Version 5.201
 
