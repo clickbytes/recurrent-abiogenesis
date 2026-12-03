@@ -1,0 +1,115 @@
+Robustness of the first-detection follow-up: T-0310, T-0311, T-0312.
+Predictions in predictions-3dec2026.txt, committed before this was run. Own fragments, registered order.
+Runs: 762, donors: 104.
+
+T-0310  Per-donor shares behind 'delta is missing from two thirds of carriers' later runs'.
+  Carriers: donors positive in their first run. Later runs: every run after the first.
+
+  alpha: 8 carriers, 49 later runs, 20 empty (40.8%).
+    donor   later runs  empty  empty share  share of the pooled runs
+    2025             3      0          0%       6.1%
+    2068             7      0          0%      14.3%
+    2071             8      7         88%      16.3%
+    2077             8      0          0%      16.3%
+    3031             8      7         88%      16.3%
+    5001             2      0          0%       4.1%
+    6035             6      6        100%      12.2%
+    6038             7      0          0%      14.3%
+    median of the per-donor shares 0%; donors empty in more than half of their later runs: 3 of 8.
+    pooled empty share with each donor left out: 2025 43%, 2068 48%, 2071 32%, 2077 49%, 3031 32%, 5001 43%, 6035 33%, 6038 48% (range 32% to 49%).
+    largest single donor's share of the pooled runs: 16%.
+
+  delta: 6 carriers, 47 later runs, 32 empty (68.1%).
+    donor   later runs  empty  empty share  share of the pooled runs
+    2064             9      8         89%      19.1%
+    4010             6      4         67%      12.8%
+    4016             4      0          0%       8.5%
+    4045             6      2         33%      12.8%
+    6010            18     16         89%      38.3%
+    6017             4      2         50%       8.5%
+    median of the per-donor shares 58%; donors empty in more than half of their later runs: 3 of 6.
+    pooled empty share with each donor left out: 2064 63%, 4010 68%, 4016 74%, 4045 73%, 6010 55%, 6017 70% (range 55% to 74%).
+    largest single donor's share of the pooled runs: 38%.
+
+T-0311  Other thresholds than two and four: a run is positive at t or more own fragments.
+  car = positive in the first run; app = first detection later; years = donor-years at risk.
+
+  alpha
+    t   car  app  never  years   rate/yr   95% interval   inside F1 band
+    1     8   15     81   60.0     0.250  0.140 to 0.412   yes
+    2     7    4     93   66.2     0.060  0.016 to 0.155   no
+    3     6    4     94   66.4     0.060  0.016 to 0.154   no
+    4     6    3     95   66.4     0.045  0.009 to 0.132   no
+    5     6    3     95   66.4     0.045  0.009 to 0.132   no
+    6     5    3     96   67.3     0.045  0.009 to 0.130   no
+    7     5    3     96   67.3     0.045  0.009 to 0.130   no
+    8     5    2     97   67.7     0.030  0.004 to 0.107   no
+    donors that change class (t=1 -> t, class names: carrier, appearance, never):
+      t=2: 12 move; appearance -> never: 2008,2028,2048,2069,2072,3003,3015,3037,4010,5009,6037; carrier -> never: 6035
+      t=3: 14 move; appearance -> never: 2008,2028,2048,2069,2072,3003,3015,3034,3037,4010,5009,6037; carrier -> appearance: 2071; carrier -> never: 6035
+      t=4: 15 move; appearance -> never: 2008,2028,2048,2069,2072,3003,3015,3034,3037,4010,5009,6018,6037; carrier -> appearance: 2071; carrier -> never: 6035
+      t=5: 15 move; appearance -> never: 2008,2028,2048,2069,2072,3003,3015,3034,3037,4010,5009,6018,6037; carrier -> appearance: 2071; carrier -> never: 6035
+      t=6: 16 move; appearance -> never: 2008,2028,2048,2069,2072,3003,3015,3034,3037,4010,5009,6018,6037; carrier -> appearance: 2071; carrier -> never: 3031,6035
+      t=7: 16 move; appearance -> never: 2008,2028,2048,2069,2072,3003,3015,3034,3037,4010,5009,6018,6037; carrier -> appearance: 2071; carrier -> never: 3031,6035
+      t=8: 17 move; appearance -> never: 2008,2028,2048,2069,2072,2079,3003,3015,3034,3037,4010,5009,6018,6037; carrier -> appearance: 2071; carrier -> never: 3031,6035
+    distinct donors that move class between t=1 and some t up to 8: 17.
+    donors that go from carrier to first-detected-later when t is raised by one: 2071.
+
+  delta
+    t   car  app  never  years   rate/yr   95% interval   inside F1 band
+    1     6   21     77   59.3     0.354  0.219 to 0.541   yes
+    2     6   16     82   61.9     0.258  0.148 to 0.420   yes
+    3     6   13     85   63.1     0.206  0.110 to 0.353   yes
+    4     6   12     86   63.2     0.190  0.098 to 0.331   yes
+    5     6   12     86   63.2     0.190  0.098 to 0.331   yes
+    6     5   12     87   64.2     0.187  0.097 to 0.326   yes
+    7     4   11     89   65.3     0.169  0.084 to 0.301   yes
+    8     4   11     89   65.7     0.168  0.084 to 0.300   yes
+    donors that change class (t=1 -> t, class names: carrier, appearance, never):
+      t=2: 5 move; appearance -> never: 2041,3012,3027,4009,6018
+      t=3: 8 move; appearance -> never: 2041,3012,3027,4006,4009,4018,4035,6018
+      t=4: 9 move; appearance -> never: 2041,3012,3027,4006,4009,4018,4020,4035,6018
+      t=5: 9 move; appearance -> never: 2041,3012,3027,4006,4009,4018,4020,4035,6018
+      t=6: 11 move; appearance -> never: 2041,3012,3027,4006,4009,4018,4020,4035,5009,6018; carrier -> appearance: 6010
+      t=7: 13 move; appearance -> never: 2041,2083,3012,3027,4006,4009,4018,4020,4035,5009,6018; carrier -> appearance: 6010; carrier -> never: 2064
+      t=8: 13 move; appearance -> never: 2041,2083,3012,3027,4006,4009,4018,4020,4035,5009,6018; carrier -> appearance: 6010; carrier -> never: 2064
+    distinct donors that move class between t=1 and some t up to 8: 13.
+    donors that go from carrier to first-detected-later when t is raised by one: 6010.
+
+T-0312  The event lies between the last empty run and the first positive run.
+  Donors with one run: 2 (2021,4001).
+
+  alpha: 15 first detections; registered exposure 60.0 donor-years (rate 0.250).
+    Last gap of a donor with a first detection (years): mean 0.14, median 0.11, largest 0.27.
+    Exposure to the midpoint of that gap: 59.0 donor-years; rate 0.254 (95% 0.142 to 0.420); +1.8% against the registered; inside the F1 band 0.10 to 0.40: yes.
+    Exposure to the last empty run only: 57.9 donor-years; rate 0.259; the registered end, the first positive run, gives the other end, 0.250.
+    Donors positive in the first run (8, beginning unknown): as events with no exposure the rate is 0.383 (23 in 60.0), as non-events the registered 0.250; both inside the F1 band: yes. Prevalence at the first run 8 of 104 (7.7%).
+    Follow-up at risk per donor, years: median 0.66, 90th percentile 0.86, longest 1.91.
+    Constancy, split at 1.25 years (registered in the prediction): first part 15 in 59.3 = 0.253; later part 0 in 0.7 = 0.000; ratio later to first 0.00.
+    Constancy, split at 0.50 years (chosen after the first split was seen to leave almost no exposure beyond it): first part 11 in 43.6 = 0.253; later part 4 in 16.4 = 0.243; ratio later to first 0.96.
+    By site letter of the sample alias (a stand-in; not a clinical group):
+      site C    25 donors at risk,  4 first detections,  14.5 donor-years, rate 0.276 (95% 0.075 to 0.707); pooled rate inside: yes
+      site E     3 donors at risk,  1 first detections,   1.5 donor-years, rate 0.653 (95% 0.017 to 3.641); pooled rate inside: yes
+      site H    31 donors at risk,  1 first detections,  20.7 donor-years, rate 0.048 (95% 0.001 to 0.269); pooled rate inside: yes
+      site M    24 donors at risk,  7 first detections,  13.8 donor-years, rate 0.506 (95% 0.203 to 1.042); pooled rate inside: yes
+      site P    13 donors at risk,  2 first detections,   9.4 donor-years, rate 0.212 (95% 0.026 to 0.766); pooled rate inside: yes
+
+  delta: 21 first detections; registered exposure 59.3 donor-years (rate 0.354).
+    Last gap of a donor with a first detection (years): mean 0.11, median 0.08, largest 0.19.
+    Exposure to the midpoint of that gap: 58.2 donor-years; rate 0.361 (95% 0.224 to 0.552); +2.0% against the registered; inside the F1 band 0.15 to 0.50: yes.
+    Exposure to the last empty run only: 57.0 donor-years; rate 0.368; the registered end, the first positive run, gives the other end, 0.354.
+    Donors positive in the first run (6, beginning unknown): as events with no exposure the rate is 0.455 (27 in 59.3), as non-events the registered 0.354; both inside the F1 band: yes. Prevalence at the first run 6 of 104 (5.8%).
+    Follow-up at risk per donor, years: median 0.62, 90th percentile 0.89, longest 2.31.
+    Constancy, split at 1.25 years (registered in the prediction): first part 21 in 57.6 = 0.365; later part 0 in 1.7 = 0.000; ratio later to first 0.00.
+    Constancy, split at 0.50 years (chosen after the first split was seen to leave almost no exposure beyond it): first part 18 in 42.3 = 0.425; later part 3 in 17.0 = 0.177; ratio later to first 0.42.
+    By site letter of the sample alias (a stand-in; not a clinical group):
+      site C    26 donors at risk,  3 first detections,  15.6 donor-years, rate 0.192 (95% 0.040 to 0.562); pooled rate inside: yes
+      site E     4 donors at risk,  1 first detections,   1.5 donor-years, rate 0.660 (95% 0.017 to 3.680); pooled rate inside: yes
+      site H    28 donors at risk, 11 first detections,  14.0 donor-years, rate 0.784 (95% 0.391 to 1.402); pooled rate inside: NO
+      site M    27 donors at risk,  4 first detections,  19.7 donor-years, rate 0.203 (95% 0.055 to 0.521); pooled rate inside: yes
+      site P    13 donors at risk,  2 first detections,   8.5 donor-years, rate 0.236 (95% 0.029 to 0.851); pooled rate inside: yes
+
+  Clinical group: not in any committed input for the cohort, except the 28 survey-positive runs of
+  7 donors in alpha_by_run.tsv; a rate per clinical group cannot be made for the other 97 donors.
+
+None of this bears on origination: the assay matches two named elements.
