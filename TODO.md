@@ -10,9 +10,9 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-288 open: 39 decide, 13 blocked, 236 work. 283 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+247 open: 36 decide, 10 blocked, 201 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
-## Waiting for the author's decision (39)
+## Waiting for the author's decision (36)
 
 - [**T-0300**](tasks/T-0300.md) [author] A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI)
 - [**T-0288**](tasks/T-0288.md) [author] Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the
@@ -32,7 +32,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0260**](tasks/T-0260.md) [author] Is this paper about new units of propagation, or about abiogenesis in the strong sense?
 - [**T-0259**](tasks/T-0259.md) [author] Does Line 11 assert incapacity or removal?
 - [**T-0255**](tasks/T-0255.md) [author] Is a field observation in this project's scope at all?
-- [**T-0254**](tasks/T-0254.md) [author] Should what was never done be a kind of record?
 - [**T-0206**](tasks/T-0206.md) [author] Whether a mark should move a grade
 - [**T-0197**](tasks/T-0197.md) [author] Whether the construct belongs in the paper
 - [**T-0190**](tasks/T-0190.md) [author] Whether a figure this paper computed itself should be marked as such in the clue
@@ -42,7 +41,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0135**](tasks/T-0135.md) [author] Whether the keystone question stays blocked
 - [**T-0122**](tasks/T-0122.md) [author] Item 21 of the author's decisions
 - [**T-0098**](tasks/T-0098.md) [author] Whether the candidates are what D.5 means
-- [**T-0092**](tasks/T-0092.md) [author] Whether the candidates are what D.5 means
 - [**T-0077**](tasks/T-0077.md) [author] vallejomarin2015
 - [**T-0076**](tasks/T-0076.md) [author] barrick2023
 - [**T-0066**](tasks/T-0066.md) [author] Is the hypothesis made broader?
@@ -50,33 +48,29 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0064**](tasks/T-0064.md) [author] Who writes to the second repository
 - [**T-0058**](tasks/T-0058.md) [author] The rule proposed for the third column of the table of candidates
 - [**T-0054**](tasks/T-0054.md) [author] The entry rule in four parts
-- [**T-0049**](tasks/T-0049.md) [author] The entry rule in four parts
 - [**T-0028**](tasks/T-0028.md) [author] Whether the list is rendered into the paper
 - [**T-0021**](tasks/T-0021.md) [author] Its title
 
-## Blocked (13)
+## Blocked (10)
 
 - [**T-0308**](tasks/T-0308.md) [access] Carry-over between samples sequenced together is not testable without the batch of each run
-- [**T-0305**](tasks/T-0305.md) [access] Whether alpha's single fragments are carried over between samples needs the sequencing batch of each run
 - [**T-0283**](tasks/T-0283.md) [access] Three full texts that an automated client cannot reach and a browser can: nowack2008 at cell.com and
 - [**T-0269**](tasks/T-0269.md) [access] Four full texts
-- [**T-0268**](tasks/T-0268.md) [access] The GEO metadata contradiction
 - [**T-0257**](tasks/T-0257.md) [access] Individual ancestry of the third product in Fig
 - [**T-0194**](tasks/T-0194.md) [access] The full text of krupovic2019
 - [**T-0193**](tasks/T-0193.md) [access] The date of 1995 in clue 8.8
 - [**T-0164**](tasks/T-0164.md) [access] The second instance of step 2, GSE63586
-- [**T-0084**](tasks/T-0084.md) [access] The 31 sources in PubMed Central that are not open, and the 34 not there
 - [**T-0069**](tasks/T-0069.md) [access] Full texts that are not open
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (236)
+## Work that can be done (201)
 
+- [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
 - [**T-0327**](tasks/T-0327.md) [data] Q-001: are the four single-fragment first detections of alpha at positions 131 to 146 a coverage effect?
 - [**T-0326**](tasks/T-0326.md) [data] The rebuild of the repository's form: what is done and what is left (D-0044, D-0045)
 - [**T-0325**](tasks/T-0325.md) [data] The popular summary takes rows about tooling for the project's errors, and reads as a report
 - [**T-0322**](tasks/T-0322.md) [data] Look at the 48 unmarked items of the old list's recent sections for work that was never marked
-- [**T-0321**](tasks/T-0321.md) [data] Go through the tasks migrated from the hand-written list and mark each done, superseded or still open
 - [**T-0314**](tasks/T-0314.md) [data] The sentence that a donor with a first detection of alpha 'is no more likely to be positive again' says more
 - [**T-0312**](tasks/T-0312.md) [data] Time at risk ends at the first positive run, but the event lies somewhere between the last empty run and it
 - [**T-0311**](tasks/T-0311.md) [data] The thresholds of two and four fragments were chosen after the counts were seen
@@ -85,7 +79,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0307**](tasks/T-0307.md) [data] The three failed predictions of the whole-cohort count (C3, C5, C6) were not read against this
 - [**T-0306**](tasks/T-0306.md) [data] The next step, not begun: the kept reads of each first detection (in the integration checkout's
 - [**T-0304**](tasks/T-0304.md) [data] analysis/contemporary-origins.md says the full-cohort counts require a denominator derived under the same
-- [**T-0303**](tasks/T-0303.md) [data] tools/release.py gathers what a release holds and writes its notes from the revision history
 - [**T-0302**](tasks/T-0302.md) [data] The summary's checks compare numbers and three sentences
 - [**T-0301**](tasks/T-0301.md) [data] Later, the split into several papers from the same records: the lead article, the programme record, a paper
 - [**T-0299**](tasks/T-0299.md) [data] A correction owed, found by the merge and not made in it
@@ -114,7 +107,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0247**](tasks/T-0247.md) [data] Q-020 — the controlled detection test
 - [**T-0246**](tasks/T-0246.md) [data] Q-001 — appearance and loss in dated sample series
 - [**T-0245**](tasks/T-0245.md) [data] Nine register records cite no source at all
-- [**T-0244**](tasks/T-0244.md) [data] Reading levels and DOIs in references.bib
 - [**T-0243**](tasks/T-0243.md) [data] Figures held secondhand
 - [**T-0242**](tasks/T-0242.md) [data] Citation verification, the older ten items
 - [**T-0241**](tasks/T-0241.md) [data] The full-library check of SRR10059936
@@ -128,8 +120,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0231**](tasks/T-0231.md) [data] A check between decisions and questions
 - [**T-0230**](tasks/T-0230.md) [data] Prose citations as keys
 - [**T-0229**](tasks/T-0229.md) [data] The 25 unassessed entries
-- [**T-0228**](tasks/T-0228.md) [data] The other nine zeros of the table, and a sample of the 97 donors reported as without the element
-- [**T-0227**](tasks/T-0227.md) [data] The sequencing batches
 - [**T-0226**](tasks/T-0226.md) [data] The other elements and cohorts
 - [**T-0225**](tasks/T-0225.md) [data] Whether the survey searched all 762 runs
 - [**T-0224**](tasks/T-0224.md) [data] 27 bibliography entries have no title, and 50 no reading level
@@ -137,7 +127,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0222**](tasks/T-0222.md) [data] Two works cited in Supplement K are not in the bibliography
 - [**T-0221**](tasks/T-0221.md) [data] rnatemplated2025 has no authors or volume
 - [**T-0220**](tasks/T-0220.md) [data] Clues 3.3, 12.2 and 3.4 name a journal and a year as their source
-- [**T-0219**](tasks/T-0219.md) [data] The level of a register record is written twice
 - [**T-0218**](tasks/T-0218.md) [data] Check the review's reading of rnatemplated2025
 - [**T-0217**](tasks/T-0217.md) [data] The slowest copying a setting allows, computed
 - [**T-0216**](tasks/T-0216.md) [data] The figures the assessment gives that its sources' abstracts do not hold
@@ -150,7 +139,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0209**](tasks/T-0209.md) [data] Thirty-five clues are found in part
 - [**T-0208**](tasks/T-0208.md) [data] Conjectures and questions
 - [**T-0207**](tasks/T-0207.md) [data] The comparison is one reader's, made once
-- [**T-0205**](tasks/T-0205.md) [data] The count of extensions in living cells, repeated
 - [**T-0204**](tasks/T-0204.md) [data] The concentration of nucleotides is unstated where the argument needs it
 - [**T-0203**](tasks/T-0203.md) [data] The reports this pass could not find by its method
 - [**T-0202**](tasks/T-0202.md) [data] The strongest case the records allow is written nowhere in the repository
@@ -158,7 +146,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0200**](tasks/T-0200.md) [data] Q-042 first, because it can take two links away
 - [**T-0199**](tasks/T-0199.md) [data] Q-043 is a report the script of Q-037 does not print
 - [**T-0198**](tasks/T-0198.md) [data] Section 15.2's table of where convergence stops carries no source per row
-- [**T-0196**](tasks/T-0196.md) [data] Q-045 has a first pass available from the records alone
 - [**T-0195**](tasks/T-0195.md) [data] Seven questions were added and no clue, record or conjecture
 - [**T-0192**](tasks/T-0192.md) [data] Twenty-two of the thirty-five clues that quote a figure quote at least one that is in no text held
 - [**T-0191**](tasks/T-0191.md) [data] The pass sees only What was observed
@@ -173,17 +160,12 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0179**](tasks/T-0179.md) [data] Eleven records are found in part, each for what its abstract lacks, and for five of them the full text is
 - [**T-0178**](tasks/T-0178.md) [data] Record L3 is compared with a passage that an entry's annotation quotes from a full text read in version 3.9
 - [**T-0177**](tasks/T-0177.md) [data] The Note of 18 register records and of conjecture W21 is rendered by nothing
-- [**T-0176**](tasks/T-0176.md) [data] Stages 3b and 3c
 - [**T-0175**](tasks/T-0175.md) [data] Eight entries are found in part, each a correction owed in a pass of its own
 - [**T-0174**](tasks/T-0174.md) [data] The entries rest on the atlas and the track, and neither is a primary source
 - [**T-0173**](tasks/T-0173.md) [data] Four entries give the atlas's downgrade criterion as its verdict
 - [**T-0172**](tasks/T-0172.md) [data] The track is partly in Polish
-- [**T-0171**](tasks/T-0171.md) [data] Stage 3c, the figures in the paper's own sentences
 - [**T-0170**](tasks/T-0170.md) [data] Three figures in the same paragraph are not measurements of what the paragraph says (N-01, N-03, N-04)
 - [**T-0169**](tasks/T-0169.md) [data] Ten of the 18 rest on the audit's reading of a source this repository does not hold (N-01 to N-05, N-07 to
-- [**T-0168**](tasks/T-0168.md) [data] The list covers three sections and says so
-- [**T-0167**](tasks/T-0167.md) [data] The listing is one direction
-- [**T-0165**](tasks/T-0165.md) [data] Step 2 is specified and not run (Q-046)
 - [**T-0163**](tasks/T-0163.md) [data] Step 3 is held by arithmetic and by no measurement
 - [**T-0162**](tasks/T-0162.md) [data] Step 5 is held in half
 - [**T-0161**](tasks/T-0161.md) [data] Step 7 is held by nothing that runs it
@@ -203,7 +185,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0146**](tasks/T-0146.md) [data] Only four of the 26 abstracts of the impurity literature were read through
 - [**T-0145**](tasks/T-0145.md) [data] The sizes of the byproducts are the measurement Q-027 and Q-016 both need
 - [**T-0144**](tasks/T-0144.md) [data] sarcar2018 is open access and was read as an abstract
-- [**T-0143**](tasks/T-0143.md) [data] The table of the first pass says ten reports in the text that follows it and the pass now says twelve
 - [**T-0141**](tasks/T-0141.md) [data] The full texts of the hammerhead and biotin papers
 - [**T-0140**](tasks/T-0140.md) [data] The search was six queries of one service, and the two papers of 2026 it returned were known by title only
 - [**T-0139**](tasks/T-0139.md) [data] A selection that recovers a known motif from a random pool is one trial, as Q-042 says, and the count of
@@ -215,44 +196,27 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0132**](tasks/T-0132.md) [data] Nine DOIs are not in the snapshot
 - [**T-0131**](tasks/T-0131.md) [data] The check compares year and title and nothing else
 - [**T-0130**](tasks/T-0130.md) [data] The register generator
-- [**T-0128**](tasks/T-0128.md) [data] The host half of Q-046 is not run
 - [**T-0127**](tasks/T-0127.md) [data] The short similarity of the satellite's ends to the helper's
-- [**T-0125**](tasks/T-0125.md) [data] Q-016's count on the public reads is started and not finished
-- [**T-0124**](tasks/T-0124.md) [data] The host half of Q-046
-- [**T-0123**](tasks/T-0123.md) [data] The stages of the plan of version 5.31 that were not reached
 - [**T-0121**](tasks/T-0121.md) [data] The papers of Luisi of 2016 and 2022, the study of 2022 on aggregates and the review of 2026 on agnostic
 - [**T-0120**](tasks/T-0120.md) [data] The abstract of Sokolskyi and Baum (2026) and of the full track's reading of it were not compared
 - [**T-0119**](tasks/T-0119.md) [data] Q-032 and Q-005 each gained one step
 - [**T-0118**](tasks/T-0118.md) [data] The autopoiesis tradition is held as two abstracts
-- [**T-0117**](tasks/T-0117.md) [data] The paired run, SRR12047167_1, is downloaded in the scratch directory and not counted
 - [**T-0116**](tasks/T-0116.md) [data] A control that covers the 3' end
 - [**T-0115**](tasks/T-0115.md) [data] Data from cells lacking the Gre factors
 - [**T-0114**](tasks/T-0114.md) [data] The authors' pipeline is not ours
 - [**T-0112**](tasks/T-0112.md) [data] life set changes one field and not the three edits of a regrading
 - [**T-0109**](tasks/T-0109.md) [data] The renderers themselves are tested by comparison with the records, not on constructed input
 - [**T-0108**](tasks/T-0108.md) [data] to_html has no test of its own
-- [**T-0107**](tasks/T-0107.md) [data] Section 23.1 is not extended
 - [**T-0106**](tasks/T-0106.md) [data] The cultivar of the experiment, Ky 14, has no public assembly
 - [**T-0101**](tasks/T-0101.md) [data] A correction owed to Supplement D.5, in its own pass
 - [**T-0100**](tasks/T-0100.md) [data] The year of the giant-virus row (2015 in D.5, 2014 in the candidate) and the phrase that the topology was
-- [**T-0099**](tasks/T-0099.md) [data] The two HDV cases still have no source held that contains the closure
-- [**T-0095**](tasks/T-0095.md) [data] Twelve cited entries without an identifier
 - [**T-0094**](tasks/T-0094.md) [data] The clue marks that can still move
-- [**T-0093**](tasks/T-0093.md) [data] The nine new DOIs are not in the snapshot
 - [**T-0091**](tasks/T-0091.md) [data] The years of the HDV row (2018 to 2021)
 - [**T-0090**](tasks/T-0090.md) [data] The full texts
 - [**T-0087**](tasks/T-0087.md) [data] The pass that marks is owed for the five
 - [**T-0086**](tasks/T-0086.md) [data] The fourteen clues found in part that cite an open full text
-- [**T-0085**](tasks/T-0085.md) [data] The eighteen clues found on an abstract that cite an open full text
-- [**T-0083**](tasks/T-0083.md) [data] Clue 1.6
-- [**T-0082**](tasks/T-0082.md) [data] Sixteen runs to fetch and count
-- [**T-0081**](tasks/T-0081.md) [data] The next step of the central measurement (Q-001)
 - [**T-0075**](tasks/T-0075.md) [data] Eighteen clues found on an abstract that cite an open full text
-- [**T-0074**](tasks/T-0074.md) [data] Four clues found in part whose full text is held and did not settle them
-- [**T-0073**](tasks/T-0073.md) [data] Two cited entries without an identifier
-- [**T-0072**](tasks/T-0072.md) [data] The snapshot of the bibliography check
 - [**T-0071**](tasks/T-0071.md) [data] Questions with no measurement yet
-- [**T-0070**](tasks/T-0070.md) [data] The falsifiers
 - [**T-0063**](tasks/T-0063.md) [data] Forty-six numbers of that manuscript are not in the source text that could be read
 - [**T-0062**](tasks/T-0062.md) [data] Five rows of the table in Q-036 rest on that manuscript's text
 - [**T-0061**](tasks/T-0061.md) [data] The step no natural candidate has reached is the one Q-032 asks about
@@ -261,7 +225,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0057**](tasks/T-0057.md) [data] The series run at 30 minutes a transfer without resuspension
 - [**T-0056**](tasks/T-0056.md) [data] Five series are read by position
 - [**T-0055**](tasks/T-0055.md) [data] The ceiling formula over-predicts the unfed and resuspended series
-- [**T-0053**](tasks/T-0053.md) [data] Three of the four controls cite no source
 - [**T-0052**](tasks/T-0052.md) [data] The working definition named at the end of the pass is not sourced in this repository
 - [**T-0051**](tasks/T-0051.md) [data] The assumption under the droplets' number
 - [**T-0050**](tasks/T-0050.md) [data] Further passes that remain open
@@ -281,12 +244,10 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0033**](tasks/T-0033.md) [data] How many independent cases
 - [**T-0032**](tasks/T-0032.md) [data] Controls reported
 - [**T-0031**](tasks/T-0031.md) [data] The numbers of the other sections
-- [**T-0030**](tasks/T-0030.md) [data] A falsifier for each clue and each thread
 - [**T-0029**](tasks/T-0029.md) [data] The list itself
 - [**T-0027**](tasks/T-0027.md) [data] The supplements of both papers were not read
 - [**T-0026**](tasks/T-0026.md) [data] The fitted solubility
 - [**T-0025**](tasks/T-0025.md) [data] One operator
-- [**T-0024**](tasks/T-0024.md) [data] The supplements of the two papers
 - [**T-0023**](tasks/T-0023.md) [data] Sources for the three examples that justify the rule
 - [**T-0020**](tasks/T-0020.md) [data] A rate for the obelisks
 - [**T-0019**](tasks/T-0019.md) [data] A test with the power the prediction asked for
@@ -300,13 +261,11 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0011**](tasks/T-0011.md) [data] What the shared stretches are
 - [**T-0010**](tasks/T-0010.md) [data] Whether the share differs between groups of obelisks
 - [**T-0009**](tasks/T-0009.md) [data] Sources marked blocked after one route
-- [**T-0008**](tasks/T-0008.md) [data] The second element in the other 97 donors
 - [**T-0007**](tasks/T-0007.md) [data] The section What would end it of the clues is rendered by nothing
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0005**](tasks/T-0005.md) [data] The certainty of clue 7.5
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
-- [**T-0001**](tasks/T-0001.md) [data] The second, blind grading
 
-Not listed: 17 done, 0 dropped, 22 superseded.
+Not listed: 31 done, 2 dropped, 48 superseded.
