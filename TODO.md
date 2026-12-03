@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-228 open: 36 decide, 10 blocked, 182 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+226 open: 36 decide, 10 blocked, 180 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (182)
+## Work that can be done (180)
 
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
@@ -235,9 +235,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0019**](tasks/T-0019.md) [data] A test with the power the prediction asked for
 - [**T-0018**](tasks/T-0018.md) [data] The organism the badly made test named
 - [**T-0017**](tasks/T-0017.md) [data] The other elements of the cohort were not asked
-- [**T-0016**](tasks/T-0016.md) [data] The calibration that the cohort design needs
 - [**T-0015**](tasks/T-0015.md) [data] The catalogue at every visit
-- [**T-0014**](tasks/T-0014.md) [data] The calibration on the class a cohort would catalogue
 - [**T-0013**](tasks/T-0013.md) [data] Lineages by sequence from the start
 - [**T-0012**](tasks/T-0012.md) [data] The eight lineages with no relative
 - [**T-0011**](tasks/T-0011.md) [data] What the shared stretches are
@@ -249,4 +247,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 54 done, 2 dropped, 48 superseded.
+Not listed: 56 done, 2 dropped, 48 superseded.
