@@ -1,0 +1,69 @@
+Predictions for the variants of granule-growth-or-sorting (T-0293, T-0289, T-0290)
+Written 3 December 2026, 02:15 (+0100), before any variant was run. Branch wave5-gran.
+All outputs are synthetic: a model of this repository's own assumptions, not a measurement.
+
+Definitions fixed here, before the run
+- "B and C bad" = share of B and C test cases answered wrongly or "unresolved" by the
+  nearest-neighbour classifier of run.py (k=7, min_majority 0.5), as in the existing README.
+- Separation is "kept" at 20 percent bad or less, "degraded" above 20 and up to 33.3, "lost"
+  above 33.3 percent (a third, the line of expectation E3 of the SPEC). Guessing between B and C
+  at random would give about 50 percent bad.
+- Acceptance windows as in --published: ratio of largest to smallest fraction between 1.76 and
+  5.60, from the extended prior. Seeds: 20261202 (scenario seed) for the main run, and 20261203
+  and 20261204 for repeats where stated. Denominators are printed with every figure.
+
+V1 (T-0293), two size classes, 30-249 and 250-1000 um (sieve edges 30, 250, 1000), the
+existing --published run on a scenario with only those edges changed, default growth rule
+(growth_min_n 2), starting level known (as Table P3):
+ a. Fraction means relative to the starting population (Table P4): B small class 0.75-0.90 and
+    large class 1.10-1.25; C small class 1.25-1.50 and large 1.6-2.0; A both near 1.0 (+-0.05).
+    Reason: the class 100-250 um, now joined to the small one, holds aggregates and mixes the two.
+ b. B and C bad, means alone: 0-15 percent (kept), larger than the 0 of 80 of the three-fraction
+    run, because one comparison (small against large class) carries what three did. If it is 0 of
+    80 again I will say the prediction of "larger" failed.
+ c. Spread added (Table P3b) changes nothing by more than 5 points.
+ d. With the starting level unknown (scale_sigma 0.5), means alone: absolute form 25-45 percent,
+    relative form 40-65 percent (degraded or lost); the relative form with only two classes
+    carries one number, so it is the worse of the two forms.
+ Separation lost, for this variant: B and C bad above 33.3 percent in the known-level test.
+
+V2 (T-0289), matched aggregation, organic added matter, absolute fit. Model changes, all new
+options and none applied to the existing runs: (i) in "matched" mode every round continues to
+draw candidate pairs until exactly 90 merges have happened (so all worlds end with 3000 - 30*90
+= 300 objects; the cap on the merge probability can no longer slow aggregation in B); (ii) the
+added matter has carbon share f_org = 0.5 instead of 1 (mass grows by g*M, carbon by f_org*g*M);
+(iii) acceptance is on the absolute carbon share, small fraction 0.81-1.19 percent and large
+fraction 2.10-4.54 percent, both at once, instead of on the ratio; the starting level is drawn
+from the prior with a lognormal factor of sd 0.5 so that levels can be fitted. 3 classes of
+the existing scenario (edges 30, 100, 250, 1000), growth_min_n 2.
+ a. Object counts: B, C, A and D end with 300 objects, by construction (the check is that
+    the counts printed are 300 for every replicate).
+ b. With matched aggregation B's smallest fraction still stands below the starting level
+    (0.65-0.85 of it, more than the 0.59 with 715 objects, because fewer poor singletons are
+    left over) and the count in B's smallest fraction falls from about 330 to about 40-120.
+ c. Acceptance on absolute levels is low everywhere: A under 1 percent, B 1-10 percent, C and D
+    3-25 percent of prior draws. At least one world will accept fewer than 10 of 3000 tries;
+    such a world is left out and said so.
+ d. Among accepted draws B and C bad (levels known only through the absolute fit, absolute
+    means alone): 5-25 percent, i.e. kept or degraded, not lost; the starting level being
+    constrained by the fit helps more than the ratio window did. Lost means above 33.3 percent.
+ e. Adding the spread changes B and C bad by less than 10 points.
+
+V3 (T-0290), errors in the starting level and in the observed spread. Grid: error in the
+starting level tau (sd in the logarithm of the factor applied to the starting carbon shares,
+the same in library and test) in 0, 0.1, 0.2, 0.35, 0.5; error of the observed spread sd_cv
+(coefficient of variation of the multiplicative noise on the spread only, the shares keep
+noise_cv 0.1) in 0.1, 0.3, 0.6, 1.0. Window as V1, absolute form, three classes, 40 library
+and 40 test cases per world and per tau, run for growth_min_n 2 and 10 (both of the existing
+growth rules). Means alone does not depend on sd_cv.
+ a. growth_min_n 2: means alone kept (20 percent or less) at tau 0 and 0.1, degraded at 0.2
+    to 0.5, and not lost anywhere in the grid (consistent with 22.5 percent at tau 0.5 in P5).
+ b. growth_min_n 10: means alone kept at tau 0, degraded at 0.1, lost (above 33.3) from tau 0.2
+    on (60 percent at 0.5 in the existing variant).
+ c. Spread, growth_min_n 10: with sd_cv 0.1 or 0.3 the spread brings tau 0.2 back below 33.3
+    percent and tau 0.5 to 35-50 percent (not back to kept); with sd_cv 0.6 and 1.0 the gain
+    is under 10 points: the benefit of the spread is gone once its error reaches about 0.6.
+ d. Separation is lost, for the stated definitions, at tau >= 0.2 in growth_min_n 10 without a
+    usable spread and never in growth_min_n 2 (within this grid).
+ e. Reading with 40 test cases per world: one case is 1.25 points of 80. Differences under 8
+    points between cells are not to be read as differences.
