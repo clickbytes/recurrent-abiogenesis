@@ -56,6 +56,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (123)
 
+- [**T-0348**](tasks/T-0348.md) [data] Section 10.3 says the later criticism of the formal test is not answered by the reply; the later papers answer it
 - [**T-0347**](tasks/T-0347.md) [data] Section 4.1 gives a cause for the result of 1996 in cells that its source does not give
 - [**T-0346**](tasks/T-0346.md) [data] The certainty of a clue has never been read against its condition
 - [**T-0345**](tasks/T-0345.md) [data] Whether the kill criterion of register record R5 is met by the expression of concern
@@ -98,7 +99,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0224**](tasks/T-0224.md) [data] 27 bibliography entries have no title, and 50 no reading level
 - [**T-0222**](tasks/T-0222.md) [data] Two works cited in Supplement K are not in the bibliography
 - [**T-0217**](tasks/T-0217.md) [data] The slowest copying a setting allows, computed
-- [**T-0213**](tasks/T-0213.md) [data] The reply to the criticism of the formal test
 - [**T-0210**](tasks/T-0210.md) [data] Twelve clues were compared with nothing
 - [**T-0208**](tasks/T-0208.md) [data] Conjectures and questions
 - [**T-0207**](tasks/T-0207.md) [data] The comparison is one reader's, made once
@@ -180,4 +180,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 123 done, 5 dropped, 58 superseded.
+Not listed: 124 done, 5 dropped, 58 superseded.

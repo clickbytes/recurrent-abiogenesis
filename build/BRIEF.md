@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 463, against 269, for 27, mixed 3** of 762 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 464, against 270, for 27, mixed 3** of 764 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -26,6 +26,8 @@ Across the whole history: **neutral 463, against 269, for 27, mixed 3** of 762 r
 - *(against)* Section 6 still called clue 3.3 one of the nine clues with discriminating power 2
 - *(against)* Found by the same reading and not filled: the certainty of a clue has never been read against its condition
 - *(neutral)* Five sources known here through an abstract or through someone else's reading were read in full, and what was taken from them was found
+- *(neutral)* The two later papers on the formal test of common ancestry were read for what they say of its author's reply
+- *(against)* For the lentiviruses, the age the source of clue 10.5 calls biased is the young one, and the old one comes from copies preserved in host genomes
 
 ### Version 5.202
 
@@ -121,7 +123,7 @@ Across the whole history: **neutral 463, against 269, for 27, mixed 3** of 762 r
 | Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 5** |
-| Bibliography entries | 354, 328 with a reading level |
+| Bibliography entries | 354, 329 with a reading level |
 | Decisions in force | 43, and 1 superseded |
 | Open or proposed questions | 30 of 50 |
 

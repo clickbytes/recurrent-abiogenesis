@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 328 of the 354 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 329 of the 354 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 78 |
+| `full text` | 79 |
 | `abstract` | 213 |
 | `search extract` | 13 |
 | `secondary` | 24 |
-| `unstated` | 26 |
+| `unstated` | 25 |
 
 ## Entries
 
@@ -366,5 +366,5 @@ Reading level is how far this work read the source, not a property of the public
 - **`zhou2008`** — On the origin of new genes in Drosophila `[abstract]`
 - **`zhu2009`** — Zhu, T. F. and Szostak, J. W. (2009). Coupled growth and division of model protocell membranes. J Am Chem Soc 131, 5705-5713. `[abstract]`
 - **`dafonseca2016`** — da Fonseca, G. C. et al. (2016). Unusual RNA plant virus integration in the soybean genome leads to the production of small RNAs. Plant Sci. 246, 62-69. DOI 10.1016/j.plantsci.2016.01.011. (Abstract only. Cited in Section 4.1 as the demonstrated counter-example on the direction of transfer.) `[abstract]`
-- **`deoliveiramartins2014`** — de Oliveira Martins, L. and Posada, D. (2014). Testing for universal common ancestry. Syst. Biol. 63, 838-842.
+- **`deoliveiramartins2014`** — de Oliveira Martins, L. and Posada, D. (2014). Testing for universal common ancestry. Syst. Biol. 63, 838-842. `[full text]`
 - **`deoliveiramartins2016`** — de Oliveira Martins, L. and Posada, D. (2016). Infinitely long branches and an informal test of common ancestry. Biol. Direct. DOI 10.1186/s13062-016-0120-y. (Full text. The basis for the identifiability result in Section 14.1.) `[full text]`
