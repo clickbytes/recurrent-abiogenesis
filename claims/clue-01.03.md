@@ -39,3 +39,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 ## What would end it
 
 It ends if the mineral in the fulgurite is shown to have been there before the strike, or not to release phosphorus in water. That the quantities matter only locally is the standard reply, and the clue does not answer it.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `hess2021` read in full: schreibersite spherules in a fulgurite formed in clay-rich soil in Glen Ellyn, Illinois, in 2016, and schreibersite 'highly reactive'. 'Is still delivered' is this clue's own reading. The mark stays *found*.

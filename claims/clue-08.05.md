@@ -44,3 +44,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 As new life it ends on its standard explanation: the lineages derive from their hosts. It stays as evidence that new self-propagating lineages form out of existing cells, which is the narrower claim of the article.
 
 **Version 5.137:** met as far as new life goes, on its source's own count of these lineages as cancers. The clue was regraded from A1 to A0, and stays an instance of the narrower claim.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `baezortega2019` and `metzger2016` read in full: the dog tumour originated 'about 4,000 to 8,500 years ago' (founder about 6,220 years ago), spread around the world by transfer of cancer cells, and the molluscs have 'five lineages circulating in four species, including one example of cross-species transmission'. The word *parasite* occurs in neither text, so 'free-spreading parasite' is this clue's wording for a transmissible cancer. The mark stays *found in part* until that is decided.

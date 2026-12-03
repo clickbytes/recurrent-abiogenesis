@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Precambrian microfossils are matched to living cyanobacteria by shape. The concept of extreme morphological stasis built on them rests on morphology alone and does not imply genomic identity.
+Precambrian microfossils are matched to living cyanobacteria by shape. The concept of extreme morphological stasis built on them ~~rests on morphology alone and does not imply genomic identity.~~ **Corrected in version 5.202 (task T-0337), against the full text:** `schopf2015` quotes `schopf1994` that the concept of hypobradytely "does not necessarily imply genomic, biochemical, or physiological identity between modern and fossil taxa", and names the matches as "habitat, web-like fabric, and organismal morphology and composition", not shape alone.
 
 ## How it reads under the hypothesis
 
@@ -39,3 +39,5 @@ Compared in version 5.24 with the abstract of `schopf1994`. Found: Precambrian m
 ## What would end it
 
 It ends for a fossil when a molecule or a marker specific to cyanobacteria is recovered from it.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `schopf2015` read in full (PMC HTML): it quotes `schopf1994`, p. 6736, that the 'concept of hypobradytely does not necessarily imply genomic, biochemical, or physiological identity between modern and fossil taxa'. **Differs from 'rests on morphology alone':** `schopf2015` names also 'habitat, web-like fabric, and organismal morphology and composition', and the quotation says 'does not necessarily'. `schopf1994` itself is a scanned page and stays at abstract level. The mark stays *found in part*.

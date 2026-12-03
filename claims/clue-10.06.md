@@ -36,3 +36,5 @@ Compared in version 5.24 with the abstract of `becraft2021`: genomes from three 
 ## What would end it
 
 It ends if the isolation of the sites is dated independently and dispersal is excluded by sampling at the surface and between the sites.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `becraft2021` read in full: over 99.2 percent average nucleotide identity across three continents, recent dispersal, contamination and strong purifying selection rejected, 'only minimal evolution since their physical separation'. 'Not found in surface samples' is found in part: reads came from subsurface sites 400 to 1,200 m deep with two exceptions, and the paper also argues from oxygen intolerance and salinity. 'A young lineage that spread recently' is this clue's reading. The mark stays *found*.

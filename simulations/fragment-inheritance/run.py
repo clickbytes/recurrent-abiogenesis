@@ -411,6 +411,113 @@ def extension(p):
     return out
 
 
+# ------------------------------------------- variant of 3 December 2026 (T-0292)
+def corrected_from_groups(groups, sd_measure):
+    icc = icc_oneway(groups)
+    xs = [x for g in groups for x in g if x is not None]
+    if icc is None or len(xs) < 2:
+        return None
+    m = sum(xs) / len(xs)
+    v = sum((x - m) ** 2 for x in xs) / len(xs)
+    if v <= sd_measure ** 2:
+        return None
+    return icc * v / (v - sd_measure ** 2)
+
+
+def classify_corrected_aware(obs, p, n_boot):
+    """Told the noise AND abstaining by a margin: ICC corrected for the noise, with a
+    bootstrap SE over parents of the corrected ICC; the rules of classify_aware."""
+    sdm = p["sd_measure"]
+    nt, n = len(obs["groups"]), len(obs["groups"][0])
+    iccs = [corrected_from_groups(g, sdm) for g in obs["groups"]]
+    if any(v is None for v in iccs):
+        return "unresolved"
+    rng = obs["rng"]
+    per_t, diffs = [[] for _ in range(nt)], []
+    for _ in range(n_boot):
+        idx = [rng.randrange(n) for _ in range(n)]
+        vals = [corrected_from_groups([obs["groups"][ti][i] for i in idx], sdm) for ti in range(nt)]
+        for ti, v in enumerate(vals):
+            if v is not None:
+                per_t[ti].append(v)
+        if nt > 1 and vals[0] is not None and vals[-1] is not None:
+            diffs.append(vals[0] - vals[-1])
+    if any(len(v) < 2 for v in per_t) or (nt > 1 and len(diffs) < 2):
+        return "unresolved"
+    se = [sd(v) for v in per_t]
+    se_diff = sd(diffs) if nt > 1 else None
+    thr, fall = p["icc_threshold"], p["fall_threshold"]
+    if thr - iccs[0] > se[0]:
+        return "R"
+    if nt == 1:
+        return "unresolved"
+    if all(v - thr > s for v, s in zip(iccs, se)):
+        return "F"
+    if (iccs[0] - iccs[-1]) - fall > se_diff:
+        return "S"
+    return "unresolved"
+
+
+def row_text(res, true_w):
+    row = res["matrix"].get(true_w, {})
+    tot = sum(row.values())
+    return tot, {c: row.get(c, 0) for c in WORLDS + ["unresolved"]}
+
+
+def variant_per_world(p):
+    v = p["variant_3dec"]
+    pw = v["per_world"]
+    seed, nb, times = p["seed"], v["n_blind"], v["times"]
+    out = ["fragment-inheritance, per-world answers (variant of 3 December 2026; all numbers synthetic)", "",
+           f"seed {seed}, {nb} blind cases per cell (about a third per true world), time points {times}",
+           "rows: true world; cells: count answering F / S / R / unresolved; corr = the classifier told the noise (version 5.193)", ""]
+    csvrows = []
+    out.append(f"{'cls':>6}{'sd_m':>5}{'n_g':>4} {'true':>4}{'N':>5}{'F':>5}{'S':>5}{'R':>5}{'unres':>6}  {'R%':>5}")
+    for sdm in pw["sd_measure"]:
+        for n in pw["n_granules"]:
+            q = dict(p, sd_measure=sdm, n_granules=n)
+            sim = lambda w, st, q=q: simulate(w, st, q, times)
+            obsf = lambda st, rng, q=q: observe(st, rng, q)
+            for name, fn in (("first", classify), ("corr", classify_corrected)):
+                res = core.blind_test(WORLDS, sim, obsf, lambda o, q=q, fn=fn: fn(o, q), nb, seed)
+                for w in WORLDS:
+                    tot, r = row_text(res, w)
+                    out.append(f"{name:>6}{sdm:>5.1f}{n:>4d} {w:>4}{tot:>5}{r['F']:>5}{r['S']:>5}{r['R']:>5}{r['unresolved']:>6}  {100 * r['R'] / tot:>5.1f}")
+                    csvrows.append({"classifier": name, "sd_measure": sdm, "n_granules": n, "true": w, "N": tot,
+                                    "ans_F": r["F"], "ans_S": r["S"], "ans_R": r["R"], "ans_unresolved": r["unresolved"]})
+    return out, csvrows
+
+
+def variant_corrected_aware(p):
+    v = p["variant_3dec"]
+    ca = v["corrected_aware"]
+    seed, nb, times = p["seed"], v["n_blind"], v["times"]
+    out = ["fragment-inheritance, corrected + bootstrap-aware classifier (variant of 3 December 2026; all numbers synthetic)", "",
+           f"seed {seed}, {nb} blind cases per cell, n_boot {ca['n_boot']}, time points {times}", "",
+           f"{'sd_m':>5}{'n_g':>4} {'cls':>8}{'corr%':>7}{'wrong%':>7}{'unres%':>7}   wrong/true-world: F S R"]
+    csvrows = []
+    tc, tw = p["target_correct"], p["target_wrong"]
+    for sdm in ca["sd_measure"]:
+        for n in ca["n_granules"]:
+            q = dict(p, sd_measure=sdm, n_granules=n)
+            sim = lambda w, st, q=q: simulate(w, st, q, times)
+            cands = (("first", lambda st, rng, q=q: observe(st, rng, q), lambda o, q=q: classify(o, q)),
+                     ("corr", lambda st, rng, q=q: observe(st, rng, q), lambda o, q=q: classify_corrected(o, q)),
+                     ("aware", lambda st, rng, q=q: observe_keep_rng(st, rng, q), lambda o, q=q: classify_aware(o, q, ca["n_boot"])),
+                     ("corr+aware", lambda st, rng, q=q: observe_keep_rng(st, rng, q),
+                      lambda o, q=q: classify_corrected_aware(o, q, ca["n_boot"])))
+            for name, of, cf in cands:
+                res = core.blind_test(WORLDS, sim, of, cf, nb, seed)
+                N = res["n"]
+                wr = {w: sum(c for a, c in res["matrix"].get(w, {}).items() if a not in (w, "unresolved")) for w in WORLDS}
+                reach = res["correct"] / N >= tc and res["wrong"] / N <= tw
+                out.append(f"{sdm:>5.1f}{n:>4d} {name:>10}{100 * res['correct'] / N:>7.1f}{100 * res['wrong'] / N:>7.1f}"
+                           f"{100 * res['unresolved'] / N:>7.1f}   {wr['F']} {wr['S']} {wr['R']}   {'REACHES TARGET' if reach else ''}")
+                csvrows.append({"sd_measure": sdm, "n_granules": n, "classifier": name, "n": N, "correct": res["correct"],
+                                "wrong": res["wrong"], "unresolved": res["unresolved"], "reaches_target": int(reach)})
+    return out, csvrows
+
+
 # ------------------------------------------------------------------ self-test
 def self_test(p):
     results = []
@@ -517,8 +624,19 @@ def main():
                     help="classifier told the measurement noise (version 5.193)")
     ap.add_argument("--extension", action="store_true",
                     help="error-aware classifier and per-world confusion (version 5.192)")
+    ap.add_argument("--per-world", action="store_true", help="answers per true world (3 December 2026)")
+    ap.add_argument("--corrected-aware", action="store_true",
+                    help="told the noise and abstaining by a bootstrap margin (3 December 2026)")
     a = ap.parse_args()
     p = load_scenario(a.scenario)
+    if a.per_world or a.corrected_aware:
+        lines, rows = (variant_per_world if a.per_world else variant_corrected_aware)(p)
+        print("\n".join(lines))
+        if a.out:
+            core.write_csv(a.out, rows, {"model": "fragment-inheritance", "seed": p["seed"],
+                                         "scenario_sha256": core.scenario_sha256(a.scenario),
+                                         "commit": core.git_commit(), "synthetic": True})
+        return
     if a.self_test:
         sys.exit(self_test(p))
     if a.extension:

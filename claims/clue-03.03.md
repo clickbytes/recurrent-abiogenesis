@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles (a circular assembly does not by itself show a covalently closed molecule, and their discoverers write "apparently circular"), with no sequence or structural similarity to any known agent. Nearly 30,000 kinds were catalogued in human microbiomes in 2024; a 2025 survey found them widespread in the ocean, where they exceed RNA viruses in the prokaryotic fraction, and a 2026 survey identified a distinct family in geothermal acidic hot springs in Japan. The class encodes a single protein, Oblin-1, probably essential for replication. A host has been identified for one obelisk only: Obelisk-S.s, in *Streptococcus sanguinis*, where it exists as an intracellular population of small circular RNAs.
+Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles (a circular assembly does not by itself show a covalently closed molecule, and their discoverers write "apparently circular"), with no sequence or structural similarity to any known agent. Nearly 30,000 kinds were catalogued in human microbiomes in 2024; a 2025 survey found them widespread in the ocean, where they exceed RNA viruses in the prokaryotic fraction, and a 2026 survey identified a distinct family in geothermal acidic hot springs in Japan. The class encodes a single protein, Oblin-1, probably essential for replication. A host has been identified for one obelisk only: Obelisk-S.s, in *Streptococcus sanguinis*, ~~where it exists as an intracellular population of small circular RNAs.~~ **Narrowed in version 5.202 (task T-0336):** where `zheludev2024` calls it an "RNA-only element", at 0.6 percent of total RNA reads.
 
 ## How it reads under the hypothesis
 
@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstracts of `zheludev2024` and `obeliskhotspr
 ## What would end it
 
 It ends if obelisks are joined to a known group by sequence or by structure, or if their ancestry is dated and is old. Inside the class most clusters have relatives (question Q-049, version 5.115); outside it none has been reported.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `zheludev2024` and the hot-spring paper of 2026 read in full: apparently circular RNAs of about 1 kb with no detectable similarity to known agents; the hot-spring family in acidic Japanese springs; a single protein, Oblin-1, 'in all likelihood essential for their replication', with some groups having additional genes; a host identified for one obelisk only (*Streptococcus sanguinis*). **'Intracellular population of small circular RNAs' is not in these words in either.** The clue's ocean survey of 2025 is cited to no source; the hot-spring paper gives it as Lopez-Simon et al., ISME J 2025 (PMC11922315, open, not read). The mark stays *found in part*.

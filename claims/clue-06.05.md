@@ -38,3 +38,5 @@ Compared in version 5.10 with the abstract of `nyerges2023`, as the note in the 
 It is an engineered case and bears on invisibility only. It ends if surveys able to see another code find none (question Q-041).
 
 **Version 5.143:** the clue was regraded from A2 to A1. It does not meet the condition of the grade it held, and this section says what it bears on.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `nyerges2023` read in full: resistance to viruses was tested on twelve lytic phages and a mixture of environmental samples including sewage, and the authors 'cannot rule out' infecting phages; plasmids entered wild-type recipients at under 1 CFU per microgram; an escape frequency of 2.9e-6 is reported for the earlier synthetic-auxotroph design, not mapped here to the swapped-code strain. 'All tested viruses' holds; 'exchanges no genes' is found in part. The mark stays *found in part*.

@@ -39,3 +39,5 @@ Compared in version 5.24 with the abstract of `salehiashtiani2001`. Found: spora
 It ends if a tree of the hammerhead sequences shows nested descent from one progenitor. Its authors state both readings.
 
 **Version 5.165:** the test of question Q-038 is not a tree and joins nothing. Of four hammerhead families two can be read at the level, type II nested and type III not told, so the ender above is not met.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `salehiashtiani2001` is not open (not in PMC, no preprint). The newt, schistosomes, cave crickets and plant viruses against viroids stay at abstract level. The mark stays *found in part*.

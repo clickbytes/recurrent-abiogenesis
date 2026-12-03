@@ -1,0 +1,26 @@
+# seed: 20261202
+# scenario_sha256: ca499140e720952b18077e3178b29617fd9a588e137dd0bd9d45e627a222a1fd
+# commit: 0d9cbeb0e4def73c5aa9db84f7ff7fba4c25f463
+# scenario: scenario-two-classes.json
+# synthetic: true
+# mode: published
+table,label,metric,value
+P1,B beta=0.5,ratio_mean,1.208465
+P1,B beta=1.0,ratio_mean,1.161929
+P1,B beta=1.5,ratio_mean,1.352132
+P1,C g=0.001,ratio_mean,1.012812
+P1,C g=0.002,ratio_mean,1.041933
+P1,C g=0.003,ratio_mean,1.002489
+P1,C g=0.004,ratio_mean,1.041996
+P2,A,share_library_pct,0.0
+P2,B,share_library_pct,0.0
+P2,C,share_library_pct,0.0
+P2,D,share_library_pct,0.667
+P4,A fraction 0,relative_share,1.014828
+P4,A fraction 1,relative_share,0.994272
+P4,B fraction 0,relative_share,0.979261
+P4,B fraction 1,relative_share,1.14611
+P4,C fraction 0,relative_share,1.804105
+P4,C fraction 1,relative_share,1.829222
+P4,D fraction 0,relative_share,1.441159
+P4,D fraction 1,relative_share,1.788134

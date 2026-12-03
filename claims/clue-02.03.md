@@ -37,3 +37,5 @@ Compared in version 5.73 with the abstract of `gianni2026`, which is open (PMC76
 ## What would end it
 
 It ends as a step towards self-copying if the two reactions cannot be run as one cycle. Its source claims no cycle, and the clue's own note says so.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `gianni2026` read in full: a 45-nucleotide polymerase ribozyme (QT45) that makes its complement and a copy of itself, each at about 0.2 percent in 72 days (0.24 and 0.17), in separate reactions; the paper names closing the self-replication cycle as an obstacle. 'The threshold is low' is this clue's wording; the abstract says such ribozymes are more abundant in sequence space than thought. The mark stays *found*.

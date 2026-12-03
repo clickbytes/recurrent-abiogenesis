@@ -27,7 +27,7 @@ The genes descend from replicators older than LUCA, not from recent origins.
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **1**: both views predict it but predict different further consequences.
+Certainty ~~**A**: undisputed in the literature~~ **C**: disputed. **Regraded from A to C in version 5.202 (task T-0211):** the clue now reports a scenario its source outlines, and the abstract says of the origin of viruses that "a consensus scenario for their ultimate origin is still lacking" (read on 3 December 2026; the full text is closed). Discriminating power **1**: both views predict it but predict different further consequences.
 
 ## Against the source
 

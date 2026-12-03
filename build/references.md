@@ -2,12 +2,12 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 319 of the 348 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 321 of the 350 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 62 |
-| `abstract` | 220 |
+| `full text` | 68 |
+| `abstract` | 216 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -27,6 +27,8 @@ Reading level is how far this work read the source, not a property of the public
 - **`ictv9th`** — Virus Taxonomy: Ninth Report of the International Committee on Taxonomy of Viruses `[full text]`
 - **`occupancyfalsepositives2013`** — Determining Occurrence Dynamics when False Positives Occur: Estimating the Range Dynamics of Wolves from Public Survey Data `[secondary]`
 - **`wagner2013`** — RNA polymerase II acts as an RNA-dependent RNA polymerase to extend and destabilize a non-coding RNA `[secondary]`
+- **`wiser2013`** — Long-term dynamics of adaptation in asexual populations `[abstract]`
+- **`ltee2015sustained`** — Sustained fitness gains and variability in fitness trajectories in the long-term evolution experiment with Escherichia coli `[abstract]`
 - **`hdvwithinhost2016`** — Evidence of an Exponential Decay Pattern of the Hepatitis Delta Virus Evolution Rate and Fluctuations in Quasispecies Complexity in Long-Term Studies of Chronic Delta Infection `[full text]`
 - **`gholamalipour2018`** — 3' end additions by T7 RNA polymerase are RNA self-templated, distributive and diverse in character-RNA-Seq analyses `[secondary]`
 - **`miuvig2019`** — Minimum Information about an Uncultivated Virus Genome (MIUViG) `[search extract]`
@@ -85,7 +87,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`catalan2019`** — Catalan, P. et al. (2019). Parsimonious scenario for the emergence of viroid-like replicons de novo. Viruses 11, 425. `[abstract]`
 - **`cazenave1994`** — Cazenave, C. and Uhlenbeck, O. C. (1994). RNA template-directed RNA synthesis by T7 RNA polymerase. Proceedings of the National Academy of Sciences of the United States of America 91, 6972-6976. `[abstract]`
 - **`cebrian2021`** — Control of Genome Stability by EndoMS/NucS-Mediated Non-Canonical Mismatch Repair `[abstract]`
-- **`cervera2016`** — Cervera, A., Urbina, D. and de la Peña, M. (2016). Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs. Genome Biol. 17, 135. DOI 10.1186/s13059-016-1002-4. (Abstract only. The primary description of the class recorded as R2.) `[abstract]`
+- **`cervera2016`** — Cervera, A., Urbina, D. and de la Peña, M. (2016). Retrozymes are a unique family of non-autonomous retrotransposons with hammerhead ribozymes that propagate in plants through circular RNAs. Genome Biol. 17, 135. DOI 10.1186/s13059-016-1002-4. (Abstract only. The primary description of the class recorded as R2.) `[full text]`
 - **`chao1994`** — Evolution rate of hepatitis delta virus RNA isolated in Taiwan `[abstract]`
 - **`chenkipping2018`** — On the rate of abiogenesis from a Bayesian informatics perspective `[secondary]`
 - **`chetverin1991`** — Chetverin, A. B., Chetverina, H. V. and Munishkin, A. V. (1991). On the nature of spontaneous RNA synthesis by Qbeta replicase. J. Mol. Biol. 222, 3-9. (Abstract only.) `[abstract]`
@@ -222,8 +224,8 @@ Reading level is how far this work read the source, not a property of the public
 - **`leipe1999`** — Leipe, D. D., Aravind, L. and Koonin, E. V. (1999). Did DNA replication evolve twice independently?. 27, 3389-3401. `[abstract]`
 - **`lenski2023`** — Lenski, R. E. (2023). Revisiting the design of the long-term evolution experiment with Escherichia coli. J. Mol. Evol. 91, 241-253. `[abstract]`
 - **`lestini2010`** — The archaeal Xpf/Mus81/FANCM homolog Hef and the Holliday junction resolvase Hjc define alternative pathways that are essential for cell viability in Haloferax volcanii `[abstract]`
-- **`lezzhov2022`** — Lezzhov, A. A. et al. (2022). In-plant persistence and systemic transport of Nicotiana benthamiana retrozyme RNA. Int. J. Mol. Sci. 23, 13890. (Abstract only.) `[abstract]`
-- **`lezzhov2025`** — Lezzhov, A. A. et al. (2025). Expression of the Nicotiana benthamiana retrozyme 1 (NbRZ1) genomic locus. Plants 14, 1205. (Abstract only.) `[abstract]`
+- **`lezzhov2022`** — Lezzhov, A. A. et al. (2022). In-plant persistence and systemic transport of Nicotiana benthamiana retrozyme RNA. Int. J. Mol. Sci. 23, 13890. (Abstract only.) `[full text]`
+- **`lezzhov2025`** — Lezzhov, A. A. et al. (2025). Expression of the Nicotiana benthamiana retrozyme 1 (NbRZ1) genomic locus. Plants 14, 1205. (Abstract only.) `[full text]`
 - **`li2025`** — Migration and structural implication of cyanobacteria in biological soil crusts in response to water and particle burial `[full text]`
 - **`li2026`** — Soil extracellular DNA fragments show variable degradation rates among sequences and environmental conditions `[abstract]`
 - **`li2010`** — Li, J. et al. (2010). Darwinian evolution of prions in cell culture. Science 327, 869-872. `[abstract]`
@@ -293,7 +295,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`reaves2012`** — Reaves, M. L. et al. (2012). Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells. Science 337, 470-473. `[abstract]`
 - **`reche2025`** — Calcium and iron promote reversible self-assembly of dissolved organic matter into particles `[full text]`
 - **`rieche2026`** — Bacterial lipid synthesizing enzymes PlsY and PlsC utilize both stereo-forms of glycerol-phosphate `[abstract]`
-- **`roth2014`** — A widespread self-cleaving ribozyme class is revealed by bioinformatics `[abstract]`
+- **`roth2014`** — A widespread self-cleaving ribozyme class is revealed by bioinformatics `[full text]`
 - **`sabin2020`** — Sabin, S. et al. (2020). A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex. Genome Biol. 21, 201. `[abstract]`
 - **`sadiq2022`** — Sadiq, S., Chen, Y.-M., Zhang, Y.-Z. and Holmes, E. C. (2022). Resolving deep evolutionary relationships within the RNA virus phylum Lenarviricota. Virus Evol. DOI 10.1093/ve/veac055. (Full text. 36 of 40 mitovirus representatives with a single reading frame; the source behind clue 3.4.) `[full text]`
 - **`sage2011`** — Sage, R. F. et al. (2011). The C4 plant lineages of planet Earth. J. Exp. Bot. 62, 3155-3169.
@@ -301,7 +303,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`salehiashtiani2006`** — A genome-wide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene `[abstract]`
 - **`salter2018`** — Seasonal variability in the persistence of dissolved environmental DNA (eDNA) in a marine system: The role of microbial nutrient limitation `[abstract]`
 - **`sanjuan2010`** — Sanjuan, R. et al. (2010). Viral mutation rates. J. Virol. 84, 9733-9748. Data tables maintained by the author. `[abstract]`
-- **`sarcar2018`** — A specific, promoter-independent activity of T7 RNA polymerase suggests a general model for DNA/RNA editing in single subunit RNA Polymerases `[abstract]`
+- **`sarcar2018`** — A specific, promoter-independent activity of T7 RNA polymerase suggests a general model for DNA/RNA editing in single subunit RNA Polymerases `[full text]`
 - **`schaeffer2022`** — Schaeffer, G. et al. (2022). Reactive multi-component replicators. (dagger) `[abstract]`
 - **`schaible2024`** — Schaible, G. A. et al. (2024). Multicellular magnetotactic bacteria are genetically heterogeneous consortia with metabolically differentiated cells. PLoS Biol. 22, e3002638. (Abstract only.) `[abstract]`
 - **`scharf2016`** — Scharf, C. and Cronin, L. (2016). Quantifying the origins of life on a planetary scale. PNAS. DOI 10.1073/pnas.1523233113. (Full text. The one planetary-scale rate model with a building-block availability term; contemporary values are not estimated.) `[full text]`
@@ -337,7 +339,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`vetsigian2006`** — Vetsigian, K., Woese, C. and Goldenfeld, N. (2006). Collective evolution and the genetic code. Proc. Natl. Acad. Sci. USA 103, 10696-10701. `[abstract]`
 - **`villanueva2021`** — Villanueva, L. et al. (2021). Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids. ISME J. 15, 168-182. `[abstract]`
 - **`webb2009`** — Widespread occurrence of self-cleaving ribozymes `[abstract]`
-- **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[abstract]`
+- **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[full text]`
 - **`weisman2020`** — Weisman, C. M., Murray, A. W. and Eddy, S. R. (2020). Many, but not all, lineage-specific genes can be explained by homology detection failure. PLoS Biol. 18, e3000862. (Read in part, through a summarising tool.)
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
 - **`wille2018`** — A Divergent Hepatitis D-Like Agent in Birds `[abstract]`

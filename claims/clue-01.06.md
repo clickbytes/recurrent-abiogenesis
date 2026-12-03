@@ -39,3 +39,5 @@ The earlier comparison, kept as it was written: Compared in version 5.10 with th
 ## What would end it
 
 It ends if the chains are not made again by others, or form only from nucleotides activated beforehand, which is what its standard explanation says was supplied.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `jerome2022` read in full: RNA chains form on rock glasses; the length is 'averages 100-300 nucleotides' in the abstract, '90-300' in the Results and 'on average 90-150' in the Discussion. Basalt is one of five glasses (andesite, basalt, gabbro, diabase, nephelinite); the structure proof was done on diabase, and the text does not say the length is for basalt. The mark stays *found in part*.

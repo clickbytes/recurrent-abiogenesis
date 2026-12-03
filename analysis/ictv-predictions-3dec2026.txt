@@ -1,0 +1,20 @@
+Predictions written on 3 December 2026, before running the new option of analysis/ictv_revisions.py
+(--unplaced-species: the fate of every species unplaced at a rank, listed by species, with its movements).
+Written from the saved runs results-unplaced.txt and results-leaving.txt, which I have read, so these are
+not blind to the aggregates; they are about what the per-species listing will show.
+
+P1. Per-species totals will reproduce the aggregate counts of the saved run exactly (same definitions): for each
+    pair and rank, still-unplaced + placed + not-followed equals the unplaced count in the earlier list.
+    If any pair differs, that is a bug in the new code, not a finding.
+P2. The movements listed by species out of a placement will number 254 (the saved run, results-leaving.txt) and the
+    set of species will be identical to placed-to-unplaced.tsv.
+P3. At the realm, in the pairs after realms exist (2018a>2018b onward), most unplaced species stay unplaced
+    (more than 90 percent of those followed in every pair except the pairs where a realm is assigned
+    to a whole group, expected 2019>2020 for deltaviruses and any pair where Riboviria etc. absorb a family).
+P4. The 'not followed' lost species will be dominated by the pair 2020>2021 (about 37 percent of species not
+    followed there, as the README says); other pairs will lose few.
+P5. Species unplaced at the order will be mostly tailed phages and other family-level-only species; at the
+    family the unplaced will be a small residue (under 2 percent in every list) and will mostly leave it
+    by being placed in a family, not by removal.
+P6. I cannot separate 'removed' from 'renamed without an entry in a table of renames' from these lists alone;
+    I expect the not-followed count to mix both and will say so rather than split it.

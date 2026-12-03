@@ -379,6 +379,12 @@ def published_run(sc, path, out, variant=False):
     for rich, title, tag in (
             (False, "Table P3a. Conditional blind test, fraction means alone (SYNTHETIC)", "P3a"),
             (True, "Table P3b. Conditional blind test, means plus spread of single small particles (SYNTHETIC)", "P3b")):
+        if len(kept_worlds) < 2:
+            print(title)
+            print(f"  not run: {len(kept_worlds)} world(s) kept in the library (need 2); kept: "
+                  f"{', '.join(kept_worlds) or 'none'}")
+            print()
+            continue
         library = [(w, o) for w in kept_worlds for o in lib[w]]
         classify = make_classifier(library, rich, b["k_neighbours"], b["min_majority"])
         matrix = {w: Counter() for w in kept_worlds}
@@ -442,7 +448,11 @@ def published_run(sc, path, out, variant=False):
         return {"shares": [None if x is None else x / mean for x in obs["shares"]],
                 "sd": None if obs["sd"] is None else obs["sd"] / mean}
 
-    for form, tf in (("absolute", lambda o: o), ("relative", relative)):
+    if len(kept3) < 2:
+        print(f"  not run: {len(kept3)} world(s) kept in the library (need 2)")
+        print()
+        kept3 = []
+    for form, tf in ((("absolute", lambda o: o), ("relative", relative)) if kept3 else ()):
         for rich in (False, True):
             library = [(w, tf(o)) for w in kept3 for o in lib3[w]]
             classify = make_classifier(library, rich, b["k_neighbours"], b["min_majority"])

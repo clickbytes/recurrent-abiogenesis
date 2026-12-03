@@ -1,0 +1,103 @@
+{
+  "synthetic": true,
+  "note": "Every number in this file is a synthetic input chosen by the author of the model. None was read from a source or measured.",
+  "seed": 20261202,
+  "n_granules": 40,
+  "n_fragments": 2,
+  "env_mean": 0.0,
+  "sd_env": 1.0,
+  "sd_parent": 1.0,
+  "sd_regrow": 0.5,
+  "tau": 2.0,
+  "sd_measure": 0.5,
+  "p_missing": 0.05,
+  "observe_parent": false,
+  "times": [
+    0.0,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "replicates": 200,
+  "icc_threshold": 0.4,
+  "fall_threshold": 0.25,
+  "grid": {
+    "n_granules": [
+      10,
+      20,
+      40,
+      80
+    ],
+    "sd_measure": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "design_times": {
+      "1": [
+        0.0
+      ],
+      "2": [
+        0.0,
+        4.0
+      ],
+      "4": [
+        0.0,
+        1.0,
+        2.0,
+        4.0
+      ]
+    }
+  },
+  "n_blind": 600,
+  "target_correct": 0.8,
+  "target_wrong": 0.05,
+  "extension": {
+    "n_boot": 100,
+    "n_blind": 600,
+    "n_granules": [
+      40,
+      80
+    ],
+    "sd_measure": [
+      1.0,
+      2.0
+    ],
+    "design_times": [
+      0.0,
+      4.0
+    ]
+  },
+  "variant_3dec": {
+    "note": "variant of 3 December 2026 (T-0292); synthetic",
+    "n_blind": 600,
+    "times": [
+      0.0,
+      4.0
+    ],
+    "per_world": {
+      "sd_measure": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "n_granules": [
+        20,
+        40,
+        80
+      ]
+    },
+    "corrected_aware": {
+      "sd_measure": [
+        1.0,
+        2.0
+      ],
+      "n_granules": [
+        40,
+        80
+      ],
+      "n_boot": 100
+    }
+  }
+}

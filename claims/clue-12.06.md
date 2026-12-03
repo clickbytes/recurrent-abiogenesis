@@ -42,3 +42,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 ## What would end it
 
 It carries no weight to lose: streamlining under selection inside one tree.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `grote2012` read in full: a compact genome of 1.337 Mbp (plus or minus 0.08) and low G+C in the SAR11 clade, and the abstract's 'streamlining selection can drive genome reduction in low-nutrient environments'. `giovannoni2005` is not open and was not read in full. A genome size for *Prochlorococcus* and independent convergence are not in `grote2012`, and the clue had already withdrawn both. The mark stays *found*, and rests on `grote2012`.

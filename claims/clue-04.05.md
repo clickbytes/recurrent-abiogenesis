@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Borgs and Inocles are giant extrachromosomal elements of distinct origin, found in archaea and in the mouths of most people.
+~~Borgs and Inocles are giant extrachromosomal elements of distinct origin, found in archaea and in the mouths of most people.~~ **Corrected in version 5.202 (task T-0334), against the full texts.** Borgs are giant, highly divergent extrachromosomal elements of archaea "with a distinct evolutionary origin" (`alshayeb2022`). Inocles are giant plasmid-like circular elements of 395 kb with *Streptococcus* as a host bacterium, found in 74 percent of the population and in the oral cavity (`kiguchi2025`); the paper does not say they are of distinct origin or in archaea.
 
 ## How it reads under the hypothesis
 
@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `alshayeb2022`. Found: Borgs as ve
 ## What would end it
 
 It ends if gene trees place the genes of Borgs and Inocles inside the lineages of their hosts, which is its standard explanation.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `alshayeb2022` and `kiguchi2025` read in full. Borgs: 'highly divergent archaeal extrachromosomal elements with a distinct evolutionary origin' is in the abstract. Inocles: giant plasmid-like circular elements of 395 kb with Streptococcus as a host bacterium, in 74 percent of the population, are in the text. **Not found: that Inocles are of distinct origin, or in archaea;** the searched words give only 'four distinct groups'. The clue's single phrase merges two papers, and 'distinct origin' belongs to Borgs only. This is a correction owed (task T-0334); the mark stays *found in part*.

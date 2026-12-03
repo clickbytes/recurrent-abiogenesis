@@ -40,3 +40,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 ## What would end it
 
 It carries no weight to lose: the changes are inside existing organisms, with existing genes.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `ratcliff2012` (read from its PMC page, the XML has no body) and `herron2019` read in full. Ratcliff: daily transfer; after 60 transfers all populations were dominated by snowflake-like multicellular phenotypes, the first multicelled genotypes appearing at 14 to 28 transfers; the words '60 days' do not occur, and '60 days' is arithmetic on 60 daily transfers. Herron: 'within ~750 asexual generations' (50 weekly transfers), in two of five predator-selected populations of *Chlamydomonas reinhardtii*, which the clue does not say. The mark stays *found in part* until it is decided whether 60 daily transfers may be called 60 days.

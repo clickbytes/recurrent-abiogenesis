@@ -46,8 +46,8 @@
   "statement": {
     "by_state": {
       "clue": {
-        "found": 48,
-        "found in part": 30,
+        "found": 49,
+        "found in part": 29,
         "differs": 0,
         "not found": 0,
         "not compared": 3
@@ -60,18 +60,18 @@
         "not compared": 3
       },
       "entity": {
-        "found": 26,
-        "found in part": 8,
+        "found": 34,
+        "found in part": 0,
         "differs": 0,
         "not found": 0,
         "not compared": 18
       }
     },
     "phrases": [
-      "found for 48, found in part for 30 and not compared for 3",
+      "found for 49, found in part for 29 and not compared for 3",
       "Of the six clues that discriminate, four are found and two found in part",
       "the statement is found for 5, found in part for 12, differs for 0, not found for 1 and not compared for 3",
-      "the statement is found for 26, found in part for 8 and not compared for 18"
+      "the statement is found for 34, found in part for 0 and not compared for 18"
     ]
   },
   "numbers": {

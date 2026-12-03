@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, about 89 percent show no detectable sequence similarity to any known viroid-like agent. They fall into more than 4,400 clusters at 90 percent identity, and no tree joining the clusters was built.
+Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, about 89 percent show no detectable sequence similarity to any known viroid-like agent. They fall into ~~more than 4,400 clusters at 90 percent identity~~ 4,409 species-level clusters (abstract of `lee2023`; the body gives 4,823 clusters at 90 percent average nucleotide identity for the combined data), and no tree joining the clusters was built.
 
 ## How it reads under the hypothesis
 
@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-li
 ## What would end it
 
 It carries no weight to lose: one old origin predicts the same scatter, and the count of clusters follows the threshold at which they are cut (question Q-013, version 5.133).
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `lee2023` read in full (searched by number): 11,378 viroid-like circular RNAs, 10,181 of them (89.5 percent) with no detectable similarity to known viroids, and no tree but that of the HDV antigen. **'More than 4,400 clusters at 90 percent' is found in part:** 4,409 'species-level clusters' is in the abstract only; the body gives 4,823 ANI90 clusters for the combined data. `gago2009` is not open. The mark stays *found in part*.

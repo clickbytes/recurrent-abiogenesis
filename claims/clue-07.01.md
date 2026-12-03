@@ -36,3 +36,5 @@ Compared in version 5.24 with the abstract of `moody2024`, retrieved for this co
 ## What would end it
 
 It ends if the neighbours are shown to have been relatives: if the genes their lineages left in the tree carry the same code and the same core machinery (thread T-07).
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `moody2024` read in full: LUCA 'probably existed as part of an ecosystem', and 'by-products of its chemoautotrophic metabolism would have created a niche for a consortium of other metabolisms' (Results), 'could have created a niche' in a figure caption. Hedged in the source, found in the clue. The mark stays *found*.

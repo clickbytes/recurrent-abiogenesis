@@ -37,3 +37,5 @@ Compared in version 5.72 with the abstracts of `kipping2020` and `kipping2025`, 
 ## What would end it
 
 It rests on one date and ends if that date moves later. For the present day it carries no weight to lose.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `kipping2020` read in full: 'betting odds of >3:1' in the significance statement, a Bayes factor of 8.73 (optimistic) and 2.83 (conservative) in the body, 'at least 2.8 times more likely' in the abstract, and the selection effect 'life's early start may simply be a prerequisite to our existence'. The 3:1 as such is stated for the later paper `kipping2025`, not read. The mark stays *found*.

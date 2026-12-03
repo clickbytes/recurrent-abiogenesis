@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Narnaviruses and mitoviruses consist of one RNA under 4,000 nucleotides and, in most cases, one protein: a polymerase. In the survey behind this clue 36 of 40 mitovirus representatives carry a single reading frame and the remaining four carry additional predicted genes, so this is a tendency and not a rule. They have no capsid and never leave the cell as a particle.
+Narnaviruses and mitoviruses consist of one RNA under 4,000 nucleotides and, in most cases, one protein: a polymerase. In the survey behind this clue 36 of 40 mitovirus representatives carry a single reading frame and the remaining four carry additional predicted genes, so this is a tendency and not a rule. They have no capsid. ~~and never leave the cell as a particle.~~ **Struck in version 5.202 (task T-0336):** the source says only that they lack a capsid protein.
 
 ## How it reads under the hypothesis
 
@@ -37,3 +37,5 @@ Compared in version 5.24 with what the entry of `sadiq2022` records as read from
 ## What would end it
 
 It ends as a clue for a minimal beginning if a tree places their polymerase inside that of the RNA bacteriophages: a reduced relative is not a start.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `sadiq2022` read in full: 36 of 40 representative mitoviruses carry a single RdRp ORF, the other four carry additional genes; no capsid is stated of the family (citing Hillman and Cai 2013). **'Never leave the cell as a particle' is not in the text;** only that they lack a capsid protein. The mark stays *found in part*.

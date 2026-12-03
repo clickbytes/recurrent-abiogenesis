@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstracts of `raoult2008` and `martel2008`. Bo
 ## What would end it
 
 It has ended as heredity: no variation passed on has been shown, and the authors call the particles non-living. It stays in the record as a thing that propagates without being a lineage.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `raoult2008` read in full: nanobacteria 'definitively ruled out' as living organisms, 'self-propagating mineral-fetuin complexes', transferable for 3 to 5 passages (also in serum-free medium). Nuclease treatment did not alter particle formation; 8 of 22 16S PCRs gave amplicons, which the authors attribute to other organisms. 'Heritable variation' does not occur in the text. 'Ordinary serum' goes beyond the source. The mark stays *found*.

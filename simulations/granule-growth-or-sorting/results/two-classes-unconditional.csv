@@ -1,0 +1,86 @@
+# seed: 20261202
+# scenario_sha256: ca499140e720952b18077e3178b29617fd9a588e137dd0bd9d45e627a222a1fd
+# commit: 0d9cbeb0e4def73c5aa9db84f7ff7fba4c25f463
+# scenario: scenario-two-classes.json
+# synthetic: true
+table,label,metric,value
+reproduction,B beta=0.0,ratio_mean,0.996045
+reproduction,B beta=0.0,ratio_p05,0.771135
+reproduction,B beta=0.0,ratio_p95,1.13423
+reproduction,B beta=0.25,ratio_mean,1.076846
+reproduction,B beta=0.25,ratio_p05,0.933191
+reproduction,B beta=0.25,ratio_p95,1.247694
+reproduction,B beta=0.5,ratio_mean,1.20418
+reproduction,B beta=0.5,ratio_p05,1.002918
+reproduction,B beta=0.5,ratio_p95,1.359525
+reproduction,B beta=1.0,ratio_mean,1.195019
+reproduction,B beta=1.0,ratio_p05,1.059756
+reproduction,B beta=1.0,ratio_p95,1.386433
+reproduction,B beta=1.5,ratio_mean,1.359716
+reproduction,B beta=1.5,ratio_p05,1.041283
+reproduction,B beta=1.5,ratio_p95,1.706131
+reproduction,C g=0.0,ratio_mean,0.996563
+reproduction,C g=0.0,ratio_p05,0.816094
+reproduction,C g=0.0,ratio_p95,1.200782
+reproduction,C g=0.0002,ratio_mean,1.051437
+reproduction,C g=0.0002,ratio_p05,0.829185
+reproduction,C g=0.0002,ratio_p95,1.257615
+reproduction,C g=0.0005,ratio_mean,1.049807
+reproduction,C g=0.0005,ratio_p05,0.881562
+reproduction,C g=0.0005,ratio_p95,1.252426
+reproduction,C g=0.0008,ratio_mean,1.089326
+reproduction,C g=0.0008,ratio_p05,0.926053
+reproduction,C g=0.0008,ratio_p95,1.356295
+reproduction,C g=0.001,ratio_mean,1.081159
+reproduction,C g=0.001,ratio_p05,0.939751
+reproduction,C g=0.001,ratio_p95,1.288046
+blind_means,true=A,answer=A,6
+blind_means,true=A,answer=B,16
+blind_means,true=A,answer=C,0
+blind_means,true=A,answer=D,0
+blind_means,true=A,answer=unresolved,3
+blind_means,true=B,answer=A,5
+blind_means,true=B,answer=B,17
+blind_means,true=B,answer=C,1
+blind_means,true=B,answer=D,0
+blind_means,true=B,answer=unresolved,4
+blind_means,true=C,answer=A,0
+blind_means,true=C,answer=B,0
+blind_means,true=C,answer=C,9
+blind_means,true=C,answer=D,10
+blind_means,true=C,answer=unresolved,0
+blind_means,true=D,answer=A,2
+blind_means,true=D,answer=B,2
+blind_means,true=D,answer=C,9
+blind_means,true=D,answer=D,10
+blind_means,true=D,answer=unresolved,6
+blind_means,summary,correct,42
+blind_means,summary,wrong,45
+blind_means,summary,unresolved,13
+blind_means,summary,BC_bad,20
+blind_means,summary,BC_n,46
+blind_spread,true=A,answer=A,14
+blind_spread,true=A,answer=B,9
+blind_spread,true=A,answer=C,0
+blind_spread,true=A,answer=D,0
+blind_spread,true=A,answer=unresolved,2
+blind_spread,true=B,answer=A,10
+blind_spread,true=B,answer=B,16
+blind_spread,true=B,answer=C,0
+blind_spread,true=B,answer=D,0
+blind_spread,true=B,answer=unresolved,1
+blind_spread,true=C,answer=A,0
+blind_spread,true=C,answer=B,0
+blind_spread,true=C,answer=C,15
+blind_spread,true=C,answer=D,3
+blind_spread,true=C,answer=unresolved,1
+blind_spread,true=D,answer=A,0
+blind_spread,true=D,answer=B,2
+blind_spread,true=D,answer=C,3
+blind_spread,true=D,answer=D,21
+blind_spread,true=D,answer=unresolved,3
+blind_spread,summary,correct,66
+blind_spread,summary,wrong,27
+blind_spread,summary,unresolved,7
+blind_spread,summary,BC_bad,15
+blind_spread,summary,BC_n,46

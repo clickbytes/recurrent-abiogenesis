@@ -1,0 +1,181 @@
+{
+  "synthetic": true,
+  "note": "Every value in this file is a synthetic placeholder chosen to exercise the model. None is read from a source and none describes a real glacier.",
+  "seed": 20261202,
+  "population": {
+    "n_particles": 3000,
+    "mass_median": 1.0,
+    "mass_sigma": 0.5,
+    "rich_share": 0.3,
+    "c_rich": 0.03,
+    "c_poor": 0.008
+  },
+  "diameter": {
+    "d_ref_um": 80.0,
+    "m_ref": 1.0
+  },
+  "aggregation": {
+    "steps": 30,
+    "pairs_per_step": 180,
+    "k": 0.5
+  },
+  "prior": {
+    "beta_range": [
+      0.5,
+      2.0
+    ],
+    "g_range": [
+      0.0001,
+      0.001
+    ]
+  },
+  "observer": {
+    "fragile_min_um": 600.0,
+    "p_break": 0.3,
+    "sieve_edges_um": [
+      30.0,
+      100.0,
+      250.0,
+      1000.0
+    ],
+    "noise_cv": 0.1,
+    "p_missing": 0.05
+  },
+  "reproduction": {
+    "replicates": 20,
+    "beta_grid": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5
+    ],
+    "g_grid": [
+      0.0,
+      0.0002,
+      0.0005,
+      0.0008,
+      0.001
+    ]
+  },
+  "blind": {
+    "n_blind": 100,
+    "n_reference": 50,
+    "k_neighbours": 7,
+    "min_majority": 0.5
+  },
+  "selftest": {
+    "replicates": 30
+  },
+  "published": {
+    "status": "ranges over five sites found in uetake2016 (full text, 2016, FEMS Microbiology Ecology); the per-site values, its Table S1, are not held",
+    "small_range_pct": [
+      0.81,
+      1.19
+    ],
+    "large_range_pct": [
+      2.1,
+      4.54
+    ],
+    "ratio_low": 1.76,
+    "ratio_high": 5.6,
+    "ratio_centre": 3.32,
+    "note": "prior_extended and the window were chosen after the first run was seen: the ratio of world C was still rising at g = 0.001",
+    "prior_extended": {
+      "beta_range": [
+        0.25,
+        1.5
+      ],
+      "g_range": [
+        0.0001,
+        0.004
+      ]
+    },
+    "replicates": 20,
+    "beta_grid": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "g_grid": [
+      0.001,
+      0.002,
+      0.003,
+      0.004
+    ],
+    "n_tries": 300,
+    "n_library": 50,
+    "n_test": 40,
+    "min_world": 10,
+    "fraction_means_replicates": 30,
+    "scale_sigma": 0.5,
+    "variant_growth_min_n": 10
+  },
+  "target": {
+    "status": "synthetic",
+    "note": "Placeholder. The coordinator will replace it with values read from the source, with a reading level.",
+    "ratio_largest_to_smallest": 3.0,
+    "ratio_low": 2.0,
+    "ratio_high": 4.0
+  },
+  "note_variant": "T-0289 and T-0290 variants, run by variants.py. Synthetic like the base.",
+  "variants": {
+    "matched": {
+      "merges_per_step": 90,
+      "f_org": 0.5,
+      "m1_replicates": 30,
+      "small_range_pct": [
+        0.81,
+        1.19
+      ],
+      "large_range_pct": [
+        2.1,
+        4.54
+      ],
+      "prior": {
+        "beta_range": [
+          0.25,
+          1.5
+        ],
+        "g_range": [
+          0.0001,
+          0.004
+        ]
+      },
+      "level_sigma": 0.5,
+      "n_library": 40,
+      "n_test": 40,
+      "n_tries": 4000,
+      "min_world": 10,
+      "sd_cv": 0.1
+    },
+    "errors": {
+      "worlds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "growth_min_n": [
+        2,
+        10
+      ],
+      "tau_grid": [
+        0.0,
+        0.1,
+        0.2,
+        0.35,
+        0.5
+      ],
+      "sd_cv_grid": [
+        0.1,
+        0.3,
+        0.6,
+        1.0
+      ],
+      "n_library": 40,
+      "n_test": 40,
+      "n_tries": 800,
+      "min_world": 10
+    }
+  }
+}

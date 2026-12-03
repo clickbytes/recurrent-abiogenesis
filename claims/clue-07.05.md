@@ -2,7 +2,7 @@
 id: "7.5"
 kind: clue
 thread: T-07
-certainty: A
+certainty: B
 discriminates: 0
 strength: S3
 status: recorded
@@ -27,7 +27,7 @@ The vanished donors were ordinary relatives within the same tree.
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.137**, when the grade was set against what would end the clue (question Q-030): its source was read in full for this pass. The model takes every donor to be a species of the same tree, one that branched from it and was lost or not sampled: a transfer of this kind is "a gene returning to S after exiting it via speciation or transfer to unrepresented species", S being the tree of the sampled species, and the genes analysed are "473 single-copy gene families present in the genome of at least 34 of 36 cyanobacteria". A donor this method can see is a relative on either view. The clue names no further consequence on which the two views differ, which is the condition of the grade it held.
+Certainty ~~**A**: undisputed in the literature~~ **B**: published and not contradicted, resting on one study. **Regraded from A to B in version 5.202 (task T-0005):** the figure rests on one study of 36 cyanobacteria, which calls its analysis preliminary and writes that the accuracy of its method has not been assessed (read in full in version 5.137, under *Against the source*), and Section 1.5 gives B to a finding resting on one study. Discriminating power ~~**1**: both views predict it but predict different further consequences~~ **0**: both views predict it equally. **Regraded from A1 to A0 in version 5.137**, when the grade was set against what would end the clue (question Q-030): its source was read in full for this pass. The model takes every donor to be a species of the same tree, one that branched from it and was lost or not sampled: a transfer of this kind is "a gene returning to S after exiting it via speciation or transfer to unrepresented species", S being the tree of the sampled species, and the genes analysed are "473 single-copy gene families present in the genome of at least 34 of 36 cyanobacteria". A donor this method can see is a relative on either view. The clue names no further consequence on which the two views differ, which is the condition of the grade it held.
 
 ## Against the source
 

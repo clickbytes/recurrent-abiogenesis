@@ -36,3 +36,5 @@ Compared in version 5.9 with the abstract of `yamaguchi2012`, as the note in the
 ## What would end it
 
 It ends when a second specimen is found, sequenced, and falls inside the tree, or when the first is shown to be an artefact of preparation.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `yamaguchi2012` is not open (not in PMC; the publisher's page answered 403). The depth, the worm and the count of one cell stay unchecked. The mark stays *found in part*.

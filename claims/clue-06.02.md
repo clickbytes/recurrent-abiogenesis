@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Obelisks are present in about 7% of human stool and half of oral samples analysed, and were unknown until 2024. Inocles occur in 74% of people and were unseen before long-read sequencing.
+Obelisks are present in about 7% of human stool and half of oral samples analysed, and were unknown until 2024. Inocles occur in 74% of people. ~~and were unseen before long-read sequencing.~~ **Narrowed in version 5.202 (task T-0336):** the source gives two reasons for the miss, hedged: that sequencing depth "could be" one, and that several regions are hard to assemble from short reads (48 of 102 breakpoints overlap repetitive insertion sequences).
 
 ## How it reads under the hypothesis
 
@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this
 ## What would end it
 
 It ends as a clue for hidden beginnings if every entity found late turns out, once found, to live inside known organisms, as the two it cites do so far as is known. It then shows that surveys miss things, and nothing about what the things are.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `zheludev2024` and `kiguchi2025` read in full: obelisks in about 7 percent (29 of 440) of stool and 50 percent (17 of 32) of oral metatranscriptomes, 'gone unnoticed'; the Inocle family in 74 percent of the population (476 salivary datasets). **Why it was missed is hedged in `kiguchi2025`:** 'one of the reasons could be the increased sequencing depth', another is the difficulty of assembling several regions from short reads (48 of 102 breakpoints overlap repetitive insertion sequences). The clue's 'unseen before long-read sequencing' is therefore partly. The mark stays *found in part*.

@@ -391,3 +391,62 @@ python analysis/make_figures.py
 The two saved runs in `results/` are those of `--published` and `--variant-growth` above, written with `--out`; `analysis/make_figures.py` draws `figures/figure-09-sorting-or-growth.svg` from them and the build checks that the drawing is the one those files give. The figure adds no result and every number in it is synthetic.
 
 ![Sorting or growth: how often the model cannot tell](../../figures/figure-09-sorting-or-growth.svg)
+
+## Three variants, 3 December 2026 (T-0293, T-0289, T-0290)
+
+**What this is.** A model of this repository's own assumptions, run under other settings. It is not a measurement of any glacier and every number below is synthetic. The predictions were written and committed alone (`predictions-3dec2026.txt`, 02:15 on 3 December 2026) before any of these variants was run; the definitions of "kept", "degraded" and "lost" (20 and 33.3 percent of B and C cases wrong or unresolved) were fixed there too. Where a prediction failed this is said below; none was changed. The existing results (`published.csv`, `variant-growth.csv`) and the existing tables were not rewritten. One edit was made to `run.py`: `--published` no longer stops with an `IndexError` when fewer than two worlds keep any case in the window, and prints "not run" instead (it happened in the first variant below). The six self-tests of `run.py` pass after the edit.
+
+```sh
+python simulations/granule-growth-or-sorting/run.py simulations/granule-growth-or-sorting/scenario-two-classes.json --published --out simulations/granule-growth-or-sorting/results/two-classes.csv
+python simulations/granule-growth-or-sorting/run.py simulations/granule-growth-or-sorting/scenario-two-classes.json --out simulations/granule-growth-or-sorting/results/two-classes-unconditional.csv
+python simulations/granule-growth-or-sorting/run.py simulations/granule-growth-or-sorting/scenario-two-classes-lowwindow.json --published --out simulations/granule-growth-or-sorting/results/two-classes-lowwindow.csv
+python simulations/granule-growth-or-sorting/variants.py --self-test
+python simulations/granule-growth-or-sorting/variants.py --matched --out simulations/granule-growth-or-sorting/results/matched.csv
+python simulations/granule-growth-or-sorting/variants.py --errors --seed 20261202 --out simulations/granule-growth-or-sorting/results/errors-20261202.csv   # also 20261203 and 20261204
+```
+
+`variants.py` imports `run.py` unchanged and adds options in its own copy of the simulation (`simulate2`); with default options it reproduces `run.simulate` exactly (self-test V-S1). `.txt` files in `results/` hold the printed tables; `pooled-errors.txt` pools the three seeds of `--errors`. Seed 20261202 (scenario) unless stated; library and test cases per world are printed with every table. Runs take about 50 seconds (two classes), 3 minutes (`--matched`) and 3 minutes for three seeds in parallel (`--errors`).
+
+### V1 (T-0293): two size classes, 30 to 249 and 250 to 1000 µm
+Only the sieve edges changed (`scenario-two-classes.json`; the upper limit 1000 is kept from the base scenario, the abstract gives "over 250" without one). The per-class values and the ratio of the paper are not held, so the window of the ratio (1.76 to 5.60, which was taken from the five-site ranges for 30-100 against 250-1000 µm) is carried over unchanged.
+
+- **The window empties.** In the three-fraction model 51, 66 and 58 percent of draws of B, C and D fell in the window; with two classes 0 of 300 (library) for A, B and C and 2 of 300 for D, 0 / 2 / 0 / 8 in the test set. Table P3 could not be run: nothing to classify. The mean ratio of the two classes is 1.2 to 1.35 in B and 1.0 to 1.04 in C over the grid. Prediction V1b (0 to 15 percent bad) **could not be tested**, and V1c and V1d only post hoc (below).
+- **Fraction means relative to the starting population (P4, 30 replicates per world, valid replicates 29 to 30, 18 and 20 for the large class of B and D):** A 1.015 and 0.994; B 0.979 and 1.146; C 1.804 and 1.829; D 1.441 and 1.788. Prediction V1a: A and the large class of B and C held; **the small class of B (predicted 0.75 to 0.90, found 0.98) and of C (predicted 1.25 to 1.50, found 1.80) failed.** With the 100 to 250 µm objects in the small class, the small class is nearly all of the material, so it is hardly different from the whole, and in C every aggregate of two or more particles grows. In B the sorting signal that the three-fraction version had in its smallest fraction (0.60) is gone at this resolution. The classes therefore hold less than the three fractions did.
+- **Unconditional blind test, no window (same two classes, `two-classes-unconditional.txt`, 100 cases, seed 20261202):** means alone, B and C wrong or unresolved 20 of 46 (43.5 percent); with the spread of single small particles 15 of 46 (32.6 percent). Here A and B were confused with each other and C with D.
+- **Post hoc, not predicted, window lowered to 1.15-5.60 (`scenario-two-classes-lowwindow.json`)** because the specified one is empty; this window also lets A through (47 of 300) and is arbitrary. B and C wrong or unresolved: means alone 28 of 80 (35.0 percent), with the spread 21 of 80 (26.2). With the starting level unknown (factor sd 0.5): absolute means alone 47 of 80 (58.8), with the spread 33 of 80 (41.2); relative form 72 of 80 (90.0) and 70 of 80 (87.5). Predictions V1d (25 to 45 and 40 to 65 percent) **failed, the separation being worse than predicted.** By the definition fixed before (above 33.3 percent), the separation is lost on two classes with the level unknown, in both forms, and marginally so with the level known.
+- **What it is not:** a statement that two classes cannot separate growth from sorting in nature; it is a statement about this model's size distribution, where aggregation leaves most objects in the lower class.
+
+### V2 (T-0289): matched aggregation, organic added matter, absolute levels
+New options: `matched` (each round draws pairs until exactly 90 merges have happened, so every world ends with 300 objects; the cap on the merge probability can no longer slow B), `f_org` 0.5 (the matter added in growth has carbon share 0.5, mass grows by g times the mass and carbon by half of it), and acceptance on the absolute shares (small fraction 0.81 to 1.19 and large fraction 2.10 to 4.54 percent, both at once), with the starting level drawn with a factor of log sd 0.5 so that levels can be fitted. Three fractions as before, growth in aggregates of 2 or more. The value 0.5 is a placeholder of this variant, not read from a source.
+
+- **Matching works (M1, 30 replicates per row, no noise):** 300 objects in every world (unmatched: A 294, B 621, C 310, D 689). V2a **held**.
+- **Smallest fraction against the starting population:** B 0.559 (unmatched 0.592), D 0.582, C 1.113, A 0.987; number of objects in the smallest fraction 101 for B and 120 for D (unmatched 250 and 326), 38 to 40 for A and C. V2b: the count fell as predicted (40 to 120); the ratio **failed**, it did not rise to 0.65 to 0.85, it fell a little. B's smallest fraction was not poorer because of the slower aggregation; if anything the slowing made it less poor.
+- **Absolute fit (M2; caps 4000 tries):** kept in the library / tries: A 0/4000, B 40/490 (8.2 percent), C 40/1437 (2.8), D 40/247 (16.2); test set: 0/4000, 40/670 (6.0), 40/1101 (3.6), 40/208 (19.2). V2c held, with C's library figure (2.8) a little under the predicted 3 to 25. A is left out of the classifier. A reading to be careful with: the starting level can be shifted to fit, so the fit mostly constrains the combination of the starting level and the growth.
+- **Blind test among accepted draws (M3, worlds B, C, D, 40 test cases each; denominators are the 80 B and C cases):** absolute means alone 33 of 80 wrong or unresolved (41.2 percent); with the spread 7 of 80 (8.8); relative means alone 33 of 80 (41.2); relative with spread 14 of 80 (17.5). V2d (5 to 25 percent for absolute means alone) **failed: lost by the fixed definition.** V2e (spread changes by less than 10 points) **failed:** it changes by 32 points. The spread of single small particles is the observation that separates B from C here, which is the expectation E4 of the SPEC and the opposite of what the three-fraction runs of `--published` showed (spread no help).
+- **Not done:** the cap-free matching changes only the number of objects, not their size distribution and the classifier is not given the counts; the classifier still never sees the size distribution, so the question whether it should (a second part of T-0289) is open. The absolute carbon share of organic matter is the single parameter `f_org`, not varied.
+
+### V3 (T-0290): errors of the starting level and of the spread
+Grid: starting level known to a factor of log sd `tau` in 0, 0.1, 0.2, 0.35, 0.5 (applied in library and test), spread observed with a coefficient of variation `sd_cv` in 0.1, 0.3, 0.6, 1.0 (the shares keep their 0.1), growth in aggregates of 2 (as before) and of 10, window 1.76 to 5.60 on the ratio, worlds B, C and D (A keeps nothing in the window), 40 library and 40 test cases per world, absolute form. Three seeds, 20261202 to 20261204, pooled: **240 B and C test cases per cell** (80 per seed). Percent of B and C wrong or unresolved, pooled (`results/pooled-errors.txt`):
+
+```
+growth in aggregates of 2        tau 0.0  0.1   0.2   0.35  0.5
+  means alone                          2.5  3.8   4.6  13.8  18.3
+  spread, sd_cv 0.1                    2.5  2.9   4.2  10.0  11.7
+  spread, sd_cv 0.3                    2.5  3.8   5.8  14.2  18.3
+  spread, sd_cv 0.6                    3.3  2.9   5.0  13.8  17.9
+  spread, sd_cv 1.0                    4.6  4.2   7.1  16.2  19.2
+growth in aggregates of 10       tau 0.0  0.1   0.2   0.35  0.5
+  means alone                          2.5 10.0  26.2  37.9  48.8
+  spread, sd_cv 0.1                    1.7  7.5  13.8  19.6  23.8
+  spread, sd_cv 0.3                    1.7  8.3  20.0  31.7  34.6
+  spread, sd_cv 0.6                    4.6 10.0  18.3  37.5  38.8
+  spread, sd_cv 1.0                    2.9  9.2  25.8  36.7  50.0
+```
+
+- **Growth in aggregates of 2:** the separation is kept at every tau up to 0.5 (18.3 percent at the worst, by means alone, and the spread helps by at most 7 points). V3a predicted degradation (above 20) at 0.2 to 0.5; **that failed, kept throughout**; V3d's "never lost" held.
+- **Growth in aggregates of 10:** means alone is kept up to tau 0.1 (10.0), degraded at 0.2 (26.2) and lost from tau 0.35 (37.9; 48.8 at 0.5). V3b predicted lost from 0.2, **that failed by one step of the grid** (and V3d with it); the single seeds scatter widely (0.2: 20.0, 35.0 and 23.8 percent), so a limit between 0.2 and 0.35 cannot be put closer than the grid.
+- **The spread** brings the case back below 33.3 percent only where its error is small: at tau 0.5 with sd_cv 0.1 it gives 23.8 percent (predicted 35 to 50, **failed, better**), with 0.3 34.6 (just lost), with 0.6 38.8 and with 1.0 50.0, equal to means alone (48.8) within the scatter. At tau 0.2 the gain is 12 points at sd_cv 0.1, 6 at 0.3 and 8 at 0.6, gone at 1.0; at tau 0.35 it is 18 points at 0.1, 6 at 0.3 and nothing from 0.6 on. V3c (gain under 10 points from sd_cv 0.6) held at tau 0.2 and 0.35 and **failed at tau 0.5** (10 points, a boundary case). In this model the help of the spread is gone when its own error reaches about 0.6 (cv).
+- **Seed scatter:** a cell of 80 cases has a standard error near 4 to 5 points at 20 percent; read differences under 8 points between cells of one seed as noise (prediction V3e), and about 3 points in the pooled 240.
+
+### What the variants are not
+They do not say whether large cryoconite granules in nature are richer by growth or by sorting; the "truth" and the "prior" are the same model; the starting level and its error are parameters of this model, `f_org` and the 90 merges per round are choices of this variant, and the published ranges are those of the five-site ranges quoted above. They do not interpret the repository's hypothesis.

@@ -38,3 +38,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 ## What would end it
 
 It ends if the forms between a bare replicating RNA and a virus are shown to descend from one another or from known groups, by a tree with a date on it.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `forgia2023` (full text held): the 20,000 candidate viroid-like elements, ambiviruses as viroid-like elements that roll-circle replicate and encode their own RdRp, and CpAV1 as the first ambivirus whose self-cleavage was confirmed are in the text. 'In environmental data' was not checked beyond 'public metatranscriptomic datasets'; 'type case' is this clue's wording. The mark stays *found*.

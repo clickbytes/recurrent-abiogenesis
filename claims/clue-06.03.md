@@ -38,3 +38,5 @@ Compared in version 5.26 with the abstract of the paper the clue cites, in Cell,
 It ends on its own standard explanation: all of them share one polymerase gene and belong to known viruses.
 
 **Version 5.137:** met, on the abstract of its source: the search was for the polymerase gene of the RNA viruses. The clue was regraded from A1 to A0.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `hou2024` is not open in any form reached (Europe PMC not open; the publisher's pages answered 403). A bioRxiv preprint of 2023 exists but is a different version (180,571 species), so it cannot settle this clue. The mark stays *found in part*, at abstract level.

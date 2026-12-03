@@ -38,3 +38,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 ## What would end it
 
 It carries no weight to lose: speed on an empty planet says little about an occupied one, which is its standard explanation.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `moody2024` read in full: LUCA about 4.2 Ga (95 percent interval 4.09 to 4.33), and the Discussion says 'the process required a surprisingly short interval of geologic time' compared with the origin of the Earth and Moon. **Not found in those words: 'known life appeared soon after the Earth became habitable'**; the text has no 'habitable' or 'soon after', and LUCA is not 'known life'. The mark stays *found in part*.

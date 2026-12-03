@@ -366,6 +366,87 @@ def print_noisy(sc, rows):
                   f"wrong {best['wrong_pct']}, unresolved {best['unresolved_pct']})"))
 
 
+# ------------------------------- told error rate (3 December 2026, T-0291)
+
+def binom_tail(m, p, k):
+    """P(Binomial(m, p) >= k)."""
+    if k <= 0:
+        return 1.0
+    return sum(math.comb(m, j) * p ** j * (1 - p) ** (m - j) for j in range(k, m + 1))
+
+
+def told_k(m, p_false, tail):
+    """Smallest count k with P(Binomial(m, p_false) >= k) <= tail; m + 1 if none."""
+    for k in range(1, m + 1):
+        if binom_tail(m, p_false, k) <= tail:
+            return k
+    return m + 1
+
+
+def classify_told(n_samples, p_false, tail):
+    k = told_k(n_samples - 1, p_false, tail)
+
+    def classify(obs):
+        count = sum(1 for b in obs["C"] if b)
+        if count >= k:
+            return "R"
+        if count == 0:
+            return "P"
+        return "unresolved"
+    return classify, k
+
+
+def told_cell(sc, n_samples, pm, pf, naive, seed):
+    te = sc["told_error"]
+    d = {"turnover": te["turnover"], "n_samples": n_samples, "observe_label": False,
+         "observe_continuity": True, "p_miss_break": pm, "p_false_break": pf}
+    if naive:
+        cl, k = make_classify(sc, te["turnover"]), 1
+    else:
+        cl, k = classify_told(n_samples, pf, te["tail"])
+    r = core.blind_test(WORLDS, lambda w, st: simulate(w, st, sc, te["turnover"]),
+                        make_observe(sc, d), cl, te["n_blind"], seed)
+    return {"seed": seed, "classifier": "naive" if naive else "told", "k": k,
+            "p_miss": pm, "p_false": pf, "n_samples": n_samples, "n": r["n"],
+            "correct": r["correct"], "wrong": r["wrong"], "unresolved": r["unresolved"]}
+
+
+def run_told(sc, seed):
+    te = sc["told_error"]
+    return [told_cell(sc, n, pm, pf, naive, seed)
+            for pm in te["p_miss_break"] for pf in te["p_false_break"]
+            for n in te["n_samples"] for naive in (True, False)]
+
+
+def print_told(sc, rows, path, out):
+    te = sc["told_error"]
+    a = sc["accept"]
+    print("synthetic inputs: " + sc["status"])
+    print(f"told-error variant, seed {rows[0]['seed']}, turnover {te['turnover']}, continuity only, "
+          f"{te['n_blind']} blind cases per cell, tail {te['tail']}")
+    print(f"{'cls':>5} {'p_miss':>6} {'p_false':>7} {'n_s':>4} {'k':>3} {'corr%':>6} {'wrong%':>7} {'unres%':>7}")
+    for r in rows:
+        n = r["n"]
+        print(f"{r['classifier']:>5} {r['p_miss']:>6} {r['p_false']:>7} {r['n_samples']:>4} {r['k']:>3} "
+              f"{100 * r['correct'] / n:>6.1f} {100 * r['wrong'] / n:>7.1f} {100 * r['unresolved'] / n:>7.1f}")
+    print()
+    print(f"Which n_samples reach correct >= {100 * a['correct_min']:.0f} and wrong <= "
+          f"{100 * a['wrong_max']:.0f} percent (LOST = none)")
+    for cls in ("naive", "told"):
+        print(f" classifier {cls}:")
+        for pm in te["p_miss_break"]:
+            parts = []
+            for pf in te["p_false_break"]:
+                ok = [r["n_samples"] for r in rows if r["classifier"] == cls and r["p_miss"] == pm
+                      and r["p_false"] == pf and meets(sc, r)]
+                parts.append(f"{pf}:" + (",".join(map(str, ok)) if ok else "LOST"))
+            print(f"   p_miss {pm}: " + "  ".join(parts))
+    if out:
+        core.write_csv(out, rows, {"seed": rows[0]["seed"], "scenario_sha256": core.scenario_sha256(path),
+                                   "commit": core.git_commit(), "synthetic": "true",
+                                   "model": "persistence-through-exchange told-error"})
+
+
 # ------------------------------------------------------------------ main
 
 def main(argv):
@@ -377,13 +458,22 @@ def main(argv):
         del args[i:i + 2]
     test = "--self-test" in args
     noisy = "--noisy-continuity" in args
-    args = [a for a in args if a not in ("--self-test", "--noisy-continuity")]
+    told = "--told-error" in args
+    seed_arg = None
+    if "--seed" in args:
+        i = args.index("--seed")
+        seed_arg = int(args[i + 1])
+        del args[i:i + 2]
+    args = [a for a in args if a not in ("--self-test", "--noisy-continuity", "--told-error")]
     path = Path(args[0]) if args else HERE / "scenario.json"
     sc = json.loads(path.read_text(encoding="utf-8"))
     if sc.get("synthetic") is not True:
         raise ValueError(f"{path}: scenario must carry \"synthetic\": true")
     if test:
         return 0 if self_test(sc) else 1
+    if told:
+        print_told(sc, run_told(sc, seed_arg if seed_arg is not None else sc["seed"]), path, out)
+        return 0
     if noisy:
         print_noisy(sc, run_noisy(sc))
         return 0

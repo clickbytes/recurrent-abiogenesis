@@ -1,0 +1,25 @@
+variants --errors (T-0290): ALL NUMBERS BELOW ARE SYNTHETIC
+seed=20261204; window for the ratio 1.76-5.6; worlds ['B', 'C', 'D'] (A left out: it keeps almost nothing in the window, as in --published); caps 800 tries per world and set
+library 40 and test 40 cases per world; classes: edges [30.0, 100.0, 250.0, 1000.0]
+
+Table E, growth in aggregates of 2 or more starting particles (SYNTHETIC)
+  entries: B and C wrong or unresolved / B and C cases, percent; means alone has no spread, so one column
+    tau  kept                            means       sd_cv 0.1       sd_cv 0.3       sd_cv 0.6       sd_cv 1.0
+    0.0  40/40 40/40 40/40          5/80  6.2%      5/80  6.2%      5/80  6.2%      6/80  7.5%      6/80  7.5%
+    0.1  40/40 40/40 40/40          3/80  3.8%      3/80  3.8%      3/80  3.8%      4/80  5.0%      4/80  5.0%
+    0.2  40/40 40/40 40/40          1/80  1.2%      0/80  0.0%      0/80  0.0%      1/80  1.2%      2/80  2.5%
+   0.35  40/40 40/40 40/40         19/80 23.8%      8/80 10.0%     14/80 17.5%     18/80 22.5%     20/80 25.0%
+    0.5  40/40 40/40 40/40         16/80 20.0%      9/80 11.2%     14/80 17.5%     15/80 18.8%     16/80 20.0%
+  kept = library/test cases per world, in the order B, C, D
+
+Table E, growth in aggregates of 10 or more starting particles (SYNTHETIC)
+  entries: B and C wrong or unresolved / B and C cases, percent; means alone has no spread, so one column
+    tau  kept                            means       sd_cv 0.1       sd_cv 0.3       sd_cv 0.6       sd_cv 1.0
+    0.0  40/40 40/40 40/40          1/80  1.2%      0/80  0.0%      0/80  0.0%      4/80  5.0%      1/80  1.2%
+    0.1  40/40 40/40 40/40          6/80  7.5%      4/80  5.0%      4/80  5.0%      7/80  8.8%      7/80  8.8%
+    0.2  40/40 40/40 40/40         19/80 23.8%     11/80 13.8%     15/80 18.8%     14/80 17.5%     17/80 21.2%
+   0.35  40/40 40/40 40/40         36/80 45.0%     23/80 28.8%     31/80 38.8%     37/80 46.2%     36/80 45.0%
+    0.5  40/40 40/40 40/40         46/80 57.5%     24/80 30.0%     30/80 37.5%     33/80 41.2%     49/80 61.2%
+  kept = library/test cases per world, in the order B, C, D
+
+wrote errors-20261204.csv

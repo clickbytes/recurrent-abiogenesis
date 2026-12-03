@@ -1,0 +1,36 @@
+Predictions written 3 December 2026, before any run of the variant (T-0292).
+Time of writing: 3 December 2026, about 10:00 local. Committed alone, before the code.
+
+Variant A: --per-world. Print the answer of the first classifier and of the
+classifier told the measurement noise (corrected ICC, version 5.193) for each
+TRUE world separately (R against F and S), so that the second expectation of the
+original README (E2: R separates from F and S with a few tens of parent granules
+when sd_measure is not larger than sd_parent) can be read. Grid: sd_measure in
+{0.5, 1.0, 2.0}, n_granules in {20, 40, 80}, times [0, 4], 600 blind cases per
+cell (about 200 per world), seed 20261202. "R separates" is read as two
+numbers: R answered R in at least 80 percent of R cases, and F and S answered R
+in at most 20 percent of their cases.
+  A1. At sd_measure 0.5 both hold from 40 granules, with either classifier.
+  A2. At sd_measure 1.0 (= sd_parent) R answered R holds (80 to 95 percent) with
+      the first classifier, but F answered R is above 20 percent at 20 and 40
+      granules, so E2 holds in part only (R is found, but F and S are called R).
+  A3. At sd_measure 2.0 both fail: F and S answered R in more than 50 percent of
+      their cases with the first classifier.
+  A4. The corrected classifier lowers F-to-R and S-to-R at sd_measure 2.0 but
+      raises the unresolved share of R's own cases.
+
+Variant B: --corrected-aware. The classifier is told the measurement noise AND
+abstains by a margin: the ICC is corrected for the noise (as in version 5.193),
+a bootstrap over parents gives a standard error of the corrected ICC, and the
+rules of the noise-aware classifier of version 5.192 (a threshold must be
+cleared by one standard error) are applied. Cells: sd_measure 1.0 and 2.0, n_granules
+40 and 80, times [0, 4], 600 blind cases, 100 bootstrap resamples.
+  B1. The confident wrong answers fall below 15 percent at sd_measure 2.0 and
+      below 8 percent at sd_measure 1.0 with 80 granules (they become
+      unresolved).
+  B2. The price is paid in unresolved: more than 50 percent unresolved at
+      sd_measure 2.0, more than 30 percent at 1.0 with 40 granules.
+  B3. No cell reaches correct >= 80 percent with wrong <= 5 percent (the target
+      is not reached by any classifier in the default grid).
+Failure of the prediction: B1 failed if wrong is 15 percent or more at 2.0, B3
+failed if a cell reaches the target.

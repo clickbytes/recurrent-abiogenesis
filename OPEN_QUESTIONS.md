@@ -365,7 +365,7 @@ Full entry: [`questions/Q-008.md`](questions/Q-008.md)
 
 **open** · threads T-05, T-11
 
-Where it stands: Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in 50% natural, 1% natural and artificial seawater (22 °C, light).
+Where it stands: Open, with both factors partly measured and the product unmeasured. The loss side has a gradient: ribosomal RNA half-lives of 5.72, 18.71 and 30.70 hours in 50% natural, 1% natural and artificial seawater (22 °C, light). **3 December 2026 (version 5.202, T-0204).** The nucleotide concentration at which an extension is demonstrated is 1 to 4 mM (the audit's reading of `rnatemplated2025`); the highest free ATP…
 
 Closes when: A curve of origination and establishment against biological density, measured with one detector across a graded series of settings.
 
@@ -653,7 +653,7 @@ Full entry: [`questions/Q-030.md`](questions/Q-030.md)
 
 **answered** · threads T-06 · unblocks Q-020
 
-Where it stands: **Answered in version 5.156: there is no bound, and the reasons are three.** The exposure of each published search held here is computed, and each is too small by a factor of 5.5 to 219 to bound one event per litre-year even at perfect detection. None of them looked for the event in question. And for a product that is not maintained, the loss rate of its setting puts a ceiling on detection that falls to nothing…
+Where it stands: **Answered in version 5.156: there is no bound, and the reasons are three.** The exposure of each published search held here is computed, and each is too small by a factor of 5.5 to 219 to bound one event per litre-year even at perfect detection. None of them looked for the event in question. ~~And for a product that is not maintained, the loss rate of its setting puts a ceiling on detection that falls to nothing…
 
 Closes when: E in litre-years, or an equivalent unit, for each published search for unplaceable replicating material, including every search this paper proposes.
 

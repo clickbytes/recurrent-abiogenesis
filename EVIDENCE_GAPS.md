@@ -12,8 +12,8 @@ Everything here is computed from the records, with one exception that is said wh
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
 - **30 questions are open**, with 89 of their 158 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
-- **Of 127 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 76 it is not.
-- **The statement was found whole in what was read of its source** for 48 of 81 clues, 5 of 21 register records and 26 of 52 entries of the index of objects.
+- **Of 129 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 78 it is not.
+- **The statement was found whole in what was read of its source** for 49 of 81 clues, 5 of 21 register records and 34 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
 - **81 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 53 were looked for in part and 3 throughout. For 74 of them a case is already on record in this repository.
 
@@ -342,7 +342,7 @@ How far the best source under each clue was read (the table of Section 19.2a):
 | cited, but with no reading level recorded | 2 | 0 |
 | not cited at all, with the reason given in the clue | 1 | 0 |
 
-Whether the full text of each of the 127 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
+Whether the full text of each of the 129 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
 
 | Europe PMC says | Sources |
 | --- | --- |
@@ -350,12 +350,12 @@ Whether the full text of each of the 127 sources cited by a clue or a register r
 | in PMC, not open | 31 |
 | not in PMC | 34 |
 | no record | 7 |
-| not asked | 4 |
+| not asked | 6 |
 | error | 0 |
 
-The 76 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
+The 78 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `digiulio2009`, `drake1991`, `dvorak2014`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `ltee2015sustained`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `wiser2013`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 348 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 350 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -363,11 +363,11 @@ Every clue, register record and entry of the index says whether its statement wa
 
 | | found | found in part | differs | not found | not compared |
 | --- | --- | --- | --- | --- | --- |
-| Clues | 48 | 30 | 0 | 0 | 3 |
+| Clues | 49 | 29 | 0 | 0 | 3 |
 | Register records | 5 | 12 | 0 | 1 | 3 |
-| Entries of the index of objects | 26 | 8 | 0 | 0 | 18 |
+| Entries of the index of objects | 34 | 0 | 0 | 0 | 18 |
 
-### The 33 clues not found whole
+### The 32 clues not found whole
 
 - **1.1** (found in part). Tryptophan and other aromatic amino acids formed without life about 175 m below the sea floor in the Atlantis Massif.
   - Against the source: Compared in version 5.24 with the abstract of `menez2018`. Found: aromatic amino acids formed abiotically and preserved at depth beneath the Atlantis Massif. Not in the abstract: tryptophan by name, and the depth of about 175 m.
@@ -385,7 +385,7 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Compared in version 5.24 with what the entry of `sadiq2022` records as read from its full text: 36 of 40 mitovirus representatives with a single reading frame. Its abstract, retrieved for this comparison, holds nothing of the clue. Not recorded as read: the length under 4,000 nucleotides, and that they have no capsid and never leave the cell as a particle.
 - **4.2** (found in part). ~~The replication genes that define viral realms have no counterparts in cells.~~ Narrowed in version 5.31 to what the source states. Its scenario is that "different…
   - Against the source: Compared in version 5.24 with the abstract of `krupovic2019` and narrowed in version 5.31 to what that abstract states. Found: the scenario quoted in the clue, and that the classical scenarios "do not explain the provenance of the two key functional modules that are responsible, respectively, for viral genome replication and virion morphogenesis". Not in the abstract, and no longer claimed: that the replication…
-- **4.5** (found in part). Borgs and Inocles are giant extrachromosomal elements of distinct origin, found in archaea and in the mouths of most people.
+- **4.5** (found in part). ~~Borgs and Inocles are giant extrachromosomal elements of distinct origin, found in archaea and in the mouths of most people.~~ Corrected in version 5.202 (task…
   - Against the source: Compared in version 5.24 with the abstract of `alshayeb2022`. Found: Borgs as very large extrachromosomal elements of archaea "with a distinct evolutionary origin". Compared in version 5.70 with the abstract of `kiguchi2025`: Inocles are "giant plasmid-like circular genomic elements of 395 kb in length, including Streptococcus as a host bacterium", and "reside in 74% of the population", found in salivary…
 - **4.10** (found in part). The proteins that build virus particles arose on about twenty separate occasions, and for several of them the ancestor has been identified among cellular proteins. The…
   - Against the source: Compared in version 5.24 with the abstract of `krupovic2017`. Found: virion proteins "evolved on about 20 independent occasions", with likely ancestors among cellular proteins in some cases. Not in the abstract: that some recruitments are described as relatively recent, and the three examples.
@@ -395,9 +395,9 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Compared in version 5.76 with the open full text of `moody2024`, held in `sources/fulltext/moody2024-PMC11383801.xml`, and still found in part. The text was searched for *habitable*, *soon after* and *shortly after* and has none of them. What it holds is the bound from which the clue's first half is this paper's own inference: "the maximum-age bound based on the time of the Moon-forming impact (4,510 million years…
 - **5.6** (not compared). Cloud water holds so few cells that, by our estimate, at most about one droplet in 20,000 contains one.
   - Against the source: Not compared: the figure is this paper's own estimate, and `vaitilingom2012` carries no reading level and no text of it is held. Looked for again in version 5.82: OpenAlex holds no abstract for it, and the Semantic Scholar service answers that the abstract has been withheld by the publisher; Europe PMC has no record and Crossref no abstract. The article is not open. The source stays unread, by four routes.
-- **6.1** (found in part). Sequencing enzymes are specific to natural DNA and RNA of one handedness. Every survey of the biosphere is a survey of those two polymers.
+- **6.1** (found in part). ~~Sequencing enzymes are specific to natural DNA and RNA of one handedness. Every survey of the biosphere is a survey of those two polymers.~~ Narrowed in version 5.202…
   - Against the source: Compared in version 5.24 with what the entry of `mirrorimagepcr` records as read from its full text, and with its abstract. Found: the natural and the mirror-image polymerase "operate with strict chiral specificity", and "a practical l-DNA sequencing technology is currently unavailable". The second sentence, that every survey of the biosphere is a survey of those two polymers, is this paper's inference and is not…
-- **6.2** (found in part). Obelisks are present in about 7% of human stool and half of oral samples analysed, and were unknown until 2024. Inocles occur in 74% of people and were unseen before…
+- **6.2** (found in part). Obelisks are present in about 7% of human stool and half of oral samples analysed, and were unknown until 2024. Inocles occur in 74% of people. ~~and were unseen before…
   - Against the source: Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: detection in about 7 percent of the stool and about 50 percent of the oral metatranscriptomes queried, 29 of 440 and 17 of 32. Compared in version 5.70 with the abstract of `kiguchi2025`. Found: that "these ECEs reside in 74% of the population"; that the family "was not hitherto identified"; and that it was found…
 - **6.3** (found in part). A structure-aware search found 161,979 putative RNA virus species, ~~most of them already present in public databases~~ in 10,487 metatranscriptomes, "including many…
   - Against the source: Compared in version 5.26 with the abstract of the paper the clue cites, in Cell, retrieved for this comparison: "we identified 161,979 potential RNA virus species", with a method that "integrates both sequence and predicted structural information". Not in the abstract, and no longer claimed: that most of them were already present in public databases, narrowed in version 5.31. A note on that pass: its first attempt…
@@ -417,21 +417,19 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Corrected in version 5.77. The clue now gives its source's own count, five lineages in four species of molluscs in 2016, in place of *at least ten*; the comparison of version 5.76, below, is what found the difference. The clue stays found in part for the 4,000 to 8,500 years, which rest on `baezortega2019`, not open. Compared in version 5.76 with the open full text of `metzger2016`, held in…
 - **8.8** (found in part). New species have formed within living memory or recorded history: a clonal crayfish first seen in 1995 [not in the abstract of its source, which gives only "their…
   - Against the source: Compared in version 5.24 with the abstracts of `gutekunst2018` and `lamichhaney2018`. Found: a clonal crayfish of very recent origin, and a finch lineage followed from its origin to reproductive isolation. The abstract says isolation "can be established in only three" generations, the lineage breeding within itself from "the second generation onward", where the clue said two generations; corrected to three in…
-- **8.9** (found in part). In the long-term evolution experiment with Escherichia coli, fitness has continued to rise for more than 75,000 generations, and the data fit a power law rather than an…
-  - Against the source: Compared in version 5.24 with the abstract of `lenski2023`. Found: the experiment has reached 75,000 generations. Not in the abstract: that fitness is still rising, and the power law. `barrick2023` was identified in version 5.93 as a paper of methods (J. Vis. Exp. 198, e65342). Its abstract says the experiment has run "for more than 35 years and 77,000 bacterial generations" and describes how fitness is measured;…
 - **9.1** (found in part). Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy. [Unverified in part, marked in version 5.9. The abstract,…
   - Against the source: Compared in version 5.9 with the abstract of `yamaguchi2012`, as the note in the clue records, and again in version 5.24 with the abstract retrieved. Found: the deep sea off the coast of Japan, electron microscopy, a "single nucleoid membrane", "endosymbionts that resemble bacteria", and a form "distinct from both prokaryotes and eukaryotes". Not in the abstract: the depth, the worm and the count of one cell.
 - **9.2** (not compared). Shared ancestry has been tested by sequence only for living organisms and a few recent remains. Every other species is placed in the tree by form, development or…
   - Against the source: Not compared: no source is cited. The statement is this paper's own reasoning about how species are placed in the tree.
-- **10.7** (found in part). Precambrian microfossils are matched to living cyanobacteria by shape. The concept of extreme morphological stasis built on them rests on morphology alone and does not…
+- **10.7** (found in part). Precambrian microfossils are matched to living cyanobacteria by shape. The concept of extreme morphological stasis built on them ~~rests on morphology alone and does…
   - Against the source: Compared in version 5.24 with the abstract of `schopf1994`. Found: Precambrian microfossils matched to living cyanobacteria by cellular morphology. Not in the abstract: that the concept rests on morphology alone and does not imply genomic identity; the abstract has morphologically and "probably physiologically as well". `schopf2015` carries no reading level and no text of it is held. Version 5.57: the abstract of…
-- **11.1** (found in part). Replicators are formally divided into those with a closed set of heritable states and those with an open one. Prions are named among the first, and mammalian prions in…
+- **11.1** (found in part). Replicators are formally divided into those with a closed set of heritable states and those with an open one. ~~Prions are named among the first, and mammalian prions…
   - Against the source: Compared in version 5.24 with the abstracts of `szathmary2006`, `szathmary1997` and `li2010`. Found: a classification of replicators by whether their heredity is unlimited, and prions that mutate and are selected in cell culture. Not in the abstracts: that prions are named among the replicators with a closed set of states.
-- **11.2** (found in part). Across 50 published rate estimates for 28 entities, no replicator carries much more than one copying error per genome per copy; RNA replicators cluster within a factor…
+- **11.2** (found in part). Across 50 published rate estimates for 28 entities, ~~no replicator carries much more than one copying error per genome per copy; RNA replicators cluster within a…
   - Against the source: Compared in version 5.24 with the abstracts of `gago2009`, retrieved for this comparison, `sanjuan2010` and `drake1991`. Found: a viroid mutation rate of "1/400 per site"; rates for 23 viruses; a rate per genome nearly constant across DNA-based microbes. Not comparable: the count of 50 estimates for 28 entities and their clustering are this paper's own compilation, and its table is not in this document set…
 - **11.7** (found in part). Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, about 89 percent show no detectable sequence similarity to any known viroid-like agent.…
   - Against the source: Compared in version 5.24 with the abstract of `lee2023`. Found: 11,378 viroid-like circular RNAs in 4,409 clusters, from 5,131 metatranscriptomes; the abstract adds 1,344 plant transcriptomes, which the clue leaves out. Not in the abstract: the 89 percent without detectable similarity, the 90 percent identity of the clusters, and that no tree was built. Version 5.170: searched in the open copy of the article…
-- **12.2** (found in part). A subset of obelisks encodes specific variants of the type-III hammerhead ribozyme, in both polarities, while sharing no detectable similarity with viroids or any other…
+- **12.2** (found in part). A subset of obelisks encodes specific variants of the type-III hammerhead ribozyme, ~~in both polarities, while sharing no detectable similarity with viroids or any…
   - Against the source: Compared in version 5.24 with the abstract of `zheludev2024`, retrieved for this comparison. Found: "A subset of obelisks includes a variant hammerhead self-cleaving ribozyme", and no detectable similarity to known agents. Not in the abstract: that the variants are of type III, and that they occur in both polarities. Version 5.169: read in the author's manuscript of the Cell article (PMC11949080). Of type III:…
 - **12.7** (found in part). The hammerhead ribozyme occurs sporadically in highly divergent organisms: plant viroids, a newt, schistosomes, cave crickets.
   - Against the source: Compared in version 5.24 with the abstract of `salehiashtiani2001`. Found: sporadic occurrence in highly divergent organisms, among them a newt, schistosomes and cave crickets. The abstract says the ribozyme was found "in a group of RNAs associated with plant viruses", where the clue says plant viroids.
@@ -471,12 +469,10 @@ Every clue, register record and entry of the index says whether its statement wa
 - **X1** (found in part). Yeast prion \[PSI+\]
   - Against the source: Compared in version 5.33 with the abstract of `lancaster2010`, retrieved for this pass, whose entry had carried no reading level. Found: that it is a heritable state with no genome of its own, "Epigenetically inherited aggregates of the yeast prion [PSI+]"; and that its appearance rate was measured, "measure this epimutation rate accurately and precisely as 5.8 x 10(-7) per generation", which is why it reaches…
 
-### The 26 entries of the index of objects not found whole
+### The 18 entries of the index of objects not found whole
 
 - **ENT-001** (not compared). Parakaryon myojinensis
   - Against the source: Not compared: the entry is known here only from register record C1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9.
-- **ENT-002** (found in part). Borgs
-  - Against the source: Compared in version 5.34 with the atlas, case 08. Found: the words the entry quotes, in "Precise origins, replication mechanisms and the roles of many genes remain unresolved." The list they are attached to is the entry's: the atlas does not say that host assignment remains unresolved, it puts it among the next tests, "Resolve physical location, host assignment, copying and transmission". The entry's quotation is…
 - **ENT-003** (not compared). RNA selected from supplied random copolymer libraries
   - Against the source: Not compared: the entry is known here only from register record K1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9.
 - **ENT-004** (not compared). RQ135 RNA
@@ -511,20 +507,6 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Not compared: the entry is known here only from register record R5 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9.
 - **ENT-021** (not compared). Yeast prion [PSI+]
   - Against the source: Not compared: the entry is known here only from register record X1 and carries no statement of a source of its own. That record's own level and signatures are marked in Supplement D.9.
-- **ENT-028** (found in part). Nanoarchaeum equitans
-  - Against the source: Compared in version 5.34 with the atlas, case 10. The words are the atlas's and the quotation stops before the condition they stand under. The atlas says "Established archaeal ancestry and reproduction make this a control, absent extraordinary additional evidence of an independent origin." The entry closes the quotation with a full stop after "a control", which the atlas does not have there, and leaves out "absent…
-- **ENT-029** (found in part). Prometheoarchaeum syntrophicum MK-D1
-  - Against the source: Compared in version 5.34 with the atlas, case 11. Found: "Once reproduction and archaeal genealogy are established, retain as a detection-method control, not a new origin." The entry quotes it with its first letter lowered and stops before ", not a new origin". One word differs: the entry says a reported doubling time, and the atlas says "Reported culture lag: 30-60 d" beside "Estimated doubling time: 14-25 d". The…
-- **ENT-038** (found in part). Nanobacteria (mineralo-fetuin particles)
-  - Against the source: Compared in version 5.34 with the atlas, control K1. Found: that the particles were "reported to form and increase in number" and that work in 2008 "implicated mineral-protein complexes containing fetuin rather than bacterial cells". The second quotation is the entry's wording. The atlas draws it as two labels, "More particles" and "≠ new lineage", and the entry writes the symbol as words inside quotation marks,…
-- **ENT-045** (found in part). Active microfractures under heat flow
-  - Against the source: Compared in version 5.34 with the track's English candidate register, K06. Found, and it is the setting: "Heat flow in model fissures selectively concentrates over 50 compounds and promotes a specified reaction." That a setting is not an object that could be at a step is the entry's reading and the track does not say it.
-- **ENT-046** (found in part). Known microorganisms and their extracellular material
-  - Against the source: Compared in version 5.34 with the track's candidate register, C03. The Polish original says "jednoznaczne przykłady znanych mikroorganizmów i ich materiału pozakomórkowego, pozytywna kontrola"; the English version says "Known microorganisms and their extracellular material provide positive morphology-recognition controls." The entry's quotation, `unambiguous examples of known microorganisms`, is its own translation…
-- **ENT-047** (found in part). FM-001 bistability model
-  - Against the source: Compared in version 5.34 with the track's candidate register, C04, and the track's README. Found: "FM-001 chemical bistability with renewal controls for equating memory with heredity." and, in the track's README, "constructed and checked a bistable renewal counterexample". Not found: that it is a mathematical model, which the entry says.
-- **ENT-048** (found in part). FM-002 finite-growth model
-  - Against the source: Compared in version 5.34 with the track's candidate register, C05, and the track's README. Found: "FM-002 finite growth followed by loss controls for equating amplification with a persistent lineage." and, in the README, "ran an independent seeded-growth model". Not found: the entry's description of it as a finite-growth model in those words.
 
 ## 6. Numbers in the paper's own sentences
 

@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Networks that inherit composition reproduce, and cannot depart from their built-in steady state.
+~~Networks that inherit composition reproduce, and cannot depart from their built-in steady state.~~ **Qualified in version 5.202 (task T-0335), against the full text of `vasas2015`.** The abstract of `vasas2010` says that compositional inheritance in such networks lets them "propagate compositional information" but "cannot substantially depart from the asymptotic steady-state solution already built-in" (full text not open). `vasas2015` finds that an autocatalytic set "produced multiple attractors ... that cannot be selected for", and concludes that a network of many autocatalytic cores in compartments can evolve ("only when a chemical reaction network consists of many such viable cores, can it be evolvable"): autocatalytic sets alone are not evolvable, compartmentalised networks with many cores can be. The words 'steady state' and 'built-in' are not in `vasas2015`.
 
 ## How it reads under the hypothesis
 
@@ -39,3 +39,5 @@ Compared in version 5.24 with the abstract of `vasas2015`. Found: sets of mutual
 ## What would end it
 
 It is a model result. It ends if a real network with covalent chemistry is shown to leave its steady state and pass the departure on.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `vasas2015` read in full: 'multiple attractors in an autocatalytic set that cannot be selected for' is in it. **'Cannot depart from the built-in steady state' is not in `vasas2015`;** it is in the abstract of `vasas2010` (full text not open: 'cannot substantially depart from the asymptotic steady-state solution already built-in'). And the paper's own conclusion is that networks with many autocatalytic cores in compartments can evolve. The clue's 'without ever evolving' therefore rests on the earlier paper's abstract and is qualified by the later paper's main result (task T-0335). The mark stays *found*.

@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `prusiner1982`, retrieved for this
 ## What would end it
 
 It is an inference. It ends if a search that does not start from disease finds no heredity without nucleic acid outside cells, or loses its point if such a search finds one (question Q-004).
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `prusiner1982` is not open (Europe PMC has no PMC copy; the publisher's page answered 403). The mark stays *found in part*, at abstract level.

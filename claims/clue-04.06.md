@@ -38,3 +38,5 @@ Compared in version 5.24 with the abstract of `villanueva2021`. Both sentences a
 ## What would end it
 
 It ends if a mixed ancestral membrane that later sorted is shown. That is the leading account, and the clue carries no weight to lose.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `villanueva2021` and `koonin2005` read in full: archaeal ether-bound isoprenoid lipids on G1P and bacterial fatty acid esters on G3P; FCB bacteria 'encode a putative archaeal pathway' beside the bacterial one (the word is *putative*); a mixed ancestral membrane is 'a leading hypothesis'; and `koonin2005`: the ancestor 'was not a free-living cell and did not have a biogenic membrane'. The mark stays *found*.

@@ -41,3 +41,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 It ends if a large RNA genome is found without proofreading. It says nothing about origins, as its standard explanation notes.
 
 **Version 5.143:** the clue was regraded from A1 to A0. It does not meet the condition of the grade it held, and this section says what it bears on.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `lauber2013` and `neuman2025` read in full: genomes up to 64 kb, 'the acquisition of a proofreading exoribonuclease (ExoN) by an ancestral nidovirus enabled crossing of the 20 kb barrier', and arteriviruses of 12.7 to 15.7 kb separated from larger nidoviruses (20.2 to 31.7 kb). That arteriviruses lack the enzyme is not stated; it follows from the 20 kb statement. 'Smallest family' is this clue's inference. The mark stays *found*.
