@@ -35,6 +35,8 @@ Certainty **A**: undisputed in the literature. Discriminating power ~~**1**: bot
 
 Compared in version 5.24 with the abstracts of `halfmann2012`, `kelly2013` and `yuan2017`. Found: a protein of Clostridium botulinum that forms a prion. The counts of 10 and 43 among 690 strains are recorded in the entry of `halfmann2012` as read from its full text; its abstract has "approximately 700 wild strains", no counts, and names [PSI+] and [MOT3+] and not [RNQ+]. Not in any abstract: the screen of about 60,000 bacterial genomes.
 
+**Figures checked on 3 December 2026 (version 5.203, task T-0192; a pass that marks and does not correct).** `halfmann2012` and `yuan2017` were reached in full, in the authors' manuscripts at PubMed Central (read and not kept), and `kelly2013` is now held. The counts are in `halfmann2012`: "Ultimately we analysed 690 yeast strains from diverse ecological niches", "Amyloid polymers of Sup35 were present in ten", and of [RNQ+] "amyloids, finding them in 43 strains". The percentages 1.45 and 6.23 are in none of the three texts: they are this clue's arithmetic, 10 and 43 of 690. The 60,000 is in `yuan2017`: "60,000 bacterial genomes for proteins containing candidate prion-forming domains". The mark stays *found in part*.
+
 ## What would end it
 
 It ends as a clue for anything outside life if the wild prions are states of proteins that the organism encodes and regulates, which is its standard explanation. It then shows the carrier is common inside life.

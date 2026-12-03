@@ -65,6 +65,24 @@ def full_texts(root, keys):
     return out
 
 
+def abstracts_in(node, bib, out):
+    """Every abstract a saved file holds under a key of the bibliography, at whatever depth the file puts it.
+
+    Until version 5.203 only a file whose top level was keyed by the bibliography was read, so an abstract saved
+    one level down, under the name of the service it came from, was held and not seen: clue 1.2 was listed for a
+    figure that stands in such an abstract."""
+    if isinstance(node, dict):
+        for key, v in node.items():
+            if key in bib and isinstance(v, dict) and isinstance(v.get("abstract"), str) and v["abstract"]:
+                title = v.get("title") if isinstance(v.get("title"), str) else ""
+                out.setdefault(key, []).append(squash(v["abstract"] + " " + title))
+            else:
+                abstracts_in(v, bib, out)
+    elif isinstance(node, list):
+        for v in node:
+            abstracts_in(v, bib, out)
+
+
 def held_texts(root=ROOT, bib=None, fulltext=True):
     """Every text of a source this repository holds, by bibliography key."""
     out = {}
@@ -73,9 +91,7 @@ def held_texts(root=ROOT, bib=None, fulltext=True):
     for name in sorted(os.listdir(folder)):
         if not name.endswith(".json"):
             continue
-        for key, v in json.load(io.open(os.path.join(folder, name), encoding="utf-8")).items():
-            if isinstance(v, dict) and v.get("abstract"):
-                out.setdefault(key, []).append(squash(v["abstract"] + " " + (v.get("title") or "")))
+        abstracts_in(json.load(io.open(os.path.join(folder, name), encoding="utf-8")), bib, out)
     # what the bibliography records as read, in its annotation, is also text this repository holds
     for key, rec in bib.items():
         if rec.get("annotation"):
@@ -105,10 +121,14 @@ def numbers_of(text):
 
 
 def present(number, text):
-    """Is this figure in that text, written either with group separators or without?"""
+    """Is this figure in that text, written with group separators, without them, or with a space between the
+    groups, as some journals print 60 000? The texts are squashed, so any space of the source is one plain space."""
     raw = number.split()[0]
-    for form in {raw, raw.replace(",", ""), "{:,}".format(int(raw.replace(",", "")))
-                 if raw.replace(",", "").isdigit() else raw}:
+    grouped = "{:,}".format(int(raw.replace(",", ""))) if raw.replace(",", "").isdigit() else raw
+    forms = {raw, raw.replace(",", ""), grouped}
+    if "," in grouped and "." not in grouped:
+        forms.add(grouped.replace(",", " "))
+    for form in forms:
         if form and form in text:
             return True
     return False
@@ -164,7 +184,9 @@ def report():
           "outside this pass, so a figure this project read there and quoted into the clue shows up "
           "as missing unless the annotation happens to quote it too. The annotations of "
           "references.bib count as text held, because they quote what was read. A figure the source "
-          "writes with a space between its groups of digits, or as a power of ten, is not matched. "
+          "writes as a power of ten is not matched; one it writes with a space between its groups of "
+          "digits is, from version 5.203. A figure is matched wherever its digits stand, also inside a "
+          "longer number, so a short figure can be found where the source does not state it (task T-0352). "
           "Only the clue's `What was observed` section is scanned, so a figure stated elsewhere in a "
           "clue is not seen; and a figure this paper computed itself counts as missing, correctly, "
           "because it is in no source.")
@@ -180,6 +202,9 @@ def _constructed_folder():
         os.makedirs(os.path.join(root, "sources", "fulltext"))
         with io.open(os.path.join(root, "sources", "abstracts", "made-up.json"), "w", encoding="utf-8") as fh:
             json.dump({"madeup2001": {"title": "A constructed title", "abstract": "Many species were found."}}, fh)
+        with io.open(os.path.join(root, "sources", "abstracts", "made-up-nested.json"), "w", encoding="utf-8") as fh:
+            json.dump({"a service": {"madeup2001": {"title": "A constructed title", "abstract": "Of 4,321 cells."},
+                                     "nokey1999": {"abstract": "9,876 of another work."}}}, fh)
         with io.open(os.path.join(root, "sources", "fulltext", "madeup2001-PMC0.xml"), "w", encoding="utf-8") as fh:
             fh.write("<article><p>We identified <b>161,979</b> species.</p>"
                      "<table><tr><td>12</td><td>34</td></tr></table></article>")
@@ -215,6 +240,14 @@ def self_test():
          present("161979", "we identified 161,979 potential species")),
         ("a figure that is absent is reported absent",
          not present("180,571", "we identified 161,979 potential species")),
+        ("an abstract saved one level down in its file, under a key of the bibliography, is read",
+         present("4,321", without_full.get("madeup2001", ""))),
+        ("an abstract under a name that is no key of the bibliography is not taken for a source",
+         "nokey1999" not in with_full and not any("9,876" in t for t in with_full.values())),
+        ("a figure the source prints with a space between its groups of digits is found",
+         present("60,000", "samples from 40 000, 50 000 and 60 000 generations")),
+        ("two numbers that merely stand near each other are not read as one figure with a space in it",
+         not present("60,000", "of 60 and 000 more")),
     ]
     bad = [name for name, ok in checks if not ok]
     for name, ok in checks:

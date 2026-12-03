@@ -34,6 +34,8 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 
 Compared in version 5.24 with what the entry of `sadiq2022` records as read from its full text: 36 of 40 mitovirus representatives with a single reading frame. Its abstract, retrieved for this comparison, holds nothing of the clue. Not recorded as read: the length under 4,000 nucleotides, and that they have no capsid and never leave the cell as a particle.
 
+**Figures checked on 3 December 2026 (version 5.203, task T-0192; a pass that marks and does not correct).** `sadiq2022` is now held, and both figures are in it: "They possess very small positive-sense single-stranded genomes (<4,000 nucleotides in length)" and, in words, "thirty-six of the forty representative species within the Mitoviridae contained a single ORF encoding an RdRp". The mark stays *found in part*, for the parts of the clue the earlier comparisons name.
+
 ## What would end it
 
 It ends as a clue for a minimal beginning if a tree places their polymerase inside that of the RNA bacteriophages: a reduced relative is not a start.

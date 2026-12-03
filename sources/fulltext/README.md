@@ -59,3 +59,30 @@ The three spreadsheets of the last three lines were opened in version 5.130 with
 `wu2011-PMC3060911.xml` (168,515 bytes, SHA-256 `51f581a1fc62e0a0cd0e9d1619d8b846e1028b8e128ad077964cbe00888285e2`) and `wille2018-PMC6315422.xml` (66,504 bytes, SHA-256 `fbd93c867d808ae751c0b096dabb72f2e3e768af0ec1eaf61395782d48055c1b`) (version 5.203) are two of the sources behind the closed cases of Supplement D.5, fetched by a reading agent on 3 December 2026 from NCBI E-utilities by the number in each name. Each names the DOI of its entry and states its licence in the file: the public-domain declaration CC0 and CC BY 4.0. The quotations taken from them into Supplement D.5 and `references.bib` were checked by script against the file.
 
 **Read and not kept (version 5.203).** `yutin2014`: NCBI E-utilities, `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4325995&retmode=xml`, fetched on 3 December 2026 by a reading agent, 181,838 bytes, SHA-256 `39d539693185d8e1bd097dfd0dc70dbcdc5f549081f595f9d005d5d757749118`. It is the authors' manuscript and not the typeset article, under the licence for text mining quoted above for `lee2023`, so it is not passed on here. The quotations in Supplement D.5 were checked by script against it, and so was the absence in it of any word for an artefact.
+
+**Held for the figures clues quote (version 5.203, task T-0192).** Fetched on 3 December 2026 by two reading agents, and one, the article of `kiguchi2025`, by the coordinator; each names the DOI of its entry and states its licence in the file. They were searched for the figures fifteen clues quote and were not read through.
+
+| File | Bytes | SHA-256 | Licence in the file | From |
+| --- | --- | --- | --- | --- |
+| `obeliskhotspring2026-PMC13096302.xml` | 176,938 | `3057474d273baf190eaf63ae985ae34ec4c448e87fd8ab49808ccd2aaab72c5c` | CC BY 4.0 | Europe PMC |
+| `sadiq2022-PMC9252102.xml` | 102,277 | `12cf87b3b7b14e5b59dd0f6c893524aba1ef3c1437704164c4a806aaaa387606` | CC BY-NC 4.0 | Europe PMC |
+| `alshayeb2022-PMC9605863.xml` | 122,173 | `7369829b3f68e4c7601c653749b2391ae93860ace48552a6de51efae7af6827d` | CC BY 4.0 | Europe PMC |
+| `bowers2017-PMC6436528.xml` | 175,407 | `7fdec05ef70b15e852d21225fbcae8b0ecc24e4accdaf5075d1e976ab9295ba4` | CC BY 4.0 | Europe PMC |
+| `kelly2013-PMC3783106.xml` | 82,875 | `b300946874b38a1e281b46d9f7c6a0579c54470513267107ee66fce049c22ccd` | reuse for non-commercial purposes with the source cited | NCBI |
+| `ltee2015sustained-PMC4707762.xml` | 107,971 | `557f4649ffac3343d5cc8b4521d510c7a12b142438c65809f219c8a68c0c3f12` | CC BY 4.0 | NCBI |
+| `kiguchi2025-PMC12340149.xml` | 218,092 | `e71e85daee35864317bfff241df3b2056730556a62d58c87db88d6746e6110ff` | CC BY-NC-ND 4.0 | NCBI |
+| `gutekunst2018-nature-pdf.txt` | 54,080 | `771efcd1cce086072b2fa829a70c6aaff602e8955d977e2d88c6ca44802dde80` | CC BY 4.0 | the publisher |
+
+The file of `gutekunst2018` is the text layer of the publisher's PDF, `https://nature.com/articles/s41559-018-0467-9.pdf` (2,280,525 bytes, SHA-256 `ec3e5c975e99c1b193eed17fbff3434d2446ec042935fc2eb2a8443167cb014e`), taken with `pdftotext`; Europe PMC lists no copy of the article in PubMed Central. Those from NCBI came from `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=NNN` with the number in the name, those from Europe PMC from `https://www.ebi.ac.uk/europepmc/webservices/rest/PMCNNN/fullTextXML`.
+
+**Read for the same figures and not kept (version 5.203).** Each was reached on 3 December 2026 by a reading agent and searched for the figures a clue quotes; the quotations in the clues were checked by script against these copies.
+
+| Entry | What it is | Address | Bytes | SHA-256 | Why not kept |
+| --- | --- | --- | --- | --- | --- |
+| `menez2018` | the authors' manuscript, as a university repository holds it | `https://nur.nu.edu.kz/server/api/core/bitstreams/2b949b62-8d73-4c89-a739-d8c3202b8fb3/content` | 2,033,036 | `5d46ced9dcc6ad12a248a9e367bad57a2bda1f0c8b0352a4f00e8d44e5609bc4` | no licence stated |
+| `sherwoodlollar2021` | the accepted manuscript, with line numbers, at a repository of an author's university | `https://ndownloader.figshare.com/files/70013100` | 3,036,746 | `7319f5a7c3cd60b5248a71bd2718bebb11531d454e758687b5af205b5e9853de` | CC BY-NC-ND 4.0 by the repository's record and not in the file |
+| `halfmann2012` | the authors' manuscript at PubMed Central | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3319070&rettype=xml` | 100,547 | `f785c7f4f7a11a2cd8202ecf8ef2c2823b953a13343f32ad9d83757935c99e0d` | no licence stated |
+| `yuan2017` | the authors' manuscript at PubMed Central | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5460984&rettype=xml` | 55,703 | `e0cf0805f7c47270744002c6b90eeb83cfa29e1e427f9721586d257e35e12211` | no licence stated |
+| `zheludev2024` | the authors' manuscript at PubMed Central | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11949080&rettype=xml` | 315,897 | `67907da6951816bcd8975a50173680e6791bb08a086f5b9915052f8da7d9b31f` | the licence for text mining |
+| `baezortega2019` | the authors' manuscript at PubMed Central | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7116271&rettype=xml` | 117,203 | `7ae87eb791395912ac612373ff9a7f5d315431666fe08456e6df706fcd282b23` | a licence for text mining under the copyright law of the United Kingdom |
+| `sanjuan2010` | the page of the article at PubMed Central | `https://pmc.ncbi.nlm.nih.gov/articles/PMC2937809/` | 350,122 | `3fabe3596d27f09eec67290840ab50e4c8ec6dea05a49626186ae865088ee60a` | no licence statement found |

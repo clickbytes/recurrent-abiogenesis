@@ -36,6 +36,8 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 
 Compared in version 5.24 with the abstracts of `gutekunst2018` and `lamichhaney2018`. Found: a clonal crayfish of very recent origin, and a finch lineage followed from its origin to reproductive isolation. The abstract says isolation "can be established in only three" generations, the lineage breeding within itself from "the second generation onward", where the clue said two generations; corrected to three in version 5.26. Not in the abstracts: 1995. Compared in version 5.73 with the abstract of `vallejomarin2015`. Found: the polyploid plants, "A new polyploid hybrid (allopolyploid) species Mimulus peregrinus, formed within the last 140 years". The clue stays found in part for the crayfish year, 1995, which is not in the abstract of its source.
 
+**Figures checked on 3 December 2026 (version 5.203, task T-0192; a pass that marks and does not correct).** `gutekunst2018` is open, and the text of the publisher's PDF is now held. The year is in it, as the year of a trade and of a stock: "consistent with the first known appearance of marbled crayfish in the German aquarium trade in 1995" and "the oldest known stock of marbled crayfish founded in Germany in 1995". So the bracketed note above, that the paper is closed to this machine, no longer holds. *First seen in 1995* is this clue's wording; noted for task T-0353.
+
 ## What would end it
 
 It carries no weight to lose: ordinary speciation.

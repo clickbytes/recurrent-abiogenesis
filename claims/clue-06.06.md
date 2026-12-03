@@ -34,6 +34,8 @@ Certainty ~~**B**: published and not contradicted, resting on one study or speci
 
 Compared in version 5.31 with the full text of `bowers2017`, read as open XML from Europe PMC (PMC6436528). The corrected observation is in the source's own words, quoted in it. Not in the source, and struck: that assemblies are rejected for lacking marker genes, and that sequences with no database match are set aside. The source's subject is genomes of uncultivated bacteria and archaea, so it reaches non-cellular entities only at the boundary of its scope, which is what the clue now says. Version 5.24 marked this clue `not found` against the abstract; the full text confirms that reading and supplies what the clue should say instead.
 
+**Figures checked on 3 December 2026 (version 5.203, task T-0192; a pass that marks and does not correct).** `bowers2017` is now held. The 23 and the 16 are not counts: they stand in the names of genes, in the sentence the clue quotes, "encode the 23S, 16S, and 5S rRNA genes, and tRNAs for at least 18 of the 20 possible amino acids". Found.
+
 ## What would end it
 
 As corrected it says that standards for cell genomes do not reach things that are not cells. It ends if searches that keep what has no match, as the searches for viroid-like RNA do, turn up nothing that cannot be placed.

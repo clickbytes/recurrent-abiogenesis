@@ -36,6 +36,8 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 Compared in version 5.24 with the abstracts of `gago2009`, retrieved for this comparison, `sanjuan2010` and `drake1991`. Found: a viroid mutation rate of "1/400 per site"; rates for 23 viruses; a rate per genome nearly constant across DNA-based microbes. Not comparable: the count of 50 estimates for 28 entities and their clustering are this paper's own compilation, and its table is not in this document set (Supplement B). Not in the abstract: the 399 nucleotides.
 
+**Figures checked on 3 December 2026 (version 5.203, task T-0192; a pass that marks and does not correct).** `sanjuan2010` was reached in full at PubMed Central (read and not kept); `gago2009` and `drake1991` only as abstracts. The 28 entities are counted in none of them: it is this paper's own count, as the clue says. The 399 nucleotides of the struck sentence are in none of the three; a source held and not cited by this clue has them, `flores2022`, "CChMVd (399 nt) shows clear similarities with PLMVd", and the abstract of `gago2009` names that viroid and gives "a mutation rate of 1/400 per site". **One quotation above is not the source's own words:** `sanjuan2010` writes "1 order of magnitude smaller than the smallest RNA virus genomes", and the clue quotes it with *one* for the numeral. Owed as a correction, task T-0353.
+
 ## What would end it
 
 It ends if a replicator is found that persists well beyond one error per genome per copy. As it stands it says such entities are simple by necessity, which is no beginning on either view.

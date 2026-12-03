@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-154 open: 21 decide, 16 blocked, 117 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+155 open: 21 decide, 16 blocked, 118 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -55,8 +55,10 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (117)
+## Work that can be done (118)
 
+- [**T-0353**](tasks/T-0353.md) [data] Seven corrections owed to clues after their figures were looked for in the full texts
+- [**T-0352**](tasks/T-0352.md) [data] The check of the figures a clue quotes finds a figure anywhere its digits stand, also inside a longer number
 - [**T-0351**](tasks/T-0351.md) [data] The human origin of HDV is counted as a closed case and no source read says it was refuted
 - [**T-0350**](tasks/T-0350.md) [data] Four wordings of Supplement D.5 were not found in the sources read; corrections owed, each struck and dated
 - [**T-0348**](tasks/T-0348.md) [data] Section 10.3 says the later criticism of the formal test is not answered by the reply; the later papers answer it
@@ -106,7 +108,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0208**](tasks/T-0208.md) [data] Conjectures and questions
 - [**T-0207**](tasks/T-0207.md) [data] The comparison is one reader's, made once
 - [**T-0200**](tasks/T-0200.md) [data] Q-042 first, because it can take two links away
-- [**T-0192**](tasks/T-0192.md) [data] Twenty-two of the thirty-five clues that quote a figure quote at least one that is in no text held
 - [**T-0191**](tasks/T-0191.md) [data] The pass sees only What was observed
 - [**T-0186**](tasks/T-0186.md) [data] to_html has no case for a fenced block, a blockquote or an image inside a record body
 - [**T-0185**](tasks/T-0185.md) [data] The print of the reading edition and the history were not looked at
@@ -175,4 +176,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 132 done, 5 dropped, 58 superseded.
+Not listed: 133 done, 5 dropped, 58 superseded.

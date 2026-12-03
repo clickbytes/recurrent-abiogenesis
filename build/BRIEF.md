@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 465, against 271, for 27, mixed 3** of 766 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 466, against 271, for 27, mixed 3** of 767 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -30,6 +30,7 @@ Across the whole history: **neutral 465, against 271, for 27, mixed 3** of 766 r
 - *(against)* For the lentiviruses, the age the source of clue 10.5 calls biased is the young one, and the old one comes from copies preserved in host genomes
 - *(neutral)* All seventeen proposals that the virus lists name for a species leaving a placement have been read; fourteen had not been fetched
 - *(against)* The sources behind five of the closed cases of Supplement D.5 were read as far as they could be reached, and four of the rows say something their sources, as read, do not
+- *(neutral)* The figures fifteen clues quote were looked for in the full texts of their sources
 
 ### Version 5.202
 
@@ -125,7 +126,7 @@ Across the whole history: **neutral 465, against 271, for 27, mixed 3** of 766 r
 | Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 5** |
-| Bibliography entries | 354, 329 with a reading level |
+| Bibliography entries | 354, 330 with a reading level |
 | Decisions in force | 43, and 1 superseded |
 | Open or proposed questions | 30 of 50 |
 
