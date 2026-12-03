@@ -7,7 +7,7 @@ The working conventions are [CLAUDE.md](CLAUDE.md), whatever agent or person you
 | Branch | What it is | What may be done to it |
 | --- | --- | --- |
 | `main` (named `master` until version 5.200) | the last closed version, nothing newer | **only the author's merge of `next`**, by a pull request. Its merge is the release: the pipeline builds, sets the tag and publishes |
-| `next` | the one branch on which a version is closed | merges of research branches and direct work; a push builds a draft that is public to nobody |
+| `next` | the one branch on which a version is closed | merges of research branches and direct work; a push builds a draft that is released nowhere and kept with the run; the repository is public, so the files and logs of a run can be fetched by anyone signed in to GitHub |
 | `research/<name>`, `integration/unify-research` | one auxiliary track each, permanent | continue a track on its own branch; keep its remote branch after it has been brought into `next` |
 
 - **Push no version tag, ever.** The pipeline sets it when `next` is merged.

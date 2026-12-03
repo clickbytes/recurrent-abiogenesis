@@ -50,7 +50,7 @@ One commit. The message **leads with what was overturned or lost**, not with wha
 git push origin next
 ```
 
-The push builds a draft (`.github/workflows/ci.yml`): the PDFs, the popular summary and images of the pages, kept with the run and public to nobody. **Look at the pages.** A print is not good until its pages have been looked at.
+The push builds a draft (`.github/workflows/ci.yml`): the PDFs, the popular summary and images of the pages, kept with the run and released nowhere (the repository is public, so anyone signed in to GitHub can fetch them). **Look at the pages.** A print is not good until its pages have been looked at.
 
 ## 6. The release is the author's
 
