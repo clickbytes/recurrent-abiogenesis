@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-238 open: 36 decide, 10 blocked, 192 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+236 open: 36 decide, 10 blocked, 190 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (192)
+## Work that can be done (190)
 
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
@@ -78,7 +78,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0309**](tasks/T-0309.md) [data] Sequencing depth was compared by the median of reads of a run; the reads are those of the whole run, and what
 - [**T-0307**](tasks/T-0307.md) [data] The three failed predictions of the whole-cohort count (C3, C5, C6) were not read against this
 - [**T-0306**](tasks/T-0306.md) [data] The next step, not begun: the kept reads of each first detection (in the integration checkout's
-- [**T-0304**](tasks/T-0304.md) [data] analysis/contemporary-origins.md says the full-cohort counts require a denominator derived under the same
 - [**T-0302**](tasks/T-0302.md) [data] The summary's checks compare numbers and three sentences
 - [**T-0301**](tasks/T-0301.md) [data] Later, the split into several papers from the same records: the lead article, the programme record, a paper
 - [**T-0297**](tasks/T-0297.md) [data] Growth or sorting (Q-050): whether large granules hold more carbon because organic matter is added as they
@@ -129,7 +128,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0217**](tasks/T-0217.md) [data] The slowest copying a setting allows, computed
 - [**T-0216**](tasks/T-0216.md) [data] The figures the assessment gives that its sources' abstracts do not hold
 - [**T-0215**](tasks/T-0215.md) [data] The first proposal for telling three kinds of slowness apart
-- [**T-0214**](tasks/T-0214.md) [data] ENT-029 names its organism from the atlas alone
 - [**T-0213**](tasks/T-0213.md) [data] The reply to the criticism of the formal test
 - [**T-0212**](tasks/T-0212.md) [data] Clue 6.6, one of the nine that discriminate, is not in its source's abstract
 - [**T-0211**](tasks/T-0211.md) [data] Clues 4.2 and 12.3 assert what the abstract of their source does not contain
@@ -259,4 +257,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 41 done, 2 dropped, 48 superseded.
+Not listed: 43 done, 2 dropped, 48 superseded.
