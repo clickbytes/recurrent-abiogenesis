@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 448, against 262, for 26, mixed 3** of 739 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 449, against 262, for 26, mixed 3** of 740 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -35,6 +35,7 @@ Across the whole history: **neutral 448, against 262, for 26, mixed 3** of 739 r
 - *(neutral)* `ictv_revisions.py --unplaced-species` lists the fate of every species unplaced in a release (placed, still unplaced, not followed), saved in
 - *(neutral)* First detections of alpha read at the 59 variable sites (`analysis/obelisk_first_detection_sites.py`;
 - *(neutral)* Two simulation variants, predictions committed first (synthetic;
+- *(neutral)* Three Q-050 variants (`simulations/granule-growth-or-sorting/variants.py`;
 
 ### Version 5.201
 
