@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-184 open: 39 decide, 15 blocked, 130 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+182 open: 39 decide, 15 blocked, 128 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (39)
 
@@ -72,7 +72,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (130)
+## Work that can be done (128)
 
 - [**T-0341**](tasks/T-0341.md) [data] The checksums pinned for the SRA toolkit and Infernal installers were never compared with published ones
 - [**T-0340**](tasks/T-0340.md) [data] The manuscript step of the build waits 28 seconds while using one second of processor
@@ -111,7 +111,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0229**](tasks/T-0229.md) [data] The 25 unassessed entries
 - [**T-0226**](tasks/T-0226.md) [data] The other elements and cohorts
 - [**T-0224**](tasks/T-0224.md) [data] 27 bibliography entries have no title, and 50 no reading level
-- [**T-0223**](tasks/T-0223.md) [data] legendre2018
 - [**T-0222**](tasks/T-0222.md) [data] Two works cited in Supplement K are not in the bibliography
 - [**T-0218**](tasks/T-0218.md) [data] Check the review's reading of rnatemplated2025
 - [**T-0217**](tasks/T-0217.md) [data] The slowest copying a setting allows, computed
@@ -126,7 +125,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0186**](tasks/T-0186.md) [data] to_html has no case for a fenced block, a blockquote or an image inside a record body
 - [**T-0185**](tasks/T-0185.md) [data] The print of the reading edition and the history were not looked at
 - [**T-0183**](tasks/T-0183.md) [data] Record R1 rests on a review that holds neither its size nor its level
-- [**T-0182**](tasks/T-0182.md) [data] Record R2's size
 - [**T-0181**](tasks/T-0181.md) [data] Record M2's second source, salehiashtiani2006, has no abstract at Europe PMC under its title
 - [**T-0178**](tasks/T-0178.md) [data] Record L3 is compared with a passage that an entry's annotation quotes from a full text read in version 3.9
 - [**T-0177**](tasks/T-0177.md) [data] The Note of 18 register records and of conjecture W21 is rendered by nothing
@@ -205,4 +203,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 92 done, 5 dropped, 58 superseded.
+Not listed: 94 done, 5 dropped, 58 superseded.
