@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Borgs and Inocles are giant extrachromosomal elements of distinct origin, found in archaea and in the mouths of most people.
+~~Borgs and Inocles are giant extrachromosomal elements of distinct origin, found in archaea and in the mouths of most people.~~ **Corrected in version 5.202 (task T-0334), against the full texts.** Borgs are giant, highly divergent extrachromosomal elements of archaea "with a distinct evolutionary origin" (`alshayeb2022`). Inocles are giant plasmid-like circular elements of 395 kb with *Streptococcus* as a host bacterium, found in 74 percent of the population and in the oral cavity (`kiguchi2025`); the paper does not say they are of distinct origin or in archaea.
 
 ## How it reads under the hypothesis
 

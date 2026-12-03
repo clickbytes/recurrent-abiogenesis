@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 442, against 261, for 26, mixed 3** of 732 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 442, against 262, for 26, mixed 3** of 733 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -28,6 +28,7 @@ Across the whole history: **neutral 442, against 261, for 26, mixed 3** of 732 r
 - *(against)* R2's size and M3's size and signature HF are struck
 - *(neutral)* A script (`analysis/corrections_check.py`) asked Crossref and Europe PMC about every key the records cite
 - *(neutral)* Seven clues found on abstracts were read against the open full texts of their sources (3.5, 4.4, 4.5, 4.9, 8.5, 10.5, 11.5;
+- *(against)* Clue 4.5 is corrected:
 
 ### Version 5.201
 
