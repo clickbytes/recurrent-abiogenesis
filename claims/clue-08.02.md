@@ -39,3 +39,5 @@ Compared in version 5.24 with the abstract of `blount2018`. Found: repeated evol
 It ends as a clue for beginnings unless a recurrence of a hereditary system, and not of a trait inside one genealogy, is shown.
 
 **Version 5.143:** the clue was regraded from A1 to A0. It does not meet the condition of the grade it held, and this section says what it bears on.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `sage2011` and `blount2018` are not open (not in PMC; publisher pages 403). Abstract level or not compared. The mark stays *found in part*.

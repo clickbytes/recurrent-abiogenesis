@@ -38,3 +38,5 @@ Compared in version 5.24 with the abstracts of `nowack2008` and `coale2024`. Fou
 ## What would end it
 
 It carries no weight to lose: these are mergers of lineages that exist (question Q-034).
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `nowack2008` and `coale2024` are not open (not in PMC; the publisher's page gave a stub). The name of the alga cannot be checked. The mark stays *found in part*.

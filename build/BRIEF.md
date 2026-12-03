@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 452, against 264, for 26, mixed 3** of 745 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 453, against 264, for 26, mixed 3** of 746 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -41,6 +41,7 @@ Across the whole history: **neutral 452, against 264, for 26, mixed 3** of 745 r
 - *(against)* Clue 11.4 is qualified:
 - *(neutral)* Eleven clues found in part were read against the full texts that are open (1.1, 3.1, 3.2, 3.3, 3.4, 4.10, 6.1 to 6.5;
 - *(against)* Four clue wordings are struck or narrowed to their sources:
+- *(neutral)* Ten more clues found in part were read against the full texts that are open (8.1, 8.2, 8.3, 9.1, 10.7, 11.1, 11.2, 11.7, 12.2, 12.7;
 
 ### Version 5.201
 

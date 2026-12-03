@@ -40,3 +40,5 @@ Not compared: `hume2019` carries no reading level and no text of it is held.
 As a clue for beginnings it ends on its own standard explanation: both birds descend from one parent population that survived.
 
 **Version 5.137:** met, on its source's own account that the atoll was colonised again from a population that survived. The clue was regraded from B1 to B0.
+
+**Read in full on 3 December 2026 (task T-0209; a marking pass that does not correct).** `hume2019` is not open (no Europe PMC record; the publisher's page answered 403). Abstract level only. The mark stays *found in part*.

@@ -66,6 +66,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (163)
 
+- [**T-0337**](tasks/T-0337.md) [data] Correct clues 10.7, 11.1, 11.2, 11.7 and 12.2 where their wording goes beyond their full texts
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
@@ -119,7 +120,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0215**](tasks/T-0215.md) [data] The first proposal for telling three kinds of slowness apart
 - [**T-0213**](tasks/T-0213.md) [data] The reply to the criticism of the formal test
 - [**T-0210**](tasks/T-0210.md) [data] Twelve clues were compared with nothing
-- [**T-0209**](tasks/T-0209.md) [data] Thirty-five clues are found in part
 - [**T-0208**](tasks/T-0208.md) [data] Conjectures and questions
 - [**T-0207**](tasks/T-0207.md) [data] The comparison is one reader's, made once
 - [**T-0203**](tasks/T-0203.md) [data] The reports this pass could not find by its method
@@ -230,4 +230,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 75 done, 2 dropped, 48 superseded.
+Not listed: 76 done, 2 dropped, 48 superseded.
