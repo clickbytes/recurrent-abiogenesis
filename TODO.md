@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-151 open: 21 decide, 17 blocked, 113 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+150 open: 21 decide, 17 blocked, 112 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -56,12 +56,11 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (113)
+## Work that can be done (112)
 
 - [**T-0352**](tasks/T-0352.md) [data] The check of the figures a clue quotes finds a figure anywhere its digits stand, also inside a longer number
 - [**T-0351**](tasks/T-0351.md) [data] The human origin of HDV is counted as a closed case and no source read says it was refuted
 - [**T-0348**](tasks/T-0348.md) [data] Section 10.3 says the later criticism of the formal test is not answered by the reply; the later papers answer it
-- [**T-0347**](tasks/T-0347.md) [data] Section 4.1 gives a cause for the result of 1996 in cells that its source does not give
 - [**T-0346**](tasks/T-0346.md) [data] The certainty of a clue has never been read against its condition
 - [**T-0345**](tasks/T-0345.md) [data] Whether the kill criterion of register record R5 is met by the expression of concern
 - [**T-0344**](tasks/T-0344.md) [data] Read the cited sources for which a second route answered
@@ -172,4 +171,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 140 done, 5 dropped, 58 superseded.
+Not listed: 141 done, 5 dropped, 58 superseded.
