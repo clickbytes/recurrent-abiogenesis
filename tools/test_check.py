@@ -282,7 +282,7 @@ CASES = [
          find="\nstatement: ", repl="\nstatement: found\nwas: ",
          says="R3.md gives its level and its signatures as 'found' and cites no source"),
     dict(check="statement", rel="manuscript/EXPECT.json",
-         find='"differs": 1', repl='"differs": 2',
+         find='"not found": 1', repl='"not found": 2',
          says="for the records, EXPECT.json says"),
     # Version 5.34: the same rule for the 52 entries of the index of objects. An entry known
     # only from a register record can only be `not compared`, and an entry placed on a step

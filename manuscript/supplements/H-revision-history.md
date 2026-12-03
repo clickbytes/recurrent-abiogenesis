@@ -8,6 +8,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.201
+
+| Change | Cut |
+| --- | --- |
+| **Record P2 (ambiviruses) no longer carries the host-unknown flag HU.** Version 5.33 found that the record said no replicative host was demonstrated while the title and abstract of its own source report replication in fungi, marked it `differs` and left it uncorrected because the pass that marks does not correct. This pass corrects it, on the abstract alone: the flag is struck and the signatures are NC and MI. Seven of the sixteen natural records carried HU and now six do. The statement of the record moves from `differs` to `found in part`, since its size of 1.5 to 5 kb and its level are still not in the abstract; the records found in part are 12 and those that differ 0. The full text was not read, so whether replication is shown for every member of the group is not known. Task T-0184 closed | against |
+| Record R1 (viroids) stays `not found`: its source is a review of the origin of viroids and holds neither the size nor the level, so a correction needs a source that states them, which has not been found. Left as T-0183 | neutral |
+
 #### Version 5.200
 
 | Change | Cut |
