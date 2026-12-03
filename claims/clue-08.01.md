@@ -15,7 +15,7 @@ sources:
 
 ## What was observed
 
-A rail from Madagascar colonised Aldabra and became flightless. The atoll was submerged about 136,000 years ago and everything on it died. The same rail colonised it again and became flightless again.
+A rail from Madagascar colonised Aldabra and became flightless. ~~The atoll was submerged about 136,000 years ago and everything on it died. The same rail colonised it again and became flightless again.~~ **Corrected in version 5.203 (task T-0353):** The atoll was submerged, and its rail with the rest of its fauna was lost; the announcement of the paper by its first author's university puts this about 136,000 years ago, and the paper itself was not reached. A rail of the same family colonised it again, most likely from Madagascar by the abstract, and became flightless again.
 
 ## How it reads under the hypothesis
 

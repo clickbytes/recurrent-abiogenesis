@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, about 89 percent show no detectable sequence similarity to any known viroid-like agent. They fall into ~~more than 4,400 clusters at 90 percent identity~~ 4,409 species-level clusters (abstract of `lee2023`; the body gives 4,823 clusters at 90 percent average nucleotide identity for the combined data), and no tree joining the clusters was built.
+Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, ~~about 89 percent show no detectable sequence similarity to any known viroid-like agent.~~ **Corrected in version 5.203 (task T-0353):** 10,181 show no detectable sequence similarity to known viroids, which is 89.5 percent by this paper's division. They fall into ~~more than 4,400 clusters at 90 percent identity~~ 4,409 species-level clusters (abstract of `lee2023`; the body gives 4,823 clusters at 90 percent average nucleotide identity for the combined data), and no tree joining the clusters was built.
 
 ## How it reads under the hypothesis
 

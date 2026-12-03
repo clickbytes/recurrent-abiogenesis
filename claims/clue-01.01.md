@@ -15,7 +15,7 @@ sources:
 
 ## What was observed
 
-Tryptophan and other aromatic amino acids formed without life about 175 m below the sea floor in the Atlantis Massif.
+Tryptophan and other aromatic amino acids formed without life ~~about 175 m~~ **Corrected in version 5.203 (task T-0353):** 173.15 m, the depth the paper gives, below the sea floor in the Atlantis Massif.
 
 ## How it reads under the hypothesis
 

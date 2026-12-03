@@ -16,7 +16,7 @@ Lines 1 and 2 contain no discriminating clue at all, by our own grading; since v
 The seven clues that carry most weight:
 
 1. **Prions evolve without nucleic acid (3.1).** A second carrier of heredity exists, and new strains arise de novo in cell-free systems.
-2. **Obelisks have no detectable relatives (3.3).** A class of replicators of unknown origin lives in the human body, in the ocean and in geothermal hot springs, and was unknown until 2024.
+2. **Obelisks have no detectable relatives (3.3).** A class of replicators of unknown origin lives in the human body, ~~in the ocean~~ and in geothermal hot springs, ~~and was unknown until 2024.~~ and was first described in 2024. **[Corrected in version 5.203, task T-0353:** the ocean rested on a survey this paper cites from no source and never read; *unknown* is true of the description, not of the molecules in older data.**]**
 3. **Sequencing is blind to most alternatives (6.1).** For every class of possible life except two polymers of one handedness, the search effort is close to zero.
 4. **A changed code isolates completely (6.5).** An engineered bacterium with a swapped code neither exchanges genes nor is infected, which is what an undetectable neighbour would look like.
 5. **Bacterial clocks have no calibration of their own (10.2).** For most microbes and all replicators, no age has ever been measured.
