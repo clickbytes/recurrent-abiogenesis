@@ -90,6 +90,8 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           name: draft
+          # A draft is for looking at while the pass is open; the release keeps what is kept.
+          retention-days: 14
           path: |
             dist/
             site/
@@ -98,7 +100,7 @@ jobs:
       # Only for a pull request into the main branch: what merging it would do.
       # A refusal fails the job, so that the merge is not made by mistake.
       - name: What merging this would release
-        if: ${{ github.event_name == 'pull_request' && (github.base_ref == 'master' || github.base_ref == 'main') }}
+        if: ${{ github.event_name == 'pull_request' && github.base_ref == 'main' }}
         run: |
           VERSION=$(python tools/release.py --version)
           if OUTCOME=$(python tools/release.py --decide); then
