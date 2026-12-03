@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 466, against 271, for 27, mixed 3** of 767 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 467, against 271, for 27, mixed 3** of 768 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -31,6 +31,7 @@ Across the whole history: **neutral 466, against 271, for 27, mixed 3** of 767 r
 - *(neutral)* All seventeen proposals that the virus lists name for a species leaving a placement have been read; fourteen had not been fetched
 - *(against)* The sources behind five of the closed cases of Supplement D.5 were read as far as they could be reached, and four of the rows say something their sources, as read, do not
 - *(neutral)* The figures fifteen clues quote were looked for in the full texts of their sources
+- *(neutral)* Fifteen cited sources that this repository held only as abstracts were read in their texts, through a second route
 
 ### Version 5.202
 

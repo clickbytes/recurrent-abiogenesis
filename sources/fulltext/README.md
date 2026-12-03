@@ -86,3 +86,29 @@ The file of `gutekunst2018` is the text layer of the publisher's PDF, `https://n
 | `zheludev2024` | the authors' manuscript at PubMed Central | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11949080&rettype=xml` | 315,897 | `67907da6951816bcd8975a50173680e6791bb08a086f5b9915052f8da7d9b31f` | the licence for text mining |
 | `baezortega2019` | the authors' manuscript at PubMed Central | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7116271&rettype=xml` | 117,203 | `7ae87eb791395912ac612373ff9a7f5d315431666fe08456e6df706fcd282b23` | a licence for text mining under the copyright law of the United Kingdom |
 | `sanjuan2010` | the page of the article at PubMed Central | `https://pmc.ncbi.nlm.nih.gov/articles/PMC2937809/` | 350,122 | `3fabe3596d27f09eec67290840ab50e4c8ec6dea05a49626186ae865088ee60a` | no licence statement found |
+
+**Held from the second routes (version 5.203, task T-0344).** The text layer of an open article, taken with `pdftotext` on 3 December 2026; the PDF is not kept.
+
+| File | From | PDF bytes | PDF SHA-256 | Licence in the file |
+| --- | --- | --- | --- | --- |
+| `haas2024-text.txt` | `https://www.nature.com/articles/s43247-023-01192-8.pdf` | 3,349,178 | `b4610f5359f484d58fc44bb8602958c79aebc0f66d09e5f45436a88939462bfe` | CC BY 4.0 |
+| `yarus2009-text.txt` | `https://link.springer.com/content/pdf/10.1007/s00239-009-9270-1.pdf` | 10,375,382 | `c0bc79edf203cc642a892471bb288236d101ca4089e1b50359dc182b67d24135` | CC BY-NC (the Springer open access licence of 2009) |
+
+**Read through a second route and not kept (version 5.203).** Reached by a reading agent on 3 December 2026 and read against the clues and records that cite each; every quotation was compared by script with the text extracted. A preprint or an authors' manuscript is named as that.
+
+| Entry | What it is | Address | Bytes | SHA-256 | Licence |
+| --- | --- | --- | --- | --- | --- |
+| `aguerayarcas2024` | the preprint, arXiv v1, not a journal article | `https://arxiv.org/pdf/2406.19108` | 1,220,590 | `13a775cefdadd883618a8433b60fb99a195257736769d243bb978aec3eca55b8` | no licence stated in the file |
+| `bos2014` | the authors' manuscript at PubMed Central (NIHMS713548), not the published article | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4550673` | 72,564 | `c07b1b814047cdca3910e65a77eb0674364709ffacdce42b4b79685036f23add` | the licence for text mining |
+| `fontana1998` | the interim report of the institute (IR-98-039, April 1998), a preprint of the paper, not the printed article | `https://pure.iiasa.ac.at/id/eprint/5609/1/IR-98-039.pdf` | 906,504 | `a49491a5687590e0f40b7ada79ec7f2fa1ab93357edad977b27ae0987ecb60ce` | no licence stated in the file |
+| `kipping2025` | the preprint, arXiv v1, not the journal article | `https://arxiv.org/pdf/2504.05993` | 426,248 | `fe8520f04732b7ce3502cd72446fabb363578dacd86ef2cdd3a850f1a6ca4f7a` | no licence stated in the file |
+| `koonin2009` | the author's arXiv version (v2, 2008), not the journal article | `https://arxiv.org/pdf/0807.4749` | 395,996 | `2913a51820b00a3144a45875cbd07c8a72ccbc8ff0021a1f64a553776f626cb0` | no licence stated in the file |
+| `krupovic2017` | the article as PubMed Central serves it | `https://pmc.ncbi.nlm.nih.gov/articles/PMC5373398/` | 332,735 | `6f824ebf830dbd56b51ceb760a20e6db4e63e5f0b915b46be834191d35829b4e` | only "Freely available online through the PNAS open access option", which is not a licence |
+| `krupovic2019` | the authors' manuscript at HAL, not the printed article | `https://pasteur.hal.science/pasteur-02557191v1/file/Krupovic_NRMICRO-19-022_MS_v3_clean.pdf` | 2,226,636 | `abc7d135a10f524487dde80f98135f6285e917a185d0f674ac53ab48ccbf8314` | no licence stated in the file |
+| `li2010` | the authors' manuscript at PubMed Central (NIHMS174369), not the published article | `https://pmc.ncbi.nlm.nih.gov/articles/PMC2848070/` | 145,759 | `984a5284b0e2073d4411ff92c3e63ae884668f1e693b6411a815ef1e091af027` | no licence stated in the file |
+| `ling2025` | the authors' manuscript at PubMed Central (NIHMS2102194), whose title is not the one this entry gives | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12509285` | 117,461 | `f8b471af1675264203f442cafce3d7ba8be7ff15ddb3061ab1241b087cef8d7c` | the licence for text mining |
+| `nyerges2023` | the authors' manuscript at PubMed Central (NIHMS1894632), not the published article | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10151025` | 198,617 | `bdc3db40b4b8298ca1f5cd3ff725f8f0ed7aa93e7fd321ca445c1e64d96027c6` | the licence for text mining |
+| `vetsigian2006` | the preprint, arXiv v1 of 22 May 2006, not the article | `https://arxiv.org/pdf/q-bio/0605036` | 297,946 | `dc437517b8c0c69560f60af738de8f95412c0671fa4e8e03730f072bd4ac2228` | no licence stated in the file |
+| `webb2009` | the authors' manuscript at PubMed Central (NIHMS308050), main text only | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3159031` | 18,306 | `e17bd06f031d57d2ebb28c11f18db6b2810ef3f26fdb82695919ed5d522dacad` | the licence for text mining |
+| `zetabetaviroid2026` | the preprint, bioRxiv, posted 19 September 2026 | `https://www.biorxiv.org/content/biorxiv/early/2026/09/19/2026.09.16.752053.full.pdf` | 3,518,341 | `74f7f495a19db42d14bdd90d7d476c0e7e76e4b05df22f34e794dbaa6c4ee896` | all rights reserved, no reuse without permission |
+

@@ -34,6 +34,8 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power ~~**1**
 
 Compared in version 5.24 with the abstract of `yarus2009`: "a highly robust connection between amino acids and cognate coding triplets within their RNA binding sites".
 
+**Read against its text on 3 December 2026 (version 5.203, task T-0344; a pass that marks and does not correct).** `koonin2009` was reached as the author's arXiv version, and `yarus2009` as the published article, whose text layer is held. Both hold the statement. `yarus2009`: "Nucleotides essential to amino acid binding function include an unlikely number of cognate coding triplets", and for which amino acids: "There now appears to be no amino acid associated with its codons only; either sites contain anticodons only (His, Phe, Trp, Tyr), or they contain both kinds of triplet (Arg, Ile)". So *their own codons* holds for two amino acids, and for glutamine the text finds no tendency. `koonin2009` reports the same experiments and qualifies them: "it appears that the aptamer experiments, although suggestive, fail to clinch the case for the stereochemical theory of the code". The mark stays *found*.
+
 ## What would end it
 
 It ends if the binding of amino acids to their own codons is not found again by others; the evidence is judged inconclusive.

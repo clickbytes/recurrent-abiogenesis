@@ -34,6 +34,8 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 
 Compared in version 5.24 with the abstract of `krupovic2017`. Found: virion proteins "evolved on about 20 independent occasions", with likely ancestors among cellular proteins in some cases. Not in the abstract: that some recruitments are described as relatively recent, and the three examples.
 
+**Read against its text on 3 December 2026 (version 5.203, task T-0344; a pass that marks and does not correct).** `krupovic2017` was reached as the article, from PubMed Central. The count is *about 20* in the abstract ("they evolved on about 20 independent occasions, and in some of these cases likely ancestors are identifiable") and *at least 20* in the significance statement. The clue says *several* where the source says *some* and *likely*. The recent recruitments are named: "some virion components have evolved rather recently, e.g., protease recruitment for the alphavirus capsids or the RING domain and cyclophilin exaptation". The match to cyclophilin is weak in the source's own words: "The match between the EBOV matrix protein and CypC was obtained with the low but significant Z score of 2.3". And for the largest class it says the ancestor may never be found: "we may never be able to pinpoint the exact family(ies) of cellular SJR proteins at the origin of the viral CPs with confidence". The mark stays *found in part*.
+
 ## What would end it
 
 As a clue for beginnings it ends on its own standard explanation: each such protein was taken from a host by a replicator that already existed, and the date is the particle's.
