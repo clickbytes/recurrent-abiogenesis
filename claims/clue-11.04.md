@@ -39,3 +39,5 @@ Compared in version 5.24 with the abstract of `vasas2015`. Found: sets of mutual
 ## What would end it
 
 It is a model result. It ends if a real network with covalent chemistry is shown to leave its steady state and pass the departure on.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `vasas2015` read in full: 'multiple attractors in an autocatalytic set that cannot be selected for' is in it. **'Cannot depart from the built-in steady state' is not in `vasas2015`;** it is in the abstract of `vasas2010` (full text not open: 'cannot substantially depart from the asymptotic steady-state solution already built-in'). And the paper's own conclusion is that networks with many autocatalytic cores in compartments can evolve. The clue's 'without ever evolving' therefore rests on the earlier paper's abstract and is qualified by the later paper's main result (task T-0335). The mark stays *found*.

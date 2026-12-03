@@ -38,3 +38,5 @@ Compared in version 5.69 with the abstract of `kretsch2025`. Found: structures o
 ## What would end it
 
 It ends when the cages are given an ordinary function in the cells that make them. It carries no weight to lose.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `kretsch2025` read in full: GOLLD and ROOL form RNA-only multimeric nanocages larger than the ribosome, encoded in bacterial prophages and phages, of unknown function; the structures are in vitro cryo-EM. OLE is a dimer with six protein partners and not a cage. `ling2025` was not read. The mark stays *found*.

@@ -37,3 +37,5 @@ Compared in version 5.24 with the abstract of `belilla2019`: "two physicochemica
 ## What would end it
 
 It ends if life is confirmed in those brines, or if the brines are shown to destroy the polymers in question.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `belilla2019` read in full: two physicochemical barriers (hyperacidity with salt saturation; chaotropic Mg and Ca brines), no 16S or 18S amplification and no enrichment from the Dallol dome and the Black and Yellow lakes. Life was detected at other sites of the area, dominated by ultrasmall archaea. The mark stays *found*.

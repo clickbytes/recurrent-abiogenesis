@@ -38,3 +38,5 @@ Compared in version 5.24 with the abstract of `liu2020`. Found: new self-replica
 ## What would end it
 
 It ends as a clue about nature if replicators of this kind arise only from building blocks designed to give them.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `liu2020` and `schaeffer2022` read in full: replicators arising from a mixture of interconverting molecules (a dynamic combinatorial library) and two different self-replicators emerging 'in a stochastic fashion' from a mixture of two synthetic molecules. The building blocks were synthetic and 'not selected for prebiotic relevance'; the source says self-replicators are generally 'unlikely to emerge spontaneously from simple starting materials', which the clue's 'common outcome of chemistry' does not. The mark stays *found*.

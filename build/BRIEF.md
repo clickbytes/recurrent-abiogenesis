@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 450, against 262, for 26, mixed 3** of 741 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 451, against 262, for 26, mixed 3** of 742 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -37,6 +37,7 @@ Across the whole history: **neutral 450, against 262, for 26, mixed 3** of 741 r
 - *(neutral)* Two simulation variants, predictions committed first (synthetic;
 - *(neutral)* Three Q-050 variants (`simulations/granule-growth-or-sorting/variants.py`;
 - *(neutral)* All 26 abstracts of the dsRNA query behind Q-027's second pass were read through (T-0146): none says that an RNA made by in vitro transcription was copied again;
+- *(neutral)* Ten more clues found on abstracts were read against open full texts (10.6, 11.4, 2.2, 2.3, 3.7, 4.6, 4.8, 5.3, 5.7, 12.4;
 
 ### Version 5.201
 

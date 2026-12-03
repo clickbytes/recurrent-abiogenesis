@@ -66,6 +66,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (164)
 
+- [**T-0335**](tasks/T-0335.md) [data] Qualify clue 11.4: the later paper's main result is that compartmentalised networks can evolve
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
@@ -185,7 +186,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0091**](tasks/T-0091.md) [data] The years of the HDV row (2018 to 2021)
 - [**T-0090**](tasks/T-0090.md) [data] The full texts
 - [**T-0087**](tasks/T-0087.md) [data] The pass that marks is owed for the five
-- [**T-0075**](tasks/T-0075.md) [data] Eighteen clues found on an abstract that cite an open full text
 - [**T-0071**](tasks/T-0071.md) [data] Questions with no measurement yet
 - [**T-0063**](tasks/T-0063.md) [data] Forty-six numbers of that manuscript are not in the source text that could be read
 - [**T-0062**](tasks/T-0062.md) [data] Five rows of the table in Q-036 rest on that manuscript's text
@@ -231,4 +231,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 72 done, 2 dropped, 48 superseded.
+Not listed: 73 done, 2 dropped, 48 superseded.

@@ -38,3 +38,5 @@ Compared in version 5.24 with the abstract of `glavin2025`: amino acids "includi
 It ends if the amino acids life uses are shown not to follow from the ones that form without life. Shared starting material does not give shared outcomes.
 
 **Version 5.146:** the clue was regraded from A1 to A0, because its text does not meet the condition of the grade it held. Its statement is unchanged.
+
+**Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `glavin2025` read in full: 14 of the 20 protein amino acids and all five canonical nucleobases; racemic alanine and aspartic acid 'within error indicates that the sample was pristine', beside an l-valine excess of about 34 percent in the same extract. 'Formed without life' is not stated in those words; the paper gives formation in a cold molecular cloud or the outer disk. The mark stays *found*.
