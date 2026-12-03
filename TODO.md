@@ -56,6 +56,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (127)
 
+- [**T-0344**](tasks/T-0344.md) [data] Read the cited sources for which a second route answered
 - [**T-0343**](tasks/T-0343.md) [data] Clue 7.1 states as observed what its source, read in full, says it infers
 - [**T-0342**](tasks/T-0342.md) [data] The check of the figures a clue quotes does not read the full texts held
 - [**T-0341**](tasks/T-0341.md) [data] The checksums pinned for the SRA toolkit and Infernal installers were never compared with published ones
@@ -177,11 +178,10 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0012**](tasks/T-0012.md) [data] The eight lineages with no relative
 - [**T-0011**](tasks/T-0011.md) [data] What the shared stretches are
 - [**T-0010**](tasks/T-0010.md) [data] Whether the share differs between groups of obelisks
-- [**T-0009**](tasks/T-0009.md) [data] Sources marked blocked after one route
 - [**T-0007**](tasks/T-0007.md) [data] The section What would end it of the clues is rendered by nothing
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 115 done, 5 dropped, 58 superseded.
+Not listed: 116 done, 5 dropped, 58 superseded.
