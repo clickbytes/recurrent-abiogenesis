@@ -39,3 +39,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 ## What would end it
 
 It ends for a family when sequences of the virus preserved in host genomes give an old date independently, which its standard explanation says has happened for some.
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `aiewsakun2016` and `ghafari2021` read in full: short-term rates 'much greater' than long-term ones (Discussion of `aiewsakun2016`), and the sarbecovirus ancestor dated about 21,000 years ago, 'nearly thirty times older than previous estimates' (abstract of `ghafari2021`). The clue's 'timescales shorter than from assuming viruses split when hosts split' restates a statement about rates. The mark stays *found*.

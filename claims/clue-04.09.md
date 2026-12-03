@@ -39,3 +39,5 @@ The earlier comparison, kept as it was written: Compared in version 5.24 with th
 ## What would end it
 
 It ends if the genes without relatives are shown to arise from the virus's own non-coding DNA: new genes inside a lineage that exists (question Q-035).
+
+**Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `legendre2018` (held) and `abrahao2018` read in full: ORFans in Pandoraviridae, the differences between two 96 percent identical genomes being mostly genes without known homologs, and the Tupanvirus translation apparatus with only the ribosome lacking, are in the abstracts. 'Nearly a full' is this clue's paraphrase of 'largest' and 'most complete'. The mark stays *found*.
