@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-150 open: 22 decide, 17 blocked, 111 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+147 open: 22 decide, 15 blocked, 110 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (22)
 
@@ -37,7 +37,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0028**](tasks/T-0028.md) [author] Whether the list is rendered into the paper
 - [**T-0021**](tasks/T-0021.md) [author] Its title
 
-## Blocked (17)
+## Blocked (15)
 
 - [**T-0356**](tasks/T-0356.md) [access] Three sources behind numbers of Section 25.2 were not reached
 - [**T-0349**](tasks/T-0349.md) [access] Six texts behind the closed cases of Supplement D.5, and one retraction notice, were not reached in full
@@ -46,8 +46,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0269**](tasks/T-0269.md) [access] Four full texts
 - [**T-0257**](tasks/T-0257.md) [access] Individual ancestry of the third product in Fig
 - [**T-0241**](tasks/T-0241.md) [data] The full-library check of SRR10059936
-- [**T-0194**](tasks/T-0194.md) [access] The full text of krupovic2019
-- [**T-0193**](tasks/T-0193.md) [access] The date of 1995 in clue 8.8
 - [**T-0164**](tasks/T-0164.md) [access] The second instance of step 2, GSE63586
 - [**T-0118**](tasks/T-0118.md) [data] The autopoiesis tradition is held as two abstracts
 - [**T-0116**](tasks/T-0116.md) [data] A control that covers the 3' end
@@ -57,10 +55,9 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (111)
+## Work that can be done (110)
 
 - [**T-0359**](tasks/T-0359.md) [data] Nine sources were reached and their reading level is below full text; no record says they were read through
-- [**T-0357**](tasks/T-0357.md) [data] Full review of 3 December 2026: what the records, the tools and the pipeline say of one another
 - [**T-0352**](tasks/T-0352.md) [data] The check of the figures a clue quotes finds a figure anywhere its digits stand, also inside a longer number
 - [**T-0346**](tasks/T-0346.md) [data] The certainty of a clue has never been read against its condition
 - [**T-0345**](tasks/T-0345.md) [data] Whether the kill criterion of register record R5 is met by the expression of concern
@@ -171,4 +168,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 144 done, 5 dropped, 58 superseded.
+Not listed: 147 done, 5 dropped, 58 superseded.
