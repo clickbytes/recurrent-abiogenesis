@@ -4633,11 +4633,11 @@ None could bound one event per litre-year at any efficiency. The surveys of unas
 
 | Half-life held | after 1 hour | 24 hours | 7 days | 30 days | a year |
 | --- | --- | --- | --- | --- | --- |
-| natural water, 5.72 h | 0.942 | 0.325 | 0.0491 | 0.0115 | 0.000942 |
-| diluted, 18.71 h | 0.982 | 0.662 | 0.16 | 0.0375 | 0.00308 |
-| artificial, 30.70 h | 0.989 | 0.772 | 0.258 | 0.0615 | 0.00506 |
+| 50 percent natural seawater, 5.72 h | 0.942 | 0.325 | 0.0491 | 0.0115 | 0.000942 |
+| seawater diluted to 1 percent, 18.71 h | 0.982 | 0.662 | 0.16 | 0.0375 | 0.00308 |
+| artificial seawater, 30.70 h | 0.989 | 0.772 | 0.258 | 0.0615 | 0.00506 |
 
-So a chamber left for years and opened once has, for anything unmaintained, a *q* of about 0.001 to 0.005, not zero. That is still small: step 10 as written can find a lineage that keeps itself going, and can bound very little about products that do not, and a product made at the start of the wait is gone. The media are named here as the table above names them; their names in the source's Table 1 are the item of T-0298.
+So a chamber left for years and opened once has, for anything unmaintained, a *q* of about 0.001 to 0.005, not zero. That is still small: step 10 as written can find a lineage that keeps itself going, and can bound very little about products that do not, and a product made at the start of the wait is gone. **Media, corrected in version 5.202 (T-0298):** In the source's Table 1 (Endo et al. 2025, 22 C in the light) the three media are half-strength natural seawater (5.72 h), seawater diluted to 1 percent (18.71 h) and artificial seawater (30.70 h); the first table above name them as the audit of version 2.6 did, natural, diluted and artificial water, which is the older and less exact wording.
 
 **Said at the merge of 2 December 2026 (version 5.195), and not repaired here.** This section was written in version 5.156 on a line that did not hold the correction of 1 December above. The table is the share left of a product made at one moment and sampled that long afterwards. For products released at times spread evenly over the wait, the share left on average is (1 − e^(−λT))/(λT): 0.049 for the 5.72-hour half-life at weekly sampling, the correction's figure, where the table's row gives 1.44e-09; for a wait of a year it is about 0.0009. *Zero for every purpose* is therefore too strong as it stands: it holds for a product made at the start of the wait and not for one made near its end. **A correction owed, in a pass of its own.**
 
@@ -5430,9 +5430,11 @@ The author decided on 1 December 2026 to leave open whether Line 11 asserts inca
 | diluted, 18.71 h | 18.7 h | 62.2 h | 124.3 h | 186.5 h |
 | artificial, 30.70 h | 30.7 h | 102.0 h | 204.0 h | 305.9 h |
 
+**Media, corrected in version 5.202 (T-0298):** In the source's Table 1 (Endo et al. 2025, 22 C in the light) the three media are half-strength natural seawater (5.72 h), seawater diluted to 1 percent (18.71 h) and artificial seawater (30.70 h); the table above name them as the audit of version 2.6 did, natural, diluted and artificial water, which is the older and less exact wording.
+
 So in water, at the loss rates held, a line of unmaintained units cannot wait longer than 5.7 hours between copyings if each leaves two, nor longer than about 13 days if each leaves a thousand. A thing said to copy itself once in years is either maintained, which puts it past formation on the axis of D-0030, or is in a setting whose loss is slower by orders of magnitude than any measured here. No half-life is held for such a setting.
 
-**The ceiling on *q*.** Written into Q-026 in the same version, with the table: for an unmaintained product in natural water the chance of still being there is 0.0546 after a day and 1.44e-09 after a week, and that is the most any search sampling at that interval can detect.
+**The ceiling on *q*.** Written into Q-026 in the same version, with the table: **Corrected in version 5.202 (T-0299):** those are the shares left of a product made at one moment, in 50 percent natural seawater; for products released at times spread evenly through the wait the share left is 0.325 after a day and 0.0491 after a week (`mean_remaining` in `analysis/exposure.py`), and about 0.001 after a year. The ceiling is a ceiling and not zero.
 
 **What neither does.** Tell removal from incapacity, which is this question. Both are consequences of the loss rate whichever reading is right, **(corrected in version 5.156.1: the three half-lives were found in the full text of their source in version 5.35)**.
 
