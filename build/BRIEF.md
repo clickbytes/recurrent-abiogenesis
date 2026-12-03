@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 470, against 275, for 28, mixed 3** of 776 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 470, against 276, for 28, mixed 3** of 777 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -40,6 +40,7 @@ Across the whole history: **neutral 470, against 275, for 28, mixed 3** of 776 r
 - *(against)* The closed cases of Supplement D.5 say what their sources say
 - *(against)* Section 4.1 gives the reason the authors of 1996 gave, and their judgement against this paper
 - *(neutral)* Section 10.3 says that the later criticism of the formal test of common ancestry answers its author's reply
+- *(against)* Clue 10.5 no longer reads the lentiviruses for the hypothesis
 
 ### Version 5.202
 

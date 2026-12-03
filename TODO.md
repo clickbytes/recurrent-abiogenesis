@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-149 open: 21 decide, 17 blocked, 111 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+148 open: 21 decide, 17 blocked, 110 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -56,7 +56,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (111)
+## Work that can be done (110)
 
 - [**T-0352**](tasks/T-0352.md) [data] The check of the figures a clue quotes finds a figure anywhere its digits stand, also inside a longer number
 - [**T-0351**](tasks/T-0351.md) [data] The human origin of HDV is counted as a closed case and no source read says it was refuted
@@ -116,7 +116,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0158**](tasks/T-0158.md) [data] Q-047's worry about step 1 is a worry
 - [**T-0154**](tasks/T-0154.md) [data] The species with no realm are mostly satellites and the Baculoviridae
 - [**T-0153**](tasks/T-0153.md) [data] One catalogue, one domain
-- [**T-0148**](tasks/T-0148.md) [data] Direction of the lentivirus case
 - [**T-0145**](tasks/T-0145.md) [data] The sizes of the byproducts are the measurement Q-027 and Q-016 both need
 - [**T-0141**](tasks/T-0141.md) [data] The full texts of the hammerhead and biotin papers
 - [**T-0140**](tasks/T-0140.md) [data] The search was six queries of one service, and the two papers of 2026 it returned were known by title only
@@ -170,4 +169,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 142 done, 5 dropped, 58 superseded.
+Not listed: 143 done, 5 dropped, 58 superseded.

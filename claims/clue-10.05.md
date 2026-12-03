@@ -20,7 +20,7 @@ Calibrations on dated samples give virus timescales much shorter than those obta
 
 ## How it reads under the hypothesis
 
-The old dates of viruses depend on an assumption of co-divergence.
+~~The old dates of viruses depend on an assumption of co-divergence.~~ **Corrected in version 5.203 (task T-0148):** The old dates of viruses are held to depend on an assumption of co-divergence. For the one family the source names, the lentiviruses, that reading fails: the old date comes from copies of the virus preserved in host genomes, and the source calls the young date from dated samples the biased one. The reading stands, if at all, for families with no such copies.
 
 ## The standard explanation
 
