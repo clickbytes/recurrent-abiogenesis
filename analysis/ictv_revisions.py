@@ -11,6 +11,8 @@ They are not committed (11 MB); their names, sources and SHA-256 sums are in LIS
     python analysis/ictv_revisions.py DIR              computes from them
     python analysis/ictv_revisions.py --self-test      runs constructed cases, labelled as such
     python analysis/ictv_revisions.py --unplaced DIR   the report of question Q-043
+    python analysis/ictv_revisions.py --unplaced-species DIR [OUT.tsv]
+                                                       the fate of each species unplaced at a rank, by species
     python analysis/ictv_revisions.py --leaving DIR [OUT.tsv]
                                                        every species that had a taxon at a rank and has none
                                                        in the next list, by name, with the change and the
@@ -424,6 +426,11 @@ def unplaced_self_test():
         ("synthetic: a species that had a realm and has none is listed, by its earlier name, through a rename",
          placed_to_unplaced({"a": L("R1", "F1"), "old": L("R1", "F2"), "gone": L("R1", "F3")},
                             {"a": L("R1", "F1"), "new": L("", "F2")}, {"old": "new"}, "realm") == ["old"]),
+        ("synthetic: fates by species: placed, still unplaced, not followed",
+         unplaced_fates(second, {"a": L("R1", "F1"), "b": L("", "Pospiviroidae"), "d": L("R2", "F3")}, {}, "realm")
+         == [("b", "still unplaced", "", ""), ("c", "not followed", "", ""), ("d", "placed", "", "R2")]),
+        ("synthetic: a renamed unplaced species is followed to its new name",
+         unplaced_fates(second, {"c2": L("R1", "F2")}, {"c": "c2"}, "realm")[1] == ("c", "placed", "c2", "R1")),
         ("synthetic: the two columns are found under the heading of 2015 and under that of 2017",
          change_columns(["Species", "Last Change", "MSL of Last Change", "Proposal", "Taxon History URL"]) == (1, 3)
          and change_columns(["Species", "Last Change", "MSL of Last Change", "Proposal for Last Change "]) == (1, 3)
@@ -578,6 +585,88 @@ def leaving_report(d, out_path=None):
     return 0
 
 
+def unplaced_fates(before, after, renames, rank):
+    """One row per species unplaced at `rank` in `before`: (species, fate, name in `after`, taxon at the rank in `after`).
+
+    fate is 'still unplaced', 'placed' or 'not followed' (the name is not in `after` and no table of renames
+    gives one: abolished, or renamed without an entry; the lists do not say which).
+    """
+    rows = []
+    for s in sorted(before):
+        if before[s][rank]:
+            continue
+        t = renames_target(s, renames)
+        if t not in after:
+            rows.append((s, "not followed", "", ""))
+        elif after[t][rank]:
+            rows.append((s, "placed", t if t != s else "", after[t][rank]))
+        else:
+            rows.append((s, "still unplaced", t if t != s else "", ""))
+    return rows
+
+
+def unplaced_species_report(d, out_path=None):
+    """Q-043 by species: the unplaced count per release and the fate of every unplaced species, pair by pair."""
+    lists = []
+    for label, name, sha in LISTS:
+        path = os.path.join(d, name)
+        got = hashlib.sha256(open(path, "rb").read()).hexdigest()
+        if got != sha:
+            raise SystemExit("%s: SHA-256 %s, expected %s" % (name, got, sha))
+        lineage, renames = load(path)
+        lists.append((label, lineage, renames))
+    print("Fate of each species unplaced at a rank, by species: ICTV master species lists, %s to %s (Q-043)"
+          % (lists[0][0], lists[-1][0]))
+    print("Unplaced at a rank = no taxon at that rank, for a rank at least one species holds in that list.")
+    print("Fates: placed (has a taxon at the rank in the next list), still unplaced, not followed (name absent from the")
+    print("next list and in no table of renames: abolished or renamed untabled; the lists do not say which).")
+    print("The last list has no next list, so its unplaced species have no fate.")
+    print("\nUnplaced per release: species with no taxon at the rank / all species")
+    for label, lineage, _ in lists:
+        cells = ["%s %d/%d" % (rank[:3], g, n) for rank, (g, n, _sm) in unplaced_by_rank(lineage).items()]
+        print("  %-5s %s" % (label, " | ".join(cells) or "no rank above the family exists"))
+    rows = []
+    mismatch = 0
+    print("\nPer pair and rank: unplaced in the earlier list = placed + still unplaced + not followed")
+    for (la, before, _), (lb, after, ren) in zip(lists, lists[1:]):
+        cells = []
+        for rank in unplaced_by_rank(before):
+            fates = unplaced_fates(before, after, ren, rank)
+            count = Counter(f[1] for f in fates)
+            still, placed, lost = fate_of_unplaced(before, after, ren, rank)
+            if (count["still unplaced"], count["placed"], count["not followed"]) != (still, placed, lost):
+                mismatch += 1
+            cells.append("%s %d = %d + %d + %d" % (rank[:3], len(fates), count["placed"], count["still unplaced"],
+                                                   count["not followed"]))
+            rows.extend((la, lb, rank, f[0], f[1], f[2], f[3]) for f in fates)
+        print("  %-5s>%-5s %s" % (la, lb, " | ".join(cells)))
+    print("\nAgreement with fate_of_unplaced, the function of the aggregate report: %s" % (
+        "all pairs and ranks agree" if not mismatch else "%d pair-rank cells DISAGREE" % mismatch))
+    print("\nSpecies unplaced at the realm that were placed in the next list, by the realm they went to")
+    for (la, before, _), (lb, after, ren) in zip(lists, lists[1:]):
+        if "realm" not in unplaced_by_rank(before):
+            continue
+        went = Counter(r[6] for r in rows if (r[0], r[1], r[2]) == (la, lb, "realm") and r[4] == "placed")
+        print("  %-5s>%-5s %s" % (la, lb, ", ".join("%s %d" % kv for kv in went.most_common()) or "none"))
+    print("\nSpecies unplaced in the first list, under the same name in the last list (a name changed in between is not followed)")
+    first = lists[0][1]
+    for rank in unplaced_by_rank(first):
+        stay = [s for s, lin in first.items() if not lin[rank]]
+        alive = [s for s in stay if s in lists[-1][1]]
+        still = [s for s in alive if not lists[-1][1][s][rank]]
+        print("  %-7s %d unplaced in %s; %d of them under the same name in %s, of which %d unplaced there" % (
+            rank, len(stay), lists[0][0], len(alive), lists[-1][0], len(still)))
+    print("\nThe movements out of a placement into none, by species, are those of --leaving (placed-to-unplaced.tsv);")
+    print("this report lists the other direction and the species that stay. %d rows." % len(rows))
+    if out_path:
+        with io.open(out_path, "w", encoding="utf-8", newline="\n") as handle:
+            handle.write("from\tto\trank\tspecies unplaced at the rank in the earlier list\tfate\trenamed to\ttaxon at the rank in the later list\n")
+            for r in rows:
+                handle.write("\t".join(x.replace("\t", " ").replace("\n", " ") for x in r) + "\n")
+        print("The %d rows, one to a line, are written to %s" % (len(rows), os.path.basename(out_path)))
+    return 0
+
+
 def after_is_small(row):
     """Whether a listed movement is of a viroid or a deltavirus, by the family or genus it has in the later list."""
     return row[6] in SMALL_FAMILIES or row[7] in SMALL_GENERA
@@ -587,6 +676,9 @@ LABELS = [label for label, _, _ in LISTS]
 
 
 if __name__ == "__main__":
+    if "--unplaced-species" in sys.argv:
+        rest = sys.argv[sys.argv.index("--unplaced-species") + 1:]
+        sys.exit(unplaced_species_report(rest[0], rest[1] if len(rest) > 1 else None))
     if "--leaving" in sys.argv:
         rest = sys.argv[sys.argv.index("--leaving") + 1:]
         sys.exit(leaving_report(rest[0], rest[1] if len(rest) > 1 else None))
