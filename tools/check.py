@@ -360,15 +360,24 @@ def main():
                             % (len(records), len(natural), len(hu)))
             ok("counts", "; ".join(bits))
 
-    # prose
+    # prose. A phrase is looked for in what the paper says now, the struck passages taken out:
+    # every correction here strikes the old sentence and leaves it standing, so a phrase looked
+    # for in the whole text was found in its own strike-through. One was, from the regrading of
+    # clue 7.1 in version 5.203 until the review of 3 December 2026 (T-0357).
     phrases = []
     for block in expect.values():
         if isinstance(block, dict):
             phrases += block.get("phrases", [])
+    live = atoms.without_struck(man)
     for phrase in phrases:
-        if phrase not in man:
-            fail("prose", "the manuscript does not contain %r — a count changed "
-                          "without the sentence that quotes it" % phrase)
+        if phrase not in live:
+            if phrase in man:
+                fail("prose", "the manuscript holds %r only struck through — the sentence that "
+                              "quotes the count was corrected and manuscript/EXPECT.json still "
+                              "names the old one" % phrase)
+            else:
+                fail("prose", "the manuscript does not contain %r — a count changed "
+                              "without the sentence that quotes it" % phrase)
     if phrases and not failed("prose"):
         ok("prose", "all %d phrases that quote a count are present" % len(phrases))
 

@@ -92,6 +92,16 @@ def one_line(text, limit=240):
     return text[:limit - 1].rsplit(" ", 1)[0] + "…"
 
 
+# A struck passage, as every correction here leaves one: the old words between two pairs of tildes,
+# on one line. One pattern, used by the reading edition (tools/assemble.py) and by the validator.
+STRUCK = re.compile(r"~~(.+?)~~")
+
+
+def without_struck(text):
+    """The text with its struck passages taken out: what the paper says now."""
+    return STRUCK.sub("", text)
+
+
 def manuscript_text():
     """Every section and supplement, concatenated."""
     out = []

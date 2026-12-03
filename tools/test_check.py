@@ -100,6 +100,13 @@ CASES = [
          find="Twenty-five conjectures follow from the hypothesis",
          repl="Some conjectures follow from the hypothesis",
          says="Twenty-five conjectures"),
+    # The same sentence corrected as corrections are made here, struck and left standing: the
+    # phrase is still in the file and is no longer what the paper says.
+    dict(check="prose",
+         rel="manuscript/17-register-of-what-ifs.md",
+         find="Twenty-five conjectures follow from the hypothesis",
+         repl="~~Twenty-five conjectures follow from the hypothesis~~ Some conjectures follow from the hypothesis",
+         says="only struck through"),
     dict(check="refs",
          rel="decisions/D-0017.md",
          find="status: accepted", repl="status: accepted\nsupersedes: [D-9999]",
