@@ -64,6 +64,8 @@ The [supporting archive](archive/README.md) contains saved inputs and working to
 
 A calculation that starts several processes takes its pool from [polite.py](polite.py): low priority, the upper half of the logical processors, one worker pinned to each, so that the machine stays usable while it runs. [host_screen.py](host_screen.py) and [nested_split_half.py](nested_split_half.py) use it, and no result depends on it. `python analysis/polite.py --self-test` starts a real pool and two broken ones that must be caught; it is one of the suites of `python build.py --test`.
 
+The file the validator compares the bibliography with, `sources/abstracts/doi-check-DATE.json`, is made by [doi_snapshot.py](doi_snapshot.py): it asks Europe PMC for every DOI of `references.bib`, sends the DOI and nothing else, keeps the record whose DOI is the one asked for as it was returned, and lists the DOIs the service holds no record of. Input: `references.bib` and the service on the day of the run, which the file names. `python analysis/doi_snapshot.py --self-test` runs four constructed answers, labelled as such, and asks nothing. The first such file, of 1 December 2026, was made in a session and its script was not kept.
+
 For [Q-032 on mineral surface function](archive/mineral-function/README.md), run `python analysis/archive/mineral-function/compare.py` to reproduce both film-activity ratios from the authors' workbook.
 
 ## Re-running the satellite comparison
