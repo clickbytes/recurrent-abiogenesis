@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 326 of the 354 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 328 of the 354 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 73 |
+| `full text` | 74 |
 | `abstract` | 216 |
 | `search extract` | 13 |
-| `secondary` | 24 |
-| `unstated` | 28 |
+| `secondary` | 25 |
+| `unstated` | 26 |
 
 ## Entries
 
@@ -150,7 +150,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake `[search extract]`
 - **`haba2025`** — Haba, Y. et al. (2025). The genomic origin of the London Underground mosquito. (dagger)
 - **`hadland2025`** — Three eruptions at the Fagradalsfjall Volcano in Iceland show rapid and predictable microbial community establishment `[search extract]`
-- **`hajimorad2009`** — Hajimorad, M. R., Ghabrial, S. A. and Roossinck, M. J. (2009). De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts. Arch. Virol. 154, 137-140.
+- **`hajimorad2009`** — Hajimorad, M. R., Ghabrial, S. A. and Roossinck, M. J. (2009). De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts. Arch. Virol. 154, 137-140. `[full text]`
 - **`halfmann2012`** — Halfmann, R. et al. (2012). Prions are a common mechanism for phenotypic inheritance in wild yeasts. Nature 482, 363-368. (dagger) `[full text]`
 - **`harada2026`** — Harada, R. et al. (2026). Sukunaarchaeum mirabile and the limit of genome reduction. (dagger)
 - **`harris2003`** — The genetic core of the universal ancestor `[abstract]`
@@ -258,7 +258,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`meng2025`** — Meng, Y. et al. (2025). Prebiotic synthesis of organic molecules by microlightning in water microdroplets. Sci. Adv. 11, eadt8979. (dagger) `[full text]`
 - **`mercier2013`** — Mercier, R. et al. (2013). Excess membrane synthesis drives a primitive mode of cell proliferation. Cell 152, 997-1007. `[abstract]`
 - **`metzger2016`** — Metzger, M. J. et al. (2016). Widespread transmission of independent cancer lineages within multiple bivalve species. Nature 534, 705-709. `[abstract]`
-- **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)
+- **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger) `[secondary]`
 - **`miller2026`** — From rivers to the sea: a single gene assay for New Zealand freshwater eel eDNA monitoring `[abstract]`
 - **`miller1995`** — Boundaries of the {pSC101} minimal replicon are conditional `[abstract]`
 - **`mizuuchi2022`** — Mizuuchi, R. et al. (2022). Evolutionary transition from a single RNA replicator to a multiple replicator network. Nat. Commun. 13, 1460. `[full text]`
