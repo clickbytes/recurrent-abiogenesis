@@ -283,6 +283,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 
 ## 7. What needs the author, not more work
 
+- *(decide)* Tidying after the pause: the inventory of 3 December 2026, before anything is removed
 - *(decide)* The repository is public and holds no licence file, while CITATION.cff names CC-BY-4.0
 - *(decide)* A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI)
 - *(decide)* Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the
