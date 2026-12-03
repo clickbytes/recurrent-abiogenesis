@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-204 open: 39 decide, 16 blocked, 149 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+202 open: 39 decide, 16 blocked, 147 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (39)
 
@@ -73,7 +73,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (149)
+## Work that can be done (147)
 
 - [**T-0340**](tasks/T-0340.md) [data] The manuscript step of the build waits 28 seconds while using one second of processor
 - [**T-0339**](tasks/T-0339.md) [data] The order of the open work from 3 December 2026: lanes, waves and packages for agents (replaces T-0328)
@@ -119,7 +119,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0224**](tasks/T-0224.md) [data] 27 bibliography entries have no title, and 50 no reading level
 - [**T-0223**](tasks/T-0223.md) [data] legendre2018
 - [**T-0222**](tasks/T-0222.md) [data] Two works cited in Supplement K are not in the bibliography
-- [**T-0220**](tasks/T-0220.md) [data] Clues 3.3, 12.2 and 3.4 name a journal and a year as their source
 - [**T-0218**](tasks/T-0218.md) [data] Check the review's reading of rnatemplated2025
 - [**T-0217**](tasks/T-0217.md) [data] The slowest copying a setting allows, computed
 - [**T-0216**](tasks/T-0216.md) [data] The figures the assessment gives that its sources' abstracts do not hold
@@ -208,7 +207,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0027**](tasks/T-0027.md) [data] The supplements of both papers were not read
 - [**T-0026**](tasks/T-0026.md) [data] The fitted solubility
 - [**T-0025**](tasks/T-0025.md) [data] One operator
-- [**T-0023**](tasks/T-0023.md) [data] Sources for the three examples that justify the rule
 - [**T-0020**](tasks/T-0020.md) [data] A rate for the obelisks
 - [**T-0019**](tasks/T-0019.md) [data] A test with the power the prediction asked for
 - [**T-0018**](tasks/T-0018.md) [data] The organism the badly made test named
@@ -225,4 +223,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 83 done, 2 dropped, 49 superseded.
+Not listed: 85 done, 2 dropped, 49 superseded.

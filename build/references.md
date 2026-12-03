@@ -42,7 +42,6 @@ Reading level is how far this work read the source, not a property of the public
 - **`obeliskocean2025`** — Viroid-like obelisk agents are widespread in the ocean and exceed the abundance of RNA viruses in the prokaryotic fraction `[search extract]`
 - **`quantmeta2025`** — Development of a quantitative metagenomic approach to establish quantitative limits and its application to viruses `[secondary]`
 - **`lz2025`** — Dark matter search results from 4.2 tonne-years of exposure of the {LUX-ZEPLIN} experiment `[secondary]`
-- **`obeliskhotspring2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily `[full text]`
 - **`btn2026`** — Bivalve Transmissible Neoplasia Group, University of Cambridge: group web page `[secondary]`
 - **`pstvdpolii2026`** — Reorganizing the RNA polymerase II complex for replication of an infectious noncoding RNA in vivo `[secondary]`
 - **`ribozymeslinear2026`** — RNA viruses can exploit self-cleaving ribozymes for translation initiation `[secondary]`
@@ -331,6 +330,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`uetake2019`** — Bacterial community changes with granule size in cryoconite and their susceptibility to exogenous nutrients on NW Greenland glaciers `[abstract]`
 - **`uetake2019biorxiv`** — Bacterial community changes with cryoconite granule size and their susceptibility to exogenous nutrients on 10 glaciers in northwestern Greenland `[full text]`
 - **`uetake2016`** — Microbial community variation in cryoconite granules on Qaanaaq Glacier, NW Greenland `[full text]`
+- **`obeliskhotspring2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily `[full text]`
 - **`uwins1998`** — Novel nano-organisms from Australian sandstones `[full text]`
 - **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
 - **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger) `[abstract]`

@@ -11,7 +11,7 @@ no_conjecture_because: "A size and composition observation about the smallest RN
 introduced: v1.7-or-earlier
 cites: [sadiq2022]
 sources:
-  - "Virus Evolution 2022"
+  - "Sadiq et al. 2022"
 ---
 
 ## What was observed

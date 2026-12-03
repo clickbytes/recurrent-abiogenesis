@@ -542,6 +542,7 @@ One subsection per pass. The thematic sections below, H.1 onwards, hold the same
 | Change | Cut |
 | --- | --- |
 | **Section 9.1 went on saying that Line 6 carries two of the eight clues at the highest grade and is where the case is strongest; it carries none of the six.** Clue 6.5 was regraded to partly discriminating in version 5.143 and clue 6.1 in version 5.146, and Section 19 was corrected each time while this sentence was not. Struck and dated, and the words that the line is where the case is strongest are struck with it, since they stood on the count. Found through the generated list of gaps, whose entry in `manuscript/PRECISION.json` still quoted the struck *only 8*: the entry now quotes the live sentence. Task T-0338 closed | against |
+| **Clues 3.3, 12.2 and 3.4 named a journal and a year as their source; they name the authors now.** *Nature Communications 2026* is Urayama and others, and *Virus Evolution 2022* is Sadiq and others. The entry for the first had no authors at all: they are transcribed, with the volume, the article number and the PMID, from the record Europe PMC returned for its DOI on 3 December 2026, and the entry says they were not read from the article. No statement and no grade changes. Task T-0220 closed | neutral |
 
 #### Version 5.202
 

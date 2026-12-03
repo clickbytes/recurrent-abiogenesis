@@ -8,11 +8,12 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 454, against 266, for 26, mixed 3** of 749 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 455, against 266, for 26, mixed 3** of 750 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
 - *(against)* Section 9.1 went on saying that Line 6 carries two of the eight clues at the highest grade and is where the case is strongest; it carries none of the six
+- *(neutral)* Clues 3.3, 12.2 and 3.4 named a journal and a year as their source; they name the authors now
 
 ### Version 5.202
 
