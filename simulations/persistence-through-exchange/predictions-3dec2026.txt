@@ -1,0 +1,40 @@
+Predictions written 3 December 2026, before any run of the variant (T-0291).
+Time of writing: 3 December 2026, about 10:00 local. Committed alone, before the code.
+
+Variant: --told-error. Continuity is the only observation (label off, turnover
+0.03, as in --noisy-continuity). The watcher reports each interval with the
+errors p_miss_break and p_false_break of the existing model. New: the
+classifier is TOLD the false-break rate and the number of intervals, and uses a
+count rule instead of "any break means R":
+  R if the number of reported breaks >= k, k the smallest count with
+    P(Binomial(n_samples-1, p_false) >= k) <= 0.05;
+  P if the count is 0; otherwise "unresolved".
+Grid: p_false in {0, 0.005, 0.01, 0.02, 0.05, 0.1}, p_miss in {0, 0.1, 0.3, 0.5},
+n_samples in {3, 7, 13, 31}, 600 blind cases per cell, seed 20261202 (and
+20261203 as a check). Target as in the scenario: correct >= 80 percent and
+wrong <= 5 percent. "The classification is lost" at an error level = no
+n_samples in the grid reaches the target at that (p_miss, p_false).
+
+Expectations:
+V1. With the told classifier, wrong answers stay at or below 5 percent in every
+    cell with p_false <= 0.05 (the confident wrong answers of the naive rule
+    become "unresolved"). The naive rule had 8 to 22 percent wrong at 7 to 31
+    samples for p_false 0.02.
+V2. The classification is lost (no n_samples reaches the target) at
+    p_false = 0.05 for every p_miss, and at p_false = 0.1 for every p_miss.
+V3. At p_miss = 0 the classification is kept at p_false up to 0.02 and lost at
+    0.05, so the largest tolerable false-break rate per interval is between
+    0.02 and 0.05. At p_miss = 0.3 it is smaller: kept at 0.01, lost at 0.02.
+    At p_miss = 0.5 it is lost already at 0.02 and perhaps at 0.01.
+V4. The reason is arithmetic, not dynamics: a persisting object shows an
+    all-clear record with probability (1 - p_false)^(n_samples - 1), and a
+    replaced object shows about gap/interval + 1 true breaks, each missed with
+    p_miss, so the count rule needs the replaced object's true breaks to exceed
+    k. Correct answers will be limited by unresolved, not by wrong.
+V5. Another seed (20261203) moves any cell by about two percentage points
+    (sampling error of 600 cases), and changes no V2/V3 verdict except for a
+    cell within three points of the 80 percent line.
+
+What counts as a failure of the prediction: a cell with p_false <= 0.05 and wrong
+above 5 percent (V1), a design reaching the target at p_false >= 0.05 (V2), or
+the tolerable p_false at p_miss = 0 outside 0.02 to 0.05 (V3).

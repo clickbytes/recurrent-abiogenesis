@@ -1,0 +1,22 @@
+# model: fragment-inheritance
+# seed: 20261202
+# scenario_sha256: d8a7fdfe573e986455206bcfab391b84eaff542a29734f8f4109ac2c3e32d714
+# commit: 75b9b631ffb477182a542ff557e5b267c1cfcdfc
+# synthetic: True
+sd_measure,n_granules,classifier,n,correct,wrong,unresolved,reaches_target
+1.0,40,first,600,418,148,34,0
+1.0,40,corr,600,362,175,63,0
+1.0,40,aware,600,304,48,248,0
+1.0,40,corr+aware,600,118,4,478,0
+1.0,80,first,600,468,102,30,0
+1.0,80,corr,600,427,144,29,0
+1.0,80,aware,600,357,23,220,0
+1.0,80,corr+aware,600,199,3,398,0
+2.0,40,first,600,246,342,12,0
+2.0,40,corr,600,185,161,254,0
+2.0,40,aware,600,199,259,142,0
+2.0,40,corr+aware,600,4,9,587,0
+2.0,80,first,600,273,325,2,0
+2.0,80,corr,600,235,166,199,0
+2.0,80,aware,600,225,308,67,0
+2.0,80,corr+aware,600,9,5,586,0
