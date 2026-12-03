@@ -56,6 +56,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (127)
 
+- [**T-0342**](tasks/T-0342.md) [data] The check of the figures a clue quotes does not read the full texts held
 - [**T-0341**](tasks/T-0341.md) [data] The checksums pinned for the SRA toolkit and Infernal installers were never compared with published ones
 - [**T-0340**](tasks/T-0340.md) [data] The manuscript step of the build waits 28 seconds while using one second of processor
 - [**T-0339**](tasks/T-0339.md) [data] The order of the open work from 3 December 2026: lanes, waves and packages for agents (replaces T-0328)
@@ -107,7 +108,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0186**](tasks/T-0186.md) [data] to_html has no case for a fenced block, a blockquote or an image inside a record body
 - [**T-0185**](tasks/T-0185.md) [data] The print of the reading edition and the history were not looked at
 - [**T-0183**](tasks/T-0183.md) [data] Record R1 rests on a review that holds neither its size nor its level
-- [**T-0181**](tasks/T-0181.md) [data] Record M2's second source, salehiashtiani2006, has no abstract at Europe PMC under its title
 - [**T-0178**](tasks/T-0178.md) [data] Record L3 is compared with a passage that an entry's annotation quotes from a full text read in version 3.9
 - [**T-0177**](tasks/T-0177.md) [data] The Note of 18 register records and of conjecture W21 is rendered by nothing
 - [**T-0174**](tasks/T-0174.md) [data] The entries rest on the atlas and the track, and neither is a primary source
@@ -184,4 +184,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 113 done, 5 dropped, 58 superseded.
+Not listed: 114 done, 5 dropped, 58 superseded.
