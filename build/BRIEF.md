@@ -275,7 +275,9 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - *(decide)* Is this paper about new units of propagation, or about abiogenesis in the strong sense?
 - *(decide)* Does Line 11 assert incapacity or removal?
 - *(decide)* Is a field observation in this project's scope at all?
+- *(decide)* Whether the survey searched all 762 runs
 - *(decide)* Whether a mark should move a grade
+- *(decide)* The strongest case the records allow is written nowhere in the repository
 - *(decide)* Whether the construct belongs in the paper
 - *(decide)* Whether a figure this paper computed itself should be marked as such in the clue
 - *(decide)* Whether the decisions become a supplement of their own, as the questions now are
@@ -283,6 +285,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - *(decide)* Is Q-042's quantity a length or an abundance?
 - *(decide)* Whether the keystone question stays blocked
 - *(decide)* Item 21 of the author's decisions
+- *(decide)* The papers of Luisi of 2016 and 2022, the study of 2022 on aggregates and the review of 2026 on agnostic
 - *(decide)* Whether the candidates are what D.5 means
 - *(decide)* vallejomarin2015
 - *(decide)* barrick2023
