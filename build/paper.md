@@ -1302,8 +1302,8 @@ Version 3.8 asked the same question of the clues, where it matters more, and the
 
 | Of 81 clues, the best source is | Count | Of the 5 that discriminate |
 | --- | --- | --- |
-| read in full | 27 | 3 |
-| an abstract | 51 | 2 |
+| read in full | 28 | 3 |
+| an abstract | 50 | 2 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
 | cited, but with no reading level recorded | 1 | 0 |

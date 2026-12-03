@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-160 open: 21 decide, 15 blocked, 124 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+159 open: 21 decide, 15 blocked, 123 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -54,8 +54,9 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (124)
+## Work that can be done (123)
 
+- [**T-0347**](tasks/T-0347.md) [data] Section 4.1 gives a cause for the result of 1996 in cells that its source does not give
 - [**T-0346**](tasks/T-0346.md) [data] The certainty of a clue has never been read against its condition
 - [**T-0345**](tasks/T-0345.md) [data] Whether the kill criterion of register record R5 is met by the expression of concern
 - [**T-0344**](tasks/T-0344.md) [data] Read the cited sources for which a second route answered
@@ -96,9 +97,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0226**](tasks/T-0226.md) [data] The other elements and cohorts
 - [**T-0224**](tasks/T-0224.md) [data] 27 bibliography entries have no title, and 50 no reading level
 - [**T-0222**](tasks/T-0222.md) [data] Two works cited in Supplement K are not in the bibliography
-- [**T-0218**](tasks/T-0218.md) [data] Check the review's reading of rnatemplated2025
 - [**T-0217**](tasks/T-0217.md) [data] The slowest copying a setting allows, computed
-- [**T-0216**](tasks/T-0216.md) [data] The figures the assessment gives that its sources' abstracts do not hold
 - [**T-0213**](tasks/T-0213.md) [data] The reply to the criticism of the formal test
 - [**T-0210**](tasks/T-0210.md) [data] Twelve clues were compared with nothing
 - [**T-0208**](tasks/T-0208.md) [data] Conjectures and questions
@@ -181,4 +180,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 121 done, 5 dropped, 58 superseded.
+Not listed: 123 done, 5 dropped, 58 superseded.

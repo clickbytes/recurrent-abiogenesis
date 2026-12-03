@@ -1271,8 +1271,8 @@ Version 3.8 asked the same question of the clues, where it matters more, and the
 
 | Of 81 clues, the best source is | Count | Of the 5 that discriminate |
 | --- | --- | --- |
-| read in full | 27 | 3 |
-| an abstract | 51 | 2 |
+| read in full | 28 | 3 |
+| an abstract | 50 | 2 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
 | cited, but with no reading level recorded | 1 | 0 |
@@ -4382,7 +4382,9 @@ The state of retrieval is unchanged: the full texts of 1973, 1991, 1994 and 2001
 
 #### A lead from an outside review (version 5.21)
 
-The review of version 5.18 (`sources/audit/review-2026-12-01-v5.18.md`, section 4) reports that the 2025 paper this repository holds in full text, `rnatemplated2025`, describes the products of the 1973 and 2001 reports this question could not reach: an *E. coli* RNA polymerase replicating several AU-rich, repetitive RNA species in vitro, and two further reports of nucleotides added to the 3' end of RNA templates, read at the time as untemplated tailing with a templated event not excluded. **This is the review's reading and has not been checked against our copy.** Checked, it is a partial answer here and material for Q-027.
+The review of version 5.18 (`sources/audit/review-2026-12-01-v5.18.md`, section 4) reports that the 2025 paper this repository holds in full text, `rnatemplated2025`, describes the products of the 1973 and 2001 reports this question could not reach: an *E. coli* RNA polymerase replicating several AU-rich, repetitive RNA species in vitro, and two further reports of nucleotides added to the 3' end of RNA templates, read at the time as untemplated tailing with a templated event not excluded. Checked, it is a partial answer here and material for Q-027.
+
+**Checked on 3 December 2026 (version 5.203, task T-0218) against the full text, now held as `sources/fulltext/rnatemplated2025-PMC12001968.xml`.** The review's reading is found, with one thing to set right in how this paragraph put it. The paper gives the 1973 and 2001 reports one sentence, in its Introduction: "Escherichia coli RNAP replicated several AU-rich, repetitive RNA species in vitro (Biebricher and Orgel 1973; Wettich and Biebricher 2001)." It does not describe their products further, so *describes the products* said more than is there. The two further reports are of 1994 and are other work: "Yeast RNAP II (Johnson and Chamberlin 1994) and E. coli RNAP (Altmann et al. 1994) added nucleotides to the 3′ end of diverse RNA templates. In these studies, this activity was interpreted as a nonspecific, nontemplated tailing activity; however, a templating event was not excluded." Checked by script.
 
 ### Q-022 · In a closed vessel, what is the rate at which a product becomes a template for a second round?
 
@@ -4667,7 +4669,9 @@ A reaction described as an artefact is usually an artefact, and this search will
 
 #### A lead from an outside review (version 5.21)
 
-The review of version 5.18 (`sources/audit/review-2026-12-01-v5.18.md`, section 4) reports that the 2025 paper this repository holds in full text, `rnatemplated2025`, describes the products of the 1973 and 2001 reports this question could not reach: an *E. coli* RNA polymerase replicating several AU-rich, repetitive RNA species in vitro, and two further reports of nucleotides added to the 3' end of RNA templates, read at the time as untemplated tailing with a templated event not excluded. **This is the review's reading and has not been checked against our copy.** Checked, it is material for this question and a partial answer to Q-021.
+The review of version 5.18 (`sources/audit/review-2026-12-01-v5.18.md`, section 4) reports that the 2025 paper this repository holds in full text, `rnatemplated2025`, describes the products of the 1973 and 2001 reports this question could not reach: an *E. coli* RNA polymerase replicating several AU-rich, repetitive RNA species in vitro, and two further reports of nucleotides added to the 3' end of RNA templates, read at the time as untemplated tailing with a templated event not excluded. Checked, it is material for this question and a partial answer to Q-021.
+
+**Checked on 3 December 2026 (version 5.203, task T-0218) against the full text, now held as `sources/fulltext/rnatemplated2025-PMC12001968.xml`.** The review's reading is found, with one thing to set right in how this paragraph put it. The paper gives the 1973 and 2001 reports one sentence, in its Introduction: "Escherichia coli RNAP replicated several AU-rich, repetitive RNA species in vitro (Biebricher and Orgel 1973; Wettich and Biebricher 2001)." It does not describe their products further, so *describes the products* said more than is there. The two further reports are of 1994 and are other work: "Yeast RNAP II (Johnson and Chamberlin 1994) and E. coli RNAP (Altmann et al. 1994) added nucleotides to the 3′ end of diverse RNA templates. In these studies, this activity was interpreted as a nonspecific, nontemplated tailing activity; however, a templating event was not excluded." Checked by script.
 
 #### First pass, version 5.25: what one paper's reference list holds
 

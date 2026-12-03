@@ -6,10 +6,10 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 74 |
-| `abstract` | 216 |
+| `full text` | 78 |
+| `abstract` | 213 |
 | `search extract` | 13 |
-| `secondary` | 25 |
+| `secondary` | 24 |
 | `unstated` | 26 |
 
 ## Entries
@@ -25,7 +25,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lehmann2007`** — Molecular basis of RNA-dependent RNA polymerase II activity `[secondary]`
 - **`hsvd2009`** — Cultivated grapevines represent a symptomless reservoir for the transmission of hop stunt viroid to hop crops: 15 years of evolutionary analysis `[full text]`
 - **`ictv9th`** — Virus Taxonomy: Ninth Report of the International Committee on Taxonomy of Viruses `[full text]`
-- **`occupancyfalsepositives2013`** — Determining Occurrence Dynamics when False Positives Occur: Estimating the Range Dynamics of Wolves from Public Survey Data `[secondary]`
+- **`occupancyfalsepositives2013`** — Determining Occurrence Dynamics when False Positives Occur: Estimating the Range Dynamics of Wolves from Public Survey Data `[full text]`
 - **`wagner2013`** — RNA polymerase II acts as an RNA-dependent RNA polymerase to extend and destabilize a non-coding RNA `[secondary]`
 - **`wiser2013`** — Long-term dynamics of adaptation in asexual populations `[abstract]`
 - **`ltee2015sustained`** — Sustained fitness gains and variability in fitness trajectories in the long-term evolution experiment with Escherichia coli `[abstract]`
@@ -70,7 +70,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`bergner2021`** — Diversification of mammalian deltaviruses by host shifting `[abstract]`
 - **`biebricher1986`** — Biebricher, C. K., Eigen, M. and Luce, R. (1986). Template-free RNA synthesis by Q-beta replicase. Nature 321, 89-91. `[abstract]`
 - **`biebricher1993`** — Biebricher, C. K., Eigen, M. and McCaskill, J. S. (1993). Template-directed and template-free RNA synthesis by Qbeta replicase. J. Mol. Biol. 231, 175-179. (Abstract only.) `[abstract]`
-- **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase `[abstract]`
+- **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase `[full text]`
 - **`biebricher1973`** — An {RNA} that multiplies indefinitely with {DNA}-dependent {RNA} polymerase: selection from a random copolymer `[abstract]`
 - **`biller2014`** — Biller, S. J. et al. (2014). Bacterial vesicles in marine ecosystems. Science 343, 183-186. `[abstract]`
 - **`bitbol2004`** — Autopoiesis with or without cognition: defining life at its edge `[abstract]`
@@ -167,7 +167,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`ictvmsl2025`** — ICTV (2026). ICTV 2025 Master Species List (MSL41), version 1. International Committee on Taxonomy of Viruses, ratified by email in February 2026. DOI 10.5281/zenodo.19154110. `[full text]`
 - **`ianeselli2022`** — Non-equilibrium conditions inside rock pores drive fission, maintenance and selection of coacervate protocells `[full text]`
 - **`ibba1997`** — A euryarchaeal lysyl-tRNA synthetase: resemblance to class I synthetases `[abstract]`
-- **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`
+- **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[full text]`
 - **`irvinefynn2011`** — In situ quantification of supraglacial cryoconite morphodynamics using time-lapse imaging: an example from Svalbard `[full text]`
 - **`ivan2026`** — Bistability of compartmentalized autocatalytic systems at the dawn of hereditary variation `[abstract]`
 - **`izban1998`** — Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016. `[abstract]`
@@ -190,7 +190,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`karl1989`** — The measurement and distribution of dissolved nucleic acids in aquatic environments `[search extract]`
 - **`karnachuk2019`** — Domestication of previously uncultivated Candidatus Desulforudis audaxviator from a deep aquifer in Siberia sheds light on its physiology and evolution `[abstract]`
 - **`karnachuk2026`** — A Novel Slowly Evolving Lineage of the Desulforudis Clade From the Deep Subsurface `[abstract]`
-- **`kashyap2026`** — Kashyap, S. and Caro, T. A. and Templeton, A. S. (2026). Microbial growth rates captured using Raman-SIP reveal a highly active subsurface biosphere fueled by serpentinization. Nat Commun 17, 4128. `[abstract]`
+- **`kashyap2026`** — Kashyap, S. and Caro, T. A. and Templeton, A. S. (2026). Microbial growth rates captured using Raman-SIP reveal a highly active subsurface biosphere fueled by serpentinization. Nat Commun 17, 4128. `[full text]`
 - **`katla2025`** — Katla, S. K. et al. (2025). Self-reproducing polymer vesicles with heritable variation. (dagger) `[full text]`
 - **`kawakubo2025`** — Kawakubo, S. et al. (2025). Bayesian phylogenetic analysis suggests that cucumber mosaic virus and its satellite RNA did not coevolve. J. Gen. Plant Pathol. 91, 298-303. DOI 10.1007/s10327-025-01241-4. (Abstract and data-availability statement only; the full model was not audited.) `[abstract]`
 - **`kelly2013`** — Kelly, A. C. and Wickner, R. B. (2013). Saccharomyces cerevisiae: a sexy yeast with a prion problem. Prion 7, 215-220. `[abstract]`
