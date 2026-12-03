@@ -20,6 +20,7 @@ build/ as a side effect; the run finishes by rebuilding so the tree is clean.
 """
 
 import os
+import re
 import subprocess
 import sys
 
@@ -151,14 +152,19 @@ CASES = [
     # A record at level 4 must name a source, so this case needs a record that
     # names none. It used M2 until M2 gained sources in version 5.6.2 and the
     # case stopped testing: the third time a case here depended on a fact about
-    # the data rather than on the rule. R4 has no source because none was found.
+    # the data rather than on the rule. It then used R4, which had no source
+    # because none was found, and R3 beside it; both gained one in version 5.203
+    # and four cases stopped testing, the fourth time. These cases now make the
+    # record they need, by the form of a record and not by what one holds: the
+    # edit takes the level and the sources out of whatever is there.
     dict(check="levels",
-         rel="register/R4.md",
-         find="level: 2", repl="level: 4",
+         rel="register/R4.md", regex=True,
+         find=r"^level: .*\n((?:.*\n)*?)cites: .*\n",
+         repl=r'level: 4\n\1uncited_because: "made for this case"\n',
          says="R4.md claims evidentiary level 4"),
     dict(check="levels",
-         rel="register/R3.md",
-         find='uncited_because: "', repl='note_only: "',
+         rel="register/R3.md", regex=True,
+         find=r"^cites: .*\n", repl="",
          says="R3.md cites no source and gives no uncited_because"),
     dict(check="levels",
          rel="register/M2.md",
@@ -277,12 +283,16 @@ CASES = [
     dict(check="statement", rel="register/C1.md",
          find="## Against the source", repl="## Against a source",
          says="C1.md says nothing under"),
-    # R3 cites nothing, so the only state it can hold is `not compared`
-    dict(check="statement", rel="register/R3.md",
-         find="\nstatement: ", repl="\nstatement: found\nwas: ",
+    # A record that cites nothing can only hold `not compared`. R3 cited nothing until
+    # version 5.203; the case now takes its source away and marks it found.
+    dict(check="statement", rel="register/R3.md", regex=True,
+         find=r"^cites: .*\n((?:.*\n)*?)statement: .*\n",
+         repl=r'uncited_because: "made for this case"\n\1statement: found\n',
          says="R3.md gives its level and its signatures as 'found' and cites no source"),
-    dict(check="statement", rel="manuscript/EXPECT.json",
-         find='"not found": 1', repl='"not found": 2',
+    # The count of the records in EXPECT.json, whatever it stands at: the case once
+    # looked for the number itself and stopped testing when the number moved.
+    dict(check="statement", rel="manuscript/EXPECT.json", regex=True,
+         find=r'("record": \{\s*"found": )\d+', repl=r"\g<1>9999",
          says="for the records, EXPECT.json says"),
     # Version 5.34: the same rule for the 52 entries of the index of objects. An entry known
     # only from a register record can only be `not compared`, and an entry placed on a step
@@ -486,15 +496,27 @@ def failed_checks(output):
     return names
 
 
+def broken_copy(case, original):
+    """The file with the case's edit made once, or None when the edit finds nothing to change.
+
+    An edit is a text to find and its replacement. With regex=True it is a regular expression
+    over lines, so that a case can make the situation it tests out of the form of a record."""
+    find, repl = case["find"].encode("utf-8"), case["repl"].encode("utf-8")
+    if case.get("regex"):
+        broken, n = re.subn(find, repl, original, count=1, flags=re.M)
+        return broken if n and broken != original else None
+    return original.replace(find, repl, 1) if find in original else None
+
+
 def run_case(case, sources_only=True):
     rel = case["rel"]
-    find, repl = case["find"].encode("utf-8"), case["repl"].encode("utf-8")
     original = read(rel)
-    if find not in original:
+    broken = broken_copy(case, original)
+    if broken is None:
         return False, ("%s: the text to break is not in %s any more, so this "
                        "case tests nothing" % (case["check"], rel))
     try:
-        write(rel, original.replace(find, repl, 1))
+        write(rel, broken)
         code, out = validator(sources_only=sources_only)
         fired = failed_checks(out)
         if code == 0:
