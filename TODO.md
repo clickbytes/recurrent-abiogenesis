@@ -10,42 +10,24 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-182 open: 39 decide, 15 blocked, 128 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+164 open: 21 decide, 15 blocked, 128 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
-## Waiting for the author's decision (39)
+## Waiting for the author's decision (21)
 
 - [**T-0300**](tasks/T-0300.md) [author] A persistent identifier for releases (Zenodo archives each GitHub release and gives it a DOI)
 - [**T-0288**](tasks/T-0288.md) [author] Whether the steps classification (Q-036, the article) takes the prescription of the persistence model as the
 - [**T-0287**](tasks/T-0287.md) [author] An independent second reader of the register: python life.py grader > sheet.md; sent to no one
 - [**T-0286**](tasks/T-0286.md) [author] Confirm or change the working definition of one event in the closed-vessel experiment (D-0034, proposed by
 - [**T-0285**](tasks/T-0285.md) [author] A DOI, the registration of the analysis of Q-001, and making the repository public
-- [**T-0284**](tasks/T-0284.md) [author] Whether thread T-12 ends for the eight families found nested; kept open by version 5.167 for the objects its
 - [**T-0273**](tasks/T-0273.md) [author] What is this paper about — V10 or V12?
 - [**T-0272**](tasks/T-0272.md) [author] The two inputs Q-022 cannot be designed without
 - [**T-0271**](tasks/T-0271.md) [author] Repairing the rate model
 - [**T-0270**](tasks/T-0270.md) [author] An evidence layer
 - [**T-0267**](tasks/T-0267.md) [author] The title
-- [**T-0266**](tasks/T-0266.md) [author] Does the Y-Sat line stay in scope?
-- [**T-0265**](tasks/T-0265.md) [author] Do the ladder and H0b stay at all?
-- [**T-0264**](tasks/T-0264.md) [author] Should the main text keep its memory of earlier versions?
-- [**T-0262**](tasks/T-0262.md) [author] Whether life orphans findings are defects
 - [**T-0260**](tasks/T-0260.md) [author] Is this paper about new units of propagation, or about abiogenesis in the strong sense?
-- [**T-0259**](tasks/T-0259.md) [author] Does Line 11 assert incapacity or removal?
-- [**T-0255**](tasks/T-0255.md) [author] Is a field observation in this project's scope at all?
 - [**T-0225**](tasks/T-0225.md) [data] Whether the survey searched all 762 runs
-- [**T-0206**](tasks/T-0206.md) [author] Whether a mark should move a grade
 - [**T-0202**](tasks/T-0202.md) [data] The strongest case the records allow is written nowhere in the repository
-- [**T-0197**](tasks/T-0197.md) [author] Whether the construct belongs in the paper
-- [**T-0190**](tasks/T-0190.md) [author] Whether a figure this paper computed itself should be marked as such in the clue
-- [**T-0189**](tasks/T-0189.md) [author] Whether the decisions become a supplement of their own, as the questions now are
-- [**T-0157**](tasks/T-0157.md) [author] Whether the hits of steps 1 and 2 are the ones the paper wants
-- [**T-0142**](tasks/T-0142.md) [author] Is Q-042's quantity a length or an abundance?
-- [**T-0135**](tasks/T-0135.md) [author] Whether the keystone question stays blocked
-- [**T-0122**](tasks/T-0122.md) [author] Item 21 of the author's decisions
 - [**T-0121**](tasks/T-0121.md) [data] The papers of Luisi of 2016 and 2022, the study of 2022 on aggregates and the review of 2026 on agnostic
-- [**T-0098**](tasks/T-0098.md) [author] Whether the candidates are what D.5 means
-- [**T-0077**](tasks/T-0077.md) [author] vallejomarin2015
-- [**T-0076**](tasks/T-0076.md) [author] barrick2023
 - [**T-0066**](tasks/T-0066.md) [author] Is the hypothesis made broader?
 - [**T-0065**](tasks/T-0065.md) [author] The public repository links to this private one
 - [**T-0064**](tasks/T-0064.md) [author] Who writes to the second repository
@@ -203,4 +185,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 94 done, 5 dropped, 58 superseded.
+Not listed: 112 done, 5 dropped, 58 superseded.
