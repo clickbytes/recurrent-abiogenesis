@@ -56,6 +56,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (127)
 
+- [**T-0343**](tasks/T-0343.md) [data] Clue 7.1 states as observed what its source, read in full, says it infers
 - [**T-0342**](tasks/T-0342.md) [data] The check of the figures a clue quotes does not read the full texts held
 - [**T-0341**](tasks/T-0341.md) [data] The checksums pinned for the SRA toolkit and Infernal installers were never compared with published ones
 - [**T-0340**](tasks/T-0340.md) [data] The manuscript step of the build waits 28 seconds while using one second of processor
@@ -145,7 +146,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0094**](tasks/T-0094.md) [data] The clue marks that can still move
 - [**T-0091**](tasks/T-0091.md) [data] The years of the HDV row (2018 to 2021)
 - [**T-0090**](tasks/T-0090.md) [data] The full texts
-- [**T-0087**](tasks/T-0087.md) [data] The pass that marks is owed for the five
 - [**T-0071**](tasks/T-0071.md) [data] Questions with no measurement yet
 - [**T-0063**](tasks/T-0063.md) [data] Forty-six numbers of that manuscript are not in the source text that could be read
 - [**T-0062**](tasks/T-0062.md) [data] Five rows of the table in Q-036 rest on that manuscript's text
@@ -184,4 +184,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 114 done, 5 dropped, 58 superseded.
+Not listed: 115 done, 5 dropped, 58 superseded.

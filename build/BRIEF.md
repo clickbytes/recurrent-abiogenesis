@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 456, against 266, for 27, mixed 3** of 752 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 457, against 266, for 27, mixed 3** of 753 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -16,6 +16,7 @@ Across the whole history: **neutral 456, against 266, for 27, mixed 3** of 752 r
 - *(neutral)* Clues 3.3, 12.2 and 3.4 named a journal and a year as their source; they name the authors now
 - *(neutral)* The reference list printed `legendre2018` as a paper of 2018; it is of 2019
 - *(for)* Section 26.3 still gave the register's base rate as zero of seven; it is zero of six closed cases, with one reopened
+- *(neutral)* The source of clue 7.1 had been held in full since version 5.76 and stood as read at its abstract; it is read in full
 
 ### Version 5.202
 
@@ -100,7 +101,7 @@ Across the whole history: **neutral 456, against 266, for 27, mixed 3** of 752 r
 | ...undetermined | 14 |
 | Graded clues | 81 |
 | ...discriminating fully / partly / not at all | 6 / 30 / 45 |
-| ...resting on a source shown to be read in full | **22** |
+| ...resting on a source shown to be read in full | **27** |
 | ...whose statement was found in what was read of its source | **49** |
 | ...whose statement differs from its source, or was not found in it | **0** |
 | ...whose statement was never compared with a text | **3** |

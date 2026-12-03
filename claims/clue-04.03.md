@@ -33,6 +33,8 @@ Certainty **A**: undisputed in the literature. Discriminating power **2**: the s
 
 Compared in version 5.24 with the abstract of `leipe1999`, retrieved for this comparison. It classes as "non-homologous" the "replicative polymerases and primases" of bacteria against those of archaea and eukaryotes.
 
+**Full text looked for on 3 December 2026 and not reached (task T-0256; routes as the reading agent of package R2.1 reports them, not repeated by the coordinator).** `leipe1999` is in PubMed Central as PMC148579. Europe PMC's full text in XML answered with error 500. NCBI's answered with the metadata and the abstract and the comment "The publisher of this article does not allow downloading of the full text in XML form." The article's page at PubMed Central gave a program the abstract only, and the addresses of its PDF gave a page that makes a browser wait; the publisher's own addresses answered 403. What would complete it: the article opened in a browser by a person, from PubMed Central. The abstract was read again meanwhile. The statement is in it, and so are two things the clue does not say: the modern system of replication "likely evolved independently in the bacterial and archaeal/eukaryotic lineages", and "several core components of the bacterial replication machinery are unrelated or only distantly related", which is not all of them. The mark stays *found*, at the level of the abstract.
+
 ## What would end it
 
 It ends if a deep relation is found between the two sets of polymerases and primases. It bears on beginnings only if the common ancestor is shown to have copied DNA already; two inventions after an ancestor with an RNA genome is the usual account.

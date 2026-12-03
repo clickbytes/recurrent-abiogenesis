@@ -6,8 +6,8 @@ Reading level is how far this work read the source, not a property of the public
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 68 |
-| `abstract` | 216 |
+| `full text` | 69 |
+| `abstract` | 215 |
 | `search extract` | 13 |
 | `secondary` | 24 |
 | `unstated` | 29 |
@@ -259,7 +259,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`miller2026`** — From rivers to the sea: a single gene assay for New Zealand freshwater eel eDNA monitoring `[abstract]`
 - **`miller1995`** — Boundaries of the {pSC101} minimal replicon are conditional `[abstract]`
 - **`mizuuchi2022`** — Mizuuchi, R. et al. (2022). Evolutionary transition from a single RNA replicator to a multiple replicator network. Nat. Commun. 13, 1460. `[full text]`
-- **`moody2024`** — Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nat. Ecol. Evol. 8, 1654-1666. `[abstract]`
+- **`moody2024`** — Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nat. Ecol. Evol. 8, 1654-1666. `[full text]`
 - **`moody1994`** — Evolution of host cell {RNA} into efficient template {RNA} by {Q}beta replicase: the origin of {RNA} in untemplated reactions `[abstract]`
 - **`moors2023`** — Moors, H. et al. (2023). Survey of ten water bodies of the Dallol complex. Front. Microbiol. 14, 1134760. (Abstract only. Full title to be supplied.) `[abstract]`
 - **`morono2020`** — Morono, Y. et al. (2020). Aerobic microbial life persists in oxic marine sediment as old as 101.5 million years. Nat Commun 11, 3626. `[abstract]`
