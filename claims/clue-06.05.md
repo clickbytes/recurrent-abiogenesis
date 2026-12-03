@@ -33,6 +33,8 @@ Certainty **A**: undisputed in the literature. Discriminating power ~~**2**: the
 
 Compared in version 5.10 with the abstract of `nyerges2023`, as the note in the clue records, and again in version 5.24. Found: the swapped code "renders cells resistant to viral infections" and "prevents the escape of synthetic genetic information". Not in the abstract: "all tested viruses".
 
+**Read against its text on 3 December 2026 (version 5.203, task T-0344; a pass that marks and does not correct).** `nyerges2023` was reached as the authors' manuscript. The tests were twelve lytic phages and environmental samples, with a drop in titre and no plaques found: "we cannot rule out the existence of Ec_Syn61Δ3-SL-infecting phages in Earth’s biome". So *resists all tested viruses* holds of those. *Exchanges no genes* is one direction of one test, six synthetic plasmids that could not be detected in wild-type cells, with an efficiency "<1 CFU/μg". Earlier variants of the tRNA did not block the phages. The mark stays *found in part*.
+
 ## What would end it
 
 It is an engineered case and bears on invisibility only. It ends if surveys able to see another code find none (question Q-041).

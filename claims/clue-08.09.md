@@ -37,6 +37,8 @@ Compared in version 5.24 with the abstract of `lenski2023`. Found: the experimen
 
 **Version 5.202 (T-0044):** `wiser2013` and `ltee2015sustained` were read as abstracts on 3 December 2026 by a Europe PMC search (resultType=core); the 2017 paper on 60,000 generations in Nature, which the task had named, has no power-law statement in its abstract and is not cited. The statement is found in what was read; whether the 75,000-generation papers say fitness is still rising is not.
 
+**Figures checked on 3 December 2026 (version 5.203, task T-0192; a pass that marks and does not correct).** `ltee2015sustained` is now held: "we perform competition assays using population samples from 40 000, 50 000 and 60 000 generations" and "Consistent with the previous study, the power-law model fits the new data better than the hyperbolic model." Found. The source prints its thousands with a space, which the check of figures now matches.
+
 ## What would end it
 
 It ends if fitness reaches a ceiling in a longer run or in a changing environment. It bears on the last rung only.

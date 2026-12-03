@@ -221,8 +221,12 @@ def test_numbers():
                "rendered %r, record %r" % (r[3], n["state"]))
         expect("numbers list: %s says what the paper says" % nid, r[1] == n["text"])
         expect("numbers list: %s says what it was compared with" % nid, r[4] == n["note"] and r[4] != "")
+        # The reader is the end of the cell. Until version 5.203 this looked for "by the audit" anywhere in it,
+        # and the label of an origin, "derived by the audit", holds those words whoever read the source: the
+        # case passed for N-01 only while the audit was its reader.
         expect("numbers list: %s says who read it" % nid,
-               ("by the audit" in r[2]) == (n["read_by"] == "audit"))
+               r[2].endswith("read by the audit" if n["read_by"] == "audit" else "read here"),
+               "rendered %r, record %r" % (r[2][-24:], n["read_by"]))
 
 
 def test_physical():
@@ -671,6 +675,20 @@ def test_the_tests_can_fail():
     caught = len(problems) - before
     del problems[before:]
     expect("the comparison notices a listing that shows a different state", caught > 0)
+
+    # Version 5.203: who read the source. A listing that gives every number to the audit must be noticed,
+    # and so must one that gives every number to this project, whatever the origin's label says.
+    for wrong, right, said in ((", read by the audit |", ", read here |", "gives every number to the audit"),
+                               (", read here |", ", read by the audit |", "gives every number to this project")):
+        before = len(problems)
+        assemble.render_numbers = lambda wrong=wrong, right=right: keep().replace(right, wrong)
+        try:
+            test_numbers()
+        finally:
+            assemble.render_numbers = keep
+        caught = len(problems) - before
+        del problems[before:]
+        expect("the comparison notices a listing that %s" % said, caught > 0)
 
     before = len(problems)
     real = atoms.read_text(os.path.join(ROOT, "EVIDENCE_GAPS.md"))

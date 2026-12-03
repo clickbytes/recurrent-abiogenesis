@@ -25,6 +25,7 @@ description: Use when a question under questions/ is answered, settled, abandone
 5. If the answer contradicts a claim, correct the claim in the same pass; use the `regrade` skill when a grade moves.
 6. `python tools/questions.py` regenerates `OPEN_QUESTIONS.md`, and `build.py` re-renders Section 22 from the same records. **Never edit either by hand.**
 7. Row in `manuscript/supplements/H-revision-history.md` with the **Cut** column.
+8. If the question has rows in `analysis/forecasts/`, write which branch came out in the column `outcome` of each of its rows; `python analysis/forecasts.py` then prints a Brier score. A forecast nobody scores was a guess. This step stood as a task (T-0046) until 3 December 2026, where nothing made anyone follow it.
 
 ## Reopening
 

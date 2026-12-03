@@ -15,7 +15,7 @@ sources:
 
 ## What was observed
 
-A rail from Madagascar colonised Aldabra and became flightless. The atoll was submerged about 136,000 years ago and everything on it died. The same rail colonised it again and became flightless again.
+A rail from Madagascar colonised Aldabra and became flightless. ~~The atoll was submerged about 136,000 years ago and everything on it died. The same rail colonised it again and became flightless again.~~ **Corrected in version 5.203 (task T-0353):** The atoll was submerged, and its rail with the rest of its fauna was lost; the announcement of the paper by its first author's university puts this about 136,000 years ago, and the paper itself was not reached. A rail of the same family colonised it again, most likely from Madagascar by the abstract, and became flightless again.
 
 ## How it reads under the hypothesis
 
@@ -34,6 +34,8 @@ Certainty **B**: published and not contradicted, resting on one study or specime
 Not compared: `hume2019` carries no reading level and no text of it is held.
 
 **Version 5.57:** compared with the abstract of `hume2019`, which Crossref returned, the DOI having been found. Found: an Aldabran fossil rail, flightless, from two localities "deposited before and after the inundation event", "resulting in the loss of all terrestrial fauna", which "colonized the atoll, most likely from Madagascar, and became flightless independently on each occasion". Not in the abstract: the date of about 136,000 years, which the abstract gives only as an Upper Pleistocene sea-level high-stand, and Madagascar as a certainty, which the abstract gives as "most likely".
+
+**Figures checked on 3 December 2026 (version 5.203, task T-0192; a pass that marks and does not correct).** `hume2019` was not reached. Routes tried: Europe PMC by its DOI (no record), the publisher's PDF and the DOI resolver (403), OpenAlex (closed, and a repository record with no file), an archive of scholarly copies by two addresses and its interface (403, and refused to the public), the repository of the first author's university (403 and 404). The 136,000 years is in that university's announcement of the paper, "a major inundation event around 136,000 years ago, wiping out all fauna and flora including the flightless rail", which is an account of the paper and not the paper. The abstract that Crossref holds gives no year, and says of the second arrival that a member of the family "colonized the atoll, most likely from Madagascar", where this clue says *the same rail*. So the figure rests on a secondary source; noted for task T-0353. The mark stays *found in part*.
 
 ## What would end it
 

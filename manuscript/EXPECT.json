@@ -3,17 +3,17 @@
   "claims": {
     "total": 81,
     "by_power": {
-      "2": 6,
-      "1": 30,
+      "2": 5,
+      "1": 31,
       "0": 45
     },
     "certainty_at_power_2": {
-      "A": 5,
+      "A": 4,
       "C": 1
     },
     "phrases": [
       "The register holds 81 clues",
-      "2 for 6 of them, 1 for 30, and 0 for 45",
+      "2 for 5 of them, 1 for 31, and 0 for 45",
       "five A2 and one C2",
       "45 of 81 clues have no discriminating power"
     ]
@@ -47,17 +47,17 @@
     "by_state": {
       "clue": {
         "found": 49,
-        "found in part": 29,
+        "found in part": 30,
         "differs": 0,
         "not found": 0,
-        "not compared": 3
+        "not compared": 2
       },
       "record": {
         "found": 5,
-        "found in part": 12,
+        "found in part": 16,
         "differs": 0,
-        "not found": 1,
-        "not compared": 3
+        "not found": 0,
+        "not compared": 0
       },
       "entity": {
         "found": 34,
@@ -68,9 +68,9 @@
       }
     },
     "phrases": [
-      "found for 49, found in part for 29 and not compared for 3",
-      "Of the six clues that discriminate, four are found and two found in part",
-      "the statement is found for 5, found in part for 12, differs for 0, not found for 1 and not compared for 3",
+      "found for 49, found in part for 30 and not compared for 2",
+      "Of the five clues that discriminate, three are found and two found in part",
+      "the statement is found for 5, found in part for 16, differs for 0, not found for 0 and not compared for 0",
       "the statement is found for 34, found in part for 0 and not compared for 18"
     ]
   },

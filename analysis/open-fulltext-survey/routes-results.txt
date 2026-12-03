@@ -1,0 +1,91 @@
+Second routes for cited sources not counted open in full by Europe PMC, asked on 2026-12-03
+aguerayarcas2024     EPMC: no record         preprint: https://arxiv.org/pdf/2406.19108 [OpenAlex; licence cc-by; answered 200]
+baezortega2019       EPMC: in PMC, not open  repository copy: https://hdl.handle.net/20.500.11820/f34b369d-63dd-4dc1-8101-e952ba9a35e9 [OpenAlex; licence other-oa; answered 200]
+barrick2023          EPMC: not asked         publisher's open copy: https://www.jove.com/pdf/65342/daily-transfers-archiving-populations-measuring-fitness-long-term [OpenAlex; licence not stated; answered 202]
+bergner2021          EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC7826387/ [OpenAlex; licence not stated; answered 200]
+biebricher1973       EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC433391/ [OpenAlex; licence not stated; answered 200]
+biebricher1986       EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+biebricher1996       EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC451910/ [OpenAlex; licence not stated; answered 200]
+biller2014           EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+blount2018           EPMC: not in PMC        publisher's open copy: https://science.sciencemag.org/content/sci/362/6415/eaam5979.full.pdf [OpenAlex; licence cc-by-sa; answered 403]
+bos2014              EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC4550673/ [OpenAlex; licence not stated; answered 200]
+coale2024            EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+digiulio2009         EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+drake1991            EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC52253/ [OpenAlex; licence not stated; answered 200]
+dvorak2014           EPMC: not in PMC        publisher's open copy: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.12948 [OpenAlex; licence cc-by-nc-nd; answered 403]
+fontana1998          EPMC: not in PMC        preprint: https://pure.iiasa.ac.at/id/eprint/5609/1/IR-98-039.pdf [OpenAlex; licence public-domain; answered 200]
+gago2009             EPMC: not in PMC        none found by: OpenAlex 200 | Europe PMC preprints 200
+giovannoni2005       EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+gutekunst2018        EPMC: not in PMC        publisher's open copy: https://www.nature.com/articles/s41559-018-0467-9.pdf [OpenAlex; licence cc-by; answered 200]
+haas2024             EPMC: no record         publisher's open copy: https://www.nature.com/articles/s43247-023-01192-8.pdf [OpenAlex; licence cc-by; answered 200]
+halfmann2012         EPMC: in PMC, not open  page of PubMed Central: https://www.ncbi.nlm.nih.gov/pmc/articles/3319070 [OpenAlex; licence not stated; answered 200]
+heuer2020            EPMC: not in PMC        preprint: https://digitalcommons.uri.edu/gsofacpubs/2560 [OpenAlex; licence cc-by; answered 200]
+ho2011               EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+hou2024              EPMC: not in PMC        publisher's open copy: https://doi.org/10.1016/j.cell.2024.09.027 [Crossref licence; licence http://creativecommons.org/licenses/by/4.0/; answered 200]
+hume2019             EPMC: no record         none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+ictv2026             EPMC: not asked         not asked (no DOI and no PMID)
+ictvmsl2025          EPMC: no record         repository copy: https://doi.org/10.5281/zenodo.15042255 [OpenAlex; licence cc-by; answered 200]
+ictvprop2019varidnaviria EPMC: not asked         not asked (no DOI and no PMID)
+ictvprop2025monodnaviria EPMC: not asked         not asked (no DOI and no PMID)
+jain2020             EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC7445081/ [OpenAlex; licence not stated; answered 200]
+johnson2003          EPMC: no record         none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+kachale2023          EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+kipping2025          EPMC: not in PMC        preprint: https://arxiv.org/pdf/2504.05993 [OpenAlex; licence not stated; answered 200]
+koonin2009           EPMC: in PMC, not open  page of PubMed Central: https://www.ncbi.nlm.nih.gov/pmc/articles/3293468 [OpenAlex; licence not stated; answered 200]
+krupovic2017         EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC5373398/ [OpenAlex; licence not stated; answered 200]
+krupovic2019         EPMC: not in PMC        preprint: https://pasteur.hal.science/pasteur-02557191v1/file/Krupovic_NRMICRO-19-022_MS_v3_clean.pdf [OpenAlex; licence other-oa; answered 200]
+lamichhaney2018      EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+lancaster2010        EPMC: in PMC, not open  page of PubMed Central: https://www.ncbi.nlm.nih.gov/pmc/articles/2828720 [OpenAlex; licence not stated; answered 200]
+lee2023              EPMC: in PMC, not open  publisher's open copy: https://doi.org/10.1016/j.cell.2022.12.039 [Crossref licence; licence http://creativecommons.org/licenses/by-nc-nd/4.0/; answered 200]
+leipe1999            EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC148579/ [OpenAlex; licence not stated; answered 200]
+lenski2023           EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+li2010               EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC2848070/ [OpenAlex; licence not stated; answered 200]
+ling2025             EPMC: in PMC, not open  page of PubMed Central: https://www.ncbi.nlm.nih.gov/pmc/articles/12509285 [OpenAlex; licence not stated; answered 200]
+ltee2015sustained    EPMC: not asked         page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC4707762/ [OpenAlex; licence cc-by; answered 200]
+lukasik2018          EPMC: in PMC, not open  page of PubMed Central: https://www.ncbi.nlm.nih.gov/pmc/articles/5777040 [OpenAlex; licence not stated; answered 200]
+martel2008           EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC2291092/ [OpenAlex; licence not stated; answered 200]
+menez2018            EPMC: not in PMC        preprint: https://nur.nu.edu.kz/bitstreams/2b949b62-8d73-4c89-a739-d8c3202b8fb3/download [OpenAlex; licence other-oa; answered 200]
+mercier2013          EPMC: not in PMC        repository copy: https://doi.org/10.25405/ncl.34201272 [OpenAlex; licence not stated; answered 202]
+moody1994            EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+munishkin1991        EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+nowack2008           EPMC: not in PMC        publisher's open copy: https://www.cell.com/article/S0960982208002376/pdf [OpenAlex; licence not stated; answered 403]
+nyerges2023          EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC10151025/pdf/nihms-1894632.pdf [OpenAlex; licence not stated; answered 200]
+ochman1999           EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC23026/ [OpenAlex; licence not stated; answered 200]
+prusiner1982         EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+randau2005           EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+ratcliff2012         EPMC: in PMC, not open  page of PubMed Central: https://www.ncbi.nlm.nih.gov/pmc/articles/3277146 [OpenAlex; licence not stated; answered 200]
+raup1983             EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC393957/ [OpenAlex; licence not stated; answered 200]
+sage2011             EPMC: not in PMC        publisher's open copy: https://academic.oup.com/jxb/article-pdf/62/9/3155/1282362/err048.pdf [OpenAlex; licence not stated; answered 403]
+salehiashtiani2001   EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+salehiashtiani2006   EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+sanjuan2010          EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC2937809/ [OpenAlex; licence not stated; answered 200]
+schopf1994           EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC44277/ [OpenAlex; licence not stated; answered 200]
+schopf2015           EPMC: in PMC, not open  page of PubMed Central: https://www.ncbi.nlm.nih.gov/pmc/articles/4343172 [OpenAlex; licence not stated; answered 200]
+schuster1994         EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+sherwoodlollar2021   EPMC: no record         repository copy: https://doi.org/10.25405/ncl.34426188 [OpenAlex; licence cc-by-nc-nd; answered 202]
+starnawski2017       EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC5358386/ [OpenAlex; licence not stated; answered 200]
+szathmary1997        EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+szathmary2006        EPMC: in PMC, not open  page of PubMed Central: https://www.ncbi.nlm.nih.gov/pmc/articles/1664675 [OpenAlex; licence not stated; answered 200]
+vaitilingom2012      EPMC: no record         none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+vasas2010            EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC2824406/ [OpenAlex; licence not stated; answered 200]
+vetsigian2006        EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC1502294/ [OpenAlex; licence not stated; answered 200]
+webb2009             EPMC: in PMC, not open  page of PubMed Central: https://www.ncbi.nlm.nih.gov/pmc/articles/3159031 [OpenAlex; licence not stated; answered 200]
+wettich2001          EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+wiser2013            EPMC: not asked         none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+yamaguchi2012        EPMC: not in PMC        none found by: OpenAlex 200 | Crossref 200 | Europe PMC preprints 200
+yarus2009            EPMC: not in PMC        publisher's open copy: https://link.springer.com/content/pdf/10.1007/s00239-009-9270-1.pdf [OpenAlex; licence cc-by-nc; answered 200]
+yuan2017             EPMC: in PMC, not open  page of PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC5460984/ [OpenAlex; licence not stated; answered 200]
+zetabetaviroid2026   EPMC: not in PMC        preprint: https://www.biorxiv.org/content/biorxiv/early/2026/09/19/2026.09.16.752053.full.pdf [OpenAlex; licence not stated; answered 200]
+zheludev2024         EPMC: in PMC, not open  publisher's open copy: https://doi.org/10.1016/j.cell.2024.09.033 [OpenAlex; licence not stated; answered 200]
+
+Sources asked or listed: 78 (the denominator: cited sources whose kept Europe PMC answer is not 'open')
+  asked of OpenAlex, Crossref and Europe PMC preprints: 75
+  second route, publisher's open copy     11 of 75 asked
+  second route, page of PubMed Central    29 of 75 asked
+  second route, repository copy            4 of 75 asked
+  second route, preprint                   7 of 75 asked
+  second route found (any kind):           51 of 75 asked; of them the address answered: 47, did not answer: 4
+  none found by these queries:             24 of 75 asked (not found is not absent)
+  not asked (no DOI, no PMID):              3  ictv2026, ictvprop2019varidnaviria, ictvprop2025monodnaviria
+  requests that failed:                     3  HTTP 429 x1; URLError x2
+Queries: OpenAlex /works/doi:<DOI> or pmid:<PMID>; Crossref /works/<DOI>; Europe PMC TITLE:"<title>" AND SRC:PPR; one GET of the first 4 kilobytes of each candidate address.

@@ -63,6 +63,8 @@ SUITES = [
     ("site",      ["tools/site.py", "--self-test"]),
     ("init",      ["init.py", "--self-test"]),
     ("cohort recovery", ["analysis/test_obelisk_cohort_recover.py"]),
+    # A pool that gives way to the person at the machine, and two broken ones that must be caught.
+    ("polite",    ["analysis/polite.py", "--self-test"]),
 ]
 
 

@@ -1,64 +1,34 @@
-Run of analysis/clue_numbers.py on 1 December 2026, Python 3.14.7, for version 5.31.
+Run of analysis/clue_numbers.py on 3 December 2026, Python 3.14.7, for version 5.203: the second run of that day.
+The first, saved here until this one, gave 17 clues with a figure in no text held, with 27 sources held in full. Between the two:
+the figures of fifteen of those clues were looked for in the full texts of their sources by two reading agents (task T-0192),
+and each of those clues now says in its own record where every figure stands; the open texts among them are held, 8 for this
+purpose and nine for other readings of the day; and two defects of this check were repaired. It did not read an abstract saved one
+level down in its file, and it did not match a figure that the source prints with a space between its groups of digits. A third
+defect is recorded and not repaired (task T-0352): a figure is found wherever its digits stand, also inside a longer number.
+The self-test, 18 constructed cases, passed before this run.
 
-35 of 81 clues quote a figure in what they say was observed; for 35 of those, a text of at least one source is held
-22 of those 35 quote at least one figure that is in no text held
+37 of 81 clues quote a figure in what they say was observed; for 37 of those, a text of at least one source is held
+8 of those 37 quote at least one figure that is in no text held
+Texts held: of 339 sources with any text, 44 have a full text under sources/fulltext/, which is read from version 5.203
 
 clue        statement      figures not in any text held
 1.1    A0   found in part  175
                             of 175 | menez2018 [abstract]
-1.2    A0   not compared   2.4
-                            of 2.4 | sherwoodlollar2021 [unstated]
-1.6    C0   found in part  200, 200
-                            of 100, 200, 100, 300, 100, 300, 100, 200 | jerome2022 [abstract]
-2.3    B0   not compared   45
-                            of 45 | gianni2026 [unstated]
-2.5    A0   found in part  1,200
-                            of 1,200 | mizuuchi2022 [abstract]
-3.2    A1   found in part  1.45, 6.23 percent, 60,000
-                            of 690, 43,, 1.45, 6.23 percent, 6 percent, 60,000 | halfmann2012 [full text], kelly2013 [abstract], yuan2017 [abstract]
-3.3    A2   found in part  30,000, 2024, 2025
-                            of 30,000, 2024, 2025, 2026 | zheludev2024 [full text], obeliskhotspring2026 [full text]
-3.4    B1   found in part  4,000, 40
-                            of 4,000, 40 | sadiq2022 [full text]
-3.5    A1   found in part  20,000
-                            of 20,000 | forgia2023 [abstract]
-4.4    A1   found in part  30
-                            of 30 | shulgina2021 [abstract], kachale2023 [abstract], borges2022 [abstract]
+3.2    A0   found in part  1.45, 6.23 percent, 60,000
+                            of 690, 43, 1.45, 6.23 percent, 6 percent, 60,000 | halfmann2012 [full text], kelly2013 [abstract], yuan2017 [abstract]
+3.3    A2   found in part  30,000
+                            of 30,000, 2024, 2025, 2026, 0.6 percent | zheludev2024 [full text], obeliskhotspring2026 [full text]
 5.1    A0   not compared   16
                             of 16 | johnson2003 [unstated]
-5.6    C0   not compared   20,000
-                            of 20,000 | vaitilingom2012 [unstated]
-6.2    A1   found in part  2024, 74 %
-                            of 7 %, 2024, 74 % | zheludev2024 [full text], kiguchi2025 [unstated]
-6.6    C1   found          23, 16
-                            of 23, 16, 18, 20 | bowers2017 [full text]
-8.1    B1   not compared   136,000
-                            of 136,000 | hume2019 [unstated]
-8.2    A1   found in part  62
-                            of 62 | sage2011 [unstated], blount2018 [abstract]
-8.4    A0   found in part  60
-                            of 60, 750 | ratcliff2012 [unstated], herron2019 [abstract]
-8.5    A1   found in part  4,000, 8,500
-                            of 4,000, 8,500 | baezortega2019 [abstract], metzger2016 [abstract]
-8.8    B0   found in part  1995, 140
-                            of 1995, 140 | gutekunst2018 [abstract], lamichhaney2018 [abstract], vallejomarin2015 [unstated]
-11.2   A1   found in part  28, 399
-                            of 50, 28, 399 | gago2009 [abstract], sanjuan2010 [abstract], drake1991 [abstract]
-11.5   A1   found in part  16
-                            of 41.1, 20, 64, 20, 41.1, 64, 16 | lauber2013 [abstract], neuman2025 [abstract]
-11.7   A0   found in part  89 percent, 4,400, 90 percent
-                            of 11,378, 5,131, 89 percent, 4,400, 90 percent | lee2023 [abstract], gago2009 [abstract]
+5.6    C0   found in part  20,000
+                            of 20,000 | vaitilingom2012 [abstract]
+8.5    A0   found in part  4,000, 8,500
+                            of 4,000, 8,500, 2016, 2026 | baezortega2019 [abstract], metzger2016 [abstract]
+11.2   A1   found in part  28, 399, 28, 399
+                            of 50, 28, 399, 50, 28, 23, 399, 0.0033 | gago2009 [abstract], sanjuan2010 [abstract], drake1991 [abstract]
+11.7   A0   found in part  89 percent, 4,400
+                            of 11,378, 5,131, 89 percent, 4,400, 90 percent, 4,409, 4,823, 90 percent | lee2023 [full text], gago2009 [abstract]
 
 Clues quoting a figure for which no text of any source is held:
 
-What this does not say, and one false positive it cannot avoid. A figure absent from an abstract may stand in the full text, which is what most of these are; a figure present may still be wrong. **A source read in full is not held here as a file**, by the rule that paywalled texts do not enter the repository and by the practice of quoting what was read into the annotation instead, so a figure this project read in a full text and quoted into the clue shows up as missing unless the annotation happens to quote it too. Clues 3.3, 3.4, 6.2 and 6.6 are that case. The annotations of references.bib count as text held, because they quote what was read. Only the clue's `What was observed` section is scanned, so a figure stated elsewhere in a clue is not seen; and a figure this paper computed itself counts as missing, correctly, because it is in no source.
-
-Self-test, constructed cases:
-ok    synthetic: a plain figure is found
-ok    synthetic: a percentage keeps its sign
-ok    synthetic: a small integer is left out
-ok    synthetic: a section number is left out
-ok    synthetic: a decimal is kept
-ok    synthetic: a figure written with separators is found without them
-ok    synthetic: a figure written without separators is found with them
-ok    synthetic: a figure that is absent is reported absent
+What this does not say, and one false positive it cannot avoid. A figure absent from an abstract may stand in the full text, which is what most of these are; a figure present may still be wrong. **A full text is held here as a file only where its licence lets it be kept** (sources/fulltext/, which this pass reads from version 5.203). One that was read and not kept, because it is closed or under a licence for reading only, is outside this pass, so a figure this project read there and quoted into the clue shows up as missing unless the annotation happens to quote it too. The annotations of references.bib count as text held, because they quote what was read. A figure the source writes as a power of ten is not matched; one it writes with a space between its groups of digits is, from version 5.203. A figure is matched wherever its digits stand, also inside a longer number, so a short figure can be found where the source does not state it (task T-0352). Only the clue's `What was observed` section is scanned, so a figure stated elsewhere in a clue is not seen; and a figure this paper computed itself counts as missing, correctly, because it is in no source.

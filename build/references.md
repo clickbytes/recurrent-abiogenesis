@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 321 of the 350 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 330 of the 354 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 68 |
-| `abstract` | 216 |
-| `search extract` | 13 |
+| `full text` | 85 |
+| `abstract` | 209 |
+| `search extract` | 12 |
 | `secondary` | 24 |
-| `unstated` | 29 |
+| `unstated` | 24 |
 
 ## Entries
 
@@ -25,7 +25,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lehmann2007`** — Molecular basis of RNA-dependent RNA polymerase II activity `[secondary]`
 - **`hsvd2009`** — Cultivated grapevines represent a symptomless reservoir for the transmission of hop stunt viroid to hop crops: 15 years of evolutionary analysis `[full text]`
 - **`ictv9th`** — Virus Taxonomy: Ninth Report of the International Committee on Taxonomy of Viruses `[full text]`
-- **`occupancyfalsepositives2013`** — Determining Occurrence Dynamics when False Positives Occur: Estimating the Range Dynamics of Wolves from Public Survey Data `[secondary]`
+- **`occupancyfalsepositives2013`** — Determining Occurrence Dynamics when False Positives Occur: Estimating the Range Dynamics of Wolves from Public Survey Data `[full text]`
 - **`wagner2013`** — RNA polymerase II acts as an RNA-dependent RNA polymerase to extend and destabilize a non-coding RNA `[secondary]`
 - **`wiser2013`** — Long-term dynamics of adaptation in asexual populations `[abstract]`
 - **`ltee2015sustained`** — Sustained fitness gains and variability in fitness trajectories in the long-term evolution experiment with Escherichia coli `[abstract]`
@@ -42,7 +42,6 @@ Reading level is how far this work read the source, not a property of the public
 - **`obeliskocean2025`** — Viroid-like obelisk agents are widespread in the ocean and exceed the abundance of RNA viruses in the prokaryotic fraction `[search extract]`
 - **`quantmeta2025`** — Development of a quantitative metagenomic approach to establish quantitative limits and its application to viruses `[secondary]`
 - **`lz2025`** — Dark matter search results from 4.2 tonne-years of exposure of the {LUX-ZEPLIN} experiment `[secondary]`
-- **`obeliskhotspring2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily `[full text]`
 - **`btn2026`** — Bivalve Transmissible Neoplasia Group, University of Cambridge: group web page `[secondary]`
 - **`pstvdpolii2026`** — Reorganizing the RNA polymerase II complex for replication of an infectious noncoding RNA in vivo `[secondary]`
 - **`ribozymeslinear2026`** — RNA viruses can exploit self-cleaving ribozymes for translation initiation `[secondary]`
@@ -71,7 +70,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`bergner2021`** — Diversification of mammalian deltaviruses by host shifting `[abstract]`
 - **`biebricher1986`** — Biebricher, C. K., Eigen, M. and Luce, R. (1986). Template-free RNA synthesis by Q-beta replicase. Nature 321, 89-91. `[abstract]`
 - **`biebricher1993`** — Biebricher, C. K., Eigen, M. and McCaskill, J. S. (1993). Template-directed and template-free RNA synthesis by Qbeta replicase. J. Mol. Biol. 231, 175-179. (Abstract only.) `[abstract]`
-- **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase `[abstract]`
+- **`biebricher1996`** — Template-free generation of RNA species that replicate with bacteriophage T7 RNA polymerase `[full text]`
 - **`biebricher1973`** — An {RNA} that multiplies indefinitely with {DNA}-dependent {RNA} polymerase: selection from a random copolymer `[abstract]`
 - **`biller2014`** — Biller, S. J. et al. (2014). Bacterial vesicles in marine ecosystems. Science 343, 183-186. `[abstract]`
 - **`bitbol2004`** — Autopoiesis with or without cognition: defining life at its edge `[abstract]`
@@ -81,6 +80,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`bos2014`** — Bos, K. I. et al. (2014). Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis. Nature 514, 494-497. `[abstract]`
 - **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[full text]`
 - **`caetanoanolles2023`** — Caetano-Anolles, G., Claverie, J.-M. and Nasir, A. (2023). A critical analysis of the current state of virus taxonomy. Front. Microbiol. 14, 1240993. (Abstract only.) `[abstract]`
+- **`wu2025concern`** — Expression of concern: Discovery of a novel viroid-like circular RNA in colorectal cancer `[full text]`
 - **`carabetta2021`** — Addressing the Possibility of a Histone-Like Code in Bacteria `[abstract]`
 - **`carter2017`** — Coding of Class I and II Aminoacyl-tRNA Synthetases `[abstract]`
 - **`casola2018`** — From De Novo to De Nono: The Majority of Novel Protein-Coding Genes Identified with Phylostratigraphy Are Old Genes or Recent Duplicates `[abstract]`
@@ -100,6 +100,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`collins2018`** — Persistence of environmental DNA in marine systems `[abstract]`
 - **`cournoyer2022`** — Engineering artificial photosynthetic life-forms through endosymbiosis `[abstract]`
 - **`crowley2006`** — The uvrA, uvrB and uvrC genes are required for repair of ultraviolet light induced DNA photoproducts in Halobacterium sp. NRC-1 `[abstract]`
+- **`daghino2026`** — Expanded virome analysis of metatranscriptomes from grapevine downy mildew lesions reveals novel viral segments, novel viruses and viroid-like RNAs `[full text]`
 - **`darwin1871`** — Darwin, C. (1871). Letter to J. D. Hooker, 1 February 1871.
 - **`davies2005`** — Davies, P. C. W. and Lineweaver, C. H. (2005). Finding a second sample of life on Earth. Astrobiology 5, 154-163.
 - **`davies2009`** — Davies, P. C. W. et al. (2009). Signatures of a shadow biosphere. Astrobiology 9, 241-249. `[abstract]`
@@ -120,6 +121,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`fares2020`** — Impact of wet-dry cycling on the phase behavior and compartmentalization properties of complex coacervates `[full text]`
 - **`feng2021`** — A self-healing catalyst for electrocatalytic and photoelectrochemical oxygen evolution in highly alkaline conditions `[abstract]`
 - **`ferrari2020`** — Variola virus genome sequenced from an eighteenth-century museum specimen supports the recent origin of smallpox `[abstract]`
+- **`flores2022`** — A scenario for the emergence of protoviroids in the RNA world and for their further evolution into viroids and viroid-like RNAs by modular recombinations and mutations `[full text]`
 - **`fontana1998`** — Fontana, W. and Schuster, P. (1998). Continuity in evolution: on the nature of transitions. Science 280, 1451-1455. `[abstract]`
 - **`forgia2023`** — Forgia, M. et al. (2023). Hybrids of RNA viruses and viroid-like elements replicate in fungi. Nat. Commun. 14, 2591. `[full text]`
 - **`forni2023`** — Analysis of variola virus molecular evolution suggests an old origin of the virus consistent with historical records `[abstract]`
@@ -145,10 +147,10 @@ Reading level is how far this work read the source, not a property of the public
 - **`guthrie2026`** — Substrate-Dependent Variation in Environmental DNA Persistence and Degradation From a Small Mammal `[abstract]`
 - **`gabelein2022`** — Engineering Endosymbiotic Growth of E. coli in Mammalian Cells `[abstract]`
 - **`haasdata2023`** — Water and sediment biogeochemistry of Last Chance Lake and Goodenough Lake `[full text]`
-- **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake `[search extract]`
+- **`haas2024`** — Biogeochemical explanations for the world's most phosphate-rich lake `[full text]`
 - **`haba2025`** — Haba, Y. et al. (2025). The genomic origin of the London Underground mosquito. (dagger)
 - **`hadland2025`** — Three eruptions at the Fagradalsfjall Volcano in Iceland show rapid and predictable microbial community establishment `[search extract]`
-- **`hajimorad2009`** — Hajimorad, M. R., Ghabrial, S. A. and Roossinck, M. J. (2009). De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts. Arch. Virol. 154, 137-140.
+- **`hajimorad2009`** — Hajimorad, M. R., Ghabrial, S. A. and Roossinck, M. J. (2009). De novo emergence of a novel satellite RNA of cucumber mosaic virus following serial passages of the virus derived from RNA transcripts. Arch. Virol. 154, 137-140. `[full text]`
 - **`halfmann2012`** — Halfmann, R. et al. (2012). Prions are a common mechanism for phenotypic inheritance in wild yeasts. Nature 482, 363-368. (dagger) `[full text]`
 - **`harada2026`** — Harada, R. et al. (2026). Sukunaarchaeum mirabile and the limit of genome reduction. (dagger)
 - **`harris2003`** — The genetic core of the universal ancestor `[abstract]`
@@ -165,7 +167,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`ictvmsl2025`** — ICTV (2026). ICTV 2025 Master Species List (MSL41), version 1. International Committee on Taxonomy of Viruses, ratified by email in February 2026. DOI 10.5281/zenodo.19154110. `[full text]`
 - **`ianeselli2022`** — Non-equilibrium conditions inside rock pores drive fission, maintenance and selection of coacervate protocells `[full text]`
 - **`ibba1997`** — A euryarchaeal lysyl-tRNA synthetase: resemblance to class I synthetases `[abstract]`
-- **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[abstract]`
+- **`imachi2020`** — Imachi, H. et al. (2020). Isolation of an archaeon at the prokaryote-eukaryote interface. Nature 577, 519-525. `[full text]`
 - **`irvinefynn2011`** — In situ quantification of supraglacial cryoconite morphodynamics using time-lapse imaging: an example from Svalbard `[full text]`
 - **`ivan2026`** — Bistability of compartmentalized autocatalytic systems at the dawn of hereditary variation `[abstract]`
 - **`izban1998`** — Izban, M. G. and Parsons, M. A. and Sinden, R. R. (1998). Template end-to-end transposition by RNA polymerase II. The Journal of biological chemistry 273, 27009-27016. `[abstract]`
@@ -185,10 +187,10 @@ Reading level is how far this work read the source, not a property of the public
 - **`jorgensen2016`** — Microbial Inventory of Deeply Buried Oceanic Crust from a Young Ridge Flank `[abstract]`
 - **`kachale2023`** — Kachale, A. et al. (2023). Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment. Nature 613, 751-758. `[abstract]`
 - **`kaeberlein2002`** — Kaeberlein, T. and Lewis, K. and Epstein, S. S. (2002). Isolating "uncultivable" microorganisms in pure culture in a simulated natural environment. Science 296, 1127-1129. `[abstract]`
-- **`karl1989`** —  `[search extract]`
+- **`karl1989`** — The measurement and distribution of dissolved nucleic acids in aquatic environments `[search extract]`
 - **`karnachuk2019`** — Domestication of previously uncultivated Candidatus Desulforudis audaxviator from a deep aquifer in Siberia sheds light on its physiology and evolution `[abstract]`
 - **`karnachuk2026`** — A Novel Slowly Evolving Lineage of the Desulforudis Clade From the Deep Subsurface `[abstract]`
-- **`kashyap2026`** — Kashyap, S. and Caro, T. A. and Templeton, A. S. (2026). Microbial growth rates captured using Raman-SIP reveal a highly active subsurface biosphere fueled by serpentinization. Nat Commun 17, 4128. `[abstract]`
+- **`kashyap2026`** — Kashyap, S. and Caro, T. A. and Templeton, A. S. (2026). Microbial growth rates captured using Raman-SIP reveal a highly active subsurface biosphere fueled by serpentinization. Nat Commun 17, 4128. `[full text]`
 - **`katla2025`** — Katla, S. K. et al. (2025). Self-reproducing polymer vesicles with heritable variation. (dagger) `[full text]`
 - **`kawakubo2025`** — Kawakubo, S. et al. (2025). Bayesian phylogenetic analysis suggests that cucumber mosaic virus and its satellite RNA did not coevolve. J. Gen. Plant Pathol. 91, 298-303. DOI 10.1007/s10327-025-01241-4. (Abstract and data-availability statement only; the full model was not audited.) `[abstract]`
 - **`kelly2013`** — Kelly, A. C. and Wickner, R. B. (2013). Saccharomyces cerevisiae: a sexy yeast with a prion problem. Prion 7, 215-220. `[abstract]`
@@ -206,7 +208,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`kretsch2025`** — Kretsch, R. C. et al. (2025). Naturally ocurring large RNA nanostructures. (dagger) `[abstract]`
 - **`ictvprop2025monodnaviria`** — Taxonomy proposal 2025.002G.Monodnaviria_reorg_4nr to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2025.002G.Monodnaviria_reorg_4nr.zip `[full text]`
 - **`ictvprop2020adnaviria`** — Taxonomy proposal 2020.186B.R.Adnaviria to the International Committee on Taxonomy of Viruses. No DOI. Address: https://ictv.global/ictv/proposals/2020.186B.R.Adnaviria.zip `[full text]`
-- **`krupovic2017`** — Krupovic, M. and Koonin, E. V. (2017). Multiple origins of viral capsid proteins from cellular ancestors. Proc. Natl. Acad. Sci. USA 114, E2401-E2410. (Read in part, through a summarising tool.) `[abstract]`
+- **`krupovic2017`** — Krupovic, M. and Koonin, E. V. (2017). Multiple origins of viral capsid proteins from cellular ancestors. Proc. Natl. Acad. Sci. USA 114, E2401-E2410. (Read in part, through a summarising tool.) `[full text]`
 - **`krupovic2019`** — Krupovic, M., Dolja, V. V. and Koonin, E. V. (2019). Origin of viruses: primordial replicators recruiting capsids from hosts. Nat. Rev. Microbiol. 17, 449-458. `[abstract]`
 - **`kuo2009`** — Kuo, C.-H. and Ochman, H. (2009). Inferring clocks when lacking rocks: the variable rates of molecular evolution in bacteria. Biol. Direct 4, 35. `[full text]`
 - **`kvist2013`** — Kvist, S. (2013). Barcoding in the dark? A critical view of the sufficiency of zoological DNA barcoding databases and a plea for broader integration of taxonomic knowledge. Phylogenet. Evol. DOI 10.1016/j.ympev.2013.05.012. (Abstract. Origin of the 15.13 percent coverage figure, for one marker at one historical database state.) `[abstract]`
@@ -219,7 +221,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`lee2022`** — Lee, B. D. and Koonin, E. V. (2022). Viroids and viroid-like circular RNAs: do they descend from primordial replicators? Life 12, 103. `[abstract]`
 - **`lee2023`** — Lee, B. D. et al. (2023). Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs. Cell 186, 646-661. (Read through a summarising tool. The abstract gives 4,409 clusters and the results 4,823; both are above the figure quoted in clue 11.7.) `[full text]`
 - **`viroiddb2022`** — {ViroidDB}: a database of viroids and viroid-like circular {RNAs} `[secondary]`
-- **`legendre2018`** — Legendre, M. et al. (2018). Pandoravirus celtis illustrates the microevolution processes at work in the giant Pandoraviridae genomes. Front. Microbiol. 10, 430. (dagger) `[abstract]`
+- **`legendre2018`** — Legendre, M. et al. (2019). Pandoravirus celtis illustrates the microevolution processes at work in the giant Pandoraviridae genomes. Front. Microbiol. 10, 430. (dagger) `[abstract]`
 - **`legiewicz2005`** — Size, constant sequences, and optimal selection `[abstract]`
 - **`leipe1999`** — Leipe, D. D., Aravind, L. and Koonin, E. V. (1999). Did DNA replication evolve twice independently?. 27, 3389-3401. `[abstract]`
 - **`lenski2023`** — Lenski, R. E. (2023). Revisiting the design of the long-term evolution experiment with Escherichia coli. J. Mol. Evol. 91, 241-253. `[abstract]`
@@ -256,11 +258,11 @@ Reading level is how far this work read the source, not a property of the public
 - **`meng2025`** — Meng, Y. et al. (2025). Prebiotic synthesis of organic molecules by microlightning in water microdroplets. Sci. Adv. 11, eadt8979. (dagger) `[full text]`
 - **`mercier2013`** — Mercier, R. et al. (2013). Excess membrane synthesis drives a primitive mode of cell proliferation. Cell 152, 997-1007. `[abstract]`
 - **`metzger2016`** — Metzger, M. J. et al. (2016). Widespread transmission of independent cancer lineages within multiple bivalve species. Nature 534, 705-709. `[abstract]`
-- **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger)
+- **`millar2008`** — Millar, C. D. et al. (2008). Mutation and evolutionary rates in Adelie penguins from the Antarctic. PLoS Genet. 4, e1000209. (dagger) `[secondary]`
 - **`miller2026`** — From rivers to the sea: a single gene assay for New Zealand freshwater eel eDNA monitoring `[abstract]`
 - **`miller1995`** — Boundaries of the {pSC101} minimal replicon are conditional `[abstract]`
 - **`mizuuchi2022`** — Mizuuchi, R. et al. (2022). Evolutionary transition from a single RNA replicator to a multiple replicator network. Nat. Commun. 13, 1460. `[full text]`
-- **`moody2024`** — Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nat. Ecol. Evol. 8, 1654-1666. `[abstract]`
+- **`moody2024`** — Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nat. Ecol. Evol. 8, 1654-1666. `[full text]`
 - **`moody1994`** — Evolution of host cell {RNA} into efficient template {RNA} by {Q}beta replicase: the origin of {RNA} in untemplated reactions `[abstract]`
 - **`moors2023`** — Moors, H. et al. (2023). Survey of ten water bodies of the Dallol complex. Front. Microbiol. 14, 1134760. (Abstract only. Full title to be supplied.) `[abstract]`
 - **`morono2020`** — Morono, Y. et al. (2020). Aerobic microbial life persists in oxic marine sediment as old as 101.5 million years. Nat Commun 11, 3626. `[abstract]`
@@ -298,7 +300,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`roth2014`** — A widespread self-cleaving ribozyme class is revealed by bioinformatics `[full text]`
 - **`sabin2020`** — Sabin, S. et al. (2020). A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex. Genome Biol. 21, 201. `[abstract]`
 - **`sadiq2022`** — Sadiq, S., Chen, Y.-M., Zhang, Y.-Z. and Holmes, E. C. (2022). Resolving deep evolutionary relationships within the RNA virus phylum Lenarviricota. Virus Evol. DOI 10.1093/ve/veac055. (Full text. 36 of 40 mitovirus representatives with a single reading frame; the source behind clue 3.4.) `[full text]`
-- **`sage2011`** — Sage, R. F. et al. (2011). The C4 plant lineages of planet Earth. J. Exp. Bot. 62, 3155-3169.
+- **`sage2011`** — Sage, R. F. et al. (2011). The C4 plant lineages of planet Earth. J. Exp. Bot. 62, 3155-3169. `[abstract]`
 - **`salehiashtiani2001`** — Salehi-Ashtiani, K. and Szostak, J. W. (2001). In vitro evolution suggests multiple origins for the hammerhead ribozyme. Nature 414, 82-84. `[abstract]`
 - **`salehiashtiani2006`** — A genome-wide search for ribozymes reveals an HDV-like sequence in the human CPEB3 gene `[abstract]`
 - **`salter2018`** — Seasonal variability in the persistence of dissolved environmental DNA (eDNA) in a marine system: The role of microbial nutrient limitation `[abstract]`
@@ -331,8 +333,9 @@ Reading level is how far this work read the source, not a property of the public
 - **`uetake2019`** — Bacterial community changes with granule size in cryoconite and their susceptibility to exogenous nutrients on NW Greenland glaciers `[abstract]`
 - **`uetake2019biorxiv`** — Bacterial community changes with cryoconite granule size and their susceptibility to exogenous nutrients on 10 glaciers in northwestern Greenland `[full text]`
 - **`uetake2016`** — Microbial community variation in cryoconite granules on Qaanaaq Glacier, NW Greenland `[full text]`
+- **`obeliskhotspring2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily `[full text]`
 - **`uwins1998`** — Novel nano-organisms from Australian sandstones `[full text]`
-- **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
+- **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100. `[abstract]`
 - **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger) `[abstract]`
 - **`vasas2015`** — Vasas, V. et al. (2015). Evolution before genes. Biol. Direct 7, 1. (dagger) `[abstract]`
 - **`vasas2010`** — Vasas, V., Szathmary, E. and Santos, M. (2010). Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life. Proc. Natl. Acad. Sci. USA 107, 1470-1475. `[abstract]`
@@ -342,19 +345,20 @@ Reading level is how far this work read the source, not a property of the public
 - **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[full text]`
 - **`weisman2020`** — Weisman, C. M., Murray, A. W. and Eddy, S. R. (2020). Many, but not all, lineage-specific genes can be explained by homology detection failure. PLoS Biol. 18, e3000862. (Read in part, through a summarising tool.)
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
-- **`wille2018`** — A Divergent Hepatitis D-Like Agent in Birds `[abstract]`
+- **`wille2018`** — A Divergent Hepatitis D-Like Agent in Birds `[full text]`
 - **`wilson1998`** — Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot `[abstract]`
 - **`woese2002`** — Woese, C. R. (2002). On the evolution of cells. Proc. Natl. Acad. Sci. USA 99, 8742-8747.
-- **`wu2011`** — Stalking the fourth domain in metagenomic data: searching for, discovering, and interpreting novel, deep branches in marker gene phylogenetic trees `[abstract]`
+- **`wu2011`** — Stalking the fourth domain in metagenomic data: searching for, discovering, and interpreting novel, deep branches in marker gene phylogenetic trees `[full text]`
+- **`wu2025`** — Discovery of a novel viroid-like circular RNA in colorectal cancer `[full text]`
 - **`wu2016`** — Microbial metagenomes from three aquifers in the Fennoscandian shield terrestrial deep biosphere reveal metabolic partitioning among populations `[abstract]`
 - **`wubisaro2025`** — Five things to consider before proposing that a circular RNA is a viroid `[full text]`
 - **`xiang2023`** — Progress on the non-canonical mismatch repair in Mycobacterium and its role in antibiotic resistance `[abstract]`
 - **`yamaguchi2012`** — Yamaguchi, M. et al. (2012). Prokaryote or eukaryote? A unique microorganism from the deep sea. J. Electron Microsc. 61, 423-431. `[abstract]`
-- **`yarus2009`** — Yarus, M. et al. (2009). RNA-amino acid binding: a stereochemical era for the genetic code. J. Mol. Evol. 69, 406-429. `[abstract]`
+- **`yarus2009`** — Yarus, M. et al. (2009). RNA-amino acid binding: a stereochemical era for the genetic code. J. Mol. Evol. 69, 406-429. `[full text]`
 - **`yonezawa2010`** — Yonezawa, T. and Hasegawa, M. (2010). Was the universal common ancestry proved? Nature 468, E9.
 - **`yonezawa2012`** — Yonezawa, T. and Hasegawa, M. (2012). Some problems in proving the existence of the universal common ancestor of life on Earth. Sci. World J. 2012, 479824.
 - **`yuan2017`** — Yuan, A. H. and Hochschild, A. (2017). A bacterial global regulator forms a prion. Science 355, 198-201. `[abstract]`
-- **`yutin2014`** — Origin of giant viruses from smaller DNA viruses not from a fourth domain of cellular life `[abstract]`
+- **`yutin2014`** — Origin of giant viruses from smaller DNA viruses not from a fourth domain of cellular life `[full text]`
 - **`zaher2004`** — Zaher, H. S. and Unrau, P. J. (2004). T7 RNA polymerase mediates fast promoter-independent extension of unstable nucleic acid complexes. Biochemistry 43, 7873-7880. `[abstract]`
 - **`zahid2015`** — Zahid, K. et al. (2015). Nicotiana small RNA sequences support a host genome origin of cucumber mosaic virus satellite RNA. PLoS Genet. 11, e1004906. (Read through a summarising tool.) Not yet merged into the alphabetical list. The note after each says how much was read. These entries are not yet merged into the alphabetical list above. The note after each says how much of the source was read.
 - **`zhang2019`** — Rapid evolution of protein diversity by de novo origination in Oryza `[abstract]`
@@ -362,5 +366,5 @@ Reading level is how far this work read the source, not a property of the public
 - **`zhou2008`** — On the origin of new genes in Drosophila `[abstract]`
 - **`zhu2009`** — Zhu, T. F. and Szostak, J. W. (2009). Coupled growth and division of model protocell membranes. J Am Chem Soc 131, 5705-5713. `[abstract]`
 - **`dafonseca2016`** — da Fonseca, G. C. et al. (2016). Unusual RNA plant virus integration in the soybean genome leads to the production of small RNAs. Plant Sci. 246, 62-69. DOI 10.1016/j.plantsci.2016.01.011. (Abstract only. Cited in Section 4.1 as the demonstrated counter-example on the direction of transfer.) `[abstract]`
-- **`deoliveiramartins2014`** — de Oliveira Martins, L. and Posada, D. (2014). Testing for universal common ancestry. Syst. Biol. 63, 838-842.
+- **`deoliveiramartins2014`** — de Oliveira Martins, L. and Posada, D. (2014). Testing for universal common ancestry. Syst. Biol. 63, 838-842. `[full text]`
 - **`deoliveiramartins2016`** — de Oliveira Martins, L. and Posada, D. (2016). Infinitely long branches and an informal test of common ancestry. Biol. Direct. DOI 10.1186/s13062-016-0120-y. (Full text. The basis for the identifiability result in Section 14.1.) `[full text]`

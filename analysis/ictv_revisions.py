@@ -389,6 +389,78 @@ def placed_to_unplaced(before, after, renames, rank):
                   and not after[renames_target(s, renames)][rank])
 
 
+HAD_NONE, NEW_GENUS, SEVERAL, NO_GENUS = ("(its genus had none either)", "(its genus is not in the earlier list)",
+                                          "(its genus sat in more than one)", "(the species has no genus)")
+
+
+def origin_of_unplaced(before, after, rank):
+    """Of the species with no taxon at `rank` in `after`: the taxon their genus had at that rank in `before`.
+
+    In a year in which most species are renamed a species cannot be followed by its name and its genus can. The
+    result counts species of `after` under the taxon of the earlier list, or under one of four labels: the genus
+    had none, the genus is not in the earlier list, the genus sat in more than one taxon, the species has no genus.
+    """
+    had = defaultdict(set)
+    for lin in before.values():
+        if lin["genus"]:
+            had[lin["genus"]].add(lin[rank])
+    out = Counter()
+    for lin in after.values():
+        if lin[rank]:
+            continue
+        genus = lin["genus"]
+        if not genus:
+            out[NO_GENUS] += 1
+        elif genus not in had:
+            out[NEW_GENUS] += 1
+        elif len(had[genus]) > 1:
+            out[SEVERAL] += 1
+        else:
+            out[next(iter(had[genus])) or HAD_NONE] += 1
+    return out
+
+
+def origin_report(d):
+    """Where a jump in the unplaced set came from, by genus (task T-0152)."""
+    lists = []
+    for label, name, sha in LISTS:
+        path = os.path.join(d, name)
+        got = hashlib.sha256(open(path, "rb").read()).hexdigest()
+        if got != sha:
+            raise SystemExit("%s: SHA-256 %s, expected %s" % (name, got, sha))
+        lists.append((label, load(path)[0]))
+    print("Where a rise in the unplaced set came from: the ICTV master species lists, %s to %s (Q-043, task T-0152)"
+          % (lists[0][0], lists[-1][0]))
+    print("For each pair of lists and each of the ranks order and family at which the number of species with no taxon")
+    print("at least doubled: those species of the LATER list, counted under the taxon their genus had in the EARLIER")
+    print("list. A species is followed here by its genus and not by its name. Beside each taxon, what it holds in the")
+    print("later list; a taxon that holds nothing there was abolished or renamed between the two.")
+    shown = 0
+    for (la, before), (lb, after) in zip(lists, lists[1:]):
+        for rank in ("order", "family"):
+            a, b = unplaced_by_rank(before).get(rank), unplaced_by_rank(after).get(rank)
+            if not a or not b or b[0] < 2 * a[0]:
+                continue
+            shown += 1
+            origin = origin_of_unplaced(before, after, rank)
+            held = Counter(lin[rank] for lin in after.values() if lin[rank])
+            print("\n%s to %s, %s: %d of %d species had none, then %d of %d" % (la, lb, rank, a[0], a[1], b[0], b[1]))
+            labels = (HAD_NONE, NEW_GENUS, SEVERAL, NO_GENUS)
+            named = sorted(((n, t) for t, n in origin.items() if t not in labels), reverse=True)
+            for n, taxon in named:
+                print("  %5d  genus was in %-22s which holds %d species in the later list" % (n, taxon, held[taxon]))
+            gone = sum(n for n, t in named if not held[t])
+            print("  %5d  in all had a genus the earlier list placed, %d of them in a taxon the later list does not hold"
+                  % (sum(n for n, _ in named), gone))
+            for label in labels:
+                print("  %5d  %s" % (origin[label], label))
+            if sum(origin.values()) != b[0]:
+                raise SystemExit("the parts do not sum to the unplaced set")
+    if not shown:
+        print("\nno pair in which the unplaced set at least doubled")
+    return 0
+
+
 def change_columns(head):
     """(column of the last change, column of the proposal named for it) in a list's header, or None for either."""
     low = [h.strip().lower() for h in head]
@@ -435,6 +507,15 @@ def unplaced_self_test():
          change_columns(["Species", "Last Change", "MSL of Last Change", "Proposal", "Taxon History URL"]) == (1, 3)
          and change_columns(["Species", "Last Change", "MSL of Last Change", "Proposal for Last Change "]) == (1, 3)
          and change_columns(["Species"]) == (None, None)),
+        ("synthetic: the unplaced of a later list are counted under the family their genus had",
+         origin_of_unplaced(
+             {"a": L("", "F1", "G1"), "b": L("", "F1", "G1"), "c": L("", "", "G2"), "d": L("", "F2", "G3"),
+              "e": L("", "F3", "G3")},
+             {"a2": L("", "", "G1"), "b2": L("", "", "G1"), "c2": L("", "", "G2"), "d2": L("", "", "G3"),
+              "n": L("", "", "G4"), "x": L("", "", ""), "kept": L("", "F9", "G1")}, "family")
+         == Counter({"F1": 2, HAD_NONE: 1, SEVERAL: 1, NEW_GENUS: 1, NO_GENUS: 1})),
+        ("synthetic: a species that has a family in the later list is not counted among its unplaced",
+         sum(origin_of_unplaced({"a": L("", "F1", "G1")}, {"kept": L("", "F9", "G1")}, "family").values()) == 0),
     ]
     bad = [n for n, ok in checks if not ok]
     for n, ok in checks:
@@ -684,6 +765,8 @@ if __name__ == "__main__":
         sys.exit(leaving_report(rest[0], rest[1] if len(rest) > 1 else None))
     if "--self-test" in sys.argv:
         sys.exit(self_test() or unplaced_self_test())
+    if "--origin" in sys.argv:
+        sys.exit(origin_report(sys.argv[sys.argv.index("--origin") + 1]))
     if "--unplaced" in sys.argv:
         sys.exit(unplaced_report(sys.argv[sys.argv.index("--unplaced") + 1]))
     if "--fetch" in sys.argv:

@@ -33,6 +33,8 @@ Certainty **C**: disputed, or an inference of ours. Discriminating power **2**: 
 
 Compared in version 5.9 with the abstract of `yamaguchi2012`, as the note in the clue records, and again in version 5.24 with the abstract retrieved. Found: the deep sea off the coast of Japan, electron microscopy, a "single nucleoid membrane", "endosymbionts that resemble bacteria", and a form "distinct from both prokaryotes and eukaryotes". Not in the abstract: the depth, the worm and the count of one cell.
 
+**Looked for again on 3 December 2026 (task T-0256; routes as the reading agent of package R2.1 reports them, not repeated by the coordinator).** Europe PMC records `yamaguchi2012` as not in PubMed Central and not open access, Semantic Scholar gives its open copy as closed, and Crossref gives only the publisher's link. The abstract was read again and holds what version 5.24 found. The depth, the worm and the count of one cell stay unchecked. What would complete it: the article itself, from a library.
+
 ## What would end it
 
 It ends when a second specimen is found, sequenced, and falls inside the tree, or when the first is shown to be an artefact of preparation.

@@ -11,7 +11,7 @@ introduced: v1.7-or-earlier
 cites: [zheludev2024, obeliskhotspring2026]
 sources:
   - "Zheludev et al. 2024"
-  - "Nature Communications 2026"
+  - "Urayama et al. 2026"
 ---
 
 ## What was observed

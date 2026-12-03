@@ -34,6 +34,8 @@ Certainty **A**: undisputed in the literature. Discriminating power **0**: both 
 
 Compared in version 5.24 with the abstract of `biebricher1996`, retrieved for this comparison. All of it is there: RNA species generated without a template and replicated by the polymerase, which "differed from sample to sample in molecular weight and sequence", and "No replicating RNA species were detected in vivo in cells expressing T7 RNA polymerase". No text of `biebricher1986` is held.
 
+**Version 5.203, 3 December 2026 (task T-0243):** `biebricher1996` was read in full by a reading agent, in the publisher's scan, and the two quotations above stand in it. Until now its body was known here only through an audit. The mark is unchanged.
+
 ## What would end it
 
 It ends if the product is traced to a strand carried into the reaction, or the differences from run to run to a pool of such strands. It does not reach a beginning either way: the enzyme is a product of evolution.

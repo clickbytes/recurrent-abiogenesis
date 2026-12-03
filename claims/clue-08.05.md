@@ -39,6 +39,8 @@ Compared in version 5.76 with the open full text of `metzger2016`, held in `sour
 
 The earlier comparison, kept as it was written: Compared in version 5.24 with the abstracts of `baezortega2019` and `metzger2016`. Found: a dog tumour lineage that "arose several millennia ago" and passes between hosts; independent transmissible cancer lineages in several shellfish, one of them crossing between species. Not in the abstracts: 4,000 to 8,500 years, and the count of at least ten.
 
+**Figures checked on 3 December 2026 (version 5.203, task T-0192; a pass that marks and does not correct).** `baezortega2019` was reached in full, in the authors' manuscript at PubMed Central (read and not kept): "CTVT originated ~4,000–8,500 years ago in Central or Northern Asia", around an interval of "4,148–8,508 years ago". Neither figure is in `metzger2016`, held in full. Found.
+
 ## What would end it
 
 As new life it ends on its standard explanation: the lineages derive from their hosts. It stays as evidence that new self-propagating lineages form out of existing cells, which is the narrower claim of the article.
