@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-241 open: 36 decide, 10 blocked, 195 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+239 open: 36 decide, 10 blocked, 193 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (195)
+## Work that can be done (193)
 
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
@@ -230,7 +230,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0041**](tasks/T-0041.md) [data] The pair of clue 12.2 read together
 - [**T-0040**](tasks/T-0040.md) [data] The 70 percent level
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
-- [**T-0038**](tasks/T-0038.md) [data] The same pattern before the appearance
 - [**T-0037**](tasks/T-0037.md) [data] The exact match in a diverged copy
 - [**T-0036**](tasks/T-0036.md) [data] Corrections and retractions
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
@@ -257,9 +256,8 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0009**](tasks/T-0009.md) [data] Sources marked blocked after one route
 - [**T-0007**](tasks/T-0007.md) [data] The section What would end it of the clues is rendered by nothing
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
-- [**T-0005**](tasks/T-0005.md) [data] The certainty of clue 7.5
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 38 done, 2 dropped, 48 superseded.
+Not listed: 40 done, 2 dropped, 48 superseded.

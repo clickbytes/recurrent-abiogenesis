@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 436, against 256, for 26, mixed 3** of 721 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 436, against 258, for 26, mixed 3** of 723 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -17,6 +17,8 @@ Across the whole history: **neutral 436, against 256, for 26, mixed 3** of 721 r
 - *(against)* The three media of the half-lives were named in two ways, and the older names are corrected where they are read as measurements
 - *(against)* Sections 25.2 and Q-009 did not say at what concentration of nucleotides an extension has been shown
 - *(against)* Eight entries of the index were found in part and four gave the atlas's downgrade criterion as its verdict; all are corrected in one pass of their own
+- *(against)* Section 4.2 called a first detection after an empty sample an appearance, and Q-001 had shown in version 5.97 that the same pattern occurs in a donor already known to carry the element
+- *(against)* Clue 7.5 regraded from certainty A to B
 
 ### Version 5.201
 
