@@ -68,11 +68,11 @@ contig and the stored reference); 47 of 59 sites usable (37 anchored by REF, 10 
     site at which the seven carriers' alleles differ; the criterion counted 29 of 47 usable sites as
     differing, wider than I assumed). FAILED: "at most 4 of 12 consistent with a proper subset of the
     carriers": all 12 exclude at least one carrier donor, because a carrier with a call that is not the
-    base read is excluded; the carriers still consistent are 1 for one fragment (5009, alleles at 2
-    VCF-site mismatches, only donor 5001 not excluded), 2 for two, 3 for two, 4 for two, 5 for two, 6
-    for three. HELD in the sense that 1 fragment, not more than 3, is consistent with exactly one
-    carrier and 6 of 12 non-REF alleles occur in only 3 fragments (the other 9 read REF at every
-    site, which almost every carrier also holds). The result "changes if" conditions: not met.
+    base read is excluded; the carriers still consistent are 1 for one fragment (5009, 2 mismatches
+    to the reference, both at VCF sites, only donor 5001 not excluded), 2 for two, 3 for two, 4 for two, 5 for two, 6
+    for three. The prediction "no more than 3 fragments consistent with exactly one carrier" held
+    (1 of 12). Four ALT alleles are read in 3 single fragments (3037: 1, 5009: 1, 6037: 2); the other 9
+    read REF at every usable site. The "result changes if" conditions were not met.
     What it shows and does not: nine of twelve single fragments carry only the allele nearly every
     carrier holds, so they decide almost nothing between carriers or against a donor's own sequence;
     three carry an ALT allele and narrow the carriers to 1 (5009), 3 (3037) and 4 (6037). No fragment
