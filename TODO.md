@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-159 open: 21 decide, 15 blocked, 123 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+155 open: 21 decide, 15 blocked, 119 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -54,7 +54,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (123)
+## Work that can be done (119)
 
 - [**T-0348**](tasks/T-0348.md) [data] Section 10.3 says the later criticism of the formal test is not answered by the reply; the later papers answer it
 - [**T-0347**](tasks/T-0347.md) [data] Section 4.1 gives a cause for the result of 1996 in cells that its source does not give
@@ -115,10 +115,8 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0161**](tasks/T-0161.md) [data] Step 7 is held by nothing that runs it
 - [**T-0159**](tasks/T-0159.md) [data] A blocks declared on one side and not the other is not reported
 - [**T-0158**](tasks/T-0158.md) [data] Q-047's worry about step 1 is a worry
-- [**T-0156**](tasks/T-0156.md) [data] The proposals behind the withdrawals of placement were not read
 - [**T-0154**](tasks/T-0154.md) [data] The species with no realm are mostly satellites and the Baculoviridae
 - [**T-0153**](tasks/T-0153.md) [data] One catalogue, one domain
-- [**T-0152**](tasks/T-0152.md) [data] The unplaced set at the family went up 100-fold in one revision and Section 21.1 does not say so
 - [**T-0151**](tasks/T-0151.md) [data] Read the five closing sources
 - [**T-0148**](tasks/T-0148.md) [data] Direction of the lentivirus case
 - [**T-0145**](tasks/T-0145.md) [data] The sizes of the byproducts are the measurement Q-027 and Q-016 both need
@@ -177,7 +175,5 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0007**](tasks/T-0007.md) [data] The section What would end it of the clues is rendered by nothing
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
-- [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
-- [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 124 done, 5 dropped, 58 superseded.
+Not listed: 128 done, 5 dropped, 58 superseded.

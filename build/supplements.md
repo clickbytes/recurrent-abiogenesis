@@ -557,6 +557,7 @@ One subsection per pass. The thematic sections below, H.1 onwards, hold the same
 | **Five sources known here through an abstract or through someone else's reading were read in full, and what was taken from them was found.** `imachi2020` and `kashyap2026`: the twelve years, the lag of 30 to 60 days, the doubling time of 14 to 25 days and the 354 days are in the articles; *labelled late* is the assessment's wording for a sentence that is there in other words. `rnatemplated2025`: an outside review's account of what it says of earlier reports is found, and questions Q-021 and Q-027 had put it more broadly than the article does, which gives the reports of 1973 and 2001 one sentence. `biebricher1996` and the study of false positives in occupancy, both held until now as an audit's reading: the figures are found; 281 cells is a sum of three counts and is not printed. Four files are held under their licences and one was read and not kept. Clue 2.1 now rests on a source read in full: of 81 clues, 28. **One statement of Section 4.1 says more than its source:** the cause the authors of 1996 gave for finding nothing in cells is one sentence about nucleic acid binding the polymerase, and the section joins to it a preference for DNA that the article reports in vitro and does not join. Owed in a pass of its own, task T-0347. Tasks T-0216 and T-0218 closed | neutral |
 | **The two later papers on the formal test of common ancestry were read for what they say of its author's reply.** Section 10.3 says of that reply that the later criticism is not answered by it, and that the test is not shown to measure similarity alone. The papers of 2014 and 2016 answer the reply by name: they call its account of the simulated sequences incorrect, and the second concludes that the counterexamples found a drawback of the test, "of relying on sequence similarity". Neither disputes the common ancestry of the real proteins. Recorded in the three entries of the reference list; the three texts are held. The sentence of Section 10.3 is owed a correction in a pass of its own, task T-0348. Task T-0213 closed | neutral |
 | **For the lentiviruses, the age the source of clue 10.5 calls biased is the young one, and the old one comes from copies preserved in host genomes.** That is the condition the clue itself names as what would end it for a family, met by the clue's own source. Recorded in the clue; what follows for its reading under the hypothesis and for its grade is owed in a pass of its own, task T-0148 | against |
+| **All seventeen proposals that the virus lists name for a species leaving a placement have been read; fourteen had not been fetched.** The 106 species that left the order of tailed phages in 2021 are three things, all following from its abolition: 57 lost their family too, 29 passed into five families made that year, 20 kept their family. The three single movements, unread until now, were each made on a finding about the species: one shares no gene with the family the shape of its particle had put it in, one has a genome of two kinds, one was entered in a family by mistake. **The rise of the species with no family from 19 to 2,078 in one revision is counted to its cause:** 1,774 are in genera of the three families abolished that year, 285 in genera new to the list, 19 in genera that had none (`analysis/ictv_revisions.py --origin`, with a saved run and two new cases in its self-test). For the realm Volvereviria, of which the committee's document says its proteins suggest an independent origin, what is published on where the group came from was looked for by eight saved queries, and no abstract says. Section 21 and questions Q-043 and Q-037 record it. The route to the proposal files, which is not the one the lists' names give, is in the analysis folder. Tasks T-0003, T-0156, T-0152 and T-0002 closed | neutral |
 
 #### Version 5.202
 
@@ -6334,6 +6335,25 @@ Run as designed in version 5.154, on the file fetched after that version was com
 
 **What it does not show,** as the design said. A division here is what the method of the database makes, since it is built to remove groups a tree of proteins does not keep together; a union is what making ranks even makes. The taxonomy at NCBI is what the genomes were filed under and not a taxonomy by phenotype alone. And nothing here bears on beginnings.
 
+#### Volvereviria: what was looked for on where the group came from (version 5.203)
+
+The section of version 5.140 quotes the document that divided Monodnaviria: of the microviruses, which it makes a realm, it says that their two hallmark proteins are not close to those of other known viruses, "suggesting an independent origin of this virus group", and it names no source. What is published on where that group came from had not been looked for (task T-0002). It was looked for on 3 December 2026 in Europe PMC, by eight queries over all fields, fixed in a script before any was run; the first 25 records of each are kept in `sources/abstracts/q037-volvereviria-2026-12-03.json`, 67 different records. Abstracts only: no full text was read.
+
+| Query | Records |
+| --- | --- |
+| `Volvereviria` | 4 |
+| `Sangervirae` | 17 |
+| `Microviricetes` | 10 |
+| `"Sangervirae" OR "Volvereviria" OR "Microviricetes"` | 27 |
+| `"Monodnaviria" AND "Microviridae"` | 35 |
+| `Microviridae AND "jelly roll" AND (ancestor OR ancestral OR "common origin" OR relationship)` | 40 |
+| `microvirus AND "single-jelly-roll" AND (origin OR evolution)` | 3 |
+| `Microviridae AND "independent origin"` | 2 |
+
+**Found.** The article that reports the reorganisation (doi 10.1128/jvi.01019-26, 2026) says in its abstract that "comprehensive analysis of the expanded virus sequence and structure databases revealed that neither replication nor structural modules within this realm were monophyletic", and that the three kingdoms were moved "to separate new, likely, monophyletic realms". That is a statement of what the group is not related to. An earlier study (doi 10.1038/s41467-019-11433-0, 2019) says in its abstract that "the rep genes of prokaryotic DNA viruses appear to have evolved from HUH endonuclease genes of various bacterial and archaeal plasmids"; the abstract does not name the microviruses.
+
+**Not found.** A sentence, in any of the 67 abstracts, that says where the microviruses or their realm came from. Each abstract was searched for a sentence that names the group and holds a word of origin or descent; two sentences do, the one of the 2026 article quoted above and one about subfamilies within the group, and neither says it. So at the level of abstracts the committee's "independent origin" stands as an inference from the absence of close relatives of two proteins, with a published view that the replication genes of such viruses came from plasmids and nothing found on the protein of the capsid. An absence in abstracts is not an absence in the literature; the full texts of the two articles are where a statement would be, and neither was opened.
+
 ### Q-038 · Inside a group joined by its form, is the members' likeness nested, as descent leaves it, or flat, as convergence would?
 
 **Status:** answered · **Needs:** data · **Threads:** T-12, T-13
@@ -7047,7 +7067,7 @@ The two differ in a way that can be measured over time. If being unplaced is a p
 
 **Answered in version 5.140, and the sentence this question opened on was this project's misreading.** The set of species with no taxon at a rank does not empty steadily (version 5.38), so being unplaced is not simply a stage of work. But the one case the paper cared about, the viroids taken out of a realm in 2019, was the correction of a clerical error: the committee's document says their inclusion had never been proposed, intended or discussed. They are left out of the realm of RNA viruses by its criterion, a polymerase of the virus's own, which is a property of the object, and no realm has been proposed for them, which is a matter of effort. Of the other 221 movements out of a placement in ten years, 218 are tailed phages left without an order or a family when the committee abolished its families made by form, as not monophyletic, or promoted a family to an order.
 
-What is left is work: ~~eleven of the seventeen proposals named were not fetched, three of the six fetched were not read through,~~ 14 of the seventeen proposals named were not fetched (**corrected in version 5.147** from eleven, a miscount), those fetched have since been read in their bodies, and no catalogue other than this one was looked at.
+What is left is work: ~~eleven of the seventeen proposals named were not fetched, three of the six fetched were not read through,~~ ~~14 of the seventeen proposals named were not fetched (**corrected in version 5.147** from eleven, a miscount), those fetched have since been read in their bodies, and~~ no catalogue other than this one was looked at. **Version 5.203:** all seventeen proposals have been fetched and read, and the rise of the unplaced set at the family in 2021 is counted to its cause; the last section says what they hold.
 
 #### What would close it
 
@@ -7160,6 +7180,42 @@ Version 5.140 quoted the committee's correction of 2019, which says the viroids 
 So the text proposes a realm for viruses that copy themselves with a polymerase of their own, and its table assigns to it two families and a genus that have none. The list of 2018 followed the table. That is what the correction of 2019 says happened, and it can be checked without taking the committee's word.
 
 **What it adds to the answer.** Nothing changes in it. The reading that the catalogue had placed the viroids and then withdrawn them was wrong in version 5.140 on the committee's testimony, and is wrong here on the two files.
+
+#### All seventeen proposals read, and where the rise at the family came from (version 5.203)
+
+**What was done.** Version 5.147 left 14 of the 17 proposals that the lists name for a movement out of a placement not fetched. A reading agent fetched and read all 14 on 3 December 2026 (tasks T-0003 and T-0156), and a fifteenth that the list of 2021 names for most of its species with no family. Their sizes and checksums are in `analysis/ictv-revisions/README.md`, with the route to them, which is not the one the lists' own file names give; they are not kept. Every quotation in this section was found by script in the text of the document it is given to. The counts are taken from `analysis/ictv-revisions/placed-to-unplaced.tsv` and from the two lists by the script, and agree with the agent's.
+
+**The 106 species that left the order in 2021 are three things, all following from one document.** The order Caudovirales was abolished by 2021.001B, so every species in it lost the order. What became of the 106 that can be followed by name:
+
+| What became of the species | Species | Its family in 2020, and in 2021 |
+| --- | --- | --- |
+| lost its family too, the family being abolished by the same document | 57 | Siphoviridae 47, Myoviridae 10; none |
+| passed into a family made in that year | 29 | Siphoviridae to Mesyanzhinovviridae 12, Myoviridae to Straboviridae 6, Siphoviridae to Casjensviridae 4, Siphoviridae to Zierdtviridae 4, Siphoviridae to Vilmaviridae 3 |
+| kept its family and lost only the order | 20 | Autographiviridae 19, Demerecviridae 1 |
+
+The 57 of the first line are the 57 listed at the family, species for species. The documents that made the new families give relatedness as their reason, and one names the abolition as its occasion: "With the planned abolishment of the family Myoviridae [1], we propose the creation of two new families from phage that have previously been referred to as T4-like phages." Another: the analyses "lead us to conclude that the Chi-like phages form a cohesive group which are united at the family level." The six others the lists name beside the abolition make subfamilies or genera and take no family away; one says its subfamily was "extracted as a monophyletic group from the order Caudovirales". All eleven documents of 2021 carry the committee's own note: "Acceptance of proposal 2021.001B.abolish_Caudovirales by EC53 results in removal of the order Caudovirales and families Myoviridae, Podoviridae and Siphoviridae. All underlying taxa are to be assigned directly to the class Caudoviricetes."
+
+**The 56 of 2024.** 55 are species of Autographiviridae, the family promoted to an order: the list marks 42 of them as renamed and promoted and 13 as moved. The document was read again and the agent found no sentence in it saying why these species are in the order and in none of its four families. The one other is a correction, below.
+
+**The three single species, whose proposals had not been fetched.** Each was moved on a finding about that one species; the other 251 moved with a group that was abolished, promoted or corrected as a whole.
+
+- **2016, out of an order:** *Thermoproteus tenax virus 1*. The proposal: "Create genus Alphatristromavirus within the new family Tristromaviridae and remove genus Alphalipothrixvirus from the family Lipothrixviridae." The virus had been put in that family "based on the overall morphology and the presence of the external envelope", and "more detailed analyses on its virion organization and genome sequence show that it does not share any homologous gene with the rest of the members of this virus family"; "Even the major virion proteins of TTV1 are unrelated to those of other members of the Lipothrixviridae and their virion organizations are markedly different." It went into a family of its own, which has no order.
+- **2019, out of a family:** *Paenibacillus virus Lily*. Its genus was taken out of Siphoviridae and set under the order directly, its genome being of two kinds: "It appears that the left end of the Lily genome is of myoviral origin while the right end is more closely related to Paenibacillus siphoviral genomes."
+- **2024, out of a family:** *Takahashivirus PBS1*. A correction of the year before: "the genus Takahashivirus should be removed from the family Chimallivirus, as it was included in our proposal excel sheet last year by mistake and should not belong to this family." The reason given beside it: "it does not cluster with this family on phylogenetic trees".
+
+**So, of the 254, with every proposal read:** 33 are the correction of a clerical error; 218 are tailed phages whose order or family was abolished or promoted, of which 29 went into a new family in the same revision and 20 kept the one they had; three are single species moved on a finding about them, and in one of the three the finding is that the species shares no gene with the family the shape of its particle had put it in. That last is the pattern of the tailed phages in one species, a group made by form taken apart when genomes were compared; it is recorded here and nothing is built on it. Nothing in this changes the answer of version 5.140: no species has left a realm it was meant to be in.
+
+**Where the rise at the family came from (task T-0152).** Between the lists of 2020 and 2021 the species with no family went from 19 of 9,110 to 2,078 of 10,434. The list of 2021 does not say why: for 1,485 of the 2,078 the proposal it names is 2021.010B, titled "Rename 2,532 bacterial virus species to the binomial format", because the column holds the last change made to a species and not the one that took its family away. A species renamed in that year cannot be followed by its name, and its genus can. `python analysis/ictv_revisions.py --origin DIR` counts the species of the later list under the family their genus had in the earlier one:
+
+| The genus of the species, in the list of 2020 | Species with no family in 2021 |
+| --- | --- |
+| was in Siphoviridae | 1,279 |
+| was in Myoviridae | 367 |
+| was in Podoviridae | 128 |
+| is not in that list | 285 |
+| had no family there either | 19 |
+
+The three families hold no species in the list of 2021; they are the three that 2021.001B abolished: "We also propose to abolish the morphology-based phage families Myoviridae, Siphoviridae and Podoviridae which have been repeatedly shown not to be monophyletic." So 1,774 of the 2,078 are the abolition, and 285 are species in genera new to the list that were given no family. At the order the same count gives 3,031 of 4,066 in genera of the abolished order. The saved run is `analysis/ictv-revisions/results-origin.txt`. These numbers were in hand before the report was written into the script: the reading agent had counted them from the two lists on the same day, and the script is the check of that count. They agree.
 
 ### Q-044 · For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?
 

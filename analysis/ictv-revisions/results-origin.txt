@@ -1,0 +1,43 @@
+Run of analysis/ictv_revisions.py --origin on 3 December 2026, Python 3.14.7, on the twelve lists whose SHA-256 sums are in the script and were checked by it before computing. The counts for the family were in hand before this report was written: a reading agent had counted them from the two lists on the same day (task T-0152), and this run is the check of that count and not a prediction. The self-test, run before it:
+
+ok   synthetic: the renamed species is followed
+ok   synthetic: F1 divided into F1 and F1new
+ok   synthetic: F2 and F3 united into F23
+ok   synthetic: F5 to F5x is a rename, not a move
+ok   synthetic: one species unassigned from its family
+ok   synthetic: one first assignment to a realm
+ok   synthetic: a realm left by one species is a division of R1
+ok   synthetic: a rank nobody holds yet does not exist
+ok   synthetic: a rank that exists counts its gaps
+ok   synthetic: every species is placed at the family
+ok   synthetic: of three unplaced, one placed, one still unplaced
+ok   synthetic: a species that had a realm and has none is listed, by its earlier name, through a rename
+ok   synthetic: fates by species: placed, still unplaced, not followed
+ok   synthetic: a renamed unplaced species is followed to its new name
+ok   synthetic: the two columns are found under the heading of 2015 and under that of 2017
+ok   synthetic: the unplaced of a later list are counted under the family their genus had
+ok   synthetic: a species that has a family in the later list is not counted among its unplaced
+
+Where a rise in the unplaced set came from: the ICTV master species lists, 2015 to 2025 (Q-043, task T-0152)
+For each pair of lists and each of the ranks order and family at which the number of species with no taxon
+at least doubled: those species of the LATER list, counted under the taxon their genus had in the EARLIER
+list. A species is followed here by its genus and not by its name. Beside each taxon, what it holds in the
+later list; a taxon that holds nothing there was abolished or renamed between the two.
+
+2020 to 2021, order: 548 of 9110 species had none, then 4066 of 10434
+   3031  genus was in Caudovirales           which holds 0 species in the later list
+   3031  in all had a genus the earlier list placed, 3031 of them in a taxon the later list does not hold
+    506  (its genus had none either)
+    528  (its genus is not in the earlier list)
+      0  (its genus sat in more than one)
+      1  (the species has no genus)
+
+2020 to 2021, family: 19 of 9110 species had none, then 2078 of 10434
+   1279  genus was in Siphoviridae           which holds 0 species in the later list
+    367  genus was in Myoviridae             which holds 0 species in the later list
+    128  genus was in Podoviridae            which holds 0 species in the later list
+   1774  in all had a genus the earlier list placed, 1774 of them in a taxon the later list does not hold
+     19  (its genus had none either)
+    285  (its genus is not in the earlier list)
+      0  (its genus sat in more than one)
+      0  (the species has no genus)
