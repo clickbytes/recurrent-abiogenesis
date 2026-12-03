@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-213 open: 36 decide, 10 blocked, 167 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+211 open: 36 decide, 10 blocked, 165 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,7 +64,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (167)
+## Work that can be done (165)
 
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
@@ -112,7 +112,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0224**](tasks/T-0224.md) [data] 27 bibliography entries have no title, and 50 no reading level
 - [**T-0223**](tasks/T-0223.md) [data] legendre2018
 - [**T-0222**](tasks/T-0222.md) [data] Two works cited in Supplement K are not in the bibliography
-- [**T-0221**](tasks/T-0221.md) [data] rnatemplated2025 has no authors or volume
 - [**T-0220**](tasks/T-0220.md) [data] Clues 3.3, 12.2 and 3.4 name a journal and a year as their source
 - [**T-0218**](tasks/T-0218.md) [data] Check the review's reading of rnatemplated2025
 - [**T-0217**](tasks/T-0217.md) [data] The slowest copying a setting allows, computed
@@ -125,7 +124,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0207**](tasks/T-0207.md) [data] The comparison is one reader's, made once
 - [**T-0203**](tasks/T-0203.md) [data] The reports this pass could not find by its method
 - [**T-0202**](tasks/T-0202.md) [data] The strongest case the records allow is written nowhere in the repository
-- [**T-0201**](tasks/T-0201.md) [data] A PMID for the source of clue 2.3 turned up in the search for Q-027
 - [**T-0200**](tasks/T-0200.md) [data] Q-042 first, because it can take two links away
 - [**T-0195**](tasks/T-0195.md) [data] Seven questions were added and no clue, record or conjecture
 - [**T-0192**](tasks/T-0192.md) [data] Twenty-two of the thirty-five clues that quote a figure quote at least one that is in no text held
@@ -234,4 +232,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 69 done, 2 dropped, 48 superseded.
+Not listed: 71 done, 2 dropped, 48 superseded.
