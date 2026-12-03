@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-161 open: 21 decide, 15 blocked, 125 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+160 open: 21 decide, 15 blocked, 124 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -54,12 +54,11 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (125)
+## Work that can be done (124)
 
 - [**T-0345**](tasks/T-0345.md) [data] Whether the kill criterion of register record R5 is met by the expression of concern
 - [**T-0344**](tasks/T-0344.md) [data] Read the cited sources for which a second route answered
 - [**T-0343**](tasks/T-0343.md) [data] Clue 7.1 states as observed what its source, read in full, says it infers
-- [**T-0342**](tasks/T-0342.md) [data] The check of the figures a clue quotes does not read the full texts held
 - [**T-0341**](tasks/T-0341.md) [data] The checksums pinned for the SRA toolkit and Infernal installers were never compared with published ones
 - [**T-0340**](tasks/T-0340.md) [data] The manuscript step of the build waits 28 seconds while using one second of processor
 - [**T-0339**](tasks/T-0339.md) [data] The order of the open work from 3 December 2026: lanes, waves and packages for agents (replaces T-0328)
@@ -182,4 +181,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 119 done, 5 dropped, 58 superseded.
+Not listed: 120 done, 5 dropped, 58 superseded.
