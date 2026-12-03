@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 460, against 266, for 27, mixed 3** of 756 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 461, against 266, for 27, mixed 3** of 757 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -20,6 +20,7 @@ Across the whole history: **neutral 460, against 266, for 27, mixed 3** of 756 r
 - *(neutral)* Three register records cited no source; each now cites the article its name or its figure is in
 - *(neutral)* Record R1, viroids, was marked *not found* against the abstract of its source; the full text holds its size and its replication
 - *(neutral)* Twenty-six bibliography entries that carried no identifier carry a DOI, nineteen of them a PMID as well, and one entry gains its title
+- *(neutral)* Clue 5.6 was compared with nothing; the abstract of its source was reached and holds the half that is the source's
 
 ### Version 5.202
 
@@ -107,7 +108,7 @@ Across the whole history: **neutral 460, against 266, for 27, mixed 3** of 756 r
 | ...resting on a source shown to be read in full | **27** |
 | ...whose statement was found in what was read of its source | **49** |
 | ...whose statement differs from its source, or was not found in it | **0** |
-| ...whose statement was never compared with a text | **3** |
+| ...whose statement was never compared with a text | **2** |
 | Register records whose level and signatures were found in what was read | **5 of 21** |
 | ...differing from their source, or absent from it | **0** |
 | Numbers in the paper's own sentences (sections 3.5, 9.1 and 25.2) whose statement was found | **14 of 18** |
@@ -115,7 +116,7 @@ Across the whole history: **neutral 460, against 266, for 27, mixed 3** of 756 r
 | Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
-| Bibliography entries | 354, 325 with a reading level |
+| Bibliography entries | 354, 326 with a reading level |
 | Decisions in force | 43, and 1 superseded |
 | Open or proposed questions | 30 of 50 |
 

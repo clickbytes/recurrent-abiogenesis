@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 325 of the 354 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 326 of the 354 entries.
 
 | Reading level | Entries |
 | --- | --- |
 | `full text` | 73 |
-| `abstract` | 215 |
+| `abstract` | 216 |
 | `search extract` | 13 |
 | `secondary` | 24 |
-| `unstated` | 29 |
+| `unstated` | 28 |
 
 ## Entries
 
@@ -335,7 +335,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`uetake2016`** — Microbial community variation in cryoconite granules on Qaanaaq Glacier, NW Greenland `[full text]`
 - **`obeliskhotspring2026`** — Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily `[full text]`
 - **`uwins1998`** — Novel nano-organisms from Australian sandstones `[full text]`
-- **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100.
+- **`vaitilingom2012`** — Vaitilingom, M. et al. (2012). Long-term features of cloud microbiology at the Puy de Dome. Atmos. Environ. 56, 88-100. `[abstract]`
 - **`vallejomarin2015`** — Vallejo-Marin, M. et al. (2015). The recent origin of an allopolyploid plant. New Phytol. 206, 1115-1125. (dagger) `[abstract]`
 - **`vasas2015`** — Vasas, V. et al. (2015). Evolution before genes. Biol. Direct 7, 1. (dagger) `[abstract]`
 - **`vasas2010`** — Vasas, V., Szathmary, E. and Santos, M. (2010). Lack of evolvability in self-sustaining autocatalytic networks constrains metabolism-first scenarios for the origin of life. Proc. Natl. Acad. Sci. USA 107, 1470-1475. `[abstract]`

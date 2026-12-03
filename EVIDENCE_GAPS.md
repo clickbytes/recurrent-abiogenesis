@@ -336,10 +336,10 @@ How far the best source under each clue was read (the table of Section 19.2a):
 | Of 81 clues, the best source is | Count | Of the 6 that discriminate |
 | --- | --- | --- |
 | read in full | 27 | 4 |
-| an abstract | 50 | 2 |
+| an abstract | 51 | 2 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
-| cited, but with no reading level recorded | 2 | 0 |
+| cited, but with no reading level recorded | 1 | 0 |
 | not cited at all, with the reason given in the clue | 1 | 0 |
 
 Whether the full text of each of the 134 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
@@ -355,7 +355,7 @@ Whether the full text of each of the 134 sources cited by a clue or a register r
 
 The 83 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `daghino2026`, `digiulio2009`, `drake1991`, `dvorak2014`, `flores2022`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `ltee2015sustained`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `wiser2013`, `wu2025`, `wu2025concern`, `wubisaro2025`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 354 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `vaitilingom2012`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 354 entries of the bibliography, 28 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `deoliveiramartins2014`, `eigen1971`, `gse63586`, `haba2025`, `hajimorad2009`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `millar2008`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `sage2011`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -363,7 +363,7 @@ Every clue, register record and entry of the index says whether its statement wa
 
 | | found | found in part | differs | not found | not compared |
 | --- | --- | --- | --- | --- | --- |
-| Clues | 49 | 29 | 0 | 0 | 3 |
+| Clues | 49 | 30 | 0 | 0 | 2 |
 | Register records | 5 | 16 | 0 | 0 | 0 |
 | Entries of the index of objects | 34 | 0 | 0 | 0 | 18 |
 
@@ -393,8 +393,8 @@ Every clue, register record and entry of the index says whether its statement wa
   - Against the source: Not compared: the figure is this paper's own estimate, and `johnson2003` carries no reading level and no text of it is held. Looked for again in version 5.82: OpenAlex holds no abstract for it, and the Semantic Scholar service answers that the abstract has been withheld by the publisher; Europe PMC has no record and Crossref no abstract. The article is not open. The source stays unread, by four routes. Looked for…
 - **5.5** (found in part). Known life appeared soon after the Earth became habitable; the ancestor of all cells dates to about 4.2 billion years.
   - Against the source: Compared in version 5.76 with the open full text of `moody2024`, held in `sources/fulltext/moody2024-PMC11383801.xml`, and still found in part. The text was searched for *habitable*, *soon after* and *shortly after* and has none of them. What it holds is the bound from which the clue's first half is this paper's own inference: "the maximum-age bound based on the time of the Moon-forming impact (4,510 million years…
-- **5.6** (not compared). Cloud water holds so few cells that, by our estimate, at most about one droplet in 20,000 contains one.
-  - Against the source: Not compared: the figure is this paper's own estimate, and `vaitilingom2012` carries no reading level and no text of it is held. Looked for again in version 5.82: OpenAlex holds no abstract for it, and the Semantic Scholar service answers that the abstract has been withheld by the publisher; Europe PMC has no record and Crossref no abstract. The article is not open. The source stays unread, by four routes.
+- **5.6** (found in part). Cloud water holds so few cells that, by our estimate, at most about one droplet in 20,000 contains one.
+  - Against the source: Not compared: the figure is this paper's own estimate, and `vaitilingom2012` carries no reading level and no text of it is held. Looked for again in version 5.82: OpenAlex holds no abstract for it, and the Semantic Scholar service answers that the abstract has been withheld by the publisher; Europe PMC has no record and Crossref no abstract. The article is not open. The source stays unread, by four routes. Version…
 - **6.1** (found in part). ~~Sequencing enzymes are specific to natural DNA and RNA of one handedness. Every survey of the biosphere is a survey of those two polymers.~~ Narrowed in version 5.202…
   - Against the source: Compared in version 5.24 with what the entry of `mirrorimagepcr` records as read from its full text, and with its abstract. Found: the natural and the mirror-image polymerase "operate with strict chiral specificity", and "a practical l-DNA sequencing technology is currently unavailable". The second sentence, that every survey of the biosphere is a survey of those two polymers, is this paper's inference and is not…
 - **6.2** (found in part). Obelisks are present in about 7% of human stool and half of oral samples analysed, and were unknown until 2024. Inocles occur in 74% of people. ~~and were unseen before…
