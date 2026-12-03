@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Obelisks are present in about 7% of human stool and half of oral samples analysed, and were unknown until 2024. Inocles occur in 74% of people and were unseen before long-read sequencing.
+Obelisks are present in about 7% of human stool and half of oral samples analysed, and were unknown until 2024. Inocles occur in 74% of people. ~~and were unseen before long-read sequencing.~~ **Narrowed in version 5.202 (task T-0336):** the source gives two reasons for the miss, hedged: that sequencing depth "could be" one, and that several regions are hard to assemble from short reads (48 of 102 breakpoints overlap repetitive insertion sequences).
 
 ## How it reads under the hypothesis
 

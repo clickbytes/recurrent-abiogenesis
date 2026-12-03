@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Sequencing enzymes are specific to natural DNA and RNA of one handedness. Every survey of the biosphere is a survey of those two polymers.
+~~Sequencing enzymes are specific to natural DNA and RNA of one handedness. Every survey of the biosphere is a survey of those two polymers.~~ **Narrowed in version 5.202 (task T-0336) to what the source states.** Both the natural and the mirror-image PCR systems "operate with strict chiral specificity", and "a practical l-DNA sequencing technology is currently unavailable". That every survey of the biosphere is a survey of the natural polymers is this paper's inference and not the source's.
 
 ## How it reads under the hypothesis
 

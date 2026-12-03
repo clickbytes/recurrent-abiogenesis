@@ -16,7 +16,7 @@ sources:
 
 ## What was observed
 
-Narnaviruses and mitoviruses consist of one RNA under 4,000 nucleotides and, in most cases, one protein: a polymerase. In the survey behind this clue 36 of 40 mitovirus representatives carry a single reading frame and the remaining four carry additional predicted genes, so this is a tendency and not a rule. They have no capsid and never leave the cell as a particle.
+Narnaviruses and mitoviruses consist of one RNA under 4,000 nucleotides and, in most cases, one protein: a polymerase. In the survey behind this clue 36 of 40 mitovirus representatives carry a single reading frame and the remaining four carry additional predicted genes, so this is a tendency and not a rule. They have no capsid. ~~and never leave the cell as a particle.~~ **Struck in version 5.202 (task T-0336):** the source says only that they lack a capsid protein.
 
 ## How it reads under the hypothesis
 
