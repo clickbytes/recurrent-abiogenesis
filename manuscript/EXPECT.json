@@ -74,6 +74,17 @@
       "the statement is found for 34, found in part for 0 and not compared for 18"
     ]
   },
+  "closed_cases": {
+    "_comment": "The base rate of Supplement D.5 is stated in six places and held by no record. These phrases bind them: a change of the count must change every one, and this list with them (version 5.204, task T-0357).",
+    "phrases": [
+      "five are examined to a conclusion and two are open",
+      "zero of five closed, with two cases open",
+      "five have reached a conclusion and two are open",
+      "zero of five closed cases from version 5.203, two cases being open",
+      "zero of five closed cases, with two open",
+      "five closed cases resolved the other way"
+    ]
+  },
   "numbers": {
     "by_state": {
       "found": 14,

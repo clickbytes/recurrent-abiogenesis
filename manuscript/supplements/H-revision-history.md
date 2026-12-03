@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.204
+
+| Change | Cut |
+| --- | --- |
+| **The base rate of version 5.203 had reached three of the places that state it and not the others.** Supplement D.5, Section 19.2 and Section 26.3 said zero of five closed cases with two open; the abstract, Section 23.1, the row V1 of Supplement F and question Q-045 went on saying six, and the popular summary of version 5.203 repeated six from the abstract. All now say five. The count is held by no record, so its sentences are named in `manuscript/EXPECT.json` and the build stops when one moves without the others. Found by a review of the whole after the release (task T-0357) | neutral |
+
 #### Version 5.203
 
 | Change | Cut |
