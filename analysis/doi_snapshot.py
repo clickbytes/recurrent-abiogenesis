@@ -12,7 +12,13 @@ source of the record whose DOI is the one asked for, as returned. A DOI the serv
 record for is listed under `unanswered`, with the query, so that the absence can be checked.
 
 Run:  python analysis/doi_snapshot.py              asks, and writes sources/abstracts/doi-check-<today>.json
-      python analysis/doi_snapshot.py --self-test  four constructed answers, labelled as such; asks nothing
+      python analysis/doi_snapshot.py --self-test  five constructed cases, labelled as such; asks nothing
+
+A run can be slow and can be stopped: on 3 December 2026 the service answered some requests in seven
+seconds and left others unanswered after forty. So every answer is put aside as it arrives, in
+external/doi-snapshot-partial.json, which is not committed, and a second run asks only for what the
+first did not get. The file under sources/ is written when every DOI has had an answer, and not before:
+a request that got no answer is not an answer that holds nothing.
 
 Standard library only. One request at a time, a quarter of a second apart.
 """
@@ -51,12 +57,12 @@ def pick(doi, answer):
     return dict((ours, same[0][theirs]) for theirs, ours in KEPT if same[0].get(theirs))
 
 
-def ask(doi, tries=3):
+def ask(doi, tries=3, wait=60):
     url = SEARCH + urllib.parse.quote(query_of(doi))
     last = None
     for attempt in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=40) as resp:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=wait) as resp:
                 return json.loads(resp.read().decode("utf-8"))
         except (urllib.error.URLError, OSError, ValueError) as exc:
             last = exc
@@ -73,28 +79,52 @@ def dois():
     return out
 
 
+PARTIAL = os.path.join(ROOT, "external", "doi-snapshot-partial.json")
+
+
+def load_partial(today):
+    """What an earlier run of the same day put aside: {doi: the record kept, or None for an answer that held none}."""
+    try:
+        with io.open(PARTIAL, encoding="utf-8") as fh:
+            kept = json.load(fh)
+    except (IOError, OSError, ValueError):
+        return {}
+    return kept.get("answers", {}) if kept.get("retrieved") == today else {}
+
+
+def save_partial(today, answers):
+    os.makedirs(os.path.dirname(PARTIAL), exist_ok=True)
+    with io.open(PARTIAL + ".tmp", "w", encoding="utf-8", newline="\n") as fh:
+        json.dump({"retrieved": today, "answers": answers}, fh, ensure_ascii=False)
+    os.replace(PARTIAL + ".tmp", PARTIAL)
+
+
 def take():
     today = datetime.date.today().isoformat()
     wanted = dois()
-    records, unanswered, failed = {}, {}, {}
-    for n, doi in enumerate(sorted(wanted), 1):
+    answers = dict((doi, got) for doi, got in load_partial(today).items() if doi in wanted)
+    if answers:
+        print("  %d of %d already answered today and put aside; asking for the rest" % (len(answers), len(wanted)), flush=True)
+    failed = {}
+    for doi in sorted(wanted):
+        if doi in answers:
+            continue
         try:
-            got = pick(doi, ask(doi))
+            answers[doi] = pick(doi, ask(doi))
         except RuntimeError as exc:
             failed[doi] = str(exc)
+            print("  no answer yet: %s" % doi, flush=True)
             continue
-        if got:
-            records[doi] = got
-        else:
-            unanswered[doi] = wanted[doi]
-        if n % 50 == 0:
-            print("  %d of %d asked" % (n, len(wanted)), flush=True)
+        save_partial(today, answers)
+        if len(answers) % 25 == 0:
+            print("  %d of %d answered" % (len(answers), len(wanted)), flush=True)
         time.sleep(0.25)
     if failed:
-        for doi, why in sorted(failed.items()):
-            print("FAILED %s: %s" % (doi, why))
-        print("Nothing written: %d DOI(s) got no answer at all, which is not the same as an answer holding nothing." % len(failed))
+        print("Nothing written under sources/: %d of %d DOI(s) got no answer at all, which is not the same as an answer holding "
+              "nothing. The %d answers are put aside; run again to ask for the rest." % (len(failed), len(wanted), len(answers)))
         return 1
+    records = dict((doi, got) for doi, got in answers.items() if got)
+    unanswered = dict((doi, wanted[doi]) for doi, got in answers.items() if not got)
     out = {"retrieved": today, "service": "Europe PMC",
            "query": "search with DOI:\"...\", resultType lite; the record kept is the one whose DOI is the one asked for",
            "unanswered": dict(sorted(unanswered.items())), "records": dict(sorted(records.items()))}
@@ -104,7 +134,25 @@ def take():
         fh.write("\n")
     print("%d DOIs asked; %d held by Europe PMC, %d not. Written to %s" % (len(wanted), len(records), len(unanswered),
                                                                          os.path.relpath(path, ROOT).replace(os.sep, "/")))
+    try:
+        os.remove(PARTIAL)
+    except OSError:
+        pass
     return 0
+
+
+def _partial_of_another_day_is_ignored():
+    """load_partial on a constructed file, in a folder of its own; the real one is not touched."""
+    global PARTIAL
+    import tempfile
+    real = PARTIAL
+    with tempfile.TemporaryDirectory() as folder:
+        PARTIAL = os.path.join(folder, "partial.json")
+        try:
+            save_partial("2001-01-01", {"10.1000/x": None})
+            return load_partial("2001-01-01") == {"10.1000/x": None} and load_partial("2001-01-02") == {}
+        finally:
+            PARTIAL = real
 
 
 def self_test():
@@ -123,6 +171,8 @@ def self_test():
          (pick(doi, {"resultList": {"result": [ppr, med]}}) or {}).get("title") == "A title."),
         ("synthetic: an answer that holds nothing gives nothing",
          pick(doi, {"resultList": {"result": []}}) is None and pick(doi, {}) is None),
+        ("synthetic: what was put aside on another day is not taken for today's",
+         _partial_of_another_day_is_ignored()),
     ]
     for name, ok in cases:
         print("%s    %s" % ("ok  " if ok else "FAIL", name))

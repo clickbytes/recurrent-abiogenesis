@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 459, against 266, for 27, mixed 3** of 755 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 460, against 266, for 27, mixed 3** of 756 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -19,6 +19,7 @@ Across the whole history: **neutral 459, against 266, for 27, mixed 3** of 755 r
 - *(neutral)* The source of clue 7.1 had been held in full since version 5.76 and stood as read at its abstract; it is read in full
 - *(neutral)* Three register records cited no source; each now cites the article its name or its figure is in
 - *(neutral)* Record R1, viroids, was marked *not found* against the abstract of its source; the full text holds its size and its replication
+- *(neutral)* Twenty-six bibliography entries that carried no identifier carry a DOI, nineteen of them a PMID as well, and one entry gains its title
 
 ### Version 5.202
 

@@ -187,7 +187,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`jorgensen2016`** — Microbial Inventory of Deeply Buried Oceanic Crust from a Young Ridge Flank `[abstract]`
 - **`kachale2023`** — Kachale, A. et al. (2023). Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment. Nature 613, 751-758. `[abstract]`
 - **`kaeberlein2002`** — Kaeberlein, T. and Lewis, K. and Epstein, S. S. (2002). Isolating "uncultivable" microorganisms in pure culture in a simulated natural environment. Science 296, 1127-1129. `[abstract]`
-- **`karl1989`** —  `[search extract]`
+- **`karl1989`** — The measurement and distribution of dissolved nucleic acids in aquatic environments `[search extract]`
 - **`karnachuk2019`** — Domestication of previously uncultivated Candidatus Desulforudis audaxviator from a deep aquifer in Siberia sheds light on its physiology and evolution `[abstract]`
 - **`karnachuk2026`** — A Novel Slowly Evolving Lineage of the Desulforudis Clade From the Deep Subsurface `[abstract]`
 - **`kashyap2026`** — Kashyap, S. and Caro, T. A. and Templeton, A. S. (2026). Microbial growth rates captured using Raman-SIP reveal a highly active subsurface biosphere fueled by serpentinization. Nat Commun 17, 4128. `[abstract]`
