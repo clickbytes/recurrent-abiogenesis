@@ -2,11 +2,11 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 321 of the 350 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 324 of the 353 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 69 |
+| `full text` | 72 |
 | `abstract` | 215 |
 | `search extract` | 13 |
 | `secondary` | 24 |
@@ -80,6 +80,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`bos2014`** — Bos, K. I. et al. (2014). Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis. Nature 514, 494-497. `[abstract]`
 - **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[full text]`
 - **`caetanoanolles2023`** — Caetano-Anolles, G., Claverie, J.-M. and Nasir, A. (2023). A critical analysis of the current state of virus taxonomy. Front. Microbiol. 14, 1240993. (Abstract only.) `[abstract]`
+- **`wu2025concern`** — Expression of concern: Discovery of a novel viroid-like circular RNA in colorectal cancer `[full text]`
 - **`carabetta2021`** — Addressing the Possibility of a Histone-Like Code in Bacteria `[abstract]`
 - **`carter2017`** — Coding of Class I and II Aminoacyl-tRNA Synthetases `[abstract]`
 - **`casola2018`** — From De Novo to De Nono: The Majority of Novel Protein-Coding Genes Identified with Phylostratigraphy Are Old Genes or Recent Duplicates `[abstract]`
@@ -99,6 +100,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`collins2018`** — Persistence of environmental DNA in marine systems `[abstract]`
 - **`cournoyer2022`** — Engineering artificial photosynthetic life-forms through endosymbiosis `[abstract]`
 - **`crowley2006`** — The uvrA, uvrB and uvrC genes are required for repair of ultraviolet light induced DNA photoproducts in Halobacterium sp. NRC-1 `[abstract]`
+- **`daghino2026`** — Expanded virome analysis of metatranscriptomes from grapevine downy mildew lesions reveals novel viral segments, novel viruses and viroid-like RNAs `[full text]`
 - **`darwin1871`** — Darwin, C. (1871). Letter to J. D. Hooker, 1 February 1871.
 - **`davies2005`** — Davies, P. C. W. and Lineweaver, C. H. (2005). Finding a second sample of life on Earth. Astrobiology 5, 154-163.
 - **`davies2009`** — Davies, P. C. W. et al. (2009). Signatures of a shadow biosphere. Astrobiology 9, 241-249. `[abstract]`
@@ -346,6 +348,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`wilson1998`** — Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot `[abstract]`
 - **`woese2002`** — Woese, C. R. (2002). On the evolution of cells. Proc. Natl. Acad. Sci. USA 99, 8742-8747.
 - **`wu2011`** — Stalking the fourth domain in metagenomic data: searching for, discovering, and interpreting novel, deep branches in marker gene phylogenetic trees `[abstract]`
+- **`wu2025`** — Discovery of a novel viroid-like circular RNA in colorectal cancer `[full text]`
 - **`wu2016`** — Microbial metagenomes from three aquifers in the Fennoscandian shield terrestrial deep biosphere reveal metabolic partitioning among populations `[abstract]`
 - **`wubisaro2025`** — Five things to consider before proposing that a circular RNA is a viroid `[full text]`
 - **`xiang2023`** — Progress on the non-canonical mismatch repair in Mycobacterium and its role in antibiotic resistance `[abstract]`

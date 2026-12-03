@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 457, against 266, for 27, mixed 3** of 753 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 458, against 266, for 27, mixed 3** of 754 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -17,6 +17,7 @@ Across the whole history: **neutral 457, against 266, for 27, mixed 3** of 753 r
 - *(neutral)* The reference list printed `legendre2018` as a paper of 2018; it is of 2019
 - *(for)* Section 26.3 still gave the register's base rate as zero of seven; it is zero of six closed cases, with one reopened
 - *(neutral)* The source of clue 7.1 had been held in full since version 5.76 and stood as read at its abstract; it is read in full
+- *(neutral)* Three register records cited no source; each now cites the article its name or its figure is in
 
 ### Version 5.202
 
@@ -112,7 +113,7 @@ Across the whole history: **neutral 457, against 266, for 27, mixed 3** of 753 r
 | Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
-| Bibliography entries | 350, 321 with a reading level |
+| Bibliography entries | 353, 324 with a reading level |
 | Decisions in force | 43, and 1 superseded |
 | Open or proposed questions | 30 of 50 |
 
@@ -211,9 +212,9 @@ Dated, numbered, never deleted. A reformulation that contradicts one of these ne
 | P5 | Deltaviruses | 3 | undetermined | bergner2021 |
 | R1 | Viroids | 3 | undetermined | diener2016 |
 | R2 | Retrozymes | 2-3 | undetermined | cervera2016, lezzhov2022, lezzhov2025 |
-| R3 | Unassigned circular RNA set | 1 | undetermined | **none** |
-| R4 | DmlaVdlRNA1 | 2 | undetermined | **none** |
-| R5 | CCAV (contested) | 1 | undetermined | **none** |
+| R3 | Unassigned circular RNA set | 1 | undetermined | lee2023 |
+| R4 | DmlaVdlRNA1 | 2 | undetermined | daghino2026 |
+| R5 | CCAV (contested) | 1 | undetermined | wu2025, wu2025concern, wubisaro2025 |
 | X1 | Yeast prion \[PSI+\] | 3 | state | lancaster2010 |
 
 Meanings: **science** new to science only; **state** a new heritable state, which Section 1.4 says is not the beginning of a living system; **unit** a new unit of propagation or integration; **strong** abiogenesis in the strong sense; **undetermined** not established, which is what the register exists to hold

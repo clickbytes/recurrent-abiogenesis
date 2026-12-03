@@ -56,6 +56,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (127)
 
+- [**T-0345**](tasks/T-0345.md) [data] Whether the kill criterion of register record R5 is met by the expression of concern
 - [**T-0344**](tasks/T-0344.md) [data] Read the cited sources for which a second route answered
 - [**T-0343**](tasks/T-0343.md) [data] Clue 7.1 states as observed what its source, read in full, says it infers
 - [**T-0342**](tasks/T-0342.md) [data] The check of the figures a clue quotes does not read the full texts held
@@ -83,7 +84,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0253**](tasks/T-0253.md) [data] Build the negative control set, which now tests part 4 of the test
 - [**T-0251**](tasks/T-0251.md) [data] Q-022 — the first measurement of a transition rate
 - [**T-0250**](tasks/T-0250.md) [data] Q-026 — the design side
-- [**T-0245**](tasks/T-0245.md) [data] Nine register records cite no source at all
 - [**T-0243**](tasks/T-0243.md) [data] Figures held secondhand
 - [**T-0240**](tasks/T-0240.md) [data] introduced is coarse
 - [**T-0239**](tasks/T-0239.md) [data] Supplement B's 50 rows
@@ -184,4 +184,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 116 done, 5 dropped, 58 superseded.
+Not listed: 117 done, 5 dropped, 58 superseded.
