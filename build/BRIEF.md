@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 453, against 265, for 26, mixed 3** of 747 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 454, against 265, for 26, mixed 3** of 748 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.202
 
@@ -43,6 +43,7 @@ Across the whole history: **neutral 453, against 265, for 26, mixed 3** of 747 r
 - *(against)* Four clue wordings are struck or narrowed to their sources:
 - *(neutral)* Ten more clues found in part were read against the full texts that are open (8.1, 8.2, 8.3, 9.1, 10.7, 11.1, 11.2, 11.7, 12.2, 12.7;
 - *(against)* Five clue wordings are struck or restated from their full texts:
+- *(neutral)* Five literature searches recorded with their queries (Europe PMC, abstracts only): the 70,000 years of tuberculosis comes from Comas et al
 
 ### Version 5.201
 

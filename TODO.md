@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-208 open: 36 decide, 10 blocked, 162 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+204 open: 36 decide, 10 blocked, 158 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (36)
 
@@ -64,8 +64,9 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0067**](tasks/T-0067.md) [laboratory] Everything that needs a laboratory or the field
 - [**T-0042**](tasks/T-0042.md) [access] The second read file of SRR5950270
 
-## Work that can be done (162)
+## Work that can be done (158)
 
+- [**T-0338**](tasks/T-0338.md) [data] Reconcile 'the eight clues that discriminate' with six clues at power 2
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0328**](tasks/T-0328.md) [data] The order of the open work, from the review of the migrated tasks (T-0321)
@@ -87,7 +88,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0258**](tasks/T-0258.md) [data] Q-032: has any single particle or microgel been watched keeping an activity while its active material was
 - [**T-0256**](tasks/T-0256.md) [data] Record how far the sources under the nine discriminating clues were read
 - [**T-0253**](tasks/T-0253.md) [data] Build the negative control set, which now tests part 4 of the test
-- [**T-0252**](tasks/T-0252.md) [data] A wider query the last audit left open
 - [**T-0251**](tasks/T-0251.md) [data] Q-022 — the first measurement of a transition rate
 - [**T-0250**](tasks/T-0250.md) [data] Q-026 — the design side
 - [**T-0249**](tasks/T-0249.md) [data] Q-025 and Q-027
@@ -116,12 +116,10 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0218**](tasks/T-0218.md) [data] Check the review's reading of rnatemplated2025
 - [**T-0217**](tasks/T-0217.md) [data] The slowest copying a setting allows, computed
 - [**T-0216**](tasks/T-0216.md) [data] The figures the assessment gives that its sources' abstracts do not hold
-- [**T-0215**](tasks/T-0215.md) [data] The first proposal for telling three kinds of slowness apart
 - [**T-0213**](tasks/T-0213.md) [data] The reply to the criticism of the formal test
 - [**T-0210**](tasks/T-0210.md) [data] Twelve clues were compared with nothing
 - [**T-0208**](tasks/T-0208.md) [data] Conjectures and questions
 - [**T-0207**](tasks/T-0207.md) [data] The comparison is one reader's, made once
-- [**T-0203**](tasks/T-0203.md) [data] The reports this pass could not find by its method
 - [**T-0202**](tasks/T-0202.md) [data] The strongest case the records allow is written nowhere in the repository
 - [**T-0200**](tasks/T-0200.md) [data] Q-042 first, because it can take two links away
 - [**T-0195**](tasks/T-0195.md) [data] Seven questions were added and no clue, record or conjecture
@@ -151,7 +149,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0152**](tasks/T-0152.md) [data] The unplaced set at the family went up 100-fold in one revision and Section 21.1 does not say so
 - [**T-0151**](tasks/T-0151.md) [data] Read the five closing sources
 - [**T-0150**](tasks/T-0150.md) [data] The HDV ribozyme is the case where the length can matter
-- [**T-0149**](tasks/T-0149.md) [data] Identify the publication that gives 70,000 years for tuberculosis as an assumed age
 - [**T-0148**](tasks/T-0148.md) [data] Direction of the lentivirus case
 - [**T-0147**](tasks/T-0147.md) [data] Section 19.2's base rate is not restated in the section
 - [**T-0145**](tasks/T-0145.md) [data] The sizes of the byproducts are the measurement Q-027 and Q-016 both need
@@ -204,7 +201,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0037**](tasks/T-0037.md) [data] The exact match in a diverged copy
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
-- [**T-0034**](tasks/T-0034.md) [data] Was it ever repeated
 - [**T-0033**](tasks/T-0033.md) [data] How many independent cases
 - [**T-0032**](tasks/T-0032.md) [data] Controls reported
 - [**T-0031**](tasks/T-0031.md) [data] The numbers of the other sections
@@ -229,4 +225,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 77 done, 2 dropped, 48 superseded.
+Not listed: 82 done, 2 dropped, 48 superseded.
