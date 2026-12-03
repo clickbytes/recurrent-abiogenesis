@@ -22,10 +22,10 @@ Computed from the records of version 5.203 when this file is generated; nothing 
 | | |
 | --- | --- |
 | Records in the register | 21, of which 0 at the top evidentiary level (an established origin) |
-| Graded clues | 81: 6 discriminate fully, 30 partly, 45 not at all |
+| Graded clues | 81: 5 discriminate fully, 31 partly, 45 not at all |
 | Open or proposed questions | 30 of 50 |
 | Decisions | 43 in force, 1 superseded |
-| Changes in the revision history, by the direction each cut | 266 against, 27 for, 462 neutral, 3 mixed, of 758 |
+| Changes in the revision history, by the direction each cut | 269 against, 27 for, 462 neutral, 3 mixed, of 761 |
 
 ## What to read
 

@@ -56,9 +56,9 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (124)
 
+- [**T-0346**](tasks/T-0346.md) [data] The certainty of a clue has never been read against its condition
 - [**T-0345**](tasks/T-0345.md) [data] Whether the kill criterion of register record R5 is met by the expression of concern
 - [**T-0344**](tasks/T-0344.md) [data] Read the cited sources for which a second route answered
-- [**T-0343**](tasks/T-0343.md) [data] Clue 7.1 states as observed what its source, read in full, says it infers
 - [**T-0341**](tasks/T-0341.md) [data] The checksums pinned for the SRA toolkit and Infernal installers were never compared with published ones
 - [**T-0340**](tasks/T-0340.md) [data] The manuscript step of the build waits 28 seconds while using one second of processor
 - [**T-0339**](tasks/T-0339.md) [data] The order of the open work from 3 December 2026: lanes, waves and packages for agents (replaces T-0328)
@@ -181,4 +181,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 120 done, 5 dropped, 58 superseded.
+Not listed: 121 done, 5 dropped, 58 superseded.

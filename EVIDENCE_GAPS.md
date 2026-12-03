@@ -333,9 +333,9 @@ The 30 open questions, by the first thing each needs. A question is listed once,
 
 How far the best source under each clue was read (the table of Section 19.2a):
 
-| Of 81 clues, the best source is | Count | Of the 6 that discriminate |
+| Of 81 clues, the best source is | Count | Of the 5 that discriminate |
 | --- | --- | --- |
-| read in full | 27 | 4 |
+| read in full | 27 | 3 |
 | an abstract | 51 | 2 |
 | a search extract | 1 | 0 |
 | secondary | 0 | 0 |
@@ -581,7 +581,7 @@ A result rests on one donor, one site, one strain, one protein, one specimen or 
 - Would push the reading: towards the hypothesis.
 - On record here:
   - A measured rate the paper quotes is for one protein in one species. `manuscript/04-measured-rates-of-birth.md`: "The number is for one protein in one species under laboratory conditions"
-  - One of the six clues that discriminate rests on a single specimen. `manuscript/19-strength-of-the-case-limitations-and-conclusions.md`: "only 6 have full discriminating power, of which one rests on a single specimen"
+  - One of the five clues that discriminate rests on a single specimen. `manuscript/19-strength-of-the-case-limitations-and-conclusions.md`: "only 5 have full discriminating power, of which one rests on a single specimen"
 - Looked for across the sources: never.
 - What would check it: A field on every clue for the number of independent cases behind it (donors, sites, laboratories), filled from the source. Needs data.
 

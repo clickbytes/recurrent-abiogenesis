@@ -8,7 +8,7 @@ The project asks whether life is still arising on Earth, posed as a bound on an 
 
 The most expensive thing an outside reader can do is propose something this project has already killed. One row per change, newest version first, with the direction it cut.
 
-Across the whole history: **neutral 462, against 266, for 27, mixed 3** of 758 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
+Across the whole history: **neutral 462, against 269, for 27, mixed 3** of 761 recorded changes. The paper tells a reader to weigh the authors' judgement by that ratio.
 
 ### Version 5.203
 
@@ -22,6 +22,9 @@ Across the whole history: **neutral 462, against 266, for 27, mixed 3** of 758 r
 - *(neutral)* Twenty-six bibliography entries that carried no identifier carry a DOI, nineteen of them a PMID as well, and one entry gains its title
 - *(neutral)* Clue 5.6 was compared with nothing; the abstract of its source was reached and holds the half that is the source's
 - *(neutral)* Two entries of the reference list say how far they were read
+- *(against)* Clue 7.1, that LUCA lived in an ecosystem, goes from the highest grade to the middle one and from certainty A to B
+- *(against)* Section 6 still called clue 3.3 one of the nine clues with discriminating power 2
+- *(against)* Found by the same reading and not filled: the certainty of a clue has never been read against its condition
 
 ### Version 5.202
 
@@ -105,7 +108,7 @@ Across the whole history: **neutral 462, against 266, for 27, mixed 3** of 758 r
 | ...a new heritable state | 1 |
 | ...undetermined | 14 |
 | Graded clues | 81 |
-| ...discriminating fully / partly / not at all | 6 / 30 / 45 |
+| ...discriminating fully / partly / not at all | 5 / 31 / 45 |
 | ...resting on a source shown to be read in full | **27** |
 | ...whose statement was found in what was read of its source | **49** |
 | ...whose statement differs from its source, or was not found in it | **0** |
@@ -116,7 +119,7 @@ Across the whole history: **neutral 462, against 266, for 27, mixed 3** of 758 r
 | ...differing from their source, or absent from it | **0** |
 | Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
-| Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 6** |
+| Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 5** |
 | Bibliography entries | 354, 328 with a reading level |
 | Decisions in force | 43, and 1 superseded |
 | Open or proposed questions | 30 of 50 |

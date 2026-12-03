@@ -2,8 +2,8 @@
 id: "7.1"
 kind: clue
 thread: T-07
-certainty: A
-discriminates: 2
+certainty: B
+discriminates: 1
 strength: S3
 status: recorded
 statement: found
@@ -27,7 +27,7 @@ The neighbours were its relatives, which later died out. This is an assumption t
 
 ## Grade
 
-Certainty **A**: undisputed in the literature. Discriminating power **2**: the standard view does not predict this, or predicts it only with an added assumption.
+Certainty ~~**A**: undisputed in the literature~~ **B**: published and not contradicted, resting on one study or specimen. Discriminating power ~~**2**: the standard view does not predict this, or predicts it only with an added assumption~~ **1**: both views predict it but predict different further consequences. **Regraded from A2 to B1 in version 5.203** (task T-0343), when the clue was read against the condition of each of its grades with its source in full and not as an abstract. *Certainty.* The statement rests on one article, `moody2024`, and that article offers it as its own inference from the metabolism it reconstructs: "we infer LUCA to have been part of an established ecological system". That is the condition of B, one study, and not of A; whether another study supports or disputes it was not looked for. *Discriminating power.* The authors draw the ecosystem from the metabolism alone, holding the standard view: "it is implausible that LUCA would have existed in isolation"; "If LUCA functioned as an organoheterotrophic acetogen, it was necessarily part of an ecosystem". So the standard view predicts what the clue says was observed, and adds no assumption to do it. The assumption this clue names, that the neighbours were relatives, is not needed for the observation. It is the further consequence on which the two views differ, and the clue names it: whether what those lineages left in the tree carries the same code and the same core machinery. That is the condition of grade 1.
 
 ## Against the source
 
@@ -40,3 +40,5 @@ Compared in version 5.24 with the abstract of `moody2024`, retrieved for this co
 It ends if the neighbours are shown to have been relatives: if the genes their lineages left in the tree carry the same code and the same core machinery (thread T-07).
 
 **Read in full on 3 December 2026 (task T-0075; a marking pass that does not correct).** `moody2024` read in full: LUCA 'probably existed as part of an ecosystem', and 'by-products of its chemoautotrophic metabolism would have created a niche for a consortium of other metabolisms' (Results), 'could have created a niche' in a figure caption. Hedged in the source, found in the clue. The mark stays *found*.
+
+**Version 5.203:** the clue was regraded from A2 to B1, because read against its source in full it meets the condition of neither grade it held. Its statement is unchanged.
