@@ -303,7 +303,7 @@ CASES = [
          find="\nstatement: ", repl="\nstatement: not compared\nwas: ",
          says="ENT-022.md is placed on a step and was compared with nothing"),
     dict(check="statement", rel="manuscript/EXPECT.json",
-         find='"found in part": 8', repl='"found in part": 9',
+         find='"not compared": 18', repl='"not compared": 19',
          says="for the entries, EXPECT.json says"),
     # Version 5.43: the bibliography is compared with what Europe PMC said of each DOI on 1 December 2026,
     # and not tested once by a script, as in version 5.27. Each break is made on a real entry.
