@@ -446,13 +446,16 @@ def main():
     if not failed("refs"):
         ok("refs", "every thread, question, claim and decision reference resolves")
 
-    # The bibliography against what Europe PMC said of each DOI on 1 December 2026 (version 5.43). One DOI, one
-    # work: a year within one of the record's and a title that shares most of its words with the record's, and no
+    # The bibliography against what Europe PMC said of each DOI (version 5.43; the snapshot was taken again on
+    # 3 December 2026 by analysis/doi_snapshot.py, task T-0132, and the one of 1 December is kept beside it). One DOI,
+    # one work: a year within one of the record's and a title that shares most of its words with the record's, and no
     # two entries on one DOI unless one says it is the other (`sameas`). An entry whose DOI the snapshot does not
-    # hold is counted, not failed: that is what a new entry is until the snapshot is taken again.
-    snap_path = os.path.join(atoms.ROOT, "sources", "abstracts", "doi-check-2026-12-01.json")
+    # hold is counted, not failed: that is what a new entry is until the snapshot is taken again, and what a DOI
+    # that Europe PMC does not hold stays. The day is named once, here.
+    snap_day, snap_said = "2026-12-03", "3 December 2026"
+    snap_path = os.path.join(atoms.ROOT, "sources", "abstracts", "doi-check-%s.json" % snap_day)
     if not os.path.exists(snap_path):
-        fail("bibliography", "sources/abstracts/doi-check-2026-12-01.json is missing")
+        fail("bibliography", "sources/abstracts/doi-check-%s.json is missing" % snap_day)
         snap = {}
     else:
         with open(snap_path, encoding="utf-8") as fh:
@@ -486,8 +489,8 @@ def main():
         if not failed("bibliography"):
             agree += 1
     if not failed("bibliography"):
-        ok("bibliography", "%d DOIs agree with Europe PMC on year and title; %d not in the snapshot of 1 December 2026"
-           % (agree, unseen))
+        ok("bibliography", "%d DOIs agree with Europe PMC on year and title; %d not in the snapshot of %s"
+           % (agree, unseen, snap_said))
 
     # cites
     keys = atoms.bib_keys()

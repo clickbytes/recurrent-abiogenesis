@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-156 open: 21 decide, 17 blocked, 118 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+155 open: 21 decide, 17 blocked, 117 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (21)
 
@@ -56,7 +56,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (118)
+## Work that can be done (117)
 
 - [**T-0355**](tasks/T-0355.md) [data] Sentences of Section 25.2 leave out conditions their sources state; corrections owed
 - [**T-0354**](tasks/T-0354.md) [data] Corrections owed to clues and records after the second-route readings
@@ -132,7 +132,6 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0136**](tasks/T-0136.md) [data] The cells of links 2 and 3 for most records say none because nothing was looked for, not because it was
 - [**T-0134**](tasks/T-0134.md) [data] If no row is complete, the consequence is to be stated in Sections 13, 15 and 21
 - [**T-0133**](tasks/T-0133.md) [data] Twenty-one cited entries still have neither a DOI nor a PMID
-- [**T-0132**](tasks/T-0132.md) [data] Nine DOIs are not in the snapshot
 - [**T-0131**](tasks/T-0131.md) [data] The check compares year and title and nothing else
 - [**T-0130**](tasks/T-0130.md) [data] The register generator
 - [**T-0127**](tasks/T-0127.md) [data] The short similarity of the satellite's ends to the helper's
@@ -177,4 +176,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 135 done, 5 dropped, 58 superseded.
+Not listed: 136 done, 5 dropped, 58 superseded.
