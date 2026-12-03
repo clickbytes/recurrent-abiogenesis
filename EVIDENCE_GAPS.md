@@ -581,7 +581,7 @@ A result rests on one donor, one site, one strain, one protein, one specimen or 
 - Would push the reading: towards the hypothesis.
 - On record here:
   - A measured rate the paper quotes is for one protein in one species. `manuscript/04-measured-rates-of-birth.md`: "The number is for one protein in one species under laboratory conditions"
-  - One of the eight clues that discriminate rests on a single specimen. `manuscript/19-strength-of-the-case-limitations-and-conclusions.md`: "only 8 have full discriminating power, of which one rests on a single specimen"
+  - One of the six clues that discriminate rests on a single specimen. `manuscript/19-strength-of-the-case-limitations-and-conclusions.md`: "only 6 have full discriminating power, of which one rests on a single specimen"
 - Looked for across the sources: never.
 - What would check it: A field on every clue for the number of independent cases behind it (donors, sites, laboratories), filled from the source. Needs data.
 

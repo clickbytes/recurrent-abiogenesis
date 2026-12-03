@@ -10,7 +10,7 @@ Every item below is a record in [`tasks/`](tasks/), with a status. Three sorts, 
 
 A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs data` and closed with `python life.py set T-NNNN status done` (`dropped` and `superseded` are the other ways out). `python life.py tasks` lists them. The list as it was written by hand, with everything that was done, struck or narrative in it, is kept whole in [`tasks/archive/TODO-through-5.200.md`](tasks/archive/TODO-through-5.200.md).
 
-205 open: 39 decide, 16 blocked, 150 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
+204 open: 39 decide, 16 blocked, 149 work. 0 of them have not been looked at since the migration of the hand-written list (`checked: no`): they say what the old list said and nothing has confirmed it.
 
 ## Waiting for the author's decision (39)
 
@@ -73,11 +73,10 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0039**](tasks/T-0039.md) [data] What the December fragments are
 - [**T-0035**](tasks/T-0035.md) [data] The zeros that held reads in Q-001, and reads from a neighbour
 
-## Work that can be done (150)
+## Work that can be done (149)
 
 - [**T-0340**](tasks/T-0340.md) [data] The manuscript step of the build waits 28 seconds while using one second of processor
 - [**T-0339**](tasks/T-0339.md) [data] The order of the open work from 3 December 2026: lanes, waves and packages for agents (replaces T-0328)
-- [**T-0338**](tasks/T-0338.md) [data] Reconcile 'the eight clues that discriminate' with six clues at power 2
 - [**T-0333**](tasks/T-0333.md) [data] Read the seven correction notices found for cited works
 - [**T-0329**](tasks/T-0329.md) [data] What concentration of nucleotides does a polymerase need to extend RNA on an RNA template?
 - [**T-0327**](tasks/T-0327.md) [data] Q-001: are the four single-fragment first detections of alpha at positions 131 to 146 a coverage effect?
@@ -226,4 +225,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0003**](tasks/T-0003.md) [data] Eleven Fourteen of the seventeen proposals
 - [**T-0002**](tasks/T-0002.md) [data] One new realm with no source named
 
-Not listed: 82 done, 2 dropped, 49 superseded.
+Not listed: 83 done, 2 dropped, 49 superseded.

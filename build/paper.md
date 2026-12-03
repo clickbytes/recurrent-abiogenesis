@@ -4,7 +4,7 @@ Nov 29, 2026 · Paweł Potępa
 
 **What if life is still arising? A hypothesis, its case file, its null model and what would refute it**
 
-Version 5.202. Hypothesis paper. Not peer reviewed. Author: Paweł Potępa, independent researcher.
+Version 5.203. Hypothesis paper. Not peer reviewed. Author: Paweł Potępa, independent researcher.
 
 ## Abstract
 
@@ -704,7 +704,7 @@ One priority claim is also withdrawn. Version 3.4 presented the rate framing as 
 
 For DNA-based systems in sequenced habitats E is large and the bound is meaningful: a second DNA-based cellular lineage at appreciable abundance is close to excluded. ~~For the lower rows of Figure 4,~~ For the classes that the methods named in this section do not register, E is near zero and no bound exists. The record is silent about them, which is different from saying they are absent.
 
-This line carries ~~three of the nine~~ two of the eight clues with discriminating power 2, and it is where the case is strongest. **Version 5.31: clue 6.6 was the third, and its source read in full supports neither half of what it asserted.** It is also the line that proves the least: showing that a search would have missed something is not evidence that the something is there.
+This line carries ~~three of the nine~~ ~~two of the eight~~ none of the six clues with discriminating power ~~2, and it is where the case is strongest~~ 2. **Version 5.31: clue 6.6 was the third, and its source read in full supports neither half of what it asserted.** **Version 5.203: the other two were clues 6.5 and 6.1, regraded to partly discriminating in versions 5.143 and 5.146. This paragraph went on counting two of eight, and calling the line the place where the case is strongest, until it was set against the grades on 3 December 2026.** It is also the line that proves the least: showing that a search would have missed something is not evidence that the something is there.
 
 ### 9.2 The ceiling and the blind spot are the same fact twice
 

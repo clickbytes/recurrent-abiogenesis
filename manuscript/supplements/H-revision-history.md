@@ -8,6 +8,12 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.203
+
+| Change | Cut |
+| --- | --- |
+| **Section 9.1 went on saying that Line 6 carries two of the eight clues at the highest grade and is where the case is strongest; it carries none of the six.** Clue 6.5 was regraded to partly discriminating in version 5.143 and clue 6.1 in version 5.146, and Section 19 was corrected each time while this sentence was not. Struck and dated, and the words that the line is where the case is strongest are struck with it, since they stood on the count. Found through the generated list of gaps, whose entry in `manuscript/PRECISION.json` still quoted the struck *only 8*: the entry now quotes the live sentence. Task T-0338 closed | against |
+
 #### Version 5.202
 
 | Change | Cut |
