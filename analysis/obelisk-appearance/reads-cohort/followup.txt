@@ -1,0 +1,33 @@
+What the per-run counts say about a first detection. Predictions F1 to F6 of Q-001,
+written 2 December 2026 before this was computed. Own fragments, registered order.
+Runs: 762, donors: 104.
+
+alpha: 8 donors positive in the first run, 15 with a first detection later, 96 at risk.
+  F1 held: 15 first detections in 60.0 donor-years at risk = 0.250 per donor-year (95% 0.140 to 0.412); predicted 0.10 to 0.40. Per run at risk: 15 in 561 = 0.027.
+  F2 held: 14 of 15 first detections rest on three own fragments or fewer (12 on one); median 1, largest 7.
+  F3 held: of 48 runs given after a first detection, 2 are positive (4%); 10 of the 12 donors followed further are never positive again.
+  F4 failed: donors positive in the first run are positive in 29 of 49 later runs (59%); median own fragments in their positive runs 49, against 1 at a first detection (49.0 times).
+  F5 held: in donors with a first detection, median reads of positive runs 8116859, of negative runs 6459841 (ratio 1.26); the positive runs are the deeper in 8 of 15 donors.
+  Between consecutive runs: empty to positive 18 of 612 (2.9%); positive to empty 18 of 46 (39.1%).
+
+delta: 6 donors positive in the first run, 21 with a first detection later, 98 at risk.
+  F1 held: 21 first detections in 59.3 donor-years at risk = 0.354 per donor-year (95% 0.219 to 0.541); predicted 0.15 to 0.50. Per run at risk: 21 in 530 = 0.040.
+  F2 failed: 10 of 21 first detections rest on three own fragments or fewer (7 on one); median 5, largest 1817.
+  F3 held: of 81 runs given after a first detection, 15 are positive (19%); 7 of the 18 donors followed further are never positive again.
+  F4 failed: donors positive in the first run are positive in 15 of 47 later runs (32%); median own fragments in their positive runs 34, against 5 at a first detection (6.8 times).
+  F5 failed: in donors with a first detection, median reads of positive runs 7716378, of negative runs 6677993 (ratio 1.16); the positive runs are the deeper in 9 of 21 donors.
+  Between consecutive runs: empty to positive 32 of 612 (5.2%); positive to empty 27 of 46 (58.7%).
+
+F6 failed: of 90 donors at risk for both, 14 have a first detection of alpha, 21 of delta, 2 of both; expected by chance 3.3; chance of that many or more 0.8931.
+  In 0 of those 2 the two first detections are in the same run.
+  Median number of runs: 7 in donors with either first detection, 6 in donors with neither.
+
+Looked at after the results above were seen, and predicted by nobody:
+  alpha: a run after a first detection is positive in 2 of 48 (4.2%); a run of a donor not yet detected in 15 of 561 (2.7%); chance of 2 or more at the second rate 0.369.
+  alpha, had a positive run needed 2 own fragments: 7 donors positive in the first run, 4 with a first detection later, in 66.2 donor-years.
+  alpha, had a positive run needed 4 own fragments: 6 donors positive in the first run, 3 with a first detection later, in 66.4 donor-years.
+  delta: a run after a first detection is positive in 15 of 81 (18.5%); a run of a donor not yet detected in 21 of 530 (4.0%); chance of 15 or more at the second rate 0.000.
+  delta, had a positive run needed 2 own fragments: 6 donors positive in the first run, 16 with a first detection later, in 61.9 donor-years.
+  delta, had a positive run needed 4 own fragments: 6 donors positive in the first run, 12 with a first detection later, in 63.2 donor-years.
+
+None of this bears on origination: the assay matches two named elements.
