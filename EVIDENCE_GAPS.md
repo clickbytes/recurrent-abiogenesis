@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **31 questions are open**, with 93 of their 162 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 16 need public data alone.
+- **32 questions are open**, with 97 of their 166 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 17 need public data alone.
 - **Of 136 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 85 it is not.
 - **The statement was found whole in what was read of its source** for 49 of 81 clues, 5 of 21 register records and 34 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 31 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 32 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 1 | 2 |
-| data | public data, published literature, or this repository itself | 16 | 51 |
+| data | public data, published literature, or this repository itself | 17 | 55 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -209,7 +209,7 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 
 **Q-001. At what rate do replicon lineages appear and disappear in nature?**
 
-- Closes when: A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint.
+- Closes when: A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint. [Added under task T-0362.] *Sense note (task T-0362): "independent" here is ambiguous between…
 - Not done:
   - Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
   - Detection floor measured by matched-matrix spike-in dilution
@@ -337,6 +337,15 @@ The 31 open questions, by the first thing each needs. A question is listed once,
   - Archives: dated cores, fluid inclusions, ice and old sample collections
   - Acceleration: simulation and reactors with accelerated cycles
   - Accumulated traces: the cumulative record of undemonstrated descent and neutral-site tests
+  - Apply confidence intervals on ranges (Strauss and Sadler) to the first appearance of a candidate.
+
+**Q-052. Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?**
+
+- Closes when: [Added under task T-0362.] A stated pattern, with the rival causes each dimension must exclude. The pattern proposed here: likeness in function or structure (D2 or D3) with a difference in sequence (D1) that a method able to see distant homology reports; the neutral-site comparison on D1 run, with its null expectation stated; and no likeness in form or…
+- Not done:
+  - Fill the vector for T1 to T5: each dimension D1 to D9 marked same, different or unknown
+  - List the unknown dimensions for each of T1 to T5
+  - Name the measurement that would decide each unknown dimension
 
 ## 4. Sources not read in full
 
@@ -385,7 +394,7 @@ Every clue, register record and entry of the index says whether its statement wa
 - **1.6** (found in part). RNA chains ~~of 100 to 200 nucleotides~~ averaging 100 to 300 nucleotides form on basaltic glass. [Discrepancy found in version 5.10: the abstract of the source says…
   - Against the source: Compared in version 5.76 with the open full text of `jerome2022`, held in `sources/fulltext/jerome2022-PMC9233534.xml`, and still found in part. Basalt is there by name, as one of five: the glasses "had the composition of andesite (AGV), basalt (BRP), gabbro (GSM), diabase (MRM), and nephelinite (NKT)". The proof of structure in the passages read is of "polyribonucleic acid synthesized on diabase glass". Which of…
 - **3.1** (found in part). Prions have no nucleic acid, yet they mutate and are selected. In cell culture, variants adapted to the cells outcompeted variants adapted to brain, and the reverse on…
-  - Against the source: Compared in version 5.24 with the abstract of `li2010`. Found: prions "devoid of a nucleic acid genome" are "subject to mutation and selective amplification"; cell-adapted prions outcompeted brain-adapted ones, and the reverse on return to brain. Not in the abstract: that new strains have been generated de novo in cell-free systems. Read against its text on 3 December 2026 (version 5.203, task T-0344; a pass that…
+  - Against the source: Compared in version 5.24 with the abstract of `li2010`. Found: prions "devoid of a nucleic acid genome" are "subject to mutation and selective amplification"; cell-adapted prions outcompeted brain-adapted ones, and the reverse on return to brain. Not in the abstract: that new strains have been generated de novo in cell-free systems. [Added under task T-0362.] *Sense note (task T-0362): "new" here is ambiguous…
 - **3.2** (found in part). Prions are not confined to disease. A survey of 690 wild yeast strains found the [PSI+] prion in 10 of them and [RNQ+] in 43, which is 1.45 and 6.23 percent; the…
   - Against the source: Compared in version 5.24 with the abstracts of `halfmann2012`, `kelly2013` and `yuan2017`. Found: a protein of Clostridium botulinum that forms a prion. The counts of 10 and 43 among 690 strains are recorded in the entry of `halfmann2012` as read from its full text; its abstract has "approximately 700 wild strains", no counts, and names [PSI+] and [MOT3+] and not [RNQ+]. Not in any abstract: the screen of about…
 - **3.3** (found in part). Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles (a circular assembly does not by itself show a covalently closed molecule, and their…
@@ -545,7 +554,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 29 of the 31 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. The open questions with none: Q-050, Q-051. An outcome has been recorded against the forecast of 12 questions: Q-026, Q-030, Q-035, Q-037, Q-038, Q-039, Q-040, Q-041, Q-043, Q-045, Q-048, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 29 of the 32 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. The open questions with none: Q-050, Q-051, Q-052. An outcome has been recorded against the forecast of 12 questions: Q-026, Q-030, Q-035, Q-037, Q-038, Q-039, Q-040, Q-041, Q-043, Q-045, Q-048, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 
