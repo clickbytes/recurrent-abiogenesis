@@ -131,6 +131,7 @@ A word keeps its place. A claim names the sense.
 - `origin:lineage`: where a lineage descends from. "The origin of this clade."
 - `origin:detection`: the first time something is seen. "Its origin in the record."
 - `origin:event`: a single dated change. "The origin of the helix."
+- `origin:provenance`: where material or a sample came from. "Of living origin"; "environment of origin."
 
 **independent origin**
 
@@ -144,23 +145,30 @@ A word keeps its place. A claim names the sense.
 - `heredity:composition`: carry-over of what a thing is made of. "The membrane lipid is inherited."
 - `heredity:material-carryover`: matter passed on. "Carry-over in dilution."
 - `heredity:site`: the place or niche is kept. "A pore holds the lineage."
+- `heredity:attribute-by-classification`: an attribute such as age is passed to a thing by the group it is filed in, not by descent. "A recent beginning filed into an old group inherits that group's age." This is not heredity in any biological sense; it is a cause-VI artefact.
 
 **lineage**
 
 - `lineage:genealogical`: a chain of descent shown. "Same lineage by shared spacers."
 - `lineage:operational`: a series defined by an assay. "The tracked line."
+- `lineage:unit`: a lineage as a counted unit or category in a model or tally. "Lineage compartment"; "counts of lineages." It differs from `lineage:operational`: that sense is one tracked series, this one is a bin that is counted.
 
 **alive, living**
 
 - `alive:itself-living`: the thing itself is a living system.
 - `alive:made-by-living`: a product of living things. "A biogenic mineral."
 - `alive:containing-living`: contains living cells. "A living sample."
+- `alive:reference-class`: living things as the class a comparison is made against. "The amino acids that living things use."
 
 **new**
 
 - `new:to-nature`: it did not exist before.
 - `new:to-catalogue`: it was not in the database.
 - `new:to-observer`: it was not known to the reader.
+- `new:within-lineage`: a new variant, gene or strain arising inside an existing lineage. "New genes form inside existing genomes."
+- `new:unit-from-existing`: a new unit of propagation formed from pre-existing, possibly biological, material. "A new replicon assembled from parts of existing ones." Rivals: II (capture or transfer of an existing unit); I (descent of the unit itself from an existing one).
+
+Mapping to the four meanings of *new* in Section 1.4 of the paper: new to science corresponds to `new:to-catalogue` or `new:to-observer`; a new heritable state or variant to `new:within-lineage`; abiogenesis in the strong sense to `new:to-nature`. The third meaning, a new unit of propagation formed from pre-existing material, corresponds to `new:unit-from-existing`.
 
 **arise**
 
@@ -172,6 +180,8 @@ A word keeps its place. A claim names the sense.
 - `twin:inherited`: same cause I or II.
 - `twin:homoplast`: same cause III.
 - `twin:artefact`: same cause IV, V or VI.
+
+**Pairing rule.** A sentence such as "no independent origin has been observed" is annotated with both IDs: `independent:detection` plus `origin:chemical` (or `origin:lineage`). The pair, not either alone, carries the meaning. When context does not decide between senses, write `ambiguous`; forcing a single sense is an error.
 
 A sentence that moves between senses without saying so is the warning case. Four IDs overlap: `origin:detection`, `arise:detected`, `new:to-observer` and `independent:detection`. Prefer `arise:detected` for appearance in data and `new:to-observer` for the observer's novelty.
 
