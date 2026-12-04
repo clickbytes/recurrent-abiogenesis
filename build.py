@@ -68,6 +68,8 @@ SUITES = [
     ("gate, the question it asks", ["tools/hooks/test_pre_commit_check.py"]),
     ("task migration", ["tools/migrate_todo.py", "--verify"]),
     ("deposit",   ["tools/deposit.py", "--self-test"]),
+    # What the clickbytes index reads from this repository: every clue and conjecture once, as recorded.
+    ("findings",  ["tools/findings.py", "--self-test"]),
     ("simulations", ["simulations/lib/test_core.py"]),
 ]
 
