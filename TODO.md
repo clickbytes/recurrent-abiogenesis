@@ -58,7 +58,7 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 
 ## Work that can be done (111)
 
-- [**T-0362**](tasks/T-0362.md) [data] Controlled vocabulary of likeness and the audit of general words
+- [**T-0363**](tasks/T-0363.md) [data] Act on what the sense notes weaken: split or regrade claims that rest on a stronger sense than their evidence
 - [**T-0359**](tasks/T-0359.md) [data] Nine sources were reached and their reading level is below full text; no record says they were read through
 - [**T-0352**](tasks/T-0352.md) [data] The check of the figures a clue quotes finds a figure anywhere its digits stand, also inside a longer number
 - [**T-0346**](tasks/T-0346.md) [data] The certainty of a clue has never been read against its condition
@@ -170,4 +170,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 148 done, 5 dropped, 58 superseded.
+Not listed: 149 done, 5 dropped, 58 superseded.

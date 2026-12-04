@@ -615,7 +615,7 @@ Full entry: [`questions/Q-050.md`](questions/Q-050.md)
 
 **proposed** · threads T-10, T-07
 
-Where it stands: Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes. **[Added under task T-0362.]** 4 December 2026 (task T-0362): paleontology has a name and methods for the limit this question treats. The Signor–Lipps effect, named for Signor and Lipps (1982; read at metadata level and from secondary summaries only), is the effect of sparse sampling: last occurrences appear earlier and first…
+Where it stands: Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes. **[Added under task T-0362.]** 4 December 2026 (task T-0362): paleontology has a name and methods for the limit this question treats. The Signor–Lipps effect, named for Signor and Lipps (1982; read at metadata level and from secondary summaries only), is the effect of sparse sampling that last occurrences appear earlier than the true…
 
 Closes when: For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Which conjectures need such a route, and what each route is, is the work of the pass that takes this question; none is assigned here.
 

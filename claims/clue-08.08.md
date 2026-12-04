@@ -20,8 +20,6 @@ sources:
 
 New species have formed within living memory or recorded history: ~~a clonal crayfish first seen in 1995 **[not in the abstract of its source, which gives only "their genetic identity with the oldest known stock from the German aquarium trade"; marked in version 5.31, and the paper is closed to this machine]**,~~ **Corrected in version 5.203 (task T-0353):** a clonal crayfish whose first known appearance was in the German aquarium trade in 1995 (the paper is open and its text is held), ~~a finch lineage isolated in two generations~~ a finch lineage reproductively isolated within three generations, polyploid plants about 140 years old. **[Corrected in version 5.26** against the abstract of the source, which says isolation "can be established in only three" generations, the lineage breeding within itself from the second.**]**
 
-**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:to-catalogue` and `new:to-nature`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
-
 ## How it reads under the hypothesis
 
 Novel lineages appear continually at the shallow end of the scale.
@@ -45,3 +43,5 @@ Compared in version 5.24 with the abstracts of `gutekunst2018` and `lamichhaney2
 It carries no weight to lose: ordinary speciation.
 
 **Read in full on 3 December 2026 (task T-0086; a marking pass that does not correct).** `gutekunst2018` (open on the publisher's page, no PMC copy) and `vallejomarin2015` read in full: the oldest known stock of marbled crayfish founded in Germany in 1995, and *Mimulus peregrinus* 'formed within the last 140 years'. `lamichhaney2018` is not open (403 at the publisher) and stays at abstract level, so the 'three generations' is not re-read. 'Within living memory or recorded history' is this clue's wording. The mark stays *found in part*.
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:to-catalogue` and `new:to-nature`; see [VOCABULARY.md](../docs/VOCABULARY.md).*

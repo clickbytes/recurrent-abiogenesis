@@ -326,6 +326,7 @@ Whether an audit was acted on is recorded in `sources/audit/README.md`, which is
 - `results_1.md` (93 KB) — integrated in v2.6, Supplement I
 - `review-2026-11-30-pattern.md` (9 KB) — integrated in v3.4
 - `review-2026-12-01-v5.18.md` (12 KB) — integrated in v5.21, with five points left in `TODO.md`
+- `review-2026-12-04-vocabulary-consequences.md` (7 KB) — **NOT LISTED IN THE INDEX — nothing done with it**
 - `synteza-hipotezy-2026-11-30.md` (19 KB) — integrated in v4.0
 - `verification-2026-11-30.md` (55 KB) — integrated in v3.6
 
