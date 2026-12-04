@@ -11,8 +11,8 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **30 questions are open**, with 89 of their 158 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 15 need public data alone.
-- **Of 134 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 83 it is not.
+- **31 questions are open**, with 93 of their 162 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 16 need public data alone.
+- **Of 136 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 85 it is not.
 - **The statement was found whole in what was read of its source** for 49 of 81 clues, 5 of 21 register records and 34 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
 - **81 ways in which a result can be inexact are listed.** Across the sources of this paper, 25 were never looked for, 53 were looked for in part and 3 throughout. For 74 of them a case is already on record in this repository.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 30 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 31 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 30 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 1 | 2 |
-| data | public data, published literature, or this repository itself | 15 | 47 |
+| data | public data, published literature, or this repository itself | 16 | 51 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -329,6 +329,15 @@ The 30 open questions, by the first thing each needs. A question is listed once,
   - Table S1 of uetake2016, the Supporting Information, for the per-site values
   - ~~The blind test again with only the two size classes the source's abstract gives, 30–249 and over 250 µm, which is the resolution actually published~~ (version 5.191: the full text reports six cut-offs and gives its ranges for 30–100 and 250–1000 µm, the…
 
+**Q-051. Which substitutes for time (space, archives, acceleration, accumulated traces) can refute a conjecture about events rarer than the window of observation?**
+
+- Closes when: For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Conjectures W8 and W9 are the first two, as they are named in Q-048; the rest are to be added in the pass that closes this question. - W8 (there was never a single LUCA). Route through space for time: many…
+- Not done:
+  - Space for time: many sites at different stages, read as one cross-section
+  - Archives: dated cores, fluid inclusions, ice and old sample collections
+  - Acceleration: simulation and reactors with accelerated cycles
+  - Accumulated traces: the cumulative record of undemonstrated descent and neutral-site tests
+
 ## 4. Sources not read in full
 
 How far the best source under each clue was read (the table of Section 19.2a):
@@ -342,7 +351,7 @@ How far the best source under each clue was read (the table of Section 19.2a):
 | cited, but with no reading level recorded | 1 | 0 |
 | not cited at all, with the reason given in the clue | 1 | 0 |
 
-Whether the full text of each of the 134 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
+Whether the full text of each of the 136 sources cited by a clue or a register record is open, as Europe PMC answered on 2026-12-01 (`analysis/open_fulltext_survey.py`):
 
 | Europe PMC says | Sources |
 | --- | --- |
@@ -350,12 +359,12 @@ Whether the full text of each of the 134 sources cited by a clue or a register r
 | in PMC, not open | 31 |
 | not in PMC | 34 |
 | no record | 7 |
-| not asked | 11 |
+| not asked | 13 |
 | error | 0 |
 
-The 83 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `daghino2026`, `digiulio2009`, `drake1991`, `dvorak2014`, `flores2022`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `ltee2015sustained`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `wiser2013`, `wu2025`, `wu2025concern`, `wubisaro2025`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
+The 85 that are not open, by their keys in `references.bib`: `aguerayarcas2024`, `baezortega2019`, `barrick2023`, `bergner2021`, `biebricher1973`, `biebricher1986`, `biebricher1996`, `biller2014`, `blount2018`, `bos2014`, `coale2024`, `daghino2026`, `digiulio2009`, `drake1991`, `dvorak2014`, `flores2022`, `fontana1998`, `gago2009`, `giovannoni2005`, `gutekunst2018`, `haas2024`, `halfmann2012`, `heuer2020`, `ho2011`, `hou2024`, `hume2019`, `ictv2026`, `ictvmsl2025`, `ictvprop2019varidnaviria`, `ictvprop2025monodnaviria`, `jain2020`, `johnson2003`, `kachale2023`, `karnachuk2019`, `kipping2025`, `koonin2009`, `krupovic2017`, `krupovic2019`, `lamichhaney2018`, `lancaster2010`, `lee2023`, `leipe1999`, `lenski2023`, `li2010`, `ling2025`, `ltee2015sustained`, `lukasik2018`, `martel2008`, `menez2018`, `mercier2013`, `moody1994`, `munishkin1991`, `nowack2008`, `nyerges2023`, `ochman1999`, `prusiner1982`, `randau2005`, `ratcliff2012`, `raup1983`, `reno2009`, `sage2011`, `salehiashtiani2001`, `salehiashtiani2006`, `sanjuan2010`, `schopf1994`, `schopf2015`, `schuster1994`, `sherwoodlollar2021`, `starnawski2017`, `szathmary1997`, `szathmary2006`, `vaitilingom2012`, `vasas2010`, `vetsigian2006`, `webb2009`, `wettich2001`, `wiser2013`, `wu2025`, `wu2025concern`, `wubisaro2025`, `yamaguchi2012`, `yarus2009`, `yuan2017`, `zetabetaviroid2026`, `zheludev2024`.
 
-Of the 354 entries of the bibliography, 24 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `eigen1971`, `gse63586`, `haba2025`, `harada2026`, `ictv2026`, `johnson2003`, `koonin2010`, `lamarck1809`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
+Of the 365 entries of the bibliography, 29 say nothing of how far they were read: `cleland2007`, `darwin1871`, `davies2005`, `eigen1971`, `gse63586`, `haba2025`, `harada2026`, `huxley1868`, `ictv2026`, `johnson2003`, `jungblut2009`, `koonin2010`, `lamarck1809`, `lombard2012`, `maogrogan2012`, `morris2012`, `naturecommunications2026`, `nbt2t2024`, `ohara2016`, `reno2009`, `satelliterecords`, `schulz2017`, `szathmary2000`, `theobald2010`, `weisman2020`, `woese2002`, `yonezawa2010`, `yonezawa2012`, `zahid2015`.
 
 ## 5. Statements not confirmed in their source
 
@@ -536,7 +545,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 29 of the 30 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. The open questions with none: Q-050. An outcome has been recorded against the forecast of 12 questions: Q-026, Q-030, Q-035, Q-037, Q-038, Q-039, Q-040, Q-041, Q-043, Q-045, Q-048, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 29 of the 31 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. The open questions with none: Q-050, Q-051. An outcome has been recorded against the forecast of 12 questions: Q-026, Q-030, Q-035, Q-037, Q-038, Q-039, Q-040, Q-041, Q-043, Q-045, Q-048, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 

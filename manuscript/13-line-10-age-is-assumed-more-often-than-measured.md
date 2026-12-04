@@ -38,3 +38,13 @@ The lesson of this line is not that things are younger than we think. It is that
 Lamarck read simplicity as youth. The standard view reads it as ancient reduction or ancient stasis. Section 3 gives a third reading: a system may be simple because its rung allows nothing else, and its simplicity then carries no information about its age at all.
 
 **Added in version 5.127, from question Q-039: this line is one link of four, and it is the link no object has.** The route by which a recent beginning could pass unseen asks four things of one object: molecules shared with everything else, a familiar form, a filing by that form, and an age taken over from the group it is filed in. This section argues the last. Of the 21 records of the register and the ten objects of the index placed at formation or maintenance, none has the four documented together, and for every one of them the missing link is this one: for no object of either list is an age in circulation held here together with what it rests on. What this section shows of ages assumed and not measured, it shows of other lineages.
+
+**[added in version 5.205, task T-0361]**
+
+### 13.6 One pair of genomes, two ages
+
+Single amplified genomes of Desulforudis from South Africa, the USA and Russia are a textbook case for this line. Their identity is above 99.2% in the abstract and above 99.5% in the results (Becraft et al., 2021). The same identity is read two ways. The authors place the separation during the breakup of Pangea, between 165 and 55 million years ago. That date rests on tectonics, not on a clock. A clock gives something else. Karnachuk et al. (2019), using the rate of Reno et al. (2009), get about 2,800 years to 3.1 million years.
+
+The arithmetic is simple. At 4.7×10⁻⁹ substitutions per site per year, two diverging lineages lose about 0.1% identity per 100,000 years. Identity above 99.5% then fits a separation of less than about 0.5 million years, unless fidelity is far higher than measured. This is a calculation of this paper, not a published value.
+
+Choosing between the two readings is an assumption about the rate, not a measurement. The descent itself is not in question. Shared CRISPR spacers and phage regions establish common descent. What is open is the age.
