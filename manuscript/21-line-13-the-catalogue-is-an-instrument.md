@@ -31,6 +31,8 @@ The virus taxonomy code already covers viroids, satellite nucleic acids, virifor
 
 Reporting standards for uncultivated viral genomes already require the data source, the genome quality, the identification tools, the analysis parameters and any host prediction. The record fields this paper proposes should be read as an extension of that practice, not as a replacement for it. Where this line still has force is narrower and survives both: a rank records a filing decision, most of the catalogue has never been tested by sequence, and **the levels of description get mixed** — a new taxon, a new channel of inheritance, a new unit of selection and an independent origin of a lineage are four claims needing four kinds of evidence, and they are routinely argued as one.
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:to-catalogue` and `new:unit-from-existing`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 ### 21.3 Where doubt of this kind is unproductive
 
 A paper built on doubt should say where doubt stops paying, or it licenses anything. Four cases, stated as plainly as the rest:

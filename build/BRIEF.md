@@ -141,8 +141,8 @@ Across the whole history: **neutral 475, against 279, for 30, mixed 3** of 787 r
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 5** |
 | Bibliography entries | 365, 336 with a reading level |
-| Decisions in force | 43, and 1 superseded |
-| Open or proposed questions | 31 of 51 |
+| Decisions in force | 44, and 1 superseded |
+| Open or proposed questions | 32 of 52 |
 
 Five things follow from the table and are stated plainly, because a reader who misses them will waste effort:
 
@@ -217,6 +217,7 @@ Dated, numbered, never deleted. A reformulation that contradicts one of these ne
 - **D-0043** Steps towards life is the lead article; Recurrent Abiogenesis on Earth remains the research programme
 - **D-0044** A version is closed on the branch next and released by its merge into the main branch; the pipeline sets the tag
 - **D-0045** Outstanding work is a kind of record, the task, and the list of it is generated
+- **D-0046** Adopt the controlled vocabulary of likeness
 
 ## 5. The register
 
@@ -275,6 +276,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - **Q-047** (proposed) Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
 - **Q-050** (proposed) Does the carbon enrichment of large cryoconite granules require organic matter to be added, or can sorting of particles already rich in carbon produce it?
 - **Q-051** (proposed) Which substitutes for time (space, archives, acceleration, accumulated traces) can refute a conjecture about events rarer than the window of observation?
+- **Q-052** (proposed) Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?
 
 **Wave 2.**
 - **Q-001** (open) At what rate do replicon lineages appear and disappear in nature? — unblocks Q-007, Q-010
@@ -324,6 +326,7 @@ Whether an audit was acted on is recorded in `sources/audit/README.md`, which is
 - `results_1.md` (93 KB) — integrated in v2.6, Supplement I
 - `review-2026-11-30-pattern.md` (9 KB) — integrated in v3.4
 - `review-2026-12-01-v5.18.md` (12 KB) — integrated in v5.21, with five points left in `TODO.md`
+- `review-2026-12-04-vocabulary-consequences.md` (7 KB) — **NOT LISTED IN THE INDEX — nothing done with it**
 - `synteza-hipotezy-2026-11-30.md` (19 KB) — integrated in v4.0
 - `verification-2026-11-30.md` (55 KB) — integrated in v3.6
 

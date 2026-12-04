@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 24 | work can start now |
-| `proposed` | 7 | raised, not yet argued in the manuscript |
+| `proposed` | 8 | raised, not yet argued in the manuscript |
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-151 of 257 steps complete across 51 questions.
+151 of 261 steps complete across 52 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-050, Q-051, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-050, Q-051, Q-052, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -73,7 +73,7 @@ independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-03
 
 Where it stands: **Whole-cohort stage completed, 2 December 2026.** The [verified manifest, per-run counts and registered results](../analysis/obelisk-appearance/reads-cohort/README.md) cover all 762 metatranscriptomes of 104 donors. An independent implementation reproduced the four fragment counts for every run and verified all 768 retained-file digests. The 756 SRA exports and six complete ENA pairs each contributed one input set…
 
-Closes when: A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint.
+Closes when: A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint. **[Added under task T-0362.]** *Sense…
 
 - [x] **The event defined before anything is counted** (defined in version 5.15, in the section of that version below): first detection, colonisation of a host, activation of material already present, appearance of a variant, or acquisition of a propagation route. These are different events and the model must say which
 - [ ] Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
@@ -554,7 +554,7 @@ Full entry: [`questions/Q-042.md`](questions/Q-042.md)
 
 **proposed** · threads T-03, T-05
 
-Where it stands: Proposed. On the present records the chain breaks between maintenance and heredity: nothing that is not already alive is documented to pass a state on. FM-007 looked for the step before that, a natural gel keeping a measured function after its active material had been replaced, and found no case. **After five passes and a reading of the two sources (versions 5.81 to 5.99).** The table as it stands is the last…
+Where it stands: Proposed. On the present records the chain breaks between maintenance and heredity: nothing that is not already alive is documented to pass a state on. FM-007 looked for the step before that, a natural gel keeping a measured function after its active material had been replaced, and found no case. **[Added under task T-0362.]** *Sense note (task T-0362): "heredity" here is ambiguous between `heredity:composition`…
 
 Closes when: - The table above completed from the records, each cell citing the entry of the index it rests on, and marked where a cell is empty. - For each pair of neighbouring steps, a statement of whether any single study follows one object across, under the criterion of D-0031 (turnover measured, histories…
 
@@ -615,7 +615,7 @@ Full entry: [`questions/Q-050.md`](questions/Q-050.md)
 
 **proposed** · threads T-10, T-07
 
-Where it stands: Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes.
+Where it stands: Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes. **[Added under task T-0362.]** 4 December 2026 (task T-0362): paleontology has a name and methods for the limit this question treats. The Signor–Lipps effect, named for Signor and Lipps (1982; read at metadata level and from secondary summaries only), is the effect of sparse sampling that last occurrences appear earlier than the true…
 
 Closes when: For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Which conjectures need such a route, and what each route is, is the work of the pass that takes this question; none is assigned here.
 
@@ -623,10 +623,27 @@ Closes when: For each conjecture the hypothesis rests on, a stated refutation ro
 - [ ] Archives: dated cores, fluid inclusions, ice and old sample collections
 - [ ] Acceleration: simulation and reactors with accelerated cycles
 - [ ] Accumulated traces: the cumulative record of undemonstrated descent and neutral-site tests
+- [ ] Apply confidence intervals on ranges (Strauss and Sadler) to the first appearance of a candidate.
 
 > ⚠ Space for time assumes that sites at different stages stand for one site over time. That is an ergodic assumption, and it must be stated and tested.
 
 Full entry: [`questions/Q-051.md`](questions/Q-051.md)
+
+### [ ] Q-052 · Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?
+
+**proposed** · threads T-07, T-12
+
+Where it stands: Raised 4 December 2026 (task T-0362) from the vocabulary of likeness.
+
+Closes when: **[Added under task T-0362.]** A stated pattern, with the rival causes each dimension must exclude. The pattern proposed here: likeness in function or structure (D2 or D3) with a difference in sequence (D1) that a method able to see distant homology reports; the neutral-site comparison on D1 run,…
+
+- [ ] Fill the vector for T1 to T5: each dimension D1 to D9 marked same, different or unknown
+- [ ] List the unknown dimensions for each of T1 to T5
+- [ ] Name the measurement that would decide each unknown dimension
+
+> ⚠ **[Added under task T-0362.]** Meeting the pattern only moves a candidate to unresolved; it does not establish an independent start, because cause III is not established until I, II, IV, V and VI are excluded. Homology-blind detection (cause V, on D1 and D2) and abiotic mimicry (cause IV) can make the pattern appear met: a method that cannot see a relation reports two things as unrelated, and an abiotic route can…
+
+Full entry: [`questions/Q-052.md`](questions/Q-052.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 
