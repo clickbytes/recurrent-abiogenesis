@@ -141,7 +141,7 @@ Across the whole history: **neutral 475, against 279, for 30, mixed 3** of 787 r
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 5** |
 | Bibliography entries | 365, 336 with a reading level |
-| Decisions in force | 43, and 1 superseded |
+| Decisions in force | 44, and 1 superseded |
 | Open or proposed questions | 32 of 52 |
 
 Five things follow from the table and are stated plainly, because a reader who misses them will waste effort:
@@ -217,6 +217,7 @@ Dated, numbered, never deleted. A reformulation that contradicts one of these ne
 - **D-0043** Steps towards life is the lead article; Recurrent Abiogenesis on Earth remains the research programme
 - **D-0044** A version is closed on the branch next and released by its merge into the main branch; the pipeline sets the tag
 - **D-0045** Outstanding work is a kind of record, the task, and the list of it is generated
+- **D-0046** Adopt the controlled vocabulary of likeness
 
 ## 5. The register
 

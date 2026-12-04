@@ -24,7 +24,7 @@ Computed from the records of version 5.205 when this file is generated; nothing 
 | Records in the register | 21, of which 0 at the top evidentiary level (an established origin) |
 | Graded clues | 81: 5 discriminate fully, 31 partly, 45 not at all |
 | Open or proposed questions | 32 of 52 |
-| Decisions | 43 in force, 1 superseded |
+| Decisions | 44 in force, 1 superseded |
 | Changes in the revision history, by the direction each cut | 279 against, 30 for, 475 neutral, 3 mixed, of 787 |
 
 ## What to read

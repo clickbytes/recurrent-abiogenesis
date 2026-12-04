@@ -125,19 +125,33 @@ Two features of this table are the register's principal result.
 | P4 | Betaviroid-like RNAs | 286-685 nt | NC, MI, HU | 2-3 · *found in part* | As P3. **Qualified in version 2.6:** the only structure work on these reading frames is prediction with pTM of 0.16 to 0.24, described as low-confidence by its own authors, ~~and no external database search is reported.~~ **Corrected in version 5.203 (task T-0354):** and searched by BLAST with no significant identity to anything reported, at the level of nucleotides and, for the betaviroid-like proteins, of proteins; no structure search is reported. No orphan claim can rest on it in either direction |
 | P5 | Deltaviruses | about 1,700 nt | NC, NH, MI | 3 · *found in part* | Identification of the cellular RNA the delta antigen derives from |
 | C1 | Parakaryon myojinensis | about 10 x 3 um | NP, HU | **N** · *found in part* | A second specimen yielding placeable sequence |
-| X1 | Yeast prion \[PSI+\] | no genome of its own | NC, NH | 3 · *found in part* | None available; what is contested is whether it bears on origins |
+| X1 | Yeast prion \[PSI+\] | no genome of its own | NC, NH | 3 · *found in part* | None available; what is contested is whether it bears on origins *Continued below the table.* |
 | G1 | Borgs, linear elements of Methanoperedens archaea | up to about 1 Mb | NH, HU | 2 · *found in part* | Placement of the shared backbone genes in an established lineage of archaeal plasmids or viruses. **Partly met in version 2.6, against this record.** Joining the 40 single-copy marker families to the published structure-search sheets shows that **10 of the 40 have a hit above 200 bits with median pLDDT above 70 in at least one of seven genomes** — markers 1, 3, 6, 12, 15, 19, 21, 24, 25 and 32, with marker 1 reaching 1,108 bits against PDB 2P6R_A. The backbone cannot be described as lacking relatives, and the orphan signature OR is withdrawn from this record. Added in version 2.1. Mostly hypothetical proteins and a distinct evolutionary origin were reported in 2022; nanopore sequencing then gave 13 complete linear genomes sharing 40 backbone genes in two clades, with Borg cytochrome and surface-protein genes expressed above the host's own (Al-Shayeb et al., 2022; Schoelmerich et al., 2024). The host is inferred from sequence similarity, co-occurrence and CRISPR targeting, not demonstrated, which is why the record is at level 2 |
-| L1 | RQ135 RNA, from an untemplated reaction | 135 nt | Origin observed; precursors identified and non-replicating | ~~4~~ **3. Lowered in version 3.6.** The level 4 claim was ours and it was never verified. Level 4 in this paper requires an identified precursor, shown to be non-replicating, in the same vessel as the product (the requirement as it stood in version 3.6; the definition is the test of Section 4.3, which has had a fourth part since version 4.3; note added in version 5.7.1). The abstract of Munishkin and colleagues documents **inference of the product's provenance from its sequence** — segments homologous to 23S ribosomal RNA and to the replication origin region of phage lambda — which is a different thing and a weaker one. Sequence homology identifies what the material resembles, not that it was present and incompetent in that reaction. *Continued below the table.* | Evidence that a replicating precursor was present in the reaction |
-| L2 | Template derived from a transfer RNA of E. coli | not established | Origin observed; precursor identified and non-replicating | ~~4~~ **3. Lowered in version 3.6, and this record had been contradicting itself.** Its own kill criterion already said the full text could not be obtained and that "both the identification of the tRNA and the completeness of the controls remain open" — while the frontmatter claimed the paper's highest evidentiary level. Only one of those can be right. The abstract attributes one sequenced clone to evolution from an *E. coli* transfer RNA, which is again provenance inferred from sequence rather than a non-replicating precursor observed in the vessel. *Continued below the table.* | As L1. **The full text could not be obtained** after a search recorded in Supplement I, so the record still rests on the abstract, which attributes one sequenced clone to evolution from an *E. coli* tRNA. The abstract names neither the isoacceptor nor the clone's length, and the figure of 135 nucleotides sometimes attached to this record belongs to RQ135 from a different paper. Both the identification of the tRNA and the completeness of the controls remain open |
+| L1 | RQ135 RNA, from an untemplated reaction | 135 nt | Origin observed; precursors identified and non-replicating *Continued below the table.* | ~~4~~ **3. Lowered in version 3.6.** The level 4 claim was ours and it was never verified. Level 4 in this paper requires an identified precursor, shown to be non-replicating, in the same vessel as the product (the requirement as it stood in version 3.6; the definition is the test of Section 4.3, which has had a fourth part since version 4.3; note added in version 5.7.1). The abstract of Munishkin and colleagues documents **inference of the product's provenance from its sequence** — segments homologous to 23S ribosomal RNA and to the replication origin region of phage lambda — which is a different thing and a weaker one. Sequence homology identifies what the material resembles, not that it was present and incompetent in that reaction. *Continued below the table.* | Evidence that a replicating precursor was present in the reaction |
+| L2 | Template derived from a transfer RNA of E. coli | not established | Origin observed; precursor identified and non-replicating *Continued below the table.* | ~~4~~ **3. Lowered in version 3.6, and this record had been contradicting itself.** Its own kill criterion already said the full text could not be obtained and that "both the identification of the tRNA and the completeness of the controls remain open" — while the frontmatter claimed the paper's highest evidentiary level. Only one of those can be right. The abstract attributes one sequenced clone to evolution from an *E. coli* transfer RNA, which is again provenance inferred from sequence rather than a non-replicating precursor observed in the vessel. *Continued below the table.* | As L1. **The full text could not be obtained** after a search recorded in Supplement I, so the record still rests on the abstract, which attributes one sequenced clone to evolution from an *E. coli* tRNA. The abstract names neither the isoacceptor nor the clone's length, and the figure of 135 nucleotides sometimes attached to this record belongs to RQ135 from a different paper. Both the identification of the tRNA and the completeness of the controls remain open |
 | L3 | Replicons generated from DNA seeds by a transcription polymerase | various | Added genomic DNA was present in the reaction and supplied part of the sequence of a subset of RNA products. The reaction did not include a system for copying the DNA. | ~~4~~ **3. Lowered in version 3.9, and with it the paper's last record at evidentiary level 4.** *Continued below the table.* | Two, and neither is contamination in the ordinary sense. *Continued below the table.* |
 | L4 | EcorpG, an RNA obtained by **template-free incubation of holo RNA polymerase from *Escherichia coli*** with ATP, CTP, GTP and UTP — the four standard substrates, with no inosine and no manganese substitution. It showed an autocatalytic amplification profile at a rate in the range of other RNA replicons, was single-stranded with extensive internal base pairing and a low melting point, and its sequence was built from permutations of motifs in both polarities separated by short oligo(A) and oligo(U) clusters. The authors found evidence of 3'-terminal elongation on an intramolecular template and no double-stranded product (Wettich and Biebricher, 2001; abstract only). | Heterogeneous; the authors read the different lengths as replication intermediates. | None assigned. The record is here for what it demonstrates, not as a candidate for undemonstrated descent. | ~~3~~ **2. Lowered in version 3.6, and the reason was in this record's own text.** *Continued below the table.* | Two now, and the second was added in version 3.6. *Continued below the table.* |
 | K1 | Two products of the same line of work, grouped because they share the feature that matters: **the template pool was deliberately supplied and the conditions were not those of a cell.** *Continued below the table.* | About 125 ± 25 nucleotides for the 1973 product; heterogeneous for EcorpI. | None. These are controls on what selection can produce, in the sense of Supplement D.6, rather than candidates. | 3. Replication demonstrated, origin not. The material was made for the experiment, so there is no prior function to have been exapted and nothing about ancestry to establish. | Not applicable: no claim of origin is made here. What would change the record is a demonstration that either product replicates under cellular ionic conditions with the standard four substrates, which would move it towards L4. |
+
+**X1, kill criterion, continued.**
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "origins" here is ambiguous between `origin:chemical` and `origin:lineage`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
+**L1, signatures, continued.**
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "origin" here is ambiguous between `origin:chemical` and `origin:detection`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 **L1, level, continued.**
 
 The deposited sequence has been verified directly and is consistent: **X54509.1, 135 nucleotides, 62.2222 percent GC, five runs of three or more A and none of three or more U** in the deposited polarity. That confirms the object, not its origin.
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "origin" here is ambiguous between `origin:provenance` and `origin:chemical`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 The full text has never been obtained; four retrieval routes are recorded in Q-021. Restoring level 4 requires reading the controls, and nothing here asserts they are absent.
+
+**L2, signatures, continued.**
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "origin" here is ambiguous between `origin:chemical` and `origin:detection`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 **L2, level, continued.**
 
@@ -148,6 +162,8 @@ The product's sequence is not public either: no accession for it was found, and 
 **L3, level, continued.**
 
 The cis/trans audit of version 3.9 was commissioned to ask whether any system shows copying in trans. For this one it found that it does, and the evidence is good: for the Y2 variant, products carry **full reverse-complementary 64-nucleotide cores of the opposite polarity**, with end chemistry — a 5'-triphosphate on a substantial fraction of monomers — that supports new initiation rather than elongation of something already there. The authors' own sentence is *"defined G and C strand sequences with 3' nucleotide extensions serve as templates for RNA replication"*.
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:to-nature` and `new:within-lineage`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 **That establishes replication. It does not establish an origin, and the two are not the same record.** The audit's own finding is that they belong to different reactions:
 
@@ -228,6 +244,8 @@ That test has a limit, established in Section 4. If the sequence of a de novo re
 Two cautions belong with this class. Flightlessness evolved twice in the Aldabra rail from pre-existing stock, and Synechococcus is a genus delimited by cell shape that does not correspond to shared recent ancestry. Form recurs without ancestry recurring, which is why clue 10.7 cannot carry weight.
 
 **[Added under task T-0361.]** Splitting is not lumping. Look-alikes classified apart are errors of splitting: one lineage under several names. The examples are *Pyrococcus furiosus*, *horikoshii* and *abyssi*; *Thermus aquaticus* and *thermophilus*; *Nanoarchaeum* and *Nanopusillus*; *Neogloboquadrina pachyderma* and *incompta*; Symbiodiniaceae, split into at least 7 genera; and *Paramecium aurelia*, with 14 sibling species. Such errors calibrate the noise of the catalogue, but they cannot hide an independent origin. Hiding one needs lumping, which files unrelated things together by form. The recorded example is *Synechococcus*, delimited by cell shape. The candidates for lumping are categories defined by form without sequence: microfossils, aggregates and particles.
+
+**[Added under task T-0362.]** Four further kinds of relation. The first is the Elvis taxon, a later form that resembles an earlier one without descent from it. Erwin and Droser (1993) give the name, read here as a secondary source only, and the paraphrase is ours. It is the paleontological name for the pattern this register looks for, and it presupposes homoplasy, so it is a hypothesis and not a finding [rivals: I, a Lazarus return; II; IV, a pseudofossil look-alike; V; VI]. The second is polyphyly, the formal name for the lumping described above: a named group whose members have separate origins [rivals: I, a single origin]. It is house vocabulary. The third is the dubiofossil, an object whose biological origin is undecided. It is the model of this register's "unresolved", and it is house vocabulary too. Sugitani et al. (2007) is cited only as an example of the terminology in use, from its metadata [rivals: IV, V, VI, until a decisive measurement is made]. The fourth is deep homology, in which different structures are built from the same old genes. Shubin, Tabin and Carroll (2009), read as an abstract, describe structures that evolved independently by modifying pre-existing regulatory circuits [rivals: II, IV, V, VI]. It makes convergence look like descent's opposite, since the structures are independent and the genes are shared. The terms are defined in [the vocabulary](../../docs/VOCABULARY.md).
 
 ### D.5 Closed cases, and the base rate
 
@@ -406,6 +424,14 @@ A claim that something is not derived from known life should come with all of th
 8. One kill criterion: the single observation that would remove the record.
 
 The eighth is the one that separates a register from a collection of anomalies. A claim with no stated way to fail is not a claim about the world. Where the claim is that a replicator originated, a ninth item is required: the three-part test of Section 4.3.
+
+### E.8 The twin vector
+
+**[Added under task T-0362.]** A claim that two things are alike must state, for each of nine dimensions, whether they are the same, different or unknown, with the method used and its limit. The dimensions are sequence, structure, function, morphology, chemistry, space, time, scale and name, labelled D1 to D9 ([VOCABULARY Section 2](../../docs/VOCABULARY.md)). The claim then names one cause of the likeness: homology (I), xenology (II), homoplasy (III), abiotic mimicry (IV), a method artefact (V), or a catalogue and time artefact (VI) ([Section 1](../../docs/VOCABULARY.md)). If no cause can be named, the record says *unresolved*, lists the causes excluded and the method for each, and states what would decide the matter ([Section 5](../../docs/VOCABULARY.md)). The completed form is the twin vector ([Section 6](../../docs/VOCABULARY.md)).
+
+**[Added under task T-0362.]** Degeneracy sets a general limit on this reasoning. Edelman and Gally (2001) define it as the ability of structurally different elements to perform the same function or yield the same output. Different structures can therefore do one job. Two solutions to one function are not by themselves evidence of separate origin, since both may follow from the same functional constraint. The function alone cannot show which case holds.
+
+**[Added under task T-0362.]** An independent start would show a specific pattern. It would be the same in the dimensions that function forces, which are function, morphology and sometimes chemistry. It would be different in every contingent dimension, such as sequence and the historical parts of chemistry. Meeting this pattern is not proof, because it can be met in two false ways. The first is homology-blind detection: the method cannot see a remote relation, so a related sequence reads as different. The second is abiotic mimicry or convergence: another route gives the same form or function, so the forced dimensions read as the same. Meeting the pattern therefore moves a candidate only to *unresolved*. The five exclusions in [Section 1](../../docs/VOCABULARY.md) still apply.
 
 ## Supplement F. Variants of the hypothesis, and the one this paper keeps
 
@@ -2974,6 +3000,8 @@ Section 22 gives each open question one entry: its opening, where it stands, wha
 
 A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint.
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "independent" here is ambiguous between `independent:from-nothing` and `independent:detection`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 #### Where it stands
 
 **Whole-cohort stage completed, 2 December 2026.** The [verified manifest, per-run counts and registered results](../analysis/obelisk-appearance/reads-cohort/README.md) cover all 762 metatranscriptomes of 104 donors. An independent implementation reproduced the four fragment counts for every run and verified all 768 retained-file digests. The 756 SRA exports and six complete ENA pairs each contributed one input set per run.
@@ -4461,6 +4489,8 @@ Loss of competence and loss of the molecule look identical in sequence data, whi
 
 The question asks whether competence is gained and lost within one lineage, because if it is, independent origin is not a property of an entity and the register is the wrong instrument for a deep reason rather than a shallow one. A verification audit found two cases in known genealogies:
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "independent" here is ambiguous between `independent:from-nothing` and `independent:from-lineage`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 - **Hepatitis delta virus.** Insertions sharply reduced replication; after transfer, products were recovered with the insertions removed and replication restored (Gudima, Chang and Taylor, 2006; reported by the audit from the full text).
 - **Potato spindle tuber viroid.** A non-infectious mutant regained infectivity after a further deletion (Wassenegger, Heimes and Sänger, 1994; abstract).
 
@@ -5587,6 +5617,8 @@ Raised by the author on 1 December 2026, in two parts that have to be separated.
 
 **The part that is a real lead.** The author's second thought was that the formation of genes may be something natural and common. That is a recognised phenomenon: new genes arising from sequence that was not a gene before, inside an existing genome. If it is common and its rate is measured, it is the best-documented case of new hereditary information appearing from material that carried none, and it belongs beside the measured rates of Section 4. It is not a new beginning of life: the new gene is copied by a cell that already existed.
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:within-lineage` and `new:to-nature`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 #### What would close it
 
 - A statement, from sources read at least as abstracts, of whether a rate of gene birth has been measured in any lineage, with its denominator.
@@ -5596,6 +5628,8 @@ Raised by the author on 1 December 2026, in two parts that have to be separated.
 #### Where it stands
 
 **Answered in version 5.151, from abstracts.** A rate at which new genes arise from sequence that was not a gene has been measured in three lineages: 51.5 per million years in rice and its relatives, about 12 in mouse, and in fruit flies five to 11 new genes per million years by all routes, of which about one in eight from non-coding sequence. Each is a count of genes that arose and were kept, over a time taken from a tree, and one abstract calls such estimates contentious. It reaches the second meaning of *new*, a new heritable variant inside a lineage that exists, and is not a beginning. It is named in Section 4 beside the three rates and not counted with them.
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:within-lineage` and `new:to-nature`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 What is left: the four papers read past their abstracts, and a rate per genome per generation, which was not looked for.
 
@@ -5643,6 +5677,8 @@ A fourth abstract, of a paper of 2023 that models the process, says that "estima
 
 **Which meaning of *new* it reaches.** The second: a new heritable variant inside a lineage that exists. The new gene is copied by a cell that was already copying itself. It is the same meaning the prion rate reaches, and Section 4.1 already says of that meaning that it is not the beginning of a living system.
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:within-lineage` and `new:to-nature`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 **Where it enters the paper.** Not as a clue: decision D-0011 holds new records back, and Line 8, where it would have gone, is kept as an analogy since version 5.143. Not as a fourth row of the table of Section 4 either, because that table is of rates of appearance and these are counts of survivors. It is named in Section 4 in one dated paragraph under the table, with its meaning of *new* beside it, so that a reader of the rates learns that it exists and why it is not counted with them.
 
 **What the pass did not do.** Read any of the four papers beyond its abstract; two of them are open. Look for a rate per genome per generation, which is what would stand beside the prion rate. Or weigh the dispute the fourth abstract names: one of the three rates here is itself a correction of earlier counts downward by more than half.
@@ -5664,6 +5700,8 @@ The index of objects (Supplement K) already holds the pieces, placed on the four
 | heredity | none | a protein state in yeast that is passed to descendants without any change in DNA |
 | lineage | none | every cell |
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "heredity" here is ambiguous between `heredity:composition` and `heredity:material-carryover`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 The track's report `research/functional-memory/reports/links-to-living-systems.md` compares several of these pairs one at a time. The question is whether the pairs form a chain, and where the chain breaks.
 
 #### What would close it
@@ -5675,6 +5713,8 @@ The track's report `research/functional-memory/reports/links-to-living-systems.m
 #### Where it stands
 
 Proposed. On the present records the chain breaks between maintenance and heredity: nothing that is not already alive is documented to pass a state on. FM-007 looked for the step before that, a natural gel keeping a measured function after its active material had been replaced, and found no case.
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "heredity" here is ambiguous between `heredity:composition` and `heredity:material-carryover`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 **After five passes and a reading of the two sources (versions 5.81 to 5.99).** The table as it stands is the last section of this record. Formation is measured for most of the natural objects and nothing beyond it for any. One model outlasts its material, as the droplets of a vial and not as a droplet that was followed; another carries a difference for one transfer, as wells of vesicles; and no difference is made again in new material anywhere outside a cell.
 
@@ -5957,6 +5997,8 @@ The two rows of the table that carry a measurement each rest on one paper. Until
 - Its claim is the one version 5.86 said this analysis does not exclude: "it is striking that the FR experiments demonstrate nontrivial heritability, where information passes from parental to offspring generations by means other than simple carryover".
 - **Its word *heritability* is this repository's weak form.** It is defined as "the slope of the linear regression between parent and offspring traits", which is the fraction of a difference that survives one transfer, the *b* of version 5.86. Whether a difference is still there two transfers on, which is what tells carriage from heredity here, is not something the paper computes.
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:within-lineage` and `new:to-nature`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 **What the full text settles in the earlier passes.**
 
 - **Why P3 failed** (version 5.85: no resemblance by position). The design removes it: "wells were randomized to control for position effects". The prediction was written without knowing that.
@@ -6127,6 +6169,8 @@ The observation is the same in kind for every row, because D-0031 fixes it: the 
 | Droplets fed with a fuel (ENT-050) | maintenance shown for one droplet and not only for the droplets of a vial; then a difference between droplets made again after one divides | a droplet that divides while it is fed, with something that differs from droplet to droplet and is rebuilt | single droplets followed through the replacement of their material and through a division, the daughters' difference set against the parents' for more than two divisions | the droplets do not divide, which is what their source reports of the regime it studied; or daughters resemble one another no more than strangers by the second division, as the wells of vesicles did |
 | Droplets carrying supplied DNA (ENT-052) | a replacement of material that has been computed; and copying, absent by construction | DNA that is copied inside the droplet, which the entry rules out for this system: "carrier renewal and heredity not established" | first the number of times the material is replaced while the DNA's effect lasts; then as for the fed droplets | the effect on how long a droplet lasts is the same wherever the DNA came from, which makes it a property of what the droplet holds and not of its history |
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "heredity" here is ambiguous between `heredity:sequence` and `heredity:composition`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 **What the table shows about the question.** For the natural objects the record names nothing that would supply the missing capacity, in any row. That is the content of the article's statement that the classification has listed objects and no candidate, set out object by object: none of them is called a precursor here, and this table is what would have to be filled before one could be.
 
 **What it is not.** It is a proposal by the party that argues the hypothesis and was not made with anyone who works on these objects. A column that says *the record names none* reports this repository and not the literature.
@@ -6153,6 +6197,8 @@ Use the names and order of *The table as it stands*, the table rendered in Secti
 | Vesicle populations in wells, under selection | [Sokolskyi and Baum (2026)](https://doi.org/10.1021/acs.langmuir.6c00275), [Sokolskyi and Baum full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13325874/), [Dryad data](https://doi.org/10.5061/dryad.fbg79cp99) | Well, not an individual vesicle | Carriage between wells, not heredity | Sokolskyi and Baum, Figs. 1–3 and Dryad transfer maps. FR2 residual donor correlation 0.03 after adjusting for recipient pre-feeding turbidity. The adjustment covers one series and one optical proxy. | Bound inherited material independently in multiple series and measure reconstruction of a parental difference in descendants. |
 | Carbon-sulphur structures; chemical gardens | [Cosmidis and Templeton (2016)](https://doi.org/10.1038/ncomms12812), [McMahon (2019)](https://doi.org/10.1098/rspb.2019.2410), [McMahon figures](https://pubmed.ncbi.nlm.nih.gov/31771469/) | Mineral and organic structures in laboratory preparations | Formation, as shape controls | Cosmidis and Templeton, Fig. 2, structures from sulfide-gradient tubes with different organic concentrations. McMahon, Fig. 1b and e–g, chemical-garden tubes with a hollow cavity and branching. | As morphology controls these require no further stage. A maintenance claim would require a property preserved during replacement of the original material. |
 | A prion-like state of yeast | [Brown and Lindquist (2009)](https://doi.org/10.1101/gad.1839109), [Brown and Lindquist full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2758746/), [Jarosz et al. (2014)](https://doi.org/10.1016/j.cell.2014.07.025) | Protein-associated state in an existing yeast lineage | Heredity of a state, without a lineage or upkeep of its own | Brown and Lindquist, Results passage on cytoduction and cytoplasmic inheritance of the glucose-repression phenotype. Jarosz et al., Fig. 1 and accompanying passage on descendants of induced colonies, test persistence of the phenotype within yeast lineages. | For an independent lineage, identify a bounded reproducing unit that renews this state with its own upkeep outside the yeast lineage. |
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "heredity" here is ambiguous between `heredity:sequence` and `heredity:composition`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 The standalone worksheet is at `review/steps/worksheet.md`. It is prepared for handoff, not sent. Whole-project records, including this question, carry the authors' readings and are not part of the blind package.
 
@@ -6700,6 +6746,8 @@ Written on 2 December 2026. The author chose to have a covariance-model aligner 
 
 **The construct, and the route it is the keystone of.** The author put a route on 1 December 2026 by which a recent beginning could sit in data already held and be invisible as a beginning: it would be built of the same molecules as everything else, it would converge on a familiar form, it would be filed into a group by that form, and it would inherit that group's assumed age.
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "inherit" here is ambiguous between `heredity:attribute-by-classification` and `heredity:material-carryover`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 That is a **conjunction of four links**, and this project had been arguing them one at a time. Stated as a conjunction it becomes falsifiable in a way no single link is: each link is documented somewhere in known biology, and no object is known for which all four hold together. This question asks for one.
 
 **The construct, as twenty questions in four branches and one check.** Thirteen were already here; seven were added in version 5.30 and each says why no existing question covers it.
@@ -6735,6 +6783,8 @@ A table of the objects in the register and the index, each against the four link
 2. **Form shared with a group it is filed in**: a named structural feature it holds in common with that group, and the source that reports it.
 3. **Filed by that form rather than by sequence or descent**: the placement, and the method behind it, from the publication or the catalogue that made it.
 4. **An age inherited from the group rather than measured**: the age in circulation for the object, and the calibration chain behind it, or the absence of any age.
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "inherited" here is ambiguous between `heredity:attribute-by-classification` and `heredity:material-carryover`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 Then, for any object where all four are filled: the test that would separate a recent beginning from a diverged member, which under Section 2.1 is the precursor search and nothing else.
 
@@ -6798,6 +6848,8 @@ Made before the six questions that block this one are closed, and from what the 
 2. **Link 3 is documented for 4 records, and for the viroids it documents an absence.** The catalogue files the viroids into two families of their own and, from 2019 on, into no realm (Q-037, Q-043). The route's third link needs a group whose age could be inherited; for the viroids the only group above their families is the absence of one. That is a result against this row: the filing that the viroids received is not the filing that would pass them an age.
 3. **Link 2 is documented for 4 records, three of them because the object is the structural family.** For a ribozyme family the shared form is the definition, and the link is satisfied by construction and says nothing about invisibility.
 4. **The route is documented link by link and not as a conjunction, as the question supposed.** What this table adds is that the conjunction fails first at link 4, which no question yet has the means to fill; and that the nearest row to completion, R1, documents link 3 as an absence of placement above its families.
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "inherited" here is ambiguous between `heredity:attribute-by-classification` and `heredity:material-carryover`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 **What it does not say.** That the conjunction cannot be satisfied, or that any object is recent. A diverged member of an old group satisfies every link as easily as a beginning. The table is empty where the repository is, and the repository was not searched for ages: Q-044 is what would fill the last column, and the candidates of the index at formation or maintenance have not been tabled.
 
@@ -6867,6 +6919,8 @@ Each row is what this project holds today, with how far its source was read. Not
 | The genetic code | **Not forced, and the question of how hard anyone looked is Q-041** | Over 30 lineages use variants, and every variant examined derives from the standard code (Section 2.2). Chemical affinity accounts for about 21 percent of codon assignments at most, and numerous more error-robust codes exist (clue 12.5, certainty C, disputed) |
 | The machinery that reads the code | **Inherited** | The components of translation are related in all cells, and that is the foundation of the tree (Section 10.3) |
 | The machinery that copies DNA | **Inherited twice** | The replicative polymerases and primases of bacteria are "non-homologous" to those of archaea and eukaryotes, and the source proposes that double-stranded DNA replication "evolved independently in the bacterial and archaeal/eukaryotic lineages" (clue 4.3, A2, in its source) |
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "inherited" here is ambiguous between `heredity:sequence` and `heredity:composition`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 **The row that does most work is the last.** It is this project's own best case for the author's reading: one molecule, DNA, taken up twice with two unrelated machines, inside a descent nobody disputes. It shows that sharing a molecule is not sharing an ancestor for that molecule's use. It also shows the limit of the argument, because what the source infers is a common ancestor that had DNA and did not replicate it as cells do, not two origins of life.
 
@@ -7288,7 +7342,11 @@ The paper then names the measurement that would turn the argument into a number.
 
 In the construct of Q-039, a recent beginning filed into an old group inherits that group's age. That is only a route to invisibility if ages are in fact inherited rather than measured. This question measures the frequency of inheritance, and it can fail in either direction.
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "inherits" here is ambiguous between `heredity:attribute-by-classification` and `heredity:material-carryover`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 The one case in the records where an age was measured from dated material instead of inherited from a host's history fell more than tenfold: tuberculosis was held to have accompanied humans for about 70,000 years, and genomes from 1,000-year-old skeletons gave a common ancestor less than 6,000 years old, with a later analysis giving 2,190 to 4,501 years (clue 10.3, B1, found in its sources). One case is not a pattern, and Section 13.2 is explicit that the figure is the age of the sampled diversity rather than of the lineage.
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "inherited" here is ambiguous between `heredity:attribute-by-classification` and `heredity:material-carryover`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 #### What would close it
 
@@ -7790,6 +7848,8 @@ A table of core cellular systems, one row each, with: the system; whether it exi
 Not run. The only doubled system with a source read here is replication, at the level of an abstract. **Version 5.160:** the design is fixed, at the end of this record; no source has been fetched. **Version 5.161:** run. Four of thirteen systems are said by a source to exist in two unrelated versions, three of them beyond replication. One step is left, the two conjectures, in a pass of their own.
 
 4 December 2026 (task T-0361): the lipid divide has a rival reading, a mixed membrane in the common ancestor (Lombard et al., 2012, not read). Hybrid archaeal and bacterial liposomes were stable (Shimada and Yamagishi, 2011, abstract), and *E. coli* with about 20 to 30 percent archaeal lipids grew normally (Caforio et al., 2018, abstract). This weakens the divide as evidence of membranes that arose independently. The status of this question is unchanged.
+
+**[Added under task T-0362.]** 4 December 2026 (task T-0362): the standard rival to a doubled core system is non-orthologous gene displacement, in which an unrelated gene takes over a function. The term is from Koonin, Mushegian and Bork (1996); that paper is cited for the term only, read at metadata level. Omelchenko et al. (2010) surveyed non-homologous isofunctional enzymes systematically and found 185 EC nodes with two or more experimentally characterized, or predicted, structurally unrelated proteins; only 74 of them were from the original 1998 list (abstract read). Degeneracy, "the ability of elements that are structurally different to perform the same function or yield the same output" (Edelman and Gally, 2001; abstract read), makes different solutions to one function common. Therefore a count of doubled systems discriminates only after displacement is excluded.
 
 #### Steps
 
@@ -8337,12 +8397,15 @@ For each conjecture the hypothesis rests on, a stated refutation route through a
 
 Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes.
 
+**[Added under task T-0362.]** 4 December 2026 (task T-0362): paleontology has a name and methods for the limit this question treats. The Signor–Lipps effect, named for Signor and Lipps (1982; read at metadata level and from secondary summaries only), is the effect of sparse sampling: last occurrences appear earlier and first occurrences later than they were. Confidence intervals on the ends of local taxon ranges are the method for the same limit (Strauss and Sadler, 1989; metadata only, cited for the subject of the title, nothing from the paper quoted). These are the mature counterpart of the rule of three.
+
 #### Steps
 
 - [ ] Space for time: many sites at different stages, read as one cross-section
 - [ ] Archives: dated cores, fluid inclusions, ice and old sample collections
 - [ ] Acceleration: simulation and reactors with accelerated cycles
 - [ ] Accumulated traces: the cumulative record of undemonstrated descent and neutral-site tests
+- [ ] Apply confidence intervals on ranges (Strauss and Sadler) to the first appearance of a candidate.
 
 #### Caveat
 
@@ -8354,20 +8417,22 @@ Space for time assumes that sites at different stages stand for one site over ti
 
 #### The question
 
-To be written.
+**[Added under task T-0362.]** Under the [vocabulary of likeness](../docs/VOCABULARY.md), an independent start of life is an extreme case of cause III, homoplasy, and claiming it requires excluding causes I, II, IV, V and VI (Section 1 of that file). Which pattern across the nine dimensions D1 to D9 (Section 2) would mark it, and which cause of likeness would the pattern be read as? Does any known pair show it? The candidates are the twin records of the register, Supplement D.4 T1 to T5. T1, obelisk-alpha and hepatitis delta virus, shares architecture with no detectable sequence or structural homology, and its neutral-site test has not been run.
 
 #### What would close it
 
-To be written.
+**[Added under task T-0362.]** A stated pattern, with the rival causes each dimension must exclude. The pattern proposed here: likeness in function or structure (D2 or D3) with a difference in sequence (D1) that a method able to see distant homology reports; the neutral-site comparison on D1 run, with its null expectation stated; and no likeness in form or chemistry (D4, D5) explained by an abiotic route, and no filing by name (D9) doing the work. Rivals to exclude: for D1, shared ancestry (I), transfer (II) and a homology-blind detector (V); for D2 and D3, shared ancestry (I) and transfer (II); for D4 and D5, abiotic mimicry (IV). The pattern is applied to T1 to T5, each dimension marked same, different or unknown. The question closes either by a pair that meets the pattern with all five rival causes excluded, or by a recorded finding that none does, with the dimensions that are unknown named.
 
 #### Where it stands
 
-Proposed, with no pass of its own.
+Raised 4 December 2026 (task T-0362) from the vocabulary of likeness.
 
 #### Steps
 
-- [ ] To be written
+- [ ] Fill the vector for T1 to T5: each dimension D1 to D9 marked same, different or unknown
+- [ ] List the unknown dimensions for each of T1 to T5
+- [ ] Name the measurement that would decide each unknown dimension
 
 #### Caveat
 
-To be written.
+**[Added under task T-0362.]** Meeting the pattern only moves a candidate to unresolved; it does not establish an independent start, because cause III is not established until I, II, IV, V and VI are excluded. Homology-blind detection (cause V, on D1 and D2) and abiotic mimicry (cause IV) can make the pattern appear met: a method that cannot see a relation reports two things as unrelated, and an abiotic route can give the same shared form.

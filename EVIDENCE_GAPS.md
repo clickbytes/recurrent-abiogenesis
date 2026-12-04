@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **32 questions are open**, with 94 of their 163 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 17 need public data alone.
+- **32 questions are open**, with 97 of their 166 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 17 need public data alone.
 - **Of 136 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 85 it is not.
 - **The statement was found whole in what was read of its source** for 49 of 81 clues, 5 of 21 register records and 34 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -79,7 +79,7 @@ The 32 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 1 | 2 |
-| data | public data, published literature, or this repository itself | 17 | 52 |
+| data | public data, published literature, or this repository itself | 17 | 55 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -209,7 +209,7 @@ The 32 open questions, by the first thing each needs. A question is listed once,
 
 **Q-001. At what rate do replicon lineages appear and disappear in nature?**
 
-- Closes when: A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint.
+- Closes when: A fitted appearance rate with an interval, a measured detection floor and evidence that separates local origination from import and earlier occupancy. A limit on independent origination also requires a measured opportunity to observe and confirm that endpoint. [Added under task T-0362.] *Sense note (task T-0362): "independent" here is ambiguous between…
 - Not done:
   - Detection calibrated on positive and negative material (Q-020), without which an appearance and a change in what the method can see are indistinguishable
   - Detection floor measured by matched-matrix spike-in dilution
@@ -337,12 +337,15 @@ The 32 open questions, by the first thing each needs. A question is listed once,
   - Archives: dated cores, fluid inclusions, ice and old sample collections
   - Acceleration: simulation and reactors with accelerated cycles
   - Accumulated traces: the cumulative record of undemonstrated descent and neutral-site tests
+  - Apply confidence intervals on ranges (Strauss and Sadler) to the first appearance of a candidate.
 
 **Q-052. Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?**
 
-- Closes when: To be written.
+- Closes when: [Added under task T-0362.] A stated pattern, with the rival causes each dimension must exclude. The pattern proposed here: likeness in function or structure (D2 or D3) with a difference in sequence (D1) that a method able to see distant homology reports; the neutral-site comparison on D1 run, with its null expectation stated; and no likeness in form or…
 - Not done:
-  - To be written
+  - Fill the vector for T1 to T5: each dimension D1 to D9 marked same, different or unknown
+  - List the unknown dimensions for each of T1 to T5
+  - Name the measurement that would decide each unknown dimension
 
 ## 4. Sources not read in full
 
@@ -391,7 +394,7 @@ Every clue, register record and entry of the index says whether its statement wa
 - **1.6** (found in part). RNA chains ~~of 100 to 200 nucleotides~~ averaging 100 to 300 nucleotides form on basaltic glass. [Discrepancy found in version 5.10: the abstract of the source says…
   - Against the source: Compared in version 5.76 with the open full text of `jerome2022`, held in `sources/fulltext/jerome2022-PMC9233534.xml`, and still found in part. Basalt is there by name, as one of five: the glasses "had the composition of andesite (AGV), basalt (BRP), gabbro (GSM), diabase (MRM), and nephelinite (NKT)". The proof of structure in the passages read is of "polyribonucleic acid synthesized on diabase glass". Which of…
 - **3.1** (found in part). Prions have no nucleic acid, yet they mutate and are selected. In cell culture, variants adapted to the cells outcompeted variants adapted to brain, and the reverse on…
-  - Against the source: Compared in version 5.24 with the abstract of `li2010`. Found: prions "devoid of a nucleic acid genome" are "subject to mutation and selective amplification"; cell-adapted prions outcompeted brain-adapted ones, and the reverse on return to brain. Not in the abstract: that new strains have been generated de novo in cell-free systems. Read against its text on 3 December 2026 (version 5.203, task T-0344; a pass that…
+  - Against the source: Compared in version 5.24 with the abstract of `li2010`. Found: prions "devoid of a nucleic acid genome" are "subject to mutation and selective amplification"; cell-adapted prions outcompeted brain-adapted ones, and the reverse on return to brain. Not in the abstract: that new strains have been generated de novo in cell-free systems. [Added under task T-0362.] *Sense note (task T-0362): "new" here is ambiguous…
 - **3.2** (found in part). Prions are not confined to disease. A survey of 690 wild yeast strains found the [PSI+] prion in 10 of them and [RNQ+] in 43, which is 1.45 and 6.23 percent; the…
   - Against the source: Compared in version 5.24 with the abstracts of `halfmann2012`, `kelly2013` and `yuan2017`. Found: a protein of Clostridium botulinum that forms a prion. The counts of 10 and 43 among 690 strains are recorded in the entry of `halfmann2012` as read from its full text; its abstract has "approximately 700 wild strains", no counts, and names [PSI+] and [MOT3+] and not [RNQ+]. Not in any abstract: the screen of about…
 - **3.3** (found in part). Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles (a circular assembly does not by itself show a covalently closed molecule, and their…
@@ -439,7 +442,7 @@ Every clue, register record and entry of the index says whether its statement wa
 - **10.7** (found in part). Precambrian microfossils are matched to living cyanobacteria by shape. The concept of extreme morphological stasis built on them ~~rests on morphology alone and does…
   - Against the source: Compared in version 5.24 with the abstract of `schopf1994`. Found: Precambrian microfossils matched to living cyanobacteria by cellular morphology. Not in the abstract: that the concept rests on morphology alone and does not imply genomic identity; the abstract has morphologically and "probably physiologically as well". `schopf2015` carries no reading level and no text of it is held. Version 5.57: the abstract of…
 - **11.1** (found in part). Replicators are formally divided into those with a closed set of heritable states and those with an open one. ~~Prions are named among the first, and mammalian prions…
-  - Against the source: Compared in version 5.24 with the abstracts of `szathmary2006`, `szathmary1997` and `li2010`. Found: a classification of replicators by whether their heredity is unlimited, and prions that mutate and are selected in cell culture. Not in the abstracts: that prions are named among the replicators with a closed set of states. Read against its text on 3 December 2026 (version 5.203, task T-0344; a pass that marks and…
+  - Against the source: Compared in version 5.24 with the abstracts of `szathmary2006`, `szathmary1997` and `li2010`. Found: a classification of replicators by whether their heredity is unlimited, and prions that mutate and are selected in cell culture. Not in the abstracts: that prions are named among the replicators with a closed set of states. [Added under task T-0362.] *Sense note (task T-0362): "heredity" here is ambiguous between…
 - **11.2** (found in part). Across 50 published rate estimates for 28 entities, ~~no replicator carries much more than one copying error per genome per copy; RNA replicators cluster within a…
   - Against the source: Compared in version 5.24 with the abstracts of `gago2009`, retrieved for this comparison, `sanjuan2010` and `drake1991`. Found: a viroid mutation rate of "1/400 per site"; rates for 23 viruses; a rate per genome nearly constant across DNA-based microbes. Not comparable: the count of 50 estimates for 28 entities and their clustering are this paper's own compilation, and its table is not in this document set…
 - **11.7** (found in part). Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, ~~about 89 percent show no detectable sequence similarity to any known viroid-like agent.~~…

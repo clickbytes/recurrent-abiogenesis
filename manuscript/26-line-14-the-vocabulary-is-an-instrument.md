@@ -59,3 +59,13 @@ On the third dimension — the one this paper treats as its own contribution —
 Two findings in that table matter beyond the verdict. On the meanings of *new*, seventeen of thirty are the third sense, a propagation unit formed from pre-existing material, and **none is the fourth: no paper in the set claims origination from matter that was never alive.** That is the cleanest statement of where S3 stands that this paper has, and it comes from the literature rather than from us. The other is that the dispute of Section 4.4 is not explained by imprecision: for several specific products the origin from known sequences or from DNA was in fact established, and what remains unresolved is the attribution of a mechanism to particular historical samples whose controls were incomplete.
 
 So Line 14 keeps its narrow form — terms carry unrevised assumptions, and naming them costs nothing — and **loses its explanatory claim.** The forty-year dispute is not a consequence of sloppy vocabulary. Version 2.6 records that as the clearest case in this paper of a prediction tested against the literature and failing.
+
+### 26.5 The words of likeness
+
+**[Added under task T-0362.]**
+
+Line 14 audited the historical terms of this subject (Section 26.1) and the paper's own worst words (Section 26.3). It did not audit the words that say why two things are alike. The vocabulary in [docs/VOCABULARY.md](../docs/VOCABULARY.md) now names six causes of likeness (I to VI) and nine dimensions (D1 to D9). It gives senses for the general words origin, independent, heredity, lineage, alive, new, arise and twin, and it makes *unresolved* the default until one cause is named with its rivals listed.
+
+An audit of five sibling repositories on 4 December 2026 found 90 uses of these words that carry evidence and whose sense the context does not decide: 40 in this repository, 40 in Project LIFE, 9 in Origins of Organization and 1 in Fate of Carbon. They are annotated, not reworded.
+
+An independent start of life is, in this vocabulary, an extreme case of homoplasy (cause III), by extension. It is claimable only when causes I, II, IV, V and VI are excluded.

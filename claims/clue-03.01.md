@@ -17,6 +17,8 @@ sources:
 
 Prions have no nucleic acid, yet they mutate and are selected. In cell culture, variants adapted to the cells outcompeted variants adapted to brain, and the reverse on return to brain. New strains have also been generated de novo in cell-free systems.
 
+**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:within-lineage` and `new:to-nature`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
+
 ## How it reads under the hypothesis
 
 A second kind of heredity, carried by protein shape, exists and can start from nothing but the protein.
@@ -32,6 +34,8 @@ Certainty **A**: undisputed in the literature. Discriminating power **1**: both 
 ## Against the source
 
 Compared in version 5.24 with the abstract of `li2010`. Found: prions "devoid of a nucleic acid genome" are "subject to mutation and selective amplification"; cell-adapted prions outcompeted brain-adapted ones, and the reverse on return to brain. Not in the abstract: that new strains have been generated de novo in cell-free systems.
+
+**[Added under task T-0362.]** *Sense note (task T-0362): "new" here is ambiguous between `new:within-lineage` and `new:to-nature`; see [VOCABULARY.md](../docs/VOCABULARY.md).*
 
 **Read against its text on 3 December 2026 (version 5.203, task T-0344; a pass that marks and does not correct).** `li2010` was reached as the authors' manuscript. Mutation and selection: "Prions, albeit devoid of a nucleic acid genome, are thus subject to mutation and selective amplification", and the cells outcompeting the brain-adapted prions and the reverse: "when transferred from brain to cultured cells, “cell-adapted” prions outcompeted their “brain-adapted” counterparts, and the opposite occurred when prions were returned from cells to brain". The line on strains made *de novo* in cell-free systems is not a result of this paper: it is its introduction, "Novel strains may arise not only by mutation of naturally occurring strains, but also de novo, in transgenic mice", followed by *or in cell-free systems* and a citation. The mark stays *found in part*.
 
