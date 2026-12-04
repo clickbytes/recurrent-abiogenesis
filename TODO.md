@@ -169,4 +169,4 @@ A task is made with `python life.py new task T-NNNN "TITLE" --sort work --needs 
 - [**T-0006**](tasks/T-0006.md) [data] The threads' section is rendered by nothing either
 - [**T-0004**](tasks/T-0004.md) [data] What a count of letters cannot see
 
-Not listed: 147 done, 5 dropped, 58 superseded.
+Not listed: 148 done, 5 dropped, 58 superseded.

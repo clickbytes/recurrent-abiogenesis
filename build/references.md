@@ -2,15 +2,15 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 330 of the 354 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 336 of the 365 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 122 |
-| `abstract` | 172 |
+| `full text` | 123 |
+| `abstract` | 176 |
 | `search extract` | 12 |
-| `secondary` | 24 |
-| `unstated` | 24 |
+| `secondary` | 25 |
+| `unstated` | 29 |
 
 ## Entries
 
@@ -64,6 +64,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`bagby2009`** — A class I ligase ribozyme with reduced Mg2+ dependence: Selection, sequence analysis, and identification of functional tertiary interactions `[abstract]`
 - **`barreat2025`** — Endogenous viral elements in termite genomes reveal extensive diversity of deltaviruses and provide insights into their origins `[abstract]`
 - **`barrick2023`** — Barrick, J. E. et al. (2023). Fitness in the long-term evolution experiment with Escherichia coli. J. Vis. Exp. 198, e65342. `[abstract]`
+- **`barriohernandez2023`** — Barrio-Hernandez, I. et al. (2023). Clustering predicted structures at the scale of the known protein universe. Nature 622, 637. `[abstract]`
 - **`becraft2021`** — Becraft, E. D. et al. (2021). Evolutionary stasis of a deep subsurface microbial lineage. ISME J. 15, 2830-2842. `[full text]`
 - **`bediako2016`** — Catalytic Oxygen Evolution by Cobalt Oxido Thin Films `[abstract]`
 - **`belilla2019`** — Belilla, J. et al. (2019). Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area. Nat. Ecol. Evol. 3, 1552-1561. `[full text]`
@@ -80,6 +81,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`bos2014`** — Bos, K. I. et al. (2014). Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis. Nature 514, 494-497. `[abstract]`
 - **`bowers2017`** — Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea `[full text]`
 - **`caetanoanolles2023`** — Caetano-Anolles, G., Claverie, J.-M. and Nasir, A. (2023). A critical analysis of the current state of virus taxonomy. Front. Microbiol. 14, 1240993. (Abstract only.) `[abstract]`
+- **`caforio2018`** — Caforio, A. et al. (2018). Converting Escherichia coli into an archaebacterium with a hybrid heterochiral membrane. Proc. Natl. Acad. Sci. USA 115, 3704. `[abstract]`
 - **`wu2025concern`** — Expression of concern: Discovery of a novel viroid-like circular RNA in colorectal cancer `[full text]`
 - **`carabetta2021`** — Addressing the Possibility of a Histone-Like Code in Bacteria `[abstract]`
 - **`carter2017`** — Coding of Class I and II Aminoacyl-tRNA Synthetases `[abstract]`
@@ -160,9 +162,11 @@ Reading level is how far this work read the source, not a property of the public
 - **`heuer2020`** — Heuer, V. B. et al. (2020). Temperature limits to deep subseafloor life in the Nankai Trough subduction zone. Science 370, 1230-1234. `[abstract]`
 - **`hill1983`** — Hill, D. and Blumenthal, T. (1983). Does Qbeta replicase synthesize RNA in the absence of template? Nature 301, 350-352. (Abstract only.) `[abstract]`
 - **`ho2011`** — Ho, S. Y. W. et al. (2011). Time-dependent rates of molecular evolution. Mol. Ecol. 20, 3087-3101. `[abstract]`
+- **`hoehler2013`** — Hoehler, T. M. and Jørgensen, B. B. (2013). Microbial life under extreme energy limitation. Nat. Rev. Microbiol. 11, 83. `[abstract]`
 - **`hou2024`** — Hou, X. et al. (2024). Using artificial intelligence to document the hidden RNA virosphere. Cell 187, 6929-6942. `[abstract]`
 - **`hu2025`** — DNA Wrapping by a tetrameric bacterial histone `[abstract]`
 - **`hume2019`** — Hume, J. P. and Martill, D. (2019). Repeated evolution of flightlessness in Dryolimnas rails from the Aldabra Atoll. Zool. J. Linn. Soc. 186, 666-672. `[abstract]`
+- **`huxley1868`** — Huxley, T. H. (1868). On some organisms living at great depths in the North Atlantic Ocean (title not verified).
 - **`ictv2026`** — ICTV (2026). Master Species List and ratified taxonomy proposals. International Committee on Taxonomy of Viruses.
 - **`ictvmsl2025`** — ICTV (2026). ICTV 2025 Master Species List (MSL41), version 1. International Committee on Taxonomy of Viruses, ratified by email in February 2026. DOI 10.5281/zenodo.19154110. `[full text]`
 - **`ianeselli2022`** — Non-equilibrium conditions inside rock pores drive fission, maintenance and selection of coacervate protocells `[full text]`
@@ -183,6 +187,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`johnson2003`** — Johnson, H. P. and Pruis, M. J. (2003). Fluxes of fluid and heat from the oceanic crustal reservoir. Earth Planet. Sci. Lett. 216, 565-574.
 - **`johnson1994`** — Johnson, T. L. and Chamberlin, M. J. (1994). Complexes of yeast RNA polymerase II and RNA are substrates for TFIIS-induced RNA cleavage. Cell 77, 217-224. `[abstract]`
 - **`jordan2019`** — Promotion of protocell self-assembly from mixed amphiphiles at the origin of life `[abstract]`
+- **`jungblut2009`** — Jungblut, A. D. et al. (2009). Global distribution of cyanobacterial ecotypes in the cold biosphere. ISME J.
 - **`jungbluth2013`** — Microbial diversity within basement fluids of the sediment-buried Juan de Fuca Ridge flank `[abstract]`
 - **`jorgensen2016`** — Microbial Inventory of Deeply Buried Oceanic Crust from a Young Ridge Flank `[abstract]`
 - **`kachale2023`** — Kachale, A. et al. (2023). Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment. Nature 613, 751-758. `[abstract]`
@@ -236,6 +241,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`ling2025`** — Ling, X. et al. (2025). Large self-assembling RNA cages of bacteria and phages. (dagger) `[abstract]`
 - **`liu2020`** — Liu, B. et al. (2020). Spontaneous emergence of self-replicating molecules containing nucleobases and amino acids. J. Am. Chem. Soc. 142, 4184-4192. `[full text]`
 - **`lloyd2018`** — Lloyd, K. G. et al. (2018). Phylogenetically Novel Uncultured Microbial Cells Dominate Earth Microbiomes. mSystems 3, e00055-18. `[abstract]`
+- **`lombard2012`** — Lombard, J., López-García, P. and Moreira, D. (2012). The early evolution of lipid membranes and the three domains of life. Nat. Rev. Microbiol. 10, 507.
 - **`lomstein2012`** — Lomstein, B. A. et al. (2012). Endospore abundance, microbial growth and necromass turnover in deep sub-seafloor sediment. Nature 484, 101-104. `[abstract]`
 - **`lopezfernandez2018`** — Depth and Dissolved Organic Carbon Shape Microbial Communities in Surface Influenced but Not Ancient Saline Terrestrial Aquifers `[abstract]`
 - **`lu2024`** — Small-molecule autocatalysis drives compartment growth, competition and reproduction `[abstract]`
@@ -249,6 +255,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`majander2024`** — Redefining the treponemal history through pre-Columbian genomes from Brazil `[abstract]`
 - **`makarova2010`** — Evolution of diverse cell division and vesicle formation systems in Archaea `[abstract]`
 - **`mani2023`** — Gene birth in a model of non-genic adaptation `[abstract]`
+- **`maogrogan2012`** — Mao, D. and Grogan, D. W. (2012). Biogeography of Sulfolobus islandicus (title not verified). ISME J.
 - **`martel2008`** — Martel, J. and Young, J. D. (2008). Purported nanobacteria in human blood as calcium carbonate nanoparticles. Proc. Natl. Acad. Sci. USA 105, 5549-5554. `[abstract]`
 - **`matsubara2022`** —  `[secondary]`
 - **`matsuo2021`** — Proliferating coacervate droplets as the missing link between chemistry and biology in the origins of life `[abstract]`
@@ -296,6 +303,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`raupvalentine1983`** — Multiple origins of life `[secondary]`
 - **`reaves2012`** — Reaves, M. L. et al. (2012). Absence of detectable arsenate in DNA from arsenate-grown GFAJ-1 cells. Science 337, 470-473. `[abstract]`
 - **`reche2025`** — Calcium and iron promote reversible self-assembly of dissolved organic matter into particles `[full text]`
+- **`reno2009`** — Reno, M. L. et al. (2009). Biogeography of the Sulfolobus islandicus pan-genome (title not verified). Proc. Natl. Acad. Sci. USA.
 - **`rieche2026`** — Bacterial lipid synthesizing enzymes PlsY and PlsC utilize both stereo-forms of glycerol-phosphate `[abstract]`
 - **`roth2014`** — A widespread self-cleaving ribozyme class is revealed by bioinformatics `[full text]`
 - **`sabin2020`** — Sabin, S. et al. (2020). A seventeenth-century Mycobacterium tuberculosis genome supports a Neolithic emergence of the Mycobacterium tuberculosis complex. Genome Biol. 21, 201. `[full text]`
@@ -314,7 +322,9 @@ Reading level is how far this work read the source, not a property of the public
 - **`schopf2015`** — Schopf, J. W. et al. (2015). Sulfur-cycling fossil bacteria from the 1.8-Ga Duck Creek Formation provide promising evidence of evolution's null hypothesis. Proc. Natl. Acad. Sci. USA 112, 2087-2092. `[full text]`
 - **`schulz2017`** — Schulz, F. et al. (2017). Giant viruses with an expanded complement of translation system components. Science 356, 82-85.
 - **`schuster1994`** — Schuster, P., Fontana, W., Stadler, P. F. and Hofacker, I. L. (1994). From sequences to shapes and back: a case study in RNA secondary structures. Proc. R. Soc. B 255, 279-284. `[abstract]`
+- **`segawa2018`** — Segawa, T. et al. (2018). Bipolar dispersal of red-snow algae. Nat. Commun. `[full text]`
 - **`sherwoodlollar2021`** — Sherwood Lollar, B. et al. (2021). A window into the abiotic carbon cycle. Geochim. Cosmochim. Acta 294, 295-314. (dagger) `[abstract]`
+- **`shimada2011`** — Shimada, H. and Yamagishi, A. (2011). Stability of heterochiral hybrid membrane made of bacterial sn-G3P lipids and archaeal sn-G1P lipids. Biochemistry 50, 4114. `[abstract]`
 - **`shulgina2021`** — Shulgina, Y. and Eddy, S. R. (2021). A computational screen for alternative genetic codes in over 250,000 genomes. eLife 10, e71402. `[full text]`
 - **`sober2002`** — Sober, E. and Steel, M. (2002). Testing the hypothesis of common ancestry. J. Theor. Biol. DOI 10.1006/jtbi.2002.3086. (Abstract. Likelihood of common against separate ancestry and the loss of information with time.) `[abstract]`
 - **`sokolskyi2026`** — Prebiotically Plausible Vesicle Populations Can Respond to Selection for Greater Turbidity via Emergent Cooperative Dynamics `[full text]`
@@ -345,6 +355,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`weinberg2015`** — New classes of self-cleaving ribozymes revealed by comparative genomics analysis `[full text]`
 - **`weisman2020`** — Weisman, C. M., Murray, A. W. and Eddy, S. R. (2020). Many, but not all, lineage-specific genes can be explained by homology detection failure. PLoS Biol. 18, e3000862. (Read in part, through a summarising tool.)
 - **`wettich2001`** — RNA species that replicate with DNA-dependent RNA polymerase from Escherichia coli `[abstract]`
+- **`whitaker2003`** — Whitaker, R. J., Grogan, D. W. and Taylor, J. W. (2003). Geographic barriers isolate endemic populations of hyperthermophilic archaea. Science 301, 976. `[secondary]`
 - **`wille2018`** — A Divergent Hepatitis D-Like Agent in Birds `[full text]`
 - **`wilson1998`** — Functional requirements for specific ligand recognition by a biotin-binding RNA pseudoknot `[abstract]`
 - **`woese2002`** — Woese, C. R. (2002). On the evolution of cells. Proc. Natl. Acad. Sci. USA 99, 8742-8747.

@@ -8,6 +8,18 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.205
+
+| Change | Cut |
+| --- | --- |
+| **The lipid divide has a rival reading that this paper did not state: a mixed membrane in the common ancestor.** Hybrid archaeal and bacterial liposomes were stable (`shimada2011`, abstract) and *E. coli* with about 20-30% archaeal lipids grew normally (`caforio2018`, abstract); `lombard2012` is not read. Recorded in Q-048 (task T-0361). | against |
+| **The limit on the neutral-site test in Supplement E.3 rests on de novo Qβ products whose reality was disputed as contamination.** The limit is the one that lets two independent origins share apparently neutral sites; Section 15 supports it without those products. | against |
+| **The look-alikes classified apart are errors of splitting, which cannot hide an independent origin; hiding one needs lumping.** Supplement D.4 (task T-0361). | against |
+| **Clue 10.6 separates descent from age.** The shared CRISPR spacers and phage regions of *Desulforudis* on three continents establish descent; the authors' 165-55 Ma is a tectonic argument, and a clock estimate reported by them gives about 2,800 years to 3.1 million years. Section 13.6 records the case. | neutral |
+| **Supplement E.3 and E.4 add a compositional analogue of the neutral-site test, remote-homology methods and the point that capture defeats every homology criterion.** None is a result. | neutral |
+| **The null of dispersal in Q-014 is mixed, not global, and isolated deep niches exist.** From `segawa2018` (full text) and `becraft2021`. | neutral |
+| **Q-051 asks which substitutes for time can refute a conjecture about events rarer than a human window of observation.** Bathybius is recorded in Supplement D.5 outside the count until its source is read. The assessment behind these rows is in `sources/audit/assessment-2026-12-04-distant-twins.md`. | neutral |
+
 #### Version 5.204
 
 | Change | Cut |
