@@ -2821,7 +2821,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 | Access | **Q-034** Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity? | -- |
 
-16 of the 31 live questions need data alone. The 14 above need an instrument, a season or access. A further 1 wait on a decision or on another person, and are in J.4.
+17 of the 32 live questions need data alone. The 14 above need an instrument, a season or access. A further 1 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -8347,3 +8347,27 @@ Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes.
 #### Caveat
 
 Space for time assumes that sites at different stages stand for one site over time. That is an ergodic assumption, and it must be stated and tested.
+
+### Q-052 · Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?
+
+**Status:** proposed · **Needs:** data · **Threads:** T-07, T-12
+
+#### The question
+
+To be written.
+
+#### What would close it
+
+To be written.
+
+#### Where it stands
+
+Proposed, with no pass of its own.
+
+#### Steps
+
+- [ ] To be written
+
+#### Caveat
+
+To be written.

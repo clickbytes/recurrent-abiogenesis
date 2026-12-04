@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 24 | work can start now |
-| `proposed` | 7 | raised, not yet argued in the manuscript |
+| `proposed` | 8 | raised, not yet argued in the manuscript |
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-151 of 257 steps complete across 51 questions.
+151 of 258 steps complete across 52 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-050, Q-051, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-050, Q-051, Q-052, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -627,6 +627,20 @@ Closes when: For each conjecture the hypothesis rests on, a stated refutation ro
 > ⚠ Space for time assumes that sites at different stages stand for one site over time. That is an ergodic assumption, and it must be stated and tested.
 
 Full entry: [`questions/Q-051.md`](questions/Q-051.md)
+
+### [ ] Q-052 · Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?
+
+**proposed** · threads T-07, T-12
+
+Where it stands: Proposed, with no pass of its own.
+
+Closes when: To be written.
+
+- [ ] To be written
+
+> ⚠ To be written.
+
+Full entry: [`questions/Q-052.md`](questions/Q-052.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 

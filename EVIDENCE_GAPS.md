@@ -11,7 +11,7 @@ Everything here is computed from the records, with one exception that is said wh
 ## 1. In short
 
 - **Nothing has been seen to arise.** Section 19.2 of the paper lists 21 things its case does not show; they are quoted in the second section.
-- **31 questions are open**, with 93 of their 162 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 16 need public data alone.
+- **32 questions are open**, with 94 of their 163 steps not done. 12 of them need a laboratory or a season in the field, which this project has not got; 17 need public data alone.
 - **Of 136 sources cited by a clue or a register record, the full text of 51 is open** at Europe PMC, which is the route this project can use; for the other 85 it is not.
 - **The statement was found whole in what was read of its source** for 49 of 81 clues, 5 of 21 register records and 34 of 52 entries of the index of objects.
 - **What would end a claim is written down** for 81 of 81 clues, 14 of 14 threads, 25 of 25 conjectures, 21 of 21 register records.
@@ -70,7 +70,7 @@ The table of Section 4.2 (`manuscript/04-measured-rates-of-birth.md`), as it sta
 
 ## 3. Work never performed
 
-The 31 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
+The 32 open questions, by the first thing each needs. A question is listed once, under what is furthest from this project's reach. For each: what would close it, and the steps not done. `OPEN_QUESTIONS.md` holds the same questions in the order of their numbers, with the steps done.
 
 | Needs | Meaning | Questions | Steps not done |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 | access | a full text, dataset or credential not open from here | 2 | 4 |
 | person | a second assessor; self-assessment cannot close it | 0 | 0 |
 | author | a decision about scope, or contact with other people | 1 | 2 |
-| data | public data, published literature, or this repository itself | 16 | 51 |
+| data | public data, published literature, or this repository itself | 17 | 52 |
 
 ### Needs laboratory: bench work: enzymes, read-outs, controls
 
@@ -338,6 +338,12 @@ The 31 open questions, by the first thing each needs. A question is listed once,
   - Acceleration: simulation and reactors with accelerated cycles
   - Accumulated traces: the cumulative record of undemonstrated descent and neutral-site tests
 
+**Q-052. Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?**
+
+- Closes when: To be written.
+- Not done:
+  - To be written
+
 ## 4. Sources not read in full
 
 How far the best source under each clue was read (the table of Section 19.2a):
@@ -545,7 +551,7 @@ The clues carry the argument and the threads are its lines, and neither says wha
 
 ## 8. Predictions
 
-Forecasts were written for 29 of the 31 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. The open questions with none: Q-050, Q-051. An outcome has been recorded against the forecast of 12 questions: Q-026, Q-030, Q-035, Q-037, Q-038, Q-039, Q-040, Q-041, Q-043, Q-045, Q-048, Q-049, so how good the forecasts are is known for those and no others.
+Forecasts were written for 29 of the 32 open questions (`analysis/forecasts/`), by the party that argues the hypothesis. The open questions with none: Q-050, Q-051, Q-052. An outcome has been recorded against the forecast of 12 questions: Q-026, Q-030, Q-035, Q-037, Q-038, Q-039, Q-040, Q-041, Q-043, Q-045, Q-048, Q-049, so how good the forecasts are is known for those and no others.
 
 The questions of the functional-memory track are not among them and have no forecast.
 

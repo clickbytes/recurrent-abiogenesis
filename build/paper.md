@@ -1888,6 +1888,10 @@ An event that takes longer than the window of observation to become detectable c
 
 *Where it stands:* Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes. *What would close it:* For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Which conjectures need such a route, and what each route is, is the work of the pass that takes this question; none is assigned here. *Caveat:* Space for time assumes that sites at different stages stand for one site over time. That is an ergodic assumption, and it must be stated and tested. *Full record: Supplement L.*
 
+**Q52. Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?** *Status: proposed.* To be written.
+
+*Where it stands:* Proposed, with no pass of its own. *What would close it:* To be written. *Caveat:* To be written. *Full record: Supplement L.*
+
 ### 22.2 The data that has never been searched for them
 
 | Body of data | What it holds | Which question |

@@ -1854,6 +1854,10 @@ An event that takes longer than the window of observation to become detectable c
 
 *Where it stands:* Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes. *What would close it:* For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Which conjectures need such a route, and what each route is, is the work of the pass that takes this question; none is assigned here. *Caveat:* Space for time assumes that sites at different stages stand for one site over time. That is an ergodic assumption, and it must be stated and tested. *Full record: Supplement L.*
 
+**Q52. Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?** *Status: proposed.* To be written.
+
+*Where it stands:* Proposed, with no pass of its own. *What would close it:* To be written. *Caveat:* To be written. *Full record: Supplement L.*
+
 ### 22.2 The data that has never been searched for them
 
 | Body of data | What it holds | Which question |
@@ -2910,7 +2914,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 | Access | **Q-034** Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity? | -- |
 
-16 of the 31 live questions need data alone. The 14 above need an instrument, a season or access. A further 1 wait on a decision or on another person, and are in J.4.
+17 of the 32 live questions need data alone. The 14 above need an instrument, a season or access. A further 1 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -8418,3 +8422,27 @@ Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes.
 #### Caveat
 
 Space for time assumes that sites at different stages stand for one site over time. That is an ergodic assumption, and it must be stated and tested.
+
+### Q-052 · Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?
+
+**Status:** proposed · **Needs:** data · **Threads:** T-07, T-12
+
+#### The question
+
+To be written.
+
+#### What would close it
+
+To be written.
+
+#### Where it stands
+
+Proposed, with no pass of its own.
+
+#### Steps
+
+- [ ] To be written
+
+#### Caveat
+
+To be written.
