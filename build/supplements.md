@@ -227,7 +227,7 @@ That test has a limit, established in Section 4. If the sequence of a de novo re
 
 Two cautions belong with this class. Flightlessness evolved twice in the Aldabra rail from pre-existing stock, and Synechococcus is a genus delimited by cell shape that does not correspond to shared recent ancestry. Form recurs without ancestry recurring, which is why clue 10.7 cannot carry weight.
 
-**[Added in version 5.205, task T-0361.]** Splitting is not lumping. Look-alikes classified apart are errors of splitting: one lineage under several names. The examples are *Pyrococcus furiosus*, *horikoshii* and *abyssi*; *Thermus aquaticus* and *thermophilus*; *Nanoarchaeum* and *Nanopusillus*; *Neogloboquadrina pachyderma* and *incompta*; Symbiodiniaceae, split into at least 7 genera; and *Paramecium aurelia*, with 14 sibling species. Such errors calibrate the noise of the catalogue, but they cannot hide an independent origin. Hiding one needs lumping, which files unrelated things together by form. The recorded example is *Synechococcus*, delimited by cell shape. The candidates for lumping are categories defined by form without sequence: microfossils, aggregates and particles.
+**[Added under task T-0361.]** Splitting is not lumping. Look-alikes classified apart are errors of splitting: one lineage under several names. The examples are *Pyrococcus furiosus*, *horikoshii* and *abyssi*; *Thermus aquaticus* and *thermophilus*; *Nanoarchaeum* and *Nanopusillus*; *Neogloboquadrina pachyderma* and *incompta*; Symbiodiniaceae, split into at least 7 genera; and *Paramecium aurelia*, with 14 sibling species. Such errors calibrate the noise of the catalogue, but they cannot hide an independent origin. Hiding one needs lumping, which files unrelated things together by form. The recorded example is *Synechococcus*, delimited by cell shape. The candidates for lumping are categories defined by form without sequence: microfossils, aggregates and particles.
 
 ### D.5 Closed cases, and the base rate
 
@@ -242,13 +242,15 @@ The register's credibility rests on this section rather than on its candidates.
 | HDV originated in humans | A replicator that arose within its host | Dismantled by deltaviruses across vertebrates and invertebrates, and by envelope borrowing from unrelated viruses | ~~2018-2021~~ **[corrected in version 5.203, task T-0350]** No source read dates a closure; 2018 to 2021 are the years of the reports of deltaviruses outside humans (whether the case is closed at all is task T-0351). **Open from version 5.203:** no source read states a closure | `wille2018`, `bergner2021`, `barreat2025`, `mckellar2026`: deltaviruses in birds, mammals and termites, and helpers beyond hepatitis B. None says the human origin was refuted, and the last two are of 2025 and 2026. **Version 5.203:** `wille2018` read in full (held), and it does not close the case: "Despite the importance of HDV, its origin is unknown and has been the source of debate", and it lists "direct origination from the human transcriptome" among the current hypotheses. The abstract of `bergner2021` states another origin, "Our analyses support an American zoonotic origin of HDV", without calling the human one refuted. `bergner2021` and `mckellar2026` were reached in full only as preprints and `barreat2025` as an abstract; the reading agent found no sentence of refutation in them. The years 2018 to 2021 are those of the reports of deltaviruses outside humans; no text read dates a closure. *Dismantled* is this row's word, and whether the case is closed is task T-0351 |
 | HDV ribozyme as sui generis | A catalytic element without cellular counterpart | ~~Descent in the opposite direction, from a mammalian host ribozyme~~ **Corrected in version 5.60:** a cellular relative of the HDV ribozyme was found in the human genome (the CPEB3 ribozyme), which closes the claim of no cellular counterpart; the direction of descent is a postulate of its authors. **Version 5.139:** by a count made here the two share the fold and at most about 16 positions beyond chance, fewer than a pool of random sequences is expected to hold, so the letters do not say whether the counterpart is a relative by descent or a second finding of the fold (question Q-045) | ~~2006-2022~~ **[corrected in version 5.203, task T-0350]** 2006, the year of `salehiashtiani2006`; nothing dated 2022 that bears on the ribozyme was found in any text read | `salehiashtiani2006`: the CPEB3 ribozyme "is structurally and biochemically related to the human hepatitis delta virus (HDV) ribozymes"; "We postulate that HDV arose from the human transcriptome." **Version 5.203:** the full text was not reached, and the routes tried are in task T-0349. The year 2022 in this row was looked for in the texts read for the row above, and nothing dated 2022 in them bears on the ribozyme: not found |
 | CMV satellite RNA | A new hereditary system appearing de novo in serial passage | The appearance was real. The deposited sequence lies 11 substitutions and one single-nucleotide indel from the known satellite WL, with 96.23 percent identity across the internal region once primer-derived ends are excluded (Section 23.1). On this paper's own criterion in Section 18.1 that closes it as descent. The appearance itself is still unexplained, and contamination was neither shown nor excluded | 2026, by the comparison in Section 23.1 | Section 23.1, on the deposited records; `hajimorad2009` |
-| Bathybius haeckelii | A primitive living slime in deep-sea mud (Huxley, 1868) | A chemical precipitate (calcium sulfate) formed when the samples were preserved in alcohol | Not dated here | `huxley1868`, not read; added in version 5.205, task T-0361 |
+| Bathybius haeckelii | A primitive living slime in deep-sea mud (Huxley, 1868) | A chemical precipitate (calcium sulfate) formed when the samples were preserved in alcohol | Not dated here | `huxley1868`, not read; added under task T-0361 |
 
 ~~**Seven cases examined to a conclusion.**~~ **Corrected in version 5.60: six cases examined to a conclusion, and one reopened.** **[Version 5.203, task T-0351:** five, and two open. The human origin of HDV no longer counts as closed: no source read says it was refuted, and the one read in full, `wille2018`, says its origin is unknown and lists origination from the human transcriptome among the current hypotheses.]** **None resolved in favour of independent origin.** Two closed as artefact, one as experimental error, ~~four~~ ~~three~~ two as descent, and the fourth domain in metagenomes, which was the fourth of them, is reopened (its row, above). The satellite RNA of cucumber mosaic virus joined this set in version 2.2. Version 2.0 had reopened it on the strength of the abstract's word *unique*; version 2.1 corrected that to unresolved and leaning towards descent on the full text; version 2.2 closes it, because the comparison of the deposited records in Section 23.1 gives 96.23 percent identity to the satellite WL across the internal region, and Section 18.1 had set exactly that as the closing condition. The appearance in serial passage remains unexplained, and the work once cited as closing the case concerns a different satellite and reports no stretch longer than 20 base pairs, leaving the direction of transfer open (Zahid et al., 2015). The base rate is therefore ~~**zero of seven.**~~ ~~**zero of six closed, with one case open (corrected in version 5.60).**~~ **zero of five closed, with two cases open (corrected in version 5.203, task T-0351).** This paper states that as an explicit prior against which every open record should be read, and notes that the one case it closed itself was closed against its own interest.
 
 ~~Three of the six~~ Three of the seven (**corrected in version 5.21**: the seventh case joined in version 2.2 and this sentence did not follow) closed not because anyone disproved the novelty claim directly, but because wider sampling found the missing relatives. That is the most likely fate of R3 and P1, which look exceptional partly because sampling around them is thin. **Version 5.60:** which three cases this sentence counted was not recorded; if the fourth domain in metagenomes was one of them, it is two of the six.
 
 One counterweight belongs here. The Asgard archaea were attacked as an artefact of metagenomic assembly, with contamination estimates above 45 percent and a single chimeric protein sufficient to break the key affiliation, and better genomes then confirmed the original finding. Wider sampling does not only dissolve surprising results.
+
+**[Added under task T-0361.]** The Bathybius row is a nineteenth-century case recorded from a source not read; it is kept outside the count of this paragraph and the next until its source is read.
 
 Three further cases are suspended rather than closed: Salinella, Paleodictyon and Prototaxites, demoted in Section 12.1 for want of recoverable material. **Version 5.60:** a fourth, the fourth domain in metagenomes, is suspended on the abstract of `wu2011`, which lists three possibilities and resolves none.
 
@@ -352,9 +354,9 @@ So the test discriminates only where the two candidates arose under conditions d
 
 The partial rehabilitation is also worth stating. In those same experiments, parallel reactions from identical stocks gave mostly unrelated dominant sequences within a shared architecture, with occasional relatedness between runs. Shared architecture with mostly unrelated sequence is therefore the expected signature of independent origination, and it is the signature the obelisk and delta-virus pair presents.
 
-**[Added in version 5.205, task T-0361.]** The limit stated in this section rests on the de novo replicator experiments with the Qβ system. Biebricher, Eigen and Luce (1986) report de novo products that are RNA species of defined lengths "which differ between experiments". Hill and Blumenthal (1983) argued that these de novo products were contaminating template RNA. Both sources were read at abstract level. The limit therefore stands on disputed evidence. Section 15, which rests on independent in vitro selections from separate random pools, is the safer support for it.
+**[Added under task T-0361.]** The limit stated in this section rests on the de novo replicator experiments with the Qβ system. Biebricher, Eigen and Luce (1986) report de novo products that are RNA species of defined lengths "which differ between experiments". Hill and Blumenthal (1983) argued that these de novo products were contaminating template RNA. Both sources were read at abstract level. The limit therefore stands on disputed evidence. Section 15 supports it from independent in vitro selections from separate random pools, which do not depend on the disputed products.
 
-**[Added in version 5.205, task T-0361.]** **A compositional analogue.** The neutral-site test needs a sequence. A lineage that inherits only composition has no neutral sites, so the test is empty for it. A compositional analogue would use features that are contingent but heritable. Candidates include ratios of trace components that do not affect function, isotope ratios, a chance chiral excess in small compartments, and drift of composition between sister lineages. Independent origins under similar conditions should converge in function and diverge in these features. No such test has been run.
+**[Added under task T-0361.]** **A compositional analogue.** The neutral-site test needs a sequence. A lineage that inherits only composition has no neutral sites, so the test is empty for it. A compositional analogue would use features that are contingent but heritable. Candidates include ratios of trace components that do not affect function, isotope ratios, a chance chiral excess in small compartments, and drift of composition between sister lineages. If origins were independent, convergence in function with divergence in these features would be the expected pattern under similar conditions; this is an expectation, not a result. No such test has been run.
 
 ### E.4 Detection depends on assuming the answer
 
@@ -364,9 +366,9 @@ Three observations make this concrete rather than rhetorical. Obelisks were miss
 
 This paper therefore records, for every entity-level clue, whether its discovery method was homology-dependent, and treats the unassigned fraction of metatranscriptomes as a reservoir rather than as an absence.
 
-**[Added in version 5.205, task T-0361.]** Detection by sequence similarity can be widened by profile searches and by comparison of predicted structures. Barrio-Hernandez et al. (2023) clustered the AlphaFold Database with Foldseek into 2.30 million non-singleton clusters. In that analysis 31 percent of the clusters lacked annotations, and these dark clusters cover only about 4 percent of the proteins. A claim of orphan status should therefore state whether such remote-homology methods were applied. It should also be calibrated on a negative control: fast-evolving elements whose ancestry is known.
+**[Added under task T-0361.]** Detection by sequence similarity can be widened by profile searches and by comparison of predicted structures. Barrio-Hernandez et al. (2023) clustered the AlphaFold Database with Foldseek into 2.30 million non-singleton clusters. In that analysis 31 percent of the clusters lacked annotations, and these dark clusters cover only about 4 percent of the proteins. A claim of orphan status should therefore state whether such remote-homology methods were applied. It should also be calibrated on a negative control: fast-evolving elements whose ancestry is known.
 
-**[Added in version 5.205, task T-0361.]** Capture defeats every homology criterion by construction. A protocell that takes up nucleic acids of existing life carries homologous genes. Only its chemical core (membrane, cofactors, energy) could distinguish it.
+**[Added under task T-0361.]** Capture defeats every homology criterion by construction. A protocell that takes up nucleic acids of existing life carries homologous genes. Only its chemical core (membrane, cofactors, energy) could distinguish it.
 
 ### E.5 What the control sets predict
 
@@ -3767,7 +3769,7 @@ An appearance in a dated series whose precursor is identified in the same materi
 
 Open. Archived series are the only place it could be met retrospectively.
 
-4 December 2026 (version 5.205, task T-0361): capture defeats every homology criterion by construction. A protocell that takes up nucleic acids of existing life carries homologous genes, so a series that looks for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
+4 December 2026 (task T-0361): capture defeats every homology criterion by construction. A protocell that takes up nucleic acids of existing life carries homologous genes, so a series that looks for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
 
 #### Discussion
 
@@ -3988,7 +3990,7 @@ Written on 2 December 2026. This question had no literature pass of its own; its
 
 **What the pass cannot show.** Every statement is an abstract's, from a search whose queries were narrow. It finds no test of the three steps and does not show that none exists. The fork with the designed experiment of Section 20 is as it was.
 
-4 December 2026 (version 5.205, task T-0361): the null of dispersal is mixed rather than global. Segawa et al. (2018) found identical ITS2 sequences at both poles, yet 55.1 percent of unique sequences were endemic to one region, and community dissimilarity rose with distance. Whitaker et al. (2003) found differentiation rising with distance in *Sulfolobus islandicus*, a generality that Mao and Grogan (2012) questioned; both are known here only from secondary sources. *Desulforudis* matched only 1,854 16S reads with at least 99 percent identity in public databases, almost all from deep subsurface sites of 400 to 1,200 m, and none from soils or hot springs (Becraft et al., 2021). So isolated deep niches exist.
+4 December 2026 (task T-0361): the null of dispersal is mixed rather than global. Segawa et al. (2018) found identical ITS2 sequences at both poles, yet 55.1 percent of unique sequences were endemic to one region, and community dissimilarity rose with distance. Whitaker et al. (2003) found differentiation rising with distance in *Sulfolobus islandicus*, a generality that Mao and Grogan (2012) questioned; Whitaker et al. and Mao and Grogan are known here only from secondary sources. *Desulforudis* matched only 1,854 16S reads with at least 99 percent identity in public databases, almost all from deep subsurface sites of 400 to 1,200 m, and none from soils or hot springs (Becraft et al., 2021). So isolated deep niches exist.
 
 ### Q-015 · Does the number of distinct architectures saturate while sequence families keep growing?
 
@@ -5174,7 +5176,7 @@ For a class whose detectability is unknown, those numbers set no bound at all �
 
 #### Where it stands
 
-4 December 2026 (version 5.205, task T-0361): capture defeats every homology criterion by construction. A boundary that takes in the matter of existing life carries that life's homologous genes where it has any, so a search for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
+4 December 2026 (task T-0361): capture defeats every homology criterion by construction. A boundary that takes in the matter of existing life carries that life's homologous genes where it has any, so a search for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
 
 #### Steps
 
@@ -7019,7 +7021,7 @@ A bound from published work would be enough to start: the longest structure that
 
 #### Where it stands
 
-4 December 2026 (version 5.205, task T-0361): capture defeats every homology criterion by construction. A pool seeded with nucleic acids of existing life carries their homologous sequences, so a structure recovered from it says nothing about independent origin, and only the chemical core of the system (membrane, cofactors, energy) could distinguish it.
+4 December 2026 (task T-0361): capture defeats every homology criterion by construction. A pool seeded with nucleic acids of existing life carries their homologous sequences, so homology cannot show that a structure recovered from it arose independently; for such pools only a source-free control, not a homology search, can exclude carried-over material.
 
 #### Steps
 
@@ -7775,7 +7777,7 @@ A table of core cellular systems, one row each, with: the system; whether it exi
 
 Not run. The only doubled system with a source read here is replication, at the level of an abstract. **Version 5.160:** the design is fixed, at the end of this record; no source has been fetched. **Version 5.161:** run. Four of thirteen systems are said by a source to exist in two unrelated versions, three of them beyond replication. One step is left, the two conjectures, in a pass of their own.
 
-4 December 2026 (version 5.205, task T-0361): the lipid divide has a rival reading, a mixed membrane in the common ancestor (Lombard et al., 2012, not read). Hybrid archaeal and bacterial liposomes were stable (Shimada and Yamagishi, 2011, abstract), and *E. coli* with about 20 to 30 percent archaeal lipids grew normally (Caforio et al., 2018, abstract). This weakens the divide as evidence of membranes that arose independently. The status of this question is unchanged.
+4 December 2026 (task T-0361): the lipid divide has a rival reading, a mixed membrane in the common ancestor (Lombard et al., 2012, not read). Hybrid archaeal and bacterial liposomes were stable (Shimada and Yamagishi, 2011, abstract), and *E. coli* with about 20 to 30 percent archaeal lipids grew normally (Caforio et al., 2018, abstract). This weakens the divide as evidence of membranes that arose independently. The status of this question is unchanged.
 
 #### Steps
 
@@ -8317,14 +8319,11 @@ An event that takes longer than the window of observation to become detectable c
 
 #### What would close it
 
-For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Conjectures W8 and W9 are the first two, as they are named in Q-048; the rest are to be added in the pass that closes this question.
-
-- **W8** (there was never a single LUCA). Route through space for time: many sites at different stages, read as one cross-section under a stated ergodic assumption. Route through archives: dated cores and fluid inclusions that hold a deep lineage before its divergence, dated by geology and not by a molecular clock.
-- **W9** (LUCA had neighbours of separate origin). Route through accumulated traces: the census of Q-048 counts core systems that exist in two unrelated versions, and a count that rises with sampling would be such a trace. For the search near the root there is no substitute for time recorded here, which is the finding that it has none, as Q-048 records.
+For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Which conjectures need such a route, and what each route is, is the work of the pass that takes this question; none is assigned here.
 
 #### Where it stands
 
-Raised 4 December 2026 (version 5.205, task T-0361) from the assessment of distant look-alikes.
+Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes.
 
 #### Steps
 

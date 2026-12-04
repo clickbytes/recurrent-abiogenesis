@@ -383,7 +383,7 @@ Full entry: [`questions/Q-009.md`](questions/Q-009.md)
 
 **open** · threads T-03, T-11 · blocked by Q-001
 
-Where it stands: Open. Archived series are the only place it could be met retrospectively. 4 December 2026 (version 5.205, task T-0361): capture defeats every homology criterion by construction. A protocell that takes up nucleic acids of existing life carries homologous genes, so a series that looks for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
+Where it stands: Open. Archived series are the only place it could be met retrospectively. 4 December 2026 (task T-0361): capture defeats every homology criterion by construction. A protocell that takes up nucleic acids of existing life carries homologous genes, so a series that looks for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
 
 Closes when: An appearance in a dated series whose precursor is identified in the same material and shown not to have replicated.
 
@@ -517,7 +517,7 @@ Full entry: [`questions/Q-018.md`](questions/Q-018.md)
 
 **proposed** · threads T-01, T-02 · unblocks Q-026
 
-Where it stands: 4 December 2026 (version 5.205, task T-0361): capture defeats every homology criterion by construction. A boundary that takes in the matter of existing life carries that life's homologous genes where it has any, so a search for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
+Where it stands: 4 December 2026 (task T-0361): capture defeats every homology criterion by construction. A boundary that takes in the matter of existing life carries that life's homologous genes where it has any, so a search for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
 
 - [ ] [decide] Whether a field observation is in this project's scope at all; it needs travel, equipment and a season
 - [ ] The blinded calibration set assembled, and the sensitivity of each read-out attributed to the phenomenon it detects
@@ -534,7 +534,7 @@ Full entry: [`questions/Q-031.md`](questions/Q-031.md)
 
 **proposed** · threads T-12 · unblocks Q-038
 
-Where it stands: 4 December 2026 (version 5.205, task T-0361): capture defeats every homology criterion by construction. A pool seeded with nucleic acids of existing life carries their homologous sequences, so a structure recovered from it says nothing about independent origin, and only the chemical core of the system (membrane, cofactors, energy) could distinguish it.
+Where it stands: 4 December 2026 (task T-0361): capture defeats every homology criterion by construction. A pool seeded with nucleic acids of existing life carries their homologous sequences, so homology cannot show that a structure recovered from it arose independently; for such pools only a source-free control, not a homology search, can exclude carried-over material.
 
 Closes when: Independent in vitro selections from separate random pools, run for a defined activity, with the longest structure recovered more than once reported as a length. Published selections may already supply part of it: every selection that recovered a known motif from a random pool is one trial, and…
 
@@ -615,9 +615,9 @@ Full entry: [`questions/Q-050.md`](questions/Q-050.md)
 
 **proposed** · threads T-10, T-07
 
-Where it stands: Raised 4 December 2026 (version 5.205, task T-0361) from the assessment of distant look-alikes.
+Where it stands: Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes.
 
-Closes when: For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Conjectures W8 and W9 are the first two, as they are named in Q-048; the rest are to be added in the pass that closes this question. - **W8**…
+Closes when: For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Which conjectures need such a route, and what each route is, is the work of the pass that takes this question; none is assigned here.
 
 - [ ] Space for time: many sites at different stages, read as one cross-section
 - [ ] Archives: dated cores, fluid inclusions, ice and old sample collections

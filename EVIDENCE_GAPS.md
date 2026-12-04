@@ -331,7 +331,7 @@ The 31 open questions, by the first thing each needs. A question is listed once,
 
 **Q-051. Which substitutes for time (space, archives, acceleration, accumulated traces) can refute a conjecture about events rarer than the window of observation?**
 
-- Closes when: For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Conjectures W8 and W9 are the first two, as they are named in Q-048; the rest are to be added in the pass that closes this question. - W8 (there was never a single LUCA). Route through space for time: many…
+- Closes when: For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Which conjectures need such a route, and what each route is, is the work of the pass that takes this question; none is assigned here.
 - Not done:
   - Space for time: many sites at different stages, read as one cross-section
   - Archives: dated cores, fluid inclusions, ice and old sample collections
