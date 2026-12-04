@@ -8,6 +8,16 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.206
+
+| Change | Cut |
+| --- | --- |
+| **Ninety uses of general words that carry evidence do not say which sense they mean, forty of them in this paper.** An audit of 1,125 uses of origin, independent, heredity, lineage, alive, new, arise and twin across five sibling repositories found them; each now carries a sense note, and the claims that rest on a stronger sense than their evidence are listed for regrading (T-0363). The weakest: clue 3.1's new prion strains are new within a lineage, not new to nature; the abstract's 'new hereditary systems' rests on new heritable states. | against |
+| **A controlled vocabulary of likeness, `docs/VOCABULARY.md`, names six causes (homology, xenology, homoplasy, abiotic mimicry, method artefact, catalogue and time artefact), nine dimensions and the senses of general words, and makes 'unresolved' the default.** An independent start is claimable only when causes I, II, IV, V and VI are excluded. Adopted by D-0046; Line 14 gains 26.5. | neutral |
+| **Supplement E.8 states the twin vector, and degeneracy as a general limit: a double solution to one function is not by itself evidence of separate origin.** | against |
+| **Supplement D.4 adds four relation kinds (Elvis taxon, polyphyly, dubiofossil, deep homology), each with its rivals; Q-048 names non-orthologous gene displacement as the rival to doubled systems; Q-051 gains the Signor–Lipps effect; Q-052 asks which pattern of the vector would mark an independent start.** | neutral |
+| **A warning tool, `tools/vocab_lint.py`, flags records that use a general word without a sense; it never blocks.** | neutral |
+
 #### Version 5.205
 
 | Change | Cut |
