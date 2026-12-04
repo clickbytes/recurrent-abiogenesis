@@ -8,7 +8,7 @@ strength: S2
 status: recorded
 statement: found
 introduced: v1.7-or-earlier
-cites: [becraft2021]
+cites: [becraft2021, karnachuk2019, reno2009]
 sources:
   - "Becraft et al. 2021"
 ---
@@ -17,9 +17,13 @@ sources:
 
 A deep-subsurface bacterium has genomes more than 99.2% identical on three continents. The authors rejected recent dispersal and concluded that it barely evolved since the populations were separated.
 
+**[added under task T-0361]** The study analysed 126 of 150 single amplified genomes. Their completeness was <1–67%. The abstract gives average identity above 99.2%, while the results give above 99.5%. Identity did not correlate with geographic distance. The genomes share 138 CRISPR spacers, and 10 phage contigs from different sites are identical apart from one nucleotide insert.
+
 ## How it reads under the hypothesis
 
 The same data fit a young lineage that spread recently. Dispersal was rejected partly because the organism was not found in surface samples, which is an argument from non-detection.
+
+**[added under task T-0361]** The authors' date of 165 to 55 Ma for the separation is an argument from tectonics, not a clock. Karnachuk et al.'s clock estimate, as reported by Becraft et al. and using the Reno et al. rate, gives about 2,800 years to 3.1 million years. The authors themselves state that aerial dispersal tens to hundreds of thousands of years ago would be "undetectable today". Shared spacers and phage regions establish common descent firmly. What the data leave open is the age, not the descent.
 
 ## The standard explanation
 

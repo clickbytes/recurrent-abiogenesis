@@ -35,6 +35,10 @@ So the test discriminates only where the two candidates arose under conditions d
 
 The partial rehabilitation is also worth stating. In those same experiments, parallel reactions from identical stocks gave mostly unrelated dominant sequences within a shared architecture, with occasional relatedness between runs. Shared architecture with mostly unrelated sequence is therefore the expected signature of independent origination, and it is the signature the obelisk and delta-virus pair presents.
 
+**[Added under task T-0361.]** The limit stated in this section rests on the de novo replicator experiments with the Qβ system. Biebricher, Eigen and Luce (1986) report de novo products that are RNA species of defined lengths "which differ between experiments". Hill and Blumenthal (1983) argued that these de novo products were contaminating template RNA. Both sources were read at abstract level. The limit therefore stands on disputed evidence. Section 15 supports it from independent in vitro selections from separate random pools, which do not depend on the disputed products.
+
+**[Added under task T-0361.]** **A compositional analogue.** The neutral-site test needs a sequence. A lineage that inherits only composition has no neutral sites, so the test is empty for it. A compositional analogue would use features that are contingent but heritable. Candidates include ratios of trace components that do not affect function, isotope ratios, a chance chiral excess in small compartments, and drift of composition between sister lineages. If origins were independent, convergence in function with divergence in these features would be the expected pattern under similar conditions; this is an expectation, not a result. No such test has been run.
+
 ### E.4 Detection depends on assuming the answer
 
 Almost every method used to find new organisms presupposes homology: ribosomal primers, polymerase profiles, marker-gene trees. An entity with no shared marker is invisible to all of them by construction, which means the emptiness of a category may be a property of the instruments.
@@ -42,6 +46,10 @@ Almost every method used to find new organisms presupposes homology: ribosomal p
 Three observations make this concrete rather than rhetorical. Obelisks were missed until a search was run on circularity and strand co-occurrence instead of similarity. A further family was found by sequencing double-stranded RNA rather than by querying databases. And Inocles, circular elements averaging about 350 kb present in roughly three quarters of people, went unseen until long-read assembly.
 
 This paper therefore records, for every entity-level clue, whether its discovery method was homology-dependent, and treats the unassigned fraction of metatranscriptomes as a reservoir rather than as an absence.
+
+**[Added under task T-0361.]** Detection by sequence similarity can be widened by profile searches and by comparison of predicted structures. Barrio-Hernandez et al. (2023) clustered the AlphaFold Database with Foldseek into 2.30 million non-singleton clusters. In that analysis 31 percent of the clusters lacked annotations, and these dark clusters cover only about 4 percent of the proteins. A claim of orphan status should therefore state whether such remote-homology methods were applied. It should also be calibrated on a negative control: fast-evolving elements whose ancestry is known.
+
+**[Added under task T-0361.]** Capture defeats every homology criterion by construction. A protocell that takes up nucleic acids of existing life carries homologous genes. Only its chemical core (membrane, cofactors, energy) could distinguish it.
 
 ### E.5 What the control sets predict
 

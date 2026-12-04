@@ -136,9 +136,9 @@ Across the whole history: **neutral 471, against 276, for 30, mixed 3** of 780 r
 | Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 5** |
-| Bibliography entries | 354, 330 with a reading level |
+| Bibliography entries | 365, 336 with a reading level |
 | Decisions in force | 43, and 1 superseded |
-| Open or proposed questions | 30 of 50 |
+| Open or proposed questions | 31 of 51 |
 
 Five things follow from the table and are stated plainly, because a reader who misses them will waste effort:
 
@@ -270,6 +270,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - **Q-046** (open) Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?
 - **Q-047** (proposed) Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?
 - **Q-050** (proposed) Does the carbon enrichment of large cryoconite granules require organic matter to be added, or can sorting of particles already rich in carbon produce it?
+- **Q-051** (proposed) Which substitutes for time (space, archives, acceleration, accumulated traces) can refute a conjecture about events rarer than the window of observation?
 
 **Wave 2.**
 - **Q-001** (open) At what rate do replicon lineages appear and disappear in nature? — unblocks Q-007, Q-010
@@ -312,6 +313,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 Whether an audit was acted on is recorded in `sources/audit/README.md`, which is the authority; this listing reads it. A file the index does not list has just arrived and nothing has been done with it.
 
 - `assessment-2026-12-01-seven-claims.md` (26 KB) — integrated in v5.23, with the full text behind clue 11.6 left in `TODO.md`
+- `assessment-2026-12-04-distant-twins.md` (10 KB) — **NOT LISTED IN THE INDEX — nothing done with it**
 - `cis-trans-2026-11-30.md` (20 KB) — integrated in v3.9
 - `outside-chat-2026-12-01-prereproductive.md` (7 KB) — integrated in v5.48; D-0033 in v5.60
 - `pamiec-chemiczna-prog-transferu-2026-11-30.md` (8 KB) — integrated in v5.6.3, D-0029

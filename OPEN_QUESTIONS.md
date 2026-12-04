@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 24 | work can start now |
-| `proposed` | 6 | raised, not yet argued in the manuscript |
+| `proposed` | 7 | raised, not yet argued in the manuscript |
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-151 of 253 steps complete across 50 questions.
+151 of 257 steps complete across 51 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-050, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-050, Q-051, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -383,7 +383,7 @@ Full entry: [`questions/Q-009.md`](questions/Q-009.md)
 
 **open** · threads T-03, T-11 · blocked by Q-001
 
-Where it stands: Open. Archived series are the only place it could be met retrospectively.
+Where it stands: Open. Archived series are the only place it could be met retrospectively. 4 December 2026 (task T-0361): capture defeats every homology criterion by construction. A protocell that takes up nucleic acids of existing life carries homologous genes, so a series that looks for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
 
 Closes when: An appearance in a dated series whose precursor is identified in the same material and shown not to have replicated.
 
@@ -517,7 +517,7 @@ Full entry: [`questions/Q-018.md`](questions/Q-018.md)
 
 **proposed** · threads T-01, T-02 · unblocks Q-026
 
-The question: Watch one fixed patch of the shore of Last Chance Lake, British Columbia, beginning **before** it is re-wetted, through the re-flooding of the salt crust, and through the subsequent re-concentration of the water. Site LC4 first, LC2 in parallel, neighbouring Goodenough Lake as a reference with a well-described active biosphere. The first thing to decide is not whether a structure is present. It is **whether a…
+Where it stands: 4 December 2026 (task T-0361): capture defeats every homology criterion by construction. A boundary that takes in the matter of existing life carries that life's homologous genes where it has any, so a search for relatives misses it, and only its chemical core (membrane, cofactors, energy) could distinguish it.
 
 - [ ] [decide] Whether a field observation is in this project's scope at all; it needs travel, equipment and a season
 - [ ] The blinded calibration set assembled, and the sensitivity of each read-out attributed to the phenomenon it detects
@@ -534,7 +534,7 @@ Full entry: [`questions/Q-031.md`](questions/Q-031.md)
 
 **proposed** · threads T-12 · unblocks Q-038
 
-The question: Line 12 turns on a length. At the scale of a short motif, independent selections arrive at the same structure, demonstrated in a test tube. At the scale of a ribosomal RNA, about 1,500 nucleotides, they cannot: the number of sequences of that length is beyond any pool. Between the two lies a threshold, and **the objects this paper relies on sit in the unmeasured interval**: a viroid at 399 nucleotides, an obelisk…
+Where it stands: 4 December 2026 (task T-0361): capture defeats every homology criterion by construction. A pool seeded with nucleic acids of existing life carries their homologous sequences, so homology cannot show that a structure recovered from it arose independently; for such pools only a source-free control, not a homology search, can exclude carried-over material.
 
 Closes when: Independent in vitro selections from separate random pools, run for a defined activity, with the longest structure recovered more than once reported as a length. Published selections may already supply part of it: every selection that recovered a known motif from a random pool is one trial, and…
 
@@ -610,6 +610,23 @@ Closes when: A simulation (`simulations/granule-growth-or-sorting/` on the branc
 > ⚠ The simulation is synthetic: its rates are parameters and its time has no calibration. It can say what fraction means could or could not tell apart, and how strong a sorting would have to be to reproduce them; it cannot say which process happened on the glacier. The species names attached to cryoconite cyanobacteria are uncertain between publications, and this question is posed so that it does not depend on them.
 
 Full entry: [`questions/Q-050.md`](questions/Q-050.md)
+
+### [ ] Q-051 · Which substitutes for time (space, archives, acceleration, accumulated traces) can refute a conjecture about events rarer than the window of observation?
+
+**proposed** · threads T-10, T-07
+
+Where it stands: Raised 4 December 2026 (task T-0361) from the assessment of distant look-alikes.
+
+Closes when: For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Which conjectures need such a route, and what each route is, is the work of the pass that takes this question; none is assigned here.
+
+- [ ] Space for time: many sites at different stages, read as one cross-section
+- [ ] Archives: dated cores, fluid inclusions, ice and old sample collections
+- [ ] Acceleration: simulation and reactors with accelerated cycles
+- [ ] Accumulated traces: the cumulative record of undemonstrated descent and neutral-site tests
+
+> ⚠ Space for time assumes that sites at different stages stand for one site over time. That is an ergodic assumption, and it must be stated and tested.
+
+Full entry: [`questions/Q-051.md`](questions/Q-051.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 
@@ -883,7 +900,7 @@ Full entry: [`questions/Q-045.md`](questions/Q-045.md)
 
 **answered** · threads T-07, T-08
 
-Where it stands: Not run. The only doubled system with a source read here is replication, at the level of an abstract. **Version 5.160:** the design is fixed, at the end of this record; no source has been fetched. **Version 5.161:** run. Four of thirteen systems are said by a source to exist in two unrelated versions, three of them beyond replication. One step is left, the two conjectures, in a pass of their own.
+Where it stands: Not run. The only doubled system with a source read here is replication, at the level of an abstract. **Version 5.160:** the design is fixed, at the end of this record; no source has been fetched. **Version 5.161:** run. Four of thirteen systems are said by a source to exist in two unrelated versions, three of them beyond replication. One step is left, the two conjectures, in a pass of their own. 4 December 2026…
 
 Closes when: A table of core cellular systems, one row each, with: the system; whether it exists in one version, in two unrelated versions or in two distantly related ones across the domains; the source for each, with the level it was read at; and whether the unrelatedness is demonstrated by structure or…
 
