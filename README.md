@@ -7,7 +7,7 @@ This is a research compendium: the manuscript is assembled from graded records o
 
 ## Version and downloads
 
-Version **5.206**, as on the front page of the paper. The files of the latest release:
+Version **5.207**, as on the front page of the paper. The files of the latest release:
 
 - [Latest release page](https://github.com/clickbytes/recurrent-abiogenesis/releases/latest)
 - [`paper.pdf`](https://github.com/clickbytes/recurrent-abiogenesis/releases/latest/download/paper.pdf), the edition to cite
@@ -17,7 +17,7 @@ Version **5.206**, as on the front page of the paper. The files of the latest re
 
 ## State of the evidence
 
-Computed from the records of version 5.206 when this file is generated; nothing here is typed.
+Computed from the records of version 5.207 when this file is generated; nothing here is typed.
 
 | | |
 | --- | --- |
@@ -25,7 +25,7 @@ Computed from the records of version 5.206 when this file is generated; nothing 
 | Graded clues | 81: 5 discriminate fully, 31 partly, 45 not at all |
 | Open or proposed questions | 32 of 52 |
 | Decisions | 44 in force, 1 superseded |
-| Changes in the revision history, by the direction each cut | 281 against, 30 for, 478 neutral, 3 mixed, of 792 |
+| Changes in the revision history, by the direction each cut | 284 against, 30 for, 479 neutral, 3 mixed, of 796 |
 
 ## What to read
 

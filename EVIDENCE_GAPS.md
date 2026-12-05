@@ -334,9 +334,9 @@ The 32 open questions, by the first thing each needs. A question is listed once,
 - Closes when: For each conjecture the hypothesis rests on, a stated refutation route through at least one substitute for time, or a recorded finding that it has none. Which conjectures need such a route, and what each route is, is the work of the pass that takes this question; none is assigned here.
 - Not done:
   - Space for time: many sites at different stages, read as one cross-section
-  - Archives: dated cores, fluid inclusions, ice and old sample collections
+  - Archives: dated cores, fluid inclusions, ice and old sample collections, read on the ladder of isotope clocks
   - Acceleration: simulation and reactors with accelerated cycles
-  - Accumulated traces: the cumulative record of undemonstrated descent and neutral-site tests
+  - Accumulated traces: the cumulative record of undemonstrated descent and neutral-site tests; flows (turnover) measured with tracers
   - Apply confidence intervals on ranges (Strauss and Sadler) to the first appearance of a candidate.
 
 **Q-052. Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?**
