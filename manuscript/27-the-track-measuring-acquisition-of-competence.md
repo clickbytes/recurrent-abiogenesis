@@ -43,6 +43,7 @@ The last is why even a clean result on this track would not carry the paper's ma
 
 - **It is not *p*.** The step from a transition rate in one vessel to a rate at which life arises is an argument this paper has not made, and Section 25's table keeps "nothing" under *p* (D-0019).
 - **It does not bear on V10.** A confirmed rate of competence acquisition confirms the variant that predicts it and says nothing about how often independent beginnings occur (D-0021).
+- **Sense.** The rate is of `new:unit-from-existing`: a template formed from parts that may have had the capacity before. It does not measure `origin:chemical`, and an acquisition is not `independent:from-lineage` evidence (D-0021).
 - **A closed vessel does not remove influx; it makes it measurable.** Closure sets influx to zero from the moment of closure. Competent templates present at the start, their later activation, and material carried in during preparation all survive it — the last empirically, since apparently spontaneous amplification has been traced to RNA in laboratory air. The background has to be calibrated for the whole preparation and read-out, and a rate is interpretable only against it (D-0018).
 
 The primary axis of the measurement is *cis* against *trans*: whether the product templates the synthesis of a separate molecule or only elongates itself. Nothing else in the design matters until a read-out that tells them apart has been validated.

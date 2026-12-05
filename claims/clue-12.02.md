@@ -20,7 +20,7 @@ A subset of obelisks encodes specific variants of the type-III hammerhead ribozy
 
 ## How it reads under the hypothesis
 
-The same motif appears in unrelated replicator classes, which is what repeated independent acquisition looks like.
+The same motif appears in unrelated replicator classes, which is what repeated independent acquisition would look like (`independent:detection`: no link found, none excluded).
 
 ## The standard explanation
 
