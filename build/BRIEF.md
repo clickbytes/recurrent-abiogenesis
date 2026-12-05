@@ -127,8 +127,8 @@ Across the whole history: **neutral 478, against 281, for 30, mixed 3** of 792 r
 | Records in the register | 21 |
 | ...at evidentiary level 4 (an established origin) | **0** |
 | ...reaching abiogenesis in the strong sense | **0** |
-| ...a new unit of propagation | 4 |
-| ...a new heritable state | 2 |
+| ...a new unit of propagation | 5 |
+| ...a new heritable state | 1 |
 | ...undetermined | 14 |
 | Graded clues | 81 |
 | ...discriminating fully / partly / not at all | 5 / 31 / 45 |
@@ -231,7 +231,7 @@ Dated, numbered, never deleted. A reformulation that contradicts one of these ne
 | K1 | RNA selected from supplied random… | 3 | unit | biebricher1973, wettich2001 |
 | L1 | RQ135 RNA | 3 | unit | munishkin1991 |
 | L2 | Template derived from a transfer RNA of E.… | 3 | unit | moody1994 |
-| L3 | Replicons generated from DNA seeds by a… | 3 | state | jain2020 |
+| L3 | Replicons generated from DNA seeds by a… | 3 | unit | jain2020 |
 | L4 | EcorpG, from template-free incubation of… | 2 | unit | wettich2001 |
 | M1 | Hammerhead ribozyme | 3 | undetermined | salehiashtiani2001 |
 | M2 | HDV-like and CPEB3 ribozymes | 3 | undetermined | webb2009, salehiashtiani2006 |

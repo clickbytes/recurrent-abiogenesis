@@ -50,8 +50,8 @@ The records of the register of entities of undemonstrated descent, by which mean
 | Meaning of *new* | Records | What it asserts |
 | --- | --- | --- |
 | New to science | **1** | previously undescribed; says nothing about origin |
-| A new heritable state | **2** | Section 1.4: not the beginning of a living system |
-| A new unit of propagation | **4** | pre-existing material transmitting its variants a different way, or partners forming one reproducing organisation |
+| A new heritable state | **1** | Section 1.4: not the beginning of a living system |
+| A new unit of propagation | **5** | pre-existing material transmitting its variants a different way, or partners forming one reproducing organisation |
 | Abiogenesis in the strong sense | **0** | a hereditary system from non-living chemistry, inheriting from no existing lineage |
 | Undetermined | **14** | what this register exists to hold |
 | | **21** | |
