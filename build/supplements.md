@@ -576,6 +576,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.208
+
+| Change | Cut |
+| --- | --- |
+| **Q-032 now says that the sibling's iron case does not show the criterion, rather than that it fails it: no fresh-structure null was measured.** | neutral |
+| **The shared vocabulary gains terms of flow (stock, flow, lifetime, threshold, drive) and the senses `heredity:limited` and `heredity:unlimited`; a threshold is claimed only when a breakpoint beats the best smooth model.** | neutral |
+
 #### Version 5.207
 
 | Change | Cut |
@@ -5359,7 +5366,7 @@ Written on 2 December 2026.
 
 **The steps, as they now stand.** The first, a literature pass with the queries recorded: done, twice, none found. The second, the cobalt result in the authors' words: done at the abstract here and at Fig. 1 and the supplement by the archived pass, whose reading is its README's report and was not repeated. The third, whether earlier history predicts later activity under equalised conditions, is done at the level of an ensemble by the archive (a difference of activity with the history of preparation at nearby compositions, in films on nickel and on cobalt hosts, and a threefold difference after conditioning of cobalt oxide nanoparticles with iron and testing in a common purified electrolyte, which the authors explain by active area) and not at the level of a tracked object. The fourth, the outcome in the criterion of Q-029, is not done.
 
-**[Added under task T-0363.]** 5 December 2026: the sibling fate-of-carbon records an iron exchange in which the two most carbon-rich ferrihydrite–polymer solids take about a third new iron and keep 85 and 94 percent ferrihydrite, while the carbon-free ferrihydrite loses its form. half-life-3 reads such cases against a fresh-structure null; none was measured, so its rung 1 is not met. A bulk solid keeping a form does not answer this question.
+**[Added under task T-0363.]** 5 December 2026: the sibling fate-of-carbon records an iron exchange in which the two most carbon-rich ferrihydrite–polymer solids take about a third new iron and keep 85 and 94 percent ferrihydrite, while the carbon-free ferrihydrite loses its form. half-life-3 reads such cases against a fresh-structure null; none was measured, so its rung 1 is not shown. A bulk solid keeping a form does not answer this question.
 
 ### Q-033 · Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?
 

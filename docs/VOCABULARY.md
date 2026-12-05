@@ -145,6 +145,8 @@ A word keeps its place. A claim names the sense.
 - `heredity:composition`: carry-over of what a thing is made of. "The membrane lipid is inherited."
 - `heredity:material-carryover`: matter passed on. "Carry-over in dilution."
 - `heredity:site`: the place or niche is kept. "A pore holds the lineage."
+- `heredity:limited`: a heritable difference drawn from a small, closed set of states, so it cannot evolve without limit. "Two cores; a prion strain." (Maynard Smith and Szathmáry 1995, not checked here.)
+- `heredity:unlimited`: a heritable difference drawn from a set too large to be explored, as in sequences. "Template copying of long strings."
 - `heredity:attribute-by-classification`: an attribute such as age is passed to a thing by the group it is filed in, not by descent. "A recent beginning filed into an old group inherits that group's age." This is not heredity in any biological sense; it is a cause-VI artefact.
 
 **lineage**
@@ -184,6 +186,19 @@ Mapping to the four meanings of *new* in Section 1.4 of the paper: new to scienc
 **Pairing rule.** A sentence such as "no independent origin has been observed" is annotated with both IDs: `independent:detection` plus `origin:chemical` (or `origin:lineage`). The pair, not either alone, carries the meaning. When context does not decide between senses, write `ambiguous`; forcing a single sense is an error.
 
 A sentence that moves between senses without saying so is the warning case. Four IDs overlap: `origin:detection`, `arise:detected`, `new:to-observer` and `independent:detection`. Prefer `arise:detected` for appearance in data and `new:to-observer` for the observer's novelty.
+
+## 4a. Terms of flow
+
+Added 5 December 2026 for the frame of flows of organization, which is a proposal in half-life-3 (its docs/FRAME.md) and is not adopted by the author. These terms let a record say *what moved, how fast, and against which null*, instead of what exists. `tools/vocab_lint.py` does not yet flag them.
+
+- **stock**: the number or amount of objects at one rung of organization at one time. An empty stock refutes a continuous process only through the rule below.
+- **flow** (or **flux**): the rate at which matter moves between rungs, in either direction. It is measured with a label (¹³C, ¹⁵N, ⁵⁷Fe) or a clock (bomb ¹⁴C, ²¹⁰Pb, ¹⁴C), and it is stated against a null: a structure formed fresh under the same conditions, or passive transfer.
+  - **upward flow**: from a lower rung to a higher one. The quantity claims about flows in nature are made of.
+  - **turnover**: replacement of the material of a structure. It is read from the shape of a bomb-pulse profile only if a reservoir offset is fixed independently.
+  - **exchange**: material entering and leaving a structure while it persists.
+- **lifetime**: how long an object stays at a rung. **Stock = flux × lifetime**: a search at stated sensitivity that finds far fewer objects than this product predicts counts against the models with flows.
+- **threshold**: a value of a driving variable past which a flow switches on. It is claimed only when a model with a breakpoint beats a smooth model across at least two decades of the variable.
+- **drive**: the supply of energy or of cycling that a flow may depend on: light, chemical disequilibrium, radiolysis, wet–dry or freeze–thaw frequency. A claim states which drive, and its measured rate.
 
 ## 5. Unresolved
 
