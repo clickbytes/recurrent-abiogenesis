@@ -576,6 +576,15 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.207
+
+| Change | Cut |
+| --- | --- |
+| **Clue 3.1 no longer reads that a prion strain can start from nothing but the protein; the source shows variation and selection within a lineage, and the de novo line is background it cites.** Clues 12.1 and 12.2 now say what their tests show: repeated recovery from random pools in vitro, and no link found rather than independence shown (task T-0363) | against |
+| **The signatures of L1 and L2 no longer say an origin was observed: replication was detected, and provenance was inferred from sequence.** L3's "new initiation" is glossed as strand chemistry; its novelty stays `unit`, after a review found a first attempt to lower it wrong (task T-0363) | against |
+| **Section 27.2 states the sense of the rate the track measures: a new unit from existing parts, not a chemical origin and not evidence of a beginning from nothing.** W-07 and W-25 say the same; X1 bears on a lineage only as a state in it (task T-0363) | against |
+| **Q-032 and FM-007 record an iron exchange from the sibling on the fate of carbon, in which carbon-rich solids keep their form through a third new iron, and say that it does not answer them; Q-051 records the ladder of isotope clocks as substitutes for time.** | neutral |
+
 #### Version 5.206
 
 | Change | Cut |
