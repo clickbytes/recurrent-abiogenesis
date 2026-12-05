@@ -576,6 +576,13 @@ The distribution is the point of keeping the record. ~~Of 47 rows, 12 cut agains
 
 One subsection per pass. The thematic sections below, H.1 onwards, hold the same changes grouped by kind for the versions up to 2.6.
 
+#### Version 5.208
+
+| Change | Cut |
+| --- | --- |
+| **Q-032 now says that the sibling's iron case does not show the criterion, rather than that it fails it: no fresh-structure null was measured.** | neutral |
+| **The shared vocabulary gains terms of flow (stock, flow, lifetime, threshold, drive) and the senses `heredity:limited` and `heredity:unlimited`; a threshold is claimed only when a breakpoint beats the best smooth model.** | neutral |
+
 #### Version 5.207
 
 | Change | Cut |
