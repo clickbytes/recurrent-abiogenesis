@@ -21,7 +21,7 @@ Prions have no nucleic acid, yet they mutate and are selected. In cell culture, 
 
 ## How it reads under the hypothesis
 
-A second kind of heredity, carried by protein shape, exists and can start from nothing but the protein.
+A second kind of heredity, carried by protein shape, exists and varies and is selected (`new:within-lineage`). Whether a strain can start from nothing but the protein (`new:to-nature`) is not shown by this source: the de novo line is background in its introduction, citing other work.
 
 ## The standard explanation
 

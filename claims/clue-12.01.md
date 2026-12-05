@@ -19,7 +19,7 @@ In vitro selection from an unbiased sample of random sequences, under near-physi
 
 ## How it reads under the hypothesis
 
-A functional replicator component can be found from nothing, repeatedly, with no ancestry involved. Independent beginnings would converge on the same parts.
+A functional replicator component can be found again from random pools, repeatedly (`independent:from-lineage`, in vitro). Independent beginnings, if there were any, would be expected to converge on the same short parts.
 
 ## The standard explanation
 
