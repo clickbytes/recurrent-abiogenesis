@@ -2,11 +2,11 @@
 
 **Generated from `references.bib` by `tools/refs.py --render`. Do not edit by hand.**
 
-Reading level is how far this work read the source, not a property of the publication. It is recorded for 336 of the 365 entries.
+Reading level is how far this work read the source, not a property of the publication. It is recorded for 337 of the 366 entries.
 
 | Reading level | Entries |
 | --- | --- |
-| `full text` | 123 |
+| `full text` | 124 |
 | `abstract` | 176 |
 | `search extract` | 12 |
 | `secondary` | 25 |
@@ -132,6 +132,7 @@ Reading level is how far this work read the source, not a property of the public
 - **`galperin1998`** — Analogous enzymes: independent inventions in enzyme evolution `[abstract]`
 - **`garciaruiz2017`** — García-Ruiz, J. M. et al. (2017). Biomimetic mineral self-organization from silica-rich spring waters. Sci Adv 3, e1602285. `[abstract]`
 - **`gassler2025`** — Induced endosymbiosis between a fungus and bacterium reveals a shift from antagonism to commensalism `[full text]`
+- **`gaut2026`** — Gaut, N. J. et al. (2026). A Chemically Defined Synthetic Cell Capable Of Growth And Replication. bioRxiv preprint, posted 2 July 2026, version 1; not peer reviewed. `[full text]`
 - **`ghafari2021`** — Ghafari, M. et al. (2021). A mechanistic evolutionary framework explains the time-dependent pattern of substitution rates in viruses. Curr. Biol. 31, 4689-4696. `[full text]`
 - **`gianni2026`** — Gianni, F. et al. (2026). A self-replicating ribozyme of 45 nucleotides. (dagger) `[full text]`
 - **`giovannoni2005`** — Giovannoni, S. J. et al. (2005). Genome streamlining in a cosmopolitan oceanic bacterium. Science 309, 1242-1245. `[abstract]`

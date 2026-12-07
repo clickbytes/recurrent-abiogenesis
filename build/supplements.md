@@ -2873,7 +2873,7 @@ This supplement exists so that the physical work can be handed over, and so that
 | Access | **Q-021** What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish? | -- |
 | Access | **Q-034** Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity? | -- |
 
-17 of the 32 live questions need data alone. The 14 above need an instrument, a season or access. A further 1 wait on a decision or on another person, and are in J.4.
+17 of the 33 live questions need data alone. The 14 above need an instrument, a season or access. A further 2 wait on a decision or on another person, and are in J.4.
 
 ### J.2 The bench work, in the order its own decisions impose
 
@@ -8466,3 +8466,39 @@ Raised 4 December 2026 (task T-0362) from the vocabulary of likeness.
 #### Caveat
 
 **[Added under task T-0362.]** Meeting the pattern only moves a candidate to unresolved; it does not establish an independent start, because cause III is not established until I, II, IV, V and VI are excluded. Homology-blind detection (cause V, on D1 and D2) and abiotic mimicry (cause IV) can make the pattern appear met: a method that cannot see a relation reports two things as unrelated, and an abiotic route can give the same shared form.
+
+### Q-053 · Does a cell built from biosphere-derived parts give the additive term of D-0020 something to be measured against, or only its units?
+
+**Status:** proposed · **Needs:** data, author · **Threads:** T-05, T-11
+
+#### The question
+
+Section 25 writes the assisted rate as *p = p₀ (1 + S) (1 − C)*, and [D-0020](../decisions/D-0020.md) records that this form gives zero wherever *p₀* is zero, so it cannot express a route that exists only because the biosphere does. D-0020 defers the repair and states its price: an additive term needs its own decision, its own falsifier, **and a statement of what the new parameter would be measured against**. That third item is the one with no candidate, and it is what this question is about.
+
+Gaut et al. 2026 (`gaut2026`) report a cell assembled from purified non-living components, which feeds, replicates a 90 kbp genome across seven plasmids, grows and divides, through five generations, and under selection between two promoter variants. Every part of it is biosphere-derived: the genome is built from *Escherichia coli* and phage genes, and the enzymes, ribosomes and lipids arrive in feeder liposomes, which are precisely the "vesicles, membranes" that Section 25 lists under *S*. The authors state that the cell cannot make ribosomes and that complete metabolic independence would need a larger genome.
+
+So the fully assisted route is realised and, for the first time, its parts are counted. The fork: either that count is what the additive term's parameter is measured against — the quantity of biosphere-derived organised material that has to be supplied per cycle for a self-maintaining cycle to run — or it fixes only the units of the parameter and says nothing about its value, because the assembly was engineered and nothing in it happened by itself. The answer decides whether D-0020's repair has a referent or still has none.
+
+#### What would close it
+
+Two readings, and the evidence that would pick one.
+
+The term has a referent if the supplied inventory of that cell can be written as a quantity with a unit that a natural setting could also be measured in: organised material delivered per compartment per cycle, at a stated rung. The paper gives the pieces — feeder liposomes carrying the whole expression system and no DNA, 0.6 mol% of the targeting lipid, a 12-hour cycle, and Table S8's conversion from concentration to copies per compartment — so the first step is to read those tables as values and write the inventory. If it can be written, the additive term gains the statement D-0020 asks for, and the question closes with a proposal for that decision.
+
+The term has only units if the inventory turns out to be unmeasurable in a natural setting: if what has to be supplied is specific purified enzymes at concentrations no deposit holds, the way the templated-copying concentrations already fail that test. Then the question closes against the repair, and the record says what a natural measurement would have to reach instead.
+
+The engineered origin is not the deciding point either way, and must not be used as one: a built example bounds no rate. What it can supply is a referent, and that is all this question asks of it.
+
+#### Where it stands
+
+Raised 7 December 2026 from the sibling project FORMULA-OF-LIFE, where the same source is recorded as S-0008 and the balance equation's own version of this gap is open as its Q-0019. `gaut2026` is read in full, but the tables that would carry the inventory (S6, S8 and Figure 3o) are images on the saved page and were not read as values, so the first step is owed before the question can be answered.
+
+#### Steps
+
+- [ ] Read Table S6, Table S8 and Figure 3o of `gaut2026` as values, and write the supplied inventory per compartment per cycle, at a stated rung.
+- [ ] Say in the same units what a natural deposit would have to supply, and compare with what deposits are measured to hold.
+- [ ] Either draft the decision D-0020 defers, with the falsifier it demands, or record that the inventory is not measurable in nature and why.
+
+#### Caveat
+
+Nothing in that paper arose by itself: the mutation under selection was introduced, not spontaneous, and the authors say so. This question therefore cannot bound *p₀*, *S* or *C*, and no clue is recorded from the source — it discriminates between no two hypotheses of this programme. It bears only on whether a deferred repair has something to be measured against. The source is a preprint and has not been peer reviewed.
