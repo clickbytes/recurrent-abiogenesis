@@ -7,11 +7,11 @@ This is the branch point: where the thinking forks, what each fork would need to
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `open` | 24 | work can start now |
-| `proposed` | 8 | raised, not yet argued in the manuscript |
+| `proposed` | 9 | raised, not yet argued in the manuscript |
 | `answered` | 17 | settled as posed, residual task remains |
 | `closed` | 3 | nothing left |
 
-151 of 261 steps complete across 52 questions.
+151 of 264 steps complete across 53 questions.
 
 ## The dependency graph
 
@@ -62,7 +62,7 @@ Q-040  Which features shared by all known life follow from chemistry, and…
 Q-041  How hard has anyone looked for a genetic code that does not derive…
   └─ unblocks Q-040  Which features shared by all known life follow from…
 
-independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-050, Q-051, Q-052, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
+independent: Q-004, Q-005, Q-006, Q-008, Q-009, Q-014, Q-016, Q-019, Q-027, Q-034, Q-046, Q-036, Q-047, Q-050, Q-051, Q-052, Q-053, Q-002, Q-003, Q-025, Q-035, Q-037, Q-043, Q-045, Q-048, Q-049, Q-011, Q-012, Q-015
 ```
 
 ## The questions
@@ -644,6 +644,22 @@ Closes when: **[Added under task T-0362.]** A stated pattern, with the rival cau
 > ⚠ **[Added under task T-0362.]** Meeting the pattern only moves a candidate to unresolved; it does not establish an independent start, because cause III is not established until I, II, IV, V and VI are excluded. Homology-blind detection (cause V, on D1 and D2) and abiotic mimicry (cause IV) can make the pattern appear met: a method that cannot see a relation reports two things as unrelated, and an abiotic route can…
 
 Full entry: [`questions/Q-052.md`](questions/Q-052.md)
+
+### [ ] Q-053 · Does a cell built from biosphere-derived parts give the additive term of D-0020 something to be measured against, or only its units?
+
+**proposed** · threads T-05, T-11
+
+Where it stands: Raised 7 December 2026 from the sibling project FORMULA-OF-LIFE, where the same source is recorded as S-0008 and the balance equation's own version of this gap is open as its Q-0019. `gaut2026` is read in full, but the tables that would carry the inventory (S6, S8 and Figure 3o) are images on the saved page and were not read as values, so the first step is owed before the question can be answered.
+
+Closes when: Two readings, and the evidence that would pick one. The term has a referent if the supplied inventory of that cell can be written as a quantity with a unit that a natural setting could also be measured in: organised material delivered per compartment per cycle, at a stated rung. The paper gives…
+
+- [ ] Read Table S6, Table S8 and Figure 3o of `gaut2026` as values, and write the supplied inventory per compartment per cycle, at a stated rung.
+- [ ] Say in the same units what a natural deposit would have to supply, and compare with what deposits are measured to hold.
+- [ ] Either draft the decision D-0020 defers, with the falsifier it demands, or record that the inventory is not measurable in nature and why.
+
+> ⚠ Nothing in that paper arose by itself: the mutation under selection was introduced, not spontaneous, and the authors say so. This question therefore cannot bound *p₀*, *S* or *C*, and no clue is recorded from the source — it discriminates between no two hypotheses of this programme. It bears only on whether a deferred repair has something to be measured against. The source is a preprint and has not been peer…
+
+Full entry: [`questions/Q-053.md`](questions/Q-053.md)
 
 ### [~] Q-028 · Are the three reports of RNA appearing without an added template one mechanism, namely elongation of a folded-back 3' end on an intramolecular template?
 

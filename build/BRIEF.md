@@ -141,9 +141,9 @@ Across the whole history: **neutral 481, against 284, for 30, mixed 3** of 798 r
 | Entries of the index of objects whose statement was found in what was read | **34 of 52** |
 | ...differing from their source, or absent from it | **0** |
 | Discriminating clues whose sources' reading level is unrecorded or absent | **0 of 5** |
-| Bibliography entries | 365, 336 with a reading level |
+| Bibliography entries | 366, 337 with a reading level |
 | Decisions in force | 44, and 1 superseded |
-| Open or proposed questions | 32 of 52 |
+| Open or proposed questions | 33 of 53 |
 
 Five things follow from the table and are stated plainly, because a reader who misses them will waste effort:
 
@@ -278,6 +278,7 @@ Meanings: **science** new to science only; **state** a new heritable state, whic
 - **Q-050** (proposed) Does the carbon enrichment of large cryoconite granules require organic matter to be added, or can sorting of particles already rich in carbon produce it?
 - **Q-051** (proposed) Which substitutes for time (space, archives, acceleration, accumulated traces) can refute a conjecture about events rarer than the window of observation?
 - **Q-052** (proposed) Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?
+- **Q-053** (proposed) Does a cell built from biosphere-derived parts give the additive term of D-0020 something to be measured against, or only its units?
 
 **Wave 2.**
 - **Q-001** (open) At what rate do replicon lineages appear and disappear in nature? — unblocks Q-007, Q-010
