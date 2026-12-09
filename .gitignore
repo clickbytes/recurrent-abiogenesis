@@ -34,3 +34,14 @@ external/
 
 # Q-001 retained reads are rebuilt from the public run accessions.
 /analysis/obelisk-appearance/reads-cohort/matching/
+
+# third-party full texts: fetch from source, never commit
+sources/abstracts/cryoconite-2026-12-02/uetake2019_biorxiv_v1.pdf
+sources/abstracts/cryoconite-2026-12-02/uetake2019_biorxiv_v1.full.html
+sources/abstracts/cryoconite-2026-12-02/uetake2016.pdf
+sources/abstracts/cryoconite-2026-12-02/takeuchi2010.pdf
+sources/abstracts/cryoconite-2026-12-02/takeuchi2010_landing.html
+sources/abstracts/cryoconite-2026-12-02/irvinefynn2011.pdf
+sources/abstracts/cryoconite-2026-12-02/irvinefynn2011_landing.html
+sources/fulltext/metzger2016-PMC4939143.xml
+sources/fulltext/gutekunst2018-nature-pdf.txt

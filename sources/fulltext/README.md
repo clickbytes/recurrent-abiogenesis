@@ -71,9 +71,9 @@ The three spreadsheets of the last three lines were opened in version 5.130 with
 | `kelly2013-PMC3783106.xml` | 82,875 | `b300946874b38a1e281b46d9f7c6a0579c54470513267107ee66fce049c22ccd` | reuse for non-commercial purposes with the source cited | NCBI |
 | `ltee2015sustained-PMC4707762.xml` | 107,971 | `557f4649ffac3343d5cc8b4521d510c7a12b142438c65809f219c8a68c0c3f12` | CC BY 4.0 | NCBI |
 | `kiguchi2025-PMC12340149.xml` | 218,092 | `e71e85daee35864317bfff241df3b2056730556a62d58c87db88d6746e6110ff` | CC BY-NC-ND 4.0 | NCBI |
-| `gutekunst2018-nature-pdf.txt` | 54,080 | `771efcd1cce086072b2fa829a70c6aaff602e8955d977e2d88c6ca44802dde80` | CC BY 4.0 | the publisher |
+| `gutekunst2018-nature-pdf.txt` | 54,080 | `771efcd1cce086072b2fa829a70c6aaff602e8955d977e2d88c6ca44802dde80` | removed: the file says "© 2018 Macmillan ... All rights reserved"; not redistributed, fetch from source (see `REMOVED.md`) | the publisher |
 
-The file of `gutekunst2018` is the text layer of the publisher's PDF, `https://nature.com/articles/s41559-018-0467-9.pdf` (2,280,525 bytes, SHA-256 `ec3e5c975e99c1b193eed17fbff3434d2446ec042935fc2eb2a8443167cb014e`), taken with `pdftotext`; Europe PMC lists no copy of the article in PubMed Central. Those from NCBI came from `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=NNN` with the number in the name, those from Europe PMC from `https://www.ebi.ac.uk/europepmc/webservices/rest/PMCNNN/fullTextXML`.
+The file of `gutekunst2018` is the text layer of the publisher's PDF, `https://nature.com/articles/s41559-018-0467-9.pdf` (2,280,525 bytes, SHA-256 `ec3e5c975e99c1b193eed17fbff3434d2446ec042935fc2eb2a8443167cb014e`), taken with `pdftotext`; Europe PMC lists no copy of the article in PubMed Central. Those from NCBI came from `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=NNN` with the number in the name, those from Europe PMC from `https://www.ebi.ac.uk/europepmc/webservices/rest/PMCNNN/fullTextXML`. The file is removed from this repository: not redistributed; see `REMOVED.md`.
 
 **Read for the same figures and not kept (version 5.203).** Each was reached on 3 December 2026 by a reading agent and searched for the figures a clue quotes; the quotations in the clues were checked by script against these copies.
 
