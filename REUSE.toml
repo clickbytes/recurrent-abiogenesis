@@ -9,6 +9,14 @@ SPDX-License-Identifier = "CC0-1.0"
 
 # Third-party material keeps its own licence (see CREDITS.md).
 
+# Full texts and records of others kept here: each keeps the licence stated in its folder's README.md
+# (CC BY, CC BY-NC, CC BY-NC-ND, CC BY-NC-SA or public-domain records). More specific blocks below take precedence.
+[[annotations]]
+path = ["sources/fulltext/**", "sources/abstracts/**", "analysis/archive/**", "research/**/sources/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Their authors and publishers; see the README.md of each folder"
+SPDX-License-Identifier = "LicenseRef-per-file-see-folder-README"
+
 [[annotations]]
 path = "sources/fulltext/sadiq2022-PMC9252102.xml"
 precedence = "override"
