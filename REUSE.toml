@@ -1,0 +1,111 @@
+version = 1
+
+# Everything written for this project is CC0 1.0 (see LICENSE).
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Third-party material keeps its own licence (see CREDITS.md).
+
+# Full texts and records of others kept here: each keeps the licence stated in its folder's README.md
+# (CC BY, CC BY-NC, CC BY-NC-ND, CC BY-NC-SA or public-domain records). More specific blocks below take precedence.
+[[annotations]]
+path = ["sources/fulltext/**", "sources/abstracts/**", "analysis/archive/**", "research/**/sources/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Their authors and publishers; see the README.md of each folder"
+SPDX-License-Identifier = "LicenseRef-per-file-see-folder-README"
+
+[[annotations]]
+path = "sources/fulltext/sadiq2022-PMC9252102.xml"
+precedence = "override"
+SPDX-FileCopyrightText = "Authors of sadiq2022 (see CREDITS.md)"
+SPDX-License-Identifier = "CC-BY-NC-4.0"
+
+[[annotations]]
+path = "sources/fulltext/kiguchi2025-PMC12340149.xml"
+precedence = "override"
+SPDX-FileCopyrightText = "Authors of kiguchi2025 (see CREDITS.md)"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
+
+# The README states Creative Commons Attribution Non-Commercial 3.0 in its prose.
+[[annotations]]
+path = "sources/fulltext/szollosi2013-PMC3622898.xml"
+precedence = "override"
+SPDX-FileCopyrightText = "Authors of szollosi2013 (see CREDITS.md)"
+SPDX-License-Identifier = "CC-BY-NC-3.0"
+
+# The README states CC BY-NC without a version.
+[[annotations]]
+path = "sources/fulltext/yarus2009-text.txt"
+precedence = "override"
+SPDX-FileCopyrightText = "Authors of yarus2009 (see CREDITS.md)"
+SPDX-License-Identifier = "LicenseRef-not-verified"
+
+# The README states reuse for non-commercial purposes with the source cited, not a Creative Commons identifier.
+[[annotations]]
+path = "sources/fulltext/kelly2013-PMC3783106.xml"
+precedence = "override"
+SPDX-FileCopyrightText = "Authors of kelly2013 (see CREDITS.md)"
+SPDX-License-Identifier = "LicenseRef-not-verified"
+
+[[annotations]]
+path = "analysis/archive/marine-microgels/41467_2025_57982_MOESM11_ESM.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Alcolombri et al. (2025)"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
+
+[[annotations]]
+path = "analysis/archive/marine-microgels/41467_2025_57982_MOESM4_ESM.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Alcolombri et al. (2025)"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
+
+[[annotations]]
+path = "analysis/archive/mineral-function/iron-exchange/ja5c00438_si_001.pdf"
+precedence = "override"
+SPDX-FileCopyrightText = "Wei et al., JACS supporting information, Figshare 28718969"
+SPDX-License-Identifier = "CC-BY-NC-4.0"
+
+[[annotations]]
+path = "analysis/archive/haas/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Sebastian Haas, Kimberly P. Sinclair, David C. Catling"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "analysis/archive/thermal-gradients/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Matreux et al. (2024)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "analysis/archive/mineral-function/Raw Tabulated Data from Figures.xlsx"
+precedence = "override"
+SPDX-FileCopyrightText = "Ou et al., Figshare 42460317"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "analysis/archive/tara/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Tara Oceans sampling teams, via PANGAEA"
+SPDX-License-Identifier = "CC-BY-3.0"
+
+[[annotations]]
+path = "analysis/archive/vesicles/dryad-422652.zip"
+precedence = "override"
+SPDX-FileCopyrightText = "Sokolskyi and Baum, Dryad 422652"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "sources/atlas/ATLAS.pdf"
+precedence = "override"
+SPDX-FileCopyrightText = "authorship to be confirmed by the owner"
+SPDX-License-Identifier = "LicenseRef-not-verified"
+
+[[annotations]]
+path = "research/functional-memory/analysis/fm006/sources/machatzke-code-v1.0.0.zip"
+precedence = "override"
+SPDX-FileCopyrightText = "Machatzke (code)"
+SPDX-License-Identifier = "LicenseRef-not-verified"
